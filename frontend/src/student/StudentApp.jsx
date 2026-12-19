@@ -2,6 +2,8 @@
 // DevPanel sunumda gizlidir; yalnızca adres çubuğunda ?dev=1 varken görünür.
 import { useCallback, useState } from 'react'
 import GradePicker from '../components/GradePicker.jsx'
+import MoodCheckIn from '../components/MoodCheckIn.jsx'
+import { wellbeingService } from '../services/wellbeingService.js'
 import PretestRunner from '../pretest/PretestRunner.jsx'
 import { profileService } from '../services/profileService.js'
 import { gradeToTier } from '../utils/grade.js'
@@ -60,6 +62,8 @@ function StudioLab({ labId, onBack, onDone, onReward }) {
 
 export default function StudentApp() {
   const { logout, account } = useAuth()
+  const [mood, setMood] = useState(false)
+  const [moodDismissed, setMoodDismissed] = useState(false)
   const [grade, setGradeState] = useState(() => profileService.getGrade(account.id)) // null → onboarding
   const [tab, setTab] = useState('student') // student | labs | pretest | teacher | dev
   const [collapsed, setCollapsed] = useState(false)
@@ -141,6 +145,7 @@ export default function StudentApp() {
           </div>
         </div>
       )}
+      {mood && <MoodCheckIn studentId={account.id} onClose={() => { setMood(false); setMoodDismissed(true) }} />}
       <aside className="sidebar" aria-label="Yan menü">
         <div className="sidebar-top">
           <button
@@ -257,6 +262,13 @@ export default function StudentApp() {
 
       {/* Geniş Ana Çalışma Alanı */}
       <main className="workspace">
+        {grade && !moodDismissed && !mood && !wellbeingService.checkedInToday(account.id) && (
+          <div className="mood-nudge">
+            <span>💙 Bugün nasılsın? 10 saniyelik isteğe bağlı bir check-in.</span>
+            <button className="primary" onClick={() => setMood(true)}>Check-in yap</button>
+            <button className="ghost" onClick={() => setMoodDismissed(true)}>Şimdi değil</button>
+          </div>
+        )}
         <AnimatePresence mode="wait">
           <motion.div
             key={viewKey}
