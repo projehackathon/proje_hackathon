@@ -1,0 +1,86 @@
+import time
+from threading import Event
+from unittest.mock import Mock
+import pytest
+from app import content
+from app.content import cache, generator, llm
+from app.content.storage import validate
+
+NODE = dict(id="s03.fen.u01.k01", ad="Işık", kazanim_kodlari=["FB.3.1.1"])
+DERS = dict(sinif=3, ders_adi="Fen")
+UNIT = dict(
+    ad="Çevre", kazanimlar=[{"kod": "FB.3.1.1", "metin": "Kaynakları ayırt eder."}]
+)
+
+
+def draft():
+    qs = [
+        dict(
+            soru=f"Hangisi ışık kaynağıdır ({i})?",
+            secenekler=dict(a="Güneş", b="Taş", c="Ay"),
+            dogru="a",
+            median_time_s=15,
+            ipucu="Kendi ışığını üretir.",
+        )
+        for i in range(5)
+    ]
+    return dict(ozet="Güneş ışık verir.", sorular=qs[:3], kolay_sorular=qs[3:])
+
+
+@pytest.fixture
+def request_content(tmp_path, monkeypatch):
+    monkeypatch.setattr(content, "ICERIK_DIR", tmp_path / "demo")
+    monkeypatch.setattr(cache, "CACHE_DIR", tmp_path / "cache")
+    monkeypatch.setenv("LLM_API_KEY", "fake")
+    return lambda: content.get_content(NODE, DERS, UNIT)
+
+
+def wait_done():
+    for _ in range(200):
+        with cache._lock:
+            if not cache._active:
+                return
+        time.sleep(0.01)
+    pytest.fail("Arka plan işi bitmedi")
+
+
+def test_pending_to_ready(request_content, monkeypatch):
+    release = Event()
+
+    def reply(prompt, schema):
+        assert "Kaynakları ayırt eder." in prompt
+        assert release.wait(3)
+        return draft()
+
+    client = Mock(side_effect=reply)
+    monkeypatch.setattr(llm, "generate", client)
+    try:
+        for _ in range(4):
+            assert request_content() == dict(durum="uretiliyor", tekrar_dene_ms=1500)
+    finally:
+        release.set()
+    wait_done()
+    out = request_content()
+    assert out["durum"] == "hazir" and out["dogrulandi"] is False
+    assert all("FB.3.1.1" in q["kaynak"] for q in out["sorular"])
+    validate("icerik", out)
+    client.assert_called_once()
+
+
+@pytest.mark.parametrize("reply,count", [(llm.LLMError("429"), 1), ({}, 2)])
+def test_failure(request_content, monkeypatch, reply, count):
+    client = Mock(side_effect=[reply, reply])
+    monkeypatch.setattr(llm, "generate", client)
+    assert request_content()["durum"] == "uretiliyor"
+    wait_done()
+    out = request_content()
+    assert out["durum"] == "yedek"
+    validate("icerik", out)
+    assert client.call_count == count
+
+
+def test_retry(monkeypatch):
+    client = Mock(side_effect=[{}, draft()])
+    monkeypatch.setattr(llm, "generate", client)
+    assert generator.generate(NODE, DERS, UNIT)["node_id"] == NODE["id"]
+    assert client.call_count == 2
