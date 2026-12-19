@@ -1,15 +1,22 @@
-// Laboratuvarlar için ortak "Tahmin Et → Gözle → Açıkla" kabuğu (docs/TASARIM.md §5).
+// Astra AI tarzı karanlık stüdyo kabuğu: 1. Tahmin Et → 2. Gözle → 3. Açıkla → ✓ Sonuç.
+// Backend'e yalnızca geçerli nodeId ve reportEvents=true olduğunda LAB_STARTED / LAB_COMPLETED gönderir.
 import { useRef, useState } from 'react'
+import { motion } from 'framer-motion'
+import { ArrowLeft, ArrowRight, CheckCircle2, Play, RotateCcw, Sparkles } from 'lucide-react'
 import { postEvent } from '../api.js'
+import { SparkleBurst } from '../components/Gamification.jsx'
 
 function Choice({ item, value, onChange, disabled, feedback }) {
   return (
     <fieldset className="choice">
       <legend>{item.soru}</legend>
       {Object.entries(item.secenekler).map(([k, v]) => (
-        <label key={k} className={`opt ${value === k ? 'chosen' : ''} ${feedback && value === k ? (k === item.dogru ? 'ok' : 'bad') : ''}`}>
+        <label
+          key={k}
+          className={`opt ${value === k ? 'chosen' : ''} ${feedback && value === k ? (k === item.dogru ? 'ok' : 'bad') : ''}`}
+        >
           <input type="radio" name={item.id} checked={value === k} disabled={disabled} onChange={() => onChange(k)} />
-          {v}
+          <span>{v}</span>
         </label>
       ))}
     </fieldset>
@@ -17,20 +24,31 @@ function Choice({ item, value, onChange, disabled, feedback }) {
 }
 
 const STEPS = [
-  ['predict', '1. Tahmin et'],
+  ['predict', '1. Tahmin Et'],
   ['observe', '2. Gözle'],
   ['explain', '3. Açıkla'],
-  ['done', '✓'],
+  ['done', 'Sonuç'],
 ]
 
-/**
- * Ortak deney akışı.
- * - predictions / explains: [{ id, soru, secenekler, dogru, kavram? }]. Aynı 'kavram' iki listede de varsa
- *   ve tahmin yanlışsa, açıklamadaki doğru cevap "kavram yanılgısı giderildi" sayılır.
- * - vars: deneyin anlık değişkenleri (ör. { delik, sivi, kap }). Her "Çalıştır" bir deneme kaydeder.
- * - children({ phase, run, lastRun }): kontroller + canvas. lastRun: son çalıştırılan değişkenler (yoksa null).
- */
-export default function LabShell({ labId, nodeId, title, intro, predictions, explains, vars, minTrials = 3, onDerived, onDone, children }) {
+export default function LabShell({
+  labId,
+  nodeId,
+  reportEvents = true,
+  title,
+  subtitle,
+  intro,
+  predictions,
+  explains,
+  vars,
+  minTrials = 3,
+  runLabel = 'Deneyi Çalıştır',
+  allowRepeatRun = false,
+  onDerived,
+  onDone,
+  onBack,
+  onReward,
+  children,
+}) {
   const [phase, setPhase] = useState('predict')
   const [pred, setPred] = useState({})
   const [expl, setExpl] = useState({})
@@ -39,9 +57,11 @@ export default function LabShell({ labId, nodeId, title, intro, predictions, exp
   const [trials, setTrials] = useState([])
   const [result, setResult] = useState(null)
   const [busy, setBusy] = useState(false)
+  const [burst, setBurst] = useState(0)
   const startRef = useRef(0)
 
   const send = async (type, payload) => {
+    if (!reportEvents || !nodeId) return
     try {
       const derived = await postEvent(type, payload)
       onDerived?.(derived)
@@ -57,13 +77,13 @@ export default function LabShell({ labId, nodeId, title, intro, predictions, exp
     await send('LAB_STARTED', { lab_id: labId, node_id: nodeId, prediction })
   }
 
-  function run() {
-    setTrials((t) => [...t, { ...vars }])
+  function run(customVars) {
+    setTrials((t) => [...t, { ...(customVars ?? vars) }])
   }
-  const lastRun = trials.length ? trials[trials.length - 1] : null
-  const sameAsLast = lastRun && Object.keys(vars).every((k) => vars[k] === lastRun[k])
 
-  // controlled_ratio: ardışık denemelerin kaçında yalnızca TEK değişken değişti
+  const lastRun = trials.length ? trials[trials.length - 1] : null
+  const sameAsLast = !allowRepeatRun && lastRun && Object.keys(vars).every((k) => vars[k] === lastRun[k])
+
   function controlledRatio() {
     if (trials.length < 2) return 0
     let ok = 0
@@ -83,11 +103,21 @@ export default function LabShell({ labId, nodeId, title, intro, predictions, exp
       ? mis.every((p) => explains.filter((e) => e.kavram === p.kavram).every((e) => expl[e.id] === e.dogru))
       : null
     const payload = {
-      lab_id: labId, node_id: nodeId, trials: trials.length, controlled_ratio: controlledRatio(),
-      prediction_correct: predictionCorrect, time_to_correct_s: elapsed, misconception_resolved: misconceptionResolved, success,
+      lab_id: labId,
+      node_id: nodeId,
+      trials: trials.length,
+      controlled_ratio: controlledRatio(),
+      prediction_correct: predictionCorrect,
+      time_to_correct_s: elapsed,
+      misconception_resolved: misconceptionResolved,
+      success,
     }
     setResult(payload)
     setPhase('done')
+    if (success) {
+      setBurst((b) => b + 1)
+      onReward?.({ xp: 50, labId })
+    }
     await send('LAB_COMPLETED', payload)
     setBusy(false)
   }
@@ -98,74 +128,160 @@ export default function LabShell({ labId, nodeId, title, intro, predictions, exp
     if (explains.every((e) => expl[e.id] === e.dogru)) finish(true)
   }
 
+  const phaseIdx = STEPS.findIndex(([k]) => k === phase)
+
   return (
-    <div className="card lab">
+    <div className="lab-studio">
+      <SparkleBurst trigger={burst} />
       <div className="lab-head">
-        <h2>🧪 {title}</h2>
+        <div className="toolbar">
+          {onBack && (
+            <button className="ghost" onClick={onBack}>
+              <ArrowLeft size={16} /> Stüdyo
+            </button>
+          )}
+          <div>
+            <h2>{title}</h2>
+            {subtitle && <small className="muted">{subtitle}</small>}
+          </div>
+        </div>
         <ol className="lab-steps">
-          {STEPS.map(([k, label]) => (
-            <li key={k} className={k === phase ? 'active' : ''}>{label}</li>
+          {STEPS.map(([k, label], idx) => (
+            <li key={k} className={k === phase ? 'active' : idx < phaseIdx ? 'done' : ''}>
+              {label}
+            </li>
           ))}
         </ol>
       </div>
 
       {phase === 'predict' && (
-        <div className="stack">
-          <p>{intro}</p>
-          <p><b>Önce tahmin et:</b> deneyi çalıştırmadan ne olacağını düşün.</p>
-          {predictions.map((p) => (
-            <Choice key={p.id} item={p} value={pred[p.id]} onChange={(v) => setPred((s) => ({ ...s, [p.id]: v }))} />
-          ))}
-          <button className="primary" disabled={predictions.some((p) => !pred[p.id])} onClick={startObserve}>
-            Tahminimi kaydet, deneye başla →
-          </button>
-        </div>
+        <motion.div className="stack" initial={{ opacity: 0, y: 10 }} animate={{ opacity: 1, y: 0 }}>
+          <p className="ozet" style={{ margin: 0 }}>{intro}</p>
+          <div className="banner info">
+            <strong>Önce tahmin et:</strong> Deneyi çalıştırmadan önce ne olacağını düşünelim.
+          </div>
+          <div className="stack-sm">
+            {predictions.map((p) => (
+              <Choice key={p.id} item={p} value={pred[p.id]} onChange={(v) => setPred((s) => ({ ...s, [p.id]: v }))} />
+            ))}
+          </div>
+          <div className="toolbar">
+            <button className="primary big" disabled={predictions.some((p) => !pred[p.id])} onClick={startObserve}>
+              Tahminimi Kaydet ve Deneye Başla <ArrowRight size={17} />
+            </button>
+          </div>
+        </motion.div>
       )}
 
       {phase === 'observe' && (
-        <div className="stack">
-          {children({ phase, run, lastRun })}
-          <div className="toolbar">
-            <button className="primary" onClick={run} disabled={sameAsLast}>▶ Çalıştır</button>
-            <span className="muted">
-              Deneme: <b>{trials.length}</b>
-              {trials.length < minTrials && ` (en az ${minTrials})`}
-              {sameAsLast && ' · Bir şeyi değiştir ve tekrar çalıştır'}
+        <motion.div className="stack" initial={{ opacity: 0 }} animate={{ opacity: 1 }}>
+          {children({ phase, run, lastRun, trialsCount: trials.length })}
+          <div className="toolbar" style={{ paddingTop: 4 }}>
+            <button className="primary" onClick={() => run()} disabled={sameAsLast}>
+              <Play size={16} /> {runLabel}
+            </button>
+            <span className="pill">
+              Deneme: <b className="mono">{trials.length}</b>
+              {trials.length < minTrials && ` / min ${minTrials}`}
             </span>
+            {sameAsLast && <span className="muted small">Yeni deneme için bir değişkeni değiştir.</span>}
             <span className="spacer" />
-            <button disabled={trials.length < minTrials} onClick={() => setPhase('explain')}>Gözlemlerim tamam →</button>
+            <button className="primary" disabled={trials.length < minTrials} onClick={() => setPhase('explain')}>
+              Gözlemlerim Tamam <ArrowRight size={16} />
+            </button>
           </div>
-          <p className="muted small">💡 İpucu: Bilim insanları her denemede yalnızca <b>bir</b> şeyi değiştirir.</p>
-        </div>
+          <p className="muted small" style={{ margin: 0 }}>
+            İpucu: Kontrollü deney için her seferinde yalnızca <b>bir</b> değişkeni değiştir.
+          </p>
+        </motion.div>
       )}
 
       {phase === 'explain' && (
-        <div className="stack">
-          <p><b>Şimdi açıkla:</b> gözlemlerine göre cevapla.</p>
-          {explains.map((e) => (
-            <Choice key={e.id} item={e} value={expl[e.id]} feedback={checked}
-              onChange={(v) => { setChecked(false); setExpl((s) => ({ ...s, [e.id]: v })) }} />
-          ))}
-          {checked && !busy && <p className="banner warn">Bazı cevaplar henüz doğru değil. Deneye dönüp tekrar bakabilirsin.</p>}
-          <div className="toolbar">
-            <button onClick={() => setPhase('observe')}>← Deneye dön</button>
-            <button className="primary" disabled={busy || explains.some((e) => !expl[e.id])} onClick={check}>Kontrol et</button>
-            {attempts >= 2 && <button onClick={() => finish(false)} disabled={busy}>Bitir</button>}
+        <motion.div className="stack" initial={{ opacity: 0, y: 10 }} animate={{ opacity: 1, y: 0 }}>
+          <div className="banner info">
+            <strong>Şimdi açıkla:</strong> Canlı simülasyonda gözlemlediklerine göre soruları yanıtla.
           </div>
-        </div>
+          {explains.map((e) => (
+            <Choice
+              key={e.id}
+              item={e}
+              value={expl[e.id]}
+              feedback={checked}
+              onChange={(v) => {
+                setChecked(false)
+                setExpl((s) => ({ ...s, [e.id]: v }))
+              }}
+            />
+          ))}
+          {checked && !busy && (
+            <div className="banner warn">Bazı cevaplar henüz tam doğru değil. Deneye dönüp tekrar gözlemleyebilirsin.</div>
+          )}
+          <div className="toolbar">
+            <button className="ghost" onClick={() => setPhase('observe')}>
+              <ArrowLeft size={16} /> Deneye Dön
+            </button>
+            <button className="primary" disabled={busy || explains.some((e) => !expl[e.id])} onClick={check}>
+              <CheckCircle2 size={16} /> Cevapları Kontrol Et
+            </button>
+            {attempts >= 2 && (
+              <button className="ghost" onClick={() => finish(false)} disabled={busy}>
+                Deneyi Bitir
+              </button>
+            )}
+          </div>
+        </motion.div>
       )}
 
       {phase === 'done' && result && (
-        <div className="stack">
-          <h3>{result.success ? '🎉 Harika, deneyi tamamladın!' : 'Deney bitti. Bir dahaki sefere daha iyi olacak 💪'}</h3>
-          <ul>
-            <li>Deneme sayısı: {result.trials}</li>
-            <li>Kontrollü deney oranı: %{Math.round(result.controlled_ratio * 100)}</li>
-            <li>İlk tahminin: {result.prediction_correct ? 'doğruydu ✅' : 'farklıydı, ama deney sana gösterdi 🔍'}</li>
-            {result.misconception_resolved === true && <li>Yaygın bir yanılgıyı düzelttin 👏</li>}
-          </ul>
-          <button className="primary" onClick={onDone} disabled={busy}>Devam →</button>
-        </div>
+        <motion.div className="stack" initial={{ opacity: 0, scale: 0.97 }} animate={{ opacity: 1, scale: 1 }}>
+          <div className={`banner ${result.success ? 'ok' : 'info'}`}>
+            <Sparkles size={20} />
+            <strong>
+              {result.success
+                ? 'Tebrikler! Deneyi başarıyla tamamladın (+50 XP).'
+                : 'Deney tamamlandı. Bir sonraki denemede daha güçlü olacaksın.'}
+            </strong>
+          </div>
+          <div className="telemetry-strip">
+            <div className="telemetry-box">
+              <small>Deneme Sayısı</small>
+              <strong>{result.trials}</strong>
+            </div>
+            <div className="telemetry-box">
+              <small>Kontrollü Deney</small>
+              <strong>%{Math.round(result.controlled_ratio * 100)}</strong>
+            </div>
+            <div className="telemetry-box">
+              <small>İlk Tahmin</small>
+              <strong style={{ color: result.prediction_correct ? '#34d399' : '#38bdf8' }}>
+                {result.prediction_correct ? 'Doğruydu' : 'Keşfedildi'}
+              </strong>
+            </div>
+            {result.misconception_resolved === true && (
+              <div className="telemetry-box">
+                <small>Kavram Yanılgısı</small>
+                <strong style={{ color: '#34d399' }}>Giderildi</strong>
+              </div>
+            )}
+          </div>
+          <div className="toolbar">
+            <button
+              className="ghost"
+              onClick={() => {
+                setPhase('observe')
+                setChecked(false)
+                setResult(null)
+              }}
+            >
+              <RotateCcw size={15} /> Tekrar Gözlemle
+            </button>
+            {onDone && (
+              <button className="primary" onClick={onDone} disabled={busy}>
+                Devam Et <ArrowRight size={16} />
+              </button>
+            )}
+          </div>
+        </motion.div>
       )}
     </div>
   )

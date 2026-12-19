@@ -1,8 +1,10 @@
-// Ön-test: GET /pretest?sinif= → 9 madde (cevaplar gelmez). Tipler: secim, acik_uclu, sira, likert, senaryo.
-// Başlarken DIAGNOSTIC_STARTED, bitince DIAGNOSTIC_COMPLETED; dönen PROFILE_ASSIGNED "başlangıç hipotezi" olarak gösterilir.
+// Ön-Test: GET /pretest?sinif= → 9 madde, ProgressRing, SparkleBurst, akıcı soru geçişleri ve başlangıç hipotezi profili.
 import { useEffect, useRef, useState } from 'react'
+import { AnimatePresence, motion } from 'framer-motion'
+import { ArrowLeft, ArrowRight, CheckCircle2, ChevronDown, ChevronUp, RotateCcw, Sparkles } from 'lucide-react'
 import { getPretest, pick, postEvent } from '../api.js'
 import { ErrorBox } from '../components.jsx'
+import { ProgressRing, SparkleBurst } from '../components/Gamification.jsx'
 
 const LIKERT = ['Hiç katılmıyorum', 'Katılmıyorum', 'Kararsızım', 'Katılıyorum', 'Tamamen katılıyorum']
 const band = (s) => (s <= 4 ? '1–4' : s <= 8 ? '5–8' : '9–12')
@@ -20,8 +22,12 @@ function OrderItem({ item, value, onChange }) {
         <li key={k}>
           <span>{item.adimlar[k]}</span>
           <span className="order-btns">
-            <button disabled={i === 0} onClick={() => move(i, -1)} aria-label="Yukarı taşı">▲</button>
-            <button disabled={i === order.length - 1} onClick={() => move(i, 1)} aria-label="Aşağı taşı">▼</button>
+            <button className="ghost" disabled={i === 0} onClick={() => move(i, -1)} aria-label="Yukarı taşı">
+              <ChevronUp size={15} />
+            </button>
+            <button className="ghost" disabled={i === order.length - 1} onClick={() => move(i, 1)} aria-label="Aşağı taşı">
+              <ChevronDown size={15} />
+            </button>
           </span>
         </li>
       ))}
@@ -36,14 +42,20 @@ function Item({ item, value, onChange }) {
       return (
         <div className="options">
           {Object.entries(item.secenekler ?? {}).map(([k, v]) => (
-            <button key={k} className={`option ${value === k ? 'chosen' : ''}`} onClick={() => onChange(k)} aria-pressed={value === k}>
-              <b>{k.toUpperCase()})</b> {v}
+            <button
+              key={k}
+              className={`option ${value === k ? 'chosen' : ''}`}
+              onClick={() => onChange(k)}
+              aria-pressed={value === k}
+            >
+              <span className="opt-key">{k.toUpperCase()}</span>
+              <span>{v}</span>
             </button>
           ))}
         </div>
       )
     case 'acik_uclu':
-      return <textarea rows={3} value={value ?? ''} onChange={(e) => onChange(e.target.value)} placeholder="1–2 cümleyle yaz…" />
+      return <textarea rows={3} value={value ?? ''} onChange={(e) => onChange(e.target.value)} placeholder="1–2 cümleyle açıkla…" />
     case 'sira':
       return <OrderItem item={item} value={value} onChange={onChange} />
     case 'likert':
@@ -51,7 +63,7 @@ function Item({ item, value, onChange }) {
         <div className="likert">
           {LIKERT.map((l, i) => (
             <button key={l} className={value === i + 1 ? 'chosen' : ''} onClick={() => onChange(i + 1)} aria-pressed={value === i + 1}>
-              <b>{i + 1}</b>
+              <b className="mono">{i + 1}</b>
               <small>{l}</small>
             </button>
           ))}
@@ -66,13 +78,15 @@ function Bar({ label, value }) {
   return (
     <div className="pbar">
       <span>{label}</span>
-      <span className="mastery"><span className="mastery-fill" style={{ width: `${Math.round(value * 100)}%` }} /></span>
-      <b>{Math.round(value * 100)}%</b>
+      <span className="mastery">
+        <span className="mastery-fill" style={{ width: `${Math.round(value * 100)}%` }} />
+      </span>
+      <b className="mono">{Math.round(value * 100)}%</b>
     </div>
   )
 }
 
-export default function Pretest({ sinif: initialSinif = 8, onRec }) {
+export default function Pretest({ sinif: initialSinif = 8, onRec, onReward }) {
   const [sinif, setSinif] = useState(initialSinif)
   const [items, setItems] = useState(null)
   const [answers, setAnswers] = useState({})
@@ -81,6 +95,7 @@ export default function Pretest({ sinif: initialSinif = 8, onRec }) {
   const [rec, setRec] = useState(null)
   const [error, setError] = useState(null)
   const [busy, setBusy] = useState(false)
+  const [burst, setBurst] = useState(0)
   const started = useRef(false)
 
   useEffect(() => {
@@ -115,6 +130,8 @@ export default function Pretest({ sinif: initialSinif = 8, onRec }) {
       const derived = await postEvent('DIAGNOSTIC_COMPLETED', { responses })
       setProfile(pick(derived, 'PROFILE_ASSIGNED') ?? null)
       setRec(pick(derived, 'CONTENT_RECOMMENDED') ?? null)
+      setBurst((b) => b + 1)
+      onReward?.({ xp: 60 })
     } catch (e) {
       setError(e)
     } finally {
@@ -124,55 +141,106 @@ export default function Pretest({ sinif: initialSinif = 8, onRec }) {
 
   if (profile)
     return (
-      <div className="card stack">
-        <h2>🧭 Başlangıç profilin</h2>
-        <p className="banner info">Bu bir etiket değil, başlangıç hipotezi. Ders ilerledikçe senin cevaplarına göre güncellenir.</p>
-        <Bar label="👀 Görsel anlatım" value={profile.w_visual} />
-        <Bar label="📝 Sözel anlatım" value={profile.w_verbal} />
-        <Bar label="💙 Duyuşsal destek ihtiyacı" value={profile.w_affective} />
-        {profile.mixed && <p className="muted">Dengeli bir profilin var: iki anlatım türü de sana uygun görünüyor.</p>}
-        <div className="toolbar">
-          {rec && onRec && <button className="primary" onClick={() => onRec(rec)}>Derse başla: {rec.node_name} →</button>}
-          <button onClick={() => { setProfile(null); setI(0); setAnswers({}) }}>Testi tekrar çöz</button>
-        </div>
+      <div className="pretest-wrap">
+        <motion.div
+          className="card lesson-stage stack"
+          initial={{ opacity: 0, scale: 0.97 }}
+          animate={{ opacity: 1, scale: 1 }}
+        >
+          <SparkleBurst trigger={burst} />
+          <div className="toolbar">
+            <h2 style={{ margin: 0 }}>Başlangıç Profilin</h2>
+            <span className="pill lab-pill"><Sparkles size={13} /> +60 XP</span>
+          </div>
+          <div className="banner info">
+            Bu bir etiket değil, başlangıç hipotezi. Ders ilerledikçe cevaplarına göre otomatik güncellenir.
+          </div>
+          <Bar label="Görsel anlatım" value={profile.w_visual} />
+          <Bar label="Sözel anlatım" value={profile.w_verbal} />
+          <Bar label="Duyuşsal destek ihtiyacı" value={profile.w_affective} />
+          {profile.mixed && (
+            <p className="muted">Dengeli bir profilin var: hem görsel hem sözel anlatım sana uygun görünüyor.</p>
+          )}
+          <div className="toolbar">
+            {rec && onRec && (
+              <button className="primary big" onClick={() => onRec(rec)}>
+                Derse Başla: {rec.node_name} <ArrowRight size={17} />
+              </button>
+            )}
+            <button className="ghost" onClick={() => { setProfile(null); setI(0); setAnswers({}) }}>
+              <RotateCcw size={15} /> Testi Tekrar Çöz
+            </button>
+          </div>
+        </motion.div>
       </div>
     )
 
   const item = items?.[i]
   const answered = (it) => it.type === 'sira' || (answers[it.id] !== undefined && answers[it.id] !== '')
+
   return (
-    <div className="card stack">
-      <div className="toolbar">
-        <h2 style={{ margin: 0 }}>📝 Ön-Test</h2>
-        <span className="spacer" />
-        <label>
-          Sınıf:{' '}
-          <select value={sinif} onChange={(e) => { setItems(null); setSinif(Number(e.target.value)) }}>
-            {Array.from({ length: 12 }, (_, k) => <option key={k + 1} value={k + 1}>{k + 1}</option>)}
-          </select>
-        </label>
-        <span className="muted small">Bant: {band(sinif)}. sınıf</span>
-      </div>
-      <ErrorBox error={error} />
-      {!items && !error && <p className="muted">Yükleniyor…</p>}
-      {item && (
-        <>
-          <div className="progress"><span style={{ width: `${((i + 1) / items.length) * 100}%` }} /></div>
-          <p className="muted small">Soru {i + 1} / {items.length}</p>
-          <p className="soru">{item.soru}</p>
-          {item.gorsel && <p className="gorsel">🖼️ {item.gorsel}</p>}
-          <Item item={item} value={answers[item.id]} onChange={(v) => setAnswers((a) => ({ ...a, [item.id]: v }))} />
-          <div className="toolbar">
-            <button disabled={i === 0} onClick={() => setI(i - 1)}>← Geri</button>
-            <span className="spacer" />
-            {i < items.length - 1 ? (
-              <button className="primary" disabled={!answered(item)} onClick={() => setI(i + 1)}>İleri →</button>
-            ) : (
-              <button className="primary" disabled={busy || !items.every(answered)} onClick={submit}>Bitir ✓</button>
-            )}
+    <div className="pretest-wrap">
+      <div className="card stack">
+        <div className="toolbar">
+          <div>
+            <h2 style={{ margin: 0 }}>Ön-Test</h2>
+            <small className="muted">Sınıf bandı: {band(sinif)}. sınıf</small>
           </div>
-        </>
-      )}
+          <span className="spacer" />
+          <label className="toolbar" style={{ gap: 8 }}>
+            <span className="muted small">Sınıf</span>
+            <select
+              value={sinif}
+              onChange={(e) => {
+                setItems(null)
+                setSinif(Number(e.target.value))
+              }}
+            >
+              {Array.from({ length: 12 }, (_, k) => (
+                <option key={k + 1} value={k + 1}>
+                  {k + 1}. Sınıf
+                </option>
+              ))}
+            </select>
+          </label>
+          {items && <ProgressRing value={i + 1} total={items.length} />}
+        </div>
+
+        <ErrorBox error={error} />
+        {!items && !error && <p className="muted">Sorular yükleniyor…</p>}
+
+        {item && (
+          <AnimatePresence mode="wait">
+            <motion.div
+              key={item.id}
+              className="stack"
+              initial={{ opacity: 0, x: 14 }}
+              animate={{ opacity: 1, x: 0 }}
+              exit={{ opacity: 0, x: -14 }}
+              transition={{ duration: 0.2 }}
+            >
+              <p className="soru">{item.soru}</p>
+              {item.gorsel && <p className="gorsel">{item.gorsel}</p>}
+              <Item item={item} value={answers[item.id]} onChange={(v) => setAnswers((a) => ({ ...a, [item.id]: v }))} />
+              <div className="toolbar" style={{ paddingTop: 6 }}>
+                <button className="ghost" disabled={i === 0} onClick={() => setI(i - 1)}>
+                  <ArrowLeft size={16} /> Geri
+                </button>
+                <span className="spacer" />
+                {i < items.length - 1 ? (
+                  <button className="primary" disabled={!answered(item)} onClick={() => setI(i + 1)}>
+                    İleri <ArrowRight size={16} />
+                  </button>
+                ) : (
+                  <button className="primary big" disabled={busy || !items.every(answered)} onClick={submit}>
+                    <CheckCircle2 size={17} /> Testi Bitir
+                  </button>
+                )}
+              </div>
+            </motion.div>
+          </AnimatePresence>
+        )}
+      </div>
     </div>
   )
 }
