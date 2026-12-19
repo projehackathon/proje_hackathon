@@ -22,14 +22,6 @@ class ConceptGraph:
             self._prereq[b].append((a, float(e["weight"])))
         self._assert_acyclic()
 
-    @classmethod
-    def load(cls, path) -> "ConceptGraph":  # GEÇİCİ: eski basinc_cizge.json biçimi; görev 3'te silinecek
-        import json
-        data = json.loads(path.read_text(encoding="utf-8"))
-        g = cls({n["id"]: n for n in data["nodes"]}, data["edges"])
-        g.data = data
-        return g
-
     def prerequisites(self, node_id: str) -> list[tuple[str, float]]:
         return self._prereq[node_id]
 

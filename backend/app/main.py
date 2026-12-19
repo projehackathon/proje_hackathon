@@ -9,7 +9,8 @@ from fastapi import FastAPI, HTTPException
 from fastapi.middleware.cors import CORSMiddleware
 from pydantic import BaseModel, Field
 
-from .engine.graph import ConceptGraph
+from .content import get_content
+from .curriculum import Curriculum
 from .engine.pipeline import Engine
 
 DATA = Path(__file__).resolve().parents[2] / "data"
@@ -24,8 +25,17 @@ def _load(name: str) -> Any:
     return json.loads((DATA / name).read_text(encoding="utf-8"))
 
 
+def load_pretest(sinif: int) -> list[dict]:
+    """Sınıf bandının ön-testi (Kişi 2: data/ontest/<bant>.json); yoksa eski data/ontest.json."""
+    band = "1-4" if sinif <= 4 else "5-8" if sinif <= 8 else "9-12"
+    path = DATA / "ontest" / f"{band}.json"
+    if not path.exists():
+        path = DATA / "ontest.json"
+    return json.loads(path.read_text(encoding="utf-8"))["items"]
+
+
 def build_engine() -> Engine:
-    return Engine(ConceptGraph.load(DATA / "basinc_cizge.json"), _load("ontest.json")["items"], _load("icerik.json"))
+    return Engine(Curriculum(DATA / "mufredat"), load_pretest)
 
 
 engine = build_engine()
@@ -59,23 +69,19 @@ def contract() -> dict:
     return json.loads(CONTRACT.read_text(encoding="utf-8"))
 
 
-@app.get("/graph")
-def graph() -> dict:
-    return engine.g.data
-
-
 @app.get("/pretest")
 def pretest() -> dict:
     """Doğru cevaplar istemciye gönderilmez."""
     hidden = {"dogru", "rubrik", "puan", "puanlama"}
-    return {"items": [{k: v for k, v in it.items() if k not in hidden} for it in engine.items]}
+    return {"items": [{k: v for k, v in it.items() if k not in hidden} for it in load_pretest(8)]}
 
 
 @app.get("/content/{node_id}")
 def content(node_id: str) -> dict:
-    if node_id not in engine.g.nodes:
+    info = engine.cur.info.get(node_id)
+    if info is None:
         raise HTTPException(404, "Bilinmeyen düğüm")
-    return {"node": engine.g.nodes[node_id], **engine.content.get("nodes", {}).get(node_id, {})}
+    return {"node": info.node, **get_content(info.node, info.ders, info.unite)}
 
 
 @app.post("/events")
