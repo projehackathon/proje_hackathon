@@ -84,3 +84,16 @@ def test_retry(monkeypatch):
     monkeypatch.setattr(llm, "generate", client)
     assert generator.generate(NODE, DERS, UNIT)["node_id"] == NODE["id"]
     assert client.call_count == 2
+
+
+def test_unsafe_option_is_not_cached(request_content, monkeypatch):
+    bad = draft()
+    bad["kolay_sorular"][1]["secenekler"]["c"] = "ŞİFRENİ   GÖNDER"
+    client = Mock(return_value=bad)
+    monkeypatch.setattr(llm, "generate", client)
+    assert request_content()["durum"] == "uretiliyor"
+    wait_done()
+    assert "din ve tarihte" in client.call_args.args[0]
+    assert client.call_count == 2
+    assert request_content()["durum"] == "yedek"
+    assert not list(cache.CACHE_DIR.glob("*.json"))

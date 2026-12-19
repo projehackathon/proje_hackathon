@@ -6,7 +6,7 @@ from typing import Literal
 from pydantic import BaseModel, Field, PositiveInt, ValidationError
 from jsonschema import ValidationError as SchemaError
 
-from . import llm
+from . import llm, safety
 from .storage import validate
 
 
@@ -64,16 +64,20 @@ def package(raw, node, model):
         ozet_kaynak=source,
         video=None,
     )
+    safety.check(draft)
     validate("icerik", draft)
     return draft
 
 
 def generate(node, ders, unite):
-    prompt = f"""{ders["sinif"]}. sınıf {ders["ders_adi"]} dersi, {unite["ad"]} ünitesi.
+    prompt = (
+        safety.RULES
+        + f"""{ders["sinif"]}. sınıf {ders["ders_adi"]} dersi, {unite["ad"]} ünitesi.
     Konu: {node["ad"]}. Kazanım: {" ".join(outcomes(node, unite))}.
     Kazanıma bağlı Türkçe, özgün ve sınıf düzeyinde açıklama yaz. 1-4. sınıfta çok kısa cümleler kur.
     Ders kitabından kopyalama. Günlük örnek kullan. Birbirinden farklı 3 orta ve 2 kolay
     soru yaz. Tek doğru seçenek, kısa ipucu ve saniye cinsinden çözüm süresi ekle."""
+    )
     for attempt in range(2):
         raw = llm.generate(prompt, Draft.model_json_schema())
         try:

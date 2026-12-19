@@ -6,7 +6,7 @@ from time import monotonic
 
 from jsonschema import ValidationError
 
-from . import generator
+from . import generator, safety
 from .storage import DATA, read, validate, write
 
 CACHE_DIR = DATA / ".cache" / "icerik"
@@ -20,6 +20,7 @@ def load(path, nid):
     try:
         doc = read(path)
         validate("icerik", doc)
+        safety.check(doc)
         if doc["node_id"] == nid and all(
             q["dogru"] in q["secenekler"] for q in doc["sorular"] + doc["kolay_sorular"]
         ):
