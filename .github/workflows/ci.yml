@@ -28,7 +28,7 @@ jobs:
           cache-dependency-path: backend/requirements.txt
       - run: pip install -r requirements.txt
       - name: Testler (sözleşme testleri Kişi 2'nin verisini de denetler)
-        run: pytest -q
+        run: python -m pytest -q  # -m: backend/ klasörü import yoluna girer (app paketi bulunur)
         env:
           EMOTION_PROVIDER: mock  # CI'da LLM anahtarı yok; mock yol test edilir
 
