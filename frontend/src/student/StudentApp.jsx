@@ -23,13 +23,8 @@ import {
 } from 'lucide-react'
 import { MOCK, STUDENT_ID } from '../api.js'
 import { useAuth } from '../auth/useAuth.js'
-import LabBiyoloji from '../labs/LabBiyoloji.jsx'
-import LabElektrik from '../labs/LabElektrik.jsx'
-import LabKimya from '../labs/LabKimya.jsx'
-import LabKum from '../labs/LabKum.jsx'
-import LabMatematik from '../labs/LabMatematik.jsx'
 import { LAB_CATALOG } from '../labs/index.js'
-import LabTank from '../labs/LabTank.jsx'
+import LabRunner from '../labs/LabRunner.jsx'
 import LabDevre from '../labs/LabDevre.jsx'
 import LabKimyaSerbest from '../labs/LabKimyaSerbest.jsx'
 import LabMakara from '../labs/LabMakara.jsx'
@@ -48,31 +43,20 @@ const kademeOf = (s) => (s <= 4 ? 'ilkokul' : s <= 8 ? 'ortaokul' : 'lise')
 const KADEME_AD = { ilkokul: 'İlkokul (1–4)', ortaokul: 'Ortaokul (5–8)', lise: 'Lise (9–12)' }
 
 function StudioLab({ labId, onBack, onDone, onReward }) {
+  const p = { onBack, onDone, onReward }
   switch (labId) {
-    case 'lab_kimya':
-      return <LabKimya onBack={onBack} onDone={onDone} onReward={onReward} />
-    case 'lab_tank':
-      return <LabTank reportEvents={false} onBack={onBack} onDone={onDone} onReward={onReward} />
-    case 'lab_kum':
-      return <LabKum reportEvents={false} onBack={onBack} onDone={onDone} onReward={onReward} />
-    case 'lab_elektrik':
-      return <LabElektrik onBack={onBack} onDone={onDone} onReward={onReward} />
-    case 'lab_matematik':
-      return <LabMatematik onBack={onBack} onDone={onDone} onReward={onReward} />
     case 'lab_surtunme':
-      return <LabSurtunme onBack={onBack} onDone={onDone} onReward={onReward} />
-    case 'lab_kimya_serbest':
-      return <LabKimyaSerbest onBack={onBack} onDone={onDone} onReward={onReward} />
-    case 'lab_makara':
-      return <LabMakara onBack={onBack} onDone={onDone} onReward={onReward} />
-    case 'lab_serbest_dusme':
-      return <LabSerbestDusme onBack={onBack} onDone={onDone} onReward={onReward} />
+      return <LabSurtunme {...p} />
     case 'lab_devre':
-      return <LabDevre onBack={onBack} onDone={onDone} onReward={onReward} />
-    case 'lab_biyoloji':
-      return <LabBiyoloji onBack={onBack} onDone={onDone} onReward={onReward} />
+      return <LabDevre {...p} />
+    case 'lab_kimya_serbest':
+      return <LabKimyaSerbest {...p} />
+    case 'lab_makara':
+      return <LabMakara {...p} />
+    case 'lab_serbest_dusme':
+      return <LabSerbestDusme {...p} />
     default:
-      return null
+      return <LabRunner labId={labId} reportEvents={false} {...p} />
   }
 }
 
