@@ -1,0 +1,95 @@
+"""Gemini REST istemcisi. İstek gövdesi ve anahtar günlüğe yazılmaz."""
+
+from collections import deque
+import json
+import os
+from pathlib import Path
+import re
+from threading import Lock
+import time
+
+import httpx
+from dotenv import load_dotenv
+
+ROOT = Path(__file__).resolve().parents[3]
+load_dotenv(ROOT / ".env", interpolate=False)
+_lock = Lock()
+_calls = deque()
+
+
+class LLMError(RuntimeError):
+    pass
+
+
+def model():
+    return os.getenv("LLM_MODEL", "gemini-2.5-flash")
+
+
+def configured():
+    return bool(os.getenv("LLM_API_KEY", "").strip())
+
+
+def throttle(rpm):
+    while True:
+        with _lock:
+            now = time.monotonic()
+            while _calls and now - _calls[0] >= 60:
+                _calls.popleft()
+            if len(_calls) < rpm:
+                _calls.append(now)
+                return
+            delay = 60 - (now - _calls[0])
+        time.sleep(delay)
+
+
+def generate(prompt: str, schema: dict) -> dict:
+    if not configured():
+        raise LLMError("LLM_API_KEY eksik. Proje kökünde .env ayarlayın.")
+    if os.getenv("LLM_PROVIDER", "gemini").lower() != "gemini":
+        raise LLMError("Desteklenen sağlayıcı: gemini")
+    if not re.fullmatch(r"[a-zA-Z0-9._-]+", model()):
+        raise LLMError("Geçersiz LLM_MODEL")
+    try:
+        rpm = int(os.getenv("LLM_RPM", "10"))
+        timeout = float(os.getenv("LLM_TIMEOUT_S", "30"))
+        if rpm < 1 or not 0 < timeout <= 600:
+            raise ValueError
+    except ValueError:
+        raise LLMError("Geçersiz LLM_RPM veya LLM_TIMEOUT_S") from None
+    url = f"https://generativelanguage.googleapis.com/v1beta/models/{model()}:generateContent"
+    body = {
+        "contents": [{"parts": [{"text": prompt}]}],
+        "generationConfig": {
+            "responseMimeType": "application/json",
+            "responseJsonSchema": schema,
+        },
+    }
+    for attempt in range(2):
+        throttle(rpm)
+        try:
+            response = httpx.post(
+                url,
+                headers={"x-goog-api-key": os.environ["LLM_API_KEY"]},
+                json=body,
+                timeout=timeout,
+            )
+        except httpx.TransportError:
+            message = "Gemini bağlantı hatası"
+        else:
+            if response.is_success:
+                try:
+                    parts = response.json()["candidates"][0]["content"]["parts"]
+                    result = json.loads(
+                        "".join(p["text"] for p in parts if not p.get("thought"))
+                    )
+                    if isinstance(result, dict):
+                        return result
+                except (ValueError, KeyError, IndexError, TypeError, AttributeError):
+                    pass
+                raise LLMError("Gemini geçerli JSON nesnesi döndürmedi")
+            message = f"Gemini HTTP {response.status_code}"
+            if response.status_code not in (408, 429) and response.status_code < 500:
+                break
+        if not attempt:
+            time.sleep(1)
+    raise LLMError(message)
