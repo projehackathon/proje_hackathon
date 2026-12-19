@@ -1,6 +1,7 @@
 {
   "schema_version": "1.0.0",
-  "kaynak": "TODO(Kişi 2): MEB haftalık ders çizelgesi bağlantısı",
+  "kaynak": "https://ttkb.meb.gov.tr/www/haftalik-ders-cizelgeleri/kategori/7",
+  "programlar": "https://tymm.meb.gov.tr/ogretim-programlari",
   "siniflar": [
     {
       "sinif": 1,
@@ -44,8 +45,8 @@
         {
           "ders_id": "fen",
           "ders_adi": "Fen Bilimleri",
-          "dosya": "s08/fen.json",
           "durum": "ornek",
+          "dosya": "s08/fen.json",
           "zorunlu": true
         }
       ]
