@@ -1,5 +1,5 @@
 // Geliştirici paneli: backend'in uçtan uca çalıştığını görmek ve demo akışını tek tıkla oynatmak için.
-// Gerçek ekranlar (Ders, Lab, Öğretmen) bitince sunumda bu sekme gizlenebilir.
+// Sunumda gizlidir; yalnızca adres çubuğunda ?dev=1 varken görünür.
 import { useState } from 'react'
 import { pick, postEvent, resetStudent } from '../api.js'
 
@@ -26,14 +26,15 @@ export default function DevPanel() {
 
   async function demo() {
     await resetStudent()
-    for (const q of ['q_n06_1', 'q_n06_2', 'q_n06_3'])
-      await send('ANSWER_SUBMITTED', { node_id: 'n06', question_id: q, correct: false, time_s: 4 })
+    await send('SESSION_STARTED', { sinif: 8, ders_id: 'fen', node_id: 's08.fen.u03.k06' })
+    for (const q of ['q_k06_1', 'q_k06_2', 'q_k06_3'])
+      await send('ANSWER_SUBMITTED', { node_id: 's08.fen.u03.k06', question_id: q, correct: false, time_s: 4 })
     await send('CHAT_MESSAGE_SENT', { text: 'Bunu zaten yapamıyorum', message_id: 'm1' })
     await send('SELF_REPORT_SUBMITTED', { label: 'kaygı' })
-    await send('CONTENT_VIEWED', { node_id: 'n03', content_type: 'ozet', progress: 1 })
-    await send('ANSWER_SUBMITTED', { node_id: 'n03', question_id: 'e_n03_1', correct: true, time_s: 9 })
-    await send('ANSWER_SUBMITTED', { node_id: 'n03', question_id: 'e_n03_2', correct: true, time_s: 8 })
-    await send('LAB_COMPLETED', { lab_id: 'lab_tank', node_id: 'n06', trials: 3, controlled_ratio: 1,
+    await send('CONTENT_VIEWED', { node_id: 's08.fen.u03.k03', content_type: 'ozet', progress: 1 })
+    await send('ANSWER_SUBMITTED', { node_id: 's08.fen.u03.k03', question_id: 'e_k03_1', correct: true, time_s: 9 })
+    await send('ANSWER_SUBMITTED', { node_id: 's08.fen.u03.k03', question_id: 'e_k03_2', correct: true, time_s: 8 })
+    await send('LAB_COMPLETED', { lab_id: 'lab_tank', node_id: 's08.fen.u03.k06', trials: 3, controlled_ratio: 1,
       prediction_correct: false, time_to_correct_s: 40, misconception_resolved: true, success: true })
   }
 
@@ -44,11 +45,11 @@ export default function DevPanel() {
         <button onClick={demo}>▶ Demo senaryosunu oynat</button>{' '}
         <button onClick={() => resetStudent().then(() => { setLog([]); setRisk(null); setRec(null) })}>Sıfırla</button>
         <hr />
-        <button onClick={() => send('ANSWER_SUBMITTED', { node_id: 'n06', question_id: 'q_n06_1', correct: false, time_s: 4 })}>
-          n06: hızlı yanlış
+        <button onClick={() => send('ANSWER_SUBMITTED', { node_id: 's08.fen.u03.k06', question_id: 'q_k06_1', correct: false, time_s: 4 })}>
+          k06: hızlı yanlış
         </button>{' '}
-        <button onClick={() => send('ANSWER_SUBMITTED', { node_id: 'n06', question_id: 'q_n06_1', correct: true, time_s: 28 })}>
-          n06: doğru
+        <button onClick={() => send('ANSWER_SUBMITTED', { node_id: 's08.fen.u03.k06', question_id: 'q_k06_1', correct: true, time_s: 28 })}>
+          k06: doğru
         </button>
         <p>
           <input value={text} onChange={(e) => setText(e.target.value)} style={{ width: '70%' }} />{' '}

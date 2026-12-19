@@ -1,0 +1,43 @@
+{
+  "version": "1.0.0",
+  "note": "Kanal başına 3 madde. 'gorsel' alanı tasarımcı için açıklamadır; görseli Kişi B/C hazırlar (public/img altına).",
+  "items": [
+    {"id": "v1", "channel": "visual", "type": "secim",
+     "soru": "Aynı ağırlıktaki üç tuğla süngere farklı yüzleri üstünde konmuş. Hangisi süngeri en çok çöker?",
+     "gorsel": "3 tuğla: A geniş yüz, B orta yüz, C dar yüz üstünde; süngerler eşit",
+     "secenekler": {"a": "A", "b": "B", "c": "C", "d": "Hepsi aynı"}, "dogru": "c"},
+    {"id": "v2", "channel": "visual", "type": "secim",
+     "soru": "Grafikte bir su tankında derinlik arttıkça basınç nasıl değişiyor?",
+     "gorsel": "x: derinlik, y: basınç; doğrusal artan çizgi",
+     "secenekler": {"a": "Artar", "b": "Azalır", "c": "Değişmez", "d": "Önce artar sonra azalır"}, "dogru": "a"},
+    {"id": "v3", "channel": "visual", "type": "secim",
+     "soru": "Aynı derinlikte delikleri olan dar ve geniş iki su kabından su hangisinde daha uzağa fışkırır?",
+     "gorsel": "dar uzun kap ve geniş kap, su seviyeleri ve delik derinlikleri eşit",
+     "secenekler": {"a": "Dar kap", "b": "Geniş kap", "c": "İkisi aynı", "d": "Bilinemez"}, "dogru": "c"},
+
+    {"id": "s1", "channel": "verbal", "type": "secim",
+     "soru": "\"Basınç\" kavramının en doğru tanımı hangisidir?",
+     "secenekler": {"a": "Bir cismin ağırlığı", "b": "Birim yüzeye dik etki eden kuvvet", "c": "Bir cismin hacmi", "d": "Bir cismin hızı"}, "dogru": "b"},
+    {"id": "s2", "channel": "verbal", "type": "acik_uclu",
+     "soru": "Kayak yapan biri neden kara batmaz? 1-2 cümleyle açıkla.",
+     "rubrik": {
+       "kuvvet": ["ağırlık", "agirlik", "kuvvet", "aynı", "ayni"],
+       "yuzey": ["yüzey", "yuzey", "alan", "geniş", "genis", "büyük", "buyuk"],
+       "basinc": ["basınç", "basinc", "az", "küçük", "kucuk", "azalır", "azalir", "dağıt", "dagit"]
+     },
+     "puanlama": "yuzey grubu tek başına = 1 (kısmi); yuzey + (kuvvet veya basinc) = 2 (tam); hiçbiri = 0. Sonuç /2."},
+    {"id": "s3", "channel": "verbal", "type": "sira",
+     "soru": "Bir çivinin tahtaya kolay girmesini açıklayan adımları sıraya koy.",
+     "adimlar": {"x": "Çivinin ucu çok küçük bir yüzeye sahiptir", "y": "Uygulanan kuvvet bu küçük yüzeye etki eder", "z": "Basınç çok büyük olur", "w": "Çivi tahtaya kolayca girer"},
+     "dogru": ["x", "y", "z", "w"]},
+
+    {"id": "a1", "channel": "affective", "type": "likert", "ters": false,
+     "soru": "Basınç konusunu öğrenebileceğime inanıyorum."},
+    {"id": "a2", "channel": "affective", "type": "likert", "ters": true,
+     "soru": "Fen sorularında yanlış yapınca gerilirim."},
+    {"id": "a3", "channel": "affective", "type": "senaryo",
+     "soru": "Üç soruyu üst üste yanlış yaptın. Ne yaparsın?",
+     "secenekler": {"a": "İpucu isterim", "b": "Tekrar denerim", "c": "Atlarım", "d": "Bırakırım"},
+     "puan": {"a": 1, "b": 1, "c": 0.5, "d": 0}}
+  ]
+}
