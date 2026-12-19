@@ -13,7 +13,7 @@ export default function RoleLayout({ nav = [], active, onNav, children }) {
         <span className="pill lab-pill">{ROLES[role].label} paneli</span>
         <nav className="role-nav" aria-label="Panel menüsü">
           {nav.map((n) => (
-            <button key={n.id} className={active === n.id ? 'active' : ''} onClick={() => onNav(n.id)}>{n.label}</button>
+            <button key={n.id} className={active === n.id ? 'active' : ''} onClick={() => onNav(n.id)}>{n.label}{n.badge > 0 && <b className="badge" aria-label={`${n.badge} okunmamış mesaj`}>{n.badge}</b>}</button>
           ))}
         </nav>
         <span className="spacer" />

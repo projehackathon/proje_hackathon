@@ -1,3 +1,6 @@
+import { useEffect, useState } from 'react'
+import ChatPanel from '../components/chat/ChatPanel.jsx'
+import { messageService } from '../services/messageService.js'
 import ProfileSummary from '../components/ProfileSummary.jsx'
 import Teacher from '../screens/Teacher.jsx'
 import { useAuth } from '../auth/useAuth.js'
@@ -8,11 +11,16 @@ import RoleLayout from './RoleLayout.jsx'
 export default function TeacherLayout() {
   const { account } = useAuth()
   const classes = authService.teacherClasses(account.id)
+  const [tab, setTab] = useState('panel')
+  const [unread, setUnread] = useState(() => messageService.unreadTotal(account))
+  useEffect(() => messageService.subscribe(() => setUnread(messageService.unreadTotal(account))), [account])
   return (
-    <RoleLayout nav={[{ id: 'panel', label: 'Sınıf paneli' }]} active="panel" onNav={() => {}}>
+    <RoleLayout nav={[{ id: 'panel', label: 'Sınıf paneli' }, { id: 'veli', label: 'Veli Mesajları', badge: unread }]} active={tab} onNav={setTab}>
+      {tab === 'veli' ? <ChatPanel account={account} /> : <>
       <p className="muted small">Sınıflarım: {classes.map((c) => `${c.label} (${c.students.length} demo öğrenci)`).join(', ')}</p>
       {classes.flatMap((c) => c.students).map((st) => <ProfileSummary key={st.id} studentId={st.id} name={st.name} />)}
       <Teacher />
+      </>}
     </RoleLayout>
   )
 }

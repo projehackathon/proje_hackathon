@@ -2,6 +2,7 @@
 // TODO(backend): parola/oturum belirteci, gerçek kullanıcı tablosu, KVKK onayı.
 import { DEMO_ACCOUNTS, DEMO_CLASSES } from '../data/demoAccounts.js'
 
+// Oturum sekme bazlıdır (sessionStorage): aynı tarayıcıda bir sekme veli, diğeri öğretmen olabilir. Yenilemede korunur.
 const SESSION_KEY = 'mg.session'
 const LINKS_KEY = 'mg.parentLinks' // { [parentId]: studentAccountId[] } — kullanıcı eklemeleri
 
@@ -14,16 +15,16 @@ export const authService = {
   getAccount: byId,
 
   currentAccount() {
-    const id = localStorage.getItem(SESSION_KEY)
+    const id = sessionStorage.getItem(SESSION_KEY)
     return id ? byId(id) : null
   },
   login(accountId) {
     const acc = byId(accountId)
     if (!acc) throw new Error('Hesap bulunamadı')
-    localStorage.setItem(SESSION_KEY, accountId)
+    sessionStorage.setItem(SESSION_KEY, accountId)
     return acc
   },
-  logout() { localStorage.removeItem(SESSION_KEY) },
+  logout() { sessionStorage.removeItem(SESSION_KEY) },
 
   // Ebeveyn ↔ öğrenci: seed bağlantıları + öğrenci eşleşme koduyla eklenenler
   linkedStudents(parentId) {
@@ -40,6 +41,10 @@ export const authService = {
     return student
   },
   canParentSee: (parentId, studentAccountId) => authService.linkedStudents(parentId).some((s) => s.id === studentAccountId),
+
+  // Bir öğrencinin velileri ve öğretmenleri (sohbet eşleşmesi için)
+  parentsOfStudent: (studentId) => DEMO_ACCOUNTS.filter((a) => a.role === 'parent' && authService.canParentSee(a.id, studentId)),
+  teachersOfStudent: (studentId) => DEMO_ACCOUNTS.filter((a) => a.role === 'teacher' && authService.teacherStudents(a.id).some((s) => s.id === studentId)),
 
   // Öğretmen ↔ sınıf / öğrenci
   teacherClasses(teacherId) {
