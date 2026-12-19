@@ -3,11 +3,29 @@ import { Activity, BookOpen, Clock, HeartPulse, LifeBuoy, MessageSquare, Triangl
 import { useEffect, useMemo, useState } from 'react'
 import { BarChart, Legend, LineChart, RadarChart } from '../components/charts/charts.jsx'
 import { CHANNELS } from '../pretest/bank/index.js'
+import { getStudent } from '../api.js'
 import { progressService, wellbeingService } from '../services/wellbeingService.js'
 
 const PERIODS = [[7, 'Son 7 gün'], [14, 'Son 14 gün'], [28, 'Son 4 hafta']]
 const MOOD = ['—', 'çok düşük', 'düşük', 'orta', 'iyi', 'çok iyi']
 const fmt = (d) => d.slice(8, 10) + '.' + d.slice(5, 7)
+
+const EMO = { kaygı: 'Kaygılı', bıkkınlık: 'Sıkılmış', kafa_karışıklığı: 'Kafası karışık', motivasyonlu: 'Motivasyonlu', nötr: 'Nötr' }
+const RISK = { green: ['Düşük', 'risk-green'], yellow: ['Orta', 'risk-yellow'], red: ['Yüksek', 'risk-red'] }
+
+/** Canlı motor: ders içi davranış + sohbet mesajlarının duygu analizi. Check-in/demo verisinden ayrı bir kaynaktır. */
+function useLive(studentKey) {
+  const [live, setLive] = useState(null)
+  useEffect(() => {
+    if (!studentKey) return
+    let on = true
+    const load = () => getStudent(studentKey).then((x) => on && setLive(x)).catch(() => on && setLive(null))
+    load()
+    const t = setInterval(load, 4000)
+    return () => { on = false; clearInterval(t) }
+  }, [studentKey])
+  return live
+}
 
 function Kpi({ icon: Icon, label, value, sub, tone = '' }) {
   return (
@@ -22,6 +40,7 @@ export default function ParentDashboard({ student, onMessage, viewer = 'Ebeveyn'
   const id = student.id
   const [period, setPeriod] = useState(28)
   const [tick, setTick] = useState(0)
+  const live = useLive(student.studentId)
 
   useEffect(() => {
     const on = () => setTick((t) => t + 1)
@@ -62,7 +81,7 @@ export default function ParentDashboard({ student, onMessage, viewer = 'Ebeveyn'
         <Kpi icon={BookOpen} label="Genel akademik ilerleme" value={`%${d.overall}`} sub="demo verisi" />
         <Kpi icon={Clock} label="Haftalık çalışma süresi" value={`${Math.floor(d.week / 60)} sa ${d.week % 60} dk`} />
         <Kpi icon={Activity} label="Baskın öğrenme profili" value={dom} sub={d.profile.live ? 'son testten (canlı)' : 'örnek profil: test çözülmedi'} />
-        <Kpi icon={HeartPulse} label="Güncel iyi oluş / motivasyon" value={`Motivasyon ${MOOD[last.motivation]}`} sub={`Enerji ${MOOD[last.energy]} · Stres ${MOOD[last.stress]}`} tone={d.alert ? 'warn' : ''} />
+        <Kpi icon={HeartPulse} label="Check-in iyi oluş / motivasyon" value={`Motivasyon ${MOOD[last.motivation]}`} sub={`Enerji ${MOOD[last.energy]} · Stres ${MOOD[last.stress]}`} tone={d.alert ? 'warn' : ''} />
       </div>
 
       <section className="card stack">
@@ -80,6 +99,17 @@ export default function ParentDashboard({ student, onMessage, viewer = 'Ebeveyn'
           </div>
         </div>
       </section>
+
+      {live && (
+        <section className="card stack">
+          <h3><Activity size={18} /> Canlı ders ve sohbet durumu <span className="pill risk-green">canlı</span></h3>
+          <div className="kpi-grid">
+            <Kpi icon={HeartPulse} label="Sohbetten çıkan duygu" value={live.emotion.confidence >= 0.6 ? EMO[live.emotion.label] ?? live.emotion.label : 'Belirsiz / nötr'} sub={`güven %${Math.round(live.emotion.confidence * 100)} · Türkçe metin analizi`} tone={['kaygı', 'bıkkınlık', 'kafa_karışıklığı'].includes(live.emotion.label) && live.emotion.confidence >= 0.6 ? 'warn' : ''} />
+            <Kpi icon={TriangleAlert} label="Derse kopma riski (canlı)" value={`${RISK[live.risk >= 0.6 ? 'red' : live.risk >= 0.4 ? 'yellow' : 'green'][0]} (${live.risk.toFixed(2)})`} sub="doğru/yanlış, süre ve duygudan" tone={live.risk >= 0.4 ? 'warn' : ''} />
+          </div>
+          <p className="muted small">Bu bölüm öğrencinin ders sırasındaki davranışı ve koçla yazışmasından hesaplanır. Aşağıdaki grafikler ise günlük "Bugün nasılsın?" check-in'ine ve demo geçmişe dayanır; ikisi farklı sinyallerdir, birbirini düzeltmez.</p>
+        </section>
+      )}
 
       <section className="card stack">
         <h3><HeartPulse size={18} /> Ruhsal İyi Oluş / Duyuşsal Takip Göstergesi</h3>
