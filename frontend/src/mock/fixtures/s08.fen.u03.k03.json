@@ -1,0 +1,66 @@
+{
+  "node_id": "s08.fen.u03.k03",
+  "ozet": "Basınç, bir yüzeye dik etki eden kuvvetin o yüzeyin birim alanına düşen kısmıdır. Kuvvet aynı kalırsa yüzey büyüdükçe basınç azalır; yüzey küçüldükçe basınç artar. Örnek: Kar ayakkabısı yüzeyi büyütür, kişi kara batmaz.",
+  "ozet_kaynak": "Ekip tarafından yazıldı (örnek)",
+  "video": null,
+  "sorular": [
+    {
+      "id": "q_k03_1",
+      "zorluk": "orta",
+      "median_time_s": 25,
+      "soru": "Aynı kişi önce topuklu ayakkabıyla, sonra spor ayakkabıyla yumuşak toprağa basıyor. Hangisinde daha çok batar?",
+      "secenekler": {
+        "a": "Topuklu",
+        "b": "Spor",
+        "c": "İkisi aynı"
+      },
+      "dogru": "a",
+      "ipucu": "Hangisinin yere değen yüzeyi daha küçük?",
+      "kaynak": "Ekip tarafından yazıldı (örnek)"
+    },
+    {
+      "id": "q_k03_2",
+      "zorluk": "orta",
+      "median_time_s": 25,
+      "soru": "Bıçağın keskin tarafı neden kolay keser?",
+      "secenekler": {
+        "a": "Yüzeyi küçük olduğu için basınç büyüktür",
+        "b": "Ağırlığı fazla olduğu için",
+        "c": "Yüzeyi büyük olduğu için"
+      },
+      "dogru": "a",
+      "ipucu": "Kuvvet aynı, yüzey küçülürse basınca ne olur?",
+      "kaynak": "Ekip tarafından yazıldı (örnek)"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "id": "e_k03_1",
+      "zorluk": "kolay",
+      "median_time_s": 15,
+      "soru": "Yüzey alanı büyürse (kuvvet aynıyken) basınç ne olur?",
+      "secenekler": {
+        "a": "Azalır",
+        "b": "Artar"
+      },
+      "dogru": "a",
+      "kaynak": "Ekip tarafından yazıldı (örnek)"
+    },
+    {
+      "id": "e_k03_2",
+      "zorluk": "kolay",
+      "median_time_s": 15,
+      "soru": "Kar ayakkabısı neden geniştir?",
+      "secenekler": {
+        "a": "Basıncı azaltıp batmamak için",
+        "b": "Daha hızlı koşmak için"
+      },
+      "dogru": "a",
+      "kaynak": "Ekip tarafından yazıldı (örnek)"
+    }
+  ],
+  "uretim": "elle",
+  "model": null,
+  "dogrulandi": false,
+  "olusturma": "2026-12-19T00:00:00Z"
+}
