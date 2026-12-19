@@ -14,12 +14,8 @@ import {
   Users,
 } from 'lucide-react'
 import { MOCK, STUDENT_ID } from './api.js'
-import LabBiyoloji from './labs/LabBiyoloji.jsx'
-import LabElektrik from './labs/LabElektrik.jsx'
-import LabKimya from './labs/LabKimya.jsx'
-import LabKum from './labs/LabKum.jsx'
-import LabMatematik from './labs/LabMatematik.jsx'
-import LabTank from './labs/LabTank.jsx'
+import LabRunner from './labs/LabRunner.jsx'
+import { LAB_CATALOG } from './labs/index.js'
 import DevPanel from './screens/DevPanel.jsx'
 import LabHub from './screens/LabHub.jsx'
 import Lesson from './screens/Lesson.jsx'
@@ -31,25 +27,6 @@ import TopicMap from './screens/TopicMap.jsx'
 const SHOW_DEV = new URLSearchParams(location.search).get('dev') === '1'
 const kademeOf = (s) => (s <= 4 ? 'ilkokul' : s <= 8 ? 'ortaokul' : 'lise')
 const KADEME_AD = { ilkokul: 'İlkokul (1–4)', ortaokul: 'Ortaokul (5–8)', lise: 'Lise (9–12)' }
-
-function StudioLab({ labId, onBack, onDone, onReward }) {
-  switch (labId) {
-    case 'lab_kimya':
-      return <LabKimya onBack={onBack} onDone={onDone} onReward={onReward} />
-    case 'lab_tank':
-      return <LabTank reportEvents={false} onBack={onBack} onDone={onDone} onReward={onReward} />
-    case 'lab_kum':
-      return <LabKum reportEvents={false} onBack={onBack} onDone={onDone} onReward={onReward} />
-    case 'lab_elektrik':
-      return <LabElektrik onBack={onBack} onDone={onDone} onReward={onReward} />
-    case 'lab_matematik':
-      return <LabMatematik onBack={onBack} onDone={onDone} onReward={onReward} />
-    case 'lab_biyoloji':
-      return <LabBiyoloji onBack={onBack} onDone={onDone} onReward={onReward} />
-    default:
-      return null
-  }
-}
 
 export default function App() {
   const [tab, setTab] = useState('student') // student | labs | pretest | teacher | dev
@@ -172,7 +149,7 @@ export default function App() {
               </div>
               <div className="xp-row">
                 <span className="xp-val"><Sparkles size={14} /> {xp} XP</span>
-                <span className="muted small">{completedLabs.length}/6 lab</span>
+                <span className="muted small">{completedLabs.length}/{LAB_CATALOG.length} lab</span>
               </div>
             </div>
           )}
@@ -269,8 +246,9 @@ export default function App() {
               <LabHub onOpenLab={(id) => setActiveLabId(id)} completedLabs={completedLabs} />
             )}
             {tab === 'labs' && activeLabId && (
-              <StudioLab
+              <LabRunner
                 labId={activeLabId}
+                reportEvents={false}
                 onBack={() => setActiveLabId(null)}
                 onDone={() => setActiveLabId(null)}
                 onReward={handleReward}

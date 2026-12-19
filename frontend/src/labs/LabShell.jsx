@@ -43,6 +43,7 @@ export default function LabShell({
   minTrials = 3,
   runLabel = 'Deneyi Çalıştır',
   allowRepeatRun = false,
+  onRun,
   onDerived,
   onDone,
   onBack,
@@ -78,7 +79,9 @@ export default function LabShell({
   }
 
   function run(customVars) {
-    setTrials((t) => [...t, { ...(customVars ?? vars) }])
+    const next = { ...(customVars ?? vars) }
+    setTrials((t) => [...t, next])
+    onRun?.(next)
   }
 
   const lastRun = trials.length ? trials[trials.length - 1] : null
@@ -140,7 +143,7 @@ export default function LabShell({
               <ArrowLeft size={16} /> Stüdyo
             </button>
           )}
-          <div>
+          <div className="lab-title-col">
             <h2>{title}</h2>
             {subtitle && <small className="muted">{subtitle}</small>}
           </div>

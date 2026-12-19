@@ -1,11 +1,12 @@
 // Ders Ekranı: 202 polling, LLM taslak etiketi, süre ölçümü, ProgressRing, StreakBar, SparkleBurst ve HintDrawer.
 import { useCallback, useEffect, useRef, useState } from 'react'
 import { motion } from 'framer-motion'
-import { ArrowLeft, ArrowRight, CheckCircle2, Sparkles } from 'lucide-react'
+import { ArrowLeft, ArrowRight, CheckCircle2, FlaskConical, Sparkles } from 'lucide-react'
 import { getContent, pick, postEvent } from '../api.js'
 import { ErrorBox, LlmBadge, RiskBadge } from '../components.jsx'
 import { HintDrawer, ProgressRing, SparkleBurst, StreakBar } from '../components/Gamification.jsx'
-import { getLab } from '../labs/index.js'
+import LabRunner from '../labs/LabRunner.jsx'
+import { getLab, getLabMeta, labForTopic } from '../labs/index.js'
 import Chat from './Chat.jsx'
 
 const TYPE_LABEL = {
@@ -19,7 +20,7 @@ const TYPE_LABEL = {
 }
 const elapsedSeconds = (startMs) => Math.round((performance.now() - startMs) / 100) / 10
 
-function buildItems(rec, content) {
+function buildItems(rec, content, matchedLabMeta = null) {
   const node = content.node ?? {}
   let pkg = rec.package
   if (!pkg?.length) {
@@ -34,13 +35,15 @@ function buildItems(rec, content) {
       const q = list[used[t]++]
       if (q) items.push({ type: t, q })
     } else if (t === 'lab') {
-      const labId = rec.lab_id ?? node.lab_id
-      const Lab = getLab(labId)
-      if (Lab) items.push({ type: 'lab', Lab, labId })
+      const labId = rec.lab_id ?? node.lab_id ?? matchedLabMeta?.id
+      if (labId && getLab(labId)) items.push({ type: 'lab', labId, labMeta: getLabMeta(labId) })
       else console.warn(`Bilinmeyen lab_id "${labId}": laboratuvar gizlendi, sıradaki içeriğe geçiliyor.`)
     } else {
       items.push({ type: t })
     }
+  }
+  if (matchedLabMeta && getLab(matchedLabMeta.id) && !items.some((x) => x.type === 'lab')) {
+    items.push({ type: 'lab', labId: matchedLabMeta.id, labMeta: matchedLabMeta })
   }
   return items
 }
@@ -187,7 +190,7 @@ function QuestionCard({ q, nodeId, onDerived, onNext, onReward, onSparkle }) {
   )
 }
 
-function RecPlayer({ rec, onDerived, onFinished, onLoaded, onReward }) {
+function RecPlayer({ rec, dersId, onDerived, onFinished, onLoaded, onReward }) {
   const [content, setContent] = useState(null)
   const [waiting, setWaiting] = useState(0)
   const [error, setError] = useState(null)
@@ -222,8 +225,16 @@ function RecPlayer({ rec, onDerived, onFinished, onLoaded, onReward }) {
       </div>
     )
 
-  const items = buildItems(rec, content)
+  const matchedLabMeta = labForTopic({
+    topicTitle: content.node?.ad ?? rec.node_name ?? '',
+    summaryText: content.ozet ?? '',
+    dersId: dersId ?? '',
+    nodeLabId: rec.lab_id ?? content.node?.lab_id ?? null,
+  })
+  const items = buildItems(rec, content, matchedLabMeta)
   const item = items[step]
+  const labStepIdx = items.findIndex((x) => x.type === 'lab')
+  const labStepMeta = labStepIdx >= 0 ? items[labStepIdx].labMeta : null
   const next = () => (step + 1 >= items.length ? onFinished() : setStep(step + 1))
   if (!item) return <EndOfItems onFinished={onFinished} />
 
@@ -233,6 +244,16 @@ function RecPlayer({ rec, onDerived, onFinished, onLoaded, onReward }) {
       <LlmBadge content={content} />
       <div className="toolbar">
         <span className="pill lab-pill">{TYPE_LABEL[item.type] ?? item.type}</span>
+        {labStepIdx >= 0 && step !== labStepIdx && (
+          <button
+            className="ghost"
+            style={{ borderColor: labStepMeta?.color ?? 'var(--primary)', padding: '6px 12px', fontSize: '0.84em' }}
+            onClick={() => setStep(labStepIdx)}
+          >
+            <FlaskConical size={14} color={labStepMeta?.color ?? 'var(--primary)'} />
+            Sanal Deney: {labStepMeta?.shortTitle ?? 'Aç'}
+          </button>
+        )}
         <span className="spacer" />
         <ProgressRing value={step + 1} total={items.length} />
       </div>
@@ -248,7 +269,15 @@ function RecPlayer({ rec, onDerived, onFinished, onLoaded, onReward }) {
           onSparkle={() => setBurst((b) => b + 1)}
         />
       ) : item.type === 'lab' ? (
-        <item.Lab key={`lab-${step}`} nodeId={rec.node_id} onDerived={onDerived} onDone={next} onReward={onReward} />
+        <LabRunner
+          key={`lab-${step}`}
+          labId={item.labId}
+          nodeId={rec.node_id}
+          reportEvents={true}
+          onDerived={onDerived}
+          onDone={next}
+          onReward={onReward}
+        />
       ) : (
         <SummaryCard
           key={`s-${step}`}
@@ -384,7 +413,15 @@ export default function Lesson({ session, start, xp = 0, streak = 0, onReward, o
             </div>
           </motion.div>
         ) : (
-          <RecPlayer key={playKey} rec={rec} onDerived={onDerived} onFinished={onFinished} onLoaded={onLoaded} onReward={onReward} />
+          <RecPlayer
+            key={playKey}
+            rec={rec}
+            dersId={session?.ders_id}
+            onDerived={onDerived}
+            onFinished={onFinished}
+            onLoaded={onLoaded}
+            onReward={onReward}
+          />
         )}
       </div>
 

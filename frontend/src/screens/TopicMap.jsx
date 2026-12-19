@@ -3,7 +3,7 @@ import { useEffect, useMemo, useState } from 'react'
 import { ArrowLeft, ArrowRight, FlaskConical, List, Network } from 'lucide-react'
 import { getCurriculum, getStudent } from '../api.js'
 import { DurumBadge, ErrorBox } from '../components.jsx'
-import { labsForSubject } from '../labs/index.js'
+import { labForTopic, labsForSubject, labsForUnit } from '../labs/index.js'
 
 function MasteryBar({ value }) {
   const pct = Math.round((value ?? 0) * 100)
@@ -116,7 +116,7 @@ export default function TopicMap({ session, rec, onOpen, onOpenLab, onBack }) {
   }
 
   const mastery = student?.mastery ?? {}
-  const relatedLabs = labsForSubject(session.ders_id)
+  const relatedLabs = labsForSubject(session.ders_id, session.sinif)
 
   return (
     <div className="stack">
@@ -189,33 +189,71 @@ export default function TopicMap({ session, rec, onOpen, onOpenLab, onBack }) {
         view === 'liste' &&
         [...ders.uniteler]
           .sort((a, b) => a.sira - b.sira)
-          .map((u) => (
-            <section className="card" key={u.id}>
-              <div className="section-head">
-                <h3>
-                  {u.sira}. {u.ad}
-                </h3>
-                <span className="pill">{u.konular.length} konu</span>
-              </div>
-              <ol className="topics">
-                {u.konular.map((k, idx) => (
-                  <li key={k.id}>
-                    <button
-                      className={`topic ${k.id === student?.current_node ? 'current' : ''}`}
-                      onClick={() => onOpen(k.id, { node_id: k.id, node_name: k.ad })}
-                    >
-                      <span className="topic-name">
-                        <span className="topic-index">{idx + 1}</span>
-                        <span>{k.ad}</span>
-                        {k.lab_id && <span className="pill lab-pill">Deney</span>}
-                      </span>
-                      <MasteryBar value={mastery[k.id]} />
-                    </button>
-                  </li>
-                ))}
-              </ol>
-            </section>
-          ))}
+          .map((u) => {
+            const unitLabs = labsForUnit(u.ad, session.ders_id)
+            return (
+              <section className="card" key={u.id}>
+                <div className="section-head">
+                  <h3>
+                    {u.sira}. {u.ad}
+                  </h3>
+                  <div className="toolbar" style={{ gap: 8 }}>
+                    {onOpenLab &&
+                      unitLabs.map((l) => (
+                        <button
+                          key={l.id}
+                          className="ghost"
+                          style={{ borderColor: l.color, padding: '6px 12px', fontSize: '0.84em' }}
+                          onClick={() => onOpenLab(l.id)}
+                        >
+                          <FlaskConical size={14} color={l.color} /> Deneyi Aç: {l.title}
+                        </button>
+                      ))}
+                    <span className="pill">{u.konular.length} konu</span>
+                  </div>
+                </div>
+                <ol className="topics">
+                  {u.konular.map((k, idx) => {
+                    const matchedLab = labForTopic({
+                      topicTitle: k.ad,
+                      unitTitle: u.ad,
+                      dersId: session.ders_id,
+                      nodeLabId: k.lab_id,
+                    })
+                    return (
+                      <li key={k.id} className={matchedLab && onOpenLab ? 'topic-item-row' : undefined}>
+                        <button
+                          className={`topic ${k.id === student?.current_node ? 'current' : ''}`}
+                          onClick={() => onOpen(k.id, { node_id: k.id, node_name: k.ad })}
+                        >
+                          <span className="topic-name">
+                            <span className="topic-index">{idx + 1}</span>
+                            <span>{k.ad}</span>
+                            {matchedLab && (
+                              <span className="pill lab-pill">Deney · {matchedLab.shortTitle}</span>
+                            )}
+                          </span>
+                          <MasteryBar value={mastery[k.id]} />
+                        </button>
+                        {matchedLab && onOpenLab && (
+                          <button
+                            className="ghost topic-lab-btn"
+                            style={{ borderColor: matchedLab.color }}
+                            title={`Doğrudan stüdyoda aç: ${matchedLab.title}`}
+                            aria-label={`${matchedLab.title} deneyini aç`}
+                            onClick={() => onOpenLab(matchedLab.id)}
+                          >
+                            <FlaskConical size={15} color={matchedLab.color} />
+                            <span>Deney</span>
+                          </button>
+                        )}
+                      </li>
+                    )
+                  })}
+                </ol>
+              </section>
+            )
+          })}
     </div>
   )
 }
