@@ -1,0 +1,141 @@
+{
+  "version": "1.0.0",
+  "note": "Görsel şemalar soruda yer alır. Açık uçlu maddede puanlayıcının beklediği yuzey, kuvvet ve basinc anahtarları sırasıyla ana fikir, gerekçe ve örnek için kullanılır.",
+  "items": [
+    {
+      "id": "v1",
+      "channel": "visual",
+      "type": "secim",
+      "soru": "A → B → D ve A → C → D → E — A’dan E’ye giderken mutlaka hangi ara noktadan geçilir?",
+      "secenekler": {
+        "a": "B",
+        "b": "D",
+        "c": "C",
+        "d": "Hiçbirinden"
+      },
+      "dogru": "b",
+      "gorsel": "A → B → D ve A → C → D → E"
+    },
+    {
+      "id": "v2",
+      "channel": "visual",
+      "type": "secim",
+      "soru": "I ▂ ▄ ▆ █   II █ ▆ ▄ ▂   III ▂ ▆ ▄ █ — Hangi seri her adımda artıyor?",
+      "secenekler": {
+        "a": "Yalnız III",
+        "b": "I ve III",
+        "c": "Yalnız II",
+        "d": "Yalnız I"
+      },
+      "dogru": "d",
+      "gorsel": "I ▂ ▄ ▆ █   II █ ▆ ▄ ▂   III ▂ ▆ ▄ █"
+    },
+    {
+      "id": "v3",
+      "channel": "visual",
+      "type": "secim",
+      "soru": "▲○■ → ■○▲ ve ◆▲○ → ? — Sıra tersine çevriliyorsa ikinci çıktı nedir?",
+      "secenekler": {
+        "a": "▲○◆",
+        "b": "◆○▲",
+        "c": "○▲◆",
+        "d": "○◆▲"
+      },
+      "dogru": "c",
+      "gorsel": "▲○■ → ■○▲ ve ◆▲○ → ?"
+    },
+    {
+      "id": "s1",
+      "channel": "verbal",
+      "type": "secim",
+      "soru": "“Tüm sunumlar incelendi. Bazılarına geri bildirim verildi.” Hangisi kesin olarak çıkarılabilir?",
+      "secenekler": {
+        "a": "Geri bildirim alan sunumlar incelendi.",
+        "b": "Tüm sunumlar ödül aldı.",
+        "c": "Hiç yorum yapılmadı.",
+        "d": "İnceleme ertelendi."
+      },
+      "dogru": "a"
+    },
+    {
+      "id": "s2",
+      "channel": "verbal",
+      "type": "acik_uclu",
+      "soru": "Bir iddiayı paylaşmadan önce güvenilirliğini nasıl kontrol edersin? Bir gerekçe belirt.",
+      "rubrik": {
+        "yuzey": [
+          "kaynak",
+          "doğrula",
+          "teyit",
+          "karşılaştır",
+          "kontrol"
+        ],
+        "kuvvet": [
+          "yanlış",
+          "güven",
+          "hata",
+          "kanıt",
+          "doğru"
+        ],
+        "basinc": [
+          "tarih",
+          "yazar",
+          "rapor",
+          "araştırma",
+          "veri"
+        ]
+      },
+      "puanlama": "Ana fikir 1 puan. Gerekçe ya da örnekle 2 puan. Toplam ikiye bölünür."
+    },
+    {
+      "id": "s3",
+      "channel": "verbal",
+      "type": "sira",
+      "soru": "Bir ankete ait sonuç raporunun hazırlanma adımlarını sırala.",
+      "adimlar": {
+        "x": "Yanıtları topla.",
+        "y": "Bulguları rapora yaz.",
+        "z": "Anket sorularını hazırla.",
+        "w": "Toplanan yanıtları incele."
+      },
+      "dogru": [
+        "z",
+        "x",
+        "w",
+        "y"
+      ]
+    },
+    {
+      "id": "a1",
+      "channel": "affective",
+      "type": "likert",
+      "ters": false,
+      "soru": "Uzun bir görevi küçük adımlara ayırarak tamamlayabilirim."
+    },
+    {
+      "id": "a2",
+      "channel": "affective",
+      "type": "likert",
+      "ters": true,
+      "soru": "İlk denemem başarısız olunca öğrenme isteğim azalır."
+    },
+    {
+      "id": "a3",
+      "channel": "affective",
+      "type": "senaryo",
+      "soru": "Bir haftalık çalışmanın sonunda beklediğin ilerlemeyi göremedin. Ne yaparsın?",
+      "secenekler": {
+        "a": "Hataları inceleyip planımı değiştiririm",
+        "b": "Geri bildirim isterim",
+        "c": "Bir süre ara veririm",
+        "d": "Hedefimden vazgeçerim"
+      },
+      "puan": {
+        "a": 1,
+        "b": 1,
+        "c": 0.5,
+        "d": 0
+      }
+    }
+  ]
+}

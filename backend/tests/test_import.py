@@ -82,3 +82,28 @@ def test_prerequisites():
                 assert edges == connect(prev, lesson, edges, 10)
                 count += len(edges)
         assert 0 < count <= 10
+
+
+def test_pretest_bands():
+    from collections import Counter
+    from app.content.storage import DATA
+    from app.engine.profile import score_pretest
+
+    for band, answer in [
+        ("1-4", "Rafta hemen bulurum"),
+        ("5-8", "Görev paylaşımı zaman kazandırır"),
+        ("9-12", "Yanlış bilgi için kaynak kontrolü yaparım"),
+    ]:
+        items = read(DATA / "ontest" / f"{band}.json")["items"]
+        assert len({x["id"] for x in items}) == 9
+        assert Counter(x["channel"] for x in items) == dict(
+            visual=3, verbal=3, affective=3
+        )
+        responses = {x["id"]: x.get("dogru") for x in items}
+        for x in items:
+            if x["type"] == "secim":
+                assert x["dogru"] in x["secenekler"]
+            if x["type"] == "sira":
+                assert set(x["dogru"]) == set(x["adimlar"])
+        responses.update(s2=answer, a1=5, a2=1, a3="b")
+        assert set(score_pretest(items, responses)["raw"].values()) == {1}

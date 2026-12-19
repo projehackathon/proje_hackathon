@@ -1,0 +1,137 @@
+{
+  "version": "1.0.0",
+  "note": "Görsel şemalar soruda yer alır. Açık uçlu maddede puanlayıcının beklediği yuzey, kuvvet ve basinc anahtarları sırasıyla ana fikir, gerekçe ve örnek için kullanılır.",
+  "items": [
+    {
+      "id": "v1",
+      "channel": "visual",
+      "type": "secim",
+      "soru": "● ▲ ● ▲ ● ? — Sırada ne var?",
+      "secenekler": {
+        "a": "●",
+        "b": "▲",
+        "c": "■",
+        "d": "★"
+      },
+      "dogru": "b",
+      "gorsel": "● ▲ ● ▲ ● ?"
+    },
+    {
+      "id": "v2",
+      "channel": "visual",
+      "type": "secim",
+      "soru": "A ▮▮   B ▮▮▮▮   C ▮ — En uzun sıra hangisi?",
+      "secenekler": {
+        "a": "A",
+        "b": "C",
+        "c": "B",
+        "d": "Hepsi aynı"
+      },
+      "dogru": "c",
+      "gorsel": "A ▮▮   B ▮▮▮▮   C ▮"
+    },
+    {
+      "id": "v3",
+      "channel": "visual",
+      "type": "secim",
+      "soru": "★  ○  ■ — Ortada ne var?",
+      "secenekler": {
+        "a": "○",
+        "b": "■",
+        "c": "★",
+        "d": "Hiçbiri"
+      },
+      "dogru": "a",
+      "gorsel": "★  ○  ■"
+    },
+    {
+      "id": "s1",
+      "channel": "verbal",
+      "type": "secim",
+      "soru": "Ece önce elini yıkadı. Sonra elma yedi. Ece ilk ne yaptı?",
+      "secenekler": {
+        "a": "Elma yedi",
+        "b": "Elini yıkadı",
+        "c": "Eve gitti",
+        "d": "Uyudu"
+      },
+      "dogru": "b"
+    },
+    {
+      "id": "s2",
+      "channel": "verbal",
+      "type": "acik_uclu",
+      "soru": "Kitabını neden her gün aynı yere koyarsın? Kısaca anlat.",
+      "rubrik": {
+        "yuzey": [
+          "bul",
+          "kaybet",
+          "unut"
+        ],
+        "kuvvet": [
+          "kolay",
+          "çabuk",
+          "hızlı",
+          "hemen"
+        ],
+        "basinc": [
+          "raf",
+          "masa",
+          "yer",
+          "çanta"
+        ]
+      },
+      "puanlama": "Ana fikir 1 puan. Gerekçe ya da örnekle 2 puan. Toplam ikiye bölünür."
+    },
+    {
+      "id": "s3",
+      "channel": "verbal",
+      "type": "sira",
+      "soru": "Kitabı çantana koyma adımlarını sırala. Başta çanta kapalı.",
+      "adimlar": {
+        "x": "Kitabı çantaya koy.",
+        "y": "Çantayı kapat.",
+        "z": "Çantayı aç.",
+        "w": "Açık çantanın yanındaki kitabı eline al."
+      },
+      "dogru": [
+        "z",
+        "w",
+        "x",
+        "y"
+      ]
+    },
+    {
+      "id": "a1",
+      "channel": "affective",
+      "type": "likert",
+      "ters": false,
+      "soru": "Yeni bir şeyi öğrenebilirim."
+    },
+    {
+      "id": "a2",
+      "channel": "affective",
+      "type": "likert",
+      "ters": true,
+      "soru": "Yanlış yapınca üzülürüm."
+    },
+    {
+      "id": "a3",
+      "channel": "affective",
+      "type": "senaryo",
+      "soru": "Bir oyunun kuralını anlamadın. Ne yaparsın?",
+      "secenekler": {
+        "a": "Bir örnek isterim",
+        "b": "Kuralı tekrar dinlerim",
+        "c": "Biraz beklerim",
+        "d": "Hemen vazgeçerim"
+      },
+      "puan": {
+        "a": 1,
+        "b": 1,
+        "c": 0.5,
+        "d": 0
+      }
+    }
+  ]
+}
