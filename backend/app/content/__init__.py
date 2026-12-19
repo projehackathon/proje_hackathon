@@ -33,50 +33,26 @@ def get_content(node: dict, ders: dict, unite: dict) -> dict:
 
 
 def fallback_content(node: dict, ders: dict, unite: dict) -> dict:
-    """LLM yokken bile demo boş ekran göstermesin diye kazanım metninden basit içerik."""
+    """LLM yokken/başarısızken dürüst yedek: kazanım metninden özet, SAHTE SORU YOK.
+
+    Eskiden 'Evet, anladım / Biraz anladım' şıklı öz-değerlendirme soruları dönüyordu; bunlar bilgi
+    ölçmediği için kaldırıldı. Arayüz soru listesi boşsa 'sorular hazırlanıyor' gösterir.
+    """
     kazanimlar = generator.outcomes(node, unite)
+    baslik = node.get("baslik") or node["ad"]
     ozet = (
-        f"{ders['sinif']}. sınıf {ders['ders_adi']} dersi, {unite['ad']} ünitesi: {node['ad']}. "
-        + (
-            " ".join(kazanimlar[:2])
-            if kazanimlar
-            else "Bu konunun içeriği hazırlanıyor."
-        )
+        f"{ders['sinif']}. sınıf {ders['ders_adi']} · {unite['ad']} · {baslik}. "
+        + (f"Bu konuda öğreneceklerin: {' '.join(kazanimlar[:2])}" if kazanimlar
+           else "Bu konunun anlatımı hazırlanıyor.")
     )
-
-    def q(i: str, text: str, kolay: bool) -> dict:
-        return {
-            "id": f"{node['id']}.yedek.{i}",
-            "soru": text,
-            "zorluk": "kolay" if kolay else "orta",
-            "secenekler": {
-                "a": "Evet, anladım",
-                "b": "Biraz anladım",
-                "c": "Anlamadım",
-            },
-            "dogru": "a",
-            "median_time_s": 15 if kolay else 25,
-            "kaynak": "Yedek içerik (otomatik)",
-        }
-
     return {
         "durum": "yedek",
         "node_id": node["id"],
         "ozet": ozet,
-        "ozet_kaynak": "Kazanım metninden otomatik",
+        "ozet_kaynak": "Kazanım metninden otomatik (MEB)",
         "video": None,
-        "sorular": [
-            q("1", f"'{node['ad']}' konusunun ana fikrini açıklayabilir misin?", False),
-            q(
-                "2",
-                f"'{node['ad']}' konusunu günlük hayattan bir örnekle ilişkilendirebilir misin?",
-                False,
-            ),
-        ],
-        "kolay_sorular": [
-            q("3", f"'{node['ad']}' konusunun özetini okudun mu?", True),
-            q("4", "Özette geçen ana kavramı hatırlıyor musun?", True),
-        ],
+        "sorular": [],
+        "kolay_sorular": [],
         "uretim": "elle",
         "model": None,
         "dogrulandi": False,

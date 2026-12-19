@@ -47,10 +47,10 @@ def test_content_ready_and_404():
 
 
 def test_content_fallback_never_empty(monkeypatch):
-    """İçeriği olmayan konu + LLM yok → 'yedek' içerik, asla boş ekran."""
-    monkeypatch.setattr(main, "get_content", lambda node, ders, unite: {"durum": "yedek", "sorular": [{"id": "y"}]})
+    """İçeriği olmayan konu + LLM yok → 'yedek': özet var, sahte soru yok; HTTP 200."""
+    monkeypatch.setattr(main, "get_content", lambda node, ders, unite: {"durum": "yedek", "ozet": "Kazanım", "sorular": [], "kolay_sorular": []})
     r = client.get("/content/s08.fen.u03.k12")
-    assert r.status_code == 200 and r.json()["durum"] == "yedek" and r.json()["sorular"]
+    assert r.status_code == 200 and r.json()["durum"] == "yedek" and r.json()["ozet"] and r.json()["sorular"] == []
 
 
 def test_content_generating_returns_202(monkeypatch):

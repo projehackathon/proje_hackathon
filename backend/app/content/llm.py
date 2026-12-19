@@ -29,6 +29,11 @@ def model():
     return os.getenv("LLM_MODEL", "gemini-3.5-flash-lite")
 
 
+def verify_model():
+    """Doğrulayıcı (çözücü) için model; varsayılan üretimle aynı."""
+    return os.getenv("LLM_VERIFY_MODEL") or model()
+
+
 def configured():
     return bool(os.getenv("LLM_API_KEY", "").strip())
 
@@ -46,12 +51,13 @@ def throttle(rpm):
         time.sleep(delay)
 
 
-def generate(prompt: str, schema: dict) -> dict:
+def generate(prompt: str, schema: dict, model_name: str | None = None) -> dict:
+    name = model_name or model()
     if not configured():
         raise LLMError("LLM_API_KEY eksik. Proje kökünde .env ayarlayın.")
     if os.getenv("LLM_PROVIDER", "gemini").lower() != "gemini":
         raise LLMError("Desteklenen sağlayıcı: gemini")
-    if not re.fullmatch(r"[a-zA-Z0-9._-]+", model()):
+    if not re.fullmatch(r"[a-zA-Z0-9._-]+", name):
         raise LLMError("Geçersiz LLM_MODEL")
     try:
         rpm = int(os.getenv("LLM_RPM", "10"))
@@ -60,7 +66,7 @@ def generate(prompt: str, schema: dict) -> dict:
             raise ValueError
     except ValueError:
         raise LLMError("Geçersiz LLM_RPM veya LLM_TIMEOUT_S") from None
-    url = f"https://generativelanguage.googleapis.com/v1beta/models/{model()}:generateContent"
+    url = f"https://generativelanguage.googleapis.com/v1beta/models/{name}:generateContent"
     body = {
         "contents": [{"parts": [{"text": prompt}]}],
         "generationConfig": {

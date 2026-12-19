@@ -27,7 +27,7 @@
 |---|---|---|
 | İçerik var (elle yazılmış ya da önbellekte) | 200 | `{"durum": "hazir", "node": {...}, "ozet": ..., "sorular": [...], "kolay_sorular": [...], "uretim": "elle"\|"llm", "dogrulandi": bool}` |
 | Yok, şimdi üretiliyor | 202 | `{"durum": "uretiliyor", "tekrar_dene_ms": 1500}`. Frontend 1,5 saniye sonra aynı isteği tekrarlar |
-| Üretim başarısız (LLM hatası, kota) | 200 | `{"durum": "yedek", ...}`: kazanım metninden kurulmuş basit özet ve 2 genel soru. **Demo asla boş ekran göstermez** |
+| Üretim başarısız ya da LLM yok | 200 | `{"durum": "yedek", "ozet": ..., "sorular": [], "kolay_sorular": []}`: kazanım metninden kurulmuş özet; **sahte soru YOK**. Arayüz "sorular hazırlanıyor" gösterir |
 | Bilinmeyen düğüm | 404 | `{"detail": "Bilinmeyen düğüm"}` |
 
 Frontend `uretim == "llm"` ve `dogrulandi == false` olduğunda içeriğin üstünde küçük bir etiket gösterir: **"Yapay zekâ taslağı, öğretmen onayı bekliyor"**.
