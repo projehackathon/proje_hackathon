@@ -19,10 +19,20 @@ class Answer:
         return self.time_s < 0.3 * self.median_s
 
 
+class Mastery(dict):
+    """Konu hâkimiyeti. Görülmemiş konu 0.5 sayılır ama SAKLANMAZ: 6.000 konuluk müfredatta
+    öğrenci başına yalnızca dokunduğu konular bellekte tutulur."""
+
+    def __missing__(self, key: str) -> float:
+        return 0.5
+
+
 @dataclass
 class StudentState:
     student_id: str
-    mastery: dict[str, float]
+    mastery: Mastery = field(default_factory=Mastery)
+    sinif: int | None = None
+    ders_id: str | None = None
     w_visual: float = 0.5
     w_verbal: float = 0.5
     w_affective: float = 0.5
@@ -45,7 +55,7 @@ class StudentState:
 
     risk: float = 0.0
     red_streak: int = 0
-    current_node: str = "n03"
+    current_node: str | None = None  # SESSION_STARTED ya da ilk cevapla belirlenir
     returning_to: str | None = None  # geri adımdan sonra dönülecek düğüm
 
     @property
@@ -58,5 +68,5 @@ class StudentState:
         return n
 
 
-def new_state(student_id: str, node_ids: list[str]) -> StudentState:
-    return StudentState(student_id=student_id, mastery={n: 0.5 for n in node_ids})
+def new_state(student_id: str) -> StudentState:
+    return StudentState(student_id=student_id)

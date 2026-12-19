@@ -1,7 +1,7 @@
 """K4 Öneri motoru (S4, S8). Bkz. docs/TASARIM.md §4.3."""
 from __future__ import annotations
 
-from .graph import ConceptGraph
+from .graph import ConceptGraph, sinif_of
 from .risk import NEGATIVE, RED
 from .state import StudentState
 
@@ -40,11 +40,11 @@ def recommend(g: ConceptGraph, st: StudentState) -> dict:
     if in_backstep:
         # Önkoşul paketindeyiz: daha geri gitme, başka konuya geçme; dönüş koşulu sağlanana kadar kolay soru.
         node = g.nodes[cur]
-        content = "kolay_soru" if "kolay_soru" in node["content"] else node["content"][0]
+        content = "kolay_soru" if "kolay_soru" in node["icerik_turleri"] else node["icerik_turleri"][0]
         return {
-            "node_id": cur, "node_name": node["name"], "content_type": content, "package": [content],
+            "node_id": cur, "node_name": node["ad"], "content_type": content, "package": [content],
             "score": 0.0, "backstep": True, "lab_id": None,
-            "reason": f"Önkoşul paketi sürüyor; {g.nodes[st.returning_to]['name']} konusuna dönmeden önce kolay soru.",
+            "reason": f"Önkoşul paketi sürüyor; {g.nodes[st.returning_to]['ad']} konusuna dönmeden önce kolay soru.",
         }
     if backstep:
         cand = [q for q, _ in g.prerequisites(cur) if st.mastery[q] < 0.7] or [cur]
@@ -55,8 +55,8 @@ def recommend(g: ConceptGraph, st: StudentState) -> dict:
     best: tuple[float, str, str] | None = None
     for n in cand:
         node = g.nodes[n]
-        node_score = 0.5 * (1 - st.mastery[n]) + 0.3 * readiness(g, st, n) - 0.4 * st.risk * node["difficulty"]
-        for c in node["content"]:
+        node_score = 0.5 * (1 - st.mastery[n]) + 0.3 * readiness(g, st, n) - 0.4 * st.risk * node["zorluk"]
+        for c in node["icerik_turleri"]:
             bonus = 0.0
             if (neg or st.w_affective >= 0.6) and c in SHORT:
                 bonus += 0.25
@@ -73,9 +73,11 @@ def recommend(g: ConceptGraph, st: StudentState) -> dict:
     score, node_id, content = best
     if backstep:
         st.returning_to = cur if node_id != cur else None
-        package = [c for c in BACKSTEP_PACKAGE if c in g.nodes[node_id]["content"]] or [content]
+        package = [c for c in BACKSTEP_PACKAGE if c in g.nodes[node_id]["icerik_turleri"]] or [content]
+        # Önkoşul başka bir sınıftaysa (dis_onkosullar) bunu açıkça söyle: "7. sınıf konusu: ..."
+        where = f"{sinif_of(node_id)}. sınıf konusu " if sinif_of(node_id) != sinif_of(cur) else ""
         reason = (f"Risk {st.risk:.2f} / duygu '{st.emotion_label}': önce önkoşul "
-                  f"'{g.nodes[node_id]['name']}' ile özgüven toparlanıyor.")
+                  f"{where}'{g.nodes[node_id]['ad']}' ile özgüven toparlanıyor.")
     else:
         package = [content]
         reason = ("Geri adımdan dönüş: düşük baskılı deneyle konuya giriş." if returning and content == "lab"
@@ -84,7 +86,7 @@ def recommend(g: ConceptGraph, st: StudentState) -> dict:
             st.returning_to = None
     return {
         "node_id": node_id,
-        "node_name": g.nodes[node_id]["name"],
+        "node_name": g.nodes[node_id]["ad"],
         "content_type": package[0],
         "package": package,
         "score": round(score, 3),
