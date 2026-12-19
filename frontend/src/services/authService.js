@@ -1,0 +1,50 @@
+// Kimlik ve eşleşme servisi. Şimdilik localStorage; arayüz sabit kalır, sonra FastAPI'ye bağlanır.
+// TODO(backend): parola/oturum belirteci, gerçek kullanıcı tablosu, KVKK onayı.
+import { DEMO_ACCOUNTS, DEMO_CLASSES } from '../data/demoAccounts.js'
+
+const SESSION_KEY = 'mg.session'
+const LINKS_KEY = 'mg.parentLinks' // { [parentId]: studentAccountId[] } — kullanıcı eklemeleri
+
+const read = (k, d) => { try { return JSON.parse(localStorage.getItem(k)) ?? d } catch { return d } }
+const byId = (id) => DEMO_ACCOUNTS.find((a) => a.id === id) ?? null
+
+export const authService = {
+  accounts: () => DEMO_ACCOUNTS,
+  accountsByRole: (role) => DEMO_ACCOUNTS.filter((a) => a.role === role),
+  getAccount: byId,
+
+  currentAccount() {
+    const id = localStorage.getItem(SESSION_KEY)
+    return id ? byId(id) : null
+  },
+  login(accountId) {
+    const acc = byId(accountId)
+    if (!acc) throw new Error('Hesap bulunamadı')
+    localStorage.setItem(SESSION_KEY, accountId)
+    return acc
+  },
+  logout() { localStorage.removeItem(SESSION_KEY) },
+
+  // Ebeveyn ↔ öğrenci: seed bağlantıları + öğrenci eşleşme koduyla eklenenler
+  linkedStudents(parentId) {
+    const seed = byId(parentId)?.studentIds ?? []
+    const extra = read(LINKS_KEY, {})[parentId] ?? []
+    return [...new Set([...seed, ...extra])].map(byId).filter(Boolean)
+  },
+  linkByCode(parentId, code) {
+    const student = DEMO_ACCOUNTS.find((a) => a.role === 'student' && a.linkCode === String(code).trim().toUpperCase())
+    if (!student) throw new Error('Bu koda ait öğrenci bulunamadı')
+    const links = read(LINKS_KEY, {})
+    links[parentId] = [...new Set([...(links[parentId] ?? []), student.id])]
+    localStorage.setItem(LINKS_KEY, JSON.stringify(links))
+    return student
+  },
+  canParentSee: (parentId, studentAccountId) => authService.linkedStudents(parentId).some((s) => s.id === studentAccountId),
+
+  // Öğretmen ↔ sınıf / öğrenci
+  teacherClasses(teacherId) {
+    const ids = byId(teacherId)?.classIds ?? []
+    return DEMO_CLASSES.filter((c) => ids.includes(c.id)).map((c) => ({ ...c, students: c.studentIds.map(byId).filter(Boolean) }))
+  },
+  teacherStudents: (teacherId) => authService.teacherClasses(teacherId).flatMap((c) => c.students),
+}

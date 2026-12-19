@@ -3,7 +3,11 @@
 // Mock modu: `VITE_MOCK=1 npm run dev` (PowerShell: $env:VITE_MOCK=1; npm run dev) → istekler src/mock/server.js'e gider.
 
 export const MOCK = import.meta.env.VITE_MOCK === '1'
-export const STUDENT_ID = new URLSearchParams(location.search).get('ogrenci') || 'Ayşe'
+// Oturumdaki öğrencinin kimliği. 'export let': canlı bağlama, setStudentId() sonrası tüm importlar yeni değeri görür.
+export let STUDENT_ID = new URLSearchParams(location.search).get('ogrenci') || 'Ayşe'
+export function setStudentId(id) {
+  STUDENT_ID = id
+}
 const SESSION_ID = `sess_${Date.now()}`
 
 /** Ham istek: { status, body } döner (202 gibi durumları ayırt etmek için). */
