@@ -18,7 +18,6 @@ export const LABS = {
   lab_mevsimler: lazy(() => import('./LabMevsimler.jsx')),
   lab_tutulma: lazy(() => import('./LabTutulma.jsx')),
   lab_deprem: lazy(() => import('./LabDeprem.jsx')),
-  lab_biyoloji: lazy(() => import('./LabBiyoloji.jsx')),
   lab_osmoz: lazy(() => import('./LabOsmoz.jsx')),
   lab_fotosentez: lazy(() => import('./LabFotosentez.jsx')),
   lab_dna: lazy(() => import('./LabDNA.jsx')),
@@ -234,19 +233,7 @@ const BASE_CATALOG = [
     summary: 'Büyüklük, kayalık/alüvyon zemin ve sismik izolatör seçimlerinin P/S dalgaları ile bina salınımına etkisini gör.',
   },
 
-  // Biyoloji (4)
-  {
-    id: 'lab_biyoloji',
-    title: 'Hücre & Sanal Mikroskop',
-    shortTitle: 'Mikroskop & Hücre',
-    category: 'Biyoloji',
-    kademeler: ['ilkokul', 'ortaokul', 'lise'],
-    grades: '3–12. Sınıf · Biyoloji / Fen',
-    color: '#34d399',
-    subjects: ['biyoloji', 'fen', 'hayat_bilgisi'],
-    keywords: ['mikroskop', 'hücre', 'organel', 'bitki ve hayvan hücre', 'doku', 'canlılar', 'sindirim', 'dolaşım', 'hücre bölünme'],
-    summary: '40×–1000× büyütme ve ince odakla bitki ve hayvan hücrelerinin canlı organellerini yakından incele.',
-  },
+  // Biyoloji (3)
   {
     id: 'lab_osmoz',
     title: 'Hücre Zarından Geçiş: Osmoz & Difüzyon',

@@ -50,8 +50,6 @@ export default function LabRunner({ labId, nodeId = null, reportEvents, onDerive
         return <LABS.lab_tutulma {...props} />
       case 'lab_deprem':
         return <LABS.lab_deprem {...props} />
-      case 'lab_biyoloji':
-        return <LABS.lab_biyoloji {...props} />
       case 'lab_osmoz':
         return <LABS.lab_osmoz {...props} />
       case 'lab_fotosentez':
