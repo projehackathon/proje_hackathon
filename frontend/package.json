@@ -8,7 +8,7 @@
     "build": "vite build",
     "lint": "oxlint",
     "preview": "vite preview",
-    "test:bank": "node scripts/validate-bank.mjs && node scripts/test-scoring.mjs"
+    "test:bank": "node scripts/validate-bank.mjs && node scripts/test-scoring.mjs && node scripts/test-physics.mjs"
   },
   "dependencies": {
     "framer-motion": "^15.0.3",

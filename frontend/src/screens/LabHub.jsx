@@ -1,7 +1,7 @@
 // Sanal Laboratuvar Stüdyosu (Astra AI ilhamlı): 6 interaktif simülasyonun kategoriye göre keşfi ve açılışı.
 import { useState } from 'react'
 import { motion } from 'framer-motion'
-import { ArrowRight, Atom, Droplets, FlaskConical, Microscope, Mountain, Sigma, Zap } from 'lucide-react'
+import { ArrowRight, Atom, Droplets, FlaskConical, Gauge, Microscope, Mountain, Sigma, Zap } from 'lucide-react'
 import ComingSoon from '../components/ComingSoon.jsx'
 import { LAB_CATALOG } from '../labs/index.js'
 import { inGradeRange } from '../utils/grade.js'
@@ -13,6 +13,8 @@ const ICONS = {
   lab_elektrik: Zap,
   lab_matematik: Sigma,
   lab_biyoloji: Microscope,
+  lab_surtunme: Gauge,
+  lab_devre: Zap,
 }
 
 const FILTERS = ['Tümü', 'Kimya', 'Fizik / Fen', 'Matematik', 'Biyoloji']
@@ -85,6 +87,7 @@ export default function LabHub({ onOpenLab, completedLabs = [], grade = null }) 
                   <Icon size={24} />
                 </span>
                 <div className="toolbar" style={{ gap: 6 }}>
+                  {lab.mode === 'free' && <span className="pill lab-pill">Serbest</span>}
                   <span className="pill">{lab.category}</span>
                   {done && <span className="pill risk-green">Tamamlandı</span>}
                 </div>

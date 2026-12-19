@@ -28,7 +28,10 @@ import LabElektrik from '../labs/LabElektrik.jsx'
 import LabKimya from '../labs/LabKimya.jsx'
 import LabKum from '../labs/LabKum.jsx'
 import LabMatematik from '../labs/LabMatematik.jsx'
+import { LAB_CATALOG } from '../labs/index.js'
 import LabTank from '../labs/LabTank.jsx'
+import LabDevre from '../labs/LabDevre.jsx'
+import LabSurtunme from '../labs/LabSurtunme.jsx'
 import DevPanel from '../screens/DevPanel.jsx'
 import LabHub from '../screens/LabHub.jsx'
 import Lesson from '../screens/Lesson.jsx'
@@ -53,6 +56,10 @@ function StudioLab({ labId, onBack, onDone, onReward }) {
       return <LabElektrik onBack={onBack} onDone={onDone} onReward={onReward} />
     case 'lab_matematik':
       return <LabMatematik onBack={onBack} onDone={onDone} onReward={onReward} />
+    case 'lab_surtunme':
+      return <LabSurtunme onBack={onBack} onDone={onDone} onReward={onReward} />
+    case 'lab_devre':
+      return <LabDevre onBack={onBack} onDone={onDone} onReward={onReward} />
     case 'lab_biyoloji':
       return <LabBiyoloji onBack={onBack} onDone={onDone} onReward={onReward} />
     default:
@@ -207,7 +214,7 @@ export default function StudentApp() {
               </div>
               <div className="xp-row">
                 <span className="xp-val"><Sparkles size={14} /> {xp} XP</span>
-                <span className="muted small">{completedLabs.length}/6 lab</span>
+                <span className="muted small">{completedLabs.length}/{LAB_CATALOG.length} lab</span>
               </div>
             </div>
           )}

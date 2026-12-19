@@ -5,6 +5,8 @@ import LabElektrik from './LabElektrik.jsx'
 import LabKimya from './LabKimya.jsx'
 import LabKum from './LabKum.jsx'
 import LabMatematik from './LabMatematik.jsx'
+import LabDevre from './LabDevre.jsx'
+import LabSurtunme from './LabSurtunme.jsx'
 import LabTank from './LabTank.jsx'
 
 export const LABS = {
@@ -14,6 +16,8 @@ export const LABS = {
   lab_elektrik: LabElektrik,
   lab_matematik: LabMatematik,
   lab_biyoloji: LabBiyoloji,
+  lab_surtunme: LabSurtunme,
+  lab_devre: LabDevre,
 }
 
 export const LAB_CATALOG = [
@@ -82,6 +86,30 @@ export const LAB_CATALOG = [
     color: '#34d399',
     subjects: ['biyoloji', 'fen', 'hayat_bilgisi'],
     summary: '40×–1000× büyütme ve ince odakla bitki ve hayvan hücrelerinin canlı organellerini yakından incele.',
+  },
+  {
+    id: 'lab_surtunme',
+    mode: 'free',
+    minGrade: 8,
+    maxGrade: 12,
+    title: 'Sürtünme Kuvveti (Serbest Mod)',
+    category: 'Fizik / Fen',
+    grades: '8–12. Sınıf · Fizik / Fen',
+    color: '#f59e0b',
+    subjects: ['fizik', 'fen'],
+    summary: 'Eğik düzlemde ve yatayda yüzeyi, kütleyi, açıyı değiştir; statik ve kinetik sürtünmeyi canlı grafikte keşfet.',
+  },
+  {
+    id: 'lab_devre',
+    mode: 'free',
+    minGrade: 7,
+    maxGrade: 12,
+    title: 'Devre & Ampermetre (Serbest Mod)',
+    category: 'Fizik / Fen',
+    grades: '7–12. Sınıf · Fizik / Fen',
+    color: '#22d3ee',
+    subjects: ['fizik', 'fen', 'teknoloji'],
+    summary: 'Pil ve dirençlerle seri/paralel devre kur; ampermetre ve voltmetreyi bağla, yanlış bağlantının sonucunu gör.',
   },
 ]
 
