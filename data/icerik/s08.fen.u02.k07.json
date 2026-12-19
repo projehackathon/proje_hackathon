@@ -1,44 +1,53 @@
 {
-  "ozet": "Kalıtsal materyaldeki kalıcı değişime mutasyon denir. DNA dizisinde bir bazın başka bir bazla değişmesi mutasyona örnektir.",
+  "ozet": "Mutasyon, DNA diziliminde meydana gelen ve genellikle dış etkenlerle ortaya çıkan kalıtsal değişimlerdir. Örneğin, radyasyon veya bazı kimyasallar canlılarda farklı özelliklerin görülmesine neden olabilir. Sık yapılan bir hata ise her mutasyonun sadece zararlı olduğu ve mutlaka gelecek nesillere aktarıldığı düşüncesidir; oysa bazı mutasyonlar zararsızdır ve sadece vücut hücrelerinde kalabilir.",
   "sorular": [
     {
-      "soru": "Boşluğu hangi ifade tamamlar? DNA dizisinde bir bazın başka bir bazla değişmesi … örnektir.",
+      "soru": "Ayşe, laboratuvarda X ışınlarına maruz kalan bitki tohumlarını ektiğinde bu tohumlardan gelişen bazı bitkilerin albino olduğunu, yani klorofil taşıyamadığını fark eder. Bu durumun nedeni nedir?",
+      "median_time_s": 75,
+      "ipucu": "DNA molekülünün yapısal diziliminde meydana gelen kalıcı değişimleri düşünün.",
+      "aciklama": "Doğru cevap b seçeneğidir çünkü X ışınları gibi etkenler DNA dizilimini değiştirerek mutasyona yol açmıştır. a seçeneğindeki modifikasyon kalıcı değildir.",
+      "bilissel": "uygulama",
       "secenekler": {
-        "a": "terlemeye",
-        "b": "mutasyona",
-        "c": "buharlaşmaya"
+        "a": "Modifikasyon",
+        "b": "Mutasyon",
+        "c": "Adaptasyon",
+        "d": "Biyoteknoloji"
       },
       "dogru": "b",
-      "median_time_s": 35,
-      "ipucu": "Önce verilen durumu incele. Konu: Mutasyon.",
       "id": "s08.fen.u02.k07.orta.1",
       "kaynak": "YZ taslağı (kazanım: F.8.2.3.1)",
       "zorluk": "orta"
     },
     {
-      "soru": "Hangi ifade doğrudur?",
+      "soru": "Fareler üzerinde yapılan bir deneyde, normal bir fare popülasyonuna kimyasal bir madde verilmiş ve bu maddeyi alan farelerin yavrularında kulak yapısının farklı geliştiği gözlenmiştir. Tablodaki verilere göre bu değişim hangi kavramla açıklanır?",
+      "median_time_s": 90,
+      "ipucu": "Yavrulara aktarılan ve genetik yapıda kalıcı iz bırakan değişimleri inceleyin.",
+      "aciklama": "Doğru cevap c seçeneğidir çünkü kimyasal maddenin etkisiyle DNA'da meydana gelen değişim yavrulara aktarılmıştır. b seçeneği olan modifikasyonlar üreme hücrelerinde gerçekleşmezse aktarılamaz.",
+      "bilissel": "analiz",
       "secenekler": {
-        "a": "Kalıtsal materyaldeki kalıcı değişime mutasyon denir.",
-        "b": "Kalıtsal materyaldeki kalıcı değişime modifikasyon denir.",
-        "c": "Kalıtsal materyaldeki kalıcı değişime fotosentez denir."
+        "a": "Varyasyon",
+        "b": "Modifikasyon",
+        "c": "Mutasyon",
+        "d": "Adaptasyon"
       },
-      "dogru": "a",
-      "median_time_s": 30,
-      "ipucu": "Seçeneklerde değişen sözcüğe dikkat et.",
+      "dogru": "c",
       "id": "s08.fen.u02.k07.orta.2",
       "kaynak": "YZ taslağı (kazanım: F.8.2.3.1)",
       "zorluk": "orta"
     },
     {
-      "soru": "Bu örnek en çok hangi başlıkla ilgilidir? DNA dizisinde bir bazın başka bir bazla değişmesi mutasyona örnektir.",
+      "soru": "Bir balık türünde görülen altı ayaklılık durumu, üreme hücrelerindeki genetik şifrenin farklı kopyalanması sonucunda ortaya çıkmıştır. Bu durum popülasyonda yeni bir çeşitlilik yaratmıştır. Bu olayın temel sebebi aşağıdakilerden hangisidir?",
+      "median_time_s": 65,
+      "ipucu": "Genlerin işleyişinin değil, doğrudan nükleotit diziliminin değiştiği olaylara odaklanın.",
+      "aciklama": "Doğru cevap d seçeneğidir çünkü genetik şifrenin değişimi mutasyondur. a seçeneği sadece çevre etkisiyle fenotipin değişmesidir.",
+      "bilissel": "uygulama",
       "secenekler": {
-        "a": "Mutasyon",
-        "b": "Modifikasyon",
-        "c": "Biyoteknolojide etik"
+        "a": "Modifikasyon",
+        "b": "Adaptasyon",
+        "c": "Metamorfoz",
+        "d": "Mutasyon"
       },
-      "dogru": "a",
-      "median_time_s": 30,
-      "ipucu": "Örneğin hangi kavramı açıkladığını düşün.",
+      "dogru": "d",
       "id": "s08.fen.u02.k07.orta.3",
       "kaynak": "YZ taslağı (kazanım: F.8.2.3.1)",
       "zorluk": "orta"
@@ -46,29 +55,35 @@
   ],
   "kolay_sorular": [
     {
-      "soru": "Eksik sözü seç. Kalıtsal materyaldeki kalıcı değişime … denir.",
+      "soru": "Aşağıdakilerden hangisi DNA diziliminde meydana gelen ve mutasyon olarak kabul edilen bir durumdur?",
+      "median_time_s": 45,
+      "ipucu": "Genetik bilginin kalıcı olarak değiştiği örnekleri arayın.",
+      "aciklama": "Doğru cevap a seçeneğidir çünkü van kedisinin gözlerinin farklı renklerde olması genetik bir mutasyon örneğidir. b seçeneği adaptasyondur.",
+      "bilissel": "hatirlama",
       "secenekler": {
-        "a": "mutasyon",
-        "b": "fotosentez",
-        "c": "modifikasyon"
+        "a": "Van kedisinin farklı renk gözlere sahip olması",
+        "b": "Kutuplarda yaşayan ayılarin beyaz postlu olması",
+        "c": "Ortam sıcaklığına göre bitkilerin yaprak açması",
+        "d": "Spor yapan bir kişinin kaslarının gelişmesi"
       },
       "dogru": "a",
-      "median_time_s": 20,
-      "ipucu": "Özetteki ilk bilgiye bak.",
       "id": "s08.fen.u02.k07.kolay.1",
       "kaynak": "YZ taslağı (kazanım: F.8.2.3.1)",
       "zorluk": "kolay"
     },
     {
-      "soru": "Hangi örnek özetteki bilgiye uygundur?",
+      "soru": "Canlıların kalıtsal özelliklerinde çevresel faktörlerin etkisiyle meydana gelen ani değişimlere ne ad verilir?",
+      "median_time_s": 40,
+      "ipucu": "DNA'nın kendini kopyalarken hata yapması veya zarar görmesi sonucu oluşan kalıcı değişimdir.",
+      "aciklama": "Doğru cevap c seçeneğidir çünkü tanım doğrudan mutasyonu vermektedir. a seçeneği kalıtsal olmayan geçici değişimdir.",
+      "bilissel": "anlama",
       "secenekler": {
-        "a": "DNA dizisinde bir bazın başka bir bazla değişmesi mutasyona örnektir.",
-        "b": "DNA dizisinde bir bazın başka bir bazla değişmesi buharlaşmaya örnektir.",
-        "c": "DNA dizisinde bir bazın başka bir bazla değişmesi terlemeye örnektir."
+        "a": "Modifikasyon",
+        "b": "Adaptasyon",
+        "c": "Mutasyon",
+        "d": "Metamorfoz"
       },
-      "dogru": "a",
-      "median_time_s": 20,
-      "ipucu": "Örnekteki sonucu hatırla.",
+      "dogru": "c",
       "id": "s08.fen.u02.k07.kolay.2",
       "kaynak": "YZ taslağı (kazanım: F.8.2.3.1)",
       "zorluk": "kolay"
@@ -77,8 +92,8 @@
   "node_id": "s08.fen.u02.k07",
   "uretim": "llm",
   "dogrulandi": false,
-  "model": "GPT-6",
-  "olusturma": "2026-12-19T16:45:38.709947+00:00",
+  "model": "gemini-3.5-flash-lite",
+  "olusturma": "2026-12-19T18:13:57.236547+00:00",
   "ozet_kaynak": "YZ taslağı (kazanım: F.8.2.3.1)",
   "video": null
 }

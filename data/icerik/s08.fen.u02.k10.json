@@ -1,44 +1,53 @@
 {
-  "ozet": "Bir ortamda yaşama ve üreme başarısını artıran kalıtsal özelliklere adaptasyon denir. Kaktüslerde yaprakların diken biçiminde olması su kaybını azaltır.",
+  "ozet": "Canlıların yaşadıkları çevreye uyum sağlayarak hayatta kalma şanslarını artıran kalıtsal özelliklerine adaptasyon denir. Örneğin, kutup ayılarının kalın yağ tabakaları sayesinde soğuk iklimlerde hayatta kalabilmesi bir adaptasyondur. Sık yapılan bir hata, adaptasyonların sadece sonradan kazanılan ve yavrulara aktarılmayan özellikler olduğunu sanmaktır, oysa bunlar genetik olarak aktarılan kalıtsal uyumlardır.",
   "sorular": [
     {
-      "soru": "Boşluğu hangi ifade tamamlar? Kaktüslerde yaprakların diken biçiminde olması ….",
+      "soru": "Bir araştırmacı, kurak iklimde yaşayan çöl bitkilerinin yapraklarının diken şeklinde olduğunu, bu sayede su kaybını azalttığını gözlemliyor. Buna göre, bu bitkilerin sahip olduğu diken yaprak özelliği aşağıdakilerden hangisini en iyi açıklar?",
+      "median_time_s": 75,
+      "ipucu": "Bitkinin yaşadığı zorlu çevresel koşullara karşı geliştirdiği kalıcı uyumu düşün.",
+      "aciklama": "Doğru cevap b seçeneğidir çünkü kurak iklim bitkileri su kaybını önlemek için yapraklarını dikene dönüştürerek çevreye uyum sağlar. Çeldiriciler ise adaptasyonu yanlışlıkla sonradan kazanılan geçici bir özellik gibi ele alır.",
+      "bilissel": "analiz",
       "secenekler": {
-        "a": "su kaybını artırır",
-        "b": "su kaybını azaltır",
-        "c": "yağış oluşturur"
+        "a": "Bitkinin sadece o yıl yaşadığı kuraklığa bağlı olarak sonradan kazandığı geçici bir durumdur",
+        "b": "Canlının kurak ortamda hayatta kalma şansını artıran kalıtsal bir adaptasyondur",
+        "c": "Sadece besin üretimini hızlandırmak için ortaya çıkan modifikasyon örneğidir",
+        "d": "Çevrenin etkisiyle bitkinin DNA diziliminin kalıcı olarak bozulması olayıdır"
       },
       "dogru": "b",
-      "median_time_s": 35,
-      "ipucu": "Önce verilen durumu incele. Konu: Çevreye uyum.",
       "id": "s08.fen.u02.k10.orta.1",
       "kaynak": "YZ taslağı (kazanım: F.8.2.4.1)",
       "zorluk": "orta"
     },
     {
-      "soru": "Hangi ifade doğrudur?",
+      "soru": "Aşağıdaki tabloda bazı canlıların yaşadıkları ortamlar ve sahip oldukları fiziksel özellikler verilmiştir. Canlı M: Kutup bölgesi ve kalın beyaz kürk. Canli N: Çöl ortamı ve uzun kulaklar. Bu tablodaki verilere göre canlıların özellikleri için ne söylenebilir?",
+      "median_time_s": 90,
+      "ipucu": "Farklı ortamlarda yaşayan bu canlıların özelliklerinin ortak amacını incele.",
+      "aciklama": "Doğru cevap c seçeneğidir; her iki canlı da kendi yaşam alanlarındaki zorluklara karşı hayatta kalmalarını sağlayan adaptasyonlara sahiptir. Yanlış şıklar ise özelliklerin çevreye değil sadece beslenmeye bağlı olduğunu savunarak yanıltır.",
+      "bilissel": "uygulama",
       "secenekler": {
-        "a": "Bir ortamda yaşama ve üreme başarısını artıran kalıtsal özelliklere buharlaşma denir.",
-        "b": "Bir ortamda yaşama ve üreme başarısını artıran kalıtsal özelliklere eşlenme denir.",
-        "c": "Bir ortamda yaşama ve üreme başarısını artıran kalıtsal özelliklere adaptasyon denir."
+        "a": "Bu özellikler nesilden nesile aktarılmayan ve çevreyle kaybolan geçici durumulardır",
+        "b": "Sadece sıcaklık değişimlerinin canlıların vücutlarında oluşturduğu kalıcı mutasyonlardır",
+        "c": "Canlıların yaşadıkları farklı çevre koşullarına uyum sağlamasını kolaylaştıran adaptasyonlardır",
+        "d": "Her iki canlının da aynı coğrafi bölgede yaşayabilmesi için sonradan edindiği becerilerdir"
       },
       "dogru": "c",
-      "median_time_s": 30,
-      "ipucu": "Seçeneklerde değişen sözcüğe dikkat et.",
       "id": "s08.fen.u02.k10.orta.2",
       "kaynak": "YZ taslağı (kazanım: F.8.2.4.1)",
       "zorluk": "orta"
     },
     {
-      "soru": "Bu örnek en çok hangi başlıkla ilgilidir? Kaktüslerde yaprakların diken biçiminde olması su kaybını azaltır.",
+      "soru": "Deniz kenarındaki kumul alanlarda yaşayan bazı böcek türlerinin kum rengiyle birebir aynı tonlarda koruyucu renge sahip olduğu tespit edilmiştir. Bu durumun canlılar açısından temel sağladığı fayda nedir?",
+      "median_time_s": 60,
+      "ipucu": "Rengin avcılar tarafından fark edilmeyi nasıl etkilediğini düşün.",
+      "aciklama": "Doğru cevap d seçeneğidir çünkü uyumlu renkler avcılardan saklanmayı kolaylaştırır. Yanlış şıklar ise adaptasyonun avlanma hızından ziyade beslenme miktarı ile ilgili olduğunu iddia eder.",
+      "bilissel": "uygulama",
       "secenekler": {
-        "a": "Ağırlık",
-        "b": "Çevreye uyum",
-        "c": "Temas alanı"
+        "a": "Canlının bulunduğu ortamda daha hızlı koşabilmesini sağlamak",
+        "b": "Vücut sıcaklığını sabitleyerek soğuktan korunmasına yardımcı olmak",
+        "c": "Besin bulma sürecinde avlarını çok daha kolay kandırmasını sağlamak",
+        "d": "Avcılar tarafından fark edilmeyerek yaşamda kalma şansını artırmak"
       },
-      "dogru": "b",
-      "median_time_s": 30,
-      "ipucu": "Örneğin hangi kavramı açıkladığını düşün.",
+      "dogru": "d",
       "id": "s08.fen.u02.k10.orta.3",
       "kaynak": "YZ taslağı (kazanım: F.8.2.4.1)",
       "zorluk": "orta"
@@ -46,29 +55,35 @@
   ],
   "kolay_sorular": [
     {
-      "soru": "Eksik sözü seç. Bir ortamda yaşama ve üreme başarısını artıran kalıtsal özelliklere … denir.",
+      "soru": "Canlıların yaşadıkları ortama uyum sağlayarak hayatta kalma ve üreme şansını artıran kalıtsal özelliklerine ne ad verilir?",
+      "median_time_s": 30,
+      "ipucu": "Ünitemizin ana konusunu oluşturan, uyum anlamındaki kavramı hatırla.",
+      "aciklama": "Doğru cevap a seçeneğidir; tanımı verilen kavram adaptasyondur. Diğer kavramlar ise farklı biyolojik olayları ifade eder.",
+      "bilissel": "hatirlama",
       "secenekler": {
-        "a": "eşlenme",
-        "b": "adaptasyon",
-        "c": "buharlaşma"
+        "a": "Adaptasyon",
+        "b": "Mutasyon",
+        "c": "Modifikasyon",
+        "d": "Biyoteknoloji"
       },
-      "dogru": "b",
-      "median_time_s": 20,
-      "ipucu": "Özetteki ilk bilgiye bak.",
+      "dogru": "a",
       "id": "s08.fen.u02.k10.kolay.1",
       "kaynak": "YZ taslağı (kazanım: F.8.2.4.1)",
       "zorluk": "kolay"
     },
     {
-      "soru": "Hangi örnek özetteki bilgiye uygundur?",
+      "soru": "Aşağıdakilerden hangisi bir canlıda görülen adaptasyon örneğidir?",
+      "median_time_s": 40,
+      "ipucu": "Nesiller boyunca aktarılan ve kalıcı olan uyum özelliklerini ara.",
+      "aciklama": "Doğru cevap d seçeneğidir çünkü ördeklerin ayaklarındaki perdeler suya uyum sağlamaları için kalıtsal adaptasyonlardır. Diğerleri ise modifikasyon veya yaralanma örnekleridir.",
+      "bilissel": "anlama",
       "secenekler": {
-        "a": "Kaktüslerde yaprakların diken biçiminde olması su kaybını azaltır.",
-        "b": "Kaktüslerde yaprakların diken biçiminde olması yağış oluşturur.",
-        "c": "Kaktüslerde yaprakların diken biçiminde olması su kaybını artırır."
+        "a": "Spor yapan birinin kaslarının zamanla gelişmesi",
+        "b": "Güneşte kalan insan teninin bronzlaşarak koyulaşması",
+        "c": "Tek bacağı zarar gören bir çekirgenin zıplayamaması",
+        "d": "Ördeklerin suda yüzmeyi kolaylaştıran perdeli ayakları"
       },
-      "dogru": "a",
-      "median_time_s": 20,
-      "ipucu": "Örnekteki sonucu hatırla.",
+      "dogru": "d",
       "id": "s08.fen.u02.k10.kolay.2",
       "kaynak": "YZ taslağı (kazanım: F.8.2.4.1)",
       "zorluk": "kolay"
@@ -77,8 +92,8 @@
   "node_id": "s08.fen.u02.k10",
   "uretim": "llm",
   "dogrulandi": false,
-  "model": "GPT-6",
-  "olusturma": "2026-12-19T16:45:38.717141+00:00",
+  "model": "gemini-3.5-flash-lite",
+  "olusturma": "2026-12-19T18:14:46.841694+00:00",
   "ozet_kaynak": "YZ taslağı (kazanım: F.8.2.4.1)",
   "video": null
 }

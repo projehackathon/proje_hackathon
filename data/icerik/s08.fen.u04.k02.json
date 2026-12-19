@@ -1,44 +1,53 @@
 {
-  "ozet": "Metaller genellikle elektriği iyi iletir. Bakır bir metal örneğidir. Silisyum bazı özellikleriyle metallere, bazılarıyla ametallere benzer. Bu yüzden yarı metal sınıfında yer alır.",
+  "ozet": "Periyodik tablo, elementlerin benzer özelliklerine göre düzenlendiği bir haritadır ve elementler burada metal, yarımetal ve ametal olmak üzere üç ana gruba ayrılır. Örneğin, mutfaktaki alüminyum folyo elektrik ileten bir metal iken, soluduğumuz oksijen gazı ametal özellik gösterir. En sık yapılan hata, yarımetallerin metallere benzetilerek ısıyı ve elektriği metaller kadar iyi ilettiğini düşünmektir.",
   "sorular": [
     {
-      "soru": "Boşluğu hangi ifade tamamlar? Silisyum bazı özellikleriyle metallere, bazılarıyla ametallere benzer. Bu yüzden … sınıfında yer alır.",
+      "soru": "Laboratuvarda yapılan bir deneyde X elementinin oda koşullarında katı hâlde olduğu, işlenebildiği ve elektriği iyi ilettiği görülmüştür. Öğretmen bu elementin periyodik tablodaki yerini sormuştur. Buna göre X elementi hangi sınıfta yer alır?",
+      "median_time_s": 50,
+      "ipucu": "İşlenebilme ve elektrik iletkenliği ayırt edici özelliklerdir.",
+      "aciklama": "Doğru cevap metaldir çünkü katı hâlde işlenebilen ve elektrik ileten elementler metallerdir. Ametal zannedilmesi yaygın bir hatadır.",
+      "bilissel": "uygulama",
       "secenekler": {
-        "a": "metal",
-        "b": "yarı metal",
-        "c": "soy gaz"
+        "a": "Ametal",
+        "b": "Metal",
+        "c": "Yarımetal",
+        "d": "Soygaz"
       },
       "dogru": "b",
-      "median_time_s": 35,
-      "ipucu": "Önce verilen durumu incele. Konu: Element sınıfları.",
       "id": "s08.fen.u04.k02.orta.1",
       "kaynak": "YZ taslağı (kazanım: F.8.4.1.2)",
       "zorluk": "orta"
     },
     {
-      "soru": "Hangi ifade doğrudur?",
+      "soru": "Bir fen bilimleri öğretmeni tablo tahtasına üç elementin bazı fiziksel özelliklerini yazmıştır: K elementi mat görünümlüdür ve tel haline gelmez; L elementi parlaktır ancak kırılgan olduğu için şekillendirilemez; M elementi ise ısı ve elektriği çok iyi iletir. Buna göre K, L ve M elementlerinin sınıflandırması hangi seçenekte doğru verilmiştir?",
+      "median_time_s": 65,
+      "ipucu": "Kırılgandır ifadesi ve parlak görünüm yarımetallerin ayırt edici özelliğidir.",
+      "aciklama": "K ametal, L yarımetal, M ise metaldir. Yarımetallerin parlak görünümlü olup kırılgandırması sıkça karıştırılır.",
+      "bilissel": "analiz",
       "secenekler": {
-        "a": "Metaller genellikle elektriği iyi iletir. Bakır bir yarı metal örneğidir.",
-        "b": "Metaller genellikle elektriği iyi iletir. Bakır bir ametal örneğidir.",
-        "c": "Metaller genellikle elektriği iyi iletir. Bakır bir metal örneğidir."
+        "a": "K: Ametal, L: Yarımetal, M: Metal",
+        "b": "K: Metal, L: Ametal, M: Yarımetal",
+        "c": "K: Yarımetal, L: Metal, M: Ametal",
+        "d": "K: Ametal, L: Metal, M: Yarımetal"
       },
-      "dogru": "c",
-      "median_time_s": 30,
-      "ipucu": "Seçeneklerde değişen sözcüğe dikkat et.",
+      "dogru": "a",
       "id": "s08.fen.u04.k02.orta.2",
       "kaynak": "YZ taslağı (kazanım: F.8.4.1.2)",
       "zorluk": "orta"
     },
     {
-      "soru": "Bu örnek en çok hangi başlıkla ilgilidir? Silisyum bazı özellikleriyle metallere, bazılarıyla ametallere benzer. Bu yüzden yarı metal sınıfında yer alır.",
+      "soru": "Günlük hayatta kullanılan çaydanlık tabanı, bakır tel ve demir çubuk gibi eşyaların yapımında kullanılan elementlerin ortak sınıfı periyodik tabloda hangisidir?",
+      "median_time_s": 45,
+      "ipucu": "Bu eşyalar sağlamdır ve bükülebilir yapıdadır.",
+      "aciklama": "Verilen eşyalar metallerden yapılır çünkü metaller tel ve levha haline getirilebilir. Ametal veya yarımetal oldukları düşüncesi yanlıştır.",
+      "bilissel": "uygulama",
       "secenekler": {
-        "a": "Doğal ayraçlar",
-        "b": "Periyodik tablonun düzeni",
-        "c": "Element sınıfları"
+        "a": "Yarımetaller",
+        "b": "Soygazlar",
+        "c": "Ametaller",
+        "d": "Metaller"
       },
-      "dogru": "c",
-      "median_time_s": 30,
-      "ipucu": "Örneğin hangi kavramı açıkladığını düşün.",
+      "dogru": "d",
       "id": "s08.fen.u04.k02.orta.3",
       "kaynak": "YZ taslağı (kazanım: F.8.4.1.2)",
       "zorluk": "orta"
@@ -46,29 +55,35 @@
   ],
   "kolay_sorular": [
     {
-      "soru": "Eksik sözü seç. Metaller genellikle elektriği iyi iletir. Bakır bir … örneğidir.",
+      "soru": "Periyodik tabloda sağ tarafta yer alan, genellikle mat görünümlü olan ve tel ile levha haline getirilemeyen element sınıfı aşağıdakilerden hangisidir?",
+      "median_time_s": 30,
+      "ipucu": "Bu elementler karbon ve kükürt gibi örnekleri barındırır.",
+      "aciklama": "Doğru cevap ametaldir çünkü ametaller mat ve kırılgandır. Metal oldukları sıkça karıştırılır.",
+      "bilissel": "hatirlama",
       "secenekler": {
-        "a": "yarı metal",
-        "b": "ametal",
-        "c": "metal"
+        "a": "Ametal",
+        "b": "Metal",
+        "c": "Yarımetal",
+        "d": "Soygaz"
       },
-      "dogru": "c",
-      "median_time_s": 20,
-      "ipucu": "Özetteki ilk bilgiye bak.",
+      "dogru": "a",
       "id": "s08.fen.u04.k02.kolay.1",
       "kaynak": "YZ taslağı (kazanım: F.8.4.1.2)",
       "zorluk": "kolay"
     },
     {
-      "soru": "Hangi örnek özetteki bilgiye uygundur?",
+      "soru": "Fiziksel özellikleri bakımından hem metallere hem de ametallere benzeyen element sınıfı hangisidir?",
+      "median_time_s": 30,
+      "ipucu": "İsimlerinde yarı kelimesini barındıran ara gruptur.",
+      "aciklama": "Bu grup yarımetallerdir. Metaller ve ametaller arasında köprü görevi görürler.",
+      "bilissel": "anlama",
       "secenekler": {
-        "a": "Silisyum bazı özellikleriyle metallere, bazılarıyla ametallere benzer. Bu yüzden yarı metal sınıfında yer alır.",
-        "b": "Silisyum bazı özellikleriyle metallere, bazılarıyla ametallere benzer. Bu yüzden metal sınıfında yer alır.",
-        "c": "Silisyum bazı özellikleriyle metallere, bazılarıyla ametallere benzer. Bu yüzden soy gaz sınıfında yer alır."
+        "a": "Metaller",
+        "b": "Soygazlar",
+        "c": "Yarımetaller",
+        "d": "Ametaller"
       },
-      "dogru": "a",
-      "median_time_s": 20,
-      "ipucu": "Örnekteki sonucu hatırla.",
+      "dogru": "c",
       "id": "s08.fen.u04.k02.kolay.2",
       "kaynak": "YZ taslağı (kazanım: F.8.4.1.2)",
       "zorluk": "kolay"
@@ -77,8 +92,8 @@
   "node_id": "s08.fen.u04.k02",
   "uretim": "llm",
   "dogrulandi": false,
-  "model": "GPT-6",
-  "olusturma": "2026-12-19T16:45:38.740654+00:00",
+  "model": "gemini-3.5-flash-lite",
+  "olusturma": "2026-12-19T18:18:53.091973+00:00",
   "ozet_kaynak": "YZ taslağı (kazanım: F.8.4.1.2)",
   "video": null
 }

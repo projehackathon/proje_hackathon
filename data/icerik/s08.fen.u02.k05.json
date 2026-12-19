@@ -1,44 +1,53 @@
 {
-  "ozet": "Aa genotipli bir bireyin üreme hücreleri bu gen için A veya a taşır. Aa ile Aa çaprazlandığında AA, Aa, aA ve aa olasılıkları eşittir. aa olasılığı %25 olur.",
+  "ozet": "Karakter çaprazlamaları, anne ve babaya ait genetik özelliklerin yavrulara aktarım olasılıklarını hesaplamamızı sağlar. Örneğin bezelyelerde mor çiçek rengi geninin beyaz renge baskın olması, çaprazlama sonuçlarında belirli oranlar elde etmemize imkan tanır. Öğrencilerin en sık yaptığı hata, olasılık sonuçlarını kesin birer sonuç gibi düşünmek ve her doğumda oranların sıfırdan başlamadığını unutmaktır.",
   "sorular": [
     {
-      "soru": "Boşluğu hangi ifade tamamlar? Aa ile Aa çaprazlandığında AA, Aa, aA ve aa olasılıkları eşittir. aa olasılığı … olur.",
+      "soru": "Saf döl mor çiçekli iki bezelyenin çaprazlanması sonucunda oluşabilecek bezelyelerin fenotip ve genotip oranları hakkında ne söylenebilir?",
+      "median_time_s": 75,
+      "ipucu": "Saf döl bireylerin oluşturacağı gamet çeşitliliğini ve birleşimlerini düşün.",
+      "aciklama": "Saf döl mor çiçekli bireyler (AA x AA) çaprazlandığında tüm yavrular hem genotip hem fenotip olarak %100 saf döl mor çiçekli olur. Yaygın hata, tüm çaprazlama sonuçlarında mutlaka melez bireylerin oluşacağını varsaymaktır.",
+      "bilissel": "uygulama",
       "secenekler": {
-        "a": "%25",
-        "b": "%50",
-        "c": "%75"
+        "a": "Yavruların tamamı melez döl mor çiçekli olur.",
+        "b": "Yavruların tamamı saf döl mor çiçekli olur.",
+        "c": "Yavruların yarısı saf döl, yarısı melez olur.",
+        "d": "Yavruların %25i beyaz çiçekli olma riski taşır."
       },
-      "dogru": "a",
-      "median_time_s": 35,
-      "ipucu": "Önce verilen durumu incele. Konu: Tek karakter çaprazlaması.",
+      "dogru": "b",
       "id": "s08.fen.u02.k05.orta.1",
       "kaynak": "YZ taslağı (kazanım: F.8.2.2.2)",
       "zorluk": "orta"
     },
     {
-      "soru": "Hangi ifade doğrudur?",
+      "soru": "Bir araştırmacı, düz tohumlu bir bezelye ile buruşuk tohumlu bir bezelyeyi çaprazladığında birinci kuşakta oluşan tüm yavruların düz tohumlu olduğunu gözlemliyor. Bu sonuca göre hangi çıkarım yapılabilir?",
+      "median_time_s": 90,
+      "ipucu": "Buruşuk tohum özelliğinin yavrulaarda gizli kalması baskınlık durumunu açıklar.",
+      "aciklama": "Biri düz diğeri buruşuk iki saf karakterin çaprazlanmasıyla tüm yavruların düz olması, düz tohum özelliğinin buruşuk tohuma baskın olduğunu gösterir. Yaygın hata, buruşuk geninin yok olduğunu düşünmektir.",
+      "bilissel": "analiz",
       "secenekler": {
-        "a": "Aa genotipli bir bireyin üreme hücreleri bu gen için yalnızca baskın aleli taşır.",
-        "b": "Aa genotipli bir bireyin üreme hücreleri bu gen için her zaman iki aleli birlikte taşır.",
-        "c": "Aa genotipli bir bireyin üreme hücreleri bu gen için A veya a taşır."
+        "a": "Buruşuk tohum geni sonraki kuşaklarda tamamen kaybolmuştur.",
+        "b": "Düz tohumlu ata bezelye kesinlikle melez döl genotiptedir.",
+        "c": "Düz tohum özelliği buruşuk tohum özelliğine baskındır.",
+        "d": "Yavruların genotipinde sadece homozigot özellikler yer alır."
       },
       "dogru": "c",
-      "median_time_s": 30,
-      "ipucu": "Seçeneklerde değişen sözcüğe dikkat et.",
       "id": "s08.fen.u02.k05.orta.2",
       "kaynak": "YZ taslağı (kazanım: F.8.2.2.2)",
       "zorluk": "orta"
     },
     {
-      "soru": "Bu örnek en çok hangi başlıkla ilgilidir? Aa ile Aa çaprazlandığında AA, Aa, aA ve aa olasılıkları eşittir. aa olasılığı %25 olur.",
+      "soru": "Melez döl iki sarı tohumlu bezelye çaprazlandığında elde edilen 100 adet yavrudan 75 tanesinin sarı, 25 tanesinin ise yeşil olduğu tespit ediliyor. Bu veriler incelendiğinde aşağıdakilerden hangisi doğrudur?",
+      "median_time_s": 90,
+      "ipucu": "3'e 1 fenotip oranı veren çaprazlama tipini hatırla.",
+      "aciklama": "Melez iki bireyin çaprazlanmasında %75 baskın, %25 çekinik fenotip oranı elde edilir ve bu durum olasılık ilkelerine uygundur. Yaygın hata, bu oranların her 4 yavrudan kesinlikle 1inin yeşil olacağı anlamına geldiğini sanmaktır.",
+      "bilissel": "analiz",
       "secenekler": {
-        "a": "Modifikasyon",
-        "b": "Genotip ve fenotip",
-        "c": "Tek karakter çaprazlaması"
+        "a": "Yeşil renk geni sadece bu çaprazlama ile ortaya çıkmıştır.",
+        "b": "Sarı tohum özelliği çekinik fenotip olarak aktarılmıştır.",
+        "c": "Elde edilen veriler tek karakter çaprazlama kuralları ile uyumludur.",
+        "d": "Oluşan yavruların tamamının genotipi birbirinin aynısıdır."
       },
       "dogru": "c",
-      "median_time_s": 30,
-      "ipucu": "Örneğin hangi kavramı açıkladığını düşün.",
       "id": "s08.fen.u02.k05.orta.3",
       "kaynak": "YZ taslağı (kazanım: F.8.2.2.2)",
       "zorluk": "orta"
@@ -46,29 +55,35 @@
   ],
   "kolay_sorular": [
     {
-      "soru": "Eksik sözü seç. Aa genotipli bir bireyin üreme hücreleri bu gen için … taşır.",
+      "soru": "Aşağıdakilerden hangisi bir karakter çaprazlamasında kullanılan genotiplerden biri olamaz?",
+      "median_time_s": 45,
+      "ipucu": "Büyük harf baskın, küçük harf çekinik geni temsil eder.",
+      "aciklama": "Genotipler ya iki büyük, ya iki küçük ya da bir büyük ve bir küçük harfle gösterilir; tek bir küçük harf tek başına bir genotipi ifade etmez. Yaygın hata harf kombinasyonlarının rastgele yazılabileceğini düşünmektir.",
+      "bilissel": "hatirlama",
       "secenekler": {
-        "a": "her zaman iki aleli birlikte",
-        "b": "yalnızca baskın aleli",
-        "c": "A veya a"
+        "a": "Tek başına küçük harf",
+        "b": "İki büyük harf yan yana",
+        "c": "Büyük ve küçük harf yan yana",
+        "d": "İki küçük harf yan yana"
       },
-      "dogru": "c",
-      "median_time_s": 20,
-      "ipucu": "Özetteki ilk bilgiye bak.",
+      "dogru": "a",
       "id": "s08.fen.u02.k05.kolay.1",
       "kaynak": "YZ taslağı (kazanım: F.8.2.2.2)",
       "zorluk": "kolay"
     },
     {
-      "soru": "Hangi örnek özetteki bilgiye uygundur?",
+      "soru": "Aşağıdaki genotip çiftlerinden hangisi kesinlikle melez döl bir karakteri temsil eder?",
+      "median_time_s": 50,
+      "ipucu": "Melez kelimesi farklı genlerin bir arada bulunmasını ifade eder.",
+      "aciklama": "Biri baskın diğeri çekinik iki farklı allelden oluşan genotipler melez döl olarak adlandırılır. Yaygın hata saf döl ile melez döl kavramlarının harf büyüklüklerine dikkat edilmeden karıştırılmasıdır.",
+      "bilissel": "anlama",
       "secenekler": {
-        "a": "Aa ile Aa çaprazlandığında AA, Aa, aA ve aa olasılıkları eşittir. aa olasılığı %25 olur.",
-        "b": "Aa ile Aa çaprazlandığında AA, Aa, aA ve aa olasılıkları eşittir. aa olasılığı %50 olur.",
-        "c": "Aa ile Aa çaprazlandığında AA, Aa, aA ve aa olasılıkları eşittir. aa olasılığı %75 olur."
+        "a": "Saf döl baskın olan yapı",
+        "b": "Biri büyük diğeri küçük harf",
+        "c": "Aynı boyuttaki iki büyük harf",
+        "d": "Aynı boyuttaki iki küçük harf"
       },
-      "dogru": "a",
-      "median_time_s": 20,
-      "ipucu": "Örnekteki sonucu hatırla.",
+      "dogru": "b",
       "id": "s08.fen.u02.k05.kolay.2",
       "kaynak": "YZ taslağı (kazanım: F.8.2.2.2)",
       "zorluk": "kolay"
@@ -77,8 +92,8 @@
   "node_id": "s08.fen.u02.k05",
   "uretim": "llm",
   "dogrulandi": false,
-  "model": "GPT-6",
-  "olusturma": "2026-12-19T16:45:38.702349+00:00",
+  "model": "gemini-3.5-flash-lite",
+  "olusturma": "2026-12-19T18:13:07.414533+00:00",
   "ozet_kaynak": "YZ taslağı (kazanım: F.8.2.2.2)",
   "video": null
 }

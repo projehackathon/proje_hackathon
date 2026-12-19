@@ -1,44 +1,53 @@
 {
-  "ozet": "Limon suyunun içerdiği sitrik asit ona asidik özellik verir. Karbonatın sudaki çözeltisi hafif bazik özellik gösterir.",
+  "ozet": "Asitler ve bazlar, günlük yaşamımızda yediğimiz gıdalardan temizlik malzemelerine kadar pek çok alanda karşımıza çıkan iki önemli kimyasal maddedir. Örneğin, limon suyu ekşi tadı sayesinde asitlere günlük hayatta harika bir örnektir. Öğrenciler genellikle maddelerin tadına bakarak güvenlik önlemi almadan karar verme hatasına düşerler.",
   "sorular": [
     {
-      "soru": "Boşluğu hangi ifade tamamlar? Karbonatın sudaki çözeltisi hafif … özellik gösterir.",
+      "soru": "Laboratuvarda eline limon sıkan Ayşe, elinde hafif bir karıncalanma hissediyor ve bu maddenin tadının ekşi olduğunu biliyor. Buna göre Ayşe'nin incelediği limon suyu hangi madde sınıfına girer?",
+      "median_time_s": 45,
+      "ipucu": "Ekşi tat ve karıncalanma hissi bize maddenin kimyasal yapısı hakkında ne söyler?",
+      "aciklama": "Limon suyu asidik özellik gösterdiği için ekşi tada sahiptir ve cildi tahriş edebilir; baz olduğu düşüncesi ise yaygın bir yanılgıdır.",
+      "bilissel": "uygulama",
       "secenekler": {
-        "a": "nötr",
-        "b": "bazik",
-        "c": "asidik"
+        "a": "Asit",
+        "b": "Baz",
+        "c": "Tuz",
+        "d": "Nötr madde"
       },
-      "dogru": "b",
-      "median_time_s": 35,
-      "ipucu": "Önce verilen durumu incele. Konu: Günlük hayatta asit ve baz.",
+      "dogru": "a",
       "id": "s08.fen.u04.k06.orta.1",
       "kaynak": "YZ taslağı (kazanım: F.8.4.4.2)",
       "zorluk": "orta"
     },
     {
-      "soru": "Hangi ifade doğrudur?",
+      "soru": "Aşağıdaki tabloda bazı günlük yaşam maddeleri ve özellikleri verilmiştir: Süt (ekşi tat verir), Sabun (ele kayganlık hissi verir), Sirke (pH değeri 7'den küçüktür). Bu bilgilere dayanarak maddelerin sınıflandırılması hangi seçenekte doğru verilmiştir?",
+      "median_time_s": 60,
+      "ipucu": "Ele kayganlık hissi veren maddelerin hangi sınıfa ait olduğunu hatırlayalım.",
+      "aciklama": "Süt ve sirke asit özellik gösterirken sabun baz özellik gösterir; tüm ekşi tatların baz olduğu düşüncesi yanlıştır.",
+      "bilissel": "analiz",
       "secenekler": {
-        "a": "Limon suyunun içerdiği sitrik asit ona asidik özellik verir.",
-        "b": "Limon suyunun içerdiği sitrik asit ona nötr özellik verir.",
-        "c": "Limon suyunun içerdiği sitrik asit ona bazik özellik verir."
+        "a": "Süt: Asit, Sabun: Asit, Sirke: Baz",
+        "b": "Süt: Baz, Sabun: Baz, Sirke: Asit",
+        "c": "Süt: Asit, Sabun: Baz, Sirke: Asit",
+        "d": "Süt: Baz, Sabun: Asit, Sirke: Baz"
       },
-      "dogru": "a",
-      "median_time_s": 30,
-      "ipucu": "Seçeneklerde değişen sözcüğe dikkat et.",
+      "dogru": "c",
       "id": "s08.fen.u04.k06.orta.2",
       "kaynak": "YZ taslağı (kazanım: F.8.4.4.2)",
       "zorluk": "orta"
     },
     {
-      "soru": "Bu örnek en çok hangi başlıkla ilgilidir? Karbonatın sudaki çözeltisi hafif bazik özellik gösterir.",
+      "soru": "Evde temizlik yaparken kullanılan çamaşır suyunun ele kayganlık hissi verdiği ve cam yüzeyleri parlattığı gözlenmiştir. Bu gözleme göre çamaşır suyu ile ilgili aşağıdakilerden hangisi söylenebilir?",
+      "median_time_s": 50,
+      "ipucu": "Kayganlık hissi veren temizlik maddeleri genellikle hangi gruptadır?",
+      "aciklama": "Çamaşır suyu bazik karakterli bir maddedir ve ele kayganlık hissi verir; asit olduğu düşüncesi temizlik maddelerinin hepsinin aynı grupta sanılmasından kaynaklanır.",
+      "bilissel": "uygulama",
       "secenekler": {
-        "a": "Günlük hayatta asit ve baz",
-        "b": "Asit yağmuru",
-        "c": "Periyodik tablonun düzeni"
+        "a": "Asidik özellik gösterir.",
+        "b": "Bazik özellik gösterir.",
+        "c": "Saf sudur ve nötrdür.",
+        "d": "Tuz sınıfı bir maddedir."
       },
-      "dogru": "a",
-      "median_time_s": 30,
-      "ipucu": "Örneğin hangi kavramı açıkladığını düşün.",
+      "dogru": "b",
       "id": "s08.fen.u04.k06.orta.3",
       "kaynak": "YZ taslağı (kazanım: F.8.4.4.2)",
       "zorluk": "orta"
@@ -46,29 +55,35 @@
   ],
   "kolay_sorular": [
     {
-      "soru": "Eksik sözü seç. Limon suyunun içerdiği sitrik asit ona … özellik verir.",
+      "soru": "Aşağıdaki günlük yaşam maddelerinden hangisi asit özelliği gösterir?",
+      "median_time_s": 30,
+      "ipucu": "Kahvaltıda tükettiğiniz ekşi tatlı gıdaları düşünün.",
+      "aciklama": "Domates suyu asit özellik gösterir; sabun, diş macunu ve çamaşır suyu ise bazdır.",
+      "bilissel": "hatirlama",
       "secenekler": {
-        "a": "nötr",
-        "b": "bazik",
-        "c": "asidik"
+        "a": "Sabun",
+        "b": "Domates suyu",
+        "c": "Diş macunu",
+        "d": "Çamaşır suyu"
       },
-      "dogru": "c",
-      "median_time_s": 20,
-      "ipucu": "Özetteki ilk bilgiye bak.",
+      "dogru": "b",
       "id": "s08.fen.u04.k06.kolay.1",
       "kaynak": "YZ taslağı (kazanım: F.8.4.4.2)",
       "zorluk": "kolay"
     },
     {
-      "soru": "Hangi örnek özetteki bilgiye uygundur?",
+      "soru": "Günlük hayatta kullandığımız bazik maddeler arasında aşağıdakilerden hangisi yer alır?",
+      "median_time_s": 30,
+      "ipucu": "Temizlikte veya kişisel bakımda kullanılan kayganlık veren maddelere odaklanın.",
+      "aciklama": "Sabun bazik bir maddedir; elma suyu, portakal suyu ve gazoz ise asit içerir.",
+      "bilissel": "anlama",
       "secenekler": {
-        "a": "Karbonatın sudaki çözeltisi hafif nötr özellik gösterir.",
-        "b": "Karbonatın sudaki çözeltisi hafif asidik özellik gösterir.",
-        "c": "Karbonatın sudaki çözeltisi hafif bazik özellik gösterir."
+        "a": "Elma suyu",
+        "b": "Sabun",
+        "c": "Portakal suyu",
+        "d": "Gazoz"
       },
-      "dogru": "c",
-      "median_time_s": 20,
-      "ipucu": "Örnekteki sonucu hatırla.",
+      "dogru": "b",
       "id": "s08.fen.u04.k06.kolay.2",
       "kaynak": "YZ taslağı (kazanım: F.8.4.4.2)",
       "zorluk": "kolay"
@@ -77,8 +92,8 @@
   "node_id": "s08.fen.u04.k06",
   "uretim": "llm",
   "dogrulandi": false,
-  "model": "GPT-6",
-  "olusturma": "2026-12-19T16:45:38.743876+00:00",
+  "model": "gemini-3.5-flash-lite",
+  "olusturma": "2026-12-19T18:19:46.993979+00:00",
   "ozet_kaynak": "YZ taslağı (kazanım: F.8.4.4.2)",
   "video": null
 }

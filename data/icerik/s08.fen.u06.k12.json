@@ -1,44 +1,53 @@
 {
-  "ozet": "Bir kaynak yenilenme hızından daha hızlı tüketilirse miktarı azalır. Bir gölden her yıl girenden daha fazla su çekilmesi uzun vadede su kıtlığı riski yaratır.",
+  "ozet": "Kaynakların tasarruflu kullanılmaması, gelecekte enerji sıkıntısına ve çevre kirliliğine yol açar. Örneğin, evde kullanılmayan lambaların açık bırakılması fosil yakıtların hızla tükenmesine neden olur. En sık yapılan hata, enerjinin hiç bitmeyeceğini varsayarak günlük alışkanlıkları değiştirmemektir.",
   "sorular": [
     {
-      "soru": "Boşluğu hangi ifade tamamlar? Bir gölden her yıl girenden daha fazla su çekilmesi uzun vadede … riski yaratır.",
+      "soru": "Bir okulun son iki aydaki elektrik tüketim verileri incelendiğinde, teneffüslerde tüm koridor ışıklarının açık bırakıldığı ve sınıflardaki akıllı tahtaların bekleme modunda unutulduğu tespit edilmiştir. Bu durumun devam etmesi gelecekte hangi sorunun ortaya çıkmasına doğrudan zemin hazırlar?",
+      "median_time_s": 75,
+      "ipucu": "Enerji kaynaklarının hızla tükenmesi ve ekonomik zorluklar bir arada düşünülmelidir.",
+      "aciklama": "A şıkkı, enerji israfının kaynakları tüketerek gelecekte maliyet ve yokluk sorunlarına yol açacağını açıklar. C şıkkı ise yaygın bir yanılgı olarak sadece hava kirliliğine odaklanır ancak asıl sorun kaynakların tükenmesidir.",
+      "bilissel": "analiz",
       "secenekler": {
-        "a": "daha yüksek su seviyesi",
-        "b": "su kıtlığı",
-        "c": "kalıcı su fazlası"
+        "a": "Fosil yakıt rezervlerinin erken tükenmesi ve enerji maliyetlerinin artması",
+        "b": "Yenilenebilir enerji kaynaklarının tamamen ortadan kalkması",
+        "c": "Atık miktarının azalmasıyla birlikte geri dönüşümün hızlanması",
+        "d": "Su döngüsünün yavaşlaması ve iklimlerin aniden tamamen değişmesi"
       },
-      "dogru": "b",
-      "median_time_s": 35,
-      "ipucu": "Önce verilen durumu incele. Konu: Kaynakların sürdürülebilirliği.",
+      "dogru": "a",
       "id": "s08.fen.u06.k12.orta.1",
       "kaynak": "YZ taslağı (kazanım: F.8.6.4.5)",
       "zorluk": "orta"
     },
     {
-      "soru": "Hangi ifade doğrudur?",
+      "soru": "Belediye tarafından yapılan bir araştırmada, bir mahallede muslukların tamir edilmemesi sebebiyle ayda ortalama 5000 litre temiz suyun boşa akıtıldığı belirlenmiştir. Bu israfın önlenmemesi durumunda ilerleyen yıllarda yaşanabilecek en olası çevresel ve sosyal problem aşağıdakilerden hangisidir?",
+      "median_time_s": 70,
+      "ipucu": "Su kaynaklarının sınırlı olduğu gerçeğini göz önünde bulundurunuz.",
+      "aciklama": "B şıkkı, tatlı su kaynaklarının azalmasıyla ortaya çıkacak kıtlık sorununu doğru vurgular. C şıkkı yanlıştır çünkü su israfı enerji üretimini artırmaz, aksine arıtma maliyetlerini yükseltir.",
+      "bilissel": "uygulama",
       "secenekler": {
-        "a": "Bir kaynak yenilenme hızından daha hızlı tüketilirse miktarı sabit kalır.",
-        "b": "Bir kaynak yenilenme hızından daha hızlı tüketilirse miktarı artar.",
-        "c": "Bir kaynak yenilenme hızından daha hızlı tüketilirse miktarı azalır."
+        "a": "Toprağın mineral bakımından çok daha zengin hale gelmesi",
+        "b": "Kişi başına düşen kullanılabilir temiz su miktarının azalması",
+        "c": "Şehirdeki elektrik enerjisi üretim kapasitesinin artması",
+        "d": "Yeraltı su seviyelerinin sürekli olarak yükselmesi"
       },
-      "dogru": "c",
-      "median_time_s": 30,
-      "ipucu": "Seçeneklerde değişen sözcüğe dikkat et.",
+      "dogru": "b",
       "id": "s08.fen.u06.k12.orta.2",
       "kaynak": "YZ taslağı (kazanım: F.8.6.4.5)",
       "zorluk": "orta"
     },
     {
-      "soru": "Bu örnek en çok hangi başlıkla ilgilidir? Bir gölden her yıl girenden daha fazla su çekilmesi uzun vadede su kıtlığı riski yaratır.",
+      "soru": "Bir kasabada kömür ve doğalgaz gibi tükenebilir kaynakların aşırı kullanımı sonucunda hava kirliliği rekor seviyeye ulaşmıştır. Belediye meclisi, bu duruma çözüm bulmak amacıyla bazı kararlar alacaktır. Buna göre, kasabanın geleceğini korumak için hangi karar doğrudan bir çözüm önerisi niteliğindedir?",
+      "median_time_s": 80,
+      "ipucu": "Tükenmeyen ve çevre dostu enerji kaynaklarına yönelmek gerekir.",
+      "aciklama": "D şıkkı, hem hava kirliliğini azaltır hem de fosil kaynak tasarrufu sağlar. A şıkkı ise tüketimi azaltmak yerine sadece maliyeti etkiler.",
+      "bilissel": "analiz",
       "secenekler": {
-        "a": "Elektriklenme çeşitleri",
-        "b": "Topraklama",
-        "c": "Kaynakların sürdürülebilirliği"
+        "a": "Fosil yakıt ithalatını artırarak enerji fiyatlarını ucuzlatmak",
+        "b": "Binalarda ısı yalıtımı yapmaktan vazgeçip daha çok kömür yakmak",
+        "c": "Sanayi tesislerini yerleşim yerlerinin tam ortasına taşımak",
+        "d": "Güneş ve rüzgar enerjisi santrallerinin kurulumunu yaygınlaştırmak"
       },
-      "dogru": "c",
-      "median_time_s": 30,
-      "ipucu": "Örneğin hangi kavramı açıkladığını düşün.",
+      "dogru": "d",
       "id": "s08.fen.u06.k12.orta.3",
       "kaynak": "YZ taslağı (kazanım: F.8.6.4.5)",
       "zorluk": "orta"
@@ -46,29 +55,35 @@
   ],
   "kolay_sorular": [
     {
-      "soru": "Eksik sözü seç. Bir kaynak yenilenme hızından daha hızlı tüketilirse miktarı ….",
+      "soru": "Evimizdeki elektrikli ev aletlerini işimiz bittiğinde fişten çekmek hangi sorunun çözülmesine katkı sağlar?",
+      "median_time_s": 40,
+      "ipucu": "Enerjiyi verimli kullanmak kaynakların ömrünü uzatır.",
+      "aciklama": "C şıkkı doğrudur çünkü enerji tasarrufu kaynakların hızla tükenmesini engeller. B şıkkı yanlıştır çünkü fişten çekmek enerjiyi yok etmez, sadece gereksiz harcamayı önler.",
+      "bilissel": "anlama",
       "secenekler": {
-        "a": "azalır",
-        "b": "sabit kalır",
-        "c": "artar"
+        "a": "Doğal gaz kaynaklarının tamamen tükenmesinin hızlanması",
+        "b": "Evdeki elektrik enerjisinin tamamen yok olup bitmesi",
+        "c": "Elektrik üretiminde kullanılan kaynakların daha uzun süre dayanması",
+        "d": "Hava sıcaklıklarının mevsim normallerinin üzerine çıkması"
       },
-      "dogru": "a",
-      "median_time_s": 20,
-      "ipucu": "Özetteki ilk bilgiye bak.",
+      "dogru": "c",
       "id": "s08.fen.u06.k12.kolay.1",
       "kaynak": "YZ taslağı (kazanım: F.8.6.4.5)",
       "zorluk": "kolay"
     },
     {
-      "soru": "Hangi örnek özetteki bilgiye uygundur?",
+      "soru": "Aşağıdakilerden hangisi enerji kaynaklarının tasarruflu kullanılmamasının sonuçlarından biri değildir?",
+      "median_time_s": 45,
+      "ipucu": "Olumsuz sonuçlar arasında yer almayan durumu bulunuz.",
+      "aciklama": "A şıkkı doğru cevaptır çünkü enerji tasarrufu yapılmaması kaynakların ömrünü uzatmaz, aksine kısaltır. Diğer şıklar olumsuz sonuçlardır.",
+      "bilissel": "hatirlama",
       "secenekler": {
-        "a": "Bir gölden her yıl girenden daha fazla su çekilmesi uzun vadede kalıcı su fazlası riski yaratır.",
-        "b": "Bir gölden her yıl girenden daha fazla su çekilmesi uzun vadede daha yüksek su seviyesi riski yaratır.",
-        "c": "Bir gölden her yıl girenden daha fazla su çekilmesi uzun vadede su kıtlığı riski yaratır."
+        "a": "Enerji kaynaklarının kullanım ömrünün uzaması",
+        "b": "Gelecek nesillerin enerji sıkıntısı yaşaması",
+        "c": "Çevre kirliliğinin artması ve ekosistemin zarar görmesi",
+        "d": "Enerji için harcanan maddi masrafların artması"
       },
-      "dogru": "c",
-      "median_time_s": 20,
-      "ipucu": "Örnekteki sonucu hatırla.",
+      "dogru": "a",
       "id": "s08.fen.u06.k12.kolay.2",
       "kaynak": "YZ taslağı (kazanım: F.8.6.4.5)",
       "zorluk": "kolay"
@@ -77,8 +92,8 @@
   "node_id": "s08.fen.u06.k12",
   "uretim": "llm",
   "dogrulandi": false,
-  "model": "GPT-6",
-  "olusturma": "2026-12-19T16:45:38.783720+00:00",
+  "model": "gemini-3.5-flash-lite",
+  "olusturma": "2026-12-19T18:26:13.847194+00:00",
   "ozet_kaynak": "YZ taslağı (kazanım: F.8.6.4.5)",
   "video": null
 }

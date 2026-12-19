@@ -1,44 +1,53 @@
 {
-  "ozet": "Bitkiler kendi besinlerini üretir. Otla beslenen tavşan tüketicidir. Ölü yaprakları parçalayarak maddelerin toprağa dönmesine yardım eden mantarlar ayrıştırıcı rolündedir.",
+  "ozet": "Besin zinciri, canlıların hayatta kalmak için birbirini tüketmesiyle oluşan enerji akış yoludur. Örneğin çayırda otlayan bir çekirgeyi yiyen kurbağa bu zincirin bir halkasını oluşturur. Öğrenciler genellikle ayrıştırıcıların canlı olmadığını veya üreticilerin sadece büyük ağaçlar olduğunu düşünerek hata yaparlar.",
   "sorular": [
     {
-      "soru": "Boşluğu hangi ifade tamamlar? Ölü yaprakları parçalayarak maddelerin toprağa dönmesine yardım eden mantarlar … rolündedir.",
+      "soru": "Bir ekosistemde gözlemlenen canlıların beslenme ilişkileri incelendiğinde; K canlısının güneş yardımıyla kendi besinini ürettiği, L canlısının doğrudan K ile beslendiği, M canlısının ise bu canlıların atıklarını ve kalıntılarını parçalayarak doğaya döndürdüğü tespit edilmiştir. Buna göre K, L ve M canlıları aşağıdakilerden hangisinde doğru eşleştirilmiştir?",
+      "median_time_s": 75,
+      "ipucu": "Besin zincirinin ilk basamağını kendi besinini üretebilen canlılar oluşturur.",
+      "aciklama": "K kendi besinini ürettiği için üretici, L otçul bir tüketici, M ise ayrıştırıcıdır. En sık yapılan hata tüketicileri üretici sanmaktır.",
+      "bilissel": "analiz",
       "secenekler": {
-        "a": "üretici",
-        "b": "otçul",
-        "c": "ayrıştırıcı"
+        "a": "K: Tüketici, L: Üretici, M: Ayrıştırıcı",
+        "b": "K: Üretici, L: Tüketici, M: Ayrıştırıcı",
+        "c": "K: Ayrıştırıcı, L: Tüketici, M: Üretici",
+        "d": "K: Üretici, L: Ayrıştırıcı, M: Tüketici"
       },
-      "dogru": "c",
-      "median_time_s": 35,
-      "ipucu": "Önce verilen durumu incele. Konu: Besin zinciri.",
+      "dogru": "b",
       "id": "s08.fen.u06.k01.orta.1",
       "kaynak": "YZ taslağı (kazanım: F.8.6.1.1)",
       "zorluk": "orta"
     },
     {
-      "soru": "Hangi ifade doğrudur?",
+      "soru": "Bir laboratuvar ortamında hazırlanan kapalı cam fanus içerisine sırasıyla yeşil bitki, bir çekirge ve bir mantar türü konulmuştur. Bu canlıların besin zinciri basamaklarındaki rollerine göre doğru sıralanması hangi seçenekte verilmiştir?",
+      "median_time_s": 65,
+      "ipucu": "Mantarlar ve bazı bakteriler zincirin en son halkasında yer alır.",
+      "aciklama": "Yeşil bitki üretici, çekirge tüketici, mantar ise ayrıştırıcı görevini üstlenir. Yanlış şıkta mantarlar üretici olarak düşünülmüştür.",
+      "bilissel": "uygulama",
       "secenekler": {
-        "a": "Bitkiler kendi besinlerini üretir. Otla beslenen tavşan tüketicidir.",
-        "b": "Bitkiler kendi besinlerini üretir. Otla beslenen tavşan ayrıştırıcıdır.",
-        "c": "Bitkiler kendi besinlerini üretir. Otla beslenen tavşan üreticidir."
+        "a": "Üretici - Ayrıştırıcı - Tüketici",
+        "b": "Tüketici - Üretici - Ayrıştırıcı",
+        "c": "Üretici - Tüketici - Ayrıştırıcı",
+        "d": "Ayrıştırıcı - Tüketici - Üretici"
       },
-      "dogru": "a",
-      "median_time_s": 30,
-      "ipucu": "Seçeneklerde değişen sözcüğe dikkat et.",
+      "dogru": "c",
       "id": "s08.fen.u06.k01.orta.2",
       "kaynak": "YZ taslağı (kazanım: F.8.6.1.1)",
       "zorluk": "orta"
     },
     {
-      "soru": "Bu örnek en çok hangi başlıkla ilgilidir? Ölü yaprakları parçalayarak maddelerin toprağa dönmesine yardım eden mantarlar ayrıştırıcı rolündedir.",
+      "soru": "Aşağıdaki tabloda bir doğa parkındaki canlı türleri ve beslenme özellikleri verilmiştir. 1. Canlı: Güneş ışığıyla besin üretir. 2. Canlı: Sadece etle beslenir. 3. Canlı: Ölü organizmaları parçalar. Bu tabloya göre 1, 2 ve 3 numaralı canlıların sınıflandırılması hangi seçenekte tam ve doğru olarak verilmiştir?",
+      "median_time_s": 80,
+      "ipucu": "Tablodaki ipuçlarını sırasıyla üretici, tüketici ve ayrıştırıcı kavramlarıyla eşleştirin.",
+      "aciklama": "1 numaralı canlı üretici, 2 numaralı canlı tüketici, 3 numaralı canlı ise ayrıştırıcıdır. Yaygın hata etçil canlıların ayrıştırıcı sanılmasıdır.",
+      "bilissel": "analiz",
       "secenekler": {
-        "a": "Basit makinelerde iş",
-        "b": "Besin zinciri",
-        "c": "Buharlaşma ve soğuma"
+        "a": "1: Tüketici, 2: Üretici, 3: Ayrıştırıcı",
+        "b": "1: Üretici, 2: Tüketici, 3: Ayrıştırıcı",
+        "c": "1: Ayrıştırıcı, 2: Tüketici, 3: Üretici",
+        "d": "1: Tüketici, 2: Ayrıştırıcı, 3: Üretici"
       },
       "dogru": "b",
-      "median_time_s": 30,
-      "ipucu": "Örneğin hangi kavramı açıkladığını düşün.",
       "id": "s08.fen.u06.k01.orta.3",
       "kaynak": "YZ taslağı (kazanım: F.8.6.1.1)",
       "zorluk": "orta"
@@ -46,29 +55,35 @@
   ],
   "kolay_sorular": [
     {
-      "soru": "Eksik sözü seç. Bitkiler kendi besinlerini üretir. Otla beslenen tavşan ….",
+      "soru": "Aşağıdaki canlılardan hangisi besin zincirinde üretici olarak görev yapar?",
+      "median_time_s": 30,
+      "ipucu": "Kendi besinini kendi üretebilen canlıları düşünün.",
+      "aciklama": "Yeşil bitkiler fotosentez yaparak kendi besinlerini üretirler ve üretici grubundadırlar. Diğerleri tüketicidir.",
+      "bilissel": "hatirlama",
       "secenekler": {
-        "a": "tüketicidir",
-        "b": "ayrıştırıcıdır",
-        "c": "üreticidir"
+        "a": "Koyun",
+        "b": "Aslan",
+        "c": "Papatya",
+        "d": "Kartal"
       },
-      "dogru": "a",
-      "median_time_s": 20,
-      "ipucu": "Özetteki ilk bilgiye bak.",
+      "dogru": "c",
       "id": "s08.fen.u06.k01.kolay.1",
       "kaynak": "YZ taslağı (kazanım: F.8.6.1.1)",
       "zorluk": "kolay"
     },
     {
-      "soru": "Hangi örnek özetteki bilgiye uygundur?",
+      "soru": "Doğadaki ölü bitki ve hayvan kalıntılarını parçalayarak maddelerin yeniden doğaya dönmesini sağlayan canlı grubu aşağıdakilerden hangisidir?",
+      "median_time_s": 35,
+      "ipucu": "Bu canlılar genellikle gözle görülemeyecek kadar küçüktür veya mantar türleridir.",
+      "aciklama": "Ayrıştırıcılar ölü organizmaları parçalar. Tüketiciler ise canlı besinlerle beslenir.",
+      "bilissel": "anlama",
       "secenekler": {
-        "a": "Ölü yaprakları parçalayarak maddelerin toprağa dönmesine yardım eden mantarlar ayrıştırıcı rolündedir.",
-        "b": "Ölü yaprakları parçalayarak maddelerin toprağa dönmesine yardım eden mantarlar üretici rolündedir.",
-        "c": "Ölü yaprakları parçalayarak maddelerin toprağa dönmesine yardım eden mantarlar otçul rolündedir."
+        "a": "Üreticiler",
+        "b": "Birincil tüketiciler",
+        "c": "İkincil tüketiciler",
+        "d": "Ayrıştırıcılar"
       },
-      "dogru": "a",
-      "median_time_s": 20,
-      "ipucu": "Örnekteki sonucu hatırla.",
+      "dogru": "d",
       "id": "s08.fen.u06.k01.kolay.2",
       "kaynak": "YZ taslağı (kazanım: F.8.6.1.1)",
       "zorluk": "kolay"
@@ -77,8 +92,8 @@
   "node_id": "s08.fen.u06.k01",
   "uretim": "llm",
   "dogrulandi": false,
-  "model": "GPT-6",
-  "olusturma": "2026-12-19T16:45:38.763925+00:00",
+  "model": "gemini-3.5-flash-lite",
+  "olusturma": "2026-12-19T18:23:52.021157+00:00",
   "ozet_kaynak": "YZ taslağı (kazanım: F.8.6.1.1)",
   "video": null
 }

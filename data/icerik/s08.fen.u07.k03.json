@@ -1,44 +1,53 @@
 {
-  "ozet": "Yüklü bir cismin temassız olarak iletkendeki yükleri ayırmasına etki ile elektriklenme denir. Yüklü bir metal küre nötr küreye değer ve yük aktarılırsa bu dokunma örneğidir.",
+  "ozet": "Elektriklenme çeşitleri sürtünme, dokunma ve etki ile olmak üzere üçe ayrılır ve cisimlerin yük sahibi olmasını sağlar. Örneğin saçımızı plastik tarakla taradığımızda tarağın kağıt parçalarını çekmesi sürtünme ile elektriklenmeye günlük hayattaki en iyi örnektir. En sık yapılan hata ise elektriklenen cisimlerin sadece zıt cins yükleri çektiğini düşünmek, nötr hafif cisimlerin de etki ile çekilebileceğini unutmaktır.",
   "sorular": [
     {
-      "soru": "Boşluğu hangi ifade tamamlar? Yüklü bir metal küre nötr küreye değer ve yük aktarılırsa bu … örneğidir.",
+      "soru": "Laboratuvarda nötr iki iletken küreden K küresi, pozitif yüklü bir çubuğa dokundurulup ayrılıyor. L küresi ise aynı pozitif yüklü çubuğa dokundurulmadan yeterince yaklaştırılıp bu konumda topraklanıyor ve ardından toprak bağlantısı kesilip çubuk uzaklaştırılıyor. Bu işlemler sonucunda K ve L kürelerinin son yük işaretleri sırasıyla aşağıdakilerden hangisi olur?",
+      "median_time_s": 75,
+      "ipucu": "Dokunma ile elektriklenmede cisimler toplam yükü paylaşırken, etki ile elektriklenmede zıt yükle kalıcılenme görülür.",
+      "aciklama": "Dokunma ile elektriklenen K küresi çubukla aynı cins yani pozitif yükle yüklenir. Etki ile elektriklemede ise topraklama yardımıyla L küresi çubuğun işaretinin zıddı olan negatif yükle yüklenir. En yaygın hata L küresinin de dokunma ile yüklendiğini varsaymaktır.",
+      "bilissel": "analiz",
       "secenekler": {
-        "a": "dokunma",
-        "b": "temassız etki",
-        "c": "sürtünme"
+        "a": "Pozitif - Pozitif",
+        "b": "Pozitif - Negatif",
+        "c": "Negatif - Pozitif",
+        "d": "Nötr - Negatif"
       },
-      "dogru": "a",
-      "median_time_s": 35,
-      "ipucu": "Önce verilen durumu incele. Konu: Elektriklenme çeşitleri.",
+      "dogru": "b",
       "id": "s08.fen.u07.k03.orta.1",
       "kaynak": "YZ taslağı (kazanım: F.8.7.1.3)",
       "zorluk": "orta"
     },
     {
-      "soru": "Hangi ifade doğrudur?",
+      "soru": "Yakup, yalıtkan saplı özdeş iki nötr iletken X ve Y kürelerini birbirine dokunur halde tutmaktadır. Negatif yüklü bir iletken küreyi önce X küresine yaklaştırıyor, küreler temas halindeyken X küresini Y'den ayırıyor ve son olarak yüklü cismi uzaklaştırıyor. Bu deneyde X ve Y kürelerinin yük durumu hakkında aşağıdakilerden hangisi söylenebilir?",
+      "median_time_s": 65,
+      "ipucu": "Cisimler temas halindeyken yaklaştırılan cismin yükü diğer uçlara doğru serbest elektronları iter.",
+      "aciklama": "Negatif cisim yaklaştırıldığında serbest elektronlar Y küresine itilir. X küresi pozitif, Y küresi negatif yükle yüklenir. Çoğu öğrenci dokunma bittikten sonra yüklerin tekrar eşit dağılacağını düşünerek her ikisini de nötr sanır.",
+      "bilissel": "uygulama",
       "secenekler": {
-        "a": "Yüklü bir cismin temassız olarak iletkendeki yükleri ayırmasına etki ile elektriklenme denir.",
-        "b": "Yüklü bir cismin temassız olarak iletkendeki yükleri ayırmasına sürtünme ile elektriklenme denir.",
-        "c": "Yüklü bir cismin temassız olarak iletkendeki yükleri ayırmasına dokunma ile elektriklenme denir."
+        "a": "Her ikisi de nötr kalır.",
+        "b": "X ve Y aynı cins yükle yüklenir.",
+        "c": "X pozitif, Y negatif yükle yüklenir.",
+        "d": "X negatif, Y pozitif yükle yüklenir."
       },
-      "dogru": "a",
-      "median_time_s": 30,
-      "ipucu": "Seçeneklerde değişen sözcüğe dikkat et.",
+      "dogru": "c",
       "id": "s08.fen.u07.k03.orta.2",
       "kaynak": "YZ taslağı (kazanım: F.8.7.1.3)",
       "zorluk": "orta"
     },
     {
-      "soru": "Bu örnek en çok hangi başlıkla ilgilidir? Yüklü bir metal küre nötr küreye değer ve yük aktarılırsa bu dokunma örneğidir.",
+      "soru": "Birbirine dokunmakta olan nötr K ve L iletken kürelerine, pozitif yüklü bir X cismi şekildeki gibi K'ye yakın bir yerden yaklaşacak şekilde yaklaştırılıyor. Küreler bu konumdayken aralarındaki bağlantı kesilmeden önce L küresi topraklanıyor. Son durumda L küresinin yük işareti ne olur?",
+      "median_time_s": 60,
+      "ipucu": "Pozitif yükler serbest değildir, hareket edenler sadece serbest elektronlardır.",
+      "aciklama": "Pozitif cisim K'deki elektronları kendine çeker, bu sırada L'de biriken fazla yükler toprak bağlantısıyla nötrlenir ve L nötr kalır. En sık yapılan hata L'nin de pozitif yüklendiğini düşünmektir.",
+      "bilissel": "analiz",
       "secenekler": {
-        "a": "Elektriklenme çeşitleri",
-        "b": "Statik elektrik",
-        "c": "Atıkların ayrılması"
+        "a": "Pozitif",
+        "b": "Negatif",
+        "c": "Nötr",
+        "d": "Önce pozitif sonra nötr"
       },
-      "dogru": "a",
-      "median_time_s": 30,
-      "ipucu": "Örneğin hangi kavramı açıkladığını düşün.",
+      "dogru": "c",
       "id": "s08.fen.u07.k03.orta.3",
       "kaynak": "YZ taslağı (kazanım: F.8.7.1.3)",
       "zorluk": "orta"
@@ -46,29 +55,35 @@
   ],
   "kolay_sorular": [
     {
-      "soru": "Eksik sözü seç. Yüklü bir cismin temassız olarak iletkendeki yükleri ayırmasına … denir.",
+      "soru": "Plastik bir kalemi saçımıza sürttüğümüzde küçük kağıt parçalarını çektiğini gözlemleriz. Bu olay hangi elektriklenme çeşidine örnektir?",
+      "median_time_s": 30,
+      "ipucu": "İki yalıtkan cismin birbirine sürtülmesiyle gerçekleşen yük alışverişidir.",
+      "aciklama": "Plastik kalemin saçımıza sürtülmesi sürtünme ile elektriklenmedir. Dokunma veya etki ile elektriklenme değildir.",
+      "bilissel": "hatirlama",
       "secenekler": {
-        "a": "etki ile elektriklenme",
-        "b": "sürtünme ile elektriklenme",
-        "c": "dokunma ile elektriklenme"
+        "a": "Sürtünme ile elektriklenme",
+        "b": "Dokunma ile elektriklenme",
+        "c": "Etki ile elektriklenme",
+        "d": "Topraklama ile elektriklenme"
       },
       "dogru": "a",
-      "median_time_s": 20,
-      "ipucu": "Özetteki ilk bilgiye bak.",
       "id": "s08.fen.u07.k03.kolay.1",
       "kaynak": "YZ taslağı (kazanım: F.8.7.1.3)",
       "zorluk": "kolay"
     },
     {
-      "soru": "Hangi örnek özetteki bilgiye uygundur?",
+      "soru": "Yüklü bir iletken kürenin, nötr başka bir iletken küreye fiziksel olarak temas etmesiyle gerçekleşen elektriklenme türü aşağıdakilerden hangisidir?",
+      "median_time_s": 35,
+      "ipucu": "Cisimlerin birbirine değmesi esasına dayanır.",
+      "aciklama": "Fiziksel temas ile yük paylaşımının olduğu yöntem dokunma ile elektriklenmedir. Sürtünme ve etki temas gerektirmez.",
+      "bilissel": "anlama",
       "secenekler": {
-        "a": "Yüklü bir metal küre nötr küreye değer ve yük aktarılırsa bu sürtünme örneğidir.",
-        "b": "Yüklü bir metal küre nötr küreye değer ve yük aktarılırsa bu dokunma örneğidir.",
-        "c": "Yüklü bir metal küre nötr küreye değer ve yük aktarılırsa bu temassız etki örneğidir."
+        "a": "Etki ile elektriklenme",
+        "b": "Sürtünme ile elektriklenme",
+        "c": "Dokunma ile elektriklenme",
+        "d": "Manyetik elektriklenme"
       },
-      "dogru": "b",
-      "median_time_s": 20,
-      "ipucu": "Örnekteki sonucu hatırla.",
+      "dogru": "c",
       "id": "s08.fen.u07.k03.kolay.2",
       "kaynak": "YZ taslağı (kazanım: F.8.7.1.3)",
       "zorluk": "kolay"
@@ -77,8 +92,8 @@
   "node_id": "s08.fen.u07.k03",
   "uretim": "llm",
   "dogrulandi": false,
-  "model": "GPT-6",
-  "olusturma": "2026-12-19T16:45:38.788520+00:00",
+  "model": "gemini-3.5-flash-lite",
+  "olusturma": "2026-12-19T18:27:47.567966+00:00",
   "ozet_kaynak": "YZ taslağı (kazanım: F.8.7.1.3)",
   "video": null
 }

@@ -1,44 +1,53 @@
 {
-  "ozet": "Cam, boya ve gübre üretimi kimya sanayisi ile ilişkilidir. Türkiye’deki cam üretiminin zamanla nasıl değiştiğini anlamak için yıllara göre üretim verileri kullanılır.",
+  "ozet": "Kimya endüstrisi, hammaddeleri işleyerek hayatımızı kolaylaştıran ürünler üreten ve ülkemizin ekonomik büyümesinde kritik rol oynayan stratejik bir sektördür. Örneğin, günlük hayatta kullandığımız deterjanlar, ilaçlar ve plastik malzemeler bu endüstrinin fabrikalarında üretilir. Sık yapılan bir hata, kimya endüstrisinin sadece büyük kimyasal laboratuvarlardan ibaret olduğunu sanmak ve ülkemizde bu alandaki tüm ham maddelerin tamamen yerli kaynaklardan karşılandığını düşünmektir.",
   "sorular": [
     {
-      "soru": "Boşluğu hangi ifade tamamlar? Türkiye’deki cam üretiminin zamanla nasıl değiştiğini anlamak için … kullanılır.",
+      "soru": "Zeynep, Türkiye'deki kimya endüstrisinin gelişimini araştırırken geçmişte dışa bağımlı olduğumuz bazı ürünlerin zamanla ülkemizde üretilmeye başlandığını fark etmiştir. Bu durum ülkemizde kimya endüstrisinin ilerlediğini gösterir. Buna göre, Türkiye'de kimya endüstrisinin gelişim sürecine katkı sağlayan en önemli adımlardan biri aşağıdakilerden hangisidir?",
+      "median_time_s": 50,
+      "ipucu": "Ülkemizde hammadde üretimini ve AR-GE çalışmalarını destekleyen kurumları hatırlayın.",
+      "aciklama": "Doğru cevap b seçeneğidir çünkü TÜBİTAK ve üniversite-sanayi iş birlikleri kimyasal üretimde yerlileşmeyi sağlamıştır. Yanlış şıklar ise ithalatın her zaman üretimi durdurduğu gibi genellemeler içerir.",
+      "bilissel": "uygulama",
       "secenekler": {
-        "a": "yıllara göre üretim verileri",
-        "b": "günlük hava tahmini",
-        "c": "tek bir ürün fotoğrafı"
+        "a": "Kimyasal ham maddelerin tamamının ithalat yoluyla dışarıdan hazır olarak getirilmesi",
+        "b": "AR-GE merkezlerinin açılması ve yerli üretim tesislerinin sayısının artırılması",
+        "c": "Kimya alanındaki fabrikaların sadece büyük şehirlerin merkezlerinde toplanması",
+        "d": "Üretim süreçlerinde teknolojik yeniliklerin tamamen dış ülkelerden transfer edilmesi"
       },
-      "dogru": "a",
-      "median_time_s": 35,
-      "ipucu": "Önce verilen durumu incele. Konu: Türkiye’de kimya sanayisi.",
+      "dogru": "b",
       "id": "s08.fen.u04.k16.orta.1",
       "kaynak": "YZ taslağı (kazanım: F.8.4.6.1)",
       "zorluk": "orta"
     },
     {
-      "soru": "Hangi ifade doğrudur?",
+      "soru": "Bir araştırmacı, Cumhuriyet'in ilk yıllarından günümüze Türkiye'deki kimya endüstrisinin üretim kapasitesini incelemiş ve şu verilere ulaşmıştır: 1930'lu yıllarda temel kimyasallar (sabun, cam vb.) kısıtlı üretilirken; günümüzde petrokimya, ilaç, boya ve kozmetik gibi pek çok farklı alt sektörde üretim yapılmaktadır. Verilen bu bilgilere göre kimya endüstrisinin gelişimiyle ilgili aşağıdakilerden hangisine ulaşılabilir?",
+      "median_time_s": 65,
+      "ipucu": "Üretim çeşitliliğinin zaman içerisindeki değişimine odaklanın.",
+      "aciklama": "Doğru cevap c seçeneğidir çünkü verilen veriler çeşitliliğin ve kapasitenin zamanla arttığını gösterir. Yaygın hata ise gelişimin sadece tek bir alanda gerçekleştiğini düşünmektir.",
+      "bilissel": "analiz",
       "secenekler": {
-        "a": "Cam, boya ve gübre üretimi kimya sanayisi ile ilişkilidir.",
-        "b": "Cam, boya ve gübre üretimi astronomi ile ilişkilidir.",
-        "c": "Cam, boya ve gübre üretimi haritacılık ile ilişkilidir."
+        "a": "Geçmişte üretilen ürün çeşidi günümüzdekine göre çok daha fazladır",
+        "b": "Kimya sektörü sadece ilk yıllarda devlet destekli olarak çalışmıştır",
+        "c": "Zamanla üretim çeşitliliği artmış ve farklı alt sektörler ortaya çıkmıştır",
+        "d": "Ülkemizdeki kimya fabrikaları günümüzde üretim faaliyetlerini tamamen durdurmuştur"
       },
-      "dogru": "a",
-      "median_time_s": 30,
-      "ipucu": "Seçeneklerde değişen sözcüğe dikkat et.",
+      "dogru": "c",
       "id": "s08.fen.u04.k16.orta.2",
       "kaynak": "YZ taslağı (kazanım: F.8.4.6.1)",
       "zorluk": "orta"
     },
     {
-      "soru": "Bu örnek en çok hangi başlıkla ilgilidir? Türkiye’deki cam üretiminin zamanla nasıl değiştiğini anlamak için yıllara göre üretim verileri kullanılır.",
+      "soru": "Efe, okul ödevi için Türkiye'deki kimya endüstrisinin gelişim aşamalarını araştırırken MKEK (Makina ve Kimya Endüstrisi Kurumu) ve Petkim gibi kuruluşların sektöre etkilerini incelemiştir. Efe bu araştırmada aşağıdaki sorulardan hangisine yanıt aramış olamaz?",
+      "median_time_s": 45,
+      "ipucu": "Kurumların tarihsel süreçteki rolleri ile ilgili olmayan seçeneği bulun.",
+      "aciklama": "Doğru cevap a seçeneğidir çünkü kimya endüstrisinin gelişimi geçmişten günümüze incelenirken sanatsal faaliyetler bu konunun kapsamına girmez. Diğer seçenekler doğrudan endüstriyel gelişimle ilgilidir.",
+      "bilissel": "analiz",
       "secenekler": {
-        "a": "Buharlaşma ve soğuma",
-        "b": "Türkiye’de kimya sanayisi",
-        "c": "Makine tasarımı"
+        "a": "Kimya endüstrisinin geleneksel el sanatları üzerindeki estetik etkileri nelerdir",
+        "b": "Ülkemizde petrokimya alanındaki ilk büyük tesisler hangi dönemde kurulmuştur",
+        "c": "Geçmişten bugüne kimya sektöründe yaşanan teknolojik gelişmeler nelerdir",
+        "d": "Yerli kimya sanayisinin gelişiminde hangi stratejik kurumlar öncülük etmiştir"
       },
-      "dogru": "b",
-      "median_time_s": 30,
-      "ipucu": "Örneğin hangi kavramı açıkladığını düşün.",
+      "dogru": "a",
       "id": "s08.fen.u04.k16.orta.3",
       "kaynak": "YZ taslağı (kazanım: F.8.4.6.1)",
       "zorluk": "orta"
@@ -46,29 +55,35 @@
   ],
   "kolay_sorular": [
     {
-      "soru": "Eksik sözü seç. Cam, boya ve gübre üretimi … ile ilişkilidir.",
+      "soru": "Geçmişten günümüze Türkiye'deki kimya endüstrisinin gelişimini araştıran bir öğrenci, ülkemizde kimya alanındaki ilk yatırımların daha çok hangi alanlarda yoğunlaştığını öğrenmek istemektedir. Aşağıdakilerden hangisi bu dönemde kurulan ilk tesislerin faaliyet alanlarından biridir?",
+      "median_time_s": 30,
+      "ipucu": "Temel tüketim ve temizlik maddelerinin üretimini hatırlayın.",
+      "aciklama": "Doğru cevap d seçeneğidir çünkü ilk dönem kimya yatırımları temel ihtiyaçlar olan sabun, cam ve şeker üretimi üzerine kurulmuştur. Yanlış şıklar ise daha modern ve ileri teknoloji gerektiren alanlardır.",
+      "bilissel": "hatirlama",
       "secenekler": {
-        "a": "astronomi",
-        "b": "haritacılık",
-        "c": "kimya sanayisi"
+        "a": "Gelişmiş uzay aracı yakıtları üretimi",
+        "b": "Nanoteknolojik akıllı kumaş üretimi",
+        "c": "Yapay organ ve biyo-malzeme üretimi",
+        "d": "Temel maddeler olan sabun ve cam üretimi"
       },
-      "dogru": "c",
-      "median_time_s": 20,
-      "ipucu": "Özetteki ilk bilgiye bak.",
+      "dogru": "d",
       "id": "s08.fen.u04.k16.kolay.1",
       "kaynak": "YZ taslağı (kazanım: F.8.4.6.1)",
       "zorluk": "kolay"
     },
     {
-      "soru": "Hangi örnek özetteki bilgiye uygundur?",
+      "soru": "Türkiye'de kimya endüstrisinin gelişim sürecini inceleyen bir kişi, günümüzdeki fabrikaların geçmişteki atölyelere kıyasla daha modern makineler kullandığını ve üretim kapasitesinin arttığını fark etmiştir. Bu durum aşağıdakilerden hangisinin göstergesidir?",
+      "median_time_s": 30,
+      "ipucu": "Teknolojinin üretim üzerindeki olumlu etkisini düşünün.",
+      "aciklama": "Doğru cevap a seçeneğidir çünkü teknolojik gelişmeler endüstrinin modernleşmesini ve üretim kapasitesinin artmasını sağlar. Yanlış şıklar ise teknolojik ilerlemenin üretimi gerilettiği yönündeki yanılgılardan oluşur.",
+      "bilissel": "anlama",
       "secenekler": {
-        "a": "Türkiye’deki cam üretiminin zamanla nasıl değiştiğini anlamak için günlük hava tahmini kullanılır.",
-        "b": "Türkiye’deki cam üretiminin zamanla nasıl değiştiğini anlamak için tek bir ürün fotoğrafı kullanılır.",
-        "c": "Türkiye’deki cam üretiminin zamanla nasıl değiştiğini anlamak için yıllara göre üretim verileri kullanılır."
+        "a": "Kimya endüstrisinin zaman içinde teknik olarak geliştiğinin",
+        "b": "Üretim yapılırken teknolojik aletlerin tamamen dışlandığının",
+        "c": "Geçmişteki üretim yöntemlerinin günümüzden çok daha ileri olduğunun",
+        "d": "Kimya sektörünün sadece el emeğine dayalı olarak büyüdüğünün"
       },
-      "dogru": "c",
-      "median_time_s": 20,
-      "ipucu": "Örnekteki sonucu hatırla.",
+      "dogru": "a",
       "id": "s08.fen.u04.k16.kolay.2",
       "kaynak": "YZ taslağı (kazanım: F.8.4.6.1)",
       "zorluk": "kolay"
@@ -77,8 +92,8 @@
   "node_id": "s08.fen.u04.k16",
   "uretim": "llm",
   "dogrulandi": false,
-  "model": "GPT-6",
-  "olusturma": "2026-12-19T16:45:38.759041+00:00",
+  "model": "gemini-3.5-flash-lite",
+  "olusturma": "2026-12-19T18:22:46.745714+00:00",
   "ozet_kaynak": "YZ taslağı (kazanım: F.8.4.6.1)",
   "video": null
 }

@@ -1,44 +1,53 @@
 {
-  "ozet": "Dünya’yı saran havanın ağırlığı yüzeylerde basınç oluşturur. Hava basıncını ölçmek isteyen gözlemci barometre kullanır.",
+  "ozet": "Açık hava basıncı, dünyamızı çevreleyen atmosferdeki gazların ağırlıkları nedeniyle cisimlere ve yüzeylere uyguladığı kuvvettir. Günlük yaşamda pipetle meyve suyu içerken veya vantuzlu askıları cama yapıştırırken bu basıncın etkilerini açıkça gözlemleriz. En sık yapılan hata, açık hava basıncının sadece yukarıdan aşağıya doğru bir etki gösterdiğini sanmaktır; oysa bu basınç temas ettiği her noktaya her yönde eşit büyüklükte etki eder.",
   "sorular": [
     {
-      "soru": "Boşluğu hangi ifade tamamlar? Hava basıncını ölçmek isteyen gözlemci … kullanır.",
+      "soru": "Bir öğrenci, içi boş teneke bir kutunun içindeki havayı ısıttıktan sonra ağzını sıkıca kapatıp kutunun üzerine soğuk su döküyor. Kısa süre sonra kutunun içe doğru büzüldüğünü gözlemliyor. Bu deney ve günlük hayattaki benzer uygulamalar göz önüne alındığında, bu durumun temel nedeni aşağıdakilerden hangisidir?",
+      "median_time_s": 75,
+      "ipucu": "Kutunun içindeki hava soğuyunca içerideki basınç dışarıdakine göre nasıl değişir?",
+      "aciklama": "Doğru cevap a şıkkıdır çünkü kutu soğutulduğunda iç basınç düşer ve dışarıdaki açık hava basıncı kutuyu içeri doğru ezer. Sık yapılan yanlış ise kutunun ağırlığının arttığını düşünmektir.",
+      "bilissel": "uygulama",
       "secenekler": {
-        "a": "barometre",
-        "b": "termometre",
-        "c": "kronometre"
+        "a": "Kutunun içindeki gaz basıncının düşmesi ve dışarıdaki açık hava basıncının dengesiz kalarak kutuyu ezmesi",
+        "b": "Soğuk suyun etkisiyle teneke malzemenin kütlesinin artarak kendi ağırlığıyla çökmesi",
+        "c": "Açık hava basıncının sadece laboratuvar ortamındaki yapay koşullarda cisimleri etkileyebilmesi",
+        "d": "Kutunun içindeki havanın tamamen yok olarak içerde hiçbir kuvvet bırakmaması"
       },
       "dogru": "a",
-      "median_time_s": 35,
-      "ipucu": "Önce verilen durumu incele. Konu: Atmosfer basıncı.",
       "id": "s08.fen.u03.k09.orta.1",
       "kaynak": "YZ taslağı (kazanım: F.8.3.1.3)",
       "zorluk": "orta"
     },
     {
-      "soru": "Hangi ifade doğrudur?",
+      "soru": "Aşağıdaki tabloda günlük yaşamdan bazı olaylar ve bu olaylarda etkili olan basınç türleri verilmiştir: Olay 1: Çay bardağının tabağa yapışması, Olay 2: Derin deniz dalgıçlarının özel elbiseler giymesi, Olay 3: İki vantuzlu askının birbirine bastırılarak havasının alınması ve ayrılmasının zorlaşması. Bu olaylardan hangileri açık hava basıncının günlük yaşamdaki uygulamalarına örnek olarak gösterilebilir?",
+      "median_time_s": 85,
+      "ipucu": "Hangi olaylarda atmosferdeki havanın oluşturduğu kuvvet doğrudan rol oynar?",
+      "aciklama": "Doğru cevap b şıkkıdır çünkü Olay 1 ve 3 tamamen açık hava basıncı ile ilgilidir, Olay 2 ise sıvılardaki derinlik basıncıyla ilgilidir. Sık yapılan hata tüm olayların aynı basınç türüne ait olduğunu düşünmektir.",
+      "bilissel": "analiz",
       "secenekler": {
-        "a": "Dünya’yı saran havanın ağırlığı yüzeylerde basınç oluşturur.",
-        "b": "Dünya’yı saran havanın ağırlığı yüzeylerde manyetizma oluşturur.",
-        "c": "Dünya’yı saran havanın ağırlığı yüzeylerde elektrik yükü oluşturur."
+        "a": "Yalnızca Olay 1 ve Olay 2",
+        "b": "Yalnızca Olay 1 ve Olay 3",
+        "c": "Yalnızca Olay 2 ve Olay 3",
+        "d": "Olay 1, Olay 2 ve Olay 3"
       },
-      "dogru": "a",
-      "median_time_s": 30,
-      "ipucu": "Seçeneklerde değişen sözcüğe dikkat et.",
+      "dogru": "b",
       "id": "s08.fen.u03.k09.orta.2",
       "kaynak": "YZ taslağı (kazanım: F.8.3.1.3)",
       "zorluk": "orta"
     },
     {
-      "soru": "Bu örnek en çok hangi başlıkla ilgilidir? Hava basıncını ölçmek isteyen gözlemci barometre kullanır.",
+      "soru": "Bir öğretmen sınıfta içini tamamen suyla doldurduğu bardağın ağzına bir kağıt kapatıp bardağı ters çevirdiğinde suyun dökülmediğini gösteriyor. Öğrenciler bu deneyin sonucunu yorumlarken farklı fikirler öne sürüyor. Buna göre, suyun dökülmemesini sağlayan temel etken aşağıdakilerden hangisidir?",
+      "median_time_s": 65,
+      "ipucu": "Kağıdı aşağıya doğru iten suyun ağırlığına karşı, alttan yukarıya doğru ne tür bir kuvvet etki etmektedir?",
+      "aciklama": "Doğru cevap c şıkkıdır çünkü açık hava basıncı alttan yukarı doğru etki ederek kağıdı tutar. Sık yapılan yanlış, kağıdın suyla yapıştığı için sihirli bir şekilde tutunduğunu sanmaktır.",
+      "bilissel": "uygulama",
       "secenekler": {
-        "a": "Kap şekli ve basınç",
-        "b": "Element sınıfları",
-        "c": "Atmosfer basıncı"
+        "a": "Bardağın yapıldığı cam malzemenin su moleküllerini güçlü bir şekilde çekmesi",
+        "b": "Kullanılan kağıt parçasının kütlesinin sudan çok daha ağır ve dirençli olması",
+        "c": "Açık hava basıncının alttan yukarı doğru uyguladığı kuvvetin suyun ağırlığından büyük olması",
+        "d": "Bardağın içerisindeki havanın tamamen sıfırlanarak vakum etkisi oluşturması"
       },
       "dogru": "c",
-      "median_time_s": 30,
-      "ipucu": "Örneğin hangi kavramı açıkladığını düşün.",
       "id": "s08.fen.u03.k09.orta.3",
       "kaynak": "YZ taslağı (kazanım: F.8.3.1.3)",
       "zorluk": "orta"
@@ -46,29 +55,35 @@
   ],
   "kolay_sorular": [
     {
-      "soru": "Eksik sözü seç. Dünya’yı saran havanın ağırlığı yüzeylerde … oluşturur.",
+      "soru": "Atmosferdeki gazların yer çekiminin etkisiyle dünyamızın üzerine uyguladığı kuvvete ne ad verilir?",
+      "median_time_s": 30,
+      "ipucu": "Hava kürenin üzerimizde yarattığı basınç türüdür.",
+      "aciklama": "Doğru cevap d şıkkıdır çünkü atmosferdeki hava molekülleri açık hava basıncını oluşturur. Yanlış şıklar başka basınç türleri veya yanlış kavramlardır.",
+      "bilissel": "hatirlama",
       "secenekler": {
-        "a": "manyetizma",
-        "b": "elektrik yükü",
-        "c": "basınç"
+        "a": "Sıvı basıncı",
+        "b": "Katı basıncı",
+        "c": "Dinamik basınç",
+        "d": "Açık hava basıncı"
       },
-      "dogru": "c",
-      "median_time_s": 20,
-      "ipucu": "Özetteki ilk bilgiye bak.",
+      "dogru": "d",
       "id": "s08.fen.u03.k09.kolay.1",
       "kaynak": "YZ taslağı (kazanım: F.8.3.1.3)",
       "zorluk": "kolay"
     },
     {
-      "soru": "Hangi örnek özetteki bilgiye uygundur?",
+      "soru": "Aşağıdakilerden hangisi açık hava basıncının günlük yaşamdaki etkilerine örnek olarak gösterilebilir?",
+      "median_time_s": 40,
+      "ipucu": "İçinde sıvı olan bir kutunun pipet yardımıyla içilmesi sırasında hangi kuvvetten yararlanılır?",
+      "aciklama": "Doğru cevap a şıkkıdır çünkü pipetle meyve suyu içerken kutu içindeki havayı çekeriz ve açık hava basıncı sıvıyı iter. Diğer seçenekler katı basıncı veya farklı fiziksel olaylarla ilgilidir.",
+      "bilissel": "anlama",
       "secenekler": {
-        "a": "Hava basıncını ölçmek isteyen gözlemci termometre kullanır.",
-        "b": "Hava basıncını ölçmek isteyen gözlemci barometre kullanır.",
-        "c": "Hava basıncını ölçmek isteyen gözlemci kronometre kullanır."
+        "a": "Meyve suyunun pipet yardımıyla içilmesi",
+        "b": "Bıçağın ucunun bilenerek daha ince hale getirilmesi",
+        "c": "Ağır iş makinelerinin paletler üzerinde hareket etmesi",
+        "d": "Karın üzerinde batmadan yürümek için kar ayakkabısı giyilmesi"
       },
-      "dogru": "b",
-      "median_time_s": 20,
-      "ipucu": "Örnekteki sonucu hatırla.",
+      "dogru": "a",
       "id": "s08.fen.u03.k09.kolay.2",
       "kaynak": "YZ taslağı (kazanım: F.8.3.1.3)",
       "zorluk": "kolay"
@@ -77,8 +92,8 @@
   "node_id": "s08.fen.u03.k09",
   "uretim": "llm",
   "dogrulandi": false,
-  "model": "GPT-6",
-  "olusturma": "2026-12-19T16:45:38.733363+00:00",
+  "model": "gemini-3.5-flash-lite",
+  "olusturma": "2026-12-19T18:17:53.347280+00:00",
   "ozet_kaynak": "YZ taslağı (kazanım: F.8.3.1.3)",
   "video": null
 }

@@ -1,44 +1,53 @@
 {
-  "ozet": "Sürtünmesiz bir düzende kuvvetten kazanç varsa kuvvetin uygulandığı yoldan kayıp olur. Yükü aynı yüksekliğe daha uzun bir rampadan çıkarmak için gereken kuvvet azalır.",
+  "ozet": "Basit makineler, iş yapma kolaylığı sağlayarak günlük hayatımızı büyük ölçüde kolaylaştıran temel araçlardır. Örneğin bir el arabası, ağır yükleri daha az kuvvetle taşımamıza olanak tanır. En sık yapılan hata ise basit makinelerin toplam yapılan iş veya enerjiden kazanç sağladığını zannetmektir, oysa basit makineler sadece kuvvetten ya da yoldan kazanç sağlar.",
   "sorular": [
     {
-      "soru": "Boşluğu hangi ifade tamamlar? Yükü aynı yüksekliğe daha uzun bir rampadan çıkarmak için gereken kuvvet ….",
+      "soru": "Ayşe, mutfakta konserve kutusunu açmak için bir konserve açacağı kullanmaktadır. Bu aletin kullanımı sırasında sağladığı temel avantaj aşağıdakilerden hangisidir?",
+      "median_time_s": 45,
+      "ipucu": "Kuvvetin büyüklüğüne veya uygulama yönüne olan etkisini düşün.",
+      "aciklama": "Konserve açacağı gibi basit makineler, uygulanan kuvvetin yönünü değiştirerek veya değerini küçülterek iş yapmayı kolaylaştırır. Yaygın bir yanlış ise basit makinelerin harcanan enerji miktarını azalttığı düşüncesidir.",
+      "bilissel": "uygulama",
       "secenekler": {
-        "a": "sabit kalır",
-        "b": "azalır",
-        "c": "artar"
+        "a": "Yapılan toplam iş miktarını azaltır.",
+        "b": "Uygulanan kuvvetin büyüklüğünü değiştirerek kolaylık sağlar.",
+        "c": "Harcanan enerjiden tasarruf edilmesini sağlar.",
+        "d": "Kutunun kapağının sürtünmesini tamamen yok eder."
       },
       "dogru": "b",
-      "median_time_s": 35,
-      "ipucu": "Önce verilen durumu incele. Konu: Basit makinelerde iş.",
       "id": "s08.fen.u05.k01.orta.1",
       "kaynak": "YZ taslağı (kazanım: F.8.5.1.1)",
       "zorluk": "orta"
     },
     {
-      "soru": "Hangi ifade doğrudur?",
+      "soru": "Bir inşaat işçisi, ağır bir yükü yukarı çıkarmak için özdeş iki farklı kaldıraç sistemi kullanmıştır. Yapılan deneyde, birinci sistemde yükü kaldırmak için 60 N, ikinci sistemde ise 30 N kuvvet harcandığı tespit edilmiştir. Bu veri tablosuna göre sistemlerin sağladığı avantajlar hangi seçenekte doğru yorumlanmıştır?",
+      "median_time_s": 60,
+      "ipucu": "Harcanan kuvvetlerin büyüklüklerini birbiriyle karşılaştır.",
+      "aciklama": "İkinci sistemde daha az kuvvet harcandığı için kuvvetten kazanç daha fazladır. En sık yapılan hata, kuvvet kazancının iş kazancı anlamına geldiğini düşünmektir.",
+      "bilissel": "analiz",
       "secenekler": {
-        "a": "Sürtünmesiz bir düzende kuvvetten kazanç varsa kuvvetin uygulandığı yoldan kayıp olur.",
-        "b": "Sürtünmesiz bir düzende kuvvetten kazanç varsa kuvvetin uygulandığı yoldan kazanç olur.",
-        "c": "Sürtünmesiz bir düzende kuvvetten kazanç varsa kuvvetin uygulandığı yoldan etkilenilmez."
+        "a": "İkinci sistemde kuvvetten daha fazla kazanç sağlanmıştır.",
+        "b": "Birinci sistemde harcanan enerji daha azdır.",
+        "c": "Her iki sistem de yoldan kazanç sağlamıştır.",
+        "d": "Birinci sistemde iş yapma hızı daha yüksektir."
       },
       "dogru": "a",
-      "median_time_s": 30,
-      "ipucu": "Seçeneklerde değişen sözcüğe dikkat et.",
       "id": "s08.fen.u05.k01.orta.2",
       "kaynak": "YZ taslağı (kazanım: F.8.5.1.1)",
       "zorluk": "orta"
     },
     {
-      "soru": "Bu örnek en çok hangi başlıkla ilgilidir? Yükü aynı yüksekliğe daha uzun bir rampadan çıkarmak için gereken kuvvet azalır.",
+      "soru": "Günlük yaşamda kullanılan bayrak direklerinin tepesindeki sabit makara sistemi, yükü yukarı çekerken ipin aşağıya doğru çekilmesini sağlar. Bu durumun sağladığı temel avantaj nedir?",
+      "median_time_s": 40,
+      "ipucu": "Kuvvetin yönü ile ilgili sağlanan kolaylığa odaklan.",
+      "aciklama": "Sabit makaralar kuvvetten veya yoldan kazanç sağlamaz, sadece uygulanan kuvvetin yönünü değiştirerek kullanım kolaylığı sunar. Yaygın hata ise tüm makaraların kuvvetten kazanç sağladığı sanılmasıdır.",
+      "bilissel": "uygulama",
       "secenekler": {
-        "a": "Besin zinciri",
-        "b": "Isınma grafikleri",
-        "c": "Basit makinelerde iş"
+        "a": "Kuvvetin yönünü değiştirerek işin yapılmasını kolaylaştırır.",
+        "b": "Kuvvetten kazanç sağlayarak daha az kas gücü harcatır.",
+        "c": "Yapılan işin mekanik verimini yüzde yüz yapar.",
+        "d": "İp çekilirken harcanan toplam enerjiyi yarıya indirir."
       },
-      "dogru": "c",
-      "median_time_s": 30,
-      "ipucu": "Örneğin hangi kavramı açıkladığını düşün.",
+      "dogru": "a",
       "id": "s08.fen.u05.k01.orta.3",
       "kaynak": "YZ taslağı (kazanım: F.8.5.1.1)",
       "zorluk": "orta"
@@ -46,29 +55,35 @@
   ],
   "kolay_sorular": [
     {
-      "soru": "Eksik sözü seç. Sürtünmesiz bir düzende kuvvetten kazanç varsa kuvvetin uygulandığı yoldan ….",
+      "soru": "Aşağıdakilerden hangisi basit makinelerin sağladığı genel avantajlardan biri değildir?",
+      "median_time_s": 30,
+      "ipucu": "Basit makinelerin enerjiye olan etkisini hatırla.",
+      "aciklama": "Basit makineler iş yapma kolaylığı sağlar ancak enerjiyi üretemez veya yok edemez, yani enerji kazancı sağlamaz. Yaygın hata, iş kolaylığının enerji tasarrufu demek olduğunu sanmaktır.",
+      "bilissel": "anlama",
       "secenekler": {
-        "a": "kazanç olur",
-        "b": "kayıp olur",
-        "c": "etkilenilmez"
+        "a": "İş yapma kolaylığı sağlaması",
+        "b": "Kuvvetin yönünü değiştirebilmesi",
+        "c": "Yoldan kazanç sağlayabilmesi",
+        "d": "Toplam enerji miktarını artırması"
       },
-      "dogru": "b",
-      "median_time_s": 20,
-      "ipucu": "Özetteki ilk bilgiye bak.",
+      "dogru": "d",
       "id": "s08.fen.u05.k01.kolay.1",
       "kaynak": "YZ taslağı (kazanım: F.8.5.1.1)",
       "zorluk": "kolay"
     },
     {
-      "soru": "Hangi örnek özetteki bilgiye uygundur?",
+      "soru": "Eğik düzlem kullanan bir kişi, ağır bir koliyi yukarıya taşırken hangi avantajdan yararlanmış olur?",
+      "median_time_s": 25,
+      "ipucu": "Yolu uzatmanın kuvvete olan etkisini düşün.",
+      "aciklama": "Eğik düzlem, yolu uzatmak suretiyle kuvvetten kazanç sağlar ve yükü daha küçük kuvvetle taşımaya yarar. En yaygın yanlış ise eğik düzlemin işi ortadan kaldırdığı düşüncesidir.",
+      "bilissel": "hatirlama",
       "secenekler": {
-        "a": "Yükü aynı yüksekliğe daha uzun bir rampadan çıkarmak için gereken kuvvet azalır.",
-        "b": "Yükü aynı yüksekliğe daha uzun bir rampadan çıkarmak için gereken kuvvet sabit kalır.",
-        "c": "Yükü aynı yüksekliğe daha uzun bir rampadan çıkarmak için gereken kuvvet artar."
+        "a": "Kuvvetten kazanç sağlama",
+        "b": "Yoldan kaybettirme",
+        "c": "İş miktarını sıfırlama",
+        "d": "Sürtünmeyi artırma"
       },
       "dogru": "a",
-      "median_time_s": 20,
-      "ipucu": "Örnekteki sonucu hatırla.",
       "id": "s08.fen.u05.k01.kolay.2",
       "kaynak": "YZ taslağı (kazanım: F.8.5.1.1)",
       "zorluk": "kolay"
@@ -77,8 +92,8 @@
   "node_id": "s08.fen.u05.k01",
   "uretim": "llm",
   "dogrulandi": false,
-  "model": "GPT-6",
-  "olusturma": "2026-12-19T16:45:38.761416+00:00",
+  "model": "gemini-3.5-flash-lite",
+  "olusturma": "2026-12-19T18:23:03.324742+00:00",
   "ozet_kaynak": "YZ taslağı (kazanım: F.8.5.1.1)",
   "video": null
 }

@@ -1,44 +1,53 @@
 {
-  "ozet": "Nükleotidler DNA zincirlerini kurar. Kalıtsal bilgi taşıyan bir DNA bölümüne gen denir. Çekirdekte DNA ve proteinler bir araya gelerek kromozom yapısını oluşturur.",
+  "ozet": "Canlıların kalıtsal özelliklerini belirleyen DNA, nükleotid adı verilen yapı birimlerinin bir araya gelmesiyle oluşur. Günlük hayatta bir kütüphanedeki tarif kitaplarının farklı cümlelerden meydana gelmesi gibi, DNA da nükleotid dizilimleriyle şifrelenmiştir. Öğrenciler genellikle nükleotid ile geni birbirine karıştırarak genin en küçük yapı birimi olduğunu düşünürler, ancak en küçük yapı birimi nükleotiddir.",
   "sorular": [
     {
-      "soru": "Boşluğu hangi ifade tamamlar? Çekirdekte DNA ve proteinler bir araya gelerek … yapısını oluşturur.",
+      "soru": "Bir okul laboratuvarında öğrencilerden ellerindeki fosfat, şeker ve organik baz modellerini kullanarak en büyük yapılı kalıtsal materyali oluşturmaları istenmiştir. Öğrencilerin elde ettiği bu yapının adı nedir?",
+      "median_time_s": 75,
+      "ipucu": "Yapı birimlerinin bir araya gelmesiyle oluşan ve çekirdekte yer alan yönetici molekülü düşünün.",
+      "aciklama": "Doğru cevap DNA'dır çünkü nükleotidlerin birleşmesiyle gen, genlerin birleşmesiyle DNA oluşur. Çeldiriciler ise bu hiyerarşik yapıdaki diğer kavramları temsil eder.",
+      "bilissel": "uygulama",
       "secenekler": {
-        "a": "kromozom",
-        "b": "doku",
-        "c": "ribozom"
+        "a": "Nükleotid",
+        "b": "Gen",
+        "c": "DNA",
+        "d": "Organik baz"
       },
-      "dogru": "a",
-      "median_time_s": 35,
-      "ipucu": "Önce verilen durumu incele. Konu: Kalıtsal bilginin düzeni.",
+      "dogru": "c",
       "id": "s08.fen.u02.k01.orta.1",
       "kaynak": "YZ taslağı (kazanım: F.8.2.1.1)",
       "zorluk": "orta"
     },
     {
-      "soru": "Hangi ifade doğrudur?",
+      "soru": "Aşağıdaki tabloda K, L, M ve N harfleriyle gösterilen kalıtsal yapıların karmaşıklıktan basite doğru sıralaması verilmiştir. Tabloya göre hangi yapı en küçük birimdir? (K: Çekirdek, L: Kromozom, M: DNA, N: Nükleotid)",
+      "median_time_s": 90,
+      "ipucu": "Kalıtsal yapılar büyükten küçüğe veya karmaşıktan basite doğru sıralanır.",
+      "aciklama": "Doğru cevap Nükleotiddir çünkü karmaşıktan basite doğru sıralamada en temel ve en küçük yapı birimi nükleotittir. Diğer kavramlar nükleotidlerin bir araya gelmesiyle oluşur.",
+      "bilissel": "analiz",
       "secenekler": {
-        "a": "Nükleotidler DNA zincirlerini kurar. Kalıtsal bilgi taşıyan bir DNA bölümüne organ denir.",
-        "b": "Nükleotidler DNA zincirlerini kurar. Kalıtsal bilgi taşıyan bir DNA bölümüne hücre denir.",
-        "c": "Nükleotidler DNA zincirlerini kurar. Kalıtsal bilgi taşıyan bir DNA bölümüne gen denir."
+        "a": "K",
+        "b": "L",
+        "c": "M",
+        "d": "N"
       },
-      "dogru": "c",
-      "median_time_s": 30,
-      "ipucu": "Seçeneklerde değişen sözcüğe dikkat et.",
+      "dogru": "d",
       "id": "s08.fen.u02.k01.orta.2",
       "kaynak": "YZ taslağı (kazanım: F.8.2.1.1)",
       "zorluk": "orta"
     },
     {
-      "soru": "Bu örnek en çok hangi başlıkla ilgilidir? Çekirdekte DNA ve proteinler bir araya gelerek kromozom yapısını oluşturur.",
+      "soru": "Biyoloji dersinde öğretmen tahtaya kalıtsal kavramları yazmış ve öğrencilerden bu kavramlar arasındaki büyüklük ilişkisini kurmalarını istemiştir. Buna göre hangi öğrencinin yaptığı ilişki doğrudur?",
+      "median_time_s": 60,
+      "ipucu": "Kavramları 'Karmadan kromozoma' gibi bir kodlama ile büyükten küçüğe sıralayabilirsiniz.",
+      "aciklama": "Doğru cevap c seçeneğidir çünkü büyükten küçüğe sıralama Kromozom > DNA > Gen > Nükleotid şeklinde olmalıdır. Diğer seçeneklerde bu sıralama yanlıştır.",
+      "bilissel": "uygulama",
       "secenekler": {
-        "a": "Kalıtsal bilginin düzeni",
-        "b": "Tek karakter çaprazlaması",
-        "c": "Çekinik özelliklerin aktarımı"
+        "a": "Gen > DNA > Kromozom > Nükleotid",
+        "b": "Nükleotid > Gen > DNA > Kromozom",
+        "c": "Kromozom > DNA > Gen > Nükleotid",
+        "d": "DNA > Kromozom > Nükleotid > Gen"
       },
-      "dogru": "a",
-      "median_time_s": 30,
-      "ipucu": "Örneğin hangi kavramı açıkladığını düşün.",
+      "dogru": "c",
       "id": "s08.fen.u02.k01.orta.3",
       "kaynak": "YZ taslağı (kazanım: F.8.2.1.1)",
       "zorluk": "orta"
@@ -46,29 +55,35 @@
   ],
   "kolay_sorular": [
     {
-      "soru": "Eksik sözü seç. Nükleotidler DNA zincirlerini kurar. Kalıtsal bilgi taşıyan bir DNA bölümüne … denir.",
+      "soru": "DNA'nın yapı birimi olan ve yapısında fosfat, şeker ile organik baz bulunduran temel molekül hangisidir?",
+      "median_time_s": 30,
+      "ipucu": "Adı n harfi ile başlar ve DNA zincirini oluşturan en küçük parçadır.",
+      "aciklama": "Doğru cevap Nükleotiddir çünkü nükleotid DNA'nın en temel yapı birimidir. Gen ise nükleotidlerin belirli sayı ve dizilimde birleşmesiyle oluşur.",
+      "bilissel": "hatirlama",
       "secenekler": {
-        "a": "hücre",
-        "b": "organ",
-        "c": "gen"
+        "a": "Gen",
+        "b": "Nükleotid",
+        "c": "Kromozom",
+        "d": "Çekirdek"
       },
-      "dogru": "c",
-      "median_time_s": 20,
-      "ipucu": "Özetteki ilk bilgiye bak.",
+      "dogru": "b",
       "id": "s08.fen.u02.k01.kolay.1",
       "kaynak": "YZ taslağı (kazanım: F.8.2.1.1)",
       "zorluk": "kolay"
     },
     {
-      "soru": "Hangi örnek özetteki bilgiye uygundur?",
+      "soru": "DNA molekülünün özel proteinlerle kaplanması sonucu oluşan ve hücre bölünmesi sırasında belirginleşen kalıtsal yapının adı nedir?",
+      "median_time_s": 40,
+      "ipucu": "Hücre bölünmesi sırasında mikroskop altında X harfine benzer şekilde görülen yapıdır.",
+      "aciklama": "Doğru cevap Kromozomdur çünkü DNA ve proteinlerin birleşmesiyle kromozom oluşur. Nükleotidler ise DNA'yı oluşturan alt birimlerdir.",
+      "bilissel": "anlama",
       "secenekler": {
-        "a": "Çekirdekte DNA ve proteinler bir araya gelerek kromozom yapısını oluşturur.",
-        "b": "Çekirdekte DNA ve proteinler bir araya gelerek ribozom yapısını oluşturur.",
-        "c": "Çekirdekte DNA ve proteinler bir araya gelerek doku yapısını oluşturur."
+        "a": "Kromozom",
+        "b": "Nükleotid",
+        "c": "Organik baz",
+        "d": "Fosfat"
       },
       "dogru": "a",
-      "median_time_s": 20,
-      "ipucu": "Örnekteki sonucu hatırla.",
       "id": "s08.fen.u02.k01.kolay.2",
       "kaynak": "YZ taslağı (kazanım: F.8.2.1.1)",
       "zorluk": "kolay"
@@ -77,8 +92,8 @@
   "node_id": "s08.fen.u02.k01",
   "uretim": "llm",
   "dogrulandi": false,
-  "model": "GPT-6",
-  "olusturma": "2026-12-19T16:45:38.681994+00:00",
+  "model": "gemini-3.5-flash-lite",
+  "olusturma": "2026-12-19T18:11:46.702449+00:00",
   "ozet_kaynak": "YZ taslağı (kazanım: F.8.2.1.1)",
   "video": null
 }

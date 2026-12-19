@@ -1,44 +1,53 @@
 {
-  "ozet": "Kâğıt, metal ve camı türlerine göre ayırmak geri dönüşümü kolaylaştırır. Temiz bir cam kavanoz uygun toplama noktasında cam kutusuna bırakılır.",
+  "ozet": "Katı atık ayrıştırma, çöplerin geri dönüştürülebilmesi için türlerine göre evde veya kaynakta ayrı kutularda toplanması sürecidir. Örneğin, mutfaktaki plastik şişeler ile sebze atıklarının farklı poşetlere atılması bu ayrıştırmanın temelini oluşturur. En sık yapılan hata, tüm atıkların sadece 'çöp' olarak görülüp kirli veya hafif ıslak olmalarına bakılmaksızın aynı poşete atılmasıdır.",
   "sorular": [
     {
-      "soru": "Boşluğu hangi ifade tamamlar? Temiz bir cam kavanoz uygun toplama noktasında … kutusuna bırakılır.",
+      "soru": "Evde yapılan bir projede Kerem, atıkları cam, plastik, kağıt ve organik olarak dört farklı kutuya ayırıyor. Bu işlem sonucunda fabrikalarda işlenebilen hammadde miktarının arttığı ve doğaya daha az zarar verildiği gözlemleniyor. Kerem'in yaptığı bu uygulamanın temel amacı hangisidir?",
+      "median_time_s": 55,
+      "ipucu": "Atıkların tekrar hammaddeye dönüştürülme sürecinin ilk adımı üzerinde düşün.",
+      "aciklama": "Doğru cevap b şıkkıdır çünkü atıkların kaynağında ayrıştırılması geri dönüşüm tesislerinde işlenmelerini kolaylaştırır ve hızlandırır. a şıkkı yanlıştır çünkü amaç yakmak değil yeniden değerlendirmektir.",
+      "bilissel": "uygulama",
       "secenekler": {
-        "a": "tekstil",
-        "b": "kâğıt",
-        "c": "cam"
+        "a": "Evdeki çöp miktarını tamamen sıfıra indirmek",
+        "b": "Atıkların geri dönüşüm sürecini verimli hale getirmek",
+        "c": "Organik atıkların plastiklerle birlikte çürümesini sağlamak",
+        "d": "Cam ve kağıtları aynı tesiste yakarak enerji üretmek"
       },
-      "dogru": "c",
-      "median_time_s": 35,
-      "ipucu": "Önce verilen durumu incele. Konu: Atıkların ayrılması.",
+      "dogru": "b",
       "id": "s08.fen.u06.k10.orta.1",
       "kaynak": "YZ taslağı (kazanım: F.8.6.4.3)",
       "zorluk": "orta"
     },
     {
-      "soru": "Hangi ifade doğrudur?",
+      "soru": "Bir okulda yapılan incelemede, geri dönüşüm kutusuna atılan kağıtların üzerine yemek artıklı peçetelerin yapışmış olduğu ve bu yüzden tüm kağıt kolisinin çöpe gittiği tespit edilmiştir. Bu durumun yaşanmaması için öğrencilerin yapması gereken doğru davranış aşağıdakilerden hangisidir?",
+      "median_time_s": 60,
+      "ipucu": "Geri dönüşüm kutusuna atılacak malzemelerin temizlik ve saflık durumuna dikkat et.",
+      "aciklama": "Doğru cevap c şıkkıdır çünkü yabancı maddelerle kirlenmiş kağıtlar geri dönüşümü bozar. a şıkkı yanlıştır çünkü tüm atıkların birlikte atılması sorunu çözmez, büyütür.",
+      "bilissel": "analiz",
       "secenekler": {
-        "a": "Kâğıt, metal ve camı türlerine göre ayırmak geri dönüşümü imkânsız kılar.",
-        "b": "Kâğıt, metal ve camı türlerine göre ayırmak geri dönüşümü gereksiz kılar.",
-        "c": "Kâğıt, metal ve camı türlerine göre ayırmak geri dönüşümü kolaylaştırır."
+        "a": "Tüm çöpleri tek bir büyük poşette birleştirmek",
+        "b": "Yemek artıklarını kağıt kutusunun içine dökmek",
+        "c": "Atıkları ayrıştırırken temiz ve uygun olmasına dikkat etmek",
+        "d": "Plastik ve camları organik atık kutusuna atmak"
       },
       "dogru": "c",
-      "median_time_s": 30,
-      "ipucu": "Seçeneklerde değişen sözcüğe dikkat et.",
       "id": "s08.fen.u06.k10.orta.2",
       "kaynak": "YZ taslağı (kazanım: F.8.6.4.3)",
       "zorluk": "orta"
     },
     {
-      "soru": "Bu örnek en çok hangi başlıkla ilgilidir? Temiz bir cam kavanoz uygun toplama noktasında cam kutusuna bırakılır.",
+      "soru": "Aşağıdaki tabloda dört farklı atık türü ve evde yapılması gereken ayrıştırma yöntemleri verilmiştir. Tabloyu inceleyen bir öğrenci hangi eşleştirmede hata yapmıştır? \n1. Plastik şişe -> Sarı geri dönüşüm kutusu\n2. Sebze kabuğu -> Kompost (organik) kutusu\n3. Yağlı kağıt -> Kağıt geri dönüşüm kutusu\n4. Cam kavanoz -> Yeşil geri dönüşüm kutusu",
+      "median_time_s": 70,
+      "ipucu": "Üzerinde yemek artığı veya yağ bulunan kağıtların geri dönüşüm kutusuna atılıp atılamayacağını düşün.",
+      "aciklama": "Doğru cevap d şıkkıdır çünkü yağlı kağıtlar geri dönüştürülemez ve kağıt kutusunu kirleterek diğer kağıtların da geri dönüşümünü engeller. Diğer eşleştirmeler doğrudur.",
+      "bilissel": "analiz",
       "secenekler": {
-        "a": "Tasarruf projesi",
-        "b": "Elektriklenme çeşitleri",
-        "c": "Atıkların ayrılması"
+        "a": "1 numaralı eşleştirme",
+        "b": "2 numaralı eşleştirme",
+        "c": "4 numaralı eşleştirme",
+        "d": "3 numaralı eşleştirme"
       },
-      "dogru": "c",
-      "median_time_s": 30,
-      "ipucu": "Örneğin hangi kavramı açıkladığını düşün.",
+      "dogru": "d",
       "id": "s08.fen.u06.k10.orta.3",
       "kaynak": "YZ taslağı (kazanım: F.8.6.4.3)",
       "zorluk": "orta"
@@ -46,29 +55,35 @@
   ],
   "kolay_sorular": [
     {
-      "soru": "Eksik sözü seç. Kâğıt, metal ve camı türlerine göre ayırmak geri dönüşümü ….",
+      "soru": "Aşağıdakilerden hangisi evde katı atıkları ayrıştırmanın doğrudan sağladığı faydalardan biridir?",
+      "median_time_s": 30,
+      "ipucu": "Doğal kaynakların tükenmesini yavaşlatan süreci hatırla.",
+      "aciklama": "Doğru cevap a şıkkıdır çünkü ayrıştırılan atıklar geri dönüştürülerek hammadde tasarrufu sağlar. d şıkkı yanlıştır çünkü ayrıştırma enerji tüketimini artırmaz, aksine azaltır.",
+      "bilissel": "hatirlama",
       "secenekler": {
-        "a": "kolaylaştırır",
-        "b": "imkânsız kılar",
-        "c": "gereksiz kılar"
+        "a": "Doğal kaynakların korunmasına ve hammadde tasarrufuna katkı sağlamak",
+        "b": "Şehirdeki toplam insan sayısını azaltmak",
+        "c": "Elektrik üretim maliyetlerini doğrudan artırmak",
+        "d": "Su kaynaklarının kirlenme hızını artırmak"
       },
       "dogru": "a",
-      "median_time_s": 20,
-      "ipucu": "Özetteki ilk bilgiye bak.",
       "id": "s08.fen.u06.k10.kolay.1",
       "kaynak": "YZ taslağı (kazanım: F.8.6.4.3)",
       "zorluk": "kolay"
     },
     {
-      "soru": "Hangi örnek özetteki bilgiye uygundur?",
+      "soru": "Evimizde kullandığımız cam şişe ve plastik kapları çöpe atarken ayrı poşetlere koymamızın temel sebebi nedir?",
+      "median_time_s": 35,
+      "ipucu": "Bu malzemelerin doğada kaybolma süreleri ve geri dönüşüm özellikleri farklıdır.",
+      "aciklama": "Doğru cevap b şıkkıdır çünkü farklı malzemeler farklı tesislerde işlenir. c şıkkı yanlıştır çünkü evdeki yer kaplama durumları ayrıştırma sebebi değildir.",
+      "bilissel": "anlama",
       "secenekler": {
-        "a": "Temiz bir cam kavanoz uygun toplama noktasında tekstil kutusuna bırakılır.",
-        "b": "Temiz bir cam kavanoz uygun toplama noktasında cam kutusuna bırakılır.",
-        "c": "Temiz bir cam kavanoz uygun toplama noktasında kâğıt kutusuna bırakılır."
+        "a": "Çöplerin kokusunu tamamen ev içinde hapsetmek",
+        "b": "Geri dönüşüm tesislerinde kolayca işlenmelerini sağlamak",
+        "c": "Mutfakta daha az yer kaplamalarını sağlamak",
+        "d": "Hepsini aynı çöp bidonunda yakmak"
       },
       "dogru": "b",
-      "median_time_s": 20,
-      "ipucu": "Örnekteki sonucu hatırla.",
       "id": "s08.fen.u06.k10.kolay.2",
       "kaynak": "YZ taslağı (kazanım: F.8.6.4.3)",
       "zorluk": "kolay"
@@ -77,8 +92,8 @@
   "node_id": "s08.fen.u06.k10",
   "uretim": "llm",
   "dogrulandi": false,
-  "model": "GPT-6",
-  "olusturma": "2026-12-19T16:45:38.782103+00:00",
+  "model": "gemini-3.5-flash-lite",
+  "olusturma": "2026-12-19T18:25:52.092484+00:00",
   "ozet_kaynak": "YZ taslağı (kazanım: F.8.6.4.3)",
   "video": null
 }

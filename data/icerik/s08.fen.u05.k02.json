@@ -1,44 +1,53 @@
 {
-  "ozet": "Bir rampanın eğimini azaltmak için aynı yükseklikte rampanın uzunluğu artırılır. Yük taşımayı kolaylaştıran iki rampayı karşılaştırmak için aynı yükle çekme kuvveti ölçülür.",
+  "ozet": "Basit makine tasarımı, iş yapma kolaylığı sağlamak amacıyla birden fazla basit makinenin bir arada kullanıldığı özgün düzenekler geliştirmektir. Örneğin, inşaatlarda yükleri yukarı taşımak için makara ve eğik düzlem birlikte kullanılabilir. Sık yapılan bir hata, basit makinelerin toplam iş miktarını veya enerjiyi azalttığını düşünmektir; oysa basit makineler sadece kuvvetten veya yoldan kazanç sağlayarak iş yapmayı kolaylaştırır.",
   "sorular": [
     {
-      "soru": "Boşluğu hangi ifade tamamlar? Yük taşımayı kolaylaştıran iki rampayı karşılaştırmak için aynı yükle … ölçülür.",
+      "soru": "Ahmet, evinin bodrumundaki ağır kolileri yüksekteki rafa çıkarmak istemektedir. Sadece eğik düzlem kullandığında yeterince rahat edemeyen Ahmet, kuvvetten daha fazla kazanç sağlamak ve işini kolaylaştırmak için tasarımını değiştirmek istiyor. Bu durumda Ahmet'in hazırlayacağı düzenekte aşağıdakilerden hangisini yapması en uygundur?",
+      "median_time_s": 75,
+      "ipucu": "Kuvvet kazancını artırmak için eğik düzlemin boyu ile yüksekliği arasındaki oranı değiştirmelisin.",
+      "aciklama": "Eğik düzlemin boyunu uzatıp yüksekliğini sabit tutmak kuvvet kazancını artırır ve işi kolaylaştırır. Boyu kısaltmak ise kuvvet kazancını azaltır.",
+      "bilissel": "uygulama",
       "secenekler": {
-        "a": "rampa rengi",
-        "b": "ortam sıcaklığı",
-        "c": "çekme kuvveti"
+        "a": "Eğik düzlemin boyunu uzatıp yüksekliğini aynı tutmak",
+        "b": "Eğik düzlemin boyunu kısaltıp yüksekliğini artırmak",
+        "c": "Eğik düzlemin eğim açısını doğrudan artırmak",
+        "d": "Eğik düzlemi tamamen ortadan kaldırmak"
       },
-      "dogru": "c",
-      "median_time_s": 35,
-      "ipucu": "Önce verilen durumu incele. Konu: Makine tasarımı.",
+      "dogru": "a",
       "id": "s08.fen.u05.k02.orta.1",
       "kaynak": "YZ taslağı (kazanım: F.8.5.1.2)",
       "zorluk": "orta"
     },
     {
-      "soru": "Hangi ifade doğrudur?",
+      "soru": "Bir öğrenci grubu, hazırladıkları basit makine tasarımında şu ölçüm verilerini elde etmiştir: Tasarım A için uygulanan kuvvet 30 N, yükün ağırlığı 60 N; Tasarım B için uygulanan kuvvet 20 N, yükün ağırlığı 80 N. Bu değerlere göre öğrencilerin kurduğu düzeneklerin iş kolaylığı ve kuvvet kazancı nasıldır?",
+      "median_time_s": 90,
+      "ipucu": "Kuvvet kazancı, yükün uygulanan kuvvete oranlanmasıyla bulunur.",
+      "aciklama": "Tasarım A'da kuvvet kazancı 2 iken, Tasarım B'de kuvvet kazancı 4'tür. Bu nedenle Tasarım B, daha az kuvvet gerektirdiği için işi daha çok kolaylaştırır.",
+      "bilissel": "analiz",
       "secenekler": {
-        "a": "Bir rampanın eğimini azaltmak için aynı yükseklikte rampanın uzunluğu sabit tutulur.",
-        "b": "Bir rampanın eğimini azaltmak için aynı yükseklikte rampanın uzunluğu artırılır.",
-        "c": "Bir rampanın eğimini azaltmak için aynı yükseklikte rampanın uzunluğu azaltılır."
+        "a": "Tasarım A'nın kuvvet kazancı daha fazladır",
+        "b": "Tasarım B'de kuvvet kazancı daha yüksektir",
+        "c": "Her iki tasarım da eşit miktarda kuvvet kazancı sağlar",
+        "d": "Tasarım A daha az kuvvetle daha ağır yük kaldırır"
       },
       "dogru": "b",
-      "median_time_s": 30,
-      "ipucu": "Seçeneklerde değişen sözcüğe dikkat et.",
       "id": "s08.fen.u05.k02.orta.2",
       "kaynak": "YZ taslağı (kazanım: F.8.5.1.2)",
       "zorluk": "orta"
     },
     {
-      "soru": "Bu örnek en çok hangi başlıkla ilgilidir? Yük taşımayı kolaylaştıran iki rampayı karşılaştırmak için aynı yükle çekme kuvveti ölçülür.",
+      "soru": "Zeynep, okul sergisi için hazırladığı projede ağır bir saksıyı minimum kuvvet uygulayarak masaya çıkarmak istiyor. Bunun için tasarlayacağı sistemde hangi basit makine kombinasyonunu kullanırsa amacına en iyi ulaşır?",
+      "median_time_s": 65,
+      "ipucu": "Birden fazla basit makinenin gücünü birleştiren sistemleri düşün.",
+      "aciklama": "Sabit ve hareketli makaralar ile eğik düzlemi birleştiren bileşik düzenekler, en az kuvvetle iş yapmayı sağlar. Sadece tek bir sabit makara kuvvetten kazanç sağlamaz.",
+      "bilissel": "uygulama",
       "secenekler": {
-        "a": "Basit makinelerde iş",
-        "b": "Makine tasarımı",
-        "c": "Su döngüsü"
+        "a": "Yalnızca sabit makara sistemi kurmak",
+        "b": "Tek başına bir kaldıraç kullanmak",
+        "c": "Eğik düzlem ve hareketli makaraları birlikte kullanmak",
+        "d": "Sadece el arabası kullanmak"
       },
-      "dogru": "b",
-      "median_time_s": 30,
-      "ipucu": "Örneğin hangi kavramı açıkladığını düşün.",
+      "dogru": "c",
       "id": "s08.fen.u05.k02.orta.3",
       "kaynak": "YZ taslağı (kazanım: F.8.5.1.2)",
       "zorluk": "orta"
@@ -46,29 +55,35 @@
   ],
   "kolay_sorular": [
     {
-      "soru": "Eksik sözü seç. Bir rampanın eğimini azaltmak için aynı yükseklikte rampanın uzunluğu ….",
+      "soru": "Günlük yaşamda iş kolaylığı sağlayan bir basit makine düzeneği tasarlarken aşağıdakilerden hangisi hedeflenmez?",
+      "median_time_s": 40,
+      "ipucu": "Basit makineler işten kazanç sağlamaz, sadece iş yapma kolaylığı sunar.",
+      "aciklama": "Hiçbir basit makine toplam iş veya enerji miktarından kazanç sağlamaz; iş her zaman sabittir. Sadece kuvvetten veya yoldan kazanç sağlanır.",
+      "bilissel": "anlama",
       "secenekler": {
-        "a": "artırılır",
-        "b": "sabit tutulur",
-        "c": "azaltılır"
+        "a": "Kuvvetten kazanç sağlamak",
+        "b": "Yoldan kazanç sağlamak",
+        "c": "İşten kazanç sağlamak",
+        "d": "Uygulama yönünü değiştirmek"
       },
-      "dogru": "a",
-      "median_time_s": 20,
-      "ipucu": "Özetteki ilk bilgiye bak.",
+      "dogru": "c",
       "id": "s08.fen.u05.k02.kolay.1",
       "kaynak": "YZ taslağı (kazanım: F.8.5.1.2)",
       "zorluk": "kolay"
     },
     {
-      "soru": "Hangi örnek özetteki bilgiye uygundur?",
+      "soru": "Aşağıdakilerden hangisi günlük hayatta iş kolaylığı sağlamak amacıyla tasarlanmış bir bileşik basit makine düzenegidir?",
+      "median_time_s": 35,
+      "ipucu": "Birden fazla basit makine içeren günlük araçları düşün.",
+      "aciklama": "El arabası tekerlek, aks ve kaldıraç gibi basit makinelerin birleşiminden oluşur. Çivi ise tek başına basit bir eğik düzlem ve konidir.",
+      "bilissel": "hatirlama",
       "secenekler": {
-        "a": "Yük taşımayı kolaylaştıran iki rampayı karşılaştırmak için aynı yükle ortam sıcaklığı ölçülür.",
-        "b": "Yük taşımayı kolaylaştıran iki rampayı karşılaştırmak için aynı yükle rampa rengi ölçülür.",
-        "c": "Yük taşımayı kolaylaştıran iki rampayı karşılaştırmak için aynı yükle çekme kuvveti ölçülür."
+        "a": "Tek bir çivi",
+        "b": "El arabası",
+        "c": "Düz bir tahta parçasından ibaret rampa",
+        "d": "Tek başına bir vida"
       },
-      "dogru": "c",
-      "median_time_s": 20,
-      "ipucu": "Örnekteki sonucu hatırla.",
+      "dogru": "b",
       "id": "s08.fen.u05.k02.kolay.2",
       "kaynak": "YZ taslağı (kazanım: F.8.5.1.2)",
       "zorluk": "kolay"
@@ -77,8 +92,8 @@
   "node_id": "s08.fen.u05.k02",
   "uretim": "llm",
   "dogrulandi": false,
-  "model": "GPT-6",
-  "olusturma": "2026-12-19T16:45:38.762404+00:00",
+  "model": "gemini-3.5-flash-lite",
+  "olusturma": "2026-12-19T18:23:46.855858+00:00",
   "ozet_kaynak": "YZ taslağı (kazanım: F.8.5.1.2)",
   "video": null
 }

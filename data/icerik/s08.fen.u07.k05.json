@@ -1,44 +1,53 @@
 {
-  "ozet": "Bir iletken ile Dünya arasında yük alışverişine imkân veren bağlantı topraklama olarak adlandırılır. Dış elektrik alan yokken negatif yüklü bir iletken topraklanırsa fazla elektronlar toprağa geçer.",
+  "ozet": "Topraklama, elektrikli cihazlarda biriken fazla yükün iletken bir kablo yardımıyla güvenli bir şekilde toprağa aktarılması sürecidir. Evlerimizdeki prizlerde bulunan toprak hattı, bu sayede cihaz gövdesinde oluşabilecek elektrik çarpmalarını önler. Sadece cihazların tamamen elektrik akımından kurtulmak için topraklama yapıldığını düşünmek sık yapılan bir yanlıştır; amaç fazla yükün dengelenmesidir.",
   "sorular": [
     {
-      "soru": "Boşluğu hangi ifade tamamlar? Dış elektrik alan yokken negatif yüklü bir iletken topraklanırsa fazla elektronlar ….",
+      "soru": "Bir elektrik teknisyeni, yeni taktığı çamaşır makinesinin gövdesinde kaçak elektrik olup olmadığını kontrol ederken iletken bir kabloyu makinenin metal kasasından alıp doğrudan toprak zeminle temas ettiriyor. Bu sırada makinenin kasasında birikmiş olan fazla yüklerin aktığı gözlemleniyor. Bu olayın temel amacı aşağıdakilerden hangisidir?",
+      "median_time_s": 55,
+      "ipucu": "Cihazın dış yüzeyinde biriken yüklerin nereye yönlendirildiğine odaklan.",
+      "aciklama": "Doğru cevap c seçeneğidir çünkü topraklama fazla elektrik yükünü nötrlemek için yapılır. a seçeneği yanlıştır çünkü cihazın fişi takılı olmasa bile iç yükler boşalabilir.",
+      "bilissel": "uygulama",
       "secenekler": {
-        "a": "protona dönüşür",
-        "b": "toprağa geçer",
-        "c": "iletken üzerinde çoğalır"
+        "a": "Makinenin daha az elektrik enerjisi harcamasını sağlamak",
+        "b": "Makine çalışırken oluşan ses seviyesini minimuma indirmek",
+        "c": "Cihaz gövdesinde biriken fazla yükü güvenli şekilde toprağa aktarmak",
+        "d": "Şebeke gerilimini artırarak motorun daha hızlı dönmesini sağlamak"
       },
-      "dogru": "b",
-      "median_time_s": 35,
-      "ipucu": "Önce verilen durumu incele. Konu: Topraklama.",
+      "dogru": "c",
       "id": "s08.fen.u07.k05.orta.1",
       "kaynak": "YZ taslağı (kazanım: F.8.7.2.2)",
       "zorluk": "orta"
     },
     {
-      "soru": "Hangi ifade doğrudur?",
+      "soru": "Laboratuvarda yapılan bir deneyde, nötr iletken bir küre önce yalıtkan sapından tutulmuş, ardından negatif yüklü bir cisim yaklaştırılmıştır. Son aşamada ise küre, iletken bir tel ile topraklanmıştır. Deney sonuç tablosunda topraklama yapıldığı an küreden toprağa elektron geçişi olduğu belirtilmiştir. Bu durumun nedeni nedir?",
+      "median_time_s": 65,
+      "ipucu": "Cisimlerin birbirine uyguladığı elektriksel kuvvetleri ve yük itme/çekme durumlarını düşün.",
+      "aciklama": "Doğru cevap a seçeneğidir çünkü negatif yüklü cisim küredeki serbest elektronları iter ve toprağa gitmesini sağlar. d seçeneği ise elektronların ters yönde hareket edeceğini iddia ettiği için yanlıştır.",
+      "bilissel": "analiz",
       "secenekler": {
-        "a": "Bir iletken ile Dünya arasında yük alışverişine imkân veren bağlantı yoğuşma olarak adlandırılır.",
-        "b": "Bir iletken ile Dünya arasında yük alışverişine imkân veren bağlantı topraklama olarak adlandırılır.",
-        "c": "Bir iletken ile Dünya arasında yük alışverişine imkân veren bağlantı aydınlatma olarak adlandırılır."
+        "a": "Negatif yüklü cismin küredeki elektronları iterek toprağa gitmesini sağlaması",
+        "b": "Toprağın küreye sürekli olarak pozitif yük pompalaması",
+        "c": "Kürenin kendi başına elektrik üretmeye başlaması",
+        "d": "Topraktaki protonların küreye doğru çekilerek yükü dengelemesi"
       },
-      "dogru": "b",
-      "median_time_s": 30,
-      "ipucu": "Seçeneklerde değişen sözcüğe dikkat et.",
+      "dogru": "a",
       "id": "s08.fen.u07.k05.orta.2",
       "kaynak": "YZ taslağı (kazanım: F.8.7.2.2)",
       "zorluk": "orta"
     },
     {
-      "soru": "Bu örnek en çok hangi başlıkla ilgilidir? Dış elektrik alan yokken negatif yüklü bir iletken topraklanırsa fazla elektronlar toprağa geçer.",
+      "soru": "Akaryakıt istasyonlarında yakıt tankerlerinin arkasından yere doğru sarkan metal zincirlerin bulunduğunu gören bir öğrenci, bu durumun nedenini araştırmıştır. Bu zincirlerin kullanım amacı hangi ilkeyle doğrudan ilişkilidir?",
+      "median_time_s": 50,
+      "ipucu": "Sürtünmeyle yüklenen tankerlerin tehlike oluşturmasını engellemek için yükün nereye aktarılması gerekir.",
+      "aciklama": "Doğru cevap b seçeneğidir çünkü amaç sürtünmeyle oluşan statik elektriğin topraklama yoluyla boşaltılmasıdır. a seçeneği aracın ağırlığını artırmakla ilgilidir ve yanlıştır.",
+      "bilissel": "analiz",
       "secenekler": {
-        "a": "Enerji dönüşümleri",
-        "b": "Topraklama",
-        "c": "Elektrikli model"
+        "a": "Aracın toplam kütlesini artırarak yola daha sağlam basmasını sağlamak",
+        "b": "Sürtünmeyle oluşan statik elektriği toprağa aktararak kıvılcım riskini önlemek",
+        "c": "Yakıt deposundaki sıvının akış hızını kontrol altında tutmak",
+        "d": "Yoldaki manyetik alanları engelleyerek yön bulma cihazlarını korumak"
       },
       "dogru": "b",
-      "median_time_s": 30,
-      "ipucu": "Örneğin hangi kavramı açıkladığını düşün.",
       "id": "s08.fen.u07.k05.orta.3",
       "kaynak": "YZ taslağı (kazanım: F.8.7.2.2)",
       "zorluk": "orta"
@@ -46,29 +55,35 @@
   ],
   "kolay_sorular": [
     {
-      "soru": "Eksik sözü seç. Bir iletken ile Dünya arasında yük alışverişine imkân veren bağlantı … olarak adlandırılır.",
+      "soru": "Evlerde kullanılan bazı elektrikli ev aletlerinin fişlerinde üçlü prizlere uygun toprak bağlantı uçları bulunur. Topraklama kavramı kısaca neyi ifade eder?",
+      "median_time_s": 30,
+      "ipucu": "İsmi üzerinde, elektrik yükünün gittiği yeri düşün.",
+      "aciklama": "Doğru cevap d seçeneğidir çünkü topraklama iletken bir hatla fazla yükün toprağa verilmesidir. a seçeneği enerjinin depolanmasıyla ilgili olduğu için yanlıştır.",
+      "bilissel": "hatirlama",
       "secenekler": {
-        "a": "aydınlatma",
-        "b": "yoğuşma",
-        "c": "topraklama"
+        "a": "Elektrik enerjisini pillerde uzun süre depolamak",
+        "b": "Cihazın kablolarını dış etkenlerden koruyan plastik kılıf",
+        "c": "Elektrik faturalarının tutarını düşürmek için kullanılan bir yöntem",
+        "d": "Fazla elektrik yükünün iletken yardımıyla toprağa aktarılması"
       },
-      "dogru": "c",
-      "median_time_s": 20,
-      "ipucu": "Özetteki ilk bilgiye bak.",
+      "dogru": "d",
       "id": "s08.fen.u07.k05.kolay.1",
       "kaynak": "YZ taslağı (kazanım: F.8.7.2.2)",
       "zorluk": "kolay"
     },
     {
-      "soru": "Hangi örnek özetteki bilgiye uygundur?",
+      "soru": "Aşağıdakilerden hangisi topraklama olayının günlük yaşamdaki faydalarından biri değildir?",
+      "median_time_s": 35,
+      "ipucu": "Hangi seçenek elektrik güvenliği ile değil, tamamen farklı bir amaçla ilgilidir.",
+      "aciklama": "Doğru cevap b seçeneğidir çünkü topraklama lambaların ışık verme süresini uzatmaz, güvenlik sağlar. c seçeneği doğru bir güvenlik önlemidir.",
+      "bilissel": "anlama",
       "secenekler": {
-        "a": "Dış elektrik alan yokken negatif yüklü bir iletken topraklanırsa fazla elektronlar iletken üzerinde çoğalır.",
-        "b": "Dış elektrik alan yokken negatif yüklü bir iletken topraklanırsa fazla elektronlar toprağa geçer.",
-        "c": "Dış elektrik alan yokken negatif yüklü bir iletken topraklanırsa fazla elektronlar protona dönüşür."
+        "a": "İnsanları olası elektrik çarpmalarına karşı korumak",
+        "b": "Ampullerin daha parlak yanmasını ve ömrünün uzamasını sağlamak",
+        "c": "Cihaz gövdesindeki kaçak akımların tehlike oluşturmasını engellemek",
+        "d": "Statik elektrik birikiminden kaynaklanan kıvılcımları önlemek"
       },
       "dogru": "b",
-      "median_time_s": 20,
-      "ipucu": "Örnekteki sonucu hatırla.",
       "id": "s08.fen.u07.k05.kolay.2",
       "kaynak": "YZ taslağı (kazanım: F.8.7.2.2)",
       "zorluk": "kolay"
@@ -77,8 +92,8 @@
   "node_id": "s08.fen.u07.k05",
   "uretim": "llm",
   "dogrulandi": false,
-  "model": "GPT-6",
-  "olusturma": "2026-12-19T16:45:38.792885+00:00",
+  "model": "gemini-3.5-flash-lite",
+  "olusturma": "2026-12-19T18:27:58.682631+00:00",
   "ozet_kaynak": "YZ taslağı (kazanım: F.8.7.2.2)",
   "video": null
 }

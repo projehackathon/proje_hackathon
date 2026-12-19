@@ -1,44 +1,53 @@
 {
-  "ozet": "Pipetle içerken pipetin içindeki hava basıncı azalır. Bardaktaki sıvıyı pipette yukarı iten etken dış hava basıncı olur.",
+  "ozet": "Gazlar, sahip oldukları taneciklerin hareketi ve ağırlığı nedeniyle temas ettikleri yüzeylere açık hava basıncı ve kapalı kaplardaki gaz basıncı olarak kuvvet uygular. Bu basınç, günlük yaşamda bisiklet pompasından parfümlere kadar pek çok alanda karşımıza çıkar. Sık yapılan bir hata, gaz basıncının sadece yukarıdan aşağıya doğru bir etki gösterdiğini sanmaktır, oysa gazlar temas ettiği her yöne basınç uygular.",
   "sorular": [
     {
-      "soru": "Boşluğu hangi ifade tamamlar? Bardaktaki sıvıyı pipette yukarı iten etken … olur.",
+      "soru": "Bir öğrenci, içi boş plastik bir şişenin kapağını açıp içine sıcak su dolduruyor ve ardından suyu hemen dökerek şişenin kapağını sıkıca kapatıyor. Bir süre sonra şişenin içeriye doğru büzüldüğünü (içe çöktüğünü) gözlemliyor. Bu deneyin sonucuna dayanarak aşağıdaki ifadelerden hangisine ulaşılır?",
+      "median_time_s": 65,
+      "ipucu": "Şişenin içindeki sıcak havanın soğuduğunda basıncının nasıl değiştiğini ve dışarıdaki havanın etkisini düşün.",
+      "aciklama": "Doğru cevap a şıkkıdır çünkü şişe içindeki gazın soğumasıyla basıncı azalmış ve dışarıdaki açık hava basıncı şişeyi içe doğru bükmüştür. En yaygın yanlış ise şişenin içindeki suyun tamamen bittiği için kendi kendine büzüldüğünü düşünmektir.",
+      "bilissel": "analiz",
       "secenekler": {
-        "a": "sıvının rengi",
-        "b": "dış hava basıncı",
-        "c": "pipetin ağırlığı"
+        "a": "Şişe içindeki gaz basıncı azalmış ve açık hava basıncı şişenin büzülmesine neden olmuştur.",
+        "b": "Sıcak su şişenin plastiğini eriterek kendiliğinden şekil değiştirmesine yol açmıştır.",
+        "c": "Şişe içindeki gaz basıncı artarak plastik duvarları dışarıya doğru itmiştir.",
+        "d": "Açık hava basıncı azaldığı için şişe dengede kalmak adına küçülmüştür."
       },
-      "dogru": "b",
-      "median_time_s": 35,
-      "ipucu": "Önce verilen durumu incele. Konu: Basınç farkı.",
+      "dogru": "a",
       "id": "s08.fen.u03.k11.orta.1",
       "kaynak": "YZ taslağı (kazanım: F.8.3.1.3)",
       "zorluk": "orta"
     },
     {
-      "soru": "Hangi ifade doğrudur?",
+      "soru": "Aşağıdaki araçlardan hangisi, gazların basınç farkı oluşturarak akışkanları taşıma veya hareket ettirme ilkesine örnek olarak verilemez?",
+      "median_time_s": 50,
+      "ipucu": "Seçeneklerdeki araçların çalışma prensiplerinde gaz basıncından mı yoksa sadece katıların temas yüzeyinden mi yararlanıldığını incele.",
+      "aciklama": "Doğru cevap b şıkkıdır çünkü meyve sıkacağı, kuvvetin doğrudan katı cisme iletilmesiyle çalışır ve gaz basıncıyla doğrudan bir ilişkisi yoktur. Yaygın bir yanlış ise tüm mutfak aletlerinin gaz basıncıyla çalıştığının sanılmasıdır.",
+      "bilissel": "uygulama",
       "secenekler": {
-        "a": "Pipetle içerken pipetin içindeki hava basıncı azalır.",
-        "b": "Pipetle içerken pipetin içindeki hava basıncı değişmez.",
-        "c": "Pipetle içerken pipetin içindeki hava basıncı artar."
+        "a": "İlaç püskürtmede kullanılan parfüm şişesi",
+        "b": "Katı meyveleri sıkarak suyunu çıkaran manuel pres",
+        "c": "Meyve suyunu pipetle içmeyi sağlayan sistem",
+        "d": "Otomobil lastiklerini şişirmeye yarayan hava pompası"
       },
-      "dogru": "a",
-      "median_time_s": 30,
-      "ipucu": "Seçeneklerde değişen sözcüğe dikkat et.",
+      "dogru": "b",
       "id": "s08.fen.u03.k11.orta.2",
       "kaynak": "YZ taslağı (kazanım: F.8.3.1.3)",
       "zorluk": "orta"
     },
     {
-      "soru": "Bu örnek en çok hangi başlıkla ilgilidir? Bardaktaki sıvıyı pipette yukarı iten etken dış hava basıncı olur.",
+      "soru": "Bir bisiklet tamircisi, patlayan lastiği onardıktan sonra pompaya her bastığında lastik içindeki gaz basıncının arttığını gözlemliyor. Tabloda pompalama sayısı ile lastiğin içerdiği gazın basınç değeri verilmiştir: 1. basışta 1 atm, 5. basışta 2 atm, 10. basışta 3.5 atm. Bu verilere göre gaz basıncı ile ilgili hangi çıkarım yapılabilir?",
+      "median_time_s": 70,
+      "ipucu": "Kapalı bir kaba gaz eklendikçe tanecik sayısı artar ve bu durum basınca nasıl yansır?",
+      "aciklama": "Doğru cevap c şıkkıdır çünkü kaba gaz ilave edildikçe tanecik sayısı ve çarpışma sıklığı artarak basıncı yükseltir. Yanlış şıklar ise genellikle basıncın gaz miktarından bağımsız olduğunu savunan yanılgılardan oluşur.",
+      "bilissel": "analiz",
       "secenekler": {
-        "a": "Basınç farkı",
-        "b": "Kaldırma kuvveti",
-        "c": "Periyodik tablonun düzeni"
+        "a": "Kapalı kaplardaki gazların basıncı sadece sıcaklığa bağlıdır, miktar etkilemez.",
+        "b": "Pompalanan gaz miktarı arttıkça lastik içindeki basınç zamanla sıfırlanır.",
+        "c": "Kapalı kaba giren gaz miktarı arttıkça gaz basıncı da doğru orantılı olarak artar.",
+        "d": "Basınç artışı sadece lastiğin dışındaki açık hava basıncından kaynaklanır."
       },
-      "dogru": "a",
-      "median_time_s": 30,
-      "ipucu": "Örneğin hangi kavramı açıkladığını düşün.",
+      "dogru": "c",
       "id": "s08.fen.u03.k11.orta.3",
       "kaynak": "YZ taslağı (kazanım: F.8.3.1.3)",
       "zorluk": "orta"
@@ -46,29 +55,35 @@
   ],
   "kolay_sorular": [
     {
-      "soru": "Eksik sözü seç. Pipetle içerken pipetin içindeki hava basıncı ….",
+      "soru": "Aşağıdakilerden hangisi açık hava basıncının varlığını kanıtlayan günlük yaşam olaylarından biridir?",
+      "median_time_s": 35,
+      "ipucu": "Vantuzlu askıların duvara sıkıca tutunmasını sağlayan etkeni hatırla.",
+      "aciklama": "Doğru cevap b şıkkıdır çünkü bardağın ağzına kağıt kapatılıp ters çevrildiğinde suyun dökülmemesi açık hava basıncının itme kuvvetiyle açıklanır. Yaygın yanlış, suyun dökülmeme nedeninin bardakla kağıt arasındaki yapıştırıcı etki olduğunu sanmaktır.",
+      "bilissel": "anlama",
       "secenekler": {
-        "a": "değişmez",
-        "b": "azalır",
-        "c": "artar"
+        "a": "Bıçağın ucunun sivri olması sayesinde ekmeğin kolayca kesilmesi",
+        "b": "İçi su dolu bardağın ağzına kağıt kapatılıp ters çevrildiğinde suyun dökülmemesi",
+        "c": "Karda yürürken batmamak için geniş tabanlı kar ayakkabıları giyilmesi",
+        "d": "Futbolcuların çivili kramponlar giyerek sahada kaymayı önlemesi"
       },
       "dogru": "b",
-      "median_time_s": 20,
-      "ipucu": "Özetteki ilk bilgiye bak.",
       "id": "s08.fen.u03.k11.kolay.1",
       "kaynak": "YZ taslağı (kazanım: F.8.3.1.3)",
       "zorluk": "kolay"
     },
     {
-      "soru": "Hangi örnek özetteki bilgiye uygundur?",
+      "soru": "Dünyayı saran hava katmanının yüzeylere uyguladığı kuvvete ne ad verilir?",
+      "median_time_s": 25,
+      "ipucu": "Atmosferdeki gazların ağırlığıyla cisimler üzerinde oluşturduğu basınç türüdür.",
+      "aciklama": "Doğru cevap d şıkkıdır çünkü atmosferdeki gazların oluşturduğu basınç açık hava basıncı olarak tanımlanır. Yanlış şıklar sıvı basıncı veya katı basıncı gibi farklı türlerle karıştırılmaktadır.",
+      "bilissel": "hatirlama",
       "secenekler": {
-        "a": "Bardaktaki sıvıyı pipette yukarı iten etken dış hava basıncı olur.",
-        "b": "Bardaktaki sıvıyı pipette yukarı iten etken pipetin ağırlığı olur.",
-        "c": "Bardaktaki sıvıyı pipette yukarı iten etken sıvının rengi olur."
+        "a": "Katı basıncı",
+        "b": "Sıvı basıncı",
+        "c": "Derinlik basıncı",
+        "d": "Açık hava basıncı"
       },
-      "dogru": "a",
-      "median_time_s": 20,
-      "ipucu": "Örnekteki sonucu hatırla.",
+      "dogru": "d",
       "id": "s08.fen.u03.k11.kolay.2",
       "kaynak": "YZ taslağı (kazanım: F.8.3.1.3)",
       "zorluk": "kolay"
@@ -77,8 +92,8 @@
   "node_id": "s08.fen.u03.k11",
   "uretim": "llm",
   "dogrulandi": false,
-  "model": "GPT-6",
-  "olusturma": "2026-12-19T16:45:38.737031+00:00",
+  "model": "gemini-3.5-flash-lite",
+  "olusturma": "2026-12-19T18:18:08.657201+00:00",
   "ozet_kaynak": "YZ taslağı (kazanım: F.8.3.1.3)",
   "video": null
 }

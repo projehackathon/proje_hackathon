@@ -1,44 +1,53 @@
 {
-  "ozet": "Bitkiler ışık enerjisiyle su ve karbondioksitten besin üretir. Fotosentez sırasında çevreye verilen gaz oksijen olabilir.",
+  "ozet": "Fotosentez, bitkilerin güneş enerjisini kullanarak su ve karbondioksiti besine ve oksijene dönüştürdüğü hayati bir süreçtir. Örneğin, evimizdeki süs bitkileri yaprakları aracılığıyla bu üretimi gerçekleştirerek büyürler. En sık yapılan hata, bitkilerin sadece geceleri fotosentez yaptığı veya fotosentezi bitkinin solunum yapmakla karıştırmasıdır.",
   "sorular": [
     {
-      "soru": "Boşluğu hangi ifade tamamlar? Fotosentez sırasında çevreye verilen gaz … olabilir.",
+      "soru": "Bir öğrenci, özdeş iki saksı bitkisinden birini ışık alan pencere önüne, diğerini ise tamamen karanlık bir dolaba koyuyor. Birkaç gün sonra ışık alan bitkinin gelişmeye devam ettiğini, karanlıktaki bitkinin ise besin üretemediği için solmaya başladığını gözlemliyor. Bu deneyde bitkinin besin üretimi için aşağıdakilerden hangisi zorunludur?",
+      "median_time_s": 75,
+      "ipucu": "Bitkinin yapraklarının ışıkla etkileşimi besin üretimini doğrudan etkiler.",
+      "aciklama": "Doğru cevap a şıkkıdır çünkü fotosentez için ışık enerjisi şarttır. Yanlış şıklar ise bitkinin gece yaşayabileceği veya topraksız da fotosentez yapabileceği gibi yaygın kavram yanılgılarına dayanmaktadır.",
+      "bilissel": "analiz",
       "secenekler": {
-        "a": "oksijen",
-        "b": "hidrojen",
-        "c": "helyum"
+        "a": "Işık enerjisinin varlığı",
+        "b": "Yüksek sıcaklık derecesi",
+        "c": "Topraktaki mineral miktarı",
+        "d": "Saksının yapıldığı malzeme"
       },
       "dogru": "a",
-      "median_time_s": 35,
-      "ipucu": "Önce verilen durumu incele. Konu: Fotosentez.",
       "id": "s08.fen.u06.k02.orta.1",
       "kaynak": "YZ taslağı (kazanım: F.8.6.2.1)",
       "zorluk": "orta"
     },
     {
-      "soru": "Hangi ifade doğrudur?",
+      "soru": "Aşağıdaki tabloda yeşil bir bitkinin gün içinde kullandığı ve ürettiği maddeler verilmiştir: \n1. Girdi: Su ve Karbondioksit \n2. Çıktı: Besin ve Oksijen\nBu tabloya dayanarak yeşil bitkilerin gerçekleştirdiği bu olay ile ilgili hangi ifade doğrudur?",
+      "median_time_s": 80,
+      "ipucu": "Üretilen maddeler tablonun çıktı sütununda yer almaktadır.",
+      "aciklama": "Doğru cevap c şıkkıdır; çünkü bitkiler fotosentez ile inorganik maddelerden organik besin üretirler. Yanlış şıklar ise solunumla fotosentezin karıştırılmasından kaynaklanan hatalı bilgilerdir.",
+      "bilissel": "analiz",
       "secenekler": {
-        "a": "Bitkiler ışık enerjisiyle su ve karbondioksitten besin üretir.",
-        "b": "Bitkiler ışık enerjisiyle su ve karbondioksitten azot gazı üretir.",
-        "c": "Bitkiler ışık enerjisiyle su ve karbondioksitten toprak üretir."
+        "a": "Dışarıya sadece karbondioksit gazı verirler",
+        "b": "Besin üretimi için oksijen gazı tüketirler",
+        "c": "Karbondioksit ve suyu kullanarak besin üretirler",
+        "d": "Sadece kökleri yardımıyla besin üretimi yaparlar"
       },
-      "dogru": "a",
-      "median_time_s": 30,
-      "ipucu": "Seçeneklerde değişen sözcüğe dikkat et.",
+      "dogru": "c",
       "id": "s08.fen.u06.k02.orta.2",
       "kaynak": "YZ taslağı (kazanım: F.8.6.2.1)",
       "zorluk": "orta"
     },
     {
-      "soru": "Bu örnek en çok hangi başlıkla ilgilidir? Fotosentez sırasında çevreye verilen gaz oksijen olabilir.",
+      "soru": "Bir serada domates yetiştiren çiftçi, seranın içindeki karbondioksit miktarını ve ışık şiddetini artırdığında domateslerin daha hızlı büyüdüğünü ve daha çok besin depoladığını fark ediyor. Bu durum bitkilerde gerçekleşen hangi olayın hızlandığını gösterir?",
+      "median_time_s": 65,
+      "ipucu": "Gerekli maddelerin artışı, bitkinin besin üretim miktarını doğrudan etkiler.",
+      "aciklama": "Doğru cevap b şıkkıdır çünkü karbondioksit ve ışık artışı fotosentez hızını ve besin üretimini artırır. Yanlış şıklar ise terleme veya sindirim gibi farklı olaylarla karıştırılmaktadır.",
+      "bilissel": "uygulama",
       "secenekler": {
-        "a": "Madde döngülerinin önemi",
-        "b": "Fotosentez",
-        "c": "Kimya alanında meslekler"
+        "a": "Solunum olayının hızlandığını",
+        "b": "Fotosentez ile besin üretiminin arttığını",
+        "c": "Köklerin su emiliminin durduğunu",
+        "d": "Bitkinin sadece su ürettiğini"
       },
       "dogru": "b",
-      "median_time_s": 30,
-      "ipucu": "Örneğin hangi kavramı açıkladığını düşün.",
       "id": "s08.fen.u06.k02.orta.3",
       "kaynak": "YZ taslağı (kazanım: F.8.6.2.1)",
       "zorluk": "orta"
@@ -46,29 +55,35 @@
   ],
   "kolay_sorular": [
     {
-      "soru": "Eksik sözü seç. Bitkiler ışık enerjisiyle su ve karbondioksitten … üretir.",
+      "soru": "Bitkiler yeşil yaprakları sayesinde kendi besinlerini üretirler. Bu olaya ne ad verilir?",
+      "median_time_s": 30,
+      "ipucu": "Işık ve sentez kelimelerinin birleşiminden oluşan bir ifadedir.",
+      "aciklama": "Doğru cevap d şıkkıdır, çünkü bitkilerin besin üretim süreci fotosentezdir. Yanlış şıklar bitkilerin diğer biyolojik süreçleridir.",
+      "bilissel": "hatirlama",
       "secenekler": {
-        "a": "azot gazı",
-        "b": "besin",
-        "c": "toprak"
+        "a": "Solunum",
+        "b": "Sindirim",
+        "c": "Terleme",
+        "d": "Fotosentez"
       },
-      "dogru": "b",
-      "median_time_s": 20,
-      "ipucu": "Özetteki ilk bilgiye bak.",
+      "dogru": "d",
       "id": "s08.fen.u06.k02.kolay.1",
       "kaynak": "YZ taslağı (kazanım: F.8.6.2.1)",
       "zorluk": "kolay"
     },
     {
-      "soru": "Hangi örnek özetteki bilgiye uygundur?",
+      "soru": "Aşağıdakilerden hangisi bitkilerde fotosentez olayı sonucunda doğrudan üretilen maddelerden biridir?",
+      "median_time_s": 40,
+      "ipucu": "Canlıların enerji almak için tükettiği temel maddedir.",
+      "aciklama": "Doğru cevap b şıkkıdır, çünkü fotosentezin temel ürünleri besin ve oksijendir. Yanlış şıklar ise fotosentezde üretilmeyen maddelerdir.",
+      "bilissel": "anlama",
       "secenekler": {
-        "a": "Fotosentez sırasında çevreye verilen gaz oksijen olabilir.",
-        "b": "Fotosentez sırasında çevreye verilen gaz helyum olabilir.",
-        "c": "Fotosentez sırasında çevreye verilen gaz hidrojen olabilir."
+        "a": "Karbondioksit",
+        "b": "Besin",
+        "c": "Tuz",
+        "d": "Azot"
       },
-      "dogru": "a",
-      "median_time_s": 20,
-      "ipucu": "Örnekteki sonucu hatırla.",
+      "dogru": "b",
       "id": "s08.fen.u06.k02.kolay.2",
       "kaynak": "YZ taslağı (kazanım: F.8.6.2.1)",
       "zorluk": "kolay"
@@ -77,8 +92,8 @@
   "node_id": "s08.fen.u06.k02",
   "uretim": "llm",
   "dogrulandi": false,
-  "model": "GPT-6",
-  "olusturma": "2026-12-19T16:45:38.766393+00:00",
+  "model": "gemini-3.5-flash-lite",
+  "olusturma": "2026-12-19T18:30:26.543443+00:00",
   "ozet_kaynak": "YZ taslağı (kazanım: F.8.6.2.1)",
   "video": null
 }

@@ -1,44 +1,53 @@
 {
-  "ozet": "Güneş ve rüzgâr yenilenebilir enerji kaynaklarıdır. Güneş panellerinin gece doğrudan üretim yapamaması planlamada depolama ihtiyacını gündeme getirir.",
+  "ozet": "Güç santralleri, elektrik enerjisi üretmek için kullanılan büyük tesislerdir ve her birinin çevreye, maliyete ve enerji sürekliliğine etkileri farklıdır. Örneğin, evlerimizde yanan lambaların enerjisi bu santrallerden gelir. Sık yapılan bir hata, sadece enerji üretimine odaklanıp santrallerin doğaya ve ekonomiye olan olumsuz etkilerini göz ardı etmektir.",
   "sorular": [
     {
-      "soru": "Boşluğu hangi ifade tamamlar? Güneş panellerinin gece doğrudan üretim yapamaması planlamada … gündeme getirir.",
+      "soru": "Bir kasaba yeni bir enerji santrali kurmak için inceleme yapmaktadır. Yetkililer, sürekli enerji üretimini garanti etmek ve sera gazı salınımını azaltmak istemektedir. Tabloda verilen özelliklere göre hangi santral türü bu kasaba için en uygun avantaj ve dezavantaj dengesini sunar?",
+      "median_time_s": 90,
+      "ipucu": "Hem kesintisiz çalışabilen hem de çevreye zararı en az olan seçeneği düşün.",
+      "aciklama": "Hidroelektrik santraller su gücüyle çalıştığı için fosil yakıtlara göre daha az sera gazı salınımı yapar ve sürekli enerji sunabilir; ancak akarsu yataklarını değiştirdiği için ekolojik dezavantajları vardır. Yanlış şıklar ise ya maliyeti ya da çevre kirliliğini yanlış değerlendirir.",
+      "bilissel": "analiz",
       "secenekler": {
-        "a": "pusulanın icadını",
-        "b": "panel rengini",
-        "c": "depolama ihtiyacını"
+        "a": "Kömür santrali kurmak, çünkü kurulumu çok ucuzdur.",
+        "b": "Rüzgar santrali kurmak, çünkü rüzgar her zaman aynı hızda eser.",
+        "c": "Hidroelektrik santral kurmak, çünkü su kaynakları verimli kullanılır.",
+        "d": "Güneş santrali kurmak, çünkü gece de elektrik üretir."
       },
       "dogru": "c",
-      "median_time_s": 35,
-      "ipucu": "Önce verilen durumu incele. Konu: Enerji kaynaklarını karşılaştırma.",
       "id": "s08.fen.u07.k09.orta.1",
       "kaynak": "YZ taslağı (kazanım: F.8.7.3.4)",
       "zorluk": "orta"
     },
     {
-      "soru": "Hangi ifade doğrudur?",
+      "soru": "Mert, fen bilimleri projesi için bir araştırma yapmıştır. Güneş enerjisi santrallerinin bulutlu günlerde ve gece saatlerinde elektrik üretiminin düştüğünü, ancak kömür santrallerinin hava durumundan etkilenmediğini öğrenmiştir. Bu durum santrallerin hangi özellikleriyle doğrudan ilgilidir?",
+      "median_time_s": 75,
+      "ipucu": "Enerji kaynaklarının doğaya bağımlılık durumunu karşılaştır.",
+      "aciklama": "Güneş enerjisi yenilenebilir ancak hava koşullarına bağlıdır; kömür ise hava koşullarından bağımsız çalışır ancak çevreye zarar verir. Yanlış şıklar bu teknik özellikleri ve avantaj-dezavantaj ilişkisini karıştırmaktadır.",
+      "bilissel": "uygulama",
       "secenekler": {
-        "a": "Güneş ve rüzgâr yenilenebilir enerji kaynaklarıdır.",
-        "b": "Güneş ve rüzgâr tükenmiş enerji kaynaklarıdır.",
-        "c": "Güneş ve rüzgâr fosil enerji kaynaklarıdır."
+        "a": "Santrallerin yakıt maliyetleri",
+        "b": "Üretimin çevreye verdiği zararın boyutu",
+        "c": "Enerji üretiminin hava koşullarına bağımlılığı",
+        "d": "Santrallerin kurulduğu coğrafi alanın büyüklüğü"
       },
-      "dogru": "a",
-      "median_time_s": 30,
-      "ipucu": "Seçeneklerde değişen sözcüğe dikkat et.",
+      "dogru": "c",
       "id": "s08.fen.u07.k09.orta.2",
       "kaynak": "YZ taslağı (kazanım: F.8.7.3.4)",
       "zorluk": "orta"
     },
     {
-      "soru": "Bu örnek en çok hangi başlıkla ilgilidir? Güneş panellerinin gece doğrudan üretim yapamaması planlamada depolama ihtiyacını gündeme getirir.",
+      "soru": "Bir şehirde kurulması planlanan nükleer santral ve rüzgar santrali tartışılmaktadır. Nükleer santral az alanda çok yüksek enerji üretirken, rüzgar santrali temiz enerji sağlar ancak çok geniş alanlara ihtiyaç duyar. Bu bilgilere göre santraller hakkında hangisi söylenebilir?",
+      "median_time_s": 80,
+      "ipucu": "Her iki santral türünün de kendine özgü artı ve eksileri olduğunu unutma.",
+      "aciklama": "Nükleer santral yüksek verim sunarken güvenlik riskleri barındırır, rüzgar ise temizdir ancak geniş alan gerektirir. Sık yapılan hata bir sistemin tamamen kusursuz olduğunu düşünmektir.",
+      "bilissel": "analiz",
       "secenekler": {
-        "a": "Elektrik faturası",
-        "b": "Elektrikli model",
-        "c": "Enerji kaynaklarını karşılaştırma"
+        "a": "Nükleer santrallerin hiç atık üretmediği ve tamamen zararsız olduğu",
+        "b": "Rüzgar santrallerinin coğrafi alan gereksiniminin dezavantaj oluşturduğu",
+        "c": "Her iki santralin de hava koşullarından tamamen aynı şekilde etkilendiği",
+        "d": "Nükleer santrallerin kurulum maliyetlerinin rüzgar santralinden her zaman ucuz olduğu"
       },
-      "dogru": "c",
-      "median_time_s": 30,
-      "ipucu": "Örneğin hangi kavramı açıkladığını düşün.",
+      "dogru": "b",
       "id": "s08.fen.u07.k09.orta.3",
       "kaynak": "YZ taslağı (kazanım: F.8.7.3.4)",
       "zorluk": "orta"
@@ -46,29 +55,35 @@
   ],
   "kolay_sorular": [
     {
-      "soru": "Eksik sözü seç. Güneş ve rüzgâr … enerji kaynaklarıdır.",
+      "soru": "Aşağıdakilerden hangisi yenilenebilir enerjiyə dayalı bir güç santralinin avantajlarından biridir?",
+      "median_time_s": 45,
+      "ipucu": "Doğal kaynakların tükenme durumu hakkında ne söylenebilir?",
+      "aciklama": "Yenilenebilir enerji kaynakları tükenmez ve çevreye daha az zarar verir. Yanlış şıklar fosil yakıtların dezavantajlarını veya yanlış yönlendirici bilgileri içerir.",
+      "bilissel": "anlama",
       "secenekler": {
-        "a": "tükenmiş",
-        "b": "yenilenebilir",
-        "c": "fosil"
+        "a": "Kaynakların zamanla tükenme riskinin olmaması",
+        "b": "Hava durumundan hiçbir şekilde etkilenmemesi",
+        "c": "Her bölgede aynı oranda enerji üretmesi",
+        "d": "Hiçbir maliyet gerektirmemesi"
       },
-      "dogru": "b",
-      "median_time_s": 20,
-      "ipucu": "Özetteki ilk bilgiye bak.",
+      "dogru": "a",
       "id": "s08.fen.u07.k09.kolay.1",
       "kaynak": "YZ taslağı (kazanım: F.8.7.3.4)",
       "zorluk": "kolay"
     },
     {
-      "soru": "Hangi örnek özetteki bilgiye uygundur?",
+      "soru": "Fosil yakıt (kömür, petrol) kullanan elektrik santrallerinin en yaygın dezavantajı aşağıdakilerden hangisidir?",
+      "median_time_s": 40,
+      "ipucu": "Bu yakıların yanması sonucu havaya yayılan gazları hatırla.",
+      "aciklama": "Fosil yakıtlar atmosfere sera gazı salarak çevre kirliliğine neden olur. Yanlış şıklar bu santrallerin avantajı gibi gösterilen yanlış ifadelerdir.",
+      "bilissel": "hatirlama",
       "secenekler": {
-        "a": "Güneş panellerinin gece doğrudan üretim yapamaması planlamada depolama ihtiyacını gündeme getirir.",
-        "b": "Güneş panellerinin gece doğrudan üretim yapamaması planlamada panel rengini gündeme getirir.",
-        "c": "Güneş panellerinin gece doğrudan üretim yapamaması planlamada pusulanın icadını gündeme getirir."
+        "a": "Su kaynaklarını hiç kullanmamaları",
+        "b": "Atmosfere zararlı gazlar salarak çevre kirliliği yaratmaları",
+        "c": "Kuruldukları yerlerde hiç atık bırakmamaları",
+        "d": "Yenilenebilir kaynak sınıfına girmeleri"
       },
-      "dogru": "a",
-      "median_time_s": 20,
-      "ipucu": "Örnekteki sonucu hatırla.",
+      "dogru": "b",
       "id": "s08.fen.u07.k09.kolay.2",
       "kaynak": "YZ taslağı (kazanım: F.8.7.3.4)",
       "zorluk": "kolay"
@@ -77,8 +92,8 @@
   "node_id": "s08.fen.u07.k09",
   "uretim": "llm",
   "dogrulandi": false,
-  "model": "GPT-6",
-  "olusturma": "2026-12-19T16:45:38.797256+00:00",
+  "model": "gemini-3.5-flash-lite",
+  "olusturma": "2026-12-19T18:29:01.171881+00:00",
   "ozet_kaynak": "YZ taslağı (kazanım: F.8.7.3.4)",
   "video": null
 }

@@ -1,44 +1,53 @@
 {
-  "ozet": "Fosil yakıt kullanımı atmosferdeki karbondioksit miktarını artırabilir. Kara buzullarının erimesi deniz seviyesinin yükselmesine katkı sağlar.",
+  "ozet": "Küresel iklim değişikliği, atmosferdeki sera gazı miktarının artmasıyla Dünya genelinde ortalama sıcaklıkların yükselmesidir. Örneğin, yaz aylarında mevsim normallerinin üzerinde aşırı sıcaklıkların görülmesi ve buzulların erimesi bu durumun en belirgin göstergelerindendir. Sık yapılan bir hata, iklim değişikliği ile hava olaylarının birbirine karıştırılmasıdır; oysa iklim uzun vadeli ortalamaları, hava durumu ise günlük değişimleri ifade eder.",
   "sorular": [
     {
-      "soru": "Boşluğu hangi ifade tamamlar? Kara buzullarının erimesi deniz seviyesinin … katkı sağlar.",
+      "soru": "Bir fen bilimleri öğretmeni, küresel iklim değişikliğinin nedenlerini incelemek için bir tablo hazırlamıştır. Tabloda fosil yakıt tüketiminin artması, ormansızlaşma ve sanayi faaliyetlerinin yaygınlaşması yer almaktadır. Bu faktörlerin ortak sonucu aşağıdakilerden hangisidir?",
+      "median_time_s": 75,
+      "ipucu": "Atmosferdeki gaz dengesini değiştiren temel etkenleri düşün.",
+      "aciklama": "Doğru cevap a şıkkıdır çünkü verilen bu faaliyetler atmosfere sera gazı salınımını artırarak küresel ısınmaya yol açar. Diğer şıklar doğrudan bu faaliyetlerin temel ortak sonucu değildir.",
+      "bilissel": "analiz",
       "secenekler": {
-        "a": "değişmemesine",
-        "b": "yükselmesine",
-        "c": "alçalmasına"
+        "a": "Atmosferdeki sera gazı miktarının artması",
+        "b": "Yeryüzündeki su kaynaklarının tamamen yok olması",
+        "c": "Ozon tabakasının tamamen ortadan kalkması",
+        "d": "Güneş ışınlarının dünyaya gelmesinin engellenmesi"
       },
-      "dogru": "b",
-      "median_time_s": 35,
-      "ipucu": "Önce verilen durumu incele. Konu: İklim değişikliği.",
+      "dogru": "a",
       "id": "s08.fen.u06.k07.orta.1",
       "kaynak": "YZ taslağı (kazanım: F.8.6.3.3)",
       "zorluk": "orta"
     },
     {
-      "soru": "Hangi ifade doğrudur?",
+      "soru": "Fabrika sayısının hızla arttığı ve yeşil alanların azaldığı bir kasabada son yıllarda kış mevsiminde kar yağışının azaldığı, yaz aylarında ise kuraklık yaşandığı gözlenmiştir. Bu durum küresel iklim değişikliğinin hangi sonucuna doğrudan örnek oluşturur?",
+      "median_time_s": 65,
+      "ipucu": "İklim değişikliğinin yerel ve küresel ölçekteki çevresel etkilerine odaklan.",
+      "aciklama": "Doğru cevap c şıkkıdır çünkü iklim değişikliği yağış rejimlerinde bozulmalara ve kuraklığa neden olur. Yanlış şıklar ise doğrudan bu senaryonun sonuçları arasında yer almaz.",
+      "bilissel": "uygulama",
       "secenekler": {
-        "a": "Fosil yakıt kullanımı atmosferdeki karbondioksit miktarını sıfırlar.",
-        "b": "Fosil yakıt kullanımı atmosferdeki karbondioksit miktarını daima azaltır.",
-        "c": "Fosil yakıt kullanımı atmosferdeki karbondioksit miktarını artırabilir."
+        "a": "Deprem ve heyelan gibi doğal afetlerin tamamen bitmesi",
+        "b": "Deniz suyu sıcaklığının düşerek buzulların genişlemesi",
+        "c": "Yağış rejimlerinin bozulması ve kuraklık riski",
+        "d": "Dünya'nın kendi ekseni etrafındaki dönüş hızının artması"
       },
       "dogru": "c",
-      "median_time_s": 30,
-      "ipucu": "Seçeneklerde değişen sözcüğe dikkat et.",
       "id": "s08.fen.u06.k07.orta.2",
       "kaynak": "YZ taslağı (kazanım: F.8.6.3.3)",
       "zorluk": "orta"
     },
     {
-      "soru": "Bu örnek en çok hangi başlıkla ilgilidir? Kara buzullarının erimesi deniz seviyesinin yükselmesine katkı sağlar.",
+      "soru": "Aşağıdakilerden hangisi küresel iklim değişikliğinin olası sonuçları arasında yer almaz?",
+      "median_time_s": 50,
+      "ipucu": "İklim değişikliğinin canlılar ve doğa üzerindeki olumsuz etkilerini hatırla.",
+      "aciklama": "Doğru cevap b şıkkıdır çünkü iklim değişikliği kutuplardaki buzulların erimesine ve deniz seviyesinin yükselmesine yol açar, azaltmaz. Diğer seçenekler beklenen sonuçlar arasındadır.",
+      "bilissel": "analiz",
       "secenekler": {
-        "a": "İklim değişikliği",
-        "b": "Tasarruf projesi",
-        "c": "Su döngüsü"
+        "a": "Bazı bitki ve hayvan türlerinin neslinin tehlikeye girmesi",
+        "b": "Kutuplardaki buzulların kütlece artması ve deniz seviyesinin düşmesi",
+        "c": "Tarım alanlarının zarar görmesi ve gıda kıtlığı yaşanması",
+        "d": "Şiddetli fırtınalar ve seller gibi aşırı hava olaylarının artması"
       },
-      "dogru": "a",
-      "median_time_s": 30,
-      "ipucu": "Örneğin hangi kavramı açıkladığını düşün.",
+      "dogru": "b",
       "id": "s08.fen.u06.k07.orta.3",
       "kaynak": "YZ taslağı (kazanım: F.8.6.3.3)",
       "zorluk": "orta"
@@ -46,29 +55,35 @@
   ],
   "kolay_sorular": [
     {
-      "soru": "Eksik sözü seç. Fosil yakıt kullanımı atmosferdeki karbondioksit miktarını ….",
+      "soru": "Atmosferde biriken bazı gazlar, yeryüzünden yansıyan güneş ışınlarını tutarak dünyayı bir sera gibi ısıtır. Bu durumun genel adı nedir?",
+      "median_time_s": 35,
+      "ipucu": "Sera kelimesi ile başlayan ısı tutma olayını düşün.",
+      "aciklama": "Doğru cevap d şıkkıdır, bu olay sera etkisidir. Diğer şıklar farklı atmosferik olayları tanımlar.",
+      "bilissel": "hatirlama",
       "secenekler": {
-        "a": "artırabilir",
-        "b": "sıfırlar",
-        "c": "daima azaltır"
+        "a": "Ozon tabakası delinmesi",
+        "b": "Hava durumu tahmini",
+        "c": "Rüzgar oluşumu",
+        "d": "Sera etkisi"
       },
-      "dogru": "a",
-      "median_time_s": 20,
-      "ipucu": "Özetteki ilk bilgiye bak.",
+      "dogru": "d",
       "id": "s08.fen.u06.k07.kolay.1",
       "kaynak": "YZ taslağı (kazanım: F.8.6.3.3)",
       "zorluk": "kolay"
     },
     {
-      "soru": "Hangi örnek özetteki bilgiye uygundur?",
+      "soru": "Aşağıdakilerden hangisi küresel iklim değişikliklerinin nedenlerinden biri olarak gösterilebilir?",
+      "median_time_s": 40,
+      "ipucu": "Hangi insan faaliyetinin atmosfere zararlı gaz saldığını bul.",
+      "aciklama": "Doğru cevap b şıkkıdır çünkü fosil yakıt kullanımı atmosfere karbondioksit salarak iklim değişikliğine neden olur. Ağaç dikmek veya toplu taşıma kullanmak azaltıcı önlemlerdir.",
+      "bilissel": "anlama",
       "secenekler": {
-        "a": "Kara buzullarının erimesi deniz seviyesinin değişmemesine katkı sağlar.",
-        "b": "Kara buzullarının erimesi deniz seviyesinin alçalmasına katkı sağlar.",
-        "c": "Kara buzullarının erimesi deniz seviyesinin yükselmesine katkı sağlar."
+        "a": "Geniş alanlara yeni fidanlar dikilmesi",
+        "b": "Kömür ve petrol gibi fosil yakıtların aşırı tüketilmesi",
+        "c": "Elektrik üretiminde rüzgar enerjisinin tercih edilmesi",
+        "d": "Günlük yaşamda plastik kullanımının azaltılması"
       },
-      "dogru": "c",
-      "median_time_s": 20,
-      "ipucu": "Örnekteki sonucu hatırla.",
+      "dogru": "b",
       "id": "s08.fen.u06.k07.kolay.2",
       "kaynak": "YZ taslağı (kazanım: F.8.6.3.3)",
       "zorluk": "kolay"
@@ -77,8 +92,8 @@
   "node_id": "s08.fen.u06.k07",
   "uretim": "llm",
   "dogrulandi": false,
-  "model": "GPT-6",
-  "olusturma": "2026-12-19T16:45:38.775961+00:00",
+  "model": "gemini-3.5-flash-lite",
+  "olusturma": "2026-12-19T18:25:05.435712+00:00",
   "ozet_kaynak": "YZ taslağı (kazanım: F.8.6.3.3)",
   "video": null
 }

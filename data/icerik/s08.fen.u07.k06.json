@@ -1,44 +1,53 @@
 {
-  "ozet": "Vantilatör motorunda elektrik enerjisinin bir kısmı hareket enerjisine dönüşür. Bir su ısıtıcısında amaçlanan temel etki suyun ısınması olur.",
+  "ozet": "Elektrik enerjisi, direnç ve motor gibi araçlar aracılığıyla ısı, ışık ve hareket enerjisine dönüştürülebilir. Örneğin evimizdeki su ısıtıcısı elektrik enerjisini ısıya, vantilatör ise harekete dönüştürür. Sık yapılan bir hata, elektrik enerjisinin yok olduğunu düşünmektir; oysa enerji sadece bir türden diğerine dönüşür.",
   "sorular": [
     {
-      "soru": "Boşluğu hangi ifade tamamlar? Bir su ısıtıcısında amaçlanan temel etki … olur.",
+      "soru": "Günlük yaşamda elektrik enerjisinin farklı enerji türlerine dönüşümünü gözlemleyen bir öğrenci, üç farklı ev aletinin işlevini listelemiştir: 1. Fön makinesi saçları kuruturken üfleme ve sıcaklık sağlar. 2. Blender, katı gıdaları parçalamak için bıçaklarını hızla döndürür. 3. Akıllı telefon şarj olurken bir yandan da ekranına ışık verir. Bu bilgilere göre bu aletlerin ortak özelliği hangi seçenekte doğru verilmiştir?",
+      "median_time_s": 90,
+      "ipucu": "Her bir aletin çalışma sırasında çevresine yaydığı etkileri tek tek inceleyiniz.",
+      "aciklama": "Doğru cevap a şıkkıdır çünkü fön makinesi ısı ve hareket, blender hareket, telefon ise ışık enerjisi üreterek elektrik enerjisini dönüştürür. Çeldiriciler sadece tek bir enerji dönüşümüne odaklandığı için eksiktir.",
+      "bilissel": "analiz",
       "secenekler": {
-        "a": "suyun donması",
-        "b": "suyun ışık vermesi",
-        "c": "suyun ısınması"
+        "a": "Elektrik enerjisini ısı, hareket veya ışık enerjisine dönüştürmeleri",
+        "b": "Sadece elektrik enerjisini ısı enerjisine dönüştürmeleri",
+        "c": "Elektrik enerjisini doğrudan ses enerjisine çevirmeleri",
+        "d": "Ürettikleri enerjinin hiçbir dış etkiye sebep olmaması"
       },
-      "dogru": "c",
-      "median_time_s": 35,
-      "ipucu": "Önce verilen durumu incele. Konu: Enerji dönüşümleri.",
+      "dogru": "a",
       "id": "s08.fen.u07.k06.orta.1",
       "kaynak": "YZ taslağı (kazanım: F.8.7.3.1)",
       "zorluk": "orta"
     },
     {
-      "soru": "Hangi ifade doğrudur?",
+      "soru": "Bir fen bilimleri laboratuvarında yapılan deneyde, özdeş üç devre kurulmuş ve devrelerdeki ampul, direnç teli ve elektrik motorunun bir dakika çalıştırıldığındaki gözlem sonuçları kaydedilmiştir: Deney sonuç tablosuna göre; Ampul parlayarak etrafı aydınlatmış, direnç teli ısınarak suyu ısıtmış, motor ise pervaneyi döndürmüştür. Bu verilere dayanarak aşağıdaki yargılardan hangisine ulaşılamaz?",
+      "median_time_s": 90,
+      "ipucu": "Tablodaki her bir elemanın dışarıya verdiği enerji türüne dikkat ediniz.",
+      "aciklama": "Doğru cevap b şıkkıdır çünkü motorlar elektrik enerjisini harekete dönüştürür, ısı üretmezler. Yanlış şık, öğrencilerin motorların ısınmasını temel işlevi sanma yanılgısından türetilmiştir.",
+      "bilissel": "analiz",
       "secenekler": {
-        "a": "Vantilatör motorunda elektrik enerjisinin bir kısmı çekirdek enerjisine dönüşür.",
-        "b": "Vantilatör motorunda elektrik enerjisinin bir kısmı hareket enerjisine dönüşür.",
-        "c": "Vantilatör motorunda elektrik enerjisinin bir kısmı kütleye dönüşür."
+        "a": "Ampul elektrik enerjisini ışık enerjisine dönüştürmüştür.",
+        "b": "Elektrik motoru temel amaç olarak ısı enerjisi üretmek için tasarlanmıştır.",
+        "c": "Direnç teli elektrik enerjisini ısı enerjisine çevirmiştir.",
+        "d": "Elektrik enerjisi farklı araçlar aracılığıyla farklı formlara dönüşebilir."
       },
       "dogru": "b",
-      "median_time_s": 30,
-      "ipucu": "Seçeneklerde değişen sözcüğe dikkat et.",
       "id": "s08.fen.u07.k06.orta.2",
       "kaynak": "YZ taslağı (kazanım: F.8.7.3.1)",
       "zorluk": "orta"
     },
     {
-      "soru": "Bu örnek en çok hangi başlıkla ilgilidir? Bir su ısıtıcısında amaçlanan temel etki suyun ısınması olur.",
+      "soru": "Mutfakta yemek hazırlayan Kerem, elektrikli su ısıtıcısını çalıştırdığında suyun kısa sürede kaynadığını, ekmek kızartma makinesinin ise ekmek dilimlerini kızarttığını fark eder. Kerem'in kullandığı bu iki mutfak aletinin temel işlevi hangi enerji dönüşümüne örnektir?",
+      "median_time_s": 75,
+      "ipucu": "Mutfak aletlerinin ısı üreten kısımlarını düşününüz.",
+      "aciklama": "Doğru cevap c şıkkıdır çünkü ısıtıcı ve kızartma makinesi elektrik enerjisini ısı enerjisine dönüştürür. Hareket veya ışık üretmek bu aletlerin asıl amacı değildir.",
+      "bilissel": "uygulama",
       "secenekler": {
-        "a": "Enerji dönüşümleri",
-        "b": "Net elektrik yükü",
-        "c": "Elektrikli model"
+        "a": "Elektrik enerjisinden hareket enerjisine",
+        "b": "Elektrik enerjisinden ışık enerjisine",
+        "c": "Elektrik enerjisinden ısı enerjisine",
+        "d": "Isı enerjisinden elektrik enerjisine"
       },
-      "dogru": "a",
-      "median_time_s": 30,
-      "ipucu": "Örneğin hangi kavramı açıkladığını düşün.",
+      "dogru": "c",
       "id": "s08.fen.u07.k06.orta.3",
       "kaynak": "YZ taslağı (kazanım: F.8.7.3.1)",
       "zorluk": "orta"
@@ -46,29 +55,35 @@
   ],
   "kolay_sorular": [
     {
-      "soru": "Eksik sözü seç. Vantilatör motorunda elektrik enerjisinin bir kısmı … dönüşür.",
+      "soru": "Aşağıdaki ev aletlerinden hangisi elektrik enerjisini temel olarak hareket enerjisine dönüştürür?",
+      "median_time_s": 45,
+      "ipucu": "İçinde döner parçalar veya pervane barındıran aletleri düşününüz.",
+      "aciklama": "Doğru cevap d şıkkıdır çünkü vantilatör motor yardımıyla pervane döndürerek hareket sağlar. Ütü ve fırın ısı, lamba ise ışık üretir.",
+      "bilissel": "anlama",
       "secenekler": {
-        "a": "çekirdek enerjisine",
-        "b": "kütleye",
-        "c": "hareket enerjisine"
+        "a": "Ütü",
+        "b": "Masa lambası",
+        "c": "Fırın",
+        "d": "Vantilatör"
       },
-      "dogru": "c",
-      "median_time_s": 20,
-      "ipucu": "Özetteki ilk bilgiye bak.",
+      "dogru": "d",
       "id": "s08.fen.u07.k06.kolay.1",
       "kaynak": "YZ taslağı (kazanım: F.8.7.3.1)",
       "zorluk": "kolay"
     },
     {
-      "soru": "Hangi örnek özetteki bilgiye uygundur?",
+      "soru": "Elektrik enerjisinin ışık enerjisine dönüştüğü bir aracı günlük hayatımızdan seçmek istesek aşağıdakilerden hangisini örnek gösteririz?",
+      "median_time_s": 40,
+      "ipucu": "Karanlık odaları aydınlatmak için düğmeye bastığımız aracı hatırlayınız.",
+      "aciklama": "Doğru cevap a şıkkıdır çünkü ampul elektrik enerjisini ışık saçarak dönüştürür. Diğer seçenekler farklı enerji dönüşümleri yapar.",
+      "bilissel": "hatirlama",
       "secenekler": {
-        "a": "Bir su ısıtıcısında amaçlanan temel etki suyun donması olur.",
-        "b": "Bir su ısıtıcısında amaçlanan temel etki suyun ışık vermesi olur.",
-        "c": "Bir su ısıtıcısında amaçlanan temel etki suyun ısınması olur."
+        "a": "Ampul",
+        "b": "Mikser",
+        "c": "Su ısıtıcısı",
+        "d": "Saç kurutma makinesi"
       },
-      "dogru": "c",
-      "median_time_s": 20,
-      "ipucu": "Örnekteki sonucu hatırla.",
+      "dogru": "a",
       "id": "s08.fen.u07.k06.kolay.2",
       "kaynak": "YZ taslağı (kazanım: F.8.7.3.1)",
       "zorluk": "kolay"
@@ -77,8 +92,8 @@
   "node_id": "s08.fen.u07.k06",
   "uretim": "llm",
   "dogrulandi": false,
-  "model": "GPT-6",
-  "olusturma": "2026-12-19T16:45:38.793896+00:00",
+  "model": "gemini-3.5-flash-lite",
+  "olusturma": "2026-12-19T18:28:26.412381+00:00",
   "ozet_kaynak": "YZ taslağı (kazanım: F.8.7.3.1)",
   "video": null
 }

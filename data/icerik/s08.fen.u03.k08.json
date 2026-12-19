@@ -1,44 +1,53 @@
 {
-  "ozet": "Açık kaplarda aynı sıvının aynı derinlikteki basıncı kabın şeklinden bağımsızdır. Aynı sıvıyı taşıyan, üstleri açık ve birbirine bağlı geniş kollarda durgun sıvı yüzeyleri aynı hizadadır.",
+  "ozet": "Bileşik kaplar, tabanları birleşik olan ve farklı şekillerdeki borulardan oluşan sistemlerdir. Bu kaplara sıvı döküldüğünde, kolların şekli ne olursa olsun sıvı seviyeleri denge durumunda aynı hizada durur. Öğrenciler genellikle boru kalınlığı arttıkça sıvı yüksekliğinin de artacağını düşünürler, oysa sıvı yüksekliği kabın şekline veya genişliğine bağlı değildir.",
   "sorular": [
     {
-      "soru": "Boşluğu hangi ifade tamamlar? Aynı sıvıyı taşıyan, üstleri açık ve birbirine bağlı geniş kollarda durgun sıvı yüzeyleri ….",
+      "soru": "Bir öğretmen, U borusu şeklindeki bir bileşik kap sisteminin sol koluna özdeş su ekleyerek deney yapmaktadır. Öğrenci, sol kolu biraz daha geniş olan bir kapla değiştirdiğinde koldaki su yüksekliğinin artmasını beklemektedir. Bu deney sonucunda denge durumundaki su seviyeleri için ne söylenebilir?",
+      "median_time_s": 75,
+      "ipucu": "Sıvı basıncının ve dengesinin kap genişliğine bağlı olup olmadığını hatırla.",
+      "aciklama": "Doğru cevap b seçeneğidir çünkü bileşik kaplarda sıvı seviyesi kabın genişliğinden bağımsızdır. Yanlış olan a şıkkı ise geniş kapta suyun daha çok yer kaplayacağı ve seviyenin yükseleceği yanılgısından kaynaklanır.",
+      "bilissel": "analiz",
       "secenekler": {
-        "a": "geniş kolda daha alçaktır",
-        "b": "dar kolda daha alçaktır",
-        "c": "aynı hizadadır"
+        "a": "Geniş olan sol koldaki su seviyesi, sağ koldakinden daha yüksek olur.",
+        "b": "Her iki koldaki su seviyesi de birbirine eşit yükseklikte dengelenir.",
+        "c": "Sağ koldaki su seviyesi, sol koldakinden her zaman daha fazla olur.",
+        "d": "Kapların şekli farklı olduğu için sıvılar hiçbir zaman dengeye ulaşamaz."
       },
-      "dogru": "c",
-      "median_time_s": 35,
-      "ipucu": "Önce verilen durumu incele. Konu: Kap şekli ve basınç.",
+      "dogru": "b",
       "id": "s08.fen.u03.k08.orta.1",
       "kaynak": "YZ taslağı (kazanım: F.8.3.1.2)",
       "zorluk": "orta"
     },
     {
-      "soru": "Hangi ifade doğrudur?",
+      "soru": "Farklı taban alanlarına sahip üç kollu bir bileşik kabın kollarına aynı cins sudan eşit miktarlarda dökülüyor. Öğrenciler yapılan ölçümlerde kolların tabanındaki sıvı basınçlarını kaydediyor ve şu değerleri buluyor: 1. kol yüksekliği 10 cm, 2. kol yüksekliği 10 cm, 3. kol yüksekliği 10 cm. Bu veriler incelendiğinde sıvı yüksekliği ile ilgili hangi sonuca varılır?",
+      "median_time_s": 90,
+      "ipucu": "Tablodaki yükseklik değerlerinin kollara göre nasıl değiştiğini incele.",
+      "aciklama": "Doğru cevap c şıkkıdır çünkü tablodaki değerler tüm kollarda sıvı seviyesinin eşit olduğunu göstermektedir. a şıkkı ise kap taban alanı ile sıvı yüksekliğinin doğru orantılı olduğu yanlış kabulünden türetilmiştir.",
+      "bilissel": "uygulama",
       "secenekler": {
-        "a": "Açık kaplarda aynı sıvının aynı derinlikteki basıncı kabın şeklinden ötürü daima azalır.",
-        "b": "Açık kaplarda aynı sıvının aynı derinlikteki basıncı kabın şeklinden bağımsızdır.",
-        "c": "Açık kaplarda aynı sıvının aynı derinlikteki basıncı kabın şeklinden ötürü daima artar."
+        "a": "Kabın taban alanı genişledikçe içindeki sıvının yüksekliği de artar.",
+        "b": "Dar olan borularda sıvı basıncı her zaman sıfıra eşitlenir.",
+        "c": "Kapların şekli ve genişliği ne olursa olsun sıvı yükseklikleri eşit olur.",
+        "d": "Sıvı miktarı arttıkça kollar arasındaki yükseklik farkı sürekli büyüktür."
       },
-      "dogru": "b",
-      "median_time_s": 30,
-      "ipucu": "Seçeneklerde değişen sözcüğe dikkat et.",
+      "dogru": "c",
       "id": "s08.fen.u03.k08.orta.2",
       "kaynak": "YZ taslağı (kazanım: F.8.3.1.2)",
       "zorluk": "orta"
     },
     {
-      "soru": "Bu örnek en çok hangi başlıkla ilgilidir? Aynı sıvıyı taşıyan, üstleri açık ve birbirine bağlı geniş kollarda durgun sıvı yüzeyleri aynı hizadadır.",
+      "soru": "Şehir su şebekelerinde suyun yüksek binaların üst katlarına pompalanmadan ulaştırılması amacıyla bileşik kap ilkesinden yararlanılır. Su depolarının bina seviyesinden yüksekte kurulmasının temel nedeni aşağıdakilerden hangisidir?",
+      "median_time_s": 60,
+      "ipucu": "Bileşik kaplarda sıvıların aynı seviyeye gelme eğilimini düşün.",
+      "aciklama": "Doğru cevap d şıkkıdır; su, bileşik kap kuralı gereği depo seviyesine kadar yükselmek ister. a şıkkı ise basıncın sadece boru uzunluğuna bağlı olduğu yanılgısını içerir.",
+      "bilissel": "anlama",
       "secenekler": {
-        "a": "Kap şekli ve basınç",
-        "b": "Atmosfer basıncı",
-        "c": "Kar ayakkabısı"
+        "a": "Boruların uzunluğu arttıkça suyun akış hızının kendiliğinden artması",
+        "b": "Musluklar açıldığında suyun borulardan buharlaşarak yukarı çıkması",
+        "c": "Dünyanın yer çekimi kuvvetinin üst katlarda daha zayıf etki etmesi",
+        "d": "Sıvıların dengelenme ilkesiyle depodaki seviyeye ulaşmaya çalışması"
       },
-      "dogru": "a",
-      "median_time_s": 30,
-      "ipucu": "Örneğin hangi kavramı açıkladığını düşün.",
+      "dogru": "d",
       "id": "s08.fen.u03.k08.orta.3",
       "kaynak": "YZ taslağı (kazanım: F.8.3.1.2)",
       "zorluk": "orta"
@@ -46,29 +55,35 @@
   ],
   "kolay_sorular": [
     {
-      "soru": "Eksik sözü seç. Açık kaplarda aynı sıvının aynı derinlikteki basıncı kabın şeklinden ….",
+      "soru": "Aşağıdakilerden hangisi bileşik kaplar prensibi ile çalışan günlük yaşam araçlarından biridir?",
+      "median_time_s": 40,
+      "ipucu": "Birbirine bağlı borulardan oluşan ve sıvı seviye dengeleyen sistemleri ara.",
+      "aciklama": "Doğru cevap a şıkkıdır çünkü çeşme ve su tesisatları bileşik kap ilkesine göre çalışır. b şıkkı ise sıvı basıncından ziyade açık hava basıncına dayalıdır.",
+      "bilissel": "hatirlama",
       "secenekler": {
-        "a": "ötürü daima azalır",
-        "b": "ötürü daima artar",
-        "c": "bağımsızdır"
+        "a": "Şehir su şebekeleri ve evlerdeki su tesisatları",
+        "b": "Hava direnci ile çalışan uçak kanat tasarımları",
+        "c": "Katı maddeleri kesmek için kullanılan bıçaklar",
+        "d": "Isıtma sistemlerinde kullanılan metal çubuklar"
       },
-      "dogru": "c",
-      "median_time_s": 20,
-      "ipucu": "Özetteki ilk bilgiye bak.",
+      "dogru": "a",
       "id": "s08.fen.u03.k08.kolay.1",
       "kaynak": "YZ taslağı (kazanım: F.8.3.1.2)",
       "zorluk": "kolay"
     },
     {
-      "soru": "Hangi örnek özetteki bilgiye uygundur?",
+      "soru": "Bir bileşik kabın kollarına aynı cins sıvıdan konulduğunda, kapların şekli farklı olsa bile kollardaki sıvı seviyeleri nasıldır?",
+      "median_time_s": 45,
+      "ipucu": "Bileşik kaplarda kollardaki sıvı yüksekliklerini karşılaştır.",
+      "aciklama": "Doğru cevap c seçeneğidir; özdeş sıvılar bileşik kaplarda her zaman aynı hizada durur. a seçeneği ise kalın borularda suyun daha aşağıda kalacağı yanlış inancından doğar.",
+      "bilissel": "anlama",
       "secenekler": {
-        "a": "Aynı sıvıyı taşıyan, üstleri açık ve birbirine bağlı geniş kollarda durgun sıvı yüzeyleri geniş kolda daha alçaktır.",
-        "b": "Aynı sıvıyı taşıyan, üstleri açık ve birbirine bağlı geniş kollarda durgun sıvı yüzeyleri aynı hizadadır.",
-        "c": "Aynı sıvıyı taşıyan, üstleri açık ve birbirine bağlı geniş kollarda durgun sıvı yüzeyleri dar kolda daha alçaktır."
+        "a": "Geniş kollarda sıvı seviyesi her zaman daha aşağıda kalır.",
+        "b": "Dar kollarda sıvı basıncı fazla olduğu için su yukarı taşar.",
+        "c": "Bütün kollarda sıvı seviyeleri birbirine eşit hizada durur.",
+        "d": "Kolların şekline göre sıvı yükseklikleri sürekli farklılık gösterir."
       },
-      "dogru": "b",
-      "median_time_s": 20,
-      "ipucu": "Örnekteki sonucu hatırla.",
+      "dogru": "c",
       "id": "s08.fen.u03.k08.kolay.2",
       "kaynak": "YZ taslağı (kazanım: F.8.3.1.2)",
       "zorluk": "kolay"
@@ -77,8 +92,8 @@
   "node_id": "s08.fen.u03.k08",
   "uretim": "llm",
   "dogrulandi": false,
-  "model": "GPT-6",
-  "olusturma": "2026-12-19T16:45:38.732542+00:00",
+  "model": "gemini-3.5-flash-lite",
+  "olusturma": "2026-12-19T18:17:03.449529+00:00",
   "ozet_kaynak": "YZ taslağı (kazanım: F.8.3.1.2)",
   "video": null
 }

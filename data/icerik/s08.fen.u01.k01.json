@@ -1,44 +1,53 @@
 {
-  "ozet": "Dünya’nın ekseni eğiktir. Dünya Güneş çevresinde dolanırken ışınların geliş açısı değişir. Haziranda aynı gün Türkiye yazı yaşarken Avustralya kışı yaşar.",
+  "ozet": "Mevsimlerin oluşumu, Dünya'nın dönme ekseninin eğikliği ve Güneş etrafındaki dolanma hareketinin birlikte sonuçdur. Örneğin, yaz aylarında gölgelerimiz daha kısa olurken kış aylarında daha uzun boyludur. Öğrenciler sıklıkla Dünya ile Güneş arasındaki mesafenin mevsimleri belirlediğini düşünür, ancak bu inanış yanlıştır.",
   "sorular": [
     {
-      "soru": "Boşluğu hangi ifade tamamlar? Haziranda aynı gün Türkiye yazı yaşarken Avustralya … yaşar.",
+      "soru": "Eksen eğikliğinin 23 derece 27 dakika olduğu bilinen Dünya üzerinde, K şehrinde güneş ışınlarının dik açıyla düştüğü bir tarihte gündüz süresinin gece süresinden uzun olduğu gözlenmektedir. Bu bilgilere dayanarak K şehri ile ilgili hangi tahminde bulunulabilir?",
+      "median_time_s": 90,
+      "ipucu": "Güneş ışınlarının dik geldiği ve gündüzlerin uzun olduğu yarımkürede yaşanan mevsimi hatırla.",
+      "aciklama": "K şehrinde gündüzler geceden uzunsa o yarımkürede yaz mevsimi yaşanmaktadır. Güneş ışınlarının dik açıyla düşmesi de yaz başlangıcını destekler.",
+      "bilissel": "analiz",
       "secenekler": {
-        "a": "ilkbaharı",
-        "b": "kışı",
-        "c": "yazı"
+        "a": "Kuzey Yarımküre'de yer alır ve yaz mevsimi başlamaktadır.",
+        "b": "Güney Yarımküre'de yer alır ve kış mevsimi başlamaktadır.",
+        "c": "Ekvator üzerinde yer alır ve ekinoks tarihi yaşanmaktadır.",
+        "d": "Kuzey Yarımküre'de yer alır ve kış mevsimi başlamaktadır."
       },
-      "dogru": "b",
-      "median_time_s": 35,
-      "ipucu": "Önce verilen durumu incele. Konu: Mevsimler.",
+      "dogru": "a",
       "id": "s08.fen.u01.k01.orta.1",
       "kaynak": "YZ taslağı (kazanım: F.8.1.1.1)",
       "zorluk": "orta"
     },
     {
-      "soru": "Hangi ifade doğrudur?",
+      "soru": "Özdeş X ve Y cisimleri farklı yarımkürelerdeki özdeş iki şehre dik olarak yerleştirilmiştir. Yılın belirli tarihlerinde bu cisimlerin öğle vaktindeki gölge boyları ölçülmüştür. Tabloda 21 Haziran tarihindeki ölçüm sonuçları verilmiştir: X şehrindeki gölge boyu sıfırdır, Y şehrindeki gölge boyu ise cismin boyundan büyüktür. Bu tabloya göre hangi tahminde bulunulabilir?",
+      "median_time_s": 90,
+      "ipucu": "Gölge boyunun sıfır olması ışınların dik açıyla düştüğünü gösterir.",
+      "aciklama": "21 Haziran'da Yengeç Dönencesi'ne ışınlar dik düşer ve gölge boyu sıfır olur. Bu tarihte Kuzey Yarımküre yaz, Güney Yarımküre kış yaşar.",
+      "bilissel": "analiz",
       "secenekler": {
-        "a": "Dünya’nın ekseni eğiktir. Dünya Güneş çevresinde dolanırken ışınların geliş açısı sabit kalır.",
-        "b": "Dünya’nın ekseni eğiktir. Dünya Güneş çevresinde dolanırken ışınların geliş açısı sıfırlanır.",
-        "c": "Dünya’nın ekseni eğiktir. Dünya Güneş çevresinde dolanırken ışınların geliş açısı değişir."
+        "a": "X şehri Güney Yarımküre'de, Y şehri Kuzey Yarımküre'dedir ve X şehrinde kış yaşanmaktadır.",
+        "b": "X şehri Kuzey Yarımküre'de, Y şehri Güney Yarımküre'dedir ve Y şehrinde kış mevsimi yaşanmaktadır.",
+        "c": "Her iki şehir de aynı yarımkürede yer alır ve aynı mevsimi yaşar.",
+        "d": "X şehri Ekvator üzerindedir, Y şehri ise Kuzey Yarımküre'de yer almaktadır."
       },
-      "dogru": "c",
-      "median_time_s": 30,
-      "ipucu": "Seçeneklerde değişen sözcüğe dikkat et.",
+      "dogru": "b",
       "id": "s08.fen.u01.k01.orta.2",
       "kaynak": "YZ taslağı (kazanım: F.8.1.1.1)",
       "zorluk": "orta"
     },
     {
-      "soru": "Bu örnek en çok hangi başlıkla ilgilidir? Haziranda aynı gün Türkiye yazı yaşarken Avustralya kışı yaşar.",
+      "soru": "Dünya'nın dolanma hareketi sırasında Güneş'e en yakın olduğu tarih Ocak ayı, en uzak olduğu tarih ise Temmuz ayıdır. Buna göre Kuzey Yarımküre'de yaşayan bir öğrenci için aşağıdakilerden hangisi doğrudur?",
+      "median_time_s": 75,
+      "ipucu": "Mevsimlerin oluşumunda Dünya ile Güneş arasındaki mesafenin etkisi olmadığını unutma.",
+      "aciklama": "Dünya'nın mesafesi mevsimleri etkilemez; Ocak ayında Güneş'e yakın olmamıza rağmen Kuzey Yarımküre kış yaşar çünkü eksen eğikliği nedeniyle ışınlar eğik gelir.",
+      "bilissel": "uygulama",
       "secenekler": {
-        "a": "Mevsimler",
-        "b": "DNA modeli",
-        "c": "Kalıtsal bilginin düzeni"
+        "a": "Ocak ayında Güneş'e en yakın olduğu için yaz mevsimini yaşar.",
+        "b": "Temmuz ayında Güneş'e en uzak olduğu için kış mevsimini yaşar.",
+        "c": "Ocak ayında Güneş'e yakın olmasına rağmen kış mevsimini yaşar.",
+        "d": "Temmuz ayında Güneş'e en uzak olduğu için ilkbahar mevsimini yaşar."
       },
-      "dogru": "a",
-      "median_time_s": 30,
-      "ipucu": "Örneğin hangi kavramı açıkladığını düşün.",
+      "dogru": "c",
       "id": "s08.fen.u01.k01.orta.3",
       "kaynak": "YZ taslağı (kazanım: F.8.1.1.1)",
       "zorluk": "orta"
@@ -46,29 +55,35 @@
   ],
   "kolay_sorular": [
     {
-      "soru": "Eksik sözü seç. Dünya’nın ekseni eğiktir. Dünya Güneş çevresinde dolanırken ışınların geliş açısı ….",
+      "soru": "Dünya'nın Güneş etrafında dolanırken sahip olduğu eksen eğikliği olmasaydı aşağıdakilerden hangisi gerçekleşirdi?",
+      "median_time_s": 45,
+      "ipucu": "Eksen eğikliği mevsimlerin temel nedenidir.",
+      "aciklama": "Eksen eğikliği olmasaydı güneş ışınları yıl boyunca aynı açıyla düşer ve mevsimler oluşmazdı.",
+      "bilissel": "anlama",
       "secenekler": {
-        "a": "değişir",
-        "b": "sıfırlanır",
-        "c": "sabit kalır"
+        "a": "Yıl boyunca aynı yerde gece ve gündüz süreleri eşit olur ve mevsimler oluşmazdı.",
+        "b": "Güneş'e olan mesafe değiştiği için daha şiddetli yazlar yaşanırdı.",
+        "c": "Yalnızca Kuzey Yarımküre'de mevsimler ortadan kalkardı.",
+        "d": "Günlük sıcaklık farkları tamamen sıfırlanırdı."
       },
       "dogru": "a",
-      "median_time_s": 20,
-      "ipucu": "Özetteki ilk bilgiye bak.",
       "id": "s08.fen.u01.k01.kolay.1",
       "kaynak": "YZ taslağı (kazanım: F.8.1.1.1)",
       "zorluk": "kolay"
     },
     {
-      "soru": "Hangi örnek özetteki bilgiye uygundur?",
+      "soru": "Aşağıdakilerden hangisi mevsimlerin oluşumunu sağlayan temel etkenlerden biridir?",
+      "median_time_s": 30,
+      "ipucu": "Dünya'nın uzaydaki duruş açısını düşün.",
+      "aciklama": "Mevsimler, Dünya'nın dönme ekseninin eğik olması ve Güneş etrafında dolanması sonucunda oluşur.",
+      "bilissel": "hatirlama",
       "secenekler": {
-        "a": "Haziranda aynı gün Türkiye yazı yaşarken Avustralya yazı yaşar.",
-        "b": "Haziranda aynı gün Türkiye yazı yaşarken Avustralya ilkbaharı yaşar.",
-        "c": "Haziranda aynı gün Türkiye yazı yaşarken Avustralya kışı yaşar."
+        "a": "Dünya'nın kendi ekseni etrafında dönmesi",
+        "b": "Dünya'nın eksen eğikliği ve Güneş etrafında dolanması",
+        "c": "Ay'ın Dünya etrafındaki dolanma hareketi",
+        "d": "Dünya ile Güneş arasındaki mesafenin yıl içinde değişmesi"
       },
-      "dogru": "c",
-      "median_time_s": 20,
-      "ipucu": "Örnekteki sonucu hatırla.",
+      "dogru": "b",
       "id": "s08.fen.u01.k01.kolay.2",
       "kaynak": "YZ taslağı (kazanım: F.8.1.1.1)",
       "zorluk": "kolay"
@@ -77,8 +92,8 @@
   "node_id": "s08.fen.u01.k01",
   "uretim": "llm",
   "dogrulandi": false,
-  "model": "GPT-6",
-  "olusturma": "2026-12-19T16:45:38.676424+00:00",
+  "model": "gemini-3.5-flash-lite",
+  "olusturma": "2026-12-19T18:10:51.647473+00:00",
   "ozet_kaynak": "YZ taslağı (kazanım: F.8.1.1.1)",
   "video": null
 }

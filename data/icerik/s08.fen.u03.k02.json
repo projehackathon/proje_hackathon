@@ -1,44 +1,53 @@
 {
-  "ozet": "Bir cismin zemine değen bölümünün büyüklüğünü alan ile anlatırız. Kenarları 3 cm ve 4 cm olan dikdörtgen yüzün alanı 12 cm² olur.",
+  "ozet": "Katı basıncı, birim yüzeye uygulanan dik kuvvet olarak tanımlanır ve yüzey alanı ile ters orantılıdır. Örneğin, karda yürürken geniş tabanlı kar ayakkabıları giymek batmayı engeller çünkü basıncı azaltır. Sadece uygulanan kuvvetin basıncı belirlediğini düşünmek ve yüzey alanının etkisini göz ardı etmek ise en sık yapılan hatalardandır.",
   "sorular": [
     {
-      "soru": "Boşluğu hangi ifade tamamlar? Kenarları 3 cm ve 4 cm olan dikdörtgen yüzün alanı … olur.",
+      "soru": "Bir dağcı, yumuşak karlı bir zeminde batmadan yürüyebilmek için geniş tabanlı kar ayakkabıları giymektedir. Bu durum katı basıncı ile ilgili aşağıdakilerden hangisini kanıtlar?",
+      "median_time_s": 45,
+      "ipucu": "Temas eden yüzey alanındaki değişimlerin basıncı nasıl etkilediğini düşün.",
+      "aciklama": "Yüzey alanı arttıkça katı basıncı azalır, bu nedenle geniş tabanlı ayakkabılar karda batmayı önler. Yanlış şıklar ağırlığın değiştiği veya basıncın yüzey alanı ile doğru orantılı olduğu gibi yaygın yanılgılara dayanmaktadır.",
+      "bilissel": "uygulama",
       "secenekler": {
-        "a": "7 cm²",
-        "b": "12 cm²",
-        "c": "14 cm²"
+        "a": "Kuvvet sabit tutulduğunda yüzey alanı artarsa basınç azalır.",
+        "b": "Yüzey alanı azaldıkça katı basıncı da aynı oranla azalır.",
+        "c": "Ağırlık artırıldığında yüzey üzerindeki basınç her zaman azalır.",
+        "d": "Temas yüzeyi basıncın büyüklüğünü hiçbir şekilde etkilemez."
       },
-      "dogru": "b",
-      "median_time_s": 35,
-      "ipucu": "Önce verilen durumu incele. Konu: Temas alanı.",
+      "dogru": "a",
       "id": "s08.fen.u03.k02.orta.1",
       "kaynak": "YZ taslağı (kazanım: F.8.3.1.1)",
       "zorluk": "orta"
     },
     {
-      "soru": "Hangi ifade doğrudur?",
+      "soru": "Özdeş tuğlalar kullanılarak yapılan bir deneyde, tuğlaların yere temas eden yüzey alanları ve oluşturdukları basınçlar ölçülmüştür. Buna göre hangi seçenekteki yüzey alanı ve basınç ilişkisi doğrudur?",
+      "median_time_s": 60,
+      "ipucu": "Ağırlıkları aynı olan cisimlerde temas yüzeyi küçüldükçe basınç ne olur?",
+      "aciklama": "Özdeş tuğlalarda ağırlık aynı kaldığı için en küçük yüzey alanına sahip konum en büyük basıncı uygular. Yanılgı ise basıncın yüzey alanı ile doğru orantılı olduğunun sanılmasıdır.",
+      "bilissel": "analiz",
       "secenekler": {
-        "a": "Bir cismin zemine değen bölümünün büyüklüğünü hacim ile anlatırız.",
-        "b": "Bir cismin zemine değen bölümünün büyüklüğünü uzunluk ile anlatırız.",
-        "c": "Bir cismin zemine değen bölümünün büyüklüğünü alan ile anlatırız."
+        "a": "Yüzey alanı en büyük olan tuğla en yüksek basıncı uygular.",
+        "b": "Yüzey alanı en küçük olan tuğla en yüksek basıncı uygular.",
+        "c": "Yüzey alanı değişimleri katı basıncında herhangi bir etki yaratmaz.",
+        "d": "Tüm yüzey alanlarında tuğlaların oluşturduğu basınç eşittir."
       },
-      "dogru": "c",
-      "median_time_s": 30,
-      "ipucu": "Seçeneklerde değişen sözcüğe dikkat et.",
+      "dogru": "b",
       "id": "s08.fen.u03.k02.orta.2",
       "kaynak": "YZ taslağı (kazanım: F.8.3.1.1)",
       "zorluk": "orta"
     },
     {
-      "soru": "Bu örnek en çok hangi başlıkla ilgilidir? Kenarları 3 cm ve 4 cm olan dikdörtgen yüzün alanı 12 cm² olur.",
+      "soru": "Bir tamirci, ağır bir aracın altına krikoyla müdahale ederken tekerleklerin altına geniş ahşap takozlar yerleştirmiştir. Bu uygulamanın temel sebebi aşağıdakilerden hangisidir?",
+      "median_time_s": 50,
+      "ipucu": "Ahşap takozlar zemine temas eden alanı nasıl değiştirmektedir?",
+      "aciklama": "Geniş ahşap takozlar temas yüzeyini artırarak zemine etki eden basıncı azaltır ve aracın batmasını önler. Sık yapılan hata basıncın yüzey alanından bağımsız olduğunu düşünmektir.",
+      "bilissel": "uygulama",
       "secenekler": {
-        "a": "Temas alanı",
-        "b": "Çevreye uyum",
-        "c": "Katı basıncını karşılaştırma"
+        "a": "Zemine uygulanan toplam dik kuvvetin miktarını artırmak",
+        "b": "Aracın ağırlığını tamamen ortadan kaldırarak denge sağlamak",
+        "c": "Temas yüzeyini genişleterek zemine yapılan basıncı azaltmak",
+        "d": "Yüzey alanını küçültüp zemindeki basıncın etkisini artırmak"
       },
-      "dogru": "a",
-      "median_time_s": 30,
-      "ipucu": "Örneğin hangi kavramı açıkladığını düşün.",
+      "dogru": "c",
       "id": "s08.fen.u03.k02.orta.3",
       "kaynak": "YZ taslağı (kazanım: F.8.3.1.1)",
       "zorluk": "orta"
@@ -46,29 +55,35 @@
   ],
   "kolay_sorular": [
     {
-      "soru": "Eksik sözü seç. Bir cismin zemine değen bölümünün büyüklüğünü … ile anlatırız.",
+      "soru": "Katı basıncının büyüklüğü hangi iki temel değişkene bağlıdır?",
+      "median_time_s": 30,
+      "ipucu": "Cismin ağırlığını ve yere değen kısmını düşün.",
+      "aciklama": "Katı basıncı, uygulanan dik kuvvet (ağırlık) ve temas yüzeyi alanına bağlıdır. Yanlış şıklar hacim veya sıcaklık gibi ilgisiz etkenleri içerir.",
+      "bilissel": "hatirlama",
       "secenekler": {
-        "a": "hacim",
-        "b": "alan",
-        "c": "uzunluk"
+        "a": "Cismin hacmi ve rengi",
+        "b": "Uygulanan kuvvet ve yüzey alanı",
+        "c": "Ortamın sıcaklığı ve ışığı",
+        "d": "Cismin cinsi ve yapıldığı madde"
       },
       "dogru": "b",
-      "median_time_s": 20,
-      "ipucu": "Özetteki ilk bilgiye bak.",
       "id": "s08.fen.u03.k02.kolay.1",
       "kaynak": "YZ taslağı (kazanım: F.8.3.1.1)",
       "zorluk": "kolay"
     },
     {
-      "soru": "Hangi örnek özetteki bilgiye uygundur?",
+      "soru": "Aşağıdakilerden hangisinde yüzey alanını küçülterek basıncı artırma amacı vardır?",
+      "median_time_s": 35,
+      "ipucu": "Bıçakların daha iyi kesmesi için ucunun nasıl olduğuna bak.",
+      "aciklama": "Bıçak ağzının ince olması yüzey alanını küçülterek basıncı artırır ve kesmeyi kolaylaştırır. Diğer seçenekler basıncı azaltmaya yöneliktir.",
+      "bilissel": "anlama",
       "secenekler": {
-        "a": "Kenarları 3 cm ve 4 cm olan dikdörtgen yüzün alanı 7 cm² olur.",
-        "b": "Kenarları 3 cm ve 4 cm olan dikdörtgen yüzün alanı 12 cm² olur.",
-        "c": "Kenarları 3 cm ve 4 cm olan dikdörtgen yüzün alanı 14 cm² olur."
+        "a": "Kışın arabalara geniş tabanlı paletler takılması",
+        "b": "Ördeklerin ayaklarının perdeli ve geniş olması",
+        "c": "Bıçağın ucunun keskin ve ince yapılması",
+        "d": "Kamyonlarda tekerlek sayısının çok fazla olması"
       },
-      "dogru": "b",
-      "median_time_s": 20,
-      "ipucu": "Örnekteki sonucu hatırla.",
+      "dogru": "c",
       "id": "s08.fen.u03.k02.kolay.2",
       "kaynak": "YZ taslağı (kazanım: F.8.3.1.1)",
       "zorluk": "kolay"
@@ -77,8 +92,8 @@
   "node_id": "s08.fen.u03.k02",
   "uretim": "llm",
   "dogrulandi": false,
-  "model": "GPT-6",
-  "olusturma": "2026-12-19T16:45:38.724974+00:00",
+  "model": "gemini-3.5-flash-lite",
+  "olusturma": "2026-12-19T18:15:57.180433+00:00",
   "ozet_kaynak": "YZ taslağı (kazanım: F.8.3.1.1)",
   "video": null
 }

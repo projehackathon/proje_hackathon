@@ -1,44 +1,53 @@
 {
-  "ozet": "Ürünlerin bileşimini laboratuvarda incelemek bir kimyagerin çalışma alanına girer. Atıkları azaltan üretim süreçleri tasarlamak yeşil kimya alanıyla ilişkilidir.",
+  "ozet": "Kimya endüstrisinde meslek dalları, maddelerin üretim, analiz ve geliştirme süreçlerinde görev alan uzmanları kapsar. Örneğin, bir ilaç fabrikasında yeni bir formülün güvenle üretilmesini sağlayan kimyagerler bu alanda çalışır. Sık yapılan bir hata, sadece kimyagerlerin üretim yapabileceğini düşünmek; oysa kimya mühendislerinin de tesis tasarımı ve süreç yönetiminde kritik rol oynadığını unutmaktır.",
   "sorular": [
     {
-      "soru": "Boşluğu hangi ifade tamamlar? Atıkları azaltan üretim süreçleri tasarlamak … alanıyla ilişkilidir.",
+      "soru": "Bir kozmetik firmasında çalışan Ahmet Bey, yeni üretilen bir şampuanın ph değerini ve içerdiği maddelerin oranlarını laboratuvarda test etmektedir. Bu süreçte elde edilen verileri raporlayarak ürünün kalite standartlarına uygunluğunu denetlemektedir. Buna göre Ahmet Bey hangi meslek dalında görev yapmaktadır?",
+      "median_time_s": 45,
+      "ipucu": "Üretimdan ziyade analiz ve test süreçlerine odaklanan meslek dalını düşün.",
+      "aciklama": "Doğru cevap analitik kimyagerdir çünkü laboratuvarda maddelerin bileşimini inceleyip test eder. Yanlış olarak kimya mühendisi seçilmesi, tüm fabrika görevlilerinin aynı işi yaptığını sanma yanılgısından kaynaklanır.",
+      "bilissel": "analiz",
       "secenekler": {
-        "a": "yeşil kimya",
-        "b": "gök bilimi",
-        "c": "dil bilimi"
+        "a": "Kimya Mühendisi",
+        "b": "Analitik Kimyager",
+        "c": "Biyoteknolog",
+        "d": "Metalurji Uzmanı"
       },
-      "dogru": "a",
-      "median_time_s": 35,
-      "ipucu": "Önce verilen durumu incele. Konu: Kimya alanında meslekler.",
+      "dogru": "b",
       "id": "s08.fen.u04.k17.orta.1",
       "kaynak": "YZ taslağı (kazanım: F.8.4.6.2)",
       "zorluk": "orta"
     },
     {
-      "soru": "Hangi ifade doğrudur?",
+      "soru": "Bir fabrika yeni kurulacak olan bir kimyasal madde üretim tesisi için boru hatlarının döşenmesini, reaktörlerin kapasitesinin hesaplanmasını ve maliyetin en aza indirilmesini planlamaktadır. Bu projede görev alacak uzmanın temel sorumluluğu aşağıdakilerden hangisidir?",
+      "median_time_s": 50,
+      "ipucu": "Tesisin tasarımı ve büyük ölçekli üretim süreçleri ile ilgilenen alanı bul.",
+      "aciklama": "Doğru cevap kimya mühendisliğidir çünkü tesis tasarımı ve üretim süreçlerinin ölçeklendirilmesi mühendislik alanına girer. Laboratuvar analisti ile karıştırılması yaygın bir hatadır.",
+      "bilissel": "uygulama",
       "secenekler": {
-        "a": "Ürünlerin bileşimini laboratuvarda incelemek bir haritacının çalışma alanına girer.",
-        "b": "Ürünlerin bileşimini laboratuvarda incelemek bir mimarın çalışma alanına girer.",
-        "c": "Ürünlerin bileşimini laboratuvarda incelemek bir kimyagerin çalışma alanına girer."
+        "a": "Kimya Mühendisliği",
+        "b": "Biyokimya Uzmanlığı",
+        "c": "Polimer Kimyagerliği",
+        "d": "Adli Kimya Uzmanlığı"
       },
-      "dogru": "c",
-      "median_time_s": 30,
-      "ipucu": "Seçeneklerde değişen sözcüğe dikkat et.",
+      "dogru": "a",
       "id": "s08.fen.u04.k17.orta.2",
       "kaynak": "YZ taslağı (kazanım: F.8.4.6.2)",
       "zorluk": "orta"
     },
     {
-      "soru": "Bu örnek en çok hangi başlıkla ilgilidir? Atıkları azaltan üretim süreçleri tasarlamak yeşil kimya alanıyla ilişkilidir.",
+      "soru": "Aşağıdaki tabloda bazı kimya alanı meslekleri ve yürüttükleri ana görevler verilmiştir. Tabloya göre hangi eşleştirme yanlıştır? Meslekler: I. Polimer Kimyageri - Plastik ve kauçuk üretimi geliştirmek, II. Adli Kimyager - Olay yerindeki kimyasal kalıntıları incelemek, III. Farmasötik Kimyager - Yeni ilaç hammaddeleri tasarlamak, IV. Gıda Kimyageri - Metal ve alaşımların dayanıklılığını artırmak.",
+      "median_time_s": 60,
+      "ipucu": "Metallerle ilgilenen kimya dalı hangisidir bir düşün.",
+      "aciklama": "Doğru cevap IV numaradır çünkü metaller ve alaşımlar metalurji alanına girer, gıda kimyagerinin görevi değildir. Diğer eşleştirmeler doğru verilmiştir.",
+      "bilissel": "analiz",
       "secenekler": {
-        "a": "Besin zinciri",
-        "b": "Kimya alanında meslekler",
-        "c": "Isı ve sıcaklık değişimi"
+        "a": "Yalnız I",
+        "b": "Yalnız II",
+        "c": "Yalnız III",
+        "d": "Yalnız IV"
       },
-      "dogru": "b",
-      "median_time_s": 30,
-      "ipucu": "Örneğin hangi kavramı açıkladığını düşün.",
+      "dogru": "d",
       "id": "s08.fen.u04.k17.orta.3",
       "kaynak": "YZ taslağı (kazanım: F.8.4.6.2)",
       "zorluk": "orta"
@@ -46,29 +55,35 @@
   ],
   "kolay_sorular": [
     {
-      "soru": "Eksik sözü seç. Ürünlerin bileşimini laboratuvarda incelemek bir … çalışma alanına girer.",
+      "soru": "Aşağıdakilerden hangisi kimya endüstrisinde görev yapan meslek dallarından biri değildir?",
+      "median_time_s": 25,
+      "ipucu": "Seçeneklerden biri tamamen farklı bir bilim dalına aittir.",
+      "aciklama": "Doğru cevap arkeolog olmaktır çünkü arkeoloji kimya endüstrisiyle değil tarih ve kazı çalışmalarıyla ilgilidir. Diğerleri doğrudan kimya meslekleridir.",
+      "bilissel": "hatirlama",
       "secenekler": {
-        "a": "kimyagerin",
-        "b": "haritacının",
-        "c": "mimarın"
+        "a": "Kimyager",
+        "b": "Arkeolog",
+        "c": "Kimya Mühendisi",
+        "d": "Biyokyager"
       },
-      "dogru": "a",
-      "median_time_s": 20,
-      "ipucu": "Özetteki ilk bilgiye bak.",
+      "dogru": "b",
       "id": "s08.fen.u04.k17.kolay.1",
       "kaynak": "YZ taslağı (kazanım: F.8.4.6.2)",
       "zorluk": "kolay"
     },
     {
-      "soru": "Hangi örnek özetteki bilgiye uygundur?",
+      "soru": "İlaç hammaddelerinin geliştirilmesi, üretilmesi ve etken maddelerin incelenmesi sürecinde çalışan kimya meslek dalı aşağıdakilerden hangisidir?",
+      "median_time_s": 30,
+      "ipucu": "Eczacılık ve ilaç kelimesinin kökenine yakın bir isim aramalısın.",
+      "aciklama": "Doğru cevap farmasötik kimyagerdir çünkü bu dal doğrudan ilaç üzerine çalışır. Diğer şıklar farklı alanlarla ilgilidir.",
+      "bilissel": "anlama",
       "secenekler": {
-        "a": "Atıkları azaltan üretim süreçleri tasarlamak dil bilimi alanıyla ilişkilidir.",
-        "b": "Atıkları azaltan üretim süreçleri tasarlamak yeşil kimya alanıyla ilişkilidir.",
-        "c": "Atıkları azaltan üretim süreçleri tasarlamak gök bilimi alanıyla ilişkilidir."
+        "a": "Farmasötik Kimyager",
+        "b": "Petrokimya Uzmanı",
+        "c": "Agrokimya Uzmanı",
+        "d": "Çevre Kimyageri"
       },
-      "dogru": "b",
-      "median_time_s": 20,
-      "ipucu": "Örnekteki sonucu hatırla.",
+      "dogru": "a",
       "id": "s08.fen.u04.k17.kolay.2",
       "kaynak": "YZ taslağı (kazanım: F.8.4.6.2)",
       "zorluk": "kolay"
@@ -77,8 +92,8 @@
   "node_id": "s08.fen.u04.k17",
   "uretim": "llm",
   "dogrulandi": false,
-  "model": "GPT-6",
-  "olusturma": "2026-12-19T16:45:38.760643+00:00",
+  "model": "gemini-3.5-flash-lite",
+  "olusturma": "2026-12-19T18:23:07.276630+00:00",
   "ozet_kaynak": "YZ taslağı (kazanım: F.8.4.6.2)",
   "video": null
 }

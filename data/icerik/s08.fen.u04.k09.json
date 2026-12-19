@@ -1,44 +1,53 @@
 {
-  "ozet": "Bazı asitler mermerdeki kalsiyum karbonatla tepkimeye girer. Asitli yağış altında kalan mermer heykelin yüzeyinde zamanla aşınma beklenir.",
+  "ozet": "Asitler ve bazlar günlük hayatımızda temizlik malzemelerinden yiyeceklere kadar pek çok maddede bulunur ve farklı yapılar üzerinde aşındırıcı ya da tepki verici etkiler gösterir. Örneğin limon suyu mermer tezgah üzerinde leke bırakırken, bazik temizleyiciler de bazı metallere zarar verebilir. Sık yapılan bir hata, tüm asitlerin yalnızca tatlarıyla tanınabileceği ve maddelere asla zarar vermeyeceği düşüncesidir.",
   "sorular": [
     {
-      "soru": "Boşluğu hangi ifade tamamlar? Asitli yağış altında kalan mermer heykelin yüzeyinde zamanla … beklenir.",
+      "soru": "Ayşe, mutfaktaki temizlik malzemelerini incelerken pH dereceleri yüksek olan iki farklı bazik sıvının alüminyum tencere üzerinde zamanla matlaşma ve aşınma yaptığını fark eder. Bu durum aşağıdakilerden hangisiyle doğrudan açıklanır?",
+      "median_time_s": 75,
+      "ipucu": "Bazı maddeler sadece asitlerle değil, bazik maddelerle de etkileşime girip değişime uğrayabilir.",
+      "aciklama": "Doğru cevap c seçeneğidir çünkü bazlar bazı metaller üzerinde aşındırıcı etki gösterebilir. Yanlış şıklar genellikle sadece asitlerin zarar vereceği yönündeki yaygın kavram yanılgısından kaynaklanır.",
+      "bilissel": "uygulama",
       "secenekler": {
-        "a": "düzenli büyüme",
-        "b": "aşınma",
-        "c": "mıknatıslanma"
+        "a": "Bazlar yalnızca cam malzemelerle tepkimeye girer.",
+        "b": "Bazik maddelerin metaller üzerinde hiçbir etkisi yoktur.",
+        "c": "Bazlar bazı metal yüzeylerle tepkimeye girerek onları aşındırabilir.",
+        "d": "Alüminyum tencere bazik sıvıları nötrleştirerek yok eder."
       },
-      "dogru": "b",
-      "median_time_s": 35,
-      "ipucu": "Önce verilen durumu incele. Konu: Asitlerin yüzeylere etkisi.",
+      "dogru": "c",
       "id": "s08.fen.u04.k09.orta.1",
       "kaynak": "YZ taslağı (kazanım: F.8.4.4.5)",
       "zorluk": "orta"
     },
     {
-      "soru": "Hangi ifade doğrudur?",
+      "soru": "Bir öğrenci elindeki üç farklı çözeltiyi özdeş kireç taşı parçaları üzerine damlatmış ve şu gözlem sonuçlarını kaydetmiştir: 1. çözelti kireç taşında aşınma yapmış, 2. çözelti kireç taşını etkilememiş, 3. çözelti ise kireç taşında köpüklü bir gaz çıkışına yol açmıştır. Bu bilgilere göre çözeltilerin özellikleri ile ilgili hangi yorum yapılabilir?",
+      "median_time_s": 90,
+      "ipucu": "Asitler mermer ve kireç taşı gibi maddelerle tepkimeye girerek aşınma ve gaz çıkışı oluşturur.",
+      "aciklama": "Doğru cevap a seçeneğidir çünkü asitler kireç taşı ile tepkime vererek aşındırır ve gaz çıkışı sağlar. Diğer seçenekler maddelerin asitlik ve bazızlık özelliklerini yanlış eşleştirmektedir.",
+      "bilissel": "analiz",
       "secenekler": {
-        "a": "Bazı asitler mermerdeki kalsiyum karbonatla çekim kuvvetini yok eder.",
-        "b": "Bazı asitler mermerdeki kalsiyum karbonatla tepkimeye girer.",
-        "c": "Bazı asitler mermerdeki kalsiyum karbonatla mıknatıs oluşturur."
+        "a": "1. ve 3. çözeltiler asit özelliği taşıyan maddelerdir.",
+        "b": "2. çözelti kesinlikle kuvvetli bir baz çözeltisidir.",
+        "c": "Kireç taşı sadece bazik maddelerle tepkimeye girer.",
+        "d": "Tüm çözeltiler kimyasal olarak özdeş maddelerdir."
       },
-      "dogru": "b",
-      "median_time_s": 30,
-      "ipucu": "Seçeneklerde değişen sözcüğe dikkat et.",
+      "dogru": "a",
       "id": "s08.fen.u04.k09.orta.2",
       "kaynak": "YZ taslağı (kazanım: F.8.4.4.5)",
       "zorluk": "orta"
     },
     {
-      "soru": "Bu örnek en çok hangi başlıkla ilgilidir? Asitli yağış altında kalan mermer heykelin yüzeyinde zamanla aşınma beklenir.",
+      "soru": "Kerem, laboratuvarda üzerinde metal kısımları olan demir bir makası temizlemek isterken yanlışlıkla asitli bir çözeltiye batırır ve bir süre sonra metalin yüzeyinde bozulmalar olduğunu gözlemler. Bu deney sonucundan yola çıkarak asitler için ne söylenebilir?",
+      "median_time_s": 65,
+      "ipucu": "Asitlerin metal eşyalar üzerindeki etkisini düşün.",
+      "aciklama": "Doğru cevap b seçeneğidir; çünkü asitler metallerle tepkimeye girerek onların yapılarını bozar. Sadece camın etkilendiği ya da asitlerin metallere dokunmadığı düşüncesi yanlıştır.",
+      "bilissel": "uygulama",
       "secenekler": {
-        "a": "Asitlerin yüzeylere etkisi",
-        "b": "Asit ve bazların özellikleri",
-        "c": "Temizlik ürünlerinde güvenlik"
+        "a": "Asitler sadece plastik malzemeleri eritir.",
+        "b": "Asitler bazı metallerle tepkimeye girerek onlara zarar verebilir.",
+        "c": "Asitler demir eşyaları korumak için kullanılır.",
+        "d": "Metaller asitlerden hiç kimyasal olarak etkilenmez."
       },
-      "dogru": "a",
-      "median_time_s": 30,
-      "ipucu": "Örneğin hangi kavramı açıkladığını düşün.",
+      "dogru": "b",
       "id": "s08.fen.u04.k09.orta.3",
       "kaynak": "YZ taslağı (kazanım: F.8.4.4.5)",
       "zorluk": "orta"
@@ -46,29 +55,35 @@
   ],
   "kolay_sorular": [
     {
-      "soru": "Eksik sözü seç. Bazı asitler mermerdeki kalsiyum karbonatla ….",
+      "soru": "Aşağıdaki maddelerden hangisi mermer yüzeyler üzerinde aşındırıcı etki gösterebilir?",
+      "median_time_s": 40,
+      "ipucu": "Mutfakta mermer tezgahların üzerine döküldüğünde leke yapan ekşimsi gıdaları hatırla.",
+      "aciklama": "Doğru cevap d seçeneğidir çünkü limon suyu asidiktir ve mermer üzerinde aşındırıcı etki yapar. Su, saf tuz veya cam temizleyici mermeri bu şekilde aşındırmaz.",
+      "bilissel": "hatirlama",
       "secenekler": {
-        "a": "çekim kuvvetini yok eder",
-        "b": "mıknatıs oluşturur",
-        "c": "tepkimeye girer"
+        "a": "Saf su",
+        "b": "Yemek tuzu çözeltisi",
+        "c": "Şekerli su",
+        "d": "Limon suyu"
       },
-      "dogru": "c",
-      "median_time_s": 20,
-      "ipucu": "Özetteki ilk bilgiye bak.",
+      "dogru": "d",
       "id": "s08.fen.u04.k09.kolay.1",
       "kaynak": "YZ taslağı (kazanım: F.8.4.4.5)",
       "zorluk": "kolay"
     },
     {
-      "soru": "Hangi örnek özetteki bilgiye uygundur?",
+      "soru": "Asit ve bazların maddeler üzerindeki etkileriyle ilgili olarak aşağıdakilerden hangisi doğrudur?",
+      "median_time_s": 45,
+      "ipucu": "Bu maddelerin günlük eşyalarımız (kumaş, metal, taş) üzerindeki değişimlerini düşün.",
+      "aciklama": "Doğru cevap b seçeneğidir çünkü asitler ve bazlar bazı maddelerin yapısını değiştirerek onlara zarar verebilir. Diğer seçenekler bu maddelerin hiçbir etkisi olmadığını iddia ederek gerçeğe aykırı düşer.",
+      "bilissel": "anlama",
       "secenekler": {
-        "a": "Asitli yağış altında kalan mermer heykelin yüzeyinde zamanla mıknatıslanma beklenir.",
-        "b": "Asitli yağış altında kalan mermer heykelin yüzeyinde zamanla aşınma beklenir.",
-        "c": "Asitli yağış altında kalan mermer heykelin yüzeyinde zamanla düzenli büyüme beklenir."
+        "a": "Asit ve bazlar tüm maddeler üzerinde aynı etkiyi gösterir.",
+        "b": "Asit ve bazlar bazı maddeler üzerinde aşındırıcı veya değiştirici etkiye sahiptir.",
+        "c": "Bu maddeler yalnızca canlı dokularla temas ederse tepkimeye girer.",
+        "d": "Asitler ve bazlar hiçbir cansız maddeye etki etmez."
       },
       "dogru": "b",
-      "median_time_s": 20,
-      "ipucu": "Örnekteki sonucu hatırla.",
       "id": "s08.fen.u04.k09.kolay.2",
       "kaynak": "YZ taslağı (kazanım: F.8.4.4.5)",
       "zorluk": "kolay"
@@ -77,8 +92,8 @@
   "node_id": "s08.fen.u04.k09",
   "uretim": "llm",
   "dogrulandi": false,
-  "model": "GPT-6",
-  "olusturma": "2026-12-19T16:45:38.748522+00:00",
+  "model": "gemini-3.5-flash-lite",
+  "olusturma": "2026-12-19T18:20:46.636944+00:00",
   "ozet_kaynak": "YZ taslağı (kazanım: F.8.4.4.5)",
   "video": null
 }

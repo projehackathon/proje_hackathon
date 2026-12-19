@@ -1,44 +1,53 @@
 {
-  "ozet": "Aynı ağırlığı geniş alana yaymak zemine uygulanan basıncı azaltır. Yumuşak karda daha az batmak isteyen kişi geniş tabanlı ayakkabı seçer.",
+  "ozet": "Katı basıncı, birim yüzeye uygulanan dik kuvvet olarak tanımlanır ve günlük yaşamda işlerimizi kolaylaştırmak için sıklıkla bu prensipten yararlanırız. Örneğin karlı günlerde giyilen kar ayakkabıları, yüzey alanını artırarak kara batmayı önler. En sık yapılan hata ise basıncın sadece kuvvetle ilişkili olduğunu sanıp temas yüzeyinin etkisini göz ardı etmektir.",
   "sorular": [
     {
-      "soru": "Boşluğu hangi ifade tamamlar? Yumuşak karda daha az batmak isteyen kişi … ayakkabı seçer.",
+      "soru": "Bir inşaat mühendisi, yumuşak zemin üzerine kurulacak ağır bir binanın zemine batmasını istememektedir. Bu amaçla yapacağı temel çalışmasında katı basıncını azaltmak için aşağıdakilerden hangisini uygulamalıdır?",
+      "median_time_s": 75,
+      "ipucu": "Temas yüzeyi ile basınç arasındaki ilişkiyi düşün.",
+      "aciklama": "Doğru cevap b seçeneğidir çünkü temas yüzeyini artırmak katı basıncını azaltır. Ağırlığı artırmak veya yüzeyi küçültmek basıncı artıracağı için yanlıştır.",
+      "bilissel": "uygulama",
       "secenekler": {
-        "a": "sivri tabanlı",
-        "b": "geniş tabanlı",
-        "c": "dar topuklu"
+        "a": "Binanın toplam ağırlığını artırmak",
+        "b": "Bina temelinin kapladığı alanı genişletmek",
+        "c": "Temelde kullanılan malzeme miktarını artırmak",
+        "d": "Temel tabanının yüzey alanını daraltmak"
       },
       "dogru": "b",
-      "median_time_s": 35,
-      "ipucu": "Önce verilen durumu incele. Konu: Kar ayakkabısı.",
       "id": "s08.fen.u03.k05.orta.1",
       "kaynak": "YZ taslağı (kazanım: F.8.3.1.3)",
       "zorluk": "orta"
     },
     {
-      "soru": "Hangi ifade doğrudur?",
+      "soru": "Öğretmen, özdeş tuğlaları kullanarak kum havuzunda bir deney yapmıştır. Birinci durumda tuğla yere geniş yüzeyi üzerinde, ikinci durumda ise dar yüzeyi üzerinde konulmuştur. Tuğlanın kumda bıraktığı derinlikler ölçüldüğünde dar yüzey üzerindeyken daha çok battığı gözlemlenmiştir. Bu deneyin sonuçlarına göre aşağıdaki yorumlardan hangisi yapılabilir?",
+      "median_time_s": 90,
+      "ipucu": "Uygulanan kuvvet aynı kalırken yüzey alanı değiştiğinde derinlik nasıl etkilenmiştir?",
+      "aciklama": "Doğru cevap d seçeneğidir çünkü kuvvet sabitken yüzey alanı azaldığında basınç artar. Yüzey alanı ile basıncın doğru orantılı olduğu düşüncesi en yaygın yanlışlardandır.",
+      "bilissel": "analiz",
       "secenekler": {
-        "a": "Aynı ağırlığı geniş alana yaymak zemine uygulanan basıncı artırır.",
-        "b": "Aynı ağırlığı geniş alana yaymak zemine uygulanan basıncı değiştirmez.",
-        "c": "Aynı ağırlığı geniş alana yaymak zemine uygulanan basıncı azaltır."
+        "a": "Katı basıncı cismin ağırlığı ile ters orantılıdır",
+        "b": "Temas yüzeyi arttıkça katı basıncı da artar",
+        "c": "Yüzey alanı değişse bile basınç hep aynı kalır",
+        "d": "Temas yüzeyi azaldıkça katı basıncının etkisi artar"
       },
-      "dogru": "c",
-      "median_time_s": 30,
-      "ipucu": "Seçeneklerde değişen sözcüğe dikkat et.",
+      "dogru": "d",
       "id": "s08.fen.u03.k05.orta.2",
       "kaynak": "YZ taslağı (kazanım: F.8.3.1.3)",
       "zorluk": "orta"
     },
     {
-      "soru": "Bu örnek en çok hangi başlıkla ilgilidir? Yumuşak karda daha az batmak isteyen kişi geniş tabanlı ayakkabı seçer.",
+      "soru": "Günlük hayatta kullandığımız bazı aletlerin uç kısım tasarımı işimizi kolaylaştırır. Bıçakların ağzının bilenerek inceltilmesi veya çivilerin ucunun sivri yapılması hangi amaçla açıklanabilir?",
+      "median_time_s": 65,
+      "ipucu": "Sivri uçlar nesnelere temas ettiğinde yüzey alanını nasıl değiştirir?",
+      "aciklama": "Doğru cevap a seçeneğidir çünkü sivri uçlar yüzey alanını küçülterek uygulanan kuvvetin etkisini ve dolayısıyla basıncı artırır. Basıncı azaltmak veya ağırlığı değiştirmek bu araçların temel amacı değildir.",
+      "bilissel": "uygulama",
       "secenekler": {
-        "a": "Atmosfer basıncı",
-        "b": "Yükselti ve basınç",
-        "c": "Kar ayakkabısı"
+        "a": "Yüzey alanını küçülterek katı basıncını artırmak",
+        "b": "Uygulanan kuvvetin büyüklüğünü azaltmak",
+        "c": "Temas yüzeyini artırarak basıncı engellemek",
+        "d": "Cismin toplam ağırlığını iki katına çıkarmak"
       },
-      "dogru": "c",
-      "median_time_s": 30,
-      "ipucu": "Örneğin hangi kavramı açıkladığını düşün.",
+      "dogru": "a",
       "id": "s08.fen.u03.k05.orta.3",
       "kaynak": "YZ taslağı (kazanım: F.8.3.1.3)",
       "zorluk": "orta"
@@ -46,29 +55,35 @@
   ],
   "kolay_sorular": [
     {
-      "soru": "Eksik sözü seç. Aynı ağırlığı geniş alana yaymak zemine uygulanan basıncı ….",
+      "soru": "Aşağıdaki araçlardan hangisi günlük hayatta katı basıncını azaltmak amacıyla tasarlanmıştır?",
+      "median_time_s": 45,
+      "ipucu": "Hangi seçenekte yüzey alanını genişleterek batmayı önleme amacı vardır?",
+      "aciklama": "Doğru cevap c seçeneğidir çünkü iş makinelerinin paletli olması yüzey alanını artırarak yumuşak toprağa batmalarını önler. Diğer seçenekler basıncı artırmaya yöneliktir.",
+      "bilissel": "anlama",
       "secenekler": {
-        "a": "artırır",
-        "b": "değiştirmez",
-        "c": "azaltır"
+        "a": "Toplu iğnenin sivri ucu",
+        "b": "Bıçağın keskin kenarı",
+        "c": "Kamyonların çok sayıda tekerleğe sahip olması",
+        "d": "Çivinin sivri ucu"
       },
       "dogru": "c",
-      "median_time_s": 20,
-      "ipucu": "Özetteki ilk bilgiye bak.",
       "id": "s08.fen.u03.k05.kolay.1",
       "kaynak": "YZ taslağı (kazanım: F.8.3.1.3)",
       "zorluk": "kolay"
     },
     {
-      "soru": "Hangi örnek özetteki bilgiye uygundur?",
+      "soru": "Katı basıncının günlük yaşamdaki uygulamaları ile ilgili aşağıdakilerden hangisi doğrudur?",
+      "median_time_s": 40,
+      "ipucu": "Katıların yüzeye uyguladığı basınç nelere bağlıdır?",
+      "aciklama": "Doğru cevap d seçeneğidir çünkü katı basıncı hem uygulanan kuvvete hem de temas yüzeyine bağlıdır. Sadece ağırlığa bağlı olduğu düşüncesi yaygın bir yanılgıdır.",
+      "bilissel": "hatirlama",
       "secenekler": {
-        "a": "Yumuşak karda daha az batmak isteyen kişi geniş tabanlı ayakkabı seçer.",
-        "b": "Yumuşak karda daha az batmak isteyen kişi dar topuklu ayakkabı seçer.",
-        "c": "Yumuşak karda daha az batmak isteyen kişi sivri tabanlı ayakkabı seçer."
+        "a": "Basınç yalnızca cismin ağırlığı ile ilgilidir",
+        "b": "Temas yüzeyi arttıkça katı basıncı da artar",
+        "c": "Yüzey alanı basıncı hiçbir şekilde etkilemez",
+        "d": "Katı basıncı ağırlık ve temas yüzeyine bağlıdır"
       },
-      "dogru": "a",
-      "median_time_s": 20,
-      "ipucu": "Örnekteki sonucu hatırla.",
+      "dogru": "d",
       "id": "s08.fen.u03.k05.kolay.2",
       "kaynak": "YZ taslağı (kazanım: F.8.3.1.3)",
       "zorluk": "kolay"
@@ -77,8 +92,8 @@
   "node_id": "s08.fen.u03.k05",
   "uretim": "llm",
   "dogrulandi": false,
-  "model": "GPT-6",
-  "olusturma": "2026-12-19T16:45:38.728816+00:00",
+  "model": "gemini-3.5-flash-lite",
+  "olusturma": "2026-12-19T18:16:46.344691+00:00",
   "ozet_kaynak": "YZ taslağı (kazanım: F.8.3.1.3)",
   "video": null
 }

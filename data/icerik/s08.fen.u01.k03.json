@@ -1,44 +1,53 @@
 {
-  "ozet": "İklim bilimci uzun dönemli ölçümlerdeki eğilimleri araştırır. Bir şehrin yazları ısınıyor mu? Bunu araştırmak için yıllara göre yaz ortalamaları karşılaştırılır.",
+  "ozet": "İklim bilimi veya klimatoloji, dünyamızın uzun yıllar boyunca süren hava olaylarını inceleyen ve gelecekteki hava eğilimlerini tahmin eden önemli bir bilim dalıdır. Bu alanda uzmanlaşmış bilim insanlarına ise iklim bilimci ya da klimatolog denir. Günlük hayatta televizyonda hava durumunu sunan spikerlerin tahminleri günlük hava olayları iken, klimatologlar onlarca yılın ortalamasını inceler. En sık yapılan hata, günlük hava tahminini yapan meteorolog ile uzun vadeli inceleme yapan klimatoloğun birbiriyle karıştırılmasıdır.",
   "sorular": [
     {
-      "soru": "Boşluğu hangi ifade tamamlar? Bir şehrin yazları ısınıyor mu? Bunu araştırmak için … karşılaştırılır.",
+      "soru": "Bir araştırma merkezinde çalışan Defne, son 45 yıldır Akdeniz bölgesindeki yaz sıcaklıklarının ve yağış miktarlarının değişim grafiklemesini incelemektedir. Defne'nin uzmanlık alanı ve incelediği bilim dalı aşağıdakilerden hangisinde doğru verilmiştir?",
+      "median_time_s": 55,
+      "ipucu": "Uzun yıllara dayanan iklim verilerini inceleyen uzmanları düşün.",
+      "aciklama": "Defne 45 yıllık uzun süreli verileri incelediği için bir klimatologdur ve çalıştığı alan klimatolojidir. Hava tahmini ile karıştırılmamalıdır.",
+      "bilissel": "analiz",
       "secenekler": {
-        "a": "yıllara göre yaz ortalamaları",
-        "b": "tek bir sıcak gün",
-        "c": "bir sabahın rüzgârı"
+        "a": "Meteorolog - Meteoroloji",
+        "b": "Klimatolog - Klimatoloji",
+        "c": "Jeolog - Jeoloji",
+        "d": "Astronom - Astronomi"
       },
-      "dogru": "a",
-      "median_time_s": 35,
-      "ipucu": "Önce verilen durumu incele. Konu: Klimatoloji.",
+      "dogru": "b",
       "id": "s08.fen.u01.k03.orta.1",
       "kaynak": "YZ taslağı (kazanım: F.8.1.2.2)",
       "zorluk": "orta"
     },
     {
-      "soru": "Hangi ifade doğrudur?",
+      "soru": "Aşağıdaki tabloda bazı bilim insanları ve yaptıkları çalışmalar verilmiştir. Tablodaki bilgilere göre hangi satırda verilen ifade İklim Bilimi (Klimatoloji) kapsamına girer? I. Ankara'da yarın öğleden sonra sağanak yağış bekleniyor. II. Türkiye'de son 50 yılda kış aylarındaki ortalama sıcaklık artışı inceleniyor. III. İstanbul'da şu an rüzgar kuzeydoğudan saatte 30 kilometre hızla esiyor.",
+      "median_time_s": 60,
+      "ipucu": "Anlık hava olayları yerine uzun süreli değişimleri aramalısın.",
+      "aciklama": "I ve III günlük anlık hava olaylarıdır ve meteorolojinin konusudur. II numaralı öncül ise uzun yıllara dayanan ortalamaları incelediği için klimatoloji alanına girer.",
+      "bilissel": "uygulama",
       "secenekler": {
-        "a": "İklim bilimci uzun dönemli ölçümlerdeki eğilimleri araştırır.",
-        "b": "İklim bilimci uzun dönemli ölçümlerdeki gezegen yörüngelerini araştırır.",
-        "c": "İklim bilimci uzun dönemli ölçümlerdeki kaya türlerini araştırır."
+        "a": "Yalnız I",
+        "b": "Yalnız II",
+        "c": "I ve III",
+        "d": "II ve III"
       },
-      "dogru": "a",
-      "median_time_s": 30,
-      "ipucu": "Seçeneklerde değişen sözcüğe dikkat et.",
+      "dogru": "b",
       "id": "s08.fen.u01.k03.orta.2",
       "kaynak": "YZ taslağı (kazanım: F.8.1.2.2)",
       "zorluk": "orta"
     },
     {
-      "soru": "Bu örnek en çok hangi başlıkla ilgilidir? Bir şehrin yazları ısınıyor mu? Bunu araştırmak için yıllara göre yaz ortalamaları karşılaştırılır.",
+      "soru": "Bir televizyon kanalında düzenlenen bilim söyleşisinde konuşan bir konuk, 'Benim işim anlık hava değişimlerini rapor etmek değil, gezegenimizin otuz ya da kırk yıllık iklim karakteristiğini ortaya koymaktır' demiştir. Bu konuşmayı yapan uzman ve bilim dalı hangi seçenekte doğru belirtilmiştir?",
+      "median_time_s": 50,
+      "ipucu": "Otuz kırk yıllık süreci inceleyen bilim dalının adını hatırla.",
+      "aciklama": "Uzun yıllara dayanan iklim karakteristiğini inceleyen uzman klimatolog, bilim dalı ise klimatolojidir. Anlık hava raporu diyenler meteorologdur.",
+      "bilissel": "analiz",
       "secenekler": {
-        "a": "Tek karakter çaprazlaması",
-        "b": "Klimatoloji",
-        "c": "İklim ve hava durumu"
+        "a": "Klimatolog - Klimatoloji",
+        "b": "Meteorolog - Meteoroloji",
+        "c": "Biyolog - Biyoloji",
+        "d": "Seismolog - Sismoloji"
       },
-      "dogru": "b",
-      "median_time_s": 30,
-      "ipucu": "Örneğin hangi kavramı açıkladığını düşün.",
+      "dogru": "a",
       "id": "s08.fen.u01.k03.orta.3",
       "kaynak": "YZ taslağı (kazanım: F.8.1.2.2)",
       "zorluk": "orta"
@@ -46,29 +55,35 @@
   ],
   "kolay_sorular": [
     {
-      "soru": "Eksik sözü seç. İklim bilimci uzun dönemli ölçümlerdeki … araştırır.",
+      "soru": "Dünya'nın iklimini ve bu iklimin zaman içindeki değişimlerini inceleyen bilim dalının adı nedir?",
+      "median_time_s": 30,
+      "ipucu": "İklim kelimesinden türeyen bilim dalını bulmalısın.",
+      "aciklama": "İklimleri inceleyen bilim dalına klimatoloji adı verilir. Meteoroloji ise günlük hava olaylarını inceler.",
+      "bilissel": "hatirlama",
       "secenekler": {
-        "a": "gezegen yörüngelerini",
-        "b": "eğilimleri",
-        "c": "kaya türlerini"
+        "a": "Meteoroloji",
+        "b": "Klimatoloji",
+        "c": "Biyoloji",
+        "d": "Fizik"
       },
       "dogru": "b",
-      "median_time_s": 20,
-      "ipucu": "Özetteki ilk bilgiye bak.",
       "id": "s08.fen.u01.k03.kolay.1",
       "kaynak": "YZ taslağı (kazanım: F.8.1.2.2)",
       "zorluk": "kolay"
     },
     {
-      "soru": "Hangi örnek özetteki bilgiye uygundur?",
+      "soru": "İklim bilimi (klimatoloji) alanında uzmanlaşarak araştırmalar yapan bilim insanlarına ne ad verilir?",
+      "median_time_s": 35,
+      "ipucu": "İklim bilimci kelimesinin bilimsel karşılığını düşün.",
+      "aciklama": "Klimatoloji alanında çalışan uzmanlara klimatolog denir. Meteorologlar ise hava tahminleri ile ilgilenir.",
+      "bilissel": "anlama",
       "secenekler": {
-        "a": "Bir şehrin yazları ısınıyor mu? Bunu araştırmak için tek bir sıcak gün karşılaştırılır.",
-        "b": "Bir şehrin yazları ısınıyor mu? Bunu araştırmak için bir sabahın rüzgârı karşılaştırılır.",
-        "c": "Bir şehrin yazları ısınıyor mu? Bunu araştırmak için yıllara göre yaz ortalamaları karşılaştırılır."
+        "a": "Astronom",
+        "b": "Meteorolog",
+        "c": "Klimatolog",
+        "d": "Jeolog"
       },
       "dogru": "c",
-      "median_time_s": 20,
-      "ipucu": "Örnekteki sonucu hatırla.",
       "id": "s08.fen.u01.k03.kolay.2",
       "kaynak": "YZ taslağı (kazanım: F.8.1.2.2)",
       "zorluk": "kolay"
@@ -77,8 +92,8 @@
   "node_id": "s08.fen.u01.k03",
   "uretim": "llm",
   "dogrulandi": false,
-  "model": "GPT-6",
-  "olusturma": "2026-12-19T16:45:38.681140+00:00",
+  "model": "gemini-3.5-flash-lite",
+  "olusturma": "2026-12-19T18:10:58.673664+00:00",
   "ozet_kaynak": "YZ taslağı (kazanım: F.8.1.2.2)",
   "video": null
 }

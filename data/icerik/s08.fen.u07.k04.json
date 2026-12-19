@@ -1,44 +1,53 @@
 {
-  "ozet": "Pozitif ve negatif yük miktarları eşit bir cisim nötrdür. Başlangıçta nötr olan bir cisim elektron kazanırsa net yükü negatif olur.",
+  "ozet": "Maddeleri oluşturan atomlardaki artı ve eksi yüklerin miktarına göre cisimler pozitif, negatif veya nötr olarak sınıflandırılır. Örneğin, saçımızı plastik tarakla taradığımızda saç tellerimizin birbirini itmesi cisimlerin elektrik yükü kazanmasıyla açıklanır. Sıklıkla yapılan bir hata, nötr cisimlerin hiç yük barındırmadığını sanmaktır; oysa nötr cisimler eşit sayıda artı ve eksi yüke sahiptir.",
   "sorular": [
     {
-      "soru": "Boşluğu hangi ifade tamamlar? Başlangıçta nötr olan bir cisim elektron kazanırsa net yükü … olur.",
+      "soru": "Bir laboratuvarda özdeş üç küre alınıyor ve üzerlerindeki yük miktarları inceleniyor. K küresinde 5 artı ve 3 eksi, L küresinde 4 artı ve 4 eksi, M küresinde ise 2 artı ve 6 eksi yük bulunduğu tespit ediliyor. Buna göre bu kürelerin elektrik yükü bakımından sınıflandırılması hangi seçenekte doğru verilmiştir?",
+      "median_time_s": 75,
+      "ipucu": "Artı ve eksi yüklerin sayısal eşitliğine veya fazlalığına dikkat et.",
+      "aciklama": "K küresinde artı yükler fazla olduğu için pozitif, L küresinde yükler eşit olduğu için nötr, M küresinde ise eksi yükler fazla olduğu için negatif yüklüdür. Yaygın hata nötr cisimlerde hiç yük olmadığını düşünmektir.",
+      "bilissel": "uygulama",
       "secenekler": {
-        "a": "pozitif",
-        "b": "negatif",
-        "c": "sıfır"
+        "a": "K: Pozitif, L: Nötr, M: Negatif",
+        "b": "K: Negatif, L: Pozitif, M: Nötr",
+        "c": "K: Pozitif, L: Negatif, M: Nötr",
+        "d": "K: Nötr, L: Pozitif, M: Negatif"
       },
-      "dogru": "b",
-      "median_time_s": 35,
-      "ipucu": "Önce verilen durumu incele. Konu: Net elektrik yükü.",
+      "dogru": "a",
       "id": "s08.fen.u07.k04.orta.1",
       "kaynak": "YZ taslağı (kazanım: F.8.7.2.1)",
       "zorluk": "orta"
     },
     {
-      "soru": "Hangi ifade doğrudur?",
+      "soru": "Günlük yaşamda elektriklenme olaylarını gözlemleyen Elif, plastik cetveyi saçına sürttükten sonra küçük kağıt parçalarına yaklaştırdığında cetvelin kağıtları çektiğini fark ediyor. Bu deney sonucuna göre plastik cetvel ve kağıt parçalarının yük durumu hakkında ne söylenebilir?",
+      "median_time_s": 90,
+      "ipucu": "Sürtünme elektriklenmesi sonucunda cisimlerin yük dengesi nasıl değişir?",
+      "aciklama": "Sürtünen plastik cetvel yük kazanarak elektriklenir ve nötr kağıtları etki ile çeker. En sık yapılan yanlış, kağıtların da baştan beri yüklü olduğunu zannetmektir.",
+      "bilissel": "analiz",
       "secenekler": {
-        "a": "Pozitif ve negatif yük miktarları eşit bir cisim negatiftir.",
-        "b": "Pozitif ve negatif yük miktarları eşit bir cisim pozitiftir.",
-        "c": "Pozitif ve negatif yük miktarları eşit bir cisim nötrdür."
+        "a": "Plastik cetvel nötrdür, kağıtlar ise kesinlikle negatif yüklüdür.",
+        "b": "Plastik cetvel elektrik yükü kazanmıştır, kağıtlar ise başlangıçta nötrdür.",
+        "c": "Plastik cetvel ve kağıtların toplam yükü her zaman sıfırdan farklıdır.",
+        "d": "Plastik cetvel pozitif, kağıtlar ise negatif olarak yüklenmiştir."
       },
-      "dogru": "c",
-      "median_time_s": 30,
-      "ipucu": "Seçeneklerde değişen sözcüğe dikkat et.",
+      "dogru": "b",
       "id": "s08.fen.u07.k04.orta.2",
       "kaynak": "YZ taslağı (kazanım: F.8.7.2.1)",
       "zorluk": "orta"
     },
     {
-      "soru": "Bu örnek en çok hangi başlıkla ilgilidir? Başlangıçta nötr olan bir cisim elektron kazanırsa net yükü negatif olur.",
+      "soru": "Şule, yalıtkan saplı iki iletken küreden birine dokunarak onu nötr hale getirmek istiyor. Kürelerin içindeki yük dağılımlarını incelediğinde hangi durumda kürenin kesinlikle nötr sınıfına gireceğini belirlemelidir?",
+      "median_time_s": 60,
+      "ipucu": "Nötr kelimesinin bilimsel tanımını hatırla.",
+      "aciklama": "Bir cismin nötr olabilmesi için sahip olduğu toplam artı ve eksi yük miktarlarının birbirine eşit olması gerekir. En yaygın yanlış, sadece eksi yüklerin varlığına odaklanmaktır.",
+      "bilissel": "analiz",
       "secenekler": {
-        "a": "Enerji dönüşümleri",
-        "b": "Net elektrik yükü",
-        "c": "Kaynakların sürdürülebilirliği"
+        "a": "Cisim sadece eksi yüklere sahip olduğunda",
+        "b": "Cisimdeki artı yük sayısı eksi yük sayısına eşit olduğunda",
+        "c": "Cisim sadece artı yükleri barındırdığında",
+        "d": "Cisimdeki toplam yük miktarı sıfırdan farklı olduğunda"
       },
       "dogru": "b",
-      "median_time_s": 30,
-      "ipucu": "Örneğin hangi kavramı açıkladığını düşün.",
       "id": "s08.fen.u07.k04.orta.3",
       "kaynak": "YZ taslağı (kazanım: F.8.7.2.1)",
       "zorluk": "orta"
@@ -46,29 +55,35 @@
   ],
   "kolay_sorular": [
     {
-      "soru": "Eksik sözü seç. Pozitif ve negatif yük miktarları eşit bir cisim ….",
+      "soru": "Toplam artı yük sayısı toplam eksi yük sayısına eşit olan bir cisim hangi elektrik yükü sınıfına girer?",
+      "median_time_s": 30,
+      "ipucu": "Yüklerin dengede olduğu durum hangi ifadelendirilir?",
+      "aciklama": "Artı ve eksi yüklerin sayısı eşit olan cisimler nötr olarak sınıflandırılır. Yanlış bilinen ise bu cisimlerin yalıtkan olduğunun zannedilmesidir.",
+      "bilissel": "hatirlama",
       "secenekler": {
-        "a": "pozitiftir",
-        "b": "negatiftir",
-        "c": "nötrdür"
+        "a": "Pozitif yüklü",
+        "b": "Negatif yüklü",
+        "c": "Nötr",
+        "d": "Topraklanmış"
       },
       "dogru": "c",
-      "median_time_s": 20,
-      "ipucu": "Özetteki ilk bilgiye bak.",
       "id": "s08.fen.u07.k04.kolay.1",
       "kaynak": "YZ taslağı (kazanım: F.8.7.2.1)",
       "zorluk": "kolay"
     },
     {
-      "soru": "Hangi örnek özetteki bilgiye uygundur?",
+      "soru": "Aşağıdakilerden hangisi cisimlerin sahip olduğu elektrik yükü sınıflarından biri değildir?",
+      "median_time_s": 40,
+      "ipucu": "Fen bilimlerinde temel yük çeşitlerini ve nötrlüğü düşün.",
+      "aciklama": "Cisimler pozitif, negatif veya nötr olarak sınıflandırılır; manyetik yük diye bir sınıflandırma bu ünitede yoktur. En sık yapılan hata manyetik kavramı ile elektrik yükünü karıştırmaktır.",
+      "bilissel": "anlama",
       "secenekler": {
-        "a": "Başlangıçta nötr olan bir cisim elektron kazanırsa net yükü sıfır olur.",
-        "b": "Başlangıçta nötr olan bir cisim elektron kazanırsa net yükü pozitif olur.",
-        "c": "Başlangıçta nötr olan bir cisim elektron kazanırsa net yükü negatif olur."
+        "a": "Pozitif yük",
+        "b": "Manyetik yük",
+        "c": "Negatif yük",
+        "d": "Nötr"
       },
-      "dogru": "c",
-      "median_time_s": 20,
-      "ipucu": "Örnekteki sonucu hatırla.",
+      "dogru": "b",
       "id": "s08.fen.u07.k04.kolay.2",
       "kaynak": "YZ taslağı (kazanım: F.8.7.2.1)",
       "zorluk": "kolay"
@@ -77,8 +92,8 @@
   "node_id": "s08.fen.u07.k04",
   "uretim": "llm",
   "dogrulandi": false,
-  "model": "GPT-6",
-  "olusturma": "2026-12-19T16:45:38.791840+00:00",
+  "model": "gemini-3.5-flash-lite",
+  "olusturma": "2026-12-19T18:27:46.584323+00:00",
   "ozet_kaynak": "YZ taslağı (kazanım: F.8.7.2.1)",
   "video": null
 }

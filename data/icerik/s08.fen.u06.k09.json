@@ -1,44 +1,53 @@
 {
-  "ozet": "Bir projenin etkisini görmek için önce başlangıç tüketimi ölçülür. Haftalık tüketim 100 litreden 80 litreye inerse tasarruf 20 litre olur.",
+  "ozet": "Kaynakların tasarruflu kullanımı, mevcut enerji ve malzeme kaynaklarının israf edilmeden, gelecek nesillerin ihtiyaçlarını gözetecek şekilde akılcı bir planla tüketilmesidir. Örneğin, evde kullanılmayan odaların lambalarını söndürmek ve muslukları boşa akıtmamak günlük yaşamda sıkça karşılaşılan tasarruf adımlarıdır. Sık yapılan bir hata ise sadece büyük endüstriyel tesislerde tasarruf yapılması gerektiği düşünülerek bireysel ev içi önlemlerin önemsiz olduğunun sanılmasıdır.",
   "sorular": [
     {
-      "soru": "Boşluğu hangi ifade tamamlar? Haftalık tüketim 100 litreden 80 litreye inerse tasarruf … olur.",
+      "soru": "Bir ortaokul öğrencisi, okulundaki elektrik tüketimini azaltmak için bir proje tasarlamak istemektedir. Verilen araştırma verilerine göre, okul koridorlarındaki aydınlatma süresi günde 10 saattir ve bunların yüzde 40'ı gün ışığından yeterince faydalanılmasına rağmen açık bırakılmaktadır. Bu israfı önlemek amacıyla hazırlanacak en etkili ve uygulanabilir proje adımı aşağıdakilerden hangisi olmalıdır?",
+      "median_time_s": 75,
+      "ipucu": "Gün ışığından yararlanma oranını ve zaman faktörünü göz önünde bulundurun.",
+      "aciklama": "Doğru cevap b seçeneğidir çünkü otomatik sensörlü sistemler insan hareketine ve ışık ihtiyacına göre çalışarak gereksiz tüketimi önler. Sık yapılan hata ise tüm lambaları tamamen sökerek karanlık bir ortam yaratmaktır ki bu güvenlik açısından yanlıştır.",
+      "bilissel": "uygulama",
       "secenekler": {
-        "a": "80 litre",
-        "b": "20 litre",
-        "c": "180 litre"
+        "a": "Koridorlardaki tüm ampulleri tamamen sökerek tamamen karanlık bir ortam oluşturmak",
+        "b": "Gün ışığı alan saatlerde devreye giren hareket sensörlü aydınlatma sistemi kurmak",
+        "c": "Okulun elektrik sayacını haftada bir kez değiştirerek tüketimi sıfırlamak",
+        "d": "Sadece akşam saatlerinde okul binasının dış cephesini renklendirmek"
       },
       "dogru": "b",
-      "median_time_s": 35,
-      "ipucu": "Önce verilen durumu incele. Konu: Tasarruf projesi.",
       "id": "s08.fen.u06.k09.orta.1",
       "kaynak": "YZ taslağı (kazanım: F.8.6.4.2)",
       "zorluk": "orta"
     },
     {
-      "soru": "Hangi ifade doğrudur?",
+      "soru": "Evindeki su tüketimini azaltmayı hedefleyen bir öğrenci, dört farklı hafta boyunca evde yapılan tasarruf çalışmalarının sonuçlarını incelemiştir. Tabloda verilen verilere göre; 1. hafta 12 metreküp, 2. hafta 10 metreküp, 3. hafta 9 metreküp ve 4. hafta 8 metreküp su tüketilmiştir. Bu verilere dayanarak öğrencinin hazırlayacağı raporda yer alacak en doğru proje değerlendirmesi hangisidir?",
+      "median_time_s": 90,
+      "ipucu": "Tablodaki haftalık değişim trendini dikkatlice inceleyin.",
+      "aciklama": "Doğru cevap c seçeneğidir çünkü haftalar ilerledikçe tüketim miktarında düzenli bir azalma görülmektedir, bu da projenin başarıyla uygulandığını gösterir. Yanlış şıklar genellikle veri analizindeki azalış trendini yanlış yorumlamaktan kaynaklanır.",
+      "bilissel": "analiz",
       "secenekler": {
-        "a": "Bir projenin etkisini görmek için önce başlangıç tüketimi gizlenir.",
-        "b": "Bir projenin etkisini görmek için önce başlangıç tüketimi yok sayılır.",
-        "c": "Bir projenin etkisini görmek için önce başlangıç tüketimi ölçülür."
+        "a": "Su tüketimi her hafta artış gösterdiği için proje tamamen başarısız olmuştur",
+        "b": "Tüketim miktarları sürekli dalgalandığı için herhangi bir çıkarım yapılamaz",
+        "c": "Uygulanan tasarruf önlemleri haftalık su tüketiminin düzenli olarak düşmesini sağlamıştır",
+        "d": "Dördüncü haftadaki tüketim ilk haftaya eşit olduğu için proje etkisizdir"
       },
       "dogru": "c",
-      "median_time_s": 30,
-      "ipucu": "Seçeneklerde değişen sözcüğe dikkat et.",
       "id": "s08.fen.u06.k09.orta.2",
       "kaynak": "YZ taslağı (kazanım: F.8.6.4.2)",
       "zorluk": "orta"
     },
     {
-      "soru": "Bu örnek en çok hangi başlıkla ilgilidir? Haftalık tüketim 100 litreden 80 litreye inerse tasarruf 20 litre olur.",
+      "soru": "Bir grup öğrenci, mahallelerindeki atık kağıt miktarını azaltmak ve geri dönüşüme kazandırmak amacıyla bir proje tasarlamaktadır. Projenin başarıya ulaşması için aşağıdaki adımlardan hangisinin ilk aşamada gerçekleştirilmesi en uygundur?",
+      "median_time_s": 60,
+      "ipucu": "Bir projeye başlamadan önce durum tespiti yapmak ve planlama oluşturmak gerekir.",
+      "aciklama": "Doğru cevap d seçeneğidir çünkü kaynakları verimli kullanma projelerinde öncelikle mevcut durumun analizi ve toplama planının yapılması gerekir. Sık yapılan hata ise planlama yapmadan doğrudan rastgele toplama kutuları dağıtmaktır.",
+      "bilissel": "uygulama",
       "secenekler": {
-        "a": "Tasarruf projesi",
-        "b": "Hücresel solunum",
-        "c": "Su döngüsü"
+        "a": "Mahalledeki tüm evlerin elektrik faturalarını toplayıp incelemek",
+        "b": "Atık kağıtları doğrudan en yakın çöpe atarak ortadan kaldırmak",
+        "c": "Mahalle sakinlerine yaz aylarında su tasarrufu seminerleri vermek",
+        "d": "Binalara geri dönüşüm kutuları yerleştirip toplama günlerini planlamak"
       },
-      "dogru": "a",
-      "median_time_s": 30,
-      "ipucu": "Örneğin hangi kavramı açıkladığını düşün.",
+      "dogru": "d",
       "id": "s08.fen.u06.k09.orta.3",
       "kaynak": "YZ taslağı (kazanım: F.8.6.4.2)",
       "zorluk": "orta"
@@ -46,29 +55,35 @@
   ],
   "kolay_sorular": [
     {
-      "soru": "Eksik sözü seç. Bir projenin etkisini görmek için önce başlangıç tüketimi ….",
+      "soru": "Aşağıdakilerden hangisi kaynakların tasarruflu kullanımına yönelik doğru bir proje fikridir?",
+      "median_time_s": 40,
+      "ipucu": "Kaynakların israfını önleyen ve verimlilik sağlayan seçeneği arayın.",
+      "aciklama": "Doğru cevap a seçeneğidir çünkü muslukları tamir etmek su israfını önleyen doğrudan bir tasarruf projesidir. Yanlış seçenekler ise israfı artıran veya konuyla ilgisi olmayan durumlardır.",
+      "bilissel": "anlama",
       "secenekler": {
-        "a": "gizlenir",
-        "b": "yok sayılır",
-        "c": "ölçülür"
+        "a": "Bozuk muslukları tamir ederek su israfını önleyen bir sistem kurmak",
+        "b": "Gün boyunca evdeki tüm pencereleri sonuna kadar açık bırakmak",
+        "c": "Elektronik cihazları gece gündüz prizde çalışır vaziyette tutmak",
+        "d": "Plastik poşetleri tek bir kullanımın ardından hemen çöpe atmak"
       },
-      "dogru": "c",
-      "median_time_s": 20,
-      "ipucu": "Özetteki ilk bilgiye bak.",
+      "dogru": "a",
       "id": "s08.fen.u06.k09.kolay.1",
       "kaynak": "YZ taslağı (kazanım: F.8.6.4.2)",
       "zorluk": "kolay"
     },
     {
-      "soru": "Hangi örnek özetteki bilgiye uygundur?",
+      "soru": "Tasarruflu bir yaşam tarzı benimseyen bireyin temel amacı aşağıdakilerden hangisidir?",
+      "median_time_s": 30,
+      "ipucu": "Doğal kaynakların gelecekte de kullanılabilmesini sağlamakla ilgilidir.",
+      "aciklama": "Doğru cevap c seçeneğidir çünkü tasarruf, kaynakların bilinçli tüketilmesi ve geleceğe aktarılması demektir. Sadece parayı düşünmek veya doğayı hiç kullanmamak yanlış bilinen yaklaşımlardır.",
+      "bilissel": "hatirlama",
       "secenekler": {
-        "a": "Haftalık tüketim 100 litreden 80 litreye inerse tasarruf 180 litre olur.",
-        "b": "Haftalık tüketim 100 litreden 80 litreye inerse tasarruf 20 litre olur.",
-        "c": "Haftalık tüketim 100 litreden 80 litreye inerse tasarruf 80 litre olur."
+        "a": "Doğal kaynakları en kısa sürede tamamen tüketmek",
+        "b": "Enerji kullanımını tamamen durdurup teknolojiden vazgeçmek",
+        "c": "Kaynakları ihtiyaç kadar kullanarak gelecek nesillere koruyarak aktarmak",
+        "d": "Ürünleri hiç kullanmadan depolayıp saklamak"
       },
-      "dogru": "b",
-      "median_time_s": 20,
-      "ipucu": "Örnekteki sonucu hatırla.",
+      "dogru": "c",
       "id": "s08.fen.u06.k09.kolay.2",
       "kaynak": "YZ taslağı (kazanım: F.8.6.4.2)",
       "zorluk": "kolay"
@@ -77,8 +92,8 @@
   "node_id": "s08.fen.u06.k09",
   "uretim": "llm",
   "dogrulandi": false,
-  "model": "GPT-6",
-  "olusturma": "2026-12-19T16:45:38.778730+00:00",
+  "model": "gemini-3.5-flash-lite",
+  "olusturma": "2026-12-19T18:31:10.508428+00:00",
   "ozet_kaynak": "YZ taslağı (kazanım: F.8.6.4.2)",
   "video": null
 }

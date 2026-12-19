@@ -1,44 +1,53 @@
 {
-  "ozet": "Maddenin kimliği değişmeden yalnız biçimi değişirse bu bir fiziksel değişim olur. Demir paslanınca yeni madde oluşur. Bu olay kimyasal değişimdir.",
+  "ozet": "Maddenin sadece dış görünümünde meydana gelen değişimler fiziksel, iç yapısında yani tanecik modelinde gerçekleşen değişimler ise kimyasal değişim olarak adlandırılır. Örneğin suyun buharlaşması fiziksel iken kağıdın yanması kimyasal bir süreçtir. Sık yapılan bir hata, hal değişimlerinin veya renk değişimlerinin her zaman kimyasal değişim olduğunu düşünmektir.",
   "sorular": [
     {
-      "soru": "Boşluğu hangi ifade tamamlar? Demir paslanınca yeni madde oluşur. Bu olay ….",
+      "soru": "Elif, mutfakta yaptığı bazı işlemleri gözlemlemiş ve defterine şu notları almıştır: I. Tuzun suda çözünmesi, II. Patateslerin kızartılması, III. Ekmeğin dilimlenmesi. Elif bu olaylardan hangilerinin kimyasal değişim sınıfına girdiğini bulmak istemektedir.",
+      "median_time_s": 65,
+      "ipucu": "Sadece tanecik yapısının değiştiği, eski haline dönmenin zor olduğu olayları düşün.",
+      "aciklama": "Patateslerin kızartılması iç yapıyı değiştiren kimyasal bir olaydır. Tuzun çözünmesi ve ekmeğin dilimlenmesi ise fiziksel değişimdir.",
+      "bilissel": "analiz",
       "secenekler": {
-        "a": "fiziksel değişimdir",
-        "b": "yalnızca hâl değişimidir",
-        "c": "kimyasal değişimdir"
+        "a": "Yalnız II",
+        "b": "I ve II",
+        "c": "II ve III",
+        "d": "I, II ve III"
       },
-      "dogru": "c",
-      "median_time_s": 35,
-      "ipucu": "Önce verilen durumu incele. Konu: Fiziksel ve kimyasal değişim.",
+      "dogru": "a",
       "id": "s08.fen.u04.k03.orta.1",
       "kaynak": "YZ taslağı (kazanım: F.8.4.2.1)",
       "zorluk": "orta"
     },
     {
-      "soru": "Hangi ifade doğrudur?",
+      "soru": "Bir öğretmen sınıfta kapalı bir kapta gerçekleşen X olayına ait kütle ve sıcaklık değerlerini tahtaya yazmıştır. Olay sonucunda kap içindeki gaz çıkışı gözlenmiş, kabın sıcaklığı artmış ve yeni cins maddeler oluştuğu tespit edilmiştir.",
+      "median_time_s": 75,
+      "ipucu": "Yeni maddelerin oluşumu ve gaz çıkışı hangi değişim türünün kesin kanıtıdır?",
+      "aciklama": "Yeni cins maddelerin oluşması ve gaz çıkışı kimyasal değişimin en temel göstergelerindendir. Sıcaklık artışı da bu değişime eşlik etmiştir.",
+      "bilissel": "uygulama",
       "secenekler": {
-        "a": "Maddenin kimliği değişmeden yalnız biçimi değişirse bu bir fiziksel değişim olur.",
-        "b": "Maddenin kimliği değişmeden yalnız biçimi değişirse bu bir kimyasal tepkime olur.",
-        "c": "Maddenin kimliği değişmeden yalnız biçimi değişirse bu bir yanma olur."
+        "a": "Yalnızca hal değişimi içeren fiziksel bir olaydır.",
+        "b": "Maddenin sadece dış görünümünü değiştiren fiziksel bir olaydır.",
+        "c": "Tanecik yapısını değiştiren kimyasal bir olaydır.",
+        "d": "Maddenin kimliğini koruduğu bir erime olayıdır."
       },
-      "dogru": "a",
-      "median_time_s": 30,
-      "ipucu": "Seçeneklerde değişen sözcüğe dikkat et.",
+      "dogru": "c",
       "id": "s08.fen.u04.k03.orta.2",
       "kaynak": "YZ taslağı (kazanım: F.8.4.2.1)",
       "zorluk": "orta"
     },
     {
-      "soru": "Bu örnek en çok hangi başlıkla ilgilidir? Demir paslanınca yeni madde oluşur. Bu olay kimyasal değişimdir.",
+      "soru": "Aşağıdaki tabloda bazı günlük yaşam olayları verilmiştir. Bu olaylardan hangisinin gerçekleşme türü diğerlerinden farklıdır?",
+      "median_time_s": 60,
+      "ipucu": "Olay gerçekleştiğinde maddenin kimliğinin değişip değişmediğine dikkat et.",
+      "aciklama": "Sütten yoğurt yapılması kimyasal bir değişimdir çünkü yeni bir madde oluşur. Mumun erimesi, camın kırılması ve demirin genleşmesi ise fiziksel değişimdir.",
+      "bilissel": "analiz",
       "secenekler": {
-        "a": "Fiziksel ve kimyasal değişim",
-        "b": "Bileşik oluşumu",
-        "c": "pH ölçeği"
+        "a": "Mumun erimesi",
+        "b": "Camın kırılması",
+        "c": "Demirin genleşmesi",
+        "d": "Sütten yoğurt yapılması"
       },
-      "dogru": "a",
-      "median_time_s": 30,
-      "ipucu": "Örneğin hangi kavramı açıkladığını düşün.",
+      "dogru": "d",
       "id": "s08.fen.u04.k03.orta.3",
       "kaynak": "YZ taslağı (kazanım: F.8.4.2.1)",
       "zorluk": "orta"
@@ -46,29 +55,35 @@
   ],
   "kolay_sorular": [
     {
-      "soru": "Eksik sözü seç. Maddenin kimliği değişmeden yalnız biçimi değişirse bu bir … olur.",
+      "soru": "Aşağıdaki durumlardan hangisi fiziksel değişime örnek olarak gösterilebilir?",
+      "median_time_s": 40,
+      "ipucu": "Maddenin iç yapısının bozulmadığı, eski haline dönebildiği durumlara odaklan.",
+      "aciklama": "Mumun erimesi hal değişimine girer ve fizikseldir. Sütün ekşimesi, elmanın çürümesi ve kağıdın yanması ise kimyasal değişimdir.",
+      "bilissel": "hatirlama",
       "secenekler": {
-        "a": "yanma",
-        "b": "kimyasal tepkime",
-        "c": "fiziksel değişim"
+        "a": "Sütün ekşimesi",
+        "b": "Mumun erimesi",
+        "c": "Elmanın çürümesi",
+        "d": "Kağıdın yanması"
       },
-      "dogru": "c",
-      "median_time_s": 20,
-      "ipucu": "Özetteki ilk bilgiye bak.",
+      "dogru": "b",
       "id": "s08.fen.u04.k03.kolay.1",
       "kaynak": "YZ taslağı (kazanım: F.8.4.2.1)",
       "zorluk": "kolay"
     },
     {
-      "soru": "Hangi örnek özetteki bilgiye uygundur?",
+      "soru": "Kimyasal değişim geçiren bir maddede aşağıdakilerden hangisi kesinlikle gerçekleşir?",
+      "median_time_s": 45,
+      "ipucu": "Kimyasal değişim maddelerin neresini değiştirir?",
+      "aciklama": "Kimyasal değişimler maddelerin iç yapısını ve tanecik modelini değiştirir. Renk değişimi veya gaz çıkışı her kimyasal olayda kesinlikle görülmeyebilir ancak iç yapı değişimi kesindir.",
+      "bilissel": "anlama",
       "secenekler": {
-        "a": "Demir paslanınca yeni madde oluşur. Bu olay yalnızca hâl değişimidir.",
-        "b": "Demir paslanınca yeni madde oluşur. Bu olay kimyasal değişimdir.",
-        "c": "Demir paslanınca yeni madde oluşur. Bu olay fiziksel değişimdir."
+        "a": "Maddenin iç yapısının değişmesi",
+        "b": "Kabın sıcaklığının artması",
+        "c": "Ortama gaz verilmesi",
+        "d": "Maddenin renginin kararması"
       },
-      "dogru": "b",
-      "median_time_s": 20,
-      "ipucu": "Örnekteki sonucu hatırla.",
+      "dogru": "a",
       "id": "s08.fen.u04.k03.kolay.2",
       "kaynak": "YZ taslağı (kazanım: F.8.4.2.1)",
       "zorluk": "kolay"
@@ -77,8 +92,8 @@
   "node_id": "s08.fen.u04.k03",
   "uretim": "llm",
   "dogrulandi": false,
-  "model": "GPT-6",
-  "olusturma": "2026-12-19T16:45:38.741489+00:00",
+  "model": "gemini-3.5-flash-lite",
+  "olusturma": "2026-12-19T18:18:59.388566+00:00",
   "ozet_kaynak": "YZ taslağı (kazanım: F.8.4.2.1)",
   "video": null
 }

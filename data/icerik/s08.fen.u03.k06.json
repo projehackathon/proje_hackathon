@@ -16,7 +16,8 @@
       },
       "dogru": "c",
       "ipucu": "Hangi deliğin üstünde daha çok su var?",
-      "kaynak": "Ekip tarafından yazıldı (örnek)"
+      "kaynak": "Ekip tarafından yazıldı (örnek)",
+      "aciklama": "Alttaki deliğin üstünde en çok su vardır; derinlik arttıkça sıvı basıncı artar ve su en hızlı, en uzağa oradan fışkırır."
     },
     {
       "id": "q_k06_2",
@@ -25,12 +26,13 @@
       "soru": "Dalgıç daha derine indikçe kulaklarında neden daha fazla baskı hisseder?",
       "secenekler": {
         "a": "Derinlik arttıkça sıvı basıncı artar",
-        "b": "Su soğuduğu için",
+        "b": "Derindeki su çok daha yoğun olduğu için",
         "c": "Derinlik arttıkça basınç azalır"
       },
       "dogru": "a",
       "ipucu": "Derinlik ile basınç arasındaki ilişkiyi düşün.",
-      "kaynak": "Ekip tarafından yazıldı (örnek)"
+      "kaynak": "Ekip tarafından yazıldı (örnek)",
+      "aciklama": "Dalgıcın üstündeki su yüksekliği arttıkça sıvı basıncı artar (P = d·g·h). Suyun yoğunluğu derinlikle neredeyse değişmez; asıl etken derinliktir."
     },
     {
       "id": "q_k06_3",
@@ -39,12 +41,13 @@
       "soru": "Barajların alt kısmı neden üst kısmından kalındır?",
       "secenekler": {
         "a": "Altta su basıncı daha büyük olduğu için",
-        "b": "Daha güzel göründüğü için",
+        "b": "Su barajın her noktasına eşit basınç uyguladığı için",
         "c": "Üstte basınç daha büyük olduğu için"
       },
       "dogru": "a",
       "ipucu": "Barajın altında, üstünde kaç metre su var?",
-      "kaynak": "Ekip tarafından yazıldı (örnek)"
+      "kaynak": "Ekip tarafından yazıldı (örnek)",
+      "aciklama": "Sıvı basıncı derinlikle artar; barajın alt kısmına en büyük basınç etki ettiği için orası kalın yapılır. Basınç her noktada eşit değildir."
     }
   ],
   "kolay_sorular": [
@@ -58,7 +61,8 @@
         "b": "Azalır"
       },
       "dogru": "a",
-      "kaynak": "Ekip tarafından yazıldı (örnek)"
+      "kaynak": "Ekip tarafından yazıldı (örnek)",
+      "aciklama": "Derinlik arttıkça üstteki sıvı miktarı artar, bu yüzden sıvı basıncı da artar."
     },
     {
       "id": "e_k06_2",
@@ -70,7 +74,8 @@
         "b": "En üst kısmında"
       },
       "dogru": "a",
-      "kaynak": "Ekip tarafından yazıldı (örnek)"
+      "kaynak": "Ekip tarafından yazıldı (örnek)",
+      "aciklama": "En altta, üstünde en fazla su bulunduğu için basınç en büyüktür; yukarı çıktıkça basınç azalır."
     }
   ],
   "uretim": "elle",

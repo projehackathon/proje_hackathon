@@ -1,44 +1,53 @@
 {
-  "ozet": "Bilimsel bir gelecek tahmini kanıtlara dayanır. Kuraklık arttığında daha az su isteyen bitkilere duyulan ihtiyaç artabilir.",
+  "ozet": "Geleceğin genetik teknolojileri, biyoteknoloji ve genetik mühendisliğinin sınırlarını genişleterek tıp, tarım ve çevre alanlarında çığır açan yenilikler sunmayı amaçlar. Örneğin, gelecekte kişiye özel gen tedavileri ile bazı kalıtsal hastalıklar henüz ortaya çıkmadan önlenebilir hale gelecektir. Sık yapılan bir hata ise genetik uygulamaların sadece canlıların dış görünüşünü değiştirmekle sınırlı olduğunu düşünmektir.",
   "sorular": [
     {
-      "soru": "Boşluğu hangi ifade tamamlar? Kuraklık arttığında daha az su isteyen bitkilere duyulan ihtiyaç ….",
+      "soru": "Bir biyoteknoloji laboratuvarında çalışan araştırmacılar, küresel iklim krizine karşı tarım bitkilerini kuraklığa dayanıklı hale getirmek için yeni projeler geliştirmektedir. Bu senaryoya göre, gelecekteki genetik çalışmalarının öncelikli hedeflerinden biri aşağıdakilerden hangisi olabilir?",
+      "median_time_s": 75,
+      "ipucu": "Çevresel zorluklara uyum sağlayan tarım ürünleri üretimi araştırılmaktadır.",
+      "aciklama": "Doğru cevap a seçeneğidir çünkü kuraklığa dayanıklı bitkiler geliştirmek geleceğin tarımsal biyoteknoloji hedefleri arasındadır. Yanlış şıklar ise doğrudan iklim krizine yönelik tarımsal adaptasyon hedeflemez.",
+      "bilissel": "uygulama",
       "secenekler": {
-        "a": "kesinlikle biter",
-        "b": "daima sıfır kalır",
-        "c": "artabilir"
+        "a": "İklim şartlarına dayanıklı tarım ürünleri elde etmek",
+        "b": "Canlıların doğal yaşam alanlarını tamamen ortadan kaldırmak",
+        "c": "Sadece bitkilerin yaprak renklerini kalıcı olarak siyah yapmak",
+        "d": "Tarım ürünlerinin besin değerini tamamen sıfırlamak"
       },
-      "dogru": "c",
-      "median_time_s": 35,
-      "ipucu": "Önce verilen durumu incele. Konu: Geleceğin biyoteknolojisi.",
+      "dogru": "a",
       "id": "s08.fen.u02.k13.orta.1",
       "kaynak": "YZ taslağı (kazanım: F.8.2.5.3)",
       "zorluk": "orta"
     },
     {
-      "soru": "Hangi ifade doğrudur?",
+      "soru": "Gelecekte genetik mühendislerinin tıp alanında yapacağı çalışmalar incelendiğinde; I. Hatalı genlerin sağlıklı kopyalarıyla değiştirilmesi, II. Organ nakli bekleyen hastalar için laboratuvarda doku üretilmesi, III. Canlıların tüm genetik şifresinin tamamen silinmesi durumlarından hangileri gerçekleşebilir?",
+      "median_time_s": 90,
+      "ipucu": "Tıbbi genetik uygulamaları hayat kurtarıcı tedavileri ve doku üretimini hedefler.",
+      "aciklama": "Doğru cevap c seçeneğidir çünkü I ve II numaralı maddeler genetik mühendisliğinin gelecekteki olumlu tıp uygulamalarıdır. III numaralı ifade ise canlı yaşamını sonlandıracağı için hedeflenemez.",
+      "bilissel": "analiz",
       "secenekler": {
-        "a": "Bilimsel bir gelecek tahmini tesadüfi sayılara dayanır.",
-        "b": "Bilimsel bir gelecek tahmini kanıtlara dayanır.",
-        "c": "Bilimsel bir gelecek tahmini söylentilere dayanır."
+        "a": "Yalnız I",
+        "b": "I ve III",
+        "c": "I ve II",
+        "d": "II ve III"
       },
-      "dogru": "b",
-      "median_time_s": 30,
-      "ipucu": "Seçeneklerde değişen sözcüğe dikkat et.",
+      "dogru": "c",
       "id": "s08.fen.u02.k13.orta.2",
       "kaynak": "YZ taslağı (kazanım: F.8.2.5.3)",
       "zorluk": "orta"
     },
     {
-      "soru": "Bu örnek en çok hangi başlıkla ilgilidir? Kuraklık arttığında daha az su isteyen bitkilere duyulan ihtiyaç artabilir.",
+      "soru": "Gen tedavisinin temel amacı, hastalık içeren bozuk DNA dizilimlerini onarmak veya değiştirmektir. Buna göre, gelecekte uygulanması beklenen gen tedavisi çalışmaları ile ilgili olarak aşağıdakilerden hangisi söylenebilir?",
+      "median_time_s": 80,
+      "ipucu": "Gen tedavisi, hatalı DNA dizilimlerinin onarımı üzerine odaklanır.",
+      "aciklama": "Doğru cevap d seçeneğidir çünkü gen tedavisinin temel amacı bozuk genleri düzeltmektir. Diğer seçenekler gen tedavisinin tanımına ve gelecekteki kullanım amacına uygun değildir.",
+      "bilissel": "anlama",
       "secenekler": {
-        "a": "Geleceğin biyoteknolojisi",
-        "b": "Genetik ve çevresel değişim",
-        "c": "Modifikasyon"
+        "a": "Sadece bitkilerin büyüme hızını yavaşlatmak için tasarlanmıştır",
+        "b": "Canlıların genetik yapısını tamamen rastgele değiştirmeyi amaçlar",
+        "c": "Yalnızca cansız maddelerin üretiminde kullanılan bir tekniktir",
+        "d": "Hastalık yapan bozuk DNA dizilimlerini onarmayı hedefler"
       },
-      "dogru": "a",
-      "median_time_s": 30,
-      "ipucu": "Örneğin hangi kavramı açıkladığını düşün.",
+      "dogru": "d",
       "id": "s08.fen.u02.k13.orta.3",
       "kaynak": "YZ taslağı (kazanım: F.8.2.5.3)",
       "zorluk": "orta"
@@ -46,29 +55,35 @@
   ],
   "kolay_sorular": [
     {
-      "soru": "Eksik sözü seç. Bilimsel bir gelecek tahmini … dayanır.",
+      "soru": "Aşağıdakilerden hangisi geleceğin genetik mühendisliği uygulamaları arasında yer alabilecek bir çalışmadır?",
+      "median_time_s": 45,
+      "ipucu": "Gelecekte gen teknolojileri tıp ve çevre alanında yeni çözümler sunabilir.",
+      "aciklama": "Doğru cevap b seçeneğidir çünkü plastik atıkları tüketen mikroorganizmalar tasarlamak geleceğin biyoteknoloji uygulamalarındandır. Diğerleri genetik bilimiyle ilgili değildir.",
+      "bilissel": "hatirlama",
       "secenekler": {
-        "a": "tesadüfi sayılara",
-        "b": "söylentilere",
-        "c": "kanıtlara"
+        "a": "Hava durumunu günlük olarak tahmin etmek",
+        "b": "Plastik atıkları tüketen özel mikroorganizmalar tasarlamak",
+        "c": "Güneş panellerinin elektrik üretim kapasitesini ölçmek",
+        "d": "Tarihi yapıların restorasyonunu gerçekleştirmek"
       },
-      "dogru": "c",
-      "median_time_s": 20,
-      "ipucu": "Özetteki ilk bilgiye bak.",
+      "dogru": "b",
       "id": "s08.fen.u02.k13.kolay.1",
       "kaynak": "YZ taslağı (kazanım: F.8.2.5.3)",
       "zorluk": "kolay"
     },
     {
-      "soru": "Hangi örnek özetteki bilgiye uygundur?",
+      "soru": "Biyoteknoloji ve genetik mühendisliği alanındaki gelişmelerin gelecekte insan hayatına hangi alanda en çok katkı sağlaması beklenir?",
+      "median_time_s": 40,
+      "ipucu": "Genetik çalışmalar özellikle sağlık, tarım ve çevre alanlarında yenilikler sunar.",
+      "aciklama": "Doğru cevap a seçeneğidir çünkü genetik çalışmalar en büyük katkıyı sağlık ve tıp alanında sunmayı hedefler. Diğer seçenekler bu alanın doğrudan odak noktası değildir.",
+      "bilissel": "hatirlama",
       "secenekler": {
-        "a": "Kuraklık arttığında daha az su isteyen bitkilere duyulan ihtiyaç daima sıfır kalır.",
-        "b": "Kuraklık arttığında daha az su isteyen bitkilere duyulan ihtiyaç artabilir.",
-        "c": "Kuraklık arttığında daha az su isteyen bitkilere duyulan ihtiyaç kesinlikle biter."
+        "a": "Kalıtsal hastalıkların tedavisinde yeni yöntemler geliştirmek",
+        "b": "Taşıtların yakıt tüketimini mekanik olarak azaltmak",
+        "c": "Binaların dış cephe boyalarını yenilemek",
+        "d": "Bilgisayar yazılımlarının hızını artırmak"
       },
-      "dogru": "b",
-      "median_time_s": 20,
-      "ipucu": "Örnekteki sonucu hatırla.",
+      "dogru": "a",
       "id": "s08.fen.u02.k13.kolay.2",
       "kaynak": "YZ taslağı (kazanım: F.8.2.5.3)",
       "zorluk": "kolay"
@@ -77,8 +92,8 @@
   "node_id": "s08.fen.u02.k13",
   "uretim": "llm",
   "dogrulandi": false,
-  "model": "GPT-6",
-  "olusturma": "2026-12-19T16:45:38.722911+00:00",
+  "model": "gemini-3.5-flash-lite",
+  "olusturma": "2026-12-19T18:15:47.039741+00:00",
   "ozet_kaynak": "YZ taslağı (kazanım: F.8.2.5.3)",
   "video": null
 }

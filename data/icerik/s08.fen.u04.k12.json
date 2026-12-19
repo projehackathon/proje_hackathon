@@ -1,44 +1,53 @@
 {
-  "ozet": "Aynı cins maddenin kütlesi arttıkça aynı sıcaklık artışı için gereken ısı artar. Isı kaybı ve hâl değişimi yoksa eşit ısı verilen 100 g ve 200 g sudan 100 g olanın sıcaklık artışı daha fazladır.",
+  "ozet": "Isınma ve madde ilişkisi, maddelerin sıcaklık değişimlerinin aldıkları ısı miktarına, kütlelerine ve maddelerin öz ısılarına bağlı olduğunu inceler. Örneğin, aynı güneşte kalan deniz suyu ile sahil kumunun sıcaklıklarının farklı yükselmesi bu duruma günlük hayattan bir örnektir. Sık yapılan bir hata, sadece kütlesi büyük olan maddenin her zaman daha geç ısınacağını düşünmektir; oysa maddenin cinsi de en az kütle kadar önemlidir.",
   "sorular": [
     {
-      "soru": "Boşluğu hangi ifade tamamlar? Isı kaybı ve hâl değişimi yoksa eşit ısı verilen 100 g ve 200 g sudan … sıcaklık artışı daha fazladır.",
+      "soru": "Zeynep, özdeş ısıtıcılar kullanarak eşit süre boyunca ısıttığı eşit kütleli saf X ve Y sıvılarına ait sıcaklık değişimlerini gözlemliyor. X sıvısının sıcaklığının Y sıvısına göre daha fazla arttığını fark eden Zeynep, bu deney sonucuna dayanarak hangi çıkarımda bulunmalıdır?",
+      "median_time_s": 75,
+      "ipucu": "Sıcaklık değişimi farklı olan sıvıların hangi özelliklerinin farklı olduğuna odaklan.",
+      "aciklama": "Doğru cevap b seçeneğidir çünkü eşit kütle ve eşit ısı verilmesine rağmen sıcaklık değişimlerinin farklı olması maddelerin cinsinin (öz ısısının) farklı olduğunu gösterir. a seçeneği yanlıştır çünkü sıvılara farklı miktarda ısı verilmemiştir.",
+      "bilissel": "analiz",
       "secenekler": {
-        "a": "200 g olanın",
-        "b": "100 g olanın",
-        "c": "iki örnekte de aynı oranda"
+        "a": "X ve Y sıvılarına verilen ısı miktarları birbirinden farklıdır.",
+        "b": "Sıvıların sıcaklık değişimi maddelerin cinsine bağlıdır.",
+        "c": "Y sıvısının kütlesi X sıvısının kütlesinden kesinlikle büyüktür.",
+        "d": "X sıvısının başlangıç sıcaklığı Y sıvısından her zaman yüksektir."
       },
       "dogru": "b",
-      "median_time_s": 35,
-      "ipucu": "Önce verilen durumu incele. Konu: Isı ve sıcaklık değişimi.",
       "id": "s08.fen.u04.k12.orta.1",
       "kaynak": "YZ taslağı (kazanım: F.8.4.5.1)",
       "zorluk": "orta"
     },
     {
-      "soru": "Hangi ifade doğrudur?",
+      "soru": "Laboratuvarda yapılan bir deneyde, farklı kütlelerdeki saf su örnekleri özdeş ısıtıcılarla aynı süre ısıtılmıştır. Kütlesi az olan suyun kütlesi çok olan suya göre daha fazla sıcaklık artışı gösterdiği kaydedilmiştir. Bu deney kütle ile sıcaklık değişimi arasındaki ilişkiyi nasıl kanıtlar?",
+      "median_time_s": 80,
+      "ipucu": "Isı maddelerin kütlesi ile sıcaklık değişimini nasıl etkiler sorusunu düşün.",
+      "aciklama": "Doğru cevap c seçeneğidir; verilen ısılar eşitken kütle arttıkça sıcaklık değişimi azalır, yani sıcaklık değişimi kütleye bağlıdır. a seçeneği yanlıştır çünkü öz ısı maddelerin cinsiyle ilgilidir.",
+      "bilissel": "uygulama",
       "secenekler": {
-        "a": "Aynı cins maddenin kütlesi arttıkça aynı sıcaklık artışı için gereken ısı azalır.",
-        "b": "Aynı cins maddenin kütlesi arttıkça aynı sıcaklık artışı için gereken ısı artar.",
-        "c": "Aynı cins maddenin kütlesi arttıkça aynı sıcaklık artışı için gereken ısı değişmez."
+        "a": "Öz ısı değerlerinin kütleye göre sürekli değiştiğini gösterir.",
+        "b": "Maddelerin cinsinin sıcaklık değişiminde tek etken olduğunu kanıtlar.",
+        "c": "Isınmanın maddenin kütlesine bağlı olarak değiştiğini gösterir.",
+        "d": "Kütle arttıkça verilen ısı miktarının da arttığını ispatlar."
       },
-      "dogru": "b",
-      "median_time_s": 30,
-      "ipucu": "Seçeneklerde değişen sözcüğe dikkat et.",
+      "dogru": "c",
       "id": "s08.fen.u04.k12.orta.2",
       "kaynak": "YZ taslağı (kazanım: F.8.4.5.1)",
       "zorluk": "orta"
     },
     {
-      "soru": "Bu örnek en çok hangi başlıkla ilgilidir? Isı kaybı ve hâl değişimi yoksa eşit ısı verilen 100 g ve 200 g sudan 100 g olanın sıcaklık artışı daha fazladır.",
+      "soru": "Bir araştırmacı, özdeş iki kaptaki farklı cins K ve L sıvılarını aynı sıcaklığa getirmek istiyor. Özdeş ısıtıcılar kullanılan deneyde, K sıvısının L sıvısına göre daha kısa sürede hedef sıcaklığa ulaştığı görülüyor. Bu durumun temel sebebi nedir?",
+      "median_time_s": 90,
+      "ipucu": "Aynı sürede farklı sıcaklık artışları maddelerin hangi ayırt edici özelliğini hatırlatır?",
+      "aciklama": "Doğru cevap d seçeneğidir çünkü K ve L sıvıları farklı cins maddelerdir ve öz ısıları farklı olduğundan sıcaklık değişim süreleri de farklı olur. b seçeneği yanlıştır çünkü ilk sıcaklıklar ve kaplar özdeştir.",
+      "bilissel": "analiz",
       "secenekler": {
-        "a": "pH ölçeği",
-        "b": "Temizlik ürünlerinde güvenlik",
-        "c": "Isı ve sıcaklık değişimi"
+        "a": "K sıvısının kütlesinin L sıvısının kütlesinden fazla olması",
+        "b": "Isıtıcıların güçlerinin deney süresince düzenli olarak değişmesi",
+        "c": "L sıvısının kaptan dışarıya daha fazla ısı enerjisi yayması",
+        "d": "Sıvıların cinslerinin yani öz ısılarının birbirinden farklı olması"
       },
-      "dogru": "c",
-      "median_time_s": 30,
-      "ipucu": "Örneğin hangi kavramı açıkladığını düşün.",
+      "dogru": "d",
       "id": "s08.fen.u04.k12.orta.3",
       "kaynak": "YZ taslağı (kazanım: F.8.4.5.1)",
       "zorluk": "orta"
@@ -46,29 +55,35 @@
   ],
   "kolay_sorular": [
     {
-      "soru": "Eksik sözü seç. Aynı cins maddenin kütlesi arttıkça aynı sıcaklık artışı için gereken ısı ….",
+      "soru": "Aşağıdakilerden hangisi ısınmanın maddenin cinsine bağlı olduğunu gösteren bir ifadedir?",
+      "median_time_s": 45,
+      "ipucu": "Aynı koşullarda farklı maddelerin sıcaklık değişimlerini düşün.",
+      "aciklama": "Doğru cevap a seçeneğidir çünkü aynı ortamda bulunan farklı maddelerin sıcaklıklarının farklı artması maddelerin cinsine bağlıdır. c seçeneği ise kütle ile ilgilidir.",
+      "bilissel": "anlama",
       "secenekler": {
-        "a": "artar",
-        "b": "azalır",
-        "c": "değişmez"
+        "a": "Güneş altında eşit süre kalan kumun sudan daha çabuk ısınması",
+        "b": "10 gram suyun 50 gram suya göre daha hızlı kaynaması",
+        "c": "Aynı sudan 2 litrenin 1 litreye göre geç ısınması",
+        "d": "Isıtıcının gücü arttıkça suyun sıcaklığının daha çabuk artması"
       },
       "dogru": "a",
-      "median_time_s": 20,
-      "ipucu": "Özetteki ilk bilgiye bak.",
       "id": "s08.fen.u04.k12.kolay.1",
       "kaynak": "YZ taslağı (kazanım: F.8.4.5.1)",
       "zorluk": "kolay"
     },
     {
-      "soru": "Hangi örnek özetteki bilgiye uygundur?",
+      "soru": "Isınma ve madde ilişkisi incelenirken sıcaklık değişiminin hangi faktörlere bağlı olduğu keşfedilir?",
+      "median_time_s": 35,
+      "ipucu": "Kazanımda geçen anahtar kelimeleri hatırla.",
+      "aciklama": "Doğru cevap d seçeneğidir çünkü ısınma; maddenin cinsi, kütlesi ve sıcaklık değişimi ilişkisine dayanır. a seçeneği eksik bir ifadedir.",
+      "bilissel": "hatirlama",
       "secenekler": {
-        "a": "Isı kaybı ve hâl değişimi yoksa eşit ısı verilen 100 g ve 200 g sudan iki örnekte de aynı oranda sıcaklık artışı daha fazladır.",
-        "b": "Isı kaybı ve hâl değişimi yoksa eşit ısı verilen 100 g ve 200 g sudan 100 g olanın sıcaklık artışı daha fazladır.",
-        "c": "Isı kaybı ve hâl değişimi yoksa eşit ısı verilen 100 g ve 200 g sudan 200 g olanın sıcaklık artışı daha fazladır."
+        "a": "Yalnızca ortamın rüzgarlı olmasına",
+        "b": "Yalnızca kabın yapıldığı malzemeye",
+        "c": "Sadece kullanılan termometrenin büyüklüğüne",
+        "d": "Maddenin cinsine, kütlesine ve sıcaklık değişimine"
       },
-      "dogru": "b",
-      "median_time_s": 20,
-      "ipucu": "Örnekteki sonucu hatırla.",
+      "dogru": "d",
       "id": "s08.fen.u04.k12.kolay.2",
       "kaynak": "YZ taslağı (kazanım: F.8.4.5.1)",
       "zorluk": "kolay"
@@ -77,8 +92,8 @@
   "node_id": "s08.fen.u04.k12",
   "uretim": "llm",
   "dogrulandi": false,
-  "model": "GPT-6",
-  "olusturma": "2026-12-19T16:45:38.752796+00:00",
+  "model": "gemini-3.5-flash-lite",
+  "olusturma": "2026-12-19T18:21:58.178448+00:00",
   "ozet_kaynak": "YZ taslağı (kazanım: F.8.4.5.1)",
   "video": null
 }

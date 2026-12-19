@@ -1,44 +1,53 @@
 {
-  "ozet": "Cisimler arasında elektron aktarımı elektriklenmeye neden olabilir. Bulut ile yer arasındaki ani elektrik boşalmasına yıldırım denir.",
+  "ozet": "Elektriklenmeler, cisimlerin sürtünme veya temas yoluyla elektrik yükü kazanmasıyla gerçekleşir ve günlük hayatta şimşek çakması gibi doğa olaylarında sıkça görülür. Örneğin, kazak çıkarırken saçların elektriklenmesi bu durumun en bilinen kanıtlarındandır. En sık yapılan hata, sadece plastik cisimlerin elektriklenebileceğini sanmaktır, oysa iletkenler de uygun şartlarda elektrik yüküyle yüklenebilir.",
   "sorular": [
     {
-      "soru": "Boşluğu hangi ifade tamamlar? Bulut ile yer arasındaki ani elektrik boşalmasına … denir.",
+      "soru": "Yün kazak ile sürtülen bir plastik çubuğun küçük kağıt parçalarını çektiği gözlemlenmiştir. Aynı çubuk metal bir lavaboya dokundurulduğunda kağıtları çekme özelliğini kaybetmiştir. Bu durumun nedeni nedir?",
+      "median_time_s": 65,
+      "ipucu": "Cismin yükünün hangi yolla nötrleştiğini düşün.",
+      "aciklama": "Doğru cevap c seçeneğidir çünkü plastik çubuk metal lavaboya dokundurulduğunda üzerindeki fazla yükler iletken lavabo aracılığıyla topraklanmıştır. En yaygın yanlış ise yükün tamamen yok olduğunu düşünmektir, oysa yükler sadece el değiştirmiştir.",
+      "bilissel": "analiz",
       "secenekler": {
-        "a": "yıldırım",
-        "b": "sis",
-        "c": "gelgit"
+        "a": "Plastik çubuğun kütlesinin azalması",
+        "b": "Çubuğun yapısındaki atom sayısının değişmesi",
+        "c": "Fazla elektrik yüklerinin lavabo yoluyla aktarılması",
+        "d": "Kağıt parçalarının kendi yüklerini tamamen kaybetmesi"
       },
-      "dogru": "a",
-      "median_time_s": 35,
-      "ipucu": "Önce verilen durumu incele. Konu: Statik elektrik.",
+      "dogru": "c",
       "id": "s08.fen.u07.k01.orta.1",
       "kaynak": "YZ taslağı (kazanım: F.8.7.1.1)",
       "zorluk": "orta"
     },
     {
-      "soru": "Hangi ifade doğrudur?",
+      "soru": "Fabrikaların bacalarında ve yazıcı tonerlerinde elektriklenme ilkelerinden yararlanılır. Baca filtrelerinde zararlı partiküllerin tutulması hangi olayla açıklanır?",
+      "median_time_s": 50,
+      "ipucu": "Zıt yüklerin birbirini çekme kuvvetini hatırla.",
+      "aciklama": "Doğru cevap a seçeneğidir; baca filtreleri zıt elektrikle yüklenerek partikülleri çeker ve havaya karışmasını önler. Sık yapılan hata, bu teknolojinin sadece ısı ürettiğini sanmaktır.",
+      "bilissel": "uygulama",
       "secenekler": {
-        "a": "Cisimler arasında elektron aktarımı yoğuşmaya neden olabilir.",
-        "b": "Cisimler arasında elektron aktarımı erimeye neden olabilir.",
-        "c": "Cisimler arasında elektron aktarımı elektriklenmeye neden olabilir."
+        "a": "Yüklü levhaların zıt yükleri çekmesi",
+        "b": "Bacaların yüksek sıcaklıkla maddeleri eritmesi",
+        "c": "Filtrelerin sadece kaba kirleri süzmesi",
+        "d": "Hava akımının partikülleri uzaklaştırması"
       },
-      "dogru": "c",
-      "median_time_s": 30,
-      "ipucu": "Seçeneklerde değişen sözcüğe dikkat et.",
+      "dogru": "a",
       "id": "s08.fen.u07.k01.orta.2",
       "kaynak": "YZ taslağı (kazanım: F.8.7.1.1)",
       "zorluk": "orta"
     },
     {
-      "soru": "Bu örnek en çok hangi başlıkla ilgilidir? Bulut ile yer arasındaki ani elektrik boşalmasına yıldırım denir.",
+      "soru": "Bir elektrikçi, yakıt tankerlerinin arkasına yere değen metal zincirler takıldığını fark etmiştir. Bu uygulamanın amacı nedir?",
+      "median_time_s": 60,
+      "ipucu": "Sürtünmeden dolayı depoda biriken yüklerin nereye gitmesi gerekir?",
+      "aciklama": "Doğru cevap d seçeneğidir; tanker hareket ederken sürtünmeyle yüklenir ve metal zincir bu yükü güvenle toprağa aktarır. Yanlış şıklar genellikle aracın hızını veya yakıt akışını düzenlediğini iddia eder.",
+      "bilissel": "analiz",
       "secenekler": {
-        "a": "Yüklerin etkileşimi",
-        "b": "Net elektrik yükü",
-        "c": "Statik elektrik"
+        "a": "Tankerin tekerleklerinin aşınmasını önlemek",
+        "b": "Yakıt akış hızını sabitlemek",
+        "c": "Aracın yolda daha rahat hareket etmesini sağlamak",
+        "d": "Sürtünmeyle biriken yükleri toprağa aktarmak"
       },
-      "dogru": "c",
-      "median_time_s": 30,
-      "ipucu": "Örneğin hangi kavramı açıkladığını düşün.",
+      "dogru": "d",
       "id": "s08.fen.u07.k01.orta.3",
       "kaynak": "YZ taslağı (kazanım: F.8.7.1.1)",
       "zorluk": "orta"
@@ -46,29 +55,35 @@
   ],
   "kolay_sorular": [
     {
-      "soru": "Eksik sözü seç. Cisimler arasında elektron aktarımı … neden olabilir.",
+      "soru": "Aşağıdaki doğa olaylarından hangisi elektriklenme ile doğrudan ilişkilidir?",
+      "median_time_s": 30,
+      "ipucu": "Gökyüzünde çakan parlak ışığı ve çıkardığı sesi düşün.",
+      "aciklama": "Doğru cevap b seçeneğidir çünkü şimşek, bulutlar arasındaki elektrik yükü boşalmasıdır. Yağmur veya rüzgar tek başına elektriklenme olayı değildir.",
+      "bilissel": "hatirlama",
       "secenekler": {
-        "a": "elektriklenmeye",
-        "b": "erimeye",
-        "c": "yoğuşmaya"
+        "a": "Gökkuşağı oluşumu",
+        "b": "Şimşek çakması olayı",
+        "c": "Deprem dalgaları",
+        "d": "Mevsimlerin değişmesi"
       },
-      "dogru": "a",
-      "median_time_s": 20,
-      "ipucu": "Özetteki ilk bilgiye bak.",
+      "dogru": "b",
       "id": "s08.fen.u07.k01.kolay.1",
       "kaynak": "YZ taslağı (kazanım: F.8.7.1.1)",
       "zorluk": "kolay"
     },
     {
-      "soru": "Hangi örnek özetteki bilgiye uygundur?",
+      "soru": "Fotokopi makinelerinde kağıtların toner tozunu çekmesi hangi olayla açıklanır?",
+      "median_time_s": 40,
+      "ipucu": "Yüklü cisimlerin yüksüz veya zıt yüklü maddeleri çekme özelliğini hatırla.",
+      "aciklama": "Doğru cevap d seçeneğidir; fotokopi makineleri elektriklenmeden faydalanarak tozu kağıda yapıştırır. En yaygın yanlış ise makinenin ısı ile yazdığını düşünmektir.",
+      "bilissel": "anlama",
       "secenekler": {
-        "a": "Bulut ile yer arasındaki ani elektrik boşalmasına gelgit denir.",
-        "b": "Bulut ile yer arasındaki ani elektrik boşalmasına sis denir.",
-        "c": "Bulut ile yer arasındaki ani elektrik boşalmasına yıldırım denir."
+        "a": "Mürekkebin sıvılaştırılması",
+        "b": "Kağıdın yüksek sıcaklıkta yakılması",
+        "c": "Makine içindeki fanların havayı itmesi",
+        "d": "Elektriklenmiş yüzeyin tozları çekmesi"
       },
-      "dogru": "c",
-      "median_time_s": 20,
-      "ipucu": "Örnekteki sonucu hatırla.",
+      "dogru": "d",
       "id": "s08.fen.u07.k01.kolay.2",
       "kaynak": "YZ taslağı (kazanım: F.8.7.1.1)",
       "zorluk": "kolay"
@@ -77,8 +92,8 @@
   "node_id": "s08.fen.u07.k01",
   "uretim": "llm",
   "dogrulandi": false,
-  "model": "GPT-6",
-  "olusturma": "2026-12-19T16:45:38.786754+00:00",
+  "model": "gemini-3.5-flash-lite",
+  "olusturma": "2026-12-19T18:26:59.002720+00:00",
   "ozet_kaynak": "YZ taslağı (kazanım: F.8.7.1.1)",
   "video": null
 }

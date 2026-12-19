@@ -1,44 +1,53 @@
 {
-  "ozet": "Bir oyuncak arabanın elektrik enerjisini harekete dönüştüren parçası motordur. Modelin ne kadar yol aldığını karşılaştırmak için sabit sürede katettiği mesafe ölçülür.",
+  "ozet": "Elektrik enerjisi; hayatımızı kolaylaştıran cihazlarda ısı, ışık veya hareket enerjisine dönüşebilen kullanışlı bir enerji türüdür. Örneğin saç kurutma makinesi elektrik enerjisini hem hareket hem de ısı enerjisine dönüştürür. En sık yapılan hata, cihazların sadece tek bir enerji türü ürettiğini düşünmektir.",
   "sorular": [
     {
-      "soru": "Boşluğu hangi ifade tamamlar? Modelin ne kadar yol aldığını karşılaştırmak için sabit sürede katettiği … ölçülür.",
+      "soru": "Bir fen laboratuvarında hazırlanan deney düzeneğinde, iletken teller bir pil ve küçük bir lamba ile birleştiriliyor. Lamba bir süre yandıktan sonra cam yüzeyinin ısındığı gözlemleniyor. Bu gözlem aşağıdaki enerji dönüşümlerinden hangisini kanıtlar?",
+      "median_time_s": 55,
+      "ipucu": "Cihazın hem etrafa verdiği ışığı hem de dokunduğunuzda hissettiğiniz sıcaklığı birlikte düşünün.",
+      "aciklama": "Doğru cevap a şıkkıdır çünkü lamba elektrik enerjisini hem ışık hem de ısıya dönüştürür. Yanlış şıklar enerjinin yok olduğunu veya sadece tek bir türe dönüştüğünü iddia eder.",
+      "bilissel": "uygulama",
       "secenekler": {
-        "a": "ses tonu",
-        "b": "renk",
-        "c": "mesafe"
+        "a": "Elektrik enerjisi ışık ve ısı enerjisine dönüşmüştür",
+        "b": "Elektrik enerjisi sadece hareket enerjisine dönüşmüştür",
+        "c": "Isı enerjisi tamamen yok olmuştur",
+        "d": "Işık enerjisi elektrik enerjisi üretmiştir"
       },
-      "dogru": "c",
-      "median_time_s": 35,
-      "ipucu": "Önce verilen durumu incele. Konu: Elektrikli model.",
+      "dogru": "a",
       "id": "s08.fen.u07.k07.orta.1",
       "kaynak": "YZ taslağı (kazanım: F.8.7.3.2)",
       "zorluk": "orta"
     },
     {
-      "soru": "Hangi ifade doğrudur?",
+      "soru": "Ahmet, odasındaki vantilatörün fişini prize taktığında pervanenin döndüğünü ve cihazın arkasındaki telin hafifçe ısındığını fark ediyor. Bu durum için hazırlanan aşağıdaki tablolardan hangisi doğrudur?",
+      "median_time_s": 65,
+      "ipucu": "Vantilatörün temel görevi havayı hareket ettirmektir, ancak çalışan motorlar her zaman ısınır.",
+      "aciklama": "Doğru cevap c şıkkıdır; vantilatör elektrik enerjisini temel olarak hareket enerjisine, yan etki olarak ise ısı enerjisine dönüştürür. Diğer tablolar enerji türlerini yanlış eşleştirmektedir.",
+      "bilissel": "analiz",
       "secenekler": {
-        "a": "Bir oyuncak arabanın elektrik enerjisini harekete dönüştüren parçası motordur.",
-        "b": "Bir oyuncak arabanın elektrik enerjisini harekete dönüştüren parçası gövde boyasıdır.",
-        "c": "Bir oyuncak arabanın elektrik enerjisini harekete dönüştüren parçası tekerlek lastiğidir."
+        "a": "Girdi: Isı - Çıktı: Elektrik ve Işık",
+        "b": "Girdi: Işık - Çıktı: Hareket ve Isı",
+        "c": "Girdi: Elektrik - Çıktı: Hareket ve Isı",
+        "d": "Girdi: Hareket - Çıktı: Işık ve Elektrik"
       },
-      "dogru": "a",
-      "median_time_s": 30,
-      "ipucu": "Seçeneklerde değişen sözcüğe dikkat et.",
+      "dogru": "c",
       "id": "s08.fen.u07.k07.orta.2",
       "kaynak": "YZ taslağı (kazanım: F.8.7.3.2)",
       "zorluk": "orta"
     },
     {
-      "soru": "Bu örnek en çok hangi başlıkla ilgilidir? Modelin ne kadar yol aldığını karşılaştırmak için sabit sürede katettiği mesafe ölçülür.",
+      "soru": "Evindeki elektrikli sobayı çalıştıran Zeynep, bir süre sonra odanın ısındığını ve odanın aydınlandığını gözlemliyor. Zeynep bu modeli tasarlarken elektrik enerjisinin hangi dönüşümlerini gözlemlemiştir?",
+      "median_time_s": 50,
+      "ipucu": "Sobaların temel amacı ortamı ısıtmaktır ancak akkor teller etrafa ışık da saçabilir.",
+      "aciklama": "Doğru cevap b şıkkıdır çünkü soba elektrik enerjisini öncelikle ısıya, ardından çevreye yayılan ışığa dönüştürür. Sadece hareket üretmez.",
+      "bilissel": "uygulama",
       "secenekler": {
-        "a": "Elektriklenme çeşitleri",
-        "b": "Topraklama",
-        "c": "Elektrikli model"
+        "a": "Sadece hareket enerjisi üretilmiştir",
+        "b": "Elektrik enerjisi ısı ve ışık enerjisine dönüşmüştür",
+        "c": "Isı enerjisi elektrik enerjisine geri dönüştürülmüştür",
+        "d": "Elektrik enerjisi tamamen kaybolmuştur"
       },
-      "dogru": "c",
-      "median_time_s": 30,
-      "ipucu": "Örneğin hangi kavramı açıkladığını düşün.",
+      "dogru": "b",
       "id": "s08.fen.u07.k07.orta.3",
       "kaynak": "YZ taslağı (kazanım: F.8.7.3.2)",
       "zorluk": "orta"
@@ -46,29 +55,35 @@
   ],
   "kolay_sorular": [
     {
-      "soru": "Eksik sözü seç. Bir oyuncak arabanın elektrik enerjisini harekete dönüştüren parçası ….",
+      "soru": "Aşağıdaki ev aletlerinden hangisi elektrik enerjisini temel olarak ışık enerjisine dönüştürür?",
+      "median_time_s": 30,
+      "ipucu": "Karanlık odaları aydınlatmak için hangi düğmeye basarsınız?",
+      "aciklama": "Doğru cevap d şıkkıdır çünkü ampul elektrik enerjisini aydınlatma yani ışık enerjisine çevirir. Ütü ise ısı üretir.",
+      "bilissel": "hatirlama",
       "secenekler": {
-        "a": "gövde boyasıdır",
-        "b": "tekerlek lastiğidir",
-        "c": "motordur"
+        "a": "Ütü",
+        "b": "Mikser",
+        "c": "Vantilatör",
+        "d": "Masa lambası"
       },
-      "dogru": "c",
-      "median_time_s": 20,
-      "ipucu": "Özetteki ilk bilgiye bak.",
+      "dogru": "d",
       "id": "s08.fen.u07.k07.kolay.1",
       "kaynak": "YZ taslağı (kazanım: F.8.7.3.2)",
       "zorluk": "kolay"
     },
     {
-      "soru": "Hangi örnek özetteki bilgiye uygundur?",
+      "soru": "Elektrik enerjisini hareket enerjisine dönüştüren bir model tasarlamak isteyen bir öğrenci, aşağıdaki araçlardan hangisini seçmelidir?",
+      "median_time_s": 35,
+      "ipucu": "Pervanesi veya tekerleği dönen cihazları hatırlayın.",
+      "aciklama": "Doğru cevap a şıkkıdır çünkü elektrik motoru elektrik enerjisini döner hareket enerjisine dönüştürür. Su ısıtıcısı ise ısı üretir.",
+      "bilissel": "anlama",
       "secenekler": {
-        "a": "Modelin ne kadar yol aldığını karşılaştırmak için sabit sürede katettiği renk ölçülür.",
-        "b": "Modelin ne kadar yol aldığını karşılaştırmak için sabit sürede katettiği mesafe ölçülür.",
-        "c": "Modelin ne kadar yol aldığını karşılaştırmak için sabit sürede katettiği ses tonu ölçülür."
+        "a": "Elektrikli oyuncak araba",
+        "b": "Su ısıtıcısı",
+        "c": "El feneri",
+        "d": "Tost makinesi"
       },
-      "dogru": "b",
-      "median_time_s": 20,
-      "ipucu": "Örnekteki sonucu hatırla.",
+      "dogru": "a",
       "id": "s08.fen.u07.k07.kolay.2",
       "kaynak": "YZ taslağı (kazanım: F.8.7.3.2)",
       "zorluk": "kolay"
@@ -77,8 +92,8 @@
   "node_id": "s08.fen.u07.k07",
   "uretim": "llm",
   "dogrulandi": false,
-  "model": "GPT-6",
-  "olusturma": "2026-12-19T16:45:38.794774+00:00",
+  "model": "gemini-3.5-flash-lite",
+  "olusturma": "2026-12-19T18:28:10.084679+00:00",
   "ozet_kaynak": "YZ taslağı (kazanım: F.8.7.3.2)",
   "video": null
 }

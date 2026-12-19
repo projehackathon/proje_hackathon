@@ -1,44 +1,53 @@
 {
-  "ozet": "Deniz yüzeyindeki sıvı su, buharlaşarak atmosfere geçer. Soğuyan su buharının damlacıklara dönüşmesine yoğuşma denir.",
+  "ozet": "Madde döngüleri, doğadaki temel elementlerin canlılar ve cansız çevre arasındaki sonsuz dolaşımını ifade eder. Örneğin, soluduğumuz oksijen ve bitkilerin kullandığı karbondioksit sürekli bir dönüşüm içindedir. En sık yapılan hata, maddelerin dünyadan tamamen tüendiğinin veya yok olduğunun sanılmasıdır.",
   "sorular": [
     {
-      "soru": "Boşluğu hangi ifade tamamlar? Soğuyan su buharının damlacıklara dönüşmesine … denir.",
+      "soru": "Bir orman ekosistemindeki azot döngüsünü inceleyen Elif, köklerindeki bakteriler sayesinde havadaki azotu bitkilerin kullanabileceği forma getiren canlıların faaliyetini şemalaştırmıştır. Bu şemada yer alan azot verici bu özel canlılar ekosistemde hangi temel görevi üstlenmektedir?",
+      "median_time_s": 75,
+      "ipucu": "Topraktaki bu canlıların bitkilerin besin alımındaki rolünü ve azotun bağlandığı formu düşün.",
+      "aciklama": "Doğru cevap b seçeneğidir çünkü azot bağlayıcı bakteriler havada serbest bulunan azotu toprağa bağlar. En sık yapılan yanlış ise bu bakterilerin azotu doğrudan havaya saldığını düşünmektir.",
+      "bilissel": "analiz",
       "secenekler": {
-        "a": "erime",
-        "b": "yoğuşma",
-        "c": "süblimleşme"
+        "a": "Azotu tamamen yok ederek temizlerler.",
+        "b": "Havadaki azotu toprağa bağlayıp bitkilerin kullanımına sunarlar.",
+        "c": "Bitkilerden aldıkları karbonu havaya bırakırlar.",
+        "d": "Su döngüsünün hızlanmasını sağlarlar."
       },
       "dogru": "b",
-      "median_time_s": 35,
-      "ipucu": "Önce verilen durumu incele. Konu: Su döngüsü.",
       "id": "s08.fen.u06.k05.orta.1",
       "kaynak": "YZ taslağı (kazanım: F.8.6.3.1)",
       "zorluk": "orta"
     },
     {
-      "soru": "Hangi ifade doğrudur?",
+      "soru": "Laboratuvarda kapalı cam fanus içinde hazırlanan bir deneyde, bitki ve hayvanlar aynı ortamda tutulmaktadır. Bir süre sonra fanus içindeki karbondioksit miktarının düzenli olarak artıp azaldığı gözlemlenmiştir. Bu durum hangi madde döngüsünün kesintisiz devam ettiğini gösterir?",
+      "median_time_s": 65,
+      "ipucu": "Solunum ve fotosentez olaylarının hangi gaz döngüsünü doğrudan etkilediğini hatırla.",
+      "aciklama": "Doğru cevap c seçeneğidir çünkü solunum ve fotosentez olayları karbon döngüsünün temelini oluşturur. Yanılgı ise sadece hayvanların karbon ürettiği, bitkilerin ise tüketmediği yönündedir.",
+      "bilissel": "uygulama",
       "secenekler": {
-        "a": "Deniz yüzeyindeki sıvı su, buharlaşarak magmaya geçer.",
-        "b": "Deniz yüzeyindeki sıvı su, buharlaşarak uzay boşluğuna geçer.",
-        "c": "Deniz yüzeyindeki sıvı su, buharlaşarak atmosfere geçer."
+        "a": "Yalnızca su döngüsü",
+        "b": "Azot ve fosfor döngüsü",
+        "c": "Karbon ve oksijen döngüsü",
+        "d": "Kükürt döngüsü"
       },
       "dogru": "c",
-      "median_time_s": 30,
-      "ipucu": "Seçeneklerde değişen sözcüğe dikkat et.",
       "id": "s08.fen.u06.k05.orta.2",
       "kaynak": "YZ taslağı (kazanım: F.8.6.3.1)",
       "zorluk": "orta"
     },
     {
-      "soru": "Bu örnek en çok hangi başlıkla ilgilidir? Soğuyan su buharının damlacıklara dönüşmesine yoğuşma denir.",
+      "soru": "Su döngüsünü gösteren bir şemada yeryüzündeki suların buharlaşarak gökyüzüne yükseldiği, ardından yoğunlaşarak yağış şeklinde tekrar yeryüzüne döndüğü görülmektedir. Şemadaki bu hareketliliğin temel enerji kaynağı aşağıdakilerden hangisidir?",
+      "median_time_s": 50,
+      "ipucu": "Yeryüzündeki suların buharlaşmasını sağlayan dış etkeni düşün.",
+      "aciklama": "Doğru cevap a seçeneğidir çünkü su döngüsünün motoru güneş enerjisidir. Yanlış şıklar ise döngünün rüzgar veya yer çekimi ile başladığı yönündeki yanılgılardan beslenir.",
+      "bilissel": "analiz",
       "secenekler": {
-        "a": "İklim değişikliği",
-        "b": "Su döngüsü",
-        "c": "Su tasarrufu"
+        "a": "Güneş enerjisi",
+        "b": "Yeryüzü rüzgarları",
+        "c": "Topraktaki mineraller",
+        "d": "Canlıların solunumu"
       },
-      "dogru": "b",
-      "median_time_s": 30,
-      "ipucu": "Örneğin hangi kavramı açıkladığını düşün.",
+      "dogru": "a",
       "id": "s08.fen.u06.k05.orta.3",
       "kaynak": "YZ taslağı (kazanım: F.8.6.3.1)",
       "zorluk": "orta"
@@ -46,29 +55,35 @@
   ],
   "kolay_sorular": [
     {
-      "soru": "Eksik sözü seç. Deniz yüzeyindeki sıvı su, buharlaşarak … geçer.",
+      "soru": "Madde döngüleri ile ilgili aşağıda verilen ifadelerden hangisi doğrudur?",
+      "median_time_s": 35,
+      "ipucu": "Maddelerin doğadaki miktarının değişip değişmediğini hatırla.",
+      "aciklama": "Doğru cevap d seçeneğidir çünkü döngülerdeki maddeler yeniden kullanılarak dönüşür. Yanlış şıklar maddelerin bir süre sonra tükendiğini savunur.",
+      "bilissel": "hatirlama",
       "secenekler": {
-        "a": "uzay boşluğuna",
-        "b": "magmaya",
-        "c": "atmosfere"
+        "a": "Maddeler döngü sırasında tamamen yok olur.",
+        "b": "Döngüler sadece gece vakti gerçekleşir.",
+        "c": "Canlıların döngülerde hiçbir katkısı yoktur.",
+        "d": "Maddeler doğada sürekli olarak dönüşerek kullanılır."
       },
-      "dogru": "c",
-      "median_time_s": 20,
-      "ipucu": "Özetteki ilk bilgiye bak.",
+      "dogru": "d",
       "id": "s08.fen.u06.k05.kolay.1",
       "kaynak": "YZ taslağı (kazanım: F.8.6.3.1)",
       "zorluk": "kolay"
     },
     {
-      "soru": "Hangi örnek özetteki bilgiye uygundur?",
+      "soru": "Aşağıdakilerden hangisi su döngüsünün aşamalarından biri değildir?",
+      "median_time_s": 40,
+      "ipucu": "Su döngüsünde hal değişimi olaylarını göz önünde bulundur.",
+      "aciklama": "Doğru cevap b seçeneğidir çünkü fotosentez su döngüsünün değil karbon ve oksijen döngüsünün bir parçasıdır. Buharlaşma ve yoğuşma ise su döngüsünün temelidir.",
+      "bilissel": "anlama",
       "secenekler": {
-        "a": "Soğuyan su buharının damlacıklara dönüşmesine erime denir.",
-        "b": "Soğuyan su buharının damlacıklara dönüşmesine yoğuşma denir.",
-        "c": "Soğuyan su buharının damlacıklara dönüşmesine süblimleşme denir."
+        "a": "Buharlaşma",
+        "b": "Fotosentez",
+        "c": "Yoğuşma",
+        "d": "Yağış"
       },
       "dogru": "b",
-      "median_time_s": 20,
-      "ipucu": "Örnekteki sonucu hatırla.",
       "id": "s08.fen.u06.k05.kolay.2",
       "kaynak": "YZ taslağı (kazanım: F.8.6.3.1)",
       "zorluk": "kolay"
@@ -77,8 +92,8 @@
   "node_id": "s08.fen.u06.k05",
   "uretim": "llm",
   "dogrulandi": false,
-  "model": "GPT-6",
-  "olusturma": "2026-12-19T16:45:38.773544+00:00",
+  "model": "gemini-3.5-flash-lite",
+  "olusturma": "2026-12-19T18:24:53.510147+00:00",
   "ozet_kaynak": "YZ taslağı (kazanım: F.8.6.3.1)",
   "video": null
 }

@@ -1,44 +1,53 @@
 {
-  "ozet": "Basınç, dik kuvvetin temas alanına oranıdır. Alan sabitken kuvvet iki katına çıkarsa basınç iki katına çıkar. Bir bloğun 12 N ağırlığı 3 m² alana eşit yayılırsa basınç 4 Pa olur.",
+  "ozet": "Katı basıncı, katıların ağırlıkları nedeniyle yüzeye uyguladıkları dik kuvvetin temas eden yüzey alanına oranlanmasıdır. Örneğin, karda yürüyen bir kişinin kar ayakkabısı giymesi yüzey alanını artırarak kara batmasını engeller. Sık yapılan bir hata, cismin yüzeye uyguladığı kuvvetin sadece ağırlığından ibaret olduğunu düşünerek temas yüzeyi değişikliklerinin etkisini göz ardı etmektir.",
   "sorular": [
     {
-      "soru": "Boşluğu hangi ifade tamamlar? Bir bloğun 12 N ağırlığı 3 m² alana eşit yayılırsa basınç … olur.",
+      "soru": "Bir buz pateni pistine giden Elif, sivri uçlu patenlerinin üzerinde kayarken, pistin kenarında duran arkadaşı ise geniş tabanlı kar botları giymektedir. Bu durumda patencinin buzda oluşturduğu basınç ile bot giyen arkadaşının oluşturduğu basınç nasıl karşılaştırılabilir?",
+      "median_time_s": 75,
+      "ipucu": "Temas eden yüzey alanının büyüklüğü basıncı ters yönde etkiler.",
+      "aciklama": "Patencinin yüzey alanı çok küçük olduğu için uyguladığı basınç daha fazladır; bot giyen kişinin ise yüzey alanı büyük olduğu için basıncı azdır.",
+      "bilissel": "analiz",
       "secenekler": {
-        "a": "9 Pa",
-        "b": "36 Pa",
-        "c": "4 Pa"
+        "a": "Patencinin yere uyguladığı basınç, bot giyen arkadaşınkinden büyüktür.",
+        "b": "İki arkadaşın da yere uyguladığı basınçlar birbirine eşittir.",
+        "c": "Bot giyen kişinin yere uyguladığı basınç patenciden büyüktür.",
+        "d": "Patenlerin ağırlığı az olduğu için basınç her zaman sıfırdır."
       },
-      "dogru": "c",
-      "median_time_s": 35,
-      "ipucu": "Önce verilen durumu incele. Konu: Katı basıncını karşılaştırma.",
+      "dogru": "a",
       "id": "s08.fen.u03.k04.orta.1",
       "kaynak": "YZ taslağı (kazanım: F.8.3.1.1)",
       "zorluk": "orta"
     },
     {
-      "soru": "Hangi ifade doğrudur?",
+      "soru": "Özdeş küplerden oluşan katı bir cisim, önce yatay zemin üzerinde 2 küp taban alanı olacak şekilde, ardından aynı cisim ters çevrilerek 1 küp taban alanı olacak şekilde yerleştiriliyor. Bu deneyde yüzey alanı yarıya indirildiğinde zemine etki eden basıncın değişimi aşağıdakilerden hangisi olur?",
+      "median_time_s": 90,
+      "ipucu": "Ağırlık sabit kalırken yüzey alanı azalırsa basınç nasıl değişir?",
+      "aciklama": "Cismin ağırlığı değişmemiş, ancak temas ettiği yüzey alanı yarıya düşmüştür; bu da katı basıncını iki katına çıkarır.",
+      "bilissel": "uygulama",
       "secenekler": {
-        "a": "Basınç, dik kuvvetin temas alanına oranıdır. Alan sabitken kuvvet iki katına çıkarsa basınç değişmez.",
-        "b": "Basınç, dik kuvvetin temas alanına oranıdır. Alan sabitken kuvvet iki katına çıkarsa basınç iki katına çıkar.",
-        "c": "Basınç, dik kuvvetin temas alanına oranıdır. Alan sabitken kuvvet iki katına çıkarsa basınç yarıya iner."
+        "a": "Zemine etki eden toplam basınç yarıya düşer.",
+        "b": "Zemine etki eden toplam basınç iki katına çıkar.",
+        "c": "Yüzey alanı değiştiği için basınç sıfırlanır.",
+        "d": "Basınç miktarı değişmeden sabit kalır."
       },
       "dogru": "b",
-      "median_time_s": 30,
-      "ipucu": "Seçeneklerde değişen sözcüğe dikkat et.",
       "id": "s08.fen.u03.k04.orta.2",
       "kaynak": "YZ taslağı (kazanım: F.8.3.1.1)",
       "zorluk": "orta"
     },
     {
-      "soru": "Bu örnek en çok hangi başlıkla ilgilidir? Bir bloğun 12 N ağırlığı 3 m² alana eşit yayılırsa basınç 4 Pa olur.",
+      "soru": "Özdeş tuğlalar kullanılarak yapılan bir deneyde, tuğlanın farklı yüzeyleri kum zemin üzerine bırakılmıştır. 1. durumda tuğla 4 birimkarelik yüzey üzerine, 2. durumda ise 2 birimkarelik yüzey üzerine oturtulmuştur. Hangi durumda kumdaki batma miktarı daha fazla olur?",
+      "median_time_s": 60,
+      "ipucu": "Batma miktarını artıran durum daha büyük basınç demektir.",
+      "aciklama": "2. durumda yüzey alanı daha küçük olduğu için basınç artmış ve kumda daha fazla batma gözlenmiştir.",
+      "bilissel": "analiz",
       "secenekler": {
-        "a": "Temas alanı",
-        "b": "Katı basıncını karşılaştırma",
-        "c": "Geleceğin biyoteknolojisi"
+        "a": "Her iki durumda da batma miktarları tamamen aynıdır.",
+        "b": "1. durumda yüzey alanı büyük olduğu için daha çok batar.",
+        "c": "2. durumda yüzey alanı daha küçük olduğu için daha çok batar.",
+        "d": "Tuğlanın cinsi değişmediği için kumda hiçbir değişiklik olmaz."
       },
-      "dogru": "b",
-      "median_time_s": 30,
-      "ipucu": "Örneğin hangi kavramı açıkladığını düşün.",
+      "dogru": "c",
       "id": "s08.fen.u03.k04.orta.3",
       "kaynak": "YZ taslağı (kazanım: F.8.3.1.1)",
       "zorluk": "orta"
@@ -46,29 +55,35 @@
   ],
   "kolay_sorular": [
     {
-      "soru": "Eksik sözü seç. Basınç, dik kuvvetin temas alanına oranıdır. Alan sabitken kuvvet iki katına çıkarsa basınç ….",
+      "soru": "Katı maddelerin yüzeye uyguladığı basınç hangi faktörlere doğrudan bağlıdır?",
+      "median_time_s": 40,
+      "ipucu": "Cismin ağırlığı ve temas ettiği alan temel iki etkendir.",
+      "aciklama": "Katı basıncı, cismin ağırlığı (uyguladığı kuvvet) ve temas ettiği yüzey alanına bağlıdır.",
+      "bilissel": "hatirlama",
       "secenekler": {
-        "a": "değişmez",
-        "b": "iki katına çıkar",
-        "c": "yarıya iner"
+        "a": "Cismin rengi ve sıcaklığı",
+        "b": "Cismin ağırlığı ve temas ettiği yüzey alanı",
+        "c": "Ortamın rüzgarlı olması ve hacmi",
+        "d": "Sadece cismin yapıldığı maddenin cinsi"
       },
       "dogru": "b",
-      "median_time_s": 20,
-      "ipucu": "Özetteki ilk bilgiye bak.",
       "id": "s08.fen.u03.k04.kolay.1",
       "kaynak": "YZ taslağı (kazanım: F.8.3.1.1)",
       "zorluk": "kolay"
     },
     {
-      "soru": "Hangi örnek özetteki bilgiye uygundur?",
+      "soru": "Aşağıdaki durumlardan hangisi katı basıncını azaltmak amacıyla yapılmış bir uygulamadır?",
+      "median_time_s": 45,
+      "ipucu": "Yüzey alanını büyütmek basıncı azaltır.",
+      "aciklama": "Kamyonların tekerlek sayısının fazla olması yüzey alanını artırarak yere yapılan basıncı azaltır ve kuma batmayı önler.",
+      "bilissel": "anlama",
       "secenekler": {
-        "a": "Bir bloğun 12 N ağırlığı 3 m² alana eşit yayılırsa basınç 9 Pa olur.",
-        "b": "Bir bloğun 12 N ağırlığı 3 m² alana eşit yayılırsa basınç 4 Pa olur.",
-        "c": "Bir bloğun 12 N ağırlığı 3 m² alana eşit yayılırsa basınç 36 Pa olur."
+        "a": "Bıçağın ucunun bilenerek inceltilmesi",
+        "b": "Kışın karlı yollarda kar ayakkabısı giyilmesi",
+        "c": "Topuklu ayakkabı ile yumuşak toprakta yürünmesi",
+        "d": "Çivinin ucunun sivri yapılması"
       },
       "dogru": "b",
-      "median_time_s": 20,
-      "ipucu": "Örnekteki sonucu hatırla.",
       "id": "s08.fen.u03.k04.kolay.2",
       "kaynak": "YZ taslağı (kazanım: F.8.3.1.1)",
       "zorluk": "kolay"
@@ -77,8 +92,8 @@
   "node_id": "s08.fen.u03.k04",
   "uretim": "llm",
   "dogrulandi": false,
-  "model": "GPT-6",
-  "olusturma": "2026-12-19T16:45:38.726005+00:00",
+  "model": "gemini-3.5-flash-lite",
+  "olusturma": "2026-12-19T18:15:59.646121+00:00",
   "ozet_kaynak": "YZ taslağı (kazanım: F.8.3.1.1)",
   "video": null
 }

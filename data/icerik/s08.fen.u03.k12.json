@@ -1,44 +1,53 @@
 {
-  "ozet": "Sıvının cisme uyguladığı basınç derinlikle artar. Bunun sonucunda net sıvı kuvveti yukarı yönlüdür. Suda durgun biçimde yüzen bir tekneye etkiyen kaldırma kuvveti teknenin ağırlığına eşittir.",
+  "ozet": "Sıvıların içindeki cisimlere yukarı yönde uyguladığı itme kuvvetine kaldırma kuvveti denir. Örneğin, havuzda yüzen bir topu suyun altına doğru ittiğimizde elimize yukarı doğru bir direnç gelir, bu kaldırma kuvvetidir. Sık yapılan hatalardan biri, kaldırma kuvvetinin sadece cismin ağırlığına bağlı olduğunu düşünmektir; oysa kaldırma kuvveti batırılan hacme ve sıvının yoğunluğuna bağlıdır.",
   "sorular": [
     {
-      "soru": "Boşluğu hangi ifade tamamlar? Suda durgun biçimde yüzen bir tekneye etkiyen kaldırma kuvveti teknenin ağırlığına ….",
+      "soru": "Zeynep, özdeş üç bilyeyi sırasıyla su, tuzlu su ve zeytinyağı dolu kaplara bıraktığında hepsinin dibe battığını gözlemliyor. Sıvıların kaldırma kuvvetlerini karşılaştırmak isteyen Zeynep, bu deney sonucunda hangi çıkarımı yapmalıdır?",
+      "median_time_s": 75,
+      "ipucu": "Sıvının yoğunluğu arttıkça kaldırma kuvveti de artar ilkesini hatırla.",
+      "aciklama": "Doğru şık a'dır çünkü tuzlu suyun yoğunluğu en fazladır ve bilyelere etkiyen kaldırma kuvveti en büyük olur. Yanlış şıklar yoğunluk farkının kaldırma kuvvetine etkisini göz ardı eder.",
+      "bilissel": "analiz",
       "secenekler": {
-        "a": "eşittir",
-        "b": "göre daha küçüktür",
-        "c": "göre daha büyüktür"
+        "a": "Tuzlu suyun yoğunluğu en büyük olduğu için bilyeye uyguladığı kaldırma kuvveti de en fazladır.",
+        "b": "Bilyeler dibe battığı için sıvılar cisme hiçbir kaldırma kuvveti uygulamaz.",
+        "c": "Zeytinyağının kaldırma kuvveti sudakinden her zaman daha büyük ölçülür.",
+        "d": "Özdeş bilyeler kullanıldığı için tüm sıvıların kaldırma kuvvetleri eşittir."
       },
       "dogru": "a",
-      "median_time_s": 35,
-      "ipucu": "Önce verilen durumu incele. Konu: Kaldırma kuvveti.",
       "id": "s08.fen.u03.k12.orta.1",
       "kaynak": "YZ taslağı (kazanım: kod yok)",
       "zorluk": "orta"
     },
     {
-      "soru": "Hangi ifade doğrudur?",
+      "soru": "Tamamı sıvı içinde olan eşit hacimli K ve L cisimlerinden K cismi L'ye göre daha derin bir noktadadır. Derinlik farkının kaldırma kuvvetine etkisini inceleyen bir öğrenci ne gözlemler?",
+      "median_time_s": 60,
+      "ipucu": "Kaldırma kuvvetinin formülündeki değişkenleri ve derinliğin etkisini düşün.",
+      "aciklama": "Doğru şık c'dir çünkü sıvı içerisindeki derinlik kaldırma kuvvetini değiştirmez; hacim ve yoğunluk önemlidir. En yaygın hata derinliğin kaldırma kuvvetini artırdığını sanmaktır.",
+      "bilissel": "uygulama",
       "secenekler": {
-        "a": "Sıvının cisme uyguladığı basınç derinlikle artar. Bunun sonucunda net sıvı kuvveti yatay yönlüdür.",
-        "b": "Sıvının cisme uyguladığı basınç derinlikle artar. Bunun sonucunda net sıvı kuvveti yukarı yönlüdür.",
-        "c": "Sıvının cisme uyguladığı basınç derinlikle artar. Bunun sonucunda net sıvı kuvveti aşağı yönlüdür."
+        "a": "K cisminin bulunduğu derinlik fazla olduğu için kaldırma kuvveti de daha büyüktür.",
+        "b": "L cismi daha üstte yer aldığı için etki eden kaldırma kuvveti daha fazladır.",
+        "c": "Cisimlerin hacimleri ve sıvı yoğunluğu aynı kaldığı için kaldırma kuvvetleri eşittir.",
+        "d": "Derinlik arttıkça sıvı basıncı artar ve bu durum kaldırma kuvvetini sıfırlar."
       },
-      "dogru": "b",
-      "median_time_s": 30,
-      "ipucu": "Seçeneklerde değişen sözcüğe dikkat et.",
+      "dogru": "c",
       "id": "s08.fen.u03.k12.orta.2",
       "kaynak": "YZ taslağı (kazanım: kod yok)",
       "zorluk": "orta"
     },
     {
-      "soru": "Bu örnek en çok hangi başlıkla ilgilidir? Suda durgun biçimde yüzen bir tekneye etkiyen kaldırma kuvveti teknenin ağırlığına eşittir.",
+      "soru": "Bir kap içerisindeki suya yavaşça bırakılan bir tahta bloğun bir kısmı suyun batık kısmında kalırken üst kısmı dışarıda kalmaktadır. Bu olayla ilgili olarak kaldırma kuvveti için ne söylenebilir?",
+      "median_time_s": 65,
+      "ipucu": "Yüzen cisimlerde batan hacmin kaldırma kuvveti ile ilişkisine dikkat et.",
+      "aciklama": "Doğru şık b'dir; yüzen cisimlerde kaldırma kuvveti cismin ağırlığına eşittir. Yanlış şıklar genellikle kaldırma kuvvetinin batan hacimle orantılı olduğunu unutarak ezbere yorum yapmaktan kaynaklanır.",
+      "bilissel": "analiz",
       "secenekler": {
-        "a": "Bileşik oluşumu",
-        "b": "Element sınıfları",
-        "c": "Kaldırma kuvveti"
+        "a": "Kaldırma kuvveti cismin toplam ağırlığından her zaman daha büyüktür.",
+        "b": "Kaldırma kuvveti, tahta bloğun suya batan kısmının hacmine bağlı olarak oluşur.",
+        "c": "Sadece suyun üzerinde kalan kısım kaldırma kuvvetinin büyüklüğünü belirler.",
+        "d": "Tahta tamamen batmadığı için sıvı herhangi bir kaldırma kuvveti uygulamaz."
       },
-      "dogru": "c",
-      "median_time_s": 30,
-      "ipucu": "Örneğin hangi kavramı açıkladığını düşün.",
+      "dogru": "b",
       "id": "s08.fen.u03.k12.orta.3",
       "kaynak": "YZ taslağı (kazanım: kod yok)",
       "zorluk": "orta"
@@ -46,29 +55,35 @@
   ],
   "kolay_sorular": [
     {
-      "soru": "Eksik sözü seç. Sıvının cisme uyguladığı basınç derinlikle artar. Bunun sonucunda net sıvı kuvveti … yönlüdür.",
+      "soru": "Sıvıların içerisine bırakılan cisimlere uyguladığı yukarı yönlü itme kuvvetine ne ad verilir?",
+      "median_time_s": 30,
+      "ipucu": "Bu ünitenin temelini oluşturan ana kavramı düşün.",
+      "aciklama": "Doğru şık d'dir, tanım doğrudan kaldırma kuvvetini verir. Diğer seçenekler farklı fiziksel kavramları ifade eder.",
+      "bilissel": "hatirlama",
       "secenekler": {
-        "a": "yatay",
-        "b": "aşağı",
-        "c": "yukarı"
+        "a": "Yerçekimi kuvveti",
+        "b": "Sürtünme kuvveti",
+        "c": "Esneklik kuvveti",
+        "d": "Kaldırma kuvveti"
       },
-      "dogru": "c",
-      "median_time_s": 20,
-      "ipucu": "Özetteki ilk bilgiye bak.",
+      "dogru": "d",
       "id": "s08.fen.u03.k12.kolay.1",
       "kaynak": "YZ taslağı (kazanım: kod yok)",
       "zorluk": "kolay"
     },
     {
-      "soru": "Hangi örnek özetteki bilgiye uygundur?",
+      "soru": "Aşağıdakilerden hangisi günlük hayatta sıvıların kaldırma kuvveti sayesinde gerçekleşen bir duruma örnektir?",
+      "median_time_s": 40,
+      "ipucu": "Gemilerin ve büyük deniz araçlarının su üstünde nasıl durduğunu hatırla.",
+      "aciklama": "Doğru şık c'dir çünkü gemilerin yüzmesi sıvıların kaldırma kuvveti sayesinde gerçekleşir. Diğer olaylar farklı fiziksel prensiplerle ilgilidir.",
+      "bilissel": "anlama",
       "secenekler": {
-        "a": "Suda durgun biçimde yüzen bir tekneye etkiyen kaldırma kuvveti teknenin ağırlığına eşittir.",
-        "b": "Suda durgun biçimde yüzen bir tekneye etkiyen kaldırma kuvveti teknenin ağırlığına göre daha küçüktür.",
-        "c": "Suda durgun biçimde yüzen bir tekneye etkiyen kaldırma kuvveti teknenin ağırlığına göre daha büyüktür."
+        "a": "Elmanın ağaçtan yere düşmesi",
+        "b": "Mıknatısın demir tozlarını çekmesi",
+        "c": "Dev yük gemilerinin denizlerde yüzebilmesi",
+        "d": "Sürtünmeden dolayı ellerimizin ısınması"
       },
-      "dogru": "a",
-      "median_time_s": 20,
-      "ipucu": "Örnekteki sonucu hatırla.",
+      "dogru": "c",
       "id": "s08.fen.u03.k12.kolay.2",
       "kaynak": "YZ taslağı (kazanım: kod yok)",
       "zorluk": "kolay"
@@ -77,8 +92,8 @@
   "node_id": "s08.fen.u03.k12",
   "uretim": "llm",
   "dogrulandi": false,
-  "model": "GPT-6",
-  "olusturma": "2026-12-19T16:45:38.737921+00:00",
+  "model": "gemini-3.5-flash-lite",
+  "olusturma": "2026-12-19T18:18:03.308929+00:00",
   "ozet_kaynak": "YZ taslağı (kazanım: kod yok)",
   "video": null
 }

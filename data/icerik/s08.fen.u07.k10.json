@@ -1,44 +1,53 @@
 {
-  "ozet": "Bir cihazın tükettiği elektrik enerjisi güç ile çalışma süresinin çarpımıdır. 1 kW gücündeki bir cihaz 3 saat çalışırsa 3 kWh enerji kullanır.",
+  "ozet": "Elektrik enerjisinin bilinçli ve tasarruflu kullanılması hem hane bütçesini korur hem de enerji kaynaklarının tükenmesini yavaşlatır. Günlük hayatta odadan çıkarken lambayı kapatmak veya cihazları bekleme modunda bırakmamak bu tasarrufun temel adımlarıdır. Sadece A sınıfı enerji verimli ev aletleri almak tek başına tasarruf için yeterli değildir, cihazların kullanım alışkanlıkları da çok önemlidir.",
   "sorular": [
     {
-      "soru": "Boşluğu hangi ifade tamamlar? 1 kW gücündeki bir cihaz 3 saat çalışırsa … enerji kullanır.",
+      "soru": "Bir evde faturaları düşürmek amacıyla yapılan bazı uygulamalar şunlardır: I. Odadan çıkarken lambaları kapatmak, II. Ütüyü fişte sürekli sıcak tutarak işleri aralıklı yapmak, III. Çamaşır makinesini tam doluyken çalıştırmak. Bu uygulamalardan hangileri aile ve ülke ekonomisine katkı sağlar?",
+      "median_time_s": 55,
+      "ipucu": "Cihazların çalışma sürelerine ve enerji tüketim alışkanlıklarına dikkat et.",
+      "aciklama": "I ve III numaralı uygulamalar enerji tasarrufu sağlar. II numaralı uygulama ise ütünün boşa enerji harcamasına neden olarak bütçeye zarar verir, yaygın yanlış ise cihazı açık tutarak zaman kazanmaktır.",
+      "bilissel": "uygulama",
       "secenekler": {
-        "a": "3 kWh",
-        "b": "4 kWh",
-        "c": "1 kWh"
+        "a": "Yalnız I",
+        "b": "I ve II",
+        "c": "I ve III",
+        "d": "II ve III"
       },
-      "dogru": "a",
-      "median_time_s": 35,
-      "ipucu": "Önce verilen durumu incele. Konu: Elektrik faturası.",
+      "dogru": "c",
       "id": "s08.fen.u07.k10.orta.1",
       "kaynak": "YZ taslağı (kazanım: F.8.7.3.5)",
       "zorluk": "orta"
     },
     {
-      "soru": "Hangi ifade doğrudur?",
+      "soru": "Aşağıdaki tabloda dört farklı ailenin bir ay boyunca elektrik enerjisi tüketim alışkanlıkları verilmiştir. Hangi ailenin davranışı elektrik enerjisinin bilinçli ve tasarruflu kullanımına örnek oluşturmaz?",
+      "median_time_s": 65,
+      "ipucu": "Gün ışığından ne kadar çok yararlanılırsa yapay aydınlatmaya o kadar az ihtiyaç duyulur.",
+      "aciklama": "Gündüz vakti perdeleri kapatıp lambaları yakmak enerji israfıdır. Diğer seçenekler enerji tasarrufu sağlayan doğru bilinçli davranışlardır.",
+      "bilissel": "analiz",
       "secenekler": {
-        "a": "Bir cihazın tükettiği elektrik enerjisi güç ile çalışma süresinin toplamıdır.",
-        "b": "Bir cihazın tükettiği elektrik enerjisi güç ile çalışma süresinin çarpımıdır.",
-        "c": "Bir cihazın tükettiği elektrik enerjisi güç ile çalışma süresinin farkıdır."
+        "a": "Gündüz saatlerinde perdeleri kapalı tutarak evi sürekli yapay ışıkla aydınlatmak",
+        "b": "Bulaşık makinesini yalnızca tam kapasiteye ulaştığında çalıştırmak",
+        "c": "Televizyon ve bilgisayarları işimiz bittiğinde kumandadan değil düğmesinden kapatmak",
+        "d": "Odadan uzun süreli ayrılırken elektrikli ısıtıcıyı kapatmak"
       },
-      "dogru": "b",
-      "median_time_s": 30,
-      "ipucu": "Seçeneklerde değişen sözcüğe dikkat et.",
+      "dogru": "a",
       "id": "s08.fen.u07.k10.orta.2",
       "kaynak": "YZ taslağı (kazanım: F.8.7.3.5)",
       "zorluk": "orta"
     },
     {
-      "soru": "Bu örnek en çok hangi başlıkla ilgilidir? 1 kW gücündeki bir cihaz 3 saat çalışırsa 3 kWh enerji kullanır.",
+      "soru": "Bir okulun fen bilimleri kulübü elektrik tasarrufu kampanyası başlatmıştır. Kampanya kapsamında hazırlanan afişte yer alan 'Enerjiyi tasarruflu kullanmak sadece aile bütçemizi değil, ülkemizin enerji ithalatını da azaltır.' ifadesi aşağıdaki alanlardan hangisiyle doğrudan ilişkilidir?",
+      "median_time_s": 45,
+      "ipucu": "Ülke ekonomisi ve dışa bağımlılık kavramlarını düşün.",
+      "aciklama": "Bu ifade ülke ekonomisiyle doğrudan ilişkilidir. Yanılgı ise tasarrufun sadece kişisel bir tasarruf olduğunu ve devleti ilgilendirmediğini düşünmektir.",
+      "bilissel": "analiz",
       "secenekler": {
-        "a": "Enerji kaynaklarını karşılaştırma",
-        "b": "Elektrik faturası",
-        "c": "Topraklama"
+        "a": "Sadece bireysel konforun artırılması",
+        "b": "Ülke ekonomisi ve enerji kaynaklarının korunması",
+        "c": "Ev aletlerinin üretim maliyetlerinin düşürülmesi",
+        "d": "Küresel ısınmanın tamamen ortadan kalkması"
       },
       "dogru": "b",
-      "median_time_s": 30,
-      "ipucu": "Örneğin hangi kavramı açıkladığını düşün.",
       "id": "s08.fen.u07.k10.orta.3",
       "kaynak": "YZ taslağı (kazanım: F.8.7.3.5)",
       "zorluk": "orta"
@@ -46,29 +55,35 @@
   ],
   "kolay_sorular": [
     {
-      "soru": "Eksik sözü seç. Bir cihazın tükettiği elektrik enerjisi güç ile çalışma süresinin ….",
+      "soru": "Elektrik enerjisini bilinçli ve tasarruflu kullanmak aşağıdakilerden hangisine doğrudan katkı sağlar?",
+      "median_time_s": 30,
+      "ipucu": "Tasarrufun aile bütçesine olan etkisini düşün.",
+      "aciklama": "Elektrik tasarrufu faturaların düşmesini sağlayarak aile ekonomisine katkı sunar. Yanlış şıklar konu dışı veya hatalı çıkarımlardır.",
+      "bilissel": "hatirlama",
       "secenekler": {
-        "a": "toplamıdır",
-        "b": "çarpımıdır",
-        "c": "farkıdır"
+        "a": "Aile bütçesinin korunmasına",
+        "b": "Evdeki eşyaların renginin solmasına",
+        "c": "Okul başarısının artmasına",
+        "d": "Hava sıcaklığının yükselmesine"
       },
-      "dogru": "b",
-      "median_time_s": 20,
-      "ipucu": "Özetteki ilk bilgiye bak.",
+      "dogru": "a",
       "id": "s08.fen.u07.k10.kolay.1",
       "kaynak": "YZ taslağı (kazanım: F.8.7.3.5)",
       "zorluk": "kolay"
     },
     {
-      "soru": "Hangi örnek özetteki bilgiye uygundur?",
+      "soru": "Aşağıdaki davranışlardan hangisi evde elektrik enerjisini tasarruflu kullanmak için yapılması gereken doğru bir davranıştır?",
+      "median_time_s": 35,
+      "ipucu": "Boş kalan odalardaki aydınlatmaların durumu ne olmalıdır?",
+      "aciklama": "Kimsenin olmadığı odadaki lambayı kapatmak doğru bir tasarruf yöntemidir. Diğer seçenekler enerji israfına yol açar.",
+      "bilissel": "anlama",
       "secenekler": {
-        "a": "1 kW gücündeki bir cihaz 3 saat çalışırsa 1 kWh enerji kullanır.",
-        "b": "1 kW gücündeki bir cihaz 3 saat çalışırsa 3 kWh enerji kullanır.",
-        "c": "1 kW gücündeki bir cihaz 3 saat çalışırsa 4 kWh enerji kullanır."
+        "a": "Kullanılmayan odalardaki ışıkları açık bırakmak",
+        "b": "Televizyonu izlemediğimiz zamanlarda bile açık tutmak",
+        "c": "Odanın ışığını kapatıp çıkmak",
+        "d": "Buzdolabının kapağını uzun süre açık tutmak"
       },
-      "dogru": "b",
-      "median_time_s": 20,
-      "ipucu": "Örnekteki sonucu hatırla.",
+      "dogru": "c",
       "id": "s08.fen.u07.k10.kolay.2",
       "kaynak": "YZ taslağı (kazanım: F.8.7.3.5)",
       "zorluk": "kolay"
@@ -77,8 +92,8 @@
   "node_id": "s08.fen.u07.k10",
   "uretim": "llm",
   "dogrulandi": false,
-  "model": "GPT-6",
-  "olusturma": "2026-12-19T16:45:38.798906+00:00",
+  "model": "gemini-3.5-flash-lite",
+  "olusturma": "2026-12-19T18:28:53.269448+00:00",
   "ozet_kaynak": "YZ taslağı (kazanım: F.8.7.3.5)",
   "video": null
 }

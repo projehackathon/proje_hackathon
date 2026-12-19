@@ -1,44 +1,53 @@
 {
-  "ozet": "Kükürt ve azot oksitleri havadaki suyla tepkimelere girerek asit yağmuruna yol açabilir. Fabrikalarda uygun baca gazı arıtımı bu gazların atmosfere salınmasını azaltır.",
+  "ozet": "Asit yağmurları, fosil yakıtların yanması sonucu havaya yayılan zararlı gazların su buharı ile birleşerek yeryüzüne asitli sular olarak inmesidir. Örneğin, kömürle ısınan bir mahallede kış aylarında tarihi heykellerin ve bitki örtüsünün daha hızlı yıprandığı gözlemlenebilir. Sık yapılan bir hata, asit yağmurlarını durdurmanın tek yolunun arabaları tamamen yasaklamak olduğunu sanmaktır; oysa fabrika bacalarına filtre takmak da çok etkilidir.",
   "sorular": [
     {
-      "soru": "Boşluğu hangi ifade tamamlar? Fabrikalarda uygun baca gazı arıtımı bu gazların atmosfere salınmasını ….",
+      "soru": "Bir sanayi bölgesindeki belediye, asit yağmurlarını azaltmak için projeler hazırlamaktadır. Fabrikalardan salınan kükürt dioksit ve azot oksit gazlarını en aza indirmek isteyen uzmanlar, belediye meclisine dört farklı öneri sunmuştur. Hangi öneri asit yağmurlarını önlemeye yönelik doğrudan ve en etkili çözümdür?",
+      "median_time_s": 75,
+      "ipucu": "Gazların atmosfere karışmadan önce kaynağında tutulması gerekir.",
+      "aciklama": "Doğru cevap b şıkkıdır çünkü filtreler zararlı gazların havaya salınmasını engeller. Diğer şıklar ise ya havaya yayılan gazları temizlemez ya da sorunun kaynağına çözüm sunmaz.",
+      "bilissel": "analiz",
       "secenekler": {
-        "a": "artırır",
-        "b": "hiç etkilemez",
-        "c": "azaltır"
+        "a": "Şehirdeki tüm yeşil alanların sulama sıklığını artırmak",
+        "b": "Fabrika bacalarına arıtma filtreleri takılmasını zorunlu kılmak",
+        "c": "Evlerde kullanılan kömür miktarını artırarak ısınmayı güçlendirmek",
+        "d": "Fabrikaların çalışma saatlerini geceye kaydırmak"
       },
-      "dogru": "c",
-      "median_time_s": 35,
-      "ipucu": "Önce verilen durumu incele. Konu: Asit yağmuru.",
+      "dogru": "b",
       "id": "s08.fen.u04.k11.orta.1",
       "kaynak": "YZ taslağı (kazanım: F.8.4.4.7)",
       "zorluk": "orta"
     },
     {
-      "soru": "Hangi ifade doğrudur?",
+      "soru": "Okulunda 'Temiz Hava, Sağlıklı Gelecek' projesi yürüten bir öğrenci, asit yağmurlarının etkilerini azaltmak için evde ve okulda uygulanabilecek yöntemleri araştırmıştır. Öğrencinin hazırladığı rapordaki hangi ifade bilimsel olarak doğrudur?",
+      "median_time_s": 65,
+      "ipucu": "Enerji tüketim biçimi fosil yakıt kullanımını doğrudan etkiler.",
+      "aciklama": "Doğru cevap c şıkkıdır çünkü yenilenebilir enerji kullanımı fosil yakıt tüketimini azaltır. Yanlış şıklar ise karbon salınımını artırıcı veya asit yağmuruyla ilişkisiz uygulamalardır.",
+      "bilissel": "uygulama",
       "secenekler": {
-        "a": "Kükürt ve azot oksitleri havadaki suyla tepkimelere girerek depreme yol açabilir.",
-        "b": "Kükürt ve azot oksitleri havadaki suyla tepkimelere girerek asit yağmuruna yol açabilir.",
-        "c": "Kükürt ve azot oksitleri havadaki suyla tepkimelere girerek gelgite yol açabilir."
+        "a": "Kişisel araç kullanımını artırarak toplu taşımadan kaçınmak",
+        "b": "Geri dönüşüm malzemelerini yakarak enerji elde etmek",
+        "c": "Elektrik üretiminde rüzgar ve güneş gibi yenilenebilir kaynakları tercih etmek",
+        "d": "Isınma amaçlı yüksek kükürtlü kömür çeşitlerini teşvik etmek"
       },
-      "dogru": "b",
-      "median_time_s": 30,
-      "ipucu": "Seçeneklerde değişen sözcüğe dikkat et.",
+      "dogru": "c",
       "id": "s08.fen.u04.k11.orta.2",
       "kaynak": "YZ taslağı (kazanım: F.8.4.4.7)",
       "zorluk": "orta"
     },
     {
-      "soru": "Bu örnek en çok hangi başlıkla ilgilidir? Fabrikalarda uygun baca gazı arıtımı bu gazların atmosfere salınmasını azaltır.",
+      "soru": "Bir fen bilimleri laboratuvarında, farklı önlemlerin asit yağmuru oluşumuna etkisini incelemek için bir tablo hazırlanmıştır. Tabloda verilen hangi önlem doğru bir çözüm önerisi olarak değerlendirilemez?",
+      "median_time_s": 80,
+      "ipucu": "Hangi uygulama çevreye salınan sera gazlarını ve asit yapıcıları artırır?",
+      "aciklama": "Doğru cevap d şıkkıdır çünkü kömür kullanımının teşvik edilmesi asit yağmurlarını önlemez, aksine artırır. Diğer seçenekler ise havayı korumaya yönelik doğru adımlardır.",
+      "bilissel": "analiz",
       "secenekler": {
-        "a": "Asit yağmuru",
-        "b": "Asitlerin yüzeylere etkisi",
-        "c": "pH ölçeği"
+        "a": "Toplu taşıma araçlarının yaygınlaştırılması",
+        "b": "Sanayi tesislerinde yenilenebilir enerji sistemlerine geçilmesi",
+        "c": "Motorlu taşıtlarda egzoz emisyon ölçümlerinin düzenli yapılması",
+        "d": "Kömürle çalışan termik santrallerin kapasitesinin artırılması"
       },
-      "dogru": "a",
-      "median_time_s": 30,
-      "ipucu": "Örneğin hangi kavramı açıkladığını düşün.",
+      "dogru": "d",
       "id": "s08.fen.u04.k11.orta.3",
       "kaynak": "YZ taslağı (kazanım: F.8.4.4.7)",
       "zorluk": "orta"
@@ -46,29 +55,35 @@
   ],
   "kolay_sorular": [
     {
-      "soru": "Eksik sözü seç. Kükürt ve azot oksitleri havadaki suyla tepkimelere girerek … yol açabilir.",
+      "soru": "Aşağıdakilerden hangisi asit yağmurlarının önlenmesine yönelik alınabilecek bireysel önlemlerden biridir?",
+      "median_time_s": 40,
+      "ipucu": "Kısa mesafelerde yürümek veya bisiklete binmek neyi azaltır?",
+      "aciklama": "Doğru cevap a şıkkıdır çünkü yürümek veya bisiklet kullanmak yakıt tüketimini azaltır. Diğer şıklar asit yağmurlarını önlemez.",
+      "bilissel": "anlama",
       "secenekler": {
-        "a": "depreme",
-        "b": "asit yağmuruna",
-        "c": "gelgite"
+        "a": "Kısa mesafelerde yürümek veya bisiklet kullanmak",
+        "b": "Evdeki plastik atıkları bahçede yakmak",
+        "c": "Klimayı her zaman en yüksek derecede çalıştırmak",
+        "d": "Pencereleri açık bırakarak kömür kokusunu dağıtmak"
       },
-      "dogru": "b",
-      "median_time_s": 20,
-      "ipucu": "Özetteki ilk bilgiye bak.",
+      "dogru": "a",
       "id": "s08.fen.u04.k11.kolay.1",
       "kaynak": "YZ taslağı (kazanım: F.8.4.4.7)",
       "zorluk": "kolay"
     },
     {
-      "soru": "Hangi örnek özetteki bilgiye uygundur?",
+      "soru": "Asit yağmurlarının oluşumuna neden olan gazların salınımını azaltmak için şehirlerde hangi uygulamanın yapılması beklenir?",
+      "median_time_s": 35,
+      "ipucu": "Ormanlar ve yeşil alanlar havayı temizlemede önemli bir role sahiptir.",
+      "aciklama": "Doğru cevap c şıkkıdır çünkü ağaçlandırma çalışmaları havadaki zararlı gaz dengesinin korunmasına yardımcı olur. Diğer şıklar asit yağmurunu önlemez.",
+      "bilissel": "hatirlama",
       "secenekler": {
-        "a": "Fabrikalarda uygun baca gazı arıtımı bu gazların atmosfere salınmasını hiç etkilemez.",
-        "b": "Fabrikalarda uygun baca gazı arıtımı bu gazların atmosfere salınmasını azaltır.",
-        "c": "Fabrikalarda uygun baca gazı arıtımı bu gazların atmosfere salınmasını artırır."
+        "a": "Binaların dış cephelerini beyaza boyamak",
+        "b": "Yolların asfaltlanmasını durdurmak",
+        "c": "Şehir içi yeşil alanları ve ormanlık bölgeleri artırmak",
+        "d": "Cadde üzerindeki sokak lambalarını artırmak"
       },
-      "dogru": "b",
-      "median_time_s": 20,
-      "ipucu": "Örnekteki sonucu hatırla.",
+      "dogru": "c",
       "id": "s08.fen.u04.k11.kolay.2",
       "kaynak": "YZ taslağı (kazanım: F.8.4.4.7)",
       "zorluk": "kolay"
@@ -77,8 +92,8 @@
   "node_id": "s08.fen.u04.k11",
   "uretim": "llm",
   "dogrulandi": false,
-  "model": "GPT-6",
-  "olusturma": "2026-12-19T16:45:38.751172+00:00",
+  "model": "gemini-3.5-flash-lite",
+  "olusturma": "2026-12-19T18:30:47.290600+00:00",
   "ozet_kaynak": "YZ taslağı (kazanım: F.8.4.4.7)",
   "video": null
 }

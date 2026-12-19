@@ -1,44 +1,53 @@
 {
-  "ozet": "Eşlenme sırasında DNA zincirleri ayrılır. Her eski zincir yeni zincir için kalıp olur. Hatasız eşlenme sonunda bir DNA molekülünden iki özdeş DNA molekülü oluşur.",
+  "ozet": "DNA'nın kendini eşlemesi, hücre bölünmesinden önce kalıtsal bilginin eksiksiz olarak yeni hücrelere aktarılmasını sağlayan hayati bir süreçtir. Günlük hayatta bir kitabın fotokopisini çekerek orijinal içeriği koruyup çoğaltmaya benzer. Sık yapılan bir hata, DNA eşlenirken bütün sarmalın baştan sona tamamen yıkılıp sıfırdan yeniden üretildiğini zannetmektir; oysa mevcut iplikler fermuar gibi açılıp her biri yeni bir iplik için kalıp olarak görev yapar.",
   "sorular": [
     {
-      "soru": "Boşluğu hangi ifade tamamlar? Hatasız eşlenme sonunda bir DNA molekülünden … özdeş DNA molekülü oluşur.",
+      "soru": "Bir laboratuvarda bulunan DNA molekülünün eşlenmesi sürecinde toplam 300 Adenin nükleotidinin kullanıldığı ve bu eşlenme için ortamdan 300 adet yeni Timin nükleotidinin çekirdeğe alındığı tespit edilmiştir. Buna göre başlangıçtaki DNA molekülünde bulunan toplam nükleotit sayısı aşağıdakilerden hangisi olabilir?",
+      "median_time_s": 75,
+      "ipucu": "Adenin nükleotitleri her zaman Timinler ile eşleşir ve başlangıçtaki zincirin toplam içeriğini düşün.",
+      "aciklama": "Doğru cevap b seçeneğidir çünkü eşlenme sırasında kullanılan 300 yeni Timin nükleotidi, başlangıçtaki DNA zincirinde bulunan 300 Adenin karşısına gelmiştir. Bu durum başlangıç DNA'sında 300 Adenin ve dolayısıyla 300 Timin olduğunu gösterir. Toplam nükleotit sayısı için Guanin ve Sitozin sayıları da hesaba katıldığında toplam değer en az 600 olmalıdır; bu durumda 1200 en mantıklı toplamdır.",
+      "bilissel": "analiz",
       "secenekler": {
-        "a": "iki",
-        "b": "üç",
-        "c": "dört"
+        "a": "300",
+        "b": "1200",
+        "c": "600",
+        "d": "1500"
       },
-      "dogru": "a",
-      "median_time_s": 35,
-      "ipucu": "Önce verilen durumu incele. Konu: DNA eşlenmesi.",
+      "dogru": "b",
       "id": "s08.fen.u02.k03.orta.1",
       "kaynak": "YZ taslağı (kazanım: F.8.2.1.3)",
       "zorluk": "orta"
     },
     {
-      "soru": "Hangi ifade doğrudur?",
+      "soru": "DNA'nın kendini eşlemesi sırasında gerçekleşen olaylarla ilgili hazırlanan bir tabloda şu bilgiler yer almaktadır: I. DNA'nın iplikleri fermuar gibi karşılıklı olarak açılır. II. Sitoplazmadaki serbest nükleotitler çekirdeğe girer. III. Eski ipliklerin karşısına uygun yeni nükleotitler dizilir. Bu olayların kronolojik olarak doğru sıralaması hangi seçenekte verilmiştir?",
+      "median_time_s": 60,
+      "ipucu": "Önce ipliklerin ayrılması gerekir ki serbest nükleotitler bağlanacak yer bulabilsin.",
+      "aciklama": "Doğru cevap a seçeneğidir çünkü eşlenmenin başlayabilmesi için öncelikle DNA'nın iki ipliğinin fermuar gibi açılması (I) şarttır. Ardından sitoplazmadaki serbest nükleotitler çekirdeğe taşınır (II) ve son olarak bu nükleotitler açılan eski zincirlerin karşısına kurala uygun olarak dizilir (III).",
+      "bilissel": "uygulama",
       "secenekler": {
-        "a": "Eşlenme sırasında DNA zincirleri ayrılır. Her eski zincir yeni zincir için enerji deposu olur.",
-        "b": "Eşlenme sırasında DNA zincirleri ayrılır. Her eski zincir yeni zincir için kalıp olur.",
-        "c": "Eşlenme sırasında DNA zincirleri ayrılır. Her eski zincir yeni zincir için kılıf olur."
+        "a": "I - II - III",
+        "b": "II - I - III",
+        "c": "I - III - II",
+        "d": "III - II - I"
       },
-      "dogru": "b",
-      "median_time_s": 30,
-      "ipucu": "Seçeneklerde değişen sözcüğe dikkat et.",
+      "dogru": "a",
       "id": "s08.fen.u02.k03.orta.2",
       "kaynak": "YZ taslağı (kazanım: F.8.2.1.3)",
       "zorluk": "orta"
     },
     {
-      "soru": "Bu örnek en çok hangi başlıkla ilgilidir? Hatasız eşlenme sonunda bir DNA molekülünden iki özdeş DNA molekülü oluşur.",
+      "soru": "Canlılarda görülen DNA eşlenmesi ile ilgili bir araştırmada, başlangıçtaki bir DNA molekülünün 1. ve 2. iplikleri işaretlenmiştir. Bu DNA molekülü uygun ortamda bir kez eşlendiğinde oluşan iki yeni DNA molekülünün yapısı incelenmiştir. Buna göre oluşan yeni DNA'larla ilgili aşağıdakilerden hangisi söylenebilir?",
+      "median_time_s": 90,
+      "ipucu": "Her yeni DNA molekülü bir eski ve bir yeni iplikten oluşur.",
+      "aciklama": "Doğru cevap c seçeneğidir çünkü DNA eşlenmesi yarı korunumludur; yani oluşan her yeni DNA molekülü bir eski (işaretli) iplik ve bir yeni üretilen iplik taşır. Yanlış olan seçenekler ise ipliklerin tek bir DNA'da toplandığını iddia eden yaygın kavram yanılgılarına dayanır.",
+      "bilissel": "analiz",
       "secenekler": {
-        "a": "Mutasyon",
-        "b": "DNA eşlenmesi",
-        "c": "DNA modeli"
+        "a": "Oluşan iki DNA da tamamen yeni üretilen nükleotitlerden meydana gelir",
+        "b": "İşaretli olan 1. ve 2. iplikler aynı yeni DNA molekülünün yapısında birleşir",
+        "c": "Oluşan yeni DNA moleküllerinin her birinde birer tane işaretli iplik bulunur",
+        "d": "Başlangıçtaki DNA molekülü kendini kopyaladıktan sonra tamamen yok olur"
       },
-      "dogru": "b",
-      "median_time_s": 30,
-      "ipucu": "Örneğin hangi kavramı açıkladığını düşün.",
+      "dogru": "c",
       "id": "s08.fen.u02.k03.orta.3",
       "kaynak": "YZ taslağı (kazanım: F.8.2.1.3)",
       "zorluk": "orta"
@@ -46,29 +55,35 @@
   ],
   "kolay_sorular": [
     {
-      "soru": "Eksik sözü seç. Eşlenme sırasında DNA zincirleri ayrılır. Her eski zincir yeni zincir için … olur.",
+      "soru": "DNA'nın kendini eşlemesi sırasında Adenin nükleotidinin karşısına hangi nükleotit gelir?",
+      "median_time_s": 30,
+      "ipucu": "A harfi her zaman T harfi ile eşleşir.",
+      "aciklama": "Doğru cevap d seçeneğidir çünkü DNA'da nükleotit eşleşme kuralına göre Adenin her zaman Timin ile karşılıklı gelir. Guanin ise Sitozin ile eşleşir.",
+      "bilissel": "hatirlama",
       "secenekler": {
-        "a": "enerji deposu",
-        "b": "kılıf",
-        "c": "kalıp"
+        "a": "Guanin",
+        "b": "Sitozin",
+        "c": "Urasil",
+        "d": "Timin"
       },
-      "dogru": "c",
-      "median_time_s": 20,
-      "ipucu": "Özetteki ilk bilgiye bak.",
+      "dogru": "d",
       "id": "s08.fen.u02.k03.kolay.1",
       "kaynak": "YZ taslağı (kazanım: F.8.2.1.3)",
       "zorluk": "kolay"
     },
     {
-      "soru": "Hangi örnek özetteki bilgiye uygundur?",
+      "soru": "Aşağıdakilerden hangisi DNA'nın kendini eşlemesinin temel amaçlarından biri değildir?",
+      "median_time_s": 40,
+      "ipucu": "Eşlenme hücre bölünmesinden hemen önce gerçekleşir ve kalıtsal bilgiyi taşır.",
+      "aciklama": "Doğru cevap b seçeneğidir çünkü DNA eşlenmesinin amacı kalıtsal bilgiyi yeni hücrelere aktarmaktır, hücrede enerji üretmek DNA'nın görevi değildir. Diğer seçenekler eşlenmenin gerçekleşme gerekçeleridir.",
+      "bilissel": "anlama",
       "secenekler": {
-        "a": "Hatasız eşlenme sonunda bir DNA molekülünden iki özdeş DNA molekülü oluşur.",
-        "b": "Hatasız eşlenme sonunda bir DNA molekülünden üç özdeş DNA molekülü oluşur.",
-        "c": "Hatasız eşlenme sonunda bir DNA molekülünden dört özdeş DNA molekülü oluşur."
+        "a": "Kalıtsal bilginin yeni hücrelere eksiksiz aktarılmasını sağlamak",
+        "b": "Hücre için gerekli olan ATP enerjisini üretmek",
+        "c": "Hücre bölünmesi öncesinde DNA miktarını iki katına çıkarmak",
+        "d": "Genetik bilgilerin nesilden nesile taşınmasına yardımcı olmak"
       },
-      "dogru": "a",
-      "median_time_s": 20,
-      "ipucu": "Örnekteki sonucu hatırla.",
+      "dogru": "b",
       "id": "s08.fen.u02.k03.kolay.2",
       "kaynak": "YZ taslağı (kazanım: F.8.2.1.3)",
       "zorluk": "kolay"
@@ -77,8 +92,8 @@
   "node_id": "s08.fen.u02.k03",
   "uretim": "llm",
   "dogrulandi": false,
-  "model": "GPT-6",
-  "olusturma": "2026-12-19T16:45:38.694544+00:00",
+  "model": "gemini-3.5-flash-lite",
+  "olusturma": "2026-12-19T18:12:57.193957+00:00",
   "ozet_kaynak": "YZ taslağı (kazanım: F.8.2.1.3)",
   "video": null
 }

@@ -1,44 +1,53 @@
 {
-  "ozet": "Bir musluğu gereksiz yere açık bırakmamak su tüketimini azaltır. Dakikada 5 litre su akıtan musluk 3 dakika daha az açık tutulursa 15 litre tasarruf edilir.",
+  "ozet": "Kaynak tasarrufu, dünyamızın sınırlı doğal kaynaklarını bilinçli ve gereksiz tüketmeden kullanmak demektir. Örneğin, dişlerimizi fırçalarken musluğu kapatmak günlük hayatta su tasarrufu yapmanın en kolay yoludur. Sık yapılan bir hata ise evdeki bütün ışıkları söndürmenin elektrik tasarrufu için tek başına yeterli olduğunu sanmaktır, oysa elektronik aletleri bekleme modunda bırakmak da enerji israfına yol açar.",
   "sorular": [
     {
-      "soru": "Boşluğu hangi ifade tamamlar? Dakikada 5 litre su akıtan musluk 3 dakika daha az açık tutulursa … tasarruf edilir.",
+      "soru": "Bir okulun fen bilimleri kulübü, bir hafta boyunca sınıflardaki elektrik tüketimini azaltmak için çeşitli önlemler almıştır. Pazartesi günü tüm pencereler açılıp perdeler sonuna kadar çekilmiş, ancak lambalar da açık bırakılmıştır. Çarşamba günü ise gün ışığından en üst düzeyde yararlanılıp gereksiz lambalar kapatılmıştır. Bu kulübün amacı ve aldığı önlem dikkate alındığında, hangi gün kaynak tasarrufu konusunda en doğru davranış sergilenmiştir?",
+      "median_time_s": 75,
+      "ipucu": "Gün ışığından maksimum düzeyde faydalanmak elektrik enerjisi tüketimini azaltır.",
+      "aciklama": "Çarşamba günü gün ışığından yararlanılıp gereksiz lambalar kapatıldığı için elektrik enerjisi tasarrufu sağlanmıştır. Pazartesi günü ise hem gün ışığı hem yapay ışık aynı anda kullanılarak enerji israfı yapılmıştır.",
+      "bilissel": "uygulama",
       "secenekler": {
-        "a": "15 litre",
-        "b": "2 litre",
-        "c": "8 litre"
+        "a": "Pazartesi günü, çünkü içerisi daha aydınlık olmuştur.",
+        "b": "Çarşamba günü, çünkü doğal ışık kullanılıp gereksiz lambalar kapatılmıştır.",
+        "c": "Her iki günde de eşit miktarda enerji tasarrufu yapılmıştır.",
+        "d": "Pazartesi günü, çünkü pencerelerin açılması enerji tüketimini sıfırlar."
       },
-      "dogru": "a",
-      "median_time_s": 35,
-      "ipucu": "Önce verilen durumu incele. Konu: Su tasarrufu.",
+      "dogru": "b",
       "id": "s08.fen.u06.k08.orta.1",
       "kaynak": "YZ taslağı (kazanım: F.8.6.4.1)",
       "zorluk": "orta"
     },
     {
-      "soru": "Hangi ifade doğrudur?",
+      "soru": "Bir evde yapılan su tüketimi analizine göre, 10 dakikalık duş süresi 5 dakikaya indirildiğinde aylık su faturasında ciddi bir düşüş gözlenmiştir. Aynı evde musluklar tam kapatılmayıp damlatmaya bırakıldığında ise su kaybı devam etmiştir. Bu verilere göre, ev halkının kaynakların kullanımıyla ilgili aşağıdaki çıkarımlardan hangisini yapması beklenir?",
+      "median_time_s": 90,
+      "ipucu": "Sürenin kısaltılması ve sızıntıların önlenmesi tüketim miktarını doğrudan etkiler.",
+      "aciklama": "Duş süresinin yarıya indirilmesi su tasarrufu sağlar; ancak damlatan muslukların onarılmaması su kaybını sürdürür. Doğru cevap su kaynaklarının bilinçli kullanımını gösteren seçenektir.",
+      "bilissel": "analiz",
       "secenekler": {
-        "a": "Bir musluğu gereksiz yere açık bırakmamak su tüketimini artırır.",
-        "b": "Bir musluğu gereksiz yere açık bırakmamak su tüketimini azaltır.",
-        "c": "Bir musluğu gereksiz yere açık bırakmamak su tüketimini değiştirmez."
+        "a": "Sadece duş süresini kısaltmak evdeki tüm su israfını tamamen durdurur.",
+        "b": "Muslukların damlatması su miktarını etkilemez çünkü miktar çok azdır.",
+        "c": "Bilinçli davranışlar ve sızıntıların önlenmesi su tasarrufuna doğrudan katkı sağlar.",
+        "d": "Su tüketimini azaltmak için sadece akşamları duş almak yeterlidir."
       },
-      "dogru": "b",
-      "median_time_s": 30,
-      "ipucu": "Seçeneklerde değişen sözcüğe dikkat et.",
+      "dogru": "c",
       "id": "s08.fen.u06.k08.orta.2",
       "kaynak": "YZ taslağı (kazanım: F.8.6.4.1)",
       "zorluk": "orta"
     },
     {
-      "soru": "Bu örnek en çok hangi başlıkla ilgilidir? Dakikada 5 litre su akıtan musluk 3 dakika daha az açık tutulursa 15 litre tasarruf edilir.",
+      "soru": "Ayşe, odadan çıkarken masa lambasını kapatmakta ancak televizyonu kumandadan kapatıp fişini prizde bırakmaktadır. Ali ise odadan çıkarken hem lambayı hem de televizyonun fişini prizden çekmektedir. Yapılan ölçümlerde Ali'nin bulunduğu odada daha az elektrik enerjisi tüketildiği görülmüştür. Bu durumun temel nedeni nedir?",
+      "median_time_s": 70,
+      "ipucu": "Elektronik cihazlar kapalı görünse bile fişte takılıyken enerji çekmeye devam edebilir.",
+      "aciklama": "Ali cihazın fişini çektiği için bekleme modundaki enerji tüketimini (vampir enerjiyi) engellemiştir. Ayşe ise cihazı fişte bırakarak gizli bir enerji tüketimine neden olmuştur.",
+      "bilissel": "uygulama",
       "secenekler": {
-        "a": "Madde döngülerinin önemi",
-        "b": "Su tasarrufu",
-        "c": "Su döngüsü"
+        "a": "Ali'nin odasındaki televizyon daha eski bir modele sahiptir.",
+        "b": "Ayşe'nin lambası enerji tasarruflu ampullerden oluşmaktadır.",
+        "c": "Ali, cihazın fişini çekerek bekleme modundaki enerji tüketimini engellemiştir.",
+        "d": "Ayşe televizyonu hiç kapatmadan sürekli çalışır durumda bırakmaktadır."
       },
-      "dogru": "b",
-      "median_time_s": 30,
-      "ipucu": "Örneğin hangi kavramı açıkladığını düşün.",
+      "dogru": "c",
       "id": "s08.fen.u06.k08.orta.3",
       "kaynak": "YZ taslağı (kazanım: F.8.6.4.1)",
       "zorluk": "orta"
@@ -46,29 +55,35 @@
   ],
   "kolay_sorular": [
     {
-      "soru": "Eksik sözü seç. Bir musluğu gereksiz yere açık bırakmamak su tüketimini ….",
+      "soru": "Aşağıdakilerden hangisi evimizde elektrik enerjisi tasarrufu yapmak için alabileceğimiz doğru bir önlemdir?",
+      "median_time_s": 35,
+      "ipucu": "Gereksiz yere açık bırakılan aydınlatma araçlarını kapatmak enerji tasarrufu sağlar.",
+      "aciklama": "Odayı terk ederken lambayı kapatmak elektrik enerjisinin boşa harcanmasını önler. Diğer seçenekler enerji israfına yol açar.",
+      "bilissel": "hatirlama",
       "secenekler": {
-        "a": "değiştirmez",
-        "b": "artırır",
-        "c": "azaltır"
+        "a": "Odadan çıkarken lambaları açık bırakmak",
+        "b": "Gündüzleri de odanın ışıklarını yakmak",
+        "c": "İşimiz bittiğinde odanın lambasını kapatmak",
+        "d": "Evdeki tüm odaları aynı anda aydınlatmak"
       },
       "dogru": "c",
-      "median_time_s": 20,
-      "ipucu": "Özetteki ilk bilgiye bak.",
       "id": "s08.fen.u06.k08.kolay.1",
       "kaynak": "YZ taslağı (kazanım: F.8.6.4.1)",
       "zorluk": "kolay"
     },
     {
-      "soru": "Hangi örnek özetteki bilgiye uygundur?",
+      "soru": "Aşağıdaki davranışlardan hangisi su kaynaklarının korunması ve tasarruflu kullanılmasına yönelik örnek olamaz?",
+      "median_time_s": 40,
+      "ipucu": "Tasarruf, kaynakların gereksiz yere tüketilmesini engellemek anlamına gelir.",
+      "aciklama": "Diş fırçalarken musluğu açık bırakmak su israfına neden olur ve tasarruf davranışı olamaz. Diğer üç seçenek su tasarrufuna örnektir.",
+      "bilissel": "anlama",
       "secenekler": {
-        "a": "Dakikada 5 litre su akıtan musluk 3 dakika daha az açık tutulursa 8 litre tasarruf edilir.",
-        "b": "Dakikada 5 litre su akıtan musluk 3 dakika daha az açık tutulursa 15 litre tasarruf edilir.",
-        "c": "Dakikada 5 litre su akıtan musluk 3 dakika daha az açık tutulursa 2 litre tasarruf edilir."
+        "a": "Dişlerimizi fırçalarken musluğu kapatmak",
+        "b": "Boş akan muslukları hemen tamir ettirmek",
+        "c": "Dişlerimizi fırçalarken musluğu açık bırakmak",
+        "d": "Sebzeleri bir kap su içerisinde yıkamak"
       },
-      "dogru": "b",
-      "median_time_s": 20,
-      "ipucu": "Örnekteki sonucu hatırla.",
+      "dogru": "c",
       "id": "s08.fen.u06.k08.kolay.2",
       "kaynak": "YZ taslağı (kazanım: F.8.6.4.1)",
       "zorluk": "kolay"
@@ -77,8 +92,8 @@
   "node_id": "s08.fen.u06.k08",
   "uretim": "llm",
   "dogrulandi": false,
-  "model": "GPT-6",
-  "olusturma": "2026-12-19T16:45:38.777518+00:00",
+  "model": "gemini-3.5-flash-lite",
+  "olusturma": "2026-12-19T18:25:09.060388+00:00",
   "ozet_kaynak": "YZ taslağı (kazanım: F.8.6.4.1)",
   "video": null
 }

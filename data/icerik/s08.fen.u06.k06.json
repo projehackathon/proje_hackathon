@@ -1,44 +1,53 @@
 {
-  "ozet": "Madde döngüleri karbon ve azot gibi elementlerin yeniden kullanılmasını sağlar. Ayrıştırıcılar azaldığında organik atıklardaki maddelerin toprağa dönüşü yavaşlar.",
+  "ozet": "Madde döngüleri, doğadaki temel elementlerin canlılar ve cansız çevre arasındaki sonsuz dolaşım sürecidir. Örneğin ormandaki bir ağacın yaprağındaki karbon, toprağa karışarak başka bir bitki tarafından yeniden kullanılabilir. Sık yapılan bir hata, maddelerin ekosistemde bir kez kullanılıp tükenildiğini sanmaktır, oysa döngüler sayesinde maddeler sürekli geri dönüştürülür.",
   "sorular": [
     {
-      "soru": "Boşluğu hangi ifade tamamlar? Ayrıştırıcılar azaldığında organik atıklardaki maddelerin toprağa dönüşü ….",
+      "soru": "Bir sera içinde bitki yetiştiren Defne, ortamdaki karbon dioksit miktarının gece ve gündüz saatlerine göre nasıl değiştiğini incelemektedir. Gündüz saatlerinde karbon dioksit miktarının azaldığını, gece ise arttığını gözlemler. Bu durum madde döngüleri açısından hangi sürece doğrudan bağlanır?",
+      "median_time_s": 75,
+      "ipucu": "Canlıların enerji üretimi ve besin sentezi sırasında gaz alışverişini düşün.",
+      "aciklama": "Doğru cevap fotosentez ve solunum olaylarının dengesidir. Sık yapılan yanlış, sadece solunumun gerçekleştiğini sanmaktır.",
+      "bilissel": "analiz",
       "secenekler": {
-        "a": "daima aynı kalır",
-        "b": "hızlanır",
-        "c": "yavaşlar"
+        "a": "Sadece su döngüsünün yavaşlaması",
+        "b": "Fotosentez ve solunum olaylarının dengesi",
+        "c": "Karbonun sadece toprak altında depolanması",
+        "d": "Ayrıştırıcıların gece daha çok çalışması"
       },
-      "dogru": "c",
-      "median_time_s": 35,
-      "ipucu": "Önce verilen durumu incele. Konu: Madde döngülerinin önemi.",
+      "dogru": "b",
       "id": "s08.fen.u06.k06.orta.1",
       "kaynak": "YZ taslağı (kazanım: F.8.6.3.2)",
       "zorluk": "orta"
     },
     {
-      "soru": "Hangi ifade doğrudur?",
+      "soru": "Azot döngüsünü inceleyen bir öğrenci grubu, azot gazının doğrudan bitkiler tarafından kullanılamadığını ancak bazı bakteriler sayesinde toprağa bağlandığını öğrenir. Bu durumun yaşam açısından temel önemi nedir?",
+      "median_time_s": 60,
+      "ipucu": "Bitkilerin protein üretebilmesi için hangi elemente ihtiyacı vardır?",
+      "aciklama": "Doğru cevap bitkilerin protein sentezleyerek besin zincirini beslemesidir. Yanlış şık ise azotun doğrudan havadan alındığı yanılgısına dayanır.",
+      "bilissel": "uygulama",
       "secenekler": {
-        "a": "Madde döngüleri karbon ve azot gibi elementlerin yok olmasını sağlar.",
-        "b": "Madde döngüleri karbon ve azot gibi elementlerin ışıktan üretilmesini sağlar.",
-        "c": "Madde döngüleri karbon ve azot gibi elementlerin yeniden kullanılmasını sağlar."
+        "a": "Havadaki azot miktarının sürekli olarak azalmasını sağlamak",
+        "b": "Canlıların yapı taşlarından olan proteinlerin üretimine katkı sunmak",
+        "c": "Yağmur sularının asidik özellik kazanmasını engellemek",
+        "d": "Topraktaki suyun buharlaşma hızını dengelemek"
       },
-      "dogru": "c",
-      "median_time_s": 30,
-      "ipucu": "Seçeneklerde değişen sözcüğe dikkat et.",
+      "dogru": "b",
       "id": "s08.fen.u06.k06.orta.2",
       "kaynak": "YZ taslağı (kazanım: F.8.6.3.2)",
       "zorluk": "orta"
     },
     {
-      "soru": "Bu örnek en çok hangi başlıkla ilgilidir? Ayrıştırıcılar azaldığında organik atıklardaki maddelerin toprağa dönüşü yavaşlar.",
+      "soru": "Kapalı bir cam fanus içinde su, toprak, bitki ve bir böcek bulunan ekosistemde, bir süre sonra su döngüsünün devam ettiği gözlemlenmiştir. Bu deney sonucuna göre madde döngülerinin ekosistem için temel işlevi aşağıdakilerden hangisidir?",
+      "median_time_s": 90,
+      "ipucu": "Fanus kapalı olduğu halde canlılar yaşamını sürdürmeye devam etmektedir.",
+      "aciklama": "Doğru cevap sınırlı kaynakların dönüşerek yaşamın sürmesini sağlamasıdır. Yanlış şık ise dışarıdan sürekli madde alındığını varsayar.",
+      "bilissel": "analiz",
       "secenekler": {
-        "a": "Madde döngülerinin önemi",
-        "b": "Besin zinciri",
-        "c": "Hücresel solunum"
+        "a": "Dışarıdan sürekli yeni madde girişi yapılmasını sağlamak",
+        "b": "Mevsimlerin oluşum hızını artırmak",
+        "c": "Sınırlı kaynakların tükenmeden yeniden kullanılmasını sağlamak",
+        "d": "Atık maddelerin tamamen yok olmasını engellemek"
       },
-      "dogru": "a",
-      "median_time_s": 30,
-      "ipucu": "Örneğin hangi kavramı açıkladığını düşün.",
+      "dogru": "c",
       "id": "s08.fen.u06.k06.orta.3",
       "kaynak": "YZ taslağı (kazanım: F.8.6.3.2)",
       "zorluk": "orta"
@@ -46,29 +55,35 @@
   ],
   "kolay_sorular": [
     {
-      "soru": "Eksik sözü seç. Madde döngüleri karbon ve azot gibi elementlerin … sağlar.",
+      "soru": "Aşağıdakilerden hangisi madde döngülerinin temel amaçlarından biri değildir?",
+      "median_time_s": 40,
+      "ipucu": "Döngüler dünyadaki yaşamın devamlılığı için vardır.",
+      "aciklama": "Doğru cevap maddelerin tek yönlü tüketilmesi gerektiğini savunan ifadedir, çünkü döngüler geri dönüşümlüdür.",
+      "bilissel": "hatirlama",
       "secenekler": {
-        "a": "ışıktan üretilmesini",
-        "b": "yeniden kullanılmasını",
-        "c": "yok olmasını"
+        "a": "Yaşamın kesintisiz devam etmesini sağlamak",
+        "b": "Elementlerin doğada tükenmesini önlemek",
+        "c": "Maddelerin tek yönlü olarak tükenip gitmesini sağlamak",
+        "d": "Çevresel dengenin korunmasına yardımcı olmak"
       },
-      "dogru": "b",
-      "median_time_s": 20,
-      "ipucu": "Özetteki ilk bilgiye bak.",
+      "dogru": "c",
       "id": "s08.fen.u06.k06.kolay.1",
       "kaynak": "YZ taslağı (kazanım: F.8.6.3.2)",
       "zorluk": "kolay"
     },
     {
-      "soru": "Hangi örnek özetteki bilgiye uygundur?",
+      "soru": "Su döngüsü sırasında yeryüzündeki sular buharlaşarak gökyüzüne geçer ve ardından yağış olarak tekrar yeryüzüne döner. Bu sürecin canlılar için en önemli sonucu nedir?",
+      "median_time_s": 45,
+      "ipucu": "Su tüm canlıların hayatta kalması için ortak bir ihtiyaçtır.",
+      "aciklama": "Doğru cevap suyun canlılara ulaşmasını sağlamasıdır. Yanlış şık ise suyun sadece okyanuslarda kaldığını iddia eden yanılgıdır.",
+      "bilissel": "anlama",
       "secenekler": {
-        "a": "Ayrıştırıcılar azaldığında organik atıklardaki maddelerin toprağa dönüşü daima aynı kalır.",
-        "b": "Ayrıştırıcılar azaldığında organik atıklardaki maddelerin toprağa dönüşü yavaşlar.",
-        "c": "Ayrıştırıcılar azaldığında organik atıklardaki maddelerin toprağa dönüşü hızlanır."
+        "a": "Tatlı su kaynaklarının yenilenerek canlıların suya erişimini sağlamak",
+        "b": "Rüzgarların oluşumunu tamamen durdurmak",
+        "c": "Topraktaki minerallerin yok olmasına neden olmak",
+        "d": "Güneş ışınlarının yeryüzüne ulaşmasını engellemek"
       },
-      "dogru": "b",
-      "median_time_s": 20,
-      "ipucu": "Örnekteki sonucu hatırla.",
+      "dogru": "a",
       "id": "s08.fen.u06.k06.kolay.2",
       "kaynak": "YZ taslağı (kazanım: F.8.6.3.2)",
       "zorluk": "kolay"
@@ -77,8 +92,8 @@
   "node_id": "s08.fen.u06.k06",
   "uretim": "llm",
   "dogrulandi": false,
-  "model": "GPT-6",
-  "olusturma": "2026-12-19T16:45:38.774536+00:00",
+  "model": "gemini-3.5-flash-lite",
+  "olusturma": "2026-12-19T18:24:58.392677+00:00",
   "ozet_kaynak": "YZ taslağı (kazanım: F.8.6.3.2)",
   "video": null
 }

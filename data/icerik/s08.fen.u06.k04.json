@@ -1,44 +1,53 @@
 {
-  "ozet": "Hücreler besinlerdeki enerjinin bir kısmını ATP biçiminde kullanıma hazırlar. Gece ışık almayan canlı bitki hücrelerinde solunum sürer.",
+  "ozet": "Solunum, canlıların yaşamlarını sürdürebilmek için besinleri parçalayarak enerji üretmesini sağlayan hayati bir süreçtir. Örneğin, bisiklet sürerken kaslarımızın çalışabilmesi için hücrelerimizde sürekli enerji üretilmesi gerekir. En yaygın yapılan hata, solunumu sadece akciğerlerimizin hava alıp vermesi olan nefes alıp verme süreci sanmaktır; oysa solunum, asıl olarak hücre içinde gerçekleşen enerji üretim olayıdır.",
   "sorular": [
     {
-      "soru": "Boşluğu hangi ifade tamamlar? Gece ışık almayan canlı bitki hücrelerinde ….",
+      "soru": "Bir sporcu antrenman sırasında hızla nefes alıp vermeye başlar ve kaslarında enerji açığa çıkarır. Bu durumun temel sebebi aşağıdakilerden hangisidir?",
+      "median_time_s": 75,
+      "ipucu": "Hücrelerin çalışmak için enerjiye ve bu enerjiyi üretecek maddelere ihtiyacı vardır.",
+      "aciklama": "Doğru cevap c seçeneğidir çünkü solunumun temel amacı hücrelere enerji sağlamaktır. Yanlış şık olan b seçeneğindeki gibi solunum sadece dışarıdan hava almak değil, o havayı kullanarak hücrede enerji üretmektir.",
+      "bilissel": "uygulama",
       "secenekler": {
-        "a": "tüm enerji ihtiyacı biter",
-        "b": "fotosentez hızlanır",
-        "c": "solunum sürer"
+        "a": "Vücut sıcaklığını düşürmek",
+        "b": "Sadece akciğerleri dinç tutmak",
+        "c": "Hücrelerde enerji üretmek",
+        "d": "Kandaki karbondioksiti azaltmak"
       },
       "dogru": "c",
-      "median_time_s": 35,
-      "ipucu": "Önce verilen durumu incele. Konu: Hücresel solunum.",
       "id": "s08.fen.u06.k04.orta.1",
       "kaynak": "YZ taslağı (kazanım: F.8.6.2.3)",
       "zorluk": "orta"
     },
     {
-      "soru": "Hangi ifade doğrudur?",
+      "soru": "Bir bitki yaprağının karanlık ortamda bekletildiğinde oksijen tükettiği ve karbondioksit açığa çıkardığı gözlenmiştir. Bu veri bize bitkiler hakkında neyi gösterir?",
+      "median_time_s": 90,
+      "ipucu": "Bitkiler de canlıdır ve canlılık faaliyetleri için enerjiye ihtiyaç duyar.",
+      "aciklama": "Doğru cevap a seçeneğidir çünkü bitkiler de tıpkı hayvanlar gibi solunum yaparak enerji üretir. Yanlış şık olan d seçeneğindeki gibi solunum sadece gece değil gündüz de devam eden bir süreçtir.",
+      "bilissel": "analiz",
       "secenekler": {
-        "a": "Hücreler besinlerdeki enerjinin bir kısmını ışık ışını biçiminde kullanıma hazırlar.",
-        "b": "Hücreler besinlerdeki enerjinin bir kısmını maden biçiminde kullanıma hazırlar.",
-        "c": "Hücreler besinlerdeki enerjinin bir kısmını ATP biçiminde kullanıma hazırlar."
+        "a": "Bitkilerin de solunum yaparak enerji ürettiğini",
+        "b": "Sadece fotosentez yaparak besin ürettiğini",
+        "c": "Karanlıkta solunumun tamamen durduğunu",
+        "d": "Solunumun yalnızca gece vakti gerçekleştiğini"
       },
-      "dogru": "c",
-      "median_time_s": 30,
-      "ipucu": "Seçeneklerde değişen sözcüğe dikkat et.",
+      "dogru": "a",
       "id": "s08.fen.u06.k04.orta.2",
       "kaynak": "YZ taslağı (kazanım: F.8.6.2.3)",
       "zorluk": "orta"
     },
     {
-      "soru": "Bu örnek en çok hangi başlıkla ilgilidir? Gece ışık almayan canlı bitki hücrelerinde solunum sürer.",
+      "soru": "Hücresel solunum sürecinde glikoz ve oksijen kullanılarak enerji üretilirken su ve karbondioksit oluşur. Bu olay canlılar için neden vazgeçilmezdir?",
+      "median_time_s": 65,
+      "ipucu": "Yaşamsal faaliyetlerin gerçekleşmesi için gereken gücü düşünün.",
+      "aciklama": "Doğru cevap d seçeneğidir çünkü solunum olmadan hayatsal faaliyetler için gerekli enerji üretilemez. Yanlış şık olan a seçeneğindeki gibi solunum besin üretmek için değil, üretilen besinleri parçalamak için yapılır.",
+      "bilissel": "anlama",
       "secenekler": {
-        "a": "Hücresel solunum",
-        "b": "Madde döngülerinin önemi",
-        "c": "Fotosentez hızının ölçülmesi"
+        "a": "Yeni besin maddeleri üretmek için",
+        "b": "Vücut ağırlığını sabit tutmak için",
+        "c": "Ortamdaki oksijen miktarını artırmak için",
+        "d": "Yaşamsal faaliyetler için enerji sağlamak için"
       },
-      "dogru": "a",
-      "median_time_s": 30,
-      "ipucu": "Örneğin hangi kavramı açıkladığını düşün.",
+      "dogru": "d",
       "id": "s08.fen.u06.k04.orta.3",
       "kaynak": "YZ taslağı (kazanım: F.8.6.2.3)",
       "zorluk": "orta"
@@ -46,29 +55,35 @@
   ],
   "kolay_sorular": [
     {
-      "soru": "Eksik sözü seç. Hücreler besinlerdeki enerjinin bir kısmını … biçiminde kullanıma hazırlar.",
+      "soru": "Aşağıdakilerden hangisi canlıların solunum yapmasının temel nedenidir?",
+      "median_time_s": 45,
+      "ipucu": "Koşarken veya spor yaparken vücudumuzun kullandığı gücü hatırlayın.",
+      "aciklama": "Doğru cevap b seçeneğidir çünkü solunumun ana amacı enerji üretmektir. Yanlış şık olan c seçeneği ise solunumun değil, fotosentezin bir özelliğidir.",
+      "bilissel": "hatirlama",
       "secenekler": {
-        "a": "ATP",
-        "b": "ışık ışını",
-        "c": "maden"
+        "a": "Vücuttaki atık suları atmak",
+        "b": "Hücreler için enerji üretmek",
+        "c": "Güneş enerjisini depolamak",
+        "d": "Ortamı ısıtmak ve korumak"
       },
-      "dogru": "a",
-      "median_time_s": 20,
-      "ipucu": "Özetteki ilk bilgiye bak.",
+      "dogru": "b",
       "id": "s08.fen.u06.k04.kolay.1",
       "kaynak": "YZ taslağı (kazanım: F.8.6.2.3)",
       "zorluk": "kolay"
     },
     {
-      "soru": "Hangi örnek özetteki bilgiye uygundur?",
+      "soru": "Solunum olayı ile ilgili olarak aşağıda verilen ifadelerden hangisi doğrudur?",
+      "median_time_s": 50,
+      "ipucu": "Solunum sadece nefes almakla sınırlı mıdır?",
+      "aciklama": "Doğru cevap a seçeneğidir çünkü canlılar yaşamlarını sürdürmek için sürekli solunum yapmak zorundadır. Yanlış şık olan d seçeneği yaygın bir yanılgıdır; solunum tüm canlılarda görülür.",
+      "bilissel": "anlama",
       "secenekler": {
-        "a": "Gece ışık almayan canlı bitki hücrelerinde tüm enerji ihtiyacı biter.",
-        "b": "Gece ışık almayan canlı bitki hücrelerinde fotosentez hızlanır.",
-        "c": "Gece ışık almayan canlı bitki hücrelerinde solunum sürer."
+        "a": "Tüm canlılarda hücre düzeyinde gerçekleşir",
+        "b": "Yalnızca memeli hayvanlarda görülür",
+        "c": "Sadece gündüzleri yapılan bir olaydır",
+        "d": "Bitkiler solunum yapmaz, sadece fotosentez yapar"
       },
-      "dogru": "c",
-      "median_time_s": 20,
-      "ipucu": "Örnekteki sonucu hatırla.",
+      "dogru": "a",
       "id": "s08.fen.u06.k04.kolay.2",
       "kaynak": "YZ taslağı (kazanım: F.8.6.2.3)",
       "zorluk": "kolay"
@@ -77,8 +92,8 @@
   "node_id": "s08.fen.u06.k04",
   "uretim": "llm",
   "dogrulandi": false,
-  "model": "GPT-6",
-  "olusturma": "2026-12-19T16:45:38.772167+00:00",
+  "model": "gemini-3.5-flash-lite",
+  "olusturma": "2026-12-19T18:24:46.843413+00:00",
   "ozet_kaynak": "YZ taslağı (kazanım: F.8.6.2.3)",
   "video": null
 }

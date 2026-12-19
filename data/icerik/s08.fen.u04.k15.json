@@ -1,44 +1,53 @@
 {
-  "ozet": "Buharlaşan sıvı çevresinden ısı alır. Denizden çıkan kişinin rüzgârda serinlemesi, derisindeki suyun buharlaşması ile açıklanır.",
+  "ozet": "Maddelerin ısı alarak veya vererek bir halden başka bir hale geçmesi süreci günlük hayatımızda sıklıkla karşılaştığımız doğa olaylarındandır. Örneğin, sıcak yaz günlerinde bardağa konulan buzların bir süre sonra suya dönüşmesi maddenin erimesini gösterir. En sık yapılan hata, hal değişimi sırasında maddenin sıcaklığının sürekli arttığı veya azaldığı düşüncesidir.",
   "sorular": [
     {
-      "soru": "Boşluğu hangi ifade tamamlar? Denizden çıkan kişinin rüzgârda serinlemesi, derisindeki suyun … ile açıklanır.",
+      "soru": "Denizden çıktıktan sonra rüzgarlı bir havada üşümemizin temel sebebi nedir?",
+      "median_time_s": 45,
+      "ipucu": "Vücudumuzdaki su damlacıklarının hal değiştirirken çevreden ısı alıp almadığını düşünün.",
+      "aciklama": "Vücuttaki su damlacıkları buharlaşırken çevreden ısı alır ve bu durum üşümemize neden olur. En yaygın yanlış, suyun sadece kaynarken buharlaştığı düşüncesidir.",
+      "bilissel": "uygulama",
       "secenekler": {
-        "a": "yoğuşması",
-        "b": "buharlaşması",
-        "c": "donması"
+        "a": "Suyun donarak vücut ısısını düşürmesi",
+        "b": "Su damlacıklarının buharlaşırken dışarıdan ısı alması",
+        "c": "Rüzgarın etkisiyle doğrudan yoğuşma gerçekleşmesi",
+        "d": "Vücudun dışarıya sürekli ısı vererek donması"
       },
       "dogru": "b",
-      "median_time_s": 35,
-      "ipucu": "Önce verilen durumu incele. Konu: Buharlaşma ve soğuma.",
       "id": "s08.fen.u04.k15.orta.1",
       "kaynak": "YZ taslağı (kazanım: F.8.4.5.4)",
       "zorluk": "orta"
     },
     {
-      "soru": "Hangi ifade doğrudur?",
+      "soru": "Bir öğrenci, özdeş iki kabın birine kolonya diğerine su damlatıp oda sıcaklığında bekletiyor. Kolonyanın sudan daha çabuk buharlaştığını ve kolonya damlatılan kabın daha çok soğuduğunu gözlemliyor. Bu deney sonucuna göre aşağıdaki yargılardan hangisine ulaşılır?",
+      "median_time_s": 60,
+      "ipucu": "Hızlı buharlaşan sıvının kaptan ne kadar ısı çektiğine dikkat edin.",
+      "aciklama": "Hızlı buharlaşma gerçekleşirken sıvı, yüzeyden daha fazla ısı çeker ve sıcaklığın düşmesine yol açar. Yanlış şıklar ise ısı alışverişi ile buharlaşma hızı arasındaki ilişkiyi ters kurmaktadır.",
+      "bilissel": "analiz",
       "secenekler": {
-        "a": "Buharlaşan sıvı çevresinden yalnızca ses alır.",
-        "b": "Buharlaşan sıvı çevresinden ısı alır.",
-        "c": "Buharlaşan sıvı çevresinden ısı verir."
+        "a": "Sıvıların buharlaşma hızı azaldıkça çevreye ısı yayarlar",
+        "b": "Buharlaşma hızı ile sıvının çevresinden ısı alması arasında doğrudan bağ vardır",
+        "c": "Sadece su buharlaşırken dışarıdan ısı almak zorundadır",
+        "d": "Kolonya buharlaşırken çevresine ısı vererek kabı ısıtır"
       },
       "dogru": "b",
-      "median_time_s": 30,
-      "ipucu": "Seçeneklerde değişen sözcüğe dikkat et.",
       "id": "s08.fen.u04.k15.orta.2",
       "kaynak": "YZ taslağı (kazanım: F.8.4.5.4)",
       "zorluk": "orta"
     },
     {
-      "soru": "Bu örnek en çok hangi başlıkla ilgilidir? Denizden çıkan kişinin rüzgârda serinlemesi, derisindeki suyun buharlaşması ile açıklanır.",
+      "soru": "Kış aylarında sabah saatlerinde araba camlarının iç yüzeyinde su damlacıklarının oluştuğu görülmektedir. Bu olayda gerçekleşen hal değişimi ve ısı alışverişi hangi seçenekte doğru verilmiştir?",
+      "median_time_s": 50,
+      "ipucu": "Gaz halindeki su buharının sıvı hale geçerken çevreye nasıl bir etki yaptığını hatırlayın.",
+      "aciklama": "Havada gaz halinde bulunan su buharı soğuk cama çarparak yoğuşur ve bu sırada çevreye ısı verir. Yanlış cevaplar genellikle erime veya donma olaylarıyla karıştırılmaktadır.",
+      "bilissel": "uygulama",
       "secenekler": {
-        "a": "Isı ve sıcaklık değişimi",
-        "b": "Hâl değişimi için gereken ısı",
-        "c": "Buharlaşma ve soğuma"
+        "a": "Yoğuşma gerçekleşmiş ve çevreye ısı verilmiştir",
+        "b": "Kırağılaşma olmuş ve çevre ısı almıştır",
+        "c": "Erime olayı gerçekleşmiş ve ısı alınmıştır",
+        "d": "Buharlaşma tamamlanmış ve dışarıya ısı verilmiştir"
       },
-      "dogru": "c",
-      "median_time_s": 30,
-      "ipucu": "Örneğin hangi kavramı açıkladığını düşün.",
+      "dogru": "a",
       "id": "s08.fen.u04.k15.orta.3",
       "kaynak": "YZ taslağı (kazanım: F.8.4.5.4)",
       "zorluk": "orta"
@@ -46,29 +55,35 @@
   ],
   "kolay_sorular": [
     {
-      "soru": "Eksik sözü seç. Buharlaşan sıvı çevresinden ….",
+      "soru": "Aşağıdaki günlük yaşam olaylarından hangisinde madde ısı alarak hal değiştirir?",
+      "median_time_s": 30,
+      "ipucu": "Katı bir maddenin sıvı hale geçmesi için ne yapması gerekir?",
+      "aciklama": "Buzdolabından çıkarılan tereyağının odada erimesi ısı alarak gerçekleşir. Diğer seçenekler genellikle ısı verme (donma veya yoğuşma) olaylarını içerir.",
+      "bilissel": "hatirlama",
       "secenekler": {
-        "a": "ısı alır",
-        "b": "yalnızca ses alır",
-        "c": "ısı verir"
+        "a": "Kışın göllerin yüzeyinin buz tutması",
+        "b": "Buzluktan çıkan tereyağının oda sıcaklığında yumuşaması",
+        "c": "Bulutlardaki su buharının yağmur damlasına dönüşmesi",
+        "d": "Çaydanlık kapağında su damlalarının birikmesi"
       },
-      "dogru": "a",
-      "median_time_s": 20,
-      "ipucu": "Özetteki ilk bilgiye bak.",
+      "dogru": "b",
       "id": "s08.fen.u04.k15.kolay.1",
       "kaynak": "YZ taslağı (kazanım: F.8.4.5.4)",
       "zorluk": "kolay"
     },
     {
-      "soru": "Hangi örnek özetteki bilgiye uygundur?",
+      "soru": "Aşağıdakilerden hangisi maddenin ısı vererek hal değiştirmesine örnek olarak gösterilebilir?",
+      "median_time_s": 30,
+      "ipucu": "Gaz veya sıvı halden daha düzenli hallere geçerken ısı açığa çıkar.",
+      "aciklama": "Su buharının yoğuşarak sıvı hale geçmesi çevreye ısı vererek gerçekleşir. Diğer olaylarda madde ısı almaktadır.",
+      "bilissel": "anlama",
       "secenekler": {
-        "a": "Denizden çıkan kişinin rüzgârda serinlemesi, derisindeki suyun yoğuşması ile açıklanır.",
-        "b": "Denizden çıkan kişinin rüzgârda serinlemesi, derisindeki suyun donması ile açıklanır.",
-        "c": "Denizden çıkan kişinin rüzgârda serinlemesi, derisindeki suyun buharlaşması ile açıklanır."
+        "a": "Kolonyanın uçması",
+        "b": "Karların erimesi",
+        "c": "Kışın yapraklarda kırağı oluşması",
+        "d": "Naftalinin süblimleşmesi"
       },
       "dogru": "c",
-      "median_time_s": 20,
-      "ipucu": "Örnekteki sonucu hatırla.",
       "id": "s08.fen.u04.k15.kolay.2",
       "kaynak": "YZ taslağı (kazanım: F.8.4.5.4)",
       "zorluk": "kolay"
@@ -77,8 +92,8 @@
   "node_id": "s08.fen.u04.k15",
   "uretim": "llm",
   "dogrulandi": false,
-  "model": "GPT-6",
-  "olusturma": "2026-12-19T16:45:38.756660+00:00",
+  "model": "gemini-3.5-flash-lite",
+  "olusturma": "2026-12-19T18:22:07.208040+00:00",
   "ozet_kaynak": "YZ taslağı (kazanım: F.8.4.5.4)",
   "video": null
 }

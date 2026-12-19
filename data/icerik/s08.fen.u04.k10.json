@@ -1,44 +1,53 @@
 {
-  "ozet": "Temizlik ürünleri birbirine karıştırıldığında tehlikeli gazlar oluşabilir. Etiketsiz bir temizlik ürünü gören çocuk en güvenli davranış olarak uzak durup yetişkine haber verir.",
+  "ozet": "Asit ve baz içerikli temizlik maddeleri evlerimizde hijyen sağlamak amacıyla sıkça kullanılır ancak bu kimyasalların bilinçsiz kullanımı ciddi sağlık sorunlarına yol açabilir. Örneğin çamaşır suyu ile tuz ruhunu karıştırmak zehirli gaz çıkışına neden olarak solunum yollarımıza zarar verir. Sık yapılan en büyük hata ise daha iyi temizleyeceği düşüncesiyle farklı temizlik ürünlerini birbiriyle karıştırmaktır.",
   "sorular": [
     {
-      "soru": "Boşluğu hangi ifade tamamlar? Etiketsiz bir temizlik ürünü gören çocuk en güvenli davranış olarak ….",
+      "soru": "Ahmet Bey, evindeki mutfak tezgahını temizlerken pas lekelerini çıkarmak için asidik bir yüzey temizleyici kullanmış, ancak lekeler çıkmayınca aynı bölgeye hemen çamaşır suyu (bazik) dökmüştür. Bu sırada ani bir gaz çıkışı olmuş ve Ahmet Bey fenalaşmıştır. Bu durumun temel sebebi nedir?",
+      "median_time_s": 50,
+      "ipucu": "Farklı kimyasal yapılı temizleyicilerin bir araya gelmesi beklenmeyen tehlikeli tepkimelere yol açabilir.",
+      "aciklama": "Doğru cevap c seçeneğidir çünkü asit ve baz içerikli temizleyiciler karıştırıldığında kimyasal tepkime vererek zehirli gaz açığa çıkarabilir. Sık yapılan hata iki güçlü temizleyicinin etkisini birleştirerek daha hızlı sonuç alacağını sanmaktır.",
+      "bilissel": "uygulama",
       "secenekler": {
-        "a": "uzak durup yetişkine haber verir",
-        "b": "kendi başına kullanır",
-        "c": "kokusunu inceler"
+        "a": "Asitlerin metalleri aşındırarak delik açması",
+        "b": "Bazların ciltte sabunsu bir his bırakması",
+        "c": "Farklı temizlik maddelerinin tepkimeye girip zehirli gaz oluşturması",
+        "d": "Temizlik malzemelerinin sıcaklıkla buharlaşması"
       },
-      "dogru": "a",
-      "median_time_s": 35,
-      "ipucu": "Önce verilen durumu incele. Konu: Temizlik ürünlerinde güvenlik.",
+      "dogru": "c",
       "id": "s08.fen.u04.k10.orta.1",
       "kaynak": "YZ taslağı (kazanım: F.8.4.4.6)",
       "zorluk": "orta"
     },
     {
-      "soru": "Hangi ifade doğrudur?",
+      "soru": "Aşağıdaki tabloda ev temizliğinde kullanılan bazı maddelerin özelliklerine ve güvenlik önlemlerine yer verilmiştir. Tabloya göre hangi madde için verilen güvenlik tedbiri yanlıştır?",
+      "median_time_s": 60,
+      "ipucu": "Bazik temizlik malzemeleri cilde temas ettiğinde tahriş edici olabilir.",
+      "aciklama": "Doğru cevap a seçeneğidir çünkü lavabo açıcı gibi kuvvetli bazik maddeler çıplak elle tutulmamalı, mutlaka eldiven kullanılmalıdır. Eldiven takmadan kullanmak ciltte tahrişe ve yanıklara yol açar.",
+      "bilissel": "analiz",
       "secenekler": {
-        "a": "Temizlik ürünleri birbirine karıştırıldığında tehlikeli gazlar asla oluşmaz.",
-        "b": "Temizlik ürünleri birbirine karıştırıldığında tehlikeli gazlar yok olmak zorundadır.",
-        "c": "Temizlik ürünleri birbirine karıştırıldığında tehlikeli gazlar oluşabilir."
+        "a": "Lavabo açıcı: Cildi tahriş etmemesi için çıplak elle uygulanmalıdır.",
+        "b": "Tuz ruhu: Solunum yollarını korumak için maske ile kullanılmalıdır.",
+        "c": "Çamaşır suyu: Göz ile temasından kaçınmak için koruyucu gözlük takılmalıdır.",
+        "d": "Arap sabunu: Durulama sırasında gözlere kaçmaması için dikkat edilmelidir."
       },
-      "dogru": "c",
-      "median_time_s": 30,
-      "ipucu": "Seçeneklerde değişen sözcüğe dikkat et.",
+      "dogru": "a",
       "id": "s08.fen.u04.k10.orta.2",
       "kaynak": "YZ taslağı (kazanım: F.8.4.4.6)",
       "zorluk": "orta"
     },
     {
-      "soru": "Bu örnek en çok hangi başlıkla ilgilidir? Etiketsiz bir temizlik ürünü gören çocuk en güvenli davranış olarak uzak durup yetişkine haber verir.",
+      "soru": "Fen bilimleri laboratuvarında öğretmen, öğrencilerine evde temizlik yaparken dikkat edilmesi gerekenler hakkında bir afiş hazırlatmak istemektedir. Öğrencilerden Ayşe'nin hazırladığı afişte şu ifade yer almaktadır: 'Temizlik malzemeleri başka kaplara boşaltılabilir ve üzerlerine etiket yapıştırılmasa da olur.' Bu ifadedeki yanlışı düzeltmek isteyen bir öğrenci ne önermelidir?",
+      "median_time_s": 45,
+      "ipucu": "Temizlik maddelerinin orijinal ambalajları dışında saklanması hangi tehlikeyi doğurur?",
+      "aciklama": "Doğru cevap b seçeneğidir çünkü temizlik maddeleri başka kaplara konulduğunda yiyecek veya içeceklerle karıştırılabilir. Orijinal ambalajında ve etiketli saklanmaları güvenlik açısından zorunludur.",
+      "bilissel": "analiz",
       "secenekler": {
-        "a": "Temizlik ürünlerinde güvenlik",
-        "b": "Buharlaşma ve soğuma",
-        "c": "Hâl değişimi için gereken ısı"
+        "a": "Malzemeler sadece cam kaplarda saklanmalıdır",
+        "b": "Ürünler kendi ambalajlarında ve etiketleriyle saklanmalıdır",
+        "c": "Kapların üzeri açık bırakılarak havalandırma sağlanmalıdır",
+        "d": "Temizlik sıvıları renkli şişelere konulmalıdır"
       },
-      "dogru": "a",
-      "median_time_s": 30,
-      "ipucu": "Örneğin hangi kavramı açıkladığını düşün.",
+      "dogru": "b",
       "id": "s08.fen.u04.k10.orta.3",
       "kaynak": "YZ taslağı (kazanım: F.8.4.4.6)",
       "zorluk": "orta"
@@ -46,29 +55,35 @@
   ],
   "kolay_sorular": [
     {
-      "soru": "Eksik sözü seç. Temizlik ürünleri birbirine karıştırıldığında tehlikeli gazlar ….",
+      "soru": "Ev temizliğinde kullanılan asit ve bazik maddelerin üzerindeki güvenlik uyarılarını okumak bize ne kazandırır?",
+      "median_time_s": 25,
+      "ipucu": "Uyarı işaretleri olası tehlikelere karşı bizi bilgilendirir.",
+      "aciklama": "Doğru cevap d seçeneğidir çünkü etiketlerdeki uyarılar ürünün nasıl güvenli kullanılacağını ve oluşabilecek riskleri gösterir.",
+      "bilissel": "hatirlama",
       "secenekler": {
-        "a": "yok olmak zorundadır",
-        "b": "asla oluşmaz",
-        "c": "oluşabilir"
+        "a": "Ürünün fiyatının ucuz olmasını sağlar",
+        "b": "Temizliğin daha kısa sürede bitmesini sağlar",
+        "c": "Daha güzel bir koku yaymasına yardımcı olur",
+        "d": "Doğru tedbirleri alarak zarar görmemizi engeller"
       },
-      "dogru": "c",
-      "median_time_s": 20,
-      "ipucu": "Özetteki ilk bilgiye bak.",
+      "dogru": "d",
       "id": "s08.fen.u04.k10.kolay.1",
       "kaynak": "YZ taslağı (kazanım: F.8.4.4.6)",
       "zorluk": "kolay"
     },
     {
-      "soru": "Hangi örnek özetteki bilgiye uygundur?",
+      "soru": "Aşağıdakilerden hangisi evde asit veya baz içeren temizlik ürünlerini kullanırken alınması gereken doğru bir güvenlik önlemidir?",
+      "median_time_s": 30,
+      "ipucu": "Kimyasal maddelerle çalışırken ellerimizi ve solunum yollarımızı korumalıyız.",
+      "aciklama": "Doğru cevap a seçeneğidir çünkü eldiven kullanımı cildin tahriş olmasını önler. Kapalı ortamların havalandırılması ise zehirli gaz solumamızı engeller.",
+      "bilissel": "anlama",
       "secenekler": {
-        "a": "Etiketsiz bir temizlik ürünü gören çocuk en güvenli davranış olarak kokusunu inceler.",
-        "b": "Etiketsiz bir temizlik ürünü gören çocuk en güvenli davranış olarak kendi başına kullanır.",
-        "c": "Etiketsiz bir temizlik ürünü gören çocuk en güvenli davranış olarak uzak durup yetişkine haber verir."
+        "a": "İşlem sırasında eldiven takmak ve ortamı havalandırmak",
+        "b": "Ürünleri doğrudan çıplak elle ve koklayarak kullanmak",
+        "c": "Temizlik bittikten sonra elleri yıkamadan yemek yemek",
+        "d": "Farklı kimyasalları birleştirip köpük üretmek"
       },
-      "dogru": "c",
-      "median_time_s": 20,
-      "ipucu": "Örnekteki sonucu hatırla.",
+      "dogru": "a",
       "id": "s08.fen.u04.k10.kolay.2",
       "kaynak": "YZ taslağı (kazanım: F.8.4.4.6)",
       "zorluk": "kolay"
@@ -77,8 +92,8 @@
   "node_id": "s08.fen.u04.k10",
   "uretim": "llm",
   "dogrulandi": false,
-  "model": "GPT-6",
-  "olusturma": "2026-12-19T16:45:38.749635+00:00",
+  "model": "gemini-3.5-flash-lite",
+  "olusturma": "2026-12-19T18:21:05.506134+00:00",
   "ozet_kaynak": "YZ taslağı (kazanım: F.8.4.4.6)",
   "video": null
 }

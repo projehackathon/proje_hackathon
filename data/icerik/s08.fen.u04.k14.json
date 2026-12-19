@@ -1,44 +1,53 @@
 {
-  "ozet": "Sabit basınçta saf bir madde erirken sıcaklığı sabit kalır. Bir buz örneği erirken aldığı enerji hâl değişimine gider.",
+  "ozet": "Hâl değişimi grafikleri, saf maddelerin ısıtılması veya soğutulması sırasında sıcaklıklarının zamana bağlı değişimini gösteren çizgisel modellerdir. Örneğin, buzluktan çıkarılan katı bir buzun odada bekletilip tamamen suya dönüşmesi sürecinde sıcaklığının sabit kaldığı anlar bu grafiklerle açıklanır. En sık yapılan hata, hâl değişimi sırasında maddeye ısı verilmeye devam etmesine rağmen sıcaklığın arttığını düşünmektir.",
   "sorular": [
     {
-      "soru": "Boşluğu hangi ifade tamamlar? Bir buz örneği erirken aldığı enerji … gider.",
+      "soru": "Laboratuvarda saf katı bir X maddesini özdeş ısıtıcı ile ısıtan Elif, maddenin sıcaklık zaman değişimini kaydetmiştir. Elif'in elde ettiği grafikte sıcaklığın iki farklı zaman aralığında sabit kaldığı görülmüştür. Bu durumun nedeni aşağıdakilerden hangisidir?",
+      "median_time_s": 75,
+      "ipucu": "Saf maddelerin birden fazla hâl değiştirebileceğini unutma.",
+      "aciklama": "Saf katı maddeler erime ve kaynama olmak üzere iki kez hâl değiştirebilir ve bu süreçlerde sıcaklık sabit kalır. En yaygın yanlış ise maddelerin sadece tek bir hâl değişimi geçireceğini varsaymaktır.",
+      "bilissel": "analiz",
       "secenekler": {
-        "a": "yeni element oluşumuna",
-        "b": "hâl değişimine",
-        "c": "kütle artışına"
+        "a": "Maddenin hem erimeye hem de kaynamaya uğraması",
+        "b": "Isıtıcının gücünün bu zaman aralıklarında azalması",
+        "c": "Maddenin sıcaklığının dış ortamdan etkilenerek düşmesi",
+        "d": "Isıtma işlemine bu aralıklarda ara verilmiş olması"
       },
-      "dogru": "b",
-      "median_time_s": 35,
-      "ipucu": "Önce verilen durumu incele. Konu: Isınma grafikleri.",
+      "dogru": "a",
       "id": "s08.fen.u04.k14.orta.1",
       "kaynak": "YZ taslağı (kazanım: F.8.4.5.3)",
       "zorluk": "orta"
     },
     {
-      "soru": "Hangi ifade doğrudur?",
+      "soru": "Özdeş kaplarda bulunan eşit kütleli K ve L saf sıvıları özdeş ısıtıcılarla ısıtılmaktadır. L sıvısının kaynama sıcaklığının K'ninkinden yüksek olduğu bilindiğine göre, kaynama noktasına ulaşma süreleri karşılaştırıldığında ne söylenebilir?",
+      "median_time_s": 90,
+      "ipucu": "Kaynama noktası yüksek olan bir maddenin o sıcaklığa gelmesi için gereken süreyi düşün.",
+      "aciklama": "Kaynama noktası yüksek olan L sıvısı daha uzun süre ısı alacağı için bu sıcaklığa daha geç ulaşır. Yanlış şık genellikle kaynama noktası ile ısıtma süresinin bağımsız olduğunu düşünmekten kaynaklanır.",
+      "bilissel": "uygulama",
       "secenekler": {
-        "a": "Sabit basınçta saf bir madde erirken sıcaklığı sabit kalır.",
-        "b": "Sabit basınçta saf bir madde erirken sıcaklığı sürekli azalır.",
-        "c": "Sabit basınçta saf bir madde erirken sıcaklığı sürekli artar."
+        "a": "İki sıvı da aynı sürede kaynama noktasına ulaşır.",
+        "b": "K sıvısı kaynama noktasına L'den daha geç ulaşır.",
+        "c": "L sıvısı kaynama noktasına K'den daha geç ulaşır.",
+        "d": "Özdeş ısıtıcı kullanıldığı için süreler tamamen eşittir."
       },
-      "dogru": "a",
-      "median_time_s": 30,
-      "ipucu": "Seçeneklerde değişen sözcüğe dikkat et.",
+      "dogru": "c",
       "id": "s08.fen.u04.k14.orta.2",
       "kaynak": "YZ taslağı (kazanım: F.8.4.5.3)",
       "zorluk": "orta"
     },
     {
-      "soru": "Bu örnek en çok hangi başlıkla ilgilidir? Bir buz örneği erirken aldığı enerji hâl değişimine gider.",
+      "soru": "Bir katının ısıtılmasına ait sıcaklık-zaman tablosunda 4. dakikadan 8. dakikaya kadar sıcaklık 20 santigrat derecede sabit kalmıştır. Bu zaman diliminde madde için ne söylenebilir?",
+      "median_time_s": 60,
+      "ipucu": "Sıcaklığın sabit kaldığı yatay çizgiler hangi olayın gerçekleştiğini gösterir?",
+      "aciklama": "Sıcaklığın sabit kaldığı bu aralıkta madde erime halindedir ve katı sıvı beraber bulunur. En yaygın yanlış, sıcaklık artmadığı için ısının da verilmediğini düşünmektir.",
+      "bilissel": "analiz",
       "secenekler": {
-        "a": "Isı ve sıcaklık değişimi",
-        "b": "Isınma grafikleri",
-        "c": "Temizlik ürünlerinde güvenlik"
+        "a": "Madde tamamen gaz hâline geçmiştir ve ısını almaktadır.",
+        "b": "Madde erimektedir ve dışarıdan ısı almaya devam etmektedir.",
+        "c": "Madde ısı almadığı için sıcaklığı artmamaktadır.",
+        "d": "Madde tamamen sıvı hâle geçmiş ve sıcaklığı yükselmektedir."
       },
       "dogru": "b",
-      "median_time_s": 30,
-      "ipucu": "Örneğin hangi kavramı açıkladığını düşün.",
       "id": "s08.fen.u04.k14.orta.3",
       "kaynak": "YZ taslağı (kazanım: F.8.4.5.3)",
       "zorluk": "orta"
@@ -46,29 +55,35 @@
   ],
   "kolay_sorular": [
     {
-      "soru": "Eksik sözü seç. Sabit basınçta saf bir madde erirken sıcaklığı ….",
+      "soru": "Isınma grafiğinde eğri kısmın yatay hâle geldiği bölge hangi olayı temsil eder?",
+      "median_time_s": 30,
+      "ipucu": "Sıcaklığın sabit kaldığı anları hatırla.",
+      "aciklama": "Grafikteki yatay çizgiler saf maddelerin hâl değiştirdiği anları gösterir. Yanlış şık ise sıcaklık artışının devam ettiğini sanmaktır.",
+      "bilissel": "hatirlama",
       "secenekler": {
-        "a": "sabit kalır",
-        "b": "sürekli azalır",
-        "c": "sürekli artar"
+        "a": "Maddenin katı hâlden gaza geçişi",
+        "b": "Maddenin hâl değiştirdiği anlar",
+        "c": "Maddenin sıcaklığının hızla arttığı anlar",
+        "d": "Maddenin miktarının azaldığı anlar"
       },
-      "dogru": "a",
-      "median_time_s": 20,
-      "ipucu": "Özetteki ilk bilgiye bak.",
+      "dogru": "b",
       "id": "s08.fen.u04.k14.kolay.1",
       "kaynak": "YZ taslağı (kazanım: F.8.4.5.3)",
       "zorluk": "kolay"
     },
     {
-      "soru": "Hangi örnek özetteki bilgiye uygundur?",
+      "soru": "Saf bir maddenin ısınma grafiği incelenirken yatay eksen hangi büyüklüğü gösterir?",
+      "median_time_s": 25,
+      "ipucu": "Zaman ilerledikçe sıcaklık değişir.",
+      "aciklama": "Isınma grafiklerinin yatay ekseni zamanı, dikey ekseni ise sıcaklığı gösterir. Yanlış şıklar genellikle bu eksenlerin yerini karıştırmaktan kaynaklanır.",
+      "bilissel": "anlama",
       "secenekler": {
-        "a": "Bir buz örneği erirken aldığı enerji hâl değişimine gider.",
-        "b": "Bir buz örneği erirken aldığı enerji yeni element oluşumuna gider.",
-        "c": "Bir buz örneği erirken aldığı enerji kütle artışına gider."
+        "a": "Zaman",
+        "b": "Kütle",
+        "c": "Hacim",
+        "d": "Yoğunluk"
       },
       "dogru": "a",
-      "median_time_s": 20,
-      "ipucu": "Örnekteki sonucu hatırla.",
       "id": "s08.fen.u04.k14.kolay.2",
       "kaynak": "YZ taslağı (kazanım: F.8.4.5.3)",
       "zorluk": "kolay"
@@ -77,8 +92,8 @@
   "node_id": "s08.fen.u04.k14",
   "uretim": "llm",
   "dogrulandi": false,
-  "model": "GPT-6",
-  "olusturma": "2026-12-19T16:45:38.755519+00:00",
+  "model": "gemini-3.5-flash-lite",
+  "olusturma": "2026-12-19T18:22:47.026694+00:00",
   "ozet_kaynak": "YZ taslağı (kazanım: F.8.4.5.3)",
   "video": null
 }

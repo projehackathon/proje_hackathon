@@ -1,44 +1,53 @@
 {
-  "ozet": "Elementler atom numarası artacak biçimde dizilir. Yatay sıralara periyot denir. Tabloda alt alta yer alan aynı sütundaki iki element aynı gruptadır.",
+  "ozet": "Periyodik sistem, elementlerin benzer kimyasal ve fiziksel özelliklerine göre düzenlendiği bir tablodur. Tıpkı bir süpermarket reyonunda ürünlerin türlerine göre kategorize edilmesi gibi, elementler de artan atom numaralarına göre sıralanır. En sık yapılan hata, yatay sıraların grup, dikey sütunların ise periyot olduğunu düşünmektir; oysa yatay sıralar periyotları, dikey sütunlar ise grupları oluşturur.",
   "sorular": [
     {
-      "soru": "Boşluğu hangi ifade tamamlar? Tabloda alt alta yer alan aynı sütundaki iki element aynı ….",
+      "soru": "Bir fen bilimleri laboratuvarında öğrencilerden X ve Y elementlerinin periyodik sistemdeki yerlerini bulmaları istenmiştir. Öğretmen, X elementinin 3. yatay sırada, Y elementinin ise 2. dikey sütunda yer aldığını belirtmiştir. Buna göre X ve Y elementleri için aşağıdakilerden hangisi doğrudur?",
+      "median_time_s": 75,
+      "ipucu": "Yatay sıralar ve dikey sütunların adlarını hatırlayarak elementlerin konumlarını inceleyin.",
+      "aciklama": "X elementi 3. periyotta, Y elementi ise 2. gruptadır. Öğrenciler genellikle satır ve sütun kavramlarını birbiriyle karıştırmaktadır.",
+      "bilissel": "uygulama",
       "secenekler": {
-        "a": "periyottadır",
-        "b": "gruptadır",
-        "c": "atom numarasındadır"
+        "a": "X elementi 3. periyotta, Y elementi 2. grupta bulunur.",
+        "b": "X elementi 3. grupta, Y elementi 2. periyotta bulunur.",
+        "c": "X ve Y elementleri aynı yatay sırada yer alır.",
+        "d": "X ve Y elementleri aynı dikey sütunda yer alır."
       },
-      "dogru": "b",
-      "median_time_s": 35,
-      "ipucu": "Önce verilen durumu incele. Konu: Periyodik tablonun düzeni.",
+      "dogru": "a",
       "id": "s08.fen.u04.k01.orta.1",
       "kaynak": "YZ taslağı (kazanım: F.8.4.1.1)",
       "zorluk": "orta"
     },
     {
-      "soru": "Hangi ifade doğrudur?",
+      "soru": "Öğretmen tahtaya periyodik sistemin ilk 18 elementine ait bazı özellikler yazmış ve öğrencilerden bunları tabloya yerleştirmelerini istemiştir. Tabloda aynı dikey sütunda alt alta bulunan K ve L elementlerinin benzer fiziksel özellikler gösterdiği gözlemlenmiştir. Bu durumun temel nedeni aşağıdakilerden hangisidir?",
+      "median_time_s": 90,
+      "ipucu": "Aynı dikey sütunda yer alan elementlerin özellik ortaklığını düşünün.",
+      "aciklama": "Aynı dikey sütunda (grupta) yer alan elementler benzer kimyasal özellikler gösterir çünkü son katmanlarındaki elektron sayıları benzerdir. Yanlış şıklar ise periyot özellikleriyle karıştırılmaktadır.",
+      "bilissel": "analiz",
       "secenekler": {
-        "a": "Elementler atom numarası artacak biçimde dizilir. Yatay sıralara periyot denir.",
-        "b": "Elementler atom numarası artacak biçimde dizilir. Yatay sıralara grup denir.",
-        "c": "Elementler atom numarası artacak biçimde dizilir. Yatay sıralara katman denir."
+        "a": "K ve L elementlerinin aynı yatay sırada bulunması",
+        "b": "K ve L elementlerinin aynı dikey sütunda, yani aynı grupta yer alması",
+        "c": "K ve L elementlerinin kütle numaralarının birbirine eşit olması",
+        "d": "K ve L elementlerinin oda koşullarında katı halde bulunması"
       },
-      "dogru": "a",
-      "median_time_s": 30,
-      "ipucu": "Seçeneklerde değişen sözcüğe dikkat et.",
+      "dogru": "b",
       "id": "s08.fen.u04.k01.orta.2",
       "kaynak": "YZ taslağı (kazanım: F.8.4.1.1)",
       "zorluk": "orta"
     },
     {
-      "soru": "Bu örnek en çok hangi başlıkla ilgilidir? Tabloda alt alta yer alan aynı sütundaki iki element aynı gruptadır.",
+      "soru": "Bir araştırmacı, periyodik sistemdeki elementleri incelerken soldan sağa doğru gidildiğinde periyot sayısının sabit kaldığını, yukarıdan aşağıya inildikçe ise grup numarasının değiştiğini fark etmiştir. Buna göre periyodik sistemin oluşturulma prensibiyle ilgili aşağıdakilerden hangisi söylenebilir?",
+      "median_time_s": 80,
+      "ipucu": "Periyotlar yatay, gruplar dikey doğrultuda ilerler.",
+      "aciklama": "Periyodik sistem yatay periyotlar ve dikey gruplardan oluşur. En yaygın hata her iki yönün de aynı anlama geldiğini düşünmektir.",
+      "bilissel": "analiz",
       "secenekler": {
-        "a": "Kap şekli ve basınç",
-        "b": "Yükselti ve basınç",
-        "c": "Periyodik tablonun düzeni"
+        "a": "Tablo oluşturulurken sadece elementlerin renkleri dikkate alınmıştır.",
+        "b": "Yatay sıralar grup, dikey sütunlar ise periyot olarak adlandırılır.",
+        "c": "Yatay sıralar periyotları, dikey sütunlar ise grupları ifade eder.",
+        "d": "Periyot sayısı yukarıdan aşağıya doğru inildikçe azalır."
       },
       "dogru": "c",
-      "median_time_s": 30,
-      "ipucu": "Örneğin hangi kavramı açıkladığını düşün.",
       "id": "s08.fen.u04.k01.orta.3",
       "kaynak": "YZ taslağı (kazanım: F.8.4.1.1)",
       "zorluk": "orta"
@@ -46,29 +55,35 @@
   ],
   "kolay_sorular": [
     {
-      "soru": "Eksik sözü seç. Elementler atom numarası artacak biçimde dizilir. Yatay sıralara … denir.",
+      "soru": "Periyodik sistemdeki yatay sıralara ne ad verilir?",
+      "median_time_s": 30,
+      "ipucu": "Yatay çizgiler periyotları oluşturur.",
+      "aciklama": "Periyodik sistemde yatay sıralar periyot adını alır. Dikey sütunlar ise grup olarak adlandırılır.",
+      "bilissel": "hatirlama",
       "secenekler": {
-        "a": "grup",
-        "b": "periyot",
-        "c": "katman"
+        "a": "Grup",
+        "b": "Periyot",
+        "c": "Katman",
+        "d": "Çekirdek"
       },
       "dogru": "b",
-      "median_time_s": 20,
-      "ipucu": "Özetteki ilk bilgiye bak.",
       "id": "s08.fen.u04.k01.kolay.1",
       "kaynak": "YZ taslağı (kazanım: F.8.4.1.1)",
       "zorluk": "kolay"
     },
     {
-      "soru": "Hangi örnek özetteki bilgiye uygundur?",
+      "soru": "Periyodik sistemdeki dikey sütunlar hangi ifadeyle tanımlanır?",
+      "median_time_s": 35,
+      "ipucu": "Yukarıdan aşağıya doğru inilen sütunlardır.",
+      "aciklama": "Periyodik sistemde dikey sütunlar grup olarak isimlendirilir. Yatay sıralarla karıştırılmamalıdır.",
+      "bilissel": "anlama",
       "secenekler": {
-        "a": "Tabloda alt alta yer alan aynı sütundaki iki element aynı gruptadır.",
-        "b": "Tabloda alt alta yer alan aynı sütundaki iki element aynı atom numarasındadır.",
-        "c": "Tabloda alt alta yer alan aynı sütundaki iki element aynı periyottadır."
+        "a": "Periyot",
+        "b": "Yörünge",
+        "c": "Grup",
+        "d": "Molekül"
       },
-      "dogru": "a",
-      "median_time_s": 20,
-      "ipucu": "Örnekteki sonucu hatırla.",
+      "dogru": "c",
       "id": "s08.fen.u04.k01.kolay.2",
       "kaynak": "YZ taslağı (kazanım: F.8.4.1.1)",
       "zorluk": "kolay"
@@ -77,8 +92,8 @@
   "node_id": "s08.fen.u04.k01",
   "uretim": "llm",
   "dogrulandi": false,
-  "model": "GPT-6",
-  "olusturma": "2026-12-19T16:45:38.738833+00:00",
+  "model": "gemini-3.5-flash-lite",
+  "olusturma": "2026-12-19T18:18:46.625103+00:00",
   "ozet_kaynak": "YZ taslağı (kazanım: F.8.4.1.1)",
   "video": null
 }

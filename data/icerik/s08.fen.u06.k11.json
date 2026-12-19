@@ -1,44 +1,53 @@
 {
-  "ozet": "İkincil ham madde kullanımı yeni ham maddeye duyulan ihtiyacı azaltabilir. Bir tesis 60 tonluk ihtiyacının 20 tonunu geri kazanımla karşılarsa kalan ihtiyaç 40 ton olur.",
+  "ozet": "Geri donusum, tuketilen malzemelerin yeniden islenerek uretim surecine kazandirilmasidir. Ornegin, evde biriktirilen plastik siselerin ayri bir kutuya atilmasi ve yeni urunlere donusturulmesi bu surecin bir parcasidir. En sik yapilan hata ise sadece evsel atiklarin geri donusturulebilecegini dusunup endustriyel veatiklarin ekonomiye katkisini goz ardi etmektir.",
   "sorular": [
     {
-      "soru": "Boşluğu hangi ifade tamamlar? Bir tesis 60 tonluk ihtiyacının 20 tonunu geri kazanımla karşılarsa kalan ihtiyaç … olur.",
+      "soru": "Bir okulda yapilan arastirmada, 30 gun boyunca toplanan kagitaltiklarin ekonomiye katkisi incelenmistir. Verilen verilere gore, 1 ton atik kagit geri donusturuldugunde 17 agac kesilmekten kurtulmakta ve enerji tasarrufu saglanmaktadir. Bu verileri inceleyen bir ogrenci ulke ekonomisine katkı saglamak icin asagidaki cozum onerilerinden hangisini sunmalidir?",
+      "median_time_s": 90,
+      "ipucu": "Ham madde ihtiyacını azaltan uygulamalara odaklanın.",
+      "aciklama": "Dogru cevap a secenegidir cunku kagidin kaynaginda ayri toplanmasi agac kesimini ve ithal ham madde maliyetini azaltarak ekonomiye dogrudan katki saglar. Diger secenekler ise dogrudan geri donusum surecine ve maliyet azaltmaya hizmet etmez.",
+      "bilissel": "analiz",
       "secenekler": {
-        "a": "80 ton",
-        "b": "40 ton",
-        "c": "20 ton"
+        "a": "Okulun tum katlarina atik kagit toplama kutulari yerlestirip yerel tesislerle anlasmak",
+        "b": "Okul bahcesine daha fazla agac dikerek kagit tuketimini tamamen durdurmak",
+        "c": "Siniflardaki eski siralarin yerini plastik urunlerle degistirmek",
+        "d": "Tumcopleri tek bir buyuk konteynerde toplayip belediyeye gondermek"
       },
-      "dogru": "b",
-      "median_time_s": 35,
-      "ipucu": "Önce verilen durumu incele. Konu: Geri dönüşüm ekonomisi.",
+      "dogru": "a",
       "id": "s08.fen.u06.k11.orta.1",
       "kaynak": "YZ taslağı (kazanım: F.8.6.4.4)",
       "zorluk": "orta"
     },
     {
-      "soru": "Hangi ifade doğrudur?",
+      "soru": "Belediyelerin geri donusum verilerini inceleyen Zeynep, organik atiklarin kompostlastirilmasinin gubre ithalatini azalttigini gormustur. Bu arastirma sonucuna dayanarak belediyenin ekonomisine katki sunmak isteyen Zeynep, hangi cozum onerisini sunarsa en dogru adimi atmis olur?",
+      "median_time_s": 75,
+      "ipucu": "Tarim sektorundeki dis aruk veya dis alim giderlerini azaltacak bir yontem dusunun.",
+      "aciklama": "Dogru cevap b secenegidir cunku organik atikların gubreye donusmesi tarımda disaridan gubre alimini ve maliyetleri dusurur. Yaygin hata ise sadece plastik ve cam uzerine cozum uretmektir.",
+      "bilissel": "uygulama",
       "secenekler": {
-        "a": "İkincil ham madde kullanımı yeni ham maddeye duyulan ihtiyacı azaltabilir.",
-        "b": "İkincil ham madde kullanımı yeni ham maddeye duyulan ihtiyacı hiç etkilemez.",
-        "c": "İkincil ham madde kullanımı yeni ham maddeye duyulan ihtiyacı daima artırır."
+        "a": "Sadece kirtasiye malzemelerinin geri donusumune yonelik seminerler duzenlemek",
+        "b": "Semt pazarlarindaki sebze meyve artiklarini toplayip yerel ciftciler icin organik gubre uretim tesisi kurmak",
+        "c": "Sehirdeki tum cam siseleri kirarak deniz dolgu malzemesi olarak kullanmak",
+        "d": "Her eve sadece metal icecek kutulari dagitmak"
       },
-      "dogru": "a",
-      "median_time_s": 30,
-      "ipucu": "Seçeneklerde değişen sözcüğe dikkat et.",
+      "dogru": "b",
       "id": "s08.fen.u06.k11.orta.2",
       "kaynak": "YZ taslağı (kazanım: F.8.6.4.4)",
       "zorluk": "orta"
     },
     {
-      "soru": "Bu örnek en çok hangi başlıkla ilgilidir? Bir tesis 60 tonluk ihtiyacının 20 tonunu geri kazanımla karşılarsa kalan ihtiyaç 40 ton olur.",
+      "soru": "Bir metal geri donusum tesisinin yillik raporuna gore, hurda alim maliyeti yeni maden cikarim maliyetinden yuzde seksen daha dusuktur. Arastirma verilerini kullanan bir yerel yonetim, bu durumdan yararlanmak icin asagidaki cozumlerden hangisini uygulamalidir?",
+      "median_time_s": 85,
+      "ipucu": "Uretim maliyetini dusuren hammadde kaynaklarina yonelin.",
+      "aciklama": "Dogru cevap c secenegidir cunku metal hurda toplamak yeni maden arama ve cikarim maliyetlerini dusurerek ekonomiye katki saglar. Yanlis secenekler maliyeti artiran veya geri donusumle ilgisi olmayan adimlardir.",
+      "bilissel": "analiz",
       "secenekler": {
-        "a": "Geri dönüşüm ekonomisi",
-        "b": "Kaynakların sürdürülebilirliği",
-        "c": "İklim değişikliği"
+        "a": "Sanayi bolgelerine yeni maden ocaklari acmak icin ruhsat vermek",
+        "b": "Metal urunlerin uzerine ek vergi koyarak tuketimi artirmak",
+        "c": "Fabrikalarin yakinina metal hurda toplama merkezleri kurup tesvik saglamak",
+        "d": "Butun metal esyalari sehir disindaki bos arazilere gommek"
       },
-      "dogru": "a",
-      "median_time_s": 30,
-      "ipucu": "Örneğin hangi kavramı açıkladığını düşün.",
+      "dogru": "c",
       "id": "s08.fen.u06.k11.orta.3",
       "kaynak": "YZ taslağı (kazanım: F.8.6.4.4)",
       "zorluk": "orta"
@@ -46,29 +55,35 @@
   ],
   "kolay_sorular": [
     {
-      "soru": "Eksik sözü seç. İkincil ham madde kullanımı yeni ham maddeye duyulan ihtiyacı ….",
+      "soru": "Asagidakilerden hangisi geri donusumun ülke ekonomisine sagladigi dogrudan katilardan biridir?",
+      "median_time_s": 45,
+      "ipucu": "Dis ulkelerden ham madde satin alma ihtiyacini nasil etkiler?",
+      "aciklama": "Dogru cevap d secenegidir cunku geri donusum ham madde ithalatini azaltir. Diger secenekler ekonomik katki tanimina dogrudan uymamaktadir.",
+      "bilissel": "hatirlama",
       "secenekler": {
-        "a": "azaltabilir",
-        "b": "hiç etkilemez",
-        "c": "daima artırır"
+        "a": "Sehir nufusunun surekli olarak artmasi",
+        "b": "Evselatiklarin miktarinin her gecen gun cogalmasi",
+        "c": "Fabrikalarin calisan sayisini azaltmasi",
+        "d": "Disaridan alinan ham madde maliyetinin dusmesi"
       },
-      "dogru": "a",
-      "median_time_s": 20,
-      "ipucu": "Özetteki ilk bilgiye bak.",
+      "dogru": "d",
       "id": "s08.fen.u06.k11.kolay.1",
       "kaynak": "YZ taslağı (kazanım: F.8.6.4.4)",
       "zorluk": "kolay"
     },
     {
-      "soru": "Hangi örnek özetteki bilgiye uygundur?",
+      "soru": "Geri donusum surecinin ulke ekonomisine katkisi hakkinda arastirma yapan bir ogrenci, hangi sonucun bu katkiyi kanitladigini soyleyebilir?",
+      "median_time_s": 50,
+      "ipucu": "Enerji tasarrufu ve uretim maliyeti iliskisini dusunun.",
+      "aciklama": "Dogru cevap a secenegidir cunku geri donusumlu malzemelerle yapilan uretimde daha az enerji harcanir ve maliyet duser. Yanlis secenekler surecin maliyetini artirici unsurlardir.",
+      "bilissel": "anlama",
       "secenekler": {
-        "a": "Bir tesis 60 tonluk ihtiyacının 20 tonunu geri kazanımla karşılarsa kalan ihtiyaç 20 ton olur.",
-        "b": "Bir tesis 60 tonluk ihtiyacının 20 tonunu geri kazanımla karşılarsa kalan ihtiyaç 40 ton olur.",
-        "c": "Bir tesis 60 tonluk ihtiyacının 20 tonunu geri kazanımla karşılarsa kalan ihtiyaç 80 ton olur."
+        "a": "Geri donusturulen malzemelerle uretim yapildiginda enerji tasarrufu saglanmasi",
+        "b": "Atiklarin sokaklarda uzun sure bekletilmesi",
+        "c": "Yeni urunlerin uretim surecinin daha uzun surmesi",
+        "d": "Belediyelerincop toplama araclarinin sayisini azaltmasi"
       },
-      "dogru": "b",
-      "median_time_s": 20,
-      "ipucu": "Örnekteki sonucu hatırla.",
+      "dogru": "a",
       "id": "s08.fen.u06.k11.kolay.2",
       "kaynak": "YZ taslağı (kazanım: F.8.6.4.4)",
       "zorluk": "kolay"
@@ -77,8 +92,8 @@
   "node_id": "s08.fen.u06.k11",
   "uretim": "llm",
   "dogrulandi": false,
-  "model": "GPT-6",
-  "olusturma": "2026-12-19T16:45:38.782973+00:00",
+  "model": "gemini-3.5-flash-lite",
+  "olusturma": "2026-12-19T18:26:46.841602+00:00",
   "ozet_kaynak": "YZ taslağı (kazanım: F.8.6.4.4)",
   "video": null
 }

@@ -1,44 +1,53 @@
 {
-  "ozet": "Oda sıcaklığında pH değeri 7 olan saf su nötrdür. pH değerleri 3, 7 ve 9 olan üç çözeltiden en asidik olanın pH değeri 3 olur.",
+  "ozet": "pH skalası, maddelerin asitlik veya bazlık derecelerini ölçmemize yarayan 0 ile 14 arasında değişen bir değerler sistemidir. Örneğin limon suyu ekşi tadıyla asitler grubunda yer alırken, sabun kaygan yapısıyla bazlar grubundadır. En sık yapılan hata, pH değeri arttıkça asitlik kuvvetinin de arttığını zannetmektir; oysa skalada 0'a doğru gittikçe asitlik artar.",
   "sorular": [
     {
-      "soru": "Boşluğu hangi ifade tamamlar? pH değerleri 3, 7 ve 9 olan üç çözeltiden en asidik olanın pH değeri … olur.",
+      "soru": "Laboratuvarda yapılan bir deneyde X, Y ve Z sıvılarına pH kağıdı batırılmış ve sırasıyla 3, 7 ve 11 renk değişimleri gözlemlenmiştir. Bu sonuçlara dayanarak öğrencilerden yapılan çıkarımlardan hangisi doğrudur?",
+      "median_time_s": 75,
+      "ipucu": "Nötr maddelerin pH değeri 7'dir, bu değerin altı asit üstü bazdır.",
+      "aciklama": "X maddesi asit, Y maddesi nötr, Z maddesi ise bazdır. Öğrenciler pH 3'ü baz sanma hatasına düşmemelidir çünkü 7'den küçük değerler asitliği gösterir.",
+      "bilissel": "analiz",
       "secenekler": {
-        "a": "3",
-        "b": "7",
-        "c": "9"
+        "a": "X sıvısı asidik özellikte olup kırmızı renk tonu verir.",
+        "b": "Y sıvısı zayıf bazik özellik gösterir.",
+        "c": "Z sıvısı asidik karakterlidir.",
+        "d": "Her üç sıvı da elektriği iletir."
       },
       "dogru": "a",
-      "median_time_s": 35,
-      "ipucu": "Önce verilen durumu incele. Konu: pH ölçeği.",
       "id": "s08.fen.u04.k08.orta.1",
       "kaynak": "YZ taslağı (kazanım: F.8.4.4.4)",
       "zorluk": "orta"
     },
     {
-      "soru": "Hangi ifade doğrudur?",
+      "soru": "Evindeki temizlik malzemelerini inceleyen Defne, amonyağın pH değerinin 12, çamaşır suyunun pH değerinin 13 olduğunu öğrenmiştir. Bu iki maddeyi karşılaştıran Defne hangi çıkarımda bulunmalıdır?",
+      "median_time_s": 60,
+      "ipucu": "Bazlar skalada 7 ile 14 arasında yer alır ve bu aralıkta sayı büyüdükçe bazlık kuvveti artar.",
+      "aciklama": "pH değeri 7'den büyük olan maddeler bazdır ve 14'e yaklaştıkça bazlık kuvveti artar. Çamaşır suyu amonyaktan daha kuvvetli bir bazdır.",
+      "bilissel": "uygulama",
       "secenekler": {
-        "a": "Oda sıcaklığında pH değeri 7 olan saf su baziktir.",
-        "b": "Oda sıcaklığında pH değeri 7 olan saf su asidiktir.",
-        "c": "Oda sıcaklığında pH değeri 7 olan saf su nötrdür."
+        "a": "İki madde de asidik özellik gösterir.",
+        "b": "Amonyağın bazlık kuvveti çamaşır suyundan fazladır.",
+        "c": "Çamaşır suyu daha kuvvetli bir bazdır.",
+        "d": "Her iki madde de nötr maddedir."
       },
       "dogru": "c",
-      "median_time_s": 30,
-      "ipucu": "Seçeneklerde değişen sözcüğe dikkat et.",
       "id": "s08.fen.u04.k08.orta.2",
       "kaynak": "YZ taslağı (kazanım: F.8.4.4.4)",
       "zorluk": "orta"
     },
     {
-      "soru": "Bu örnek en çok hangi başlıkla ilgilidir? pH değerleri 3, 7 ve 9 olan üç çözeltiden en asidik olanın pH değeri 3 olur.",
+      "soru": "Bir miktar saf suyun içerisine damla damla asit eklendiğinde kabın içerisindeki sıvının pH değerinin 7'den küçük değerlere doğru azaldığı gözlenmiştir. Bu durum pH skalası açısından neyi ifade eder?",
+      "median_time_s": 70,
+      "ipucu": "Asit eklenen çözeltilerde hidrojen iyonu derişimi artar ve pH düşer.",
+      "aciklama": "Saf suya asit eklendikçe ortam asidikleşir ve pH skalasında 7'den aşağıya doğru bir hareket gözlenir. Yanlış şıklar pH'ın asit eklenince artacağını varsayar.",
+      "bilissel": "analiz",
       "secenekler": {
-        "a": "Fiziksel ve kimyasal değişim",
-        "b": "pH ölçeği",
-        "c": "Hâl değişimi için gereken ısı"
+        "a": "Çözeltinin zamanla bazik özellik kazandığını",
+        "b": "Çözeltinin asitlik derecesinin arttığını",
+        "c": "Maddenin tamamen nötr hale geldiğini",
+        "d": "pH değerinin 14'e doğru yaklaştığını"
       },
       "dogru": "b",
-      "median_time_s": 30,
-      "ipucu": "Örneğin hangi kavramı açıkladığını düşün.",
       "id": "s08.fen.u04.k08.orta.3",
       "kaynak": "YZ taslağı (kazanım: F.8.4.4.4)",
       "zorluk": "orta"
@@ -46,29 +55,35 @@
   ],
   "kolay_sorular": [
     {
-      "soru": "Eksik sözü seç. Oda sıcaklığında pH değeri 7 olan saf su ….",
+      "soru": "Aşağıdaki pH değerlerinden hangisine sahip olan bir madde kesinlikle asidiktir?",
+      "median_time_s": 30,
+      "ipucu": "Asitlerin pH değeri sıfır ile yedi arasındadır.",
+      "aciklama": "pH değeri 0 ile 7 arasında olan maddeler asidiktir. 7 nötr, 7 ile 14 arası ise baziktir.",
+      "bilissel": "hatirlama",
       "secenekler": {
-        "a": "nötrdür",
-        "b": "asidiktir",
-        "c": "baziktir"
+        "a": "12",
+        "b": "7",
+        "c": "4",
+        "d": "10"
       },
-      "dogru": "a",
-      "median_time_s": 20,
-      "ipucu": "Özetteki ilk bilgiye bak.",
+      "dogru": "c",
       "id": "s08.fen.u04.k08.kolay.1",
       "kaynak": "YZ taslağı (kazanım: F.8.4.4.4)",
       "zorluk": "kolay"
     },
     {
-      "soru": "Hangi örnek özetteki bilgiye uygundur?",
+      "soru": "pH skalası ile ilgili olarak aşağıda verilen ifadelerden hangisi doğrudur?",
+      "median_time_s": 40,
+      "ipucu": "Skalanın tam ortasında yer alan 7 sayısı nötrlüğü temsil eder.",
+      "aciklama": "pH skalası 0 ile 14 arasında değer alır ve 7 sayısı nötr maddeleri gösterir. Diğer seçenekler skaladaki değerlerin yanlış tanımlarıdır.",
+      "bilissel": "anlama",
       "secenekler": {
-        "a": "pH değerleri 3, 7 ve 9 olan üç çözeltiden en asidik olanın pH değeri 7 olur.",
-        "b": "pH değerleri 3, 7 ve 9 olan üç çözeltiden en asidik olanın pH değeri 9 olur.",
-        "c": "pH değerleri 3, 7 ve 9 olan üç çözeltiden en asidik olanın pH değeri 3 olur."
+        "a": "Skala 0 ile 10 arasında değer alır.",
+        "b": "pH değeri 7 olan maddeler nötrdür.",
+        "c": "Tüm asitlerin pH değeri 7'den büyüktür.",
+        "d": "Bazların pH değeri sıfırdır."
       },
-      "dogru": "c",
-      "median_time_s": 20,
-      "ipucu": "Örnekteki sonucu hatırla.",
+      "dogru": "b",
       "id": "s08.fen.u04.k08.kolay.2",
       "kaynak": "YZ taslağı (kazanım: F.8.4.4.4)",
       "zorluk": "kolay"
@@ -77,8 +92,8 @@
   "node_id": "s08.fen.u04.k08",
   "uretim": "llm",
   "dogrulandi": false,
-  "model": "GPT-6",
-  "olusturma": "2026-12-19T16:45:38.746415+00:00",
+  "model": "gemini-3.5-flash-lite",
+  "olusturma": "2026-12-19T18:20:08.350453+00:00",
   "ozet_kaynak": "YZ taslağı (kazanım: F.8.4.4.4)",
   "video": null
 }

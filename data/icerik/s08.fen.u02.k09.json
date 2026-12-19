@@ -1,44 +1,53 @@
 {
-  "ozet": "Mutasyon ile modifikasyonu ayırmak için önce kalıtsal materyalin değişimine bakılır. Antrenmanla kasların gelişmesi modifikasyon örneğidir.",
+  "ozet": "Canlıların kalıtsal yapısında meydana gelen değişimler yaşamımızı ve çeşitliliği etkiler. Mutasyon kalıcı olup gen yapısını değiştirirken, modifikasyon sadece dış görünüşte ortaya çıkarak kalıtsal olmaz. Öğrenciler genellikle her geçici değişimin kalıtsal olduğunu düşünerek bu iki kavramı karıştırırlar.",
   "sorular": [
     {
-      "soru": "Boşluğu hangi ifade tamamlar? Antrenmanla kasların gelişmesi … örneğidir.",
+      "soru": "Bir bitki türü karanlık ortamda beyaz çiçek açarken aydınlık ortamda kırmızı çiçek açmaktadır. Bu durum genlerin işleyişindeki değişimi gösterir ve bitki tekrar karanlığa alınırsa beyaz çiçek açmaya devam eder.",
+      "median_time_s": 75,
+      "ipucu": "Çevrenin etkisiyle ortaya çıkan ve kalıtsal olmayan değişimleri düşünün.",
+      "aciklama": "Doğru cevap b seçeneğidir çünkü verilen olay bir modifikasyondur ve kalıtsal değildir. A seçeneği mutasyon tanımıdır, ancak bu olayda DNA diziliminde kalıcı bir bozulma yoktur.",
+      "bilissel": "uygulama",
       "secenekler": {
-        "a": "DNA dizisinin silinmesi",
-        "b": "mutasyon",
-        "c": "modifikasyon"
+        "a": "DNA'nın nükleotid diziliminde kalıcı hasar oluşmuştur",
+        "b": "Çevresel faktörler genlerin işleyişini geçici olarak değiştirmiştir",
+        "c": "Yalnızca üreme hücrelerinde meydana gelerek sonraki nesle aktarılır",
+        "d": "Canlının kromozom sayısında kalıcı bir artış meydana gelmiştir"
       },
-      "dogru": "c",
-      "median_time_s": 35,
-      "ipucu": "Önce verilen durumu incele. Konu: Genetik ve çevresel değişim.",
+      "dogru": "b",
       "id": "s08.fen.u02.k09.orta.1",
       "kaynak": "YZ taslağı (kazanım: F.8.2.3.3)",
       "zorluk": "orta"
     },
     {
-      "soru": "Hangi ifade doğrudur?",
+      "soru": "Aşağıdaki tabloda K ve L canlılarında meydana gelen bazı değişimler verilmiştir. K olayı sonucunda canlının üreme hücreleri etkilenmiş ve bu durum sonraki yavrulara da aktarılmıştır. L olayı ise sadece o canlıda gözlenmiş, yavrularına geçmemiştir.",
+      "median_time_s": 90,
+      "ipucu": "Yavrulara aktarılma durumu bize genetik materyaldeki kalıcı değişimi verir.",
+      "aciklama": "Doğru cevap c seçeneğidir çünkü yavrulara aktarılan değişim mutasyondur. L olayı ise yavrulara geçmediği için modifikasyon örneğidir.",
+      "bilissel": "analiz",
       "secenekler": {
-        "a": "Mutasyon ile modifikasyonu ayırmak için önce ortamın rengine bakılır.",
-        "b": "Mutasyon ile modifikasyonu ayırmak için önce kalıtsal materyalin değişimine bakılır.",
-        "c": "Mutasyon ile modifikasyonu ayırmak için önce canlının yaşına bakılır."
+        "a": "Her iki olay da DNA'nın nükleotid dizilimini kalıcı olarak değiştirir",
+        "b": "K olayı modifikasyon, L olayı ise mutasyon örneği olarak kabul edilir",
+        "c": "K olayı gen yapısını değiştiren mutasyon, L olayı işleyişi değiştiren modifikasyondur",
+        "d": "Her iki olay da sadece çevresel etkenlerle oluşur ve nesilden nesile aktarılmaz"
       },
-      "dogru": "b",
-      "median_time_s": 30,
-      "ipucu": "Seçeneklerde değişen sözcüğe dikkat et.",
+      "dogru": "c",
       "id": "s08.fen.u02.k09.orta.2",
       "kaynak": "YZ taslağı (kazanım: F.8.2.3.3)",
       "zorluk": "orta"
     },
     {
-      "soru": "Bu örnek en çok hangi başlıkla ilgilidir? Antrenmanla kasların gelişmesi modifikasyon örneğidir.",
+      "soru": "Aşağıdaki durumlardan hangisi mutasyon ve modifikasyon arasındaki temel farkı en doğru şekilde ifade eder?",
+      "median_time_s": 60,
+      "ipucu": "Kalıtsallık ve gen yapısındaki değişim odaklı düşünmelisiniz.",
+      "aciklama": "Doğru cevap a seçeneğidir çünkü mutasyon DNA'nın yapısını değiştirip kalıcı olurken, modifikasyon işleyişi değiştirip geçici olabilir. Diğer seçenekler iki kavramın ortak özelliklerini yanlış veya eksik vermektedir.",
+      "bilissel": "analiz",
       "secenekler": {
-        "a": "Genetik ve çevresel değişim",
-        "b": "Çevreye uyum",
-        "c": "Biyoteknolojide etik"
+        "a": "Mutasyon gen yapısını değiştirip kalıcı olurken modifikasyon işleyişi etkiler",
+        "b": "Modifikasyon üreme hücrelerinde gerçekleşirken mutasyon vücut hücrelerindedir",
+        "c": "Mutasyonlar sadece sıcaklık etkisiyle oluşurken modifikasyonlar radyasyonla olur",
+        "d": "Modifikasyonlar sonraki nesillere aktarılırken mutasyonlar asla aktarılmaz"
       },
       "dogru": "a",
-      "median_time_s": 30,
-      "ipucu": "Örneğin hangi kavramı açıkladığını düşün.",
       "id": "s08.fen.u02.k09.orta.3",
       "kaynak": "YZ taslağı (kazanım: F.8.2.3.3)",
       "zorluk": "orta"
@@ -46,29 +55,35 @@
   ],
   "kolay_sorular": [
     {
-      "soru": "Eksik sözü seç. Mutasyon ile modifikasyonu ayırmak için önce … bakılır.",
+      "soru": "Aşağıdakilerden hangisi mutasyon örneğidir?",
+      "median_time_s": 40,
+      "ipucu": "Kalıtsal olan ve DNA'da kalıcı değişiklik yaratan durumu bulunuz.",
+      "aciklama": "Doğru cevap d seçeneğidir çünkü down sendromu bir mutasyon sonucudur. Diğer seçenekler sıcaklık veya beslenmeye bağlı geçici değişimlerdir.",
+      "bilissel": "hatirlama",
       "secenekler": {
-        "a": "kalıtsal materyalin değişimine",
-        "b": "ortamın rengine",
-        "c": "canlının yaşına"
+        "a": "Haltercilerin kaslarının çok çalışarak gelişmesi",
+        "b": "Ortam sıcaklığına göre bitkinin farklı renk açması",
+        "c": "Karasinek larvalarının farklı sıcaklıkta kanat açması",
+        "d": "İnsanlarda görülen kalıtsal yapısal bozukluklar"
       },
-      "dogru": "a",
-      "median_time_s": 20,
-      "ipucu": "Özetteki ilk bilgiye bak.",
+      "dogru": "d",
       "id": "s08.fen.u02.k09.kolay.1",
       "kaynak": "YZ taslağı (kazanım: F.8.2.3.3)",
       "zorluk": "kolay"
     },
     {
-      "soru": "Hangi örnek özetteki bilgiye uygundur?",
+      "soru": "Spor yapan bir kişinin kaslarının gelişmesi ve bu özelliğin çocuklarına aktarılmaması hangi kavramla açıklanır?",
+      "median_time_s": 45,
+      "ipucu": "Sadece dış görünüşte olan ve yavrulara geçmeyen değişimdir.",
+      "aciklama": "Doğru cevap a seçeneğidir çünkü sporla gelişen kas yapısı modifikasyondur ve kalıtsal değildir. Mutasyon seçeneği yanlış bir çeldiricidir.",
+      "bilissel": "anlama",
       "secenekler": {
-        "a": "Antrenmanla kasların gelişmesi mutasyon örneğidir.",
-        "b": "Antrenmanla kasların gelişmesi modifikasyon örneğidir.",
-        "c": "Antrenmanla kasların gelişmesi DNA dizisinin silinmesi örneğidir."
+        "a": "Modifikasyon",
+        "b": "Mutasyon",
+        "c": "Adaptasyon",
+        "d": "Varyasyon"
       },
-      "dogru": "b",
-      "median_time_s": 20,
-      "ipucu": "Örnekteki sonucu hatırla.",
+      "dogru": "a",
       "id": "s08.fen.u02.k09.kolay.2",
       "kaynak": "YZ taslağı (kazanım: F.8.2.3.3)",
       "zorluk": "kolay"
@@ -77,8 +92,8 @@
   "node_id": "s08.fen.u02.k09",
   "uretim": "llm",
   "dogrulandi": false,
-  "model": "GPT-6",
-  "olusturma": "2026-12-19T16:45:38.714181+00:00",
+  "model": "gemini-3.5-flash-lite",
+  "olusturma": "2026-12-19T18:14:06.018139+00:00",
   "ozet_kaynak": "YZ taslağı (kazanım: F.8.2.3.3)",
   "video": null
 }

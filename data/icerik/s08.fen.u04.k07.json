@@ -1,44 +1,53 @@
 {
-  "ozet": "Ortamın asitliğine göre renk değiştiren maddelere ayraç denir. Mor lahana suyunun farklı ortamlarda farklı renk alması onun ayraç olarak kullanılabileceğini gösterir.",
+  "ozet": "Doğal ayraçlar, asit veya baz maddelerle karşılaştıklarında renk değiştirerek bu maddeleri tanımamızı sağlayan doğadaki renkli maddelerdir. Örneğin, kırmızı lahananın suyu asidik ortamda pembeleşirken bazik ortamda yeşil renk alır. En sık yapılan hata, her renkli bitki suyunun asit ve bazda aynı renk değişimini göstereceğini düşünmektir.",
   "sorular": [
     {
-      "soru": "Boşluğu hangi ifade tamamlar? Mor lahana suyunun farklı ortamlarda farklı renk alması onun … gösterir.",
+      "soru": "Zeynep, evde hazırladığı kırmızı lahana suyunu iki eşit parçaya bölerek birinci kaba limon suyu, ikinci kaba ise sabunlu su damlatmıştır. Limon suyu damlattığı kabın pembe, sabunlu su damlattığı kabın ise yeşil renge döndüğünü gözlemlemiştir. Bu deneyde kırmızı lahana suyunun işlevi nedir?",
+      "median_time_s": 50,
+      "ipucu": "Maddelerin asit mi baz mı olduğunu rengine bakarak ayırt etmeyi sağlayan maddeleri düşün.",
+      "aciklama": "Doğru cevap b seçeneğidir çünkü kırmızı lahana suyu renk değiştirerek asit ve bazları ayırt etmemizi sağlayan doğal bir ayraç görevi görmüştür. Yanlış şıklarda ise bu maddelerin çözücü veya nötrleştirici olduğu söylenmiştir ki bunlar renk değişimi olayını açıklamaz.",
+      "bilissel": "uygulama",
       "secenekler": {
-        "a": "mutlaka nötr olduğunu",
-        "b": "elektrik ürettiğini",
-        "c": "ayraç olarak kullanılabileceğini"
+        "a": "Ortamdaki suyu buharlaştırarak maddeleri ayrıştırmak",
+        "b": "Maddelerin asit veya baz olduğunu rengine bakarak anlamak",
+        "c": "Asit ve bazları birbiriyle karıştırarak etkisiz hale getirmek",
+        "d": "Maddelerin elektrik akımını iletip iletmediğini test etmek"
       },
-      "dogru": "c",
-      "median_time_s": 35,
-      "ipucu": "Önce verilen durumu incele. Konu: Doğal ayraçlar.",
+      "dogru": "b",
       "id": "s08.fen.u04.k07.orta.1",
       "kaynak": "YZ taslağı (kazanım: F.8.4.4.3)",
       "zorluk": "orta"
     },
     {
-      "soru": "Hangi ifade doğrudur?",
+      "soru": "Aşağıdaki tabloda bazı doğal malzemelerin asit ve baz çözeltilerindeki renk değişimleri verilmiştir. Malzeme Asit Rengi Baz Rengi Çilek Suyu Kırmızı Sarı Üzüm Suyu Açık Pembe Koyu Yeşil Karalahana Suyu Kırmızı Mavi Bu tabloya göre, mutfakta bulunan çilek, üzüm ve karalahana suları için ortak olan özellik aşağıdakilerden hangisidir?",
+      "median_time_s": 65,
+      "ipucu": "Tabloda verilen tüm maddelerin asit ve bazlarda farklı renkler almasına dikkat et.",
+      "aciklama": "Doğru cevap c seçeneğidir çünkü tablodaki tüm bitki suları asit ve bazlarda farklı renkler vererek doğal ayraç olarak kullanılabilmektedir. En yaygın yanlış ise bunların doğrudan asit veya baz olduğunun sanılmasıdır; oysa bunlar sadece ayraçtır.",
+      "bilissel": "analiz",
       "secenekler": {
-        "a": "Ortamın asitliğine göre renk değiştiren maddelere yalıtkan denir.",
-        "b": "Ortamın asitliğine göre renk değiştiren maddelere ayraç denir.",
-        "c": "Ortamın asitliğine göre renk değiştiren maddelere iletken denir."
+        "a": "Kendi başlarına güçlü birer bazik madde olmaları",
+        "b": "Asitlerle birleştiğinde ortamı tamamen nötrleştirmeleri",
+        "c": "Farklı ortamlarda renk değiştirerek ayıraç özelliği göstermeleri",
+        "d": "Sadece bazik ortamlarda renk verip asitlerde renksiz kalmaları"
       },
-      "dogru": "b",
-      "median_time_s": 30,
-      "ipucu": "Seçeneklerde değişen sözcüğe dikkat et.",
+      "dogru": "c",
       "id": "s08.fen.u04.k07.orta.2",
       "kaynak": "YZ taslağı (kazanım: F.8.4.4.3)",
       "zorluk": "orta"
     },
     {
-      "soru": "Bu örnek en çok hangi başlıkla ilgilidir? Mor lahana suyunun farklı ortamlarda farklı renk alması onun ayraç olarak kullanılabileceğini gösterir.",
+      "soru": "Kerem, mutfakta bulduğu bazı bitkileri kullanarak kendi doğal ayracını yapmak istemektedir. Doğal ayraç yapımında kullanılacak malzemenin en önemli özelliği hangi seçenekte doğru verilmiştir?",
+      "median_time_s": 45,
+      "ipucu": "Ayraçların asıl görevinin ne olduğunu hatırla.",
+      "aciklama": "Doğru cevap d seçeneğidir çünkü bir maddenin ayraç olabilmesi için asit ve baz çözeltilerinde farklı renkler vermesi gerekir. Yanlış cevaplarda ise sadece güzel koku vermesi veya suda çözünmesi gibi ayırt edici olmayan özellikler vurgulanmıştır.",
+      "bilissel": "uygulama",
       "secenekler": {
-        "a": "Asitlerin yüzeylere etkisi",
-        "b": "Günlük hayatta asit ve baz",
-        "c": "Doğal ayraçlar"
+        "a": "Suda çözündüğünde asitli içecekler gibi gaz kabarcıkları çıkarması",
+        "b": "Tadının ekşi olması ve yemeklere lezzet katması",
+        "c": "Sadece saf su içinde bekletildiğinde parlak renk vermesi",
+        "d": "Asit ve baz çözeltilerinde birbirinden farklı renkler alması"
       },
-      "dogru": "c",
-      "median_time_s": 30,
-      "ipucu": "Örneğin hangi kavramı açıkladığını düşün.",
+      "dogru": "d",
       "id": "s08.fen.u04.k07.orta.3",
       "kaynak": "YZ taslağı (kazanım: F.8.4.4.3)",
       "zorluk": "orta"
@@ -46,29 +55,35 @@
   ],
   "kolay_sorular": [
     {
-      "soru": "Eksik sözü seç. Ortamın asitliğine göre renk değiştiren maddelere … denir.",
+      "soru": "Günlük hayatta evde bulunan bazı sebze ve meyvelerin suları asit veya baz varlığında renk değiştirebilir. Bu maddelere ne ad verilir?",
+      "median_time_s": 30,
+      "ipucu": "Asit ve bazları birbirinden 'ayırmamızı' sağlayan maddelerdir.",
+      "aciklama": "Doğru cevap a seçeneğidir çünkü asit ve bazları ayırt etmemizi sağlayan maddelere ayraç (indikatör) denir. Yanlış şıklar ise çözücü veya lezzet verici gibi farklı kavramlardır.",
+      "bilissel": "hatirlama",
       "secenekler": {
-        "a": "yalıtkan",
-        "b": "ayraç",
-        "c": "iletken"
+        "a": "Ayraç",
+        "b": "Çözücü",
+        "c": "Nötr Madde",
+        "d": "Tuz"
       },
-      "dogru": "b",
-      "median_time_s": 20,
-      "ipucu": "Özetteki ilk bilgiye bak.",
+      "dogru": "a",
       "id": "s08.fen.u04.k07.kolay.1",
       "kaynak": "YZ taslağı (kazanım: F.8.4.4.3)",
       "zorluk": "kolay"
     },
     {
-      "soru": "Hangi örnek özetteki bilgiye uygundur?",
+      "soru": "Aşağıdakilerden hangisi günlük hayatta karşılaşılan ve doğal bir ayraç olarak kullanılabilen bir malzemedir?",
+      "median_time_s": 35,
+      "ipucu": "Mutfakta salatalarda veya yemeklerde kullanılan mor renkli sebzeyi düşün.",
+      "aciklama": "Doğru cevap c seçeneğidir çünkü kırmızı lahana suyu yapısındaki maddeler sayesinde doğal bir ayraçtır. Plastik kaşık, metal çatal ve cam bardak ise asit-baz ayracı olarak kullanılmaz.",
+      "bilissel": "anlama",
       "secenekler": {
-        "a": "Mor lahana suyunun farklı ortamlarda farklı renk alması onun mutlaka nötr olduğunu gösterir.",
-        "b": "Mor lahana suyunun farklı ortamlarda farklı renk alması onun ayraç olarak kullanılabileceğini gösterir.",
-        "c": "Mor lahana suyunun farklı ortamlarda farklı renk alması onun elektrik ürettiğini gösterir."
+        "a": "Plastik kaşık",
+        "b": "Metal çatal",
+        "c": "Kırmızı lahana suyu",
+        "d": "Cam bardak"
       },
-      "dogru": "b",
-      "median_time_s": 20,
-      "ipucu": "Örnekteki sonucu hatırla.",
+      "dogru": "c",
       "id": "s08.fen.u04.k07.kolay.2",
       "kaynak": "YZ taslağı (kazanım: F.8.4.4.3)",
       "zorluk": "kolay"
@@ -77,8 +92,8 @@
   "node_id": "s08.fen.u04.k07",
   "uretim": "llm",
   "dogrulandi": false,
-  "model": "GPT-6",
-  "olusturma": "2026-12-19T16:45:38.745397+00:00",
+  "model": "gemini-3.5-flash-lite",
+  "olusturma": "2026-12-19T18:19:59.361623+00:00",
   "ozet_kaynak": "YZ taslağı (kazanım: F.8.4.4.3)",
   "video": null
 }

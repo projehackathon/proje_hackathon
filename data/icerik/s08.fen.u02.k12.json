@@ -1,44 +1,53 @@
 {
-  "ozet": "Bir yeniliğin yararları kadar olası riskleri de değerlendirilir. Yeni bir tarım ürününde verimle birlikte çevreye etkisini incelemek dengeli bir değerlendirme sağlar.",
+  "ozet": "Biyoteknolojik uygulamalar, canlıların genetik bilgilerini kullanarak insan hayatını kolaylaştıracak ürünler elde etmeyi amaçlayan bilim dalıdır. Örneğin, hastalıklara dayanıklı tarım ürünleri üretilmesi veya şeker hastaları için laboratuvarda insülin hormonu üretilmesi bu alana girer. Bu konuda sık yapılan hata, biyoteknolojinin sadece zararlı genetik değiştirmelerden ibaret olduğunu düşünmek ve sunduğu büyük tıp alanındaki faydaları göz ardı etmektir.",
   "sorular": [
     {
-      "soru": "Boşluğu hangi ifade tamamlar? Yeni bir tarım ürününde verimle birlikte … incelemek dengeli bir değerlendirme sağlar.",
+      "soru": "Bir biyoteknoloji firması, kuraklığa dayanıklı mısır bitkileri üretmek için bir gen aktarım çalışması yapmıştır. Bu çalışmanın sonucunda elde edilen yeni tohumların ekolojik dengeye olası etkileri bilim insanları arasında tartışma konusu olmuştur. Bu durum biyoteknolojik uygulamalarla ilgili hangi ikilemi en iyi açıklar?",
+      "median_time_s": 75,
+      "ipucu": "Uygulamanın kısa vadeli yararları ile uzun vadeli çevresel risklerini bir arada düşünün.",
+      "aciklama": "Doğru cevap a şıkkıdır çünkü tarımsal verimi artırmak yararlı bir yönken ekosisteme zarar verme riski ikilemi oluşturur. Diğer şıklar bu kapsamdaki ana tartışma noktalarını tam olarak yansıtmaz.",
+      "bilissel": "analiz",
       "secenekler": {
-        "a": "reklam süresini",
-        "b": "etiket rengini",
-        "c": "çevreye etkisini"
+        "a": "Gıda üretimini artırma potansiyeli ile doğal çeşitliliğe zarar verme riski arasındaki denge",
+        "b": "Laboratuvar maliyetlerinin yüksek olması ile tarım ürünlerinin fiyatının ucuzlaması",
+        "c": "Sadece laboratuvarda yapılan deneylerin doğada asla geçerli olmaması durumu",
+        "d": "Geleneksel tarım yöntemlerinin modern yöntemlerden her zaman daha üstün olması"
       },
-      "dogru": "c",
-      "median_time_s": 35,
-      "ipucu": "Önce verilen durumu incele. Konu: Biyoteknolojide etik.",
+      "dogru": "a",
       "id": "s08.fen.u02.k12.orta.1",
       "kaynak": "YZ taslağı (kazanım: F.8.2.5.2)",
       "zorluk": "orta"
     },
     {
-      "soru": "Hangi ifade doğrudur?",
+      "soru": "Aşağıdaki tabloda bazı biyoteknolojik uygulamalar ve bunların tartışılan yönleri verilmiştir. Buna göre hangi eşleştirme doğru bir ikilemi vurgulamaktadır? Tablo: 1. Uygulama: Genetiği değiştirilmiş bakterilerle plastik atıkların yok edilmesi. 2. Uygulama: Klonlama çalışmaları.",
+      "median_time_s": 80,
+      "ipucu": "Her uygulamanın insanlığa sunduğu çözümün yanı sıra getirdiği etik veya çevresel soru işaretine odaklanın.",
+      "aciklama": "Doğru cevap b şıkkıdır çünkü plastik atıkların yok edilmesi çevre kirliliğini azaltırken yeni bakterilerin doğaya salınması ekolojik riskleri tartışmaya açar. Yanlış şıklar ise olumlu ya da olumsuz yönleri yanlış yorumlamaktadır.",
+      "bilissel": "uygulama",
       "secenekler": {
-        "a": "Bir yeniliğin yararları kadar yalnızca adı de değerlendirilir.",
-        "b": "Bir yeniliğin yararları kadar yalnızca rengi de değerlendirilir.",
-        "c": "Bir yeniliğin yararları kadar olası riskleri de değerlendirilir."
+        "a": "1. uygulama sadece ekonomik zarara yol açar, 2. uygulama tamamen faydasızdır.",
+        "b": "1. uygulama çevre temizliği sağlarken ekolojik riskler doğurabilir, 2. uygulama ise biyoetik tartışmalara yol açar.",
+        "c": "Her iki uygulama da hiçbir tartışma yaratmadan doğrudan tüm sorunları çözer.",
+        "d": "1. uygulama sadece tıp alanında kullanılır, 2. uygulama ise tarımda verimi düşürür."
       },
-      "dogru": "c",
-      "median_time_s": 30,
-      "ipucu": "Seçeneklerde değişen sözcüğe dikkat et.",
+      "dogru": "b",
       "id": "s08.fen.u02.k12.orta.2",
       "kaynak": "YZ taslağı (kazanım: F.8.2.5.2)",
       "zorluk": "orta"
     },
     {
-      "soru": "Bu örnek en çok hangi başlıkla ilgilidir? Yeni bir tarım ürününde verimle birlikte çevreye etkisini incelemek dengeli bir değerlendirme sağlar.",
+      "soru": "Gen tedavisi yöntemiyle kalıtsal bir hastalığın genetik olarak düzeltilmesi amaçlanmaktadır. Ancak bu teknolojinin gelecekte sadece zengin kesimin erişebileceği bir lüks haline gelebileceği endişesi, toplumsal eşitsizlik tartışmalarını beraberinde getirmektedir. Bu senaryo aşağıdaki durumlardan hangisini kanıtlar?",
+      "median_time_s": 70,
+      "ipucu": "Bilimsel gelişmelerin sadece teknik değil, sosyal boyutları da olduğunu unutmayın.",
+      "aciklama": "Doğru cevap c şıkkıdır çünkü biyoteknolojik gelişmelerin yararlı yönlerinin yanında toplumsal ve etik tartışmalar da barındırdığını gösterir. Diğer seçenekler metnin ana fikriyle uyuşmamaktadır.",
+      "bilissel": "analiz",
       "secenekler": {
-        "a": "Çevreye uyum",
-        "b": "Temas alanı",
-        "c": "Biyoteknolojide etik"
+        "a": "Biyoteknolojik uygulamaların insan sağlığına hiçbir zaman olumlu katkı sunmadığını",
+        "b": "Gen tedavisinin yalnızca bitkiler üzerinde başarılı sonuçlar verdiğini",
+        "c": "Bilimsel gelişmelerin hayat kurtarıcı yönleriyle birlikte toplumsal adalet gibi etik ikilemler de doğurabileceğini",
+        "d": "Her yeni buluşun otomatik olarak dünyadaki tüm hastalıkları tamamen yok ettiğini"
       },
       "dogru": "c",
-      "median_time_s": 30,
-      "ipucu": "Örneğin hangi kavramı açıkladığını düşün.",
       "id": "s08.fen.u02.k12.orta.3",
       "kaynak": "YZ taslağı (kazanım: F.8.2.5.2)",
       "zorluk": "orta"
@@ -46,29 +55,35 @@
   ],
   "kolay_sorular": [
     {
-      "soru": "Eksik sözü seç. Bir yeniliğin yararları kadar … de değerlendirilir.",
+      "soru": "Aşağıdakilerden hangisi biyoteknolojik uygulamaların insanlık için yararlı yönlerine örnek olarak gösterilebilir?",
+      "median_time_s": 45,
+      "ipucu": "Hastalıkların tedavisinde veya besin üretiminde sağlanan kolaylıkları düşünün.",
+      "aciklama": "Doğru cevap d şıkkıdır çünkü insülin üretimi tıp ve eczacılıkta hayat kurtaran yararlı bir uygulamadır. Diğer seçenekler yararlı yönleri kapsamaz.",
+      "bilissel": "anlama",
       "secenekler": {
-        "a": "yalnızca adı",
-        "b": "yalnızca rengi",
-        "c": "olası riskleri"
+        "a": "Doğal türlerin yok olmasına sebep olan bilinçsiz avlanma",
+        "b": "Laboratuvarlarda güvenlik önlemlerinin tamamen kaldırılması",
+        "c": "Tarım arazilerinin yanlış sulama nedeniyle tuzlanması",
+        "d": "Şeker hastaları için bakteriler aracılığıyla insülin hormonu üretilmesi"
       },
-      "dogru": "c",
-      "median_time_s": 20,
-      "ipucu": "Özetteki ilk bilgiye bak.",
+      "dogru": "d",
       "id": "s08.fen.u02.k12.kolay.1",
       "kaynak": "YZ taslağı (kazanım: F.8.2.5.2)",
       "zorluk": "kolay"
     },
     {
-      "soru": "Hangi örnek özetteki bilgiye uygundur?",
+      "soru": "Biyoteknolojik çalışmalar yapılırken karşılaşılan durumların hem olumlu hem de olumsuz yönleri bulunabilir. Aşağıdakilerden hangisi bu alanda tartışılabilecek olumsuz veya riskli durumlardan biridir?",
+      "median_time_s": 40,
+      "ipucu": "Uygulamaların doğada yaratabileceği beklenmeyen tehlikeleri arayın.",
+      "aciklama": "Doğru cevap a şıkkıdır çünkü genetiği değiştirilmiş organizmaların hedef dışı yararlı böceklere zarar verme riski sıkça tartışılan olumsuz bir yöndür. Diğer şıklar olumlu yönleri ifade eder.",
+      "bilissel": "hatirlama",
       "secenekler": {
-        "a": "Yeni bir tarım ürününde verimle birlikte çevreye etkisini incelemek dengeli bir değerlendirme sağlar.",
-        "b": "Yeni bir tarım ürününde verimle birlikte etiket rengini incelemek dengeli bir değerlendirme sağlar.",
-        "c": "Yeni bir tarım ürününde verimle birlikte reklam süresini incelemek dengeli bir değerlendirme sağlar."
+        "a": "GDO'lu bitkilerin zararlı böceklere karşı dirençli olurken hedef dışı canlılara da zarar verme riski",
+        "b": "Atıkların geri dönüştürülerek doğanın korunmasına katkı sağlanması",
+        "c": "Tıbbi ilaç üretim maliyetlerinin düşmesi ve tedaviye erişimin kolaylaşması",
+        "d": "Kuraklığa dayanıklı bitkilerle gıda krizlerinin önlenmeye çalışılması"
       },
       "dogru": "a",
-      "median_time_s": 20,
-      "ipucu": "Örnekteki sonucu hatırla.",
       "id": "s08.fen.u02.k12.kolay.2",
       "kaynak": "YZ taslağı (kazanım: F.8.2.5.2)",
       "zorluk": "kolay"
@@ -77,8 +92,8 @@
   "node_id": "s08.fen.u02.k12",
   "uretim": "llm",
   "dogrulandi": false,
-  "model": "GPT-6",
-  "olusturma": "2026-12-19T16:45:38.721370+00:00",
+  "model": "gemini-3.5-flash-lite",
+  "olusturma": "2026-12-19T18:14:59.579703+00:00",
   "ozet_kaynak": "YZ taslağı (kazanım: F.8.2.5.2)",
   "video": null
 }

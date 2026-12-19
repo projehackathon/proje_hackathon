@@ -1,44 +1,53 @@
 {
-  "ozet": "Aynı işaretli elektrik yükleri birbirini iter. Biri pozitif diğeri negatif yüklü iki küçük küre arasında çekme gözlenir.",
+  "ozet": "Maddeleri oluşturan atomlarda artı ve eksi olmak üzere iki tür elektrik yükü bulunur. Örneğin yün kumaşa sürtülen plastik cetvelin kağıt parçalarını çekmesi bu yüklerin etkileşimidir. Sık yapılan bir hata, sadece artı yüklerin hareket edebileceğini düşünmektir; oysa günlük hayatta elektrik yüklerinin hareketini genellikle eksi yüklü elektronlar sağlar.",
   "sorular": [
     {
-      "soru": "Boşluğu hangi ifade tamamlar? Biri pozitif diğeri negatif yüklü iki küçük küre arasında … gözlenir.",
+      "soru": "Laboratuvarda yapılan bir deneyde, ipek kumaşa sürtüldüğü için artı yükle yüklenen K çubuğu ile eksi yükle yüklenen L çubuğu birbirine yaklaştırıldığında aralarındaki itme veya çekme kuvveti gözlemleniyor. Buna göre K ve L çubuklarının birbirine uyguladığı kuvvet ile ilgili aşağıdakilerden hangisi doğrudur?",
+      "median_time_s": 50,
+      "ipucu": "Zıt cins elektrik yüklerinin birbirine nasıl kuvvet uyguladığını hatırlayınız.",
+      "aciklama": "K çubuğu artı, L çubuğu eksi yüklü olduğu için farklı cins yükler birbirini çeker. Yaygın yanlış, sadece aynı cins yüklerin kuvvet uygulayabileceğini sanmaktır.",
+      "bilissel": "uygulama",
       "secenekler": {
-        "a": "çekme",
-        "b": "itme",
-        "c": "sıfır etkileşim"
+        "a": "Birbirlerine itme kuvveti uygularlar.",
+        "b": "Birbirlerine çekme kuvveti uygularlar.",
+        "c": "Aralarında herhangi bir elektriksel kuvvet oluşmaz.",
+        "d": "Önce iter, temas ettikten sonra çekerler."
       },
-      "dogru": "a",
-      "median_time_s": 35,
-      "ipucu": "Önce verilen durumu incele. Konu: Yüklerin etkileşimi.",
+      "dogru": "b",
       "id": "s08.fen.u07.k02.orta.1",
       "kaynak": "YZ taslağı (kazanım: F.8.7.1.2)",
       "zorluk": "orta"
     },
     {
-      "soru": "Hangi ifade doğrudur?",
+      "soru": "Özdeş üç iletken küreden K küresi artı, L küresi eksi ve M küresi ise nötrdür. Bu küreler ikişerli olarak yalıtkan saplarından tutulup birbirine dokundurulup ayrılıyor. Deney sonuçlarında K ve M kürelerinin birbirini ittiği gözlemleniyor. Buna göre M küresinin son yük cinsi hakkında ne söylenebilir?",
+      "median_time_s": 65,
+      "ipucu": "Dokunma ile elektriklenme sonucunda cisimlerin aynı cins yükle yüklendiğini unutmayın.",
+      "aciklama": "K ve M birbirini ittiğine göre ikisi de aynı cins yüke, yani artı yüke sahiptir. Yanlış cevaplarda ise nötr kalmaya devam ettikleri düşünülmektedir.",
+      "bilissel": "analiz",
       "secenekler": {
-        "a": "Aynı işaretli elektrik yükleri birbirini çeker.",
-        "b": "Aynı işaretli elektrik yükleri birbirini iter.",
-        "c": "Aynı işaretli elektrik yükleri birbirini etkilemez."
+        "a": "Nötr olmuştur çünkü yük geçişi olmamıştır.",
+        "b": "Eksi yükle yüklenmiştir çünkü L küresinden elektron almıştır.",
+        "c": "Artı yükle yüklenmiştir çünkü K küresi ile aynı cins yükle yüklenmiştir.",
+        "d": "Yükü sürekli değiştiği için kararsız kalmıştır."
       },
-      "dogru": "b",
-      "median_time_s": 30,
-      "ipucu": "Seçeneklerde değişen sözcüğe dikkat et.",
+      "dogru": "c",
       "id": "s08.fen.u07.k02.orta.2",
       "kaynak": "YZ taslağı (kazanım: F.8.7.1.2)",
       "zorluk": "orta"
     },
     {
-      "soru": "Bu örnek en çok hangi başlıkla ilgilidir? Biri pozitif diğeri negatif yüklü iki küçük küre arasında çekme gözlenir.",
+      "soru": "Günlük yaşamda saçımızı plastik tarakla taradığımızda tarağın küçük kağıt parçalarını çektiğini görürüz. Bu olay sırasında tarak ve saç arasında gerçekleşen yük alışverişi göz önüne alındığında, aşağıdaki ifadelerden hangisi bu durumu en iyi açıklar?",
+      "median_time_s": 45,
+      "ipucu": "Sürtünme ile elektriklenmede cisimlerin zıt yüklerle yüklendiğini düşünün.",
+      "aciklama": "Sürtünme ile elektriklenen cisimler zıt cins yüklerle yüklenir ve zıt yükler birbirini çeker. En yaygın hata, sürtünen cisimlerin nötr kaldığını düşünmektir.",
+      "bilissel": "analiz",
       "secenekler": {
-        "a": "Kaynakların sürdürülebilirliği",
-        "b": "Elektriklenme çeşitleri",
-        "c": "Yüklerin etkileşimi"
+        "a": "Tarak ve saç aynı cins elektrik yüküyle yüklenmiştir.",
+        "b": "Tarak ve saç zıt cins elektrik yüküyle yüklenmiştir.",
+        "c": "Tarak nötr kalmış, saç tamamen yükünü kaybetmiştir.",
+        "d": "Sürtünme sadece ısı üretmiş, yük alışverişi olmamıştır."
       },
-      "dogru": "c",
-      "median_time_s": 30,
-      "ipucu": "Örneğin hangi kavramı açıkladığını düşün.",
+      "dogru": "b",
       "id": "s08.fen.u07.k02.orta.3",
       "kaynak": "YZ taslağı (kazanım: F.8.7.1.2)",
       "zorluk": "orta"
@@ -46,29 +55,35 @@
   ],
   "kolay_sorular": [
     {
-      "soru": "Eksik sözü seç. Aynı işaretli elektrik yükleri birbirini ….",
+      "soru": "Aynı cins elektrik yüküne sahip iki balon birbirine yaklaştırıldığında aralarındaki etkileşim nasıl olur?",
+      "median_time_s": 30,
+      "ipucu": "Benzer kutupların mıknatıslarda olduğu gibi birbirine yaklaşırken ne yaptığını düşünün.",
+      "aciklama": "Aynı cins elektrik yükleri (artı-artı veya eksi-eksi) birbirini iter. Yaygın yanlış ise aynı yüklerin birbirini çekeceğinin sanılmasıdır.",
+      "bilissel": "hatirlama",
       "secenekler": {
-        "a": "iter",
-        "b": "etkilemez",
-        "c": "çeker"
+        "a": "Birbirlerini iterler.",
+        "b": "Birbirlerini çekerler.",
+        "c": "Hiçbir etkileşim görülmez.",
+        "d": "Önce çeker, sonra iterler."
       },
       "dogru": "a",
-      "median_time_s": 20,
-      "ipucu": "Özetteki ilk bilgiye bak.",
       "id": "s08.fen.u07.k02.kolay.1",
       "kaynak": "YZ taslağı (kazanım: F.8.7.1.2)",
       "zorluk": "kolay"
     },
     {
-      "soru": "Hangi örnek özetteki bilgiye uygundur?",
+      "soru": "Doğada bulunan temel elektrik yükleri aşağıdakilerin hangisinde doğru olarak verilmiştir?",
+      "median_time_s": 25,
+      "ipucu": "Atomun yapısındaki taneciklerin yük isimlerini hatırlayınız.",
+      "aciklama": "Maddede artı (proton) ve eksi (elektron) olmak üzere iki temel yük bulunur. Yaygın hata sadece tek bir yük türünün var olduğunu sanmaktır.",
+      "bilissel": "anlama",
       "secenekler": {
-        "a": "Biri pozitif diğeri negatif yüklü iki küçük küre arasında çekme gözlenir.",
-        "b": "Biri pozitif diğeri negatif yüklü iki küçük küre arasında itme gözlenir.",
-        "c": "Biri pozitif diğeri negatif yüklü iki küçük küre arasında sıfır etkileşim gözlenir."
+        "a": "Sadece artı yük",
+        "b": "Sadece eksi yük",
+        "c": "Artı ve eksi yük",
+        "d": "Nötr ve sıcak yük"
       },
-      "dogru": "a",
-      "median_time_s": 20,
-      "ipucu": "Örnekteki sonucu hatırla.",
+      "dogru": "c",
       "id": "s08.fen.u07.k02.kolay.2",
       "kaynak": "YZ taslağı (kazanım: F.8.7.1.2)",
       "zorluk": "kolay"
@@ -77,8 +92,8 @@
   "node_id": "s08.fen.u07.k02",
   "uretim": "llm",
   "dogrulandi": false,
-  "model": "GPT-6",
-  "olusturma": "2026-12-19T16:45:38.787687+00:00",
+  "model": "gemini-3.5-flash-lite",
+  "olusturma": "2026-12-19T18:26:59.812759+00:00",
   "ozet_kaynak": "YZ taslağı (kazanım: F.8.7.1.2)",
   "video": null
 }

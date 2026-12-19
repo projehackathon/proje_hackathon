@@ -1,44 +1,53 @@
 {
-  "ozet": "Işığın etkisini araştırırken yalnızca ışık şiddeti değiştirilir. Diğer koşullar aynıysa bir su bitkisinin fotosentez hızını karşılaştırmak için bir dakikada çıkan oksijen miktarı ölçülebilir.",
+  "ozet": "Fotosentez hızı; ışık şiddeti, karbondioksit miktarı ve sıcaklık gibi faktörlere bağlı olarak değişir. Örneğin, evimizdeki saksı bitkisini güneş alan bir pencere önüne koyduğumuzda daha hızlı besin üretir ancak aşırı sıcaklık bu hızı olumsuz etkiler. Sık yapılan bir hata, bitkilerin gece de gündüz olduğu gibi aynı hızda fotosentez yaptığını sanmaktır.",
   "sorular": [
     {
-      "soru": "Boşluğu hangi ifade tamamlar? Diğer koşullar aynıysa bir su bitkisinin fotosentez hızını karşılaştırmak için … ölçülebilir.",
+      "soru": "Bir bitki yetiştiricisi, seradaki domateslerin fotosentez hızını artırmak istemektedir. Seranın sıcaklığını optimum seviyede tutan üretici, aynı zamanda ortama ek karbondioksit gazı vermiştir. Buna göre domateslerin fotosentez hızında nasıl bir değişim beklenir?",
+      "median_time_s": 75,
+      "ipucu": "Karbondioksit miktarındaki artış, diğer şartlar uygunsa üretimi tetikler.",
+      "aciklama": "Ortamdaki karbondioksit miktarının artırılması, fotosentez için gerekli hammaddeyi çoğaltacağı için hızı artırır. Sadece sıcaklığa odaklanmak ise yetersiz kalır.",
+      "bilissel": "uygulama",
       "secenekler": {
-        "a": "masanın boyu",
-        "b": "bir dakikada çıkan oksijen miktarı",
-        "c": "kabın rengi"
+        "a": "Önce artar sonra tamamen durur.",
+        "b": "Sürekli olarak azalır.",
+        "c": "Artış gösterir.",
+        "d": "Hiçbir değişiklik olmaz."
       },
-      "dogru": "b",
-      "median_time_s": 35,
-      "ipucu": "Önce verilen durumu incele. Konu: Fotosentez hızının ölçülmesi.",
+      "dogru": "c",
       "id": "s08.fen.u06.k03.orta.1",
       "kaynak": "YZ taslağı (kazanım: F.8.6.2.2)",
       "zorluk": "orta"
     },
     {
-      "soru": "Hangi ifade doğrudur?",
+      "soru": "Özdeş üç yeşil bitki farklı renkli ışıklar altında bırakılmış ve bir süre sonra üretilen oksijen miktarları ölçülmüştür. Sonuçlar şöyledir: Mor ışık alan bitki 120 mililitre, yeşil ışık alan bitki 30 mililitre, kırmızı ışık alan bitki 110 mililitre oksijen üretmiştir. Bu veriler incelendiğinde hangi sonuca ulaşılır?",
+      "median_time_s": 90,
+      "ipucu": "Bitkiler yeşil rengi yansıttıkları için o renkte fotosentez en azdır.",
+      "aciklama": "Mor ve kırmızı ışıkta fotosentez hızı yüksekken, yeşil ışıkta yansıtma fazla olduğu için hız en düşüktür. Sadece yeşil ışığın en etkili olduğunu söylemek yaygın bir yanılgıdır.",
+      "bilissel": "analiz",
       "secenekler": {
-        "a": "Işığın etkisini araştırırken yalnızca ışık şiddeti değiştirilir.",
-        "b": "Işığın etkisini araştırırken yalnızca su miktarı değiştirilir.",
-        "c": "Işığın etkisini araştırırken yalnızca toprak türü değiştirilir."
+        "a": "Yeşil ışık, fotosentez hızını en çok artıran ışıktır.",
+        "b": "Mor ışık, fotosentez hızında yeşil ışıktan daha etkilidir.",
+        "c": "Işığın rengi fotosentez hızını hiçbir şekilde etkilemez.",
+        "d": "Kırmızı ve yeşil ışıkta üretilen oksijen miktarları eşittir."
       },
-      "dogru": "a",
-      "median_time_s": 30,
-      "ipucu": "Seçeneklerde değişen sözcüğe dikkat et.",
+      "dogru": "b",
       "id": "s08.fen.u06.k03.orta.2",
       "kaynak": "YZ taslağı (kazanım: F.8.6.2.2)",
       "zorluk": "orta"
     },
     {
-      "soru": "Bu örnek en çok hangi başlıkla ilgilidir? Diğer koşullar aynıysa bir su bitkisinin fotosentez hızını karşılaştırmak için bir dakikada çıkan oksijen miktarı ölçülebilir.",
+      "soru": "Bir fen bilimleri laboratuvarında su bitkisi ile yapılan deneyde, lamba bitkiye her dakika 10 cm daha yaklaştırılmıştır. Bu durumda dakikada çıkan kabarcık sayısının önce arttığı, bir süre sonra ise sabit kaldığı gözlemlenmiştir. Bu durumun temel nedeni aşağıdakilerden hangisidir?",
+      "median_time_s": 85,
+      "ipucu": "Işık şiddeti belli bir sınıra geldikten sonra fotosentez hızı doyum noktasına ulaşır.",
+      "aciklama": "Işık şiddeti arttıkça hız artar ancak bitkinin kapasitesi sınırlı olduğu için hız bir süre sonra sabit kalır. Lambanın yaklaşması hızı sonsuza kadar artırmaz.",
+      "bilissel": "analiz",
       "secenekler": {
-        "a": "İklim değişikliği",
-        "b": "Fotosentez hızının ölçülmesi",
-        "c": "Madde döngülerinin önemi"
+        "a": "Bitkinin artık suya ihtiyaç duymaması",
+        "b": "Işık şiddetinin artmasının hızı belli bir yere kadar etkilemesi",
+        "c": "Sıcaklığın sürekli olarak sıfırın altına düşmesi",
+        "d": "Karbondioksit miktarının kendiliğinden tükenmesi"
       },
       "dogru": "b",
-      "median_time_s": 30,
-      "ipucu": "Örneğin hangi kavramı açıkladığını düşün.",
       "id": "s08.fen.u06.k03.orta.3",
       "kaynak": "YZ taslağı (kazanım: F.8.6.2.2)",
       "zorluk": "orta"
@@ -46,29 +55,35 @@
   ],
   "kolay_sorular": [
     {
-      "soru": "Eksik sözü seç. Işığın etkisini araştırırken yalnızca … değiştirilir.",
+      "soru": "Aşağıdaki etkenlerden hangisi fotosentez hızını doğrudan etkileyen faktörlerden biri değildir?",
+      "median_time_s": 40,
+      "ipucu": "Fotosentez için ışık, su ve karbondioksit gereklidir.",
+      "aciklama": "Işık rengi, sıcaklık ve karbondioksit hızı etkiler; ancak ses şiddeti fotosentez için gerekli bir girdi değildir.",
+      "bilissel": "hatirlama",
       "secenekler": {
-        "a": "toprak türü",
-        "b": "ışık şiddeti",
-        "c": "su miktarı"
+        "a": "Işık şiddeti",
+        "b": "Ortamın sıcaklığı",
+        "c": "Ortamdaki ses şiddeti",
+        "d": "Karbondioksit miktarı"
       },
-      "dogru": "b",
-      "median_time_s": 20,
-      "ipucu": "Özetteki ilk bilgiye bak.",
+      "dogru": "c",
       "id": "s08.fen.u06.k03.kolay.1",
       "kaynak": "YZ taslağı (kazanım: F.8.6.2.2)",
       "zorluk": "kolay"
     },
     {
-      "soru": "Hangi örnek özetteki bilgiye uygundur?",
+      "soru": "Güneş ışığını doğrudan alan bir bitki ile karanlık bir dolaba konulan özdeş bir bitki karşılaştırıldığında, güneş alan bitkinin daha iyi geliştiği görülmüştür. Bu durumun temel sebebi nedir?",
+      "median_time_s": 45,
+      "ipucu": "Fotosentez olayının gerçekleşmesi için temel enerji kaynağına ihtiyaç vardır.",
+      "aciklama": "Güneş ışığı fotosentez için gerekli enerjiyi sağlar. Karanlıkta kalan bitki besin üretemez.",
+      "bilissel": "anlama",
       "secenekler": {
-        "a": "Diğer koşullar aynıysa bir su bitkisinin fotosentez hızını karşılaştırmak için kabın rengi ölçülebilir.",
-        "b": "Diğer koşullar aynıysa bir su bitkisinin fotosentez hızını karşılaştırmak için masanın boyu ölçülebilir.",
-        "c": "Diğer koşullar aynıysa bir su bitkisinin fotosentez hızını karşılaştırmak için bir dakikada çıkan oksijen miktarı ölçülebilir."
+        "a": "Işığın fotosentez için gerekli enerjiyi sağlaması",
+        "b": "Karanlık ortamda karbondioksitin bulunmaması",
+        "c": "Bitkinin karanlıkta suya daha çok ihtiyaç duyması",
+        "d": "Güneş ışığının bitkileri sadece ısıtmakla görevli olması"
       },
-      "dogru": "c",
-      "median_time_s": 20,
-      "ipucu": "Örnekteki sonucu hatırla.",
+      "dogru": "a",
       "id": "s08.fen.u06.k03.kolay.2",
       "kaynak": "YZ taslağı (kazanım: F.8.6.2.2)",
       "zorluk": "kolay"
@@ -77,8 +92,8 @@
   "node_id": "s08.fen.u06.k03",
   "uretim": "llm",
   "dogrulandi": false,
-  "model": "GPT-6",
-  "olusturma": "2026-12-19T16:45:38.769180+00:00",
+  "model": "gemini-3.5-flash-lite",
+  "olusturma": "2026-12-19T18:24:09.107617+00:00",
   "ozet_kaynak": "YZ taslağı (kazanım: F.8.6.2.2)",
   "video": null
 }

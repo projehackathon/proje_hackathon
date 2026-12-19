@@ -1,44 +1,53 @@
 {
-  "ozet": "Aynı aydınlık düzeyinde daha az güç kullanan lamba aynı sürede daha az enerji harcar. Boş bir odanın gereksiz yanan ışığını kapatmak elektrik tüketimini azaltır.",
+  "ozet": "Evde elektrik tasarrufu, kaynakları verimli kullanarak hem bütçeye hem de doğaya katkı sağlamak amacıyla enerji tüketimini gereksiz yere azaltmaktır. Örneğin, odadan çıkarken lambaları kapatmak ve A sınıfı enerji etiketli ev aletleri tercih etmek bu bilincin günlük yaşamdaki yansımalarıdır. En sık yapılan hata ise kullanılmayan elektronik cihazların sadece uzaktan kumanda ile kapatılması, yani bekleme modunda (stand-by) bırakılmasıdır.",
   "sorular": [
     {
-      "soru": "Boşluğu hangi ifade tamamlar? Boş bir odanın gereksiz yanan ışığını kapatmak elektrik tüketimini ….",
+      "soru": "Ahmet, akşam ders çalışırken çalışma masası lambasını açmış ve odadan çıkarken lambayı kapatmayı unutmuştur. Annesi Ahmet'e bu durumun enerji israfına yol açtığını hatırlatmıştır. Ahmet'in bu durumda evde elektrik tasarrufu sağlamak için yapması gereken en doğru davranış nedir?",
+      "median_time_s": 45,
+      "ipucu": "Odadan ayrılırken arkada açık bırakılan elektrikli cihazların durumunu düşün.",
+      "aciklama": "Doğru cevap a seçeneğidir çünkü ihtiyaç duyulmayan aydınlatmalar kapatılmalıdır. b seçeneğindeki ampulü değiştirmek anlık bir çözüm değildir, c seçeneği tasarruf sağlamaz ve d seçeneği gereksiz enerji tüketir.",
+      "bilissel": "uygulama",
       "secenekler": {
-        "a": "değiştirmez",
-        "b": "artırır",
-        "c": "azaltır"
+        "a": "Odayı terk ederken çalışma masası lambasını kapatmak",
+        "b": "Odanın tavan lambasını da çalışma lambasının yanına yakmak",
+        "c": "Çalışma masası lambasının ampulünü daha yüksek wattlı olanla değiştirmek",
+        "d": "Masa lambasını gün boyunca hiç kapatmadan açık bırakmak"
       },
-      "dogru": "c",
-      "median_time_s": 35,
-      "ipucu": "Önce verilen durumu incele. Konu: Evde elektrik tasarrufu.",
+      "dogru": "a",
       "id": "s08.fen.u07.k11.orta.1",
       "kaynak": "YZ taslağı (kazanım: F.8.7.3.6)",
       "zorluk": "orta"
     },
     {
-      "soru": "Hangi ifade doğrudur?",
+      "soru": "Bir evde kullanılan bazı elektrikli ev aletlerinin bir ay boyunca harcadıkları enerji miktarları tabloda verilmiştir. Buzdolabı: 120 kWh, Ütü: 90 kWh, Televizyon: 40 kWh, Saç Kurutma Makinesi: 30 kWh. Bu evde yaşayan bir birey, elektrik tasarrufu yapmak amacıyla en çok enerji tüketen buzdolabının fişini gün boyunca sık sık çekip takmaktadır. Bu uygulama ile ilgili aşağıdakilerden hangisi söylenebilir?",
+      "median_time_s": 60,
+      "ipucu": "Tablodaki en yüksek enerji tüketen cihazın çalışma prensibini ve bu yöntemin doğruluğunu sorgula.",
+      "aciklama": "Doğru cevap b seçeneğidir; buzdolabı gıdaların bozulmaması için sürekli çalışmalıdır ve fişini çekmek hem bozulmalara yol açar hem de tekrar soğuturken çok daha fazla enerji harcatır. Diğer seçenekler yapılan hatayı açıklamaktan uzaktır.",
+      "bilissel": "analiz",
       "secenekler": {
-        "a": "Aynı aydınlık düzeyinde daha az güç kullanan lamba aynı sürede daha çok enerji harcar.",
-        "b": "Aynı aydınlık düzeyinde daha az güç kullanan lamba aynı sürede daha az enerji harcar.",
-        "c": "Aynı aydınlık düzeyinde daha az güç kullanan lamba aynı sürede eşit miktarda enerji harcar."
+        "a": "Buzdolabının fişini çekmek doğru bir tasarruf yöntemidir ve faturayı düşürür",
+        "b": "Buzdolabının fişini çekmek yiyeceklerin bozulmasına ve tekrar çalışırken aşırı enerji harcanmasına neden olur",
+        "c": "Buzdolabı yerine saç kurutma makinesinin fişi çekilmelidir çünkü en az enerjiyi o tüketir",
+        "d": "Bu yöntem televizyonun daha az elektrik tüketmesini sağlar"
       },
       "dogru": "b",
-      "median_time_s": 30,
-      "ipucu": "Seçeneklerde değişen sözcüğe dikkat et.",
       "id": "s08.fen.u07.k11.orta.2",
       "kaynak": "YZ taslağı (kazanım: F.8.7.3.6)",
       "zorluk": "orta"
     },
     {
-      "soru": "Bu örnek en çok hangi başlıkla ilgilidir? Boş bir odanın gereksiz yanan ışığını kapatmak elektrik tüketimini azaltır.",
+      "soru": "Aşağıdaki tutumlardan hangisi evde elektrik enerjisini tasarruflu kullanma amacına doğrudan hizmet eder?",
+      "median_time_s": 35,
+      "ipucu": "Günlük alışkanlıklarımızda enerji verimliliğini artıran cihaz veya yöntemleri incele.",
+      "aciklama": "Doğru cevap c seçeneğidir çünkü enerji verimliliği yüksek olan A sınıfı cihazlar daha az elektrik harcar. a, b ve d seçenekleri enerji tüketimini artıran yanlış alışkanlıklardır.",
+      "bilissel": "uygulama",
       "secenekler": {
-        "a": "Elektrik santralleri",
-        "b": "Enerji kaynaklarını karşılaştırma",
-        "c": "Evde elektrik tasarrufu"
+        "a": "Bulaşıkları elde yıkamak yerine bulaşık makinesini yarım doluyken çalıştırmak",
+        "b": "Televizni izlemediğimiz zamanlarda bile açık bırakmak",
+        "c": "Ev aletleri satın alırken enerji verimliliği yüksek (A sınıfı) olanları tercih etmek",
+        "d": "Odaları aydınlatmak için geleneksel ve çok ısınan ampuller kullanmak"
       },
       "dogru": "c",
-      "median_time_s": 30,
-      "ipucu": "Örneğin hangi kavramı açıkladığını düşün.",
       "id": "s08.fen.u07.k11.orta.3",
       "kaynak": "YZ taslağı (kazanım: F.8.7.3.6)",
       "zorluk": "orta"
@@ -46,29 +55,35 @@
   ],
   "kolay_sorular": [
     {
-      "soru": "Eksik sözü seç. Aynı aydınlık düzeyinde daha az güç kullanan lamba aynı sürede … enerji harcar.",
+      "soru": "Aşağıdakilerden hangisi evde elektrik tasarrufu sağlamak için yapılması gereken doğru bir davranıştır?",
+      "median_time_s": 25,
+      "ipucu": "Gündüz saatlerinde odalarımızı aydınlatmak için neyi kullanmalıyız?",
+      "aciklama": "Doğru cevap d seçeneğidir çünkü gündüzleri güneş ışığından yararlanmak elektrik tüketimini azaltır. Diğer şıklar elektrik israfına neden olur.",
+      "bilissel": "hatirlama",
       "secenekler": {
-        "a": "daha az",
-        "b": "daha çok",
-        "c": "eşit miktarda"
+        "a": "Evden çıkarken klimaları açık bırakmak",
+        "b": "Televizyonu kapatmadan uyumak",
+        "c": "Odada kimse yokken lambayı açık tutmak",
+        "d": "Gündüzleri perdeleri açarak güneş ışığından faydalanmak"
       },
-      "dogru": "a",
-      "median_time_s": 20,
-      "ipucu": "Özetteki ilk bilgiye bak.",
+      "dogru": "d",
       "id": "s08.fen.u07.k11.kolay.1",
       "kaynak": "YZ taslağı (kazanım: F.8.7.3.6)",
       "zorluk": "kolay"
     },
     {
-      "soru": "Hangi örnek özetteki bilgiye uygundur?",
+      "soru": "Elektrik tasarrufu ile ilgili aşağıda verilen ifadelerden hangisi yanlıştır?",
+      "median_time_s": 30,
+      "ipucu": "Tasarruf kelimesinin anlamını ve enerji tüketimini azaltma yollarını düşün.",
+      "aciklama": "Doğru cevap b seçeneğidir çünkü elektrikli cihazların prizde takılı bırakılması enerji tüketimine devam eder, tasarruf sağlamaz. Diğer ifadeler tasarrufa uygundur.",
+      "bilissel": "anlama",
       "secenekler": {
-        "a": "Boş bir odanın gereksiz yanan ışığını kapatmak elektrik tüketimini azaltır.",
-        "b": "Boş bir odanın gereksiz yanan ışığını kapatmak elektrik tüketimini artırır.",
-        "c": "Boş bir odanın gereksiz yanan ışığını kapatmak elektrik tüketimini değiştirmez."
+        "a": "Çamaşır makinesini tamamen doldurarak çalıştırmak tasarruf sağlar",
+        "b": "Kullanmadığımız şarj cihazlarını prizde takılı bırakmak elektrik tasarrufu sağlar",
+        "c": "Enerji tasarruflu ampuller kullanmak bütçemize katkı sağlar",
+        "d": "Odadan ayrılırken ışıkları kapatmak enerji israfını önler"
       },
-      "dogru": "a",
-      "median_time_s": 20,
-      "ipucu": "Örnekteki sonucu hatırla.",
+      "dogru": "b",
       "id": "s08.fen.u07.k11.kolay.2",
       "kaynak": "YZ taslağı (kazanım: F.8.7.3.6)",
       "zorluk": "kolay"
@@ -77,8 +92,8 @@
   "node_id": "s08.fen.u07.k11",
   "uretim": "llm",
   "dogrulandi": false,
-  "model": "GPT-6",
-  "olusturma": "2026-12-19T16:45:38.800484+00:00",
+  "model": "gemini-3.5-flash-lite",
+  "olusturma": "2026-12-19T18:29:05.751085+00:00",
   "ozet_kaynak": "YZ taslağı (kazanım: F.8.7.3.6)",
   "video": null
 }

@@ -1,44 +1,53 @@
 {
-  "ozet": "Akraba bireylerin aynı çekinik aleli taşıma olasılığı daha yüksek olabilir. İki taşıyıcının çocuğunda çekinik bir özelliğin ortaya çıkması olasılıktır.",
+  "ozet": "Akraba evlilikleri, aralarında kan bağı bulunan kişilerin evlenmesi durumudur ve bu durum çekinik genlerin bir araya gelme olasılığını artırır. Örneğin, sağlıklı görünen iki akraba bireyin taşıdığı aynı zararlı çekinik gen çocuklarında birleşerek kalıtsal hastalıklara yol açabilir. Sık yapılan bir hata, akraba evliliğinde her çocuğun kesinlikle hasta doğacağı düşüncesidir; oysa durum sadece hastalık riskinin artmasıyla ilgilidir.",
   "sorular": [
     {
-      "soru": "Boşluğu hangi ifade tamamlar? İki taşıyıcının çocuğunda çekinik bir özelliğin ortaya çıkması ….",
+      "soru": "Ahmet Bey ile kuzeni Elif Hanım evlenmek istemektedir. Ailelerindeki taşıyıcı gen durumunu araştıran bir genetik uzmanı, bu evliliğin sağlıklı bireyler dünyaya getirme ihtimalini değerlendirmiştir. Uzman hangi genetik durumu baz alarak uyarıda bulunmuş olabilir?",
+      "median_time_s": 75,
+      "ipucu": "Çekinik genlerin aynı çocukta bir araya gelme olasılığını düşünün.",
+      "aciklama": "Doğru şık a'dır çünkü akraba evliliklerinde ortak atadan gelen çekinik genlerin buluşma riski artar. d şıkkı ise yaygın bir yanılgı olup, her çocuk hasta olacak demek değildir.",
+      "bilissel": "uygulama",
       "secenekler": {
-        "a": "kesindir",
-        "b": "imkânsızdır",
-        "c": "olasılıktır"
+        "a": "Aynı soyden gelen bireylerin benzer zararlı çekinik genleri taşıma olasılığının yüksek olması",
+        "b": "Akraba olmayan bireylerde mutasyon oranının her zaman daha fazla olması",
+        "c": "Çocukların cinsiyetinin akraba evliliklerinde önceden belirlenebilmesi",
+        "d": "Akraba evliliği yapan herkesin çocuklarının kesinlikle hasta doğacak olması"
       },
-      "dogru": "c",
-      "median_time_s": 35,
-      "ipucu": "Önce verilen durumu incele. Konu: Çekinik özelliklerin aktarımı.",
+      "dogru": "a",
       "id": "s08.fen.u02.k06.orta.1",
       "kaynak": "YZ taslağı (kazanım: F.8.2.2.3)",
       "zorluk": "orta"
     },
     {
-      "soru": "Hangi ifade doğrudur?",
+      "soru": "Bir biyoloji laboratuvarında yapılan araştırmada, aralarında 1. dereceden kuzen evliliği bulunan 100 ailenin çocuklarının genetik sağlık durumları incelenmiştir. Araştırma sonucunda, toplum ortalamasına kıyasla bu çocuklarda bazı çekinik genle aktarılan hastalıkların görülme sıklığının daha fazla olduğu tespit edilmiştir. Bu veri tablosuna göre aşağıdaki çıkarımlardan hangisi yapılabilir?",
+      "median_time_s": 90,
+      "ipucu": "Ortak atadan gelen genlerin çocuklardaki etkisini inceleyin.",
+      "aciklama": "Doğru şık c'dir, çünkü ortak atadan gelen çekinik genlerin bir araya gelme şansı artar. b şıkkı yanlıştır çünkü akraba evliliği yeni bir gen türü oluşturmaz.",
+      "bilissel": "analiz",
       "secenekler": {
-        "a": "Akraba bireylerin aynı çekinik aleli taşıma olasılığı her zaman sıfır olabilir.",
-        "b": "Akraba bireylerin aynı çekinik aleli taşıma olasılığı daha düşük olabilir.",
-        "c": "Akraba bireylerin aynı çekinik aleli taşıma olasılığı daha yüksek olabilir."
+        "a": "Akraba evliliği sadece fenotipik özellikleri tamamen ortadan kaldırır",
+        "b": "Bu evlilikler insanlara tamamen yeni ve güçlü genler kazandırır",
+        "c": "Aynı soyden gelen bireylerin evlenmesi, çekinik hastalıkların ortaya çıkma riskini artırır",
+        "d": "Çocukların zeka düzeyini doğrudan ve kesin olarak akrabalık derecesi belirler"
       },
       "dogru": "c",
-      "median_time_s": 30,
-      "ipucu": "Seçeneklerde değişen sözcüğe dikkat et.",
       "id": "s08.fen.u02.k06.orta.2",
       "kaynak": "YZ taslağı (kazanım: F.8.2.2.3)",
       "zorluk": "orta"
     },
     {
-      "soru": "Bu örnek en çok hangi başlıkla ilgilidir? İki taşıyıcının çocuğunda çekinik bir özelliğin ortaya çıkması olasılıktır.",
+      "soru": "Can, fen bilimleri projesi için akraba evliliklerini araştırırken şu senaryoyla karşılaşır: Taşıyıcı anne ve babanın çocuklarında kalıtsal bir hastalığın ortaya çıkma ihtimali yüzde 25'tir. Bu oran akraba olmayan sağlıklı bireylerde çok daha düşüktür. Can bu durumu açıklarken hangi kavramı vurgulamalıdır?",
+      "median_time_s": 80,
+      "ipucu": "Genlerin akrabalar arasında benzer olma oranına odaklanın.",
+      "aciklama": "Doğru şık b'dir çünkü akrabaların genetik benzerlik oranı yüksek olduğu için zararlı genlerin buluşma ihtimali artar. a şıkkı süreci yanlış yorumlar.",
+      "bilissel": "uygulama",
       "secenekler": {
-        "a": "Biyoteknoloji",
-        "b": "Çekinik özelliklerin aktarımı",
-        "c": "Genotip ve fenotip"
+        "a": "Akraba evliliklerinin genetik çeşitliliği her zaman maksimum seviyeye çıkardığı gerçeğini",
+        "b": "Akraba bireylerin benzer genetik yapıya sahip olmasından dolayı çekinik genlerin buluşma riskini",
+        "c": "Çevresel faktörlerin kalıtsal hastalıkları tamamen yok edebileceğini",
+        "d": "DNA'daki nükleotid diziliminin sadece akraba evliliğiyle değiştiğini"
       },
       "dogru": "b",
-      "median_time_s": 30,
-      "ipucu": "Örneğin hangi kavramı açıkladığını düşün.",
       "id": "s08.fen.u02.k06.orta.3",
       "kaynak": "YZ taslağı (kazanım: F.8.2.2.3)",
       "zorluk": "orta"
@@ -46,29 +55,35 @@
   ],
   "kolay_sorular": [
     {
-      "soru": "Eksik sözü seç. Akraba bireylerin aynı çekinik aleli taşıma olasılığı … olabilir.",
+      "soru": "Aşağıdakilerden hangisi akraba evliliklerinin tanımı olarak doğrudur?",
+      "median_time_s": 40,
+      "ipucu": "Kan bağı olan kişilerin evliliğini arayın.",
+      "aciklama": "Doğru şık d'dir çünkü akraba evliliği aralarında kan bağı bulunan kişilerin evlenmesidir. Diğer şıklar konuyla ilgisizdir.",
+      "bilissel": "hatirlama",
       "secenekler": {
-        "a": "daha yüksek",
-        "b": "daha düşük",
-        "c": "her zaman sıfır"
+        "a": "Farklı şehirlerde yaşayan insanların evlenmesi",
+        "b": "Hiçbir kan bağı olmayan iki bireyin evlenmesi",
+        "c": "Yabancı uyruklu kişilerin yaptığı evlilikler",
+        "d": "Arasında kan bağı bulunan bireylerin evlenmesi"
       },
-      "dogru": "a",
-      "median_time_s": 20,
-      "ipucu": "Özetteki ilk bilgiye bak.",
+      "dogru": "d",
       "id": "s08.fen.u02.k06.kolay.1",
       "kaynak": "YZ taslağı (kazanım: F.8.2.2.3)",
       "zorluk": "kolay"
     },
     {
-      "soru": "Hangi örnek özetteki bilgiye uygundur?",
+      "soru": "Akraba evliliklerinin genetik sonuçlarıyla ilgili aşağıdakilerden hangisi söylenebilir?",
+      "median_time_s": 50,
+      "ipucu": "Kalıtsal hastalıkların ortaya çıkış olasılığını düşünün.",
+      "aciklama": "Doğru şık b'dir çünkü akraba evlilikleri kalıtsal hastalık riskini artırır. a şıkkı ise tam tersi bir yanılgıdır.",
+      "bilissel": "anlama",
       "secenekler": {
-        "a": "İki taşıyıcının çocuğunda çekinik bir özelliğin ortaya çıkması olasılıktır.",
-        "b": "İki taşıyıcının çocuğunda çekinik bir özelliğin ortaya çıkması kesindir.",
-        "c": "İki taşıyıcının çocuğunda çekinik bir özelliğin ortaya çıkması imkânsızdır."
+        "a": "Kalıtsal hastalıkların görülme ihtimalini azaltır",
+        "b": "Çekinik genlerin bir araya gelme riskini artırır",
+        "c": "Çocukların kesinlikle hasta olmasını engeller",
+        "d": "DNA'nın kendini onarmasını durdurur"
       },
-      "dogru": "a",
-      "median_time_s": 20,
-      "ipucu": "Örnekteki sonucu hatırla.",
+      "dogru": "b",
       "id": "s08.fen.u02.k06.kolay.2",
       "kaynak": "YZ taslağı (kazanım: F.8.2.2.3)",
       "zorluk": "kolay"
@@ -77,8 +92,8 @@
   "node_id": "s08.fen.u02.k06",
   "uretim": "llm",
   "dogrulandi": false,
-  "model": "GPT-6",
-  "olusturma": "2026-12-19T16:45:38.704182+00:00",
+  "model": "gemini-3.5-flash-lite",
+  "olusturma": "2026-12-19T18:13:05.727772+00:00",
   "ozet_kaynak": "YZ taslağı (kazanım: F.8.2.2.3)",
   "video": null
 }

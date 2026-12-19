@@ -1,44 +1,53 @@
 {
-  "ozet": "Çevre etkisiyle DNA dizisi değişmeden görünüşün farklılaşması modifikasyondur. Güneşte tenin bronzlaşmasında etkili çevre etmeni ışıktır.",
+  "ozet": "Modifikasyon, çevre şartlarının etkisiyle canlının gen işleyişinde meydana gelen ve kalıtsal olmayan değişimlerdir. Örneğin, sirke sineklerinin larvalarının farklı sıcaklıklarda yetiştirildiğinde kanat şekillerinin değişmesi bir modifikasyondur. En sık yapılan hata, modifikasyonların kalıtsal olduğunu ve nesilden nesile aktarıldığını düşünmektir, ancak bu değişiklikler kalıtsal değildir.",
   "sorular": [
     {
-      "soru": "Boşluğu hangi ifade tamamlar? Güneşte tenin bronzlaşmasında etkili çevre etmeni ….",
+      "soru": "Bir bitki türünün tohumları iki farklı gruba ayrılmıştır. Birinci grup normal ışıkta yetiştirilip yeşil yapraklı bitkiler oluştururken, ikinci grup karanlıkta çimlendirilip klorofil oluşturamadığı için beyaz yapraklı bitkiler oluşturmuştur. Bu durumla ilgili olarak hangi çıkarım yapılabilir?",
+      "median_time_s": 75,
+      "ipucu": "Sadece genlerin işleyişinin değiştiği ve kalıtsal olmayan durumları düşününüz.",
+      "aciklama": "Doğru cevap c seçeneğidir çünkü ışık faktörünün etkisiyle genin işleyişi değişmiş ancak DNA dizilimi değişmemiştir. A seçeneği yanlıştır çünkü bu durum kalıtsal değildir.",
+      "bilissel": "analiz",
       "secenekler": {
-        "a": "ışıktır",
-        "b": "yer çekimidir",
-        "c": "ses şiddetidir"
+        "a": "Karanlıkta yetişen beyaz bitkilerin tohumları ekilirse yeni nesil de beyaz olur.",
+        "b": "Bitkinin DNA'sının nükleotid diziliminde kalıcı bir mutasyon meydana gelmiştir.",
+        "c": "Çevresel faktörler genlerin işleyişini değiştirmiş ancak yapısını bozmamıştır.",
+        "d": "Beyaz yapraklı bitkiler fotosentez yaparak kendi besinini üretebilir."
       },
-      "dogru": "a",
-      "median_time_s": 35,
-      "ipucu": "Önce verilen durumu incele. Konu: Modifikasyon.",
+      "dogru": "c",
       "id": "s08.fen.u02.k08.orta.1",
       "kaynak": "YZ taslağı (kazanım: F.8.2.3.2)",
       "zorluk": "orta"
     },
     {
-      "soru": "Hangi ifade doğrudur?",
+      "soru": "Spor salonunda ağırlık çalışan bir babanın kaslarının geliştiği ve bu kişinin çocuklarının doğuştan normal kas yapısına sahip olduğu gözlenmiştir. Bu durum canlılardaki hangi olaya örnek oluşturur?",
+      "median_time_s": 60,
+      "ipucu": "Vücut hücrelerinde meydana gelen ve sonraki nesle aktarılmayan değişimlere odaklanın.",
+      "aciklama": "Doğru cevap a seçeneğidir çünkü spor yapmak sadece bireyin gen işleyişini ve fenotipini etkiler, kalıtsal değildir. D seçeneği ise olayın kalıtsal olduğunu iddia eden yaygın bir yanılgıdır.",
+      "bilissel": "uygulama",
       "secenekler": {
-        "a": "Çevre etkisiyle DNA dizisi değişmeden görünüşün farklılaşması modifikasyondur.",
-        "b": "Çevre etkisiyle DNA dizisi değişmeden görünüşün farklılaşması mutasyondur.",
-        "c": "Çevre etkisiyle DNA dizisi değişmeden görünüşün farklılaşması eşlenmedir."
+        "a": "Çevrenin etkisiyle oluşan ve kalıtsal olmayan modifikasyona",
+        "b": "Üreme hücrelerinde meydana gelen ve kalıtsal olan mutasyona",
+        "c": "Canlının genotipini kalıcı olarak değiştiren adaptasyona",
+        "d": "Kazanılan kas özelliklerinin sonraki nesillere aktarılmasına"
       },
       "dogru": "a",
-      "median_time_s": 30,
-      "ipucu": "Seçeneklerde değişen sözcüğe dikkat et.",
       "id": "s08.fen.u02.k08.orta.2",
       "kaynak": "YZ taslağı (kazanım: F.8.2.3.2)",
       "zorluk": "orta"
     },
     {
-      "soru": "Bu örnek en çok hangi başlıkla ilgilidir? Güneşte tenin bronzlaşmasında etkili çevre etmeni ışıktır.",
+      "soru": "Aşağıdaki tabloda bazı canlılarda görülen değişimler verilmiştir. Değişim 1: Yaz aylarında kahverengi olan orman tilkisinin kürkünün kışın beyazlaması. Değişim 2: Karahindiba bitkisinin ovada yetişeninin uzun, dağda yetişeninin kısa boylu olması. Bu tablodaki değişimlerin ortak özelliği aşağıdakilerden hangisidir?",
+      "median_time_s": 90,
+      "ipucu": "Her iki olayda da çevresel etkenlerin canlı üzerindeki dış görünüş etkisini inceleyiniz.",
+      "aciklama": "Doğru cevap b seçeneğidir çünkü her iki olay da çevre şartlarına bağlı olarak genlerin işleyişinin değişmesiyle ortaya çıkan modifikasyon örnekleridir. C seçeneği yanlıştır çünkü bu değişimler DNA dizilimini değiştirmez.",
+      "bilissel": "analiz",
       "secenekler": {
-        "a": "Modifikasyon",
-        "b": "Genetik ve çevresel değişim",
-        "c": "DNA eşlenmesi"
+        "a": "Tamamen DNA'nın nükleotid dizilimindeki kalıcı hatalar sonucu gerçekleşmeleri",
+        "b": "Çevresel faktörlerin etkisiyle ortaya çıkan ve kalıtsal olmayan değişimler olmaları",
+        "c": "Canlının üreme hücrelerinde meydana gelerek sonraki nesillere aktarılmaları",
+        "d": "Yalnızca beslenme yetersizliği nedeniyle ortaya çıkan geçici durumlar olmaları"
       },
-      "dogru": "a",
-      "median_time_s": 30,
-      "ipucu": "Örneğin hangi kavramı açıkladığını düşün.",
+      "dogru": "b",
       "id": "s08.fen.u02.k08.orta.3",
       "kaynak": "YZ taslağı (kazanım: F.8.2.3.2)",
       "zorluk": "orta"
@@ -46,29 +55,35 @@
   ],
   "kolay_sorular": [
     {
-      "soru": "Eksik sözü seç. Çevre etkisiyle DNA dizisi değişmeden görünüşün farklılaşması ….",
+      "soru": "Aşağıdakilerden hangisi modifikasyon olayına örnek olarak gösterilebilir?",
+      "median_time_s": 40,
+      "ipucu": "Çevre etkisiyle fenotipte görülen ama kalıtsal olmayan bir durum arayınız.",
+      "aciklama": "Doğru cevap b seçeneğidir çünkü güneş etkisiyle tenin bronzlaşması çevreye bağlı geçici bir modifikasyondur. A seçeneği ise mutasyon örneğidir.",
+      "bilissel": "hatirlama",
       "secenekler": {
-        "a": "eşlenmedir",
-        "b": "modifikasyondur",
-        "c": "mutasyondur"
+        "a": "Down sendromlu bireylerin hücrelerinde 47 kromozom bulunması",
+        "b": "Tek yumurta ikizlerinin beslenme şartlarına bağlı olarak farklı kilolarda olması",
+        "c": "Kutup ayılarının beyaz kürke sahip olması",
+        "d": "Van kedilerinin gözlerinin birbirinden farklı renkte olması"
       },
       "dogru": "b",
-      "median_time_s": 20,
-      "ipucu": "Özetteki ilk bilgiye bak.",
       "id": "s08.fen.u02.k08.kolay.1",
       "kaynak": "YZ taslağı (kazanım: F.8.2.3.2)",
       "zorluk": "kolay"
     },
     {
-      "soru": "Hangi örnek özetteki bilgiye uygundur?",
+      "soru": "Modifikasyon kavramı ile ilgili aşağıdaki ifadelerden hangisi yanlıştır?",
+      "median_time_s": 45,
+      "ipucu": "Modifikasyonların kalıtım ile olan ilişkisini hatırlayınız.",
+      "aciklama": "Doğru cevap d seçeneğidir çünkü modifikasyonlar kalıtsal değildir ve yavrulara aktarılmaz. Diğer seçenekler modifikasyonun özelliklerini doğru tanımlar.",
+      "bilissel": "anlama",
       "secenekler": {
-        "a": "Güneşte tenin bronzlaşmasında etkili çevre etmeni ses şiddetidir.",
-        "b": "Güneşte tenin bronzlaşmasında etkili çevre etmeni yer çekimidir.",
-        "c": "Güneşte tenin bronzlaşmasında etkili çevre etmeni ışıktır."
+        "a": "Sıcaklık, ışık ve besin gibi çevresel faktörler etkili olur.",
+        "b": "Genlerin sadece işleyişinde değişiklik meydana gelir.",
+        "c": "Modifikasyona sebep olan etken ortadan kalkınca canlı eski haline dönebilir.",
+        "d": "Değişimler doğrudan DNA'nın yapısına işler ve yavrulara aktarılır."
       },
-      "dogru": "c",
-      "median_time_s": 20,
-      "ipucu": "Örnekteki sonucu hatırla.",
+      "dogru": "d",
       "id": "s08.fen.u02.k08.kolay.2",
       "kaynak": "YZ taslağı (kazanım: F.8.2.3.2)",
       "zorluk": "kolay"
@@ -77,8 +92,8 @@
   "node_id": "s08.fen.u02.k08",
   "uretim": "llm",
   "dogrulandi": false,
-  "model": "GPT-6",
-  "olusturma": "2026-12-19T16:45:38.710835+00:00",
+  "model": "gemini-3.5-flash-lite",
+  "olusturma": "2026-12-19T18:13:58.529928+00:00",
   "ozet_kaynak": "YZ taslağı (kazanım: F.8.2.3.2)",
   "video": null
 }

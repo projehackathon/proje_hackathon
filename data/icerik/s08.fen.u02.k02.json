@@ -1,44 +1,53 @@
 {
-  "ozet": "DNA’nın iki zinciri çift sarmal biçiminde modellenir. Modelde adenin timinle eşleşir. Guaninin karşısına sitozin gelir.",
+  "ozet": "DNA, tüm canlıların kalıtsal bilgilerini taşıyan ve hücre çekirdeğinde yer alan özel bir moleküldür. Tıpkı bir binanın yapım planını gösteren mimari proje gibi, canlıların göz rengi veya boyu gibi özelliklerini belirler. Öğrenciler genellikle DNA'nın sadece hayvanlarda bulunduğunu düşünür, oysa bitkilerde de yer alır.",
   "sorular": [
     {
-      "soru": "Boşluğu hangi ifade tamamlar? Modelde adenin timinle eşleşir. Guaninin karşısına … gelir.",
+      "soru": "Bir laboratuvarda hazırlanan DNA modelinde, toplam 200 nükleotid bulunmaktadır. Bu modelde 40 adet Adenin nükleotidi kullanıldığına göre, Guanin nükleotidi sayısı kaçtır?",
+      "median_time_s": 75,
+      "ipucu": "Toplam nükleotid sayısının içinde karşılıklı baz çiftlerinin dağılımını düşün.",
+      "aciklama": "Adenin sayısı Timin sayısına eşit olduğu için 40 + 40 = 80 timin ve adenindir. Geriye kalan 120 nükleotid Guanin ve Sitozin arasında eşit paylaşılır, yani 60 guanin vardır. Sık yapılan hata toplam sayıdan sadece adenini çıkarmaktır.",
+      "bilissel": "uygulama",
       "secenekler": {
-        "a": "adenin",
-        "b": "sitozin",
-        "c": "timin"
+        "a": "40",
+        "b": "60",
+        "c": "80",
+        "d": "120"
       },
       "dogru": "b",
-      "median_time_s": 35,
-      "ipucu": "Önce verilen durumu incele. Konu: DNA modeli.",
       "id": "s08.fen.u02.k02.orta.1",
       "kaynak": "YZ taslağı (kazanım: F.8.2.1.2)",
       "zorluk": "orta"
     },
     {
-      "soru": "Hangi ifade doğrudur?",
+      "soru": "Bir öğrenci hazırladığı DNA modelinde nükleotidlerin eşleşme kuralını test etmek istemektedir. Modelinde Timin nükleotidinin karşısına Sitozin nükleotidi yerleştirmiştir. Bu durumda modelin hangi kuralı ihlal ettiği söylenebilir?",
+      "median_time_s": 60,
+      "ipucu": "DNA molekülünde organik bazların karşılıklı gelme kuralını hatırla.",
+      "aciklama": "DNA'da Adenin her zaman Timin ile, Guanin ise her zaman Sitozin ile eşleşir. Timinin karşısına Sitozin konulması bu kurala aykırıdır. Yanlış şıklar şeker ve fosfat dizilimindeki hatalarla karıştırılabilir.",
+      "bilissel": "analiz",
       "secenekler": {
-        "a": "DNA’nın iki zinciri çift sarmal biçiminde modellenir.",
-        "b": "DNA’nın iki zinciri düz halka biçiminde modellenir.",
-        "c": "DNA’nın iki zinciri tek sıra biçiminde modellenir."
+        "a": "Adenin ile Timin eşleşmesi",
+        "b": "Fosfat ile şeker bağı",
+        "c": "Guanin ile Sitozin eşleşmesi",
+        "d": "Nükleotidlerin organik baz eşleşmesi"
       },
-      "dogru": "a",
-      "median_time_s": 30,
-      "ipucu": "Seçeneklerde değişen sözcüğe dikkat et.",
+      "dogru": "d",
       "id": "s08.fen.u02.k02.orta.2",
       "kaynak": "YZ taslağı (kazanım: F.8.2.1.2)",
       "zorluk": "orta"
     },
     {
-      "soru": "Bu örnek en çok hangi başlıkla ilgilidir? Modelde adenin timinle eşleşir. Guaninin karşısına sitozin gelir.",
+      "soru": "Aşağıdaki tabloda bir DNA modelindeki bazı organik bazların sayıları verilmiştir. Tabloya göre, eksik bırakılan 'X' ve 'Y' yerine sırasıyla hangi sayılar gelmelidir? (Tablo: Adenin = 50, Timin = X, Guanin = 70, Sitozin = Y)",
+      "median_time_s": 90,
+      "ipucu": "Karşılıklı bazların eşit sayıda olduğunu unutma.",
+      "aciklama": "Adenin sayısı Timin sayısına eşit olduğundan X = 50'dir. Guanin sayısı Sitozin sayısına eşit olduğundan Y = 70'tir. Yaygın hata bazların rastgele sayılarda olabileceğini düşünmektir.",
+      "bilissel": "analiz",
       "secenekler": {
-        "a": "Klimatoloji",
-        "b": "DNA eşlenmesi",
-        "c": "DNA modeli"
+        "a": "50 ve 70",
+        "b": "70 ve 50",
+        "c": "50 ve 50",
+        "d": "70 ve 70"
       },
-      "dogru": "c",
-      "median_time_s": 30,
-      "ipucu": "Örneğin hangi kavramı açıkladığını düşün.",
+      "dogru": "a",
       "id": "s08.fen.u02.k02.orta.3",
       "kaynak": "YZ taslağı (kazanım: F.8.2.1.2)",
       "zorluk": "orta"
@@ -46,29 +55,35 @@
   ],
   "kolay_sorular": [
     {
-      "soru": "Eksik sözü seç. DNA’nın iki zinciri … biçiminde modellenir.",
+      "soru": "Bir nükleotidin yapısında aşağıdakilerden hangisi kesinlikle yer alır?",
+      "median_time_s": 45,
+      "ipucu": "Nükleotidlerin ortak yapı birimlerini düşün.",
+      "aciklama": "Her nükleotid yapısında fosfat, şeker ve organik baz bulundurur. Sık yapılan hata sadece organik bazın nükleotidi oluşturduğunu sanmaktır.",
+      "bilissel": "hatirlama",
       "secenekler": {
-        "a": "tek sıra",
-        "b": "düz halka",
-        "c": "çift sarmal"
+        "a": "Guanin bazı",
+        "b": "Deoksiriboz şekeri",
+        "c": "Timin bazı",
+        "d": "Amino asit"
       },
-      "dogru": "c",
-      "median_time_s": 20,
-      "ipucu": "Özetteki ilk bilgiye bak.",
+      "dogru": "b",
       "id": "s08.fen.u02.k02.kolay.1",
       "kaynak": "YZ taslağı (kazanım: F.8.2.1.2)",
       "zorluk": "kolay"
     },
     {
-      "soru": "Hangi örnek özetteki bilgiye uygundur?",
+      "soru": "DNA modelinde organik bazların ismini belirleyen temel yapı birimi aşağıdakilerden hangisidir?",
+      "median_time_s": 50,
+      "ipucu": "DNA'nın en küçük yapı taşının adını hatırla.",
+      "aciklama": "DNA'nın yapı birimi nükleotittir ve adını içerdiği organik bazdan alır. Karıştırılan nükleotit yerine gen kavramı olabilir.",
+      "bilissel": "anlama",
       "secenekler": {
-        "a": "Modelde adenin timinle eşleşir. Guaninin karşısına adenin gelir.",
-        "b": "Modelde adenin timinle eşleşir. Guaninin karşısına sitozin gelir.",
-        "c": "Modelde adenin timinle eşleşir. Guaninin karşısına timin gelir."
+        "a": "Nükleotid",
+        "b": "Gen",
+        "c": "Kromozom",
+        "d": "Nükleik asit"
       },
-      "dogru": "b",
-      "median_time_s": 20,
-      "ipucu": "Örnekteki sonucu hatırla.",
+      "dogru": "a",
       "id": "s08.fen.u02.k02.kolay.2",
       "kaynak": "YZ taslağı (kazanım: F.8.2.1.2)",
       "zorluk": "kolay"
@@ -77,8 +92,8 @@
   "node_id": "s08.fen.u02.k02",
   "uretim": "llm",
   "dogrulandi": false,
-  "model": "GPT-6",
-  "olusturma": "2026-12-19T16:45:38.687852+00:00",
+  "model": "gemini-3.5-flash-lite",
+  "olusturma": "2026-12-19T18:11:46.983838+00:00",
   "ozet_kaynak": "YZ taslağı (kazanım: F.8.2.1.2)",
   "video": null
 }

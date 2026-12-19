@@ -1,44 +1,53 @@
 {
-  "ozet": "Farklı elementlerin atomları belirli oranlarda bağlanarak bileşik oluşturabilir. Su molekülündeki iki hidrojen ve bir oksijen atomunun sayıca oranı 2’ye 1 olur.",
+  "ozet": "Kimyasal tepkimeler, maddelerin öz kimliklerini kaybederek yeni maddeler oluşturduğu süreçlerdir. Örneğin, mutfakta ekmek hamurunun pişerken kabarması ve renk değiştirmesi yeni maddelerin oluştuğunu gösteren kimyasal bir değişime dayanır. Sık yapılan bir hata, fiziksel değişimler ile kimyasal tepkimeleri karıştırarak sadece dış görünüş değişimlerinin yeni bir madde yarattığını sanmaktır.",
   "sorular": [
     {
-      "soru": "Boşluğu hangi ifade tamamlar? Su molekülündeki iki hidrojen ve bir oksijen atomunun sayıca oranı … olur.",
+      "soru": "Bir öğretmen, kapalı bir kapta gerçekleştirdiği deneyde X ve Y maddelerini karıştırıp Z maddesini elde etmiştir. Öğrenciler kapta gerçekleşen olayla ilgili yorum yapmaktadır. Hangi öğrencinin yorumu bileşiklerin kimyasal tepkime sonucunda oluştuğunu açıklar?",
+      "median_time_s": 75,
+      "ipucu": "Oluşan yeni maddenin öz kimliğine ve başlangıçtaki maddelerle olan ilişkisine dikkat et.",
+      "aciklama": "Z maddesi, X ve Y maddelerinin kimyasal özelliklerini kaybederek birleşmesiyle oluşan yeni bir bileşiktir. Sadece fiziksel karışım olduğunu söyleyenler yaygın bir hata yapmaktadır.",
+      "bilissel": "analiz",
       "secenekler": {
-        "a": "1’e 1",
-        "b": "1’e 2",
-        "c": "2’ye 1"
+        "a": "X ve Y maddeleri sadece fiziksel olarak bir araya gelmiştir.",
+        "b": "Z maddesi, X ve Y'nin özelliklerini taşıyan bir karışımdır.",
+        "c": "Z maddesi, kimyasal tepkime sonucu oluşan yeni bir bileşiktir.",
+        "d": "X ve Y maddeleri tepkime sonunda yok olmamıştır."
       },
       "dogru": "c",
-      "median_time_s": 35,
-      "ipucu": "Önce verilen durumu incele. Konu: Bileşik oluşumu.",
       "id": "s08.fen.u04.k04.orta.1",
       "kaynak": "YZ taslağı (kazanım: F.8.4.3.1)",
       "zorluk": "orta"
     },
     {
-      "soru": "Hangi ifade doğrudur?",
+      "soru": "Demir tozları ile kükürt tozu ısıtıldığında gri renkli demir sülfür katısı oluşur. Bu deney sonucunda maddelerin kütleleri incelendiğinde demir ve kükürt özelliklerini kaybeder. Bu durum bize neyi kanıtlar?",
+      "median_time_s": 90,
+      "ipucu": "Maddelerin kendi özelliklerini kaybedip kaybetmediğini ve yeni bir yapının varlığını düşün.",
+      "aciklama": "Demir sülfür, demir ve kükürt elementlerinin kimyasal tepkimeye girerek oluşturduğu farklı bir bileşiktir. Yanlış şıklar fiziksel karışım yanılgısından kaynaklanır.",
+      "bilissel": "uygulama",
       "secenekler": {
-        "a": "Farklı elementlerin atomları belirli oranlarda bağlanarak bileşik oluşturabilir.",
-        "b": "Farklı elementlerin atomları belirli oranlarda bağlanarak tek bir element oluşturabilir.",
-        "c": "Farklı elementlerin atomları belirli oranlarda bağlanarak ışık oluşturabilir."
+        "a": "Demir ve kükürt maddelerinin sadece renk değiştirdiğini",
+        "b": "Bileşiklerin kimyasal tepkime sonucunda yeni maddeler olarak oluştuğunu",
+        "c": "Demir sülfürün bir element karışımı olduğunu",
+        "d": "Tepkimenin sadece hal değiştirmeye sebep olduğunu"
       },
-      "dogru": "a",
-      "median_time_s": 30,
-      "ipucu": "Seçeneklerde değişen sözcüğe dikkat et.",
+      "dogru": "b",
       "id": "s08.fen.u04.k04.orta.2",
       "kaynak": "YZ taslağı (kazanım: F.8.4.3.1)",
       "zorluk": "orta"
     },
     {
-      "soru": "Bu örnek en çok hangi başlıkla ilgilidir? Su molekülündeki iki hidrojen ve bir oksijen atomunun sayıca oranı 2’ye 1 olur.",
+      "soru": "Aşağıdaki tabloda kapalı bir kapta gerçekleşen bir deneydeki maddelerin kütle değişimi verilmiştir. Başlangıçta A ve B maddeleri varken tepkime sonunda C maddesi oluşmuştur. Tabloya göre hangi sonuca ulaşılabilir?\nMadde | Başlangıç Kütlesi | Bitiş Kütlesi\n---------------------------------------\nA     | 10 gram          | 0 gram\nB     | 15 gram          | 0 gram\nC     | 0 gram           | 25 gram",
+      "median_time_s": 85,
+      "ipucu": "Başlangıçtaki maddelerin tamamen tükenip yeni bir maddenin ortaya çıkışını incele.",
+      "aciklama": "A ve B maddeleri tamamen harcanarak kimyasal tepkime sonucu C bileşiğini oluşturmuştur. Sadece fiziksel birleşme olsaydı A ve B bitmezdi.",
+      "bilissel": "analiz",
       "secenekler": {
-        "a": "Asit ve bazların özellikleri",
-        "b": "Kaldırma kuvveti",
-        "c": "Bileşik oluşumu"
+        "a": "A ve B maddeleri fiziksel olarak birbirine karışmıştır.",
+        "b": "C maddesi, A ve B'nin özelliklerini koruyan bir karışımdır.",
+        "c": "C bileşiği, A ve B maddelerinin kimyasal tepkimesi sonucu oluşmuştur.",
+        "d": "Tepkime sonucunda toplam kütle artmıştır."
       },
       "dogru": "c",
-      "median_time_s": 30,
-      "ipucu": "Örneğin hangi kavramı açıkladığını düşün.",
       "id": "s08.fen.u04.k04.orta.3",
       "kaynak": "YZ taslağı (kazanım: F.8.4.3.1)",
       "zorluk": "orta"
@@ -46,29 +55,35 @@
   ],
   "kolay_sorular": [
     {
-      "soru": "Eksik sözü seç. Farklı elementlerin atomları belirli oranlarda bağlanarak … oluşturabilir.",
+      "soru": "Aşağıdakilerden hangisi kimyasal tepkime sonucunda yeni bir bileşik oluştuğunu gösteren bir kanıttır?",
+      "median_time_s": 40,
+      "ipucu": "Maddenin iç yapısının değiştiğini gösteren belirtileri hatırla.",
+      "aciklama": "Yeni maddelerin oluşması kimyasal tepkimenin temelidir. Şekil değişimi ise genellikle fiziksel değişmedir.",
+      "bilissel": "anlama",
       "secenekler": {
-        "a": "ışık",
-        "b": "tek bir element",
-        "c": "bileşik"
+        "a": "Maddenin sadece dış görünüşünün ve şeklinin değişmesi",
+        "b": "Oluşan maddenin başlangıçtaki maddelerden tamamen farklı özellikler taşıması",
+        "c": "Maddelerin sadece küçük parçalara ayrılması",
+        "d": "Maddelerin bir arada durarak karışım oluşturması"
       },
-      "dogru": "c",
-      "median_time_s": 20,
-      "ipucu": "Özetteki ilk bilgiye bak.",
+      "dogru": "b",
       "id": "s08.fen.u04.k04.kolay.1",
       "kaynak": "YZ taslağı (kazanım: F.8.4.3.1)",
       "zorluk": "kolay"
     },
     {
-      "soru": "Hangi örnek özetteki bilgiye uygundur?",
+      "soru": "Bileşiklerin kimyasal tepkimeler sonucunda oluştuğunu bilen bir öğrenci, aşağıdaki olaylardan hangisini bu duruma örnek gösteremez?",
+      "median_time_s": 45,
+      "ipucu": "Hangi olayda yeni bir kimyasal madde oluşmaz, sadece dış görünüm değişir?",
+      "aciklama": "Kağıdın yırtılması fiziksel bir değişmedir ve yeni bir bileşik oluşmaz. Diğerleri kimyasal tepkimeye örnektir.",
+      "bilissel": "hatirlama",
       "secenekler": {
-        "a": "Su molekülündeki iki hidrojen ve bir oksijen atomunun sayıca oranı 1’e 2 olur.",
-        "b": "Su molekülündeki iki hidrojen ve bir oksijen atomunun sayıca oranı 2’ye 1 olur.",
-        "c": "Su molekülündeki iki hidrojen ve bir oksijen atomunun sayıca oranı 1’e 1 olur."
+        "a": "Sütün yoğurda dönüşmesi",
+        "b": "Demir kapıların paslanması",
+        "c": "Kağıdın küçük parçalara yırtılması",
+        "d": "Kekin fırında pişerken kabarması"
       },
-      "dogru": "b",
-      "median_time_s": 20,
-      "ipucu": "Örnekteki sonucu hatırla.",
+      "dogru": "c",
       "id": "s08.fen.u04.k04.kolay.2",
       "kaynak": "YZ taslağı (kazanım: F.8.4.3.1)",
       "zorluk": "kolay"
@@ -77,8 +92,8 @@
   "node_id": "s08.fen.u04.k04",
   "uretim": "llm",
   "dogrulandi": false,
-  "model": "GPT-6",
-  "olusturma": "2026-12-19T16:45:38.742399+00:00",
+  "model": "gemini-3.5-flash-lite",
+  "olusturma": "2026-12-19T18:19:03.414424+00:00",
   "ozet_kaynak": "YZ taslağı (kazanım: F.8.4.3.1)",
   "video": null
 }

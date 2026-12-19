@@ -1,44 +1,53 @@
 {
-  "ozet": "Erime sıcaklığındaki aynı cins madde için gereken erime ısısı miktarı kütleyle artar. Erime sıcaklığındaki iki özdeş buz küpünü tamamen eritmek için tek küpe göre iki kat ısı gerekir.",
+  "ozet": "Madde ısı alarak veya vererek bir halden diğerine geçerken, gerekli ısı miktarı maddenin cinsine ve miktarına bağlıdır. Örneğin, iki farklı tencerede kaynatılan sudan kütlesi fazla olanın kaynaması daha uzun sürer. Sık yapılan bir hata, sıcaklık artışı ile gerekli ısı miktarının aynı şey olduğunu düşünmektir.",
   "sorular": [
     {
-      "soru": "Boşluğu hangi ifade tamamlar? Erime sıcaklığındaki iki özdeş buz küpünü tamamen eritmek için tek küpe göre … ısı gerekir.",
+      "soru": "Zeynep, özdeş ısıtıcılar kullanarak laboratuvarda iki farklı deney yapıyor. Birinci kapta 100 gram, ikinci kapta ise 200 gram buzu tamamen eritmek istiyor. Bu deneyde maddelerin tamamen erimesi için geçen sürelerin farklı olduğunu gözlemliyor. Bu durumun temel sebebi aşağıdakilerden hangisidir?",
+      "median_time_s": 75,
+      "ipucu": "Erime için gereken toplam ısı miktarı kütle ile nasıl değişir?",
+      "aciklama": "Doğru cevap b seçeneğidir çünkü kütlesi fazla olan buzun erimesi için daha fazla ısı gerekir. Yaygın hata, erime süresinin sadece sıcaklıkla ilgili olduğunu düşünmektir.",
+      "bilissel": "uygulama",
       "secenekler": {
-        "a": "yarısı kadar",
-        "b": "iki kat",
-        "c": "aynı miktarda"
+        "a": "Buzun ilk sıcaklığının farklı olması",
+        "b": "Eritilecek buz kütlelerinin farklı olması",
+        "c": "Kullanılan ısıtıcıların güçlerinin farklı olması",
+        "d": "Ortamın hava sıcaklığının değişmesi"
       },
       "dogru": "b",
-      "median_time_s": 35,
-      "ipucu": "Önce verilen durumu incele. Konu: Hâl değişimi için gereken ısı.",
       "id": "s08.fen.u04.k13.orta.1",
       "kaynak": "YZ taslağı (kazanım: F.8.4.5.2)",
       "zorluk": "orta"
     },
     {
-      "soru": "Hangi ifade doğrudur?",
+      "soru": "Özdeş kaplarda bulunan eşit kütleli (200'er gram) saf X ve Y sıvıları özdeş ısıtıcılarla tamamen buharlaştırılıyor. Deney sonucunda X sıvısının tamamen buharlaşması için geçen sürenin, Y sıvısınınkinden daha uzun olduğu tespit ediliyor. Verilen bu bilgilere göre aşağıdakilerden hangisine ulaşılabilir?",
+      "median_time_s": 90,
+      "ipucu": "Eşit kütleli maddelerin hal değiştirmesi için geçen süre neyi gösterir?",
+      "aciklama": "Doğru cevap c seçeneğidir çünkü kütleler eşitken süre farkı maddelerin cinsinden kaynaklanır. Yaygın hata, sıvıların kaynama noktalarının aynı olduğunu varsaymaktır.",
+      "bilissel": "analiz",
       "secenekler": {
-        "a": "Erime sıcaklığındaki aynı cins madde için gereken erime ısısı miktarı kütleden bağımsızdır.",
-        "b": "Erime sıcaklığındaki aynı cins madde için gereken erime ısısı miktarı kütleyle artar.",
-        "c": "Erime sıcaklığındaki aynı cins madde için gereken erime ısısı miktarı kütleyle azalır."
+        "a": "X ve Y sıvıları kesinlikle aynı tür maddelerdir",
+        "b": "Buharlaşma ısısı sadece maddenin kütlesine bağlıdır",
+        "c": "Hal değiştirmek için gereken ısı maddenin cinsine bağlıdır",
+        "d": "Isıtıcı gücü arttıkça hal değiştirme süresi uzar"
       },
-      "dogru": "b",
-      "median_time_s": 30,
-      "ipucu": "Seçeneklerde değişen sözcüğe dikkat et.",
+      "dogru": "c",
       "id": "s08.fen.u04.k13.orta.2",
       "kaynak": "YZ taslağı (kazanım: F.8.4.5.2)",
       "zorluk": "orta"
     },
     {
-      "soru": "Bu örnek en çok hangi başlıkla ilgilidir? Erime sıcaklığındaki iki özdeş buz küpünü tamamen eritmek için tek küpe göre iki kat ısı gerekir.",
+      "soru": "Bir öğrenci, özdeş ısıtıcılar kullanarak gerçekleştirdiği deneyde, 50 gram alkolün tamamen buharlaşması için geçen süreyi ölçüyor. Daha sonra aynı deneyi 50 gram su ile tekrarladığında buharlaşma süresinin değiştiğini görüyor. Bu deneyde değiştirilen bağımsız değişken aşağıdakilerden hangisidir?",
+      "median_time_s": 60,
+      "ipucu": "Deneyler arasındaki temel fark maddelerin neresindedir?",
+      "aciklama": "Doğru cevap a seçeneğidir çünkü kütleler sabit tutulup maddeler değiştirilmiştir. Yaygın hata, bağımsız değişkeni ısıtıcı sayısı olarak almaktır.",
+      "bilissel": "analiz",
       "secenekler": {
-        "a": "Buharlaşma ve soğuma",
-        "b": "Türkiye’de kimya sanayisi",
-        "c": "Hâl değişimi için gereken ısı"
+        "a": "Maddenin cinsi",
+        "b": "Maddenin kütlesi",
+        "c": "Isıtıcının gücü",
+        "d": "Kabın cinsi"
       },
-      "dogru": "c",
-      "median_time_s": 30,
-      "ipucu": "Örneğin hangi kavramı açıkladığını düşün.",
+      "dogru": "a",
       "id": "s08.fen.u04.k13.orta.3",
       "kaynak": "YZ taslağı (kazanım: F.8.4.5.2)",
       "zorluk": "orta"
@@ -46,29 +55,35 @@
   ],
   "kolay_sorular": [
     {
-      "soru": "Eksik sözü seç. Erime sıcaklığındaki aynı cins madde için gereken erime ısısı miktarı ….",
+      "soru": "Saf bir maddenin katı halden sıvı hale geçmesi için çevreden ısı alması gerekir. Bu ısı miktarının büyüklüğü hangi faktörlere bağlıdır?",
+      "median_time_s": 40,
+      "ipucu": "Kazanımdaki temel iki kelimeyi düşün.",
+      "aciklama": "Doğru cevap d seçeneğidir çünkü hal değiştirme ısısı maddenin cinsi ve kütlesine bağlıdır. Yaygın hata, sadece sıcaklığın yeterli olduğunu sanmaktır.",
+      "bilissel": "hatirlama",
       "secenekler": {
-        "a": "kütleyle artar",
-        "b": "kütleyle azalır",
-        "c": "kütleden bağımsızdır"
+        "a": "Yalnızca kabın büyüklüğüne",
+        "b": "Yalnızca ortamın rüzgarına",
+        "c": "Yalnızca rengine ve şekline",
+        "d": "Maddenin cinsi ve kütlesine"
       },
-      "dogru": "a",
-      "median_time_s": 20,
-      "ipucu": "Özetteki ilk bilgiye bak.",
+      "dogru": "d",
       "id": "s08.fen.u04.k13.kolay.1",
       "kaynak": "YZ taslağı (kazanım: F.8.4.5.2)",
       "zorluk": "kolay"
     },
     {
-      "soru": "Hangi örnek özetteki bilgiye uygundur?",
+      "soru": "Aşağıdaki günlük yaşam durumlarından hangisi, hal değiştirmek için gerekli ısının kütleyle ilişkili olduğunu en iyi açıklar?",
+      "median_time_s": 45,
+      "ipucu": "Büyük bir kütlenin erimesi veya donması ne kadar sürer?",
+      "aciklama": "Doğru cevap a seçeneğidir çünkü kütle arttıkça gereken ısı ve süre artar. Yaygın hata, tüm buzların aynı sürede eriyeceğini düşünmektir.",
+      "bilissel": "anlama",
       "secenekler": {
-        "a": "Erime sıcaklığındaki iki özdeş buz küpünü tamamen eritmek için tek küpe göre aynı miktarda ısı gerekir.",
-        "b": "Erime sıcaklığındaki iki özdeş buz küpünü tamamen eritmek için tek küpe göre iki kat ısı gerekir.",
-        "c": "Erime sıcaklığındaki iki özdeş buz küpünü tamamen eritmek için tek küpe göre yarısı kadar ısı gerekir."
+        "a": "Büyük bir buz kütlesinin erimesinin, küçük bir buz küpüne göre daha uzun sürmesi",
+        "b": "Yaz aylarında havaların güneşli olması nedeniyle sıcaklıkların artması",
+        "c": "Demir tencerenin plastik kaşıktan daha çabuk ısınması",
+        "d": "Su kaynarken sıcaklığının sabit kalması"
       },
-      "dogru": "b",
-      "median_time_s": 20,
-      "ipucu": "Örnekteki sonucu hatırla.",
+      "dogru": "a",
       "id": "s08.fen.u04.k13.kolay.2",
       "kaynak": "YZ taslağı (kazanım: F.8.4.5.2)",
       "zorluk": "kolay"
@@ -77,8 +92,8 @@
   "node_id": "s08.fen.u04.k13",
   "uretim": "llm",
   "dogrulandi": false,
-  "model": "GPT-6",
-  "olusturma": "2026-12-19T16:45:38.754080+00:00",
+  "model": "gemini-3.5-flash-lite",
+  "olusturma": "2026-12-19T18:21:59.857400+00:00",
   "ozet_kaynak": "YZ taslağı (kazanım: F.8.4.5.2)",
   "video": null
 }

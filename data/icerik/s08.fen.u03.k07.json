@@ -1,44 +1,53 @@
 {
-  "ozet": "Aynı derinlikte sıvının yoğunluğu arttıkça sıvı basıncı artar. Aynı yerde, aynı derinlikte tuzlu su tatlı sudan daha yoğundur. Sıvı basıncı tuzlu suda daha büyüktür.",
+  "ozet": "Sıvı basıncı, sıvının derinliğine ve yoğunluğuna bağlı olarak değişen ve temas ettiği yüzeye etki eden kuvvettir. Örneğin, denizin derinliklerine indikçe kulaklarımızda oluşan his sıvı basıncının arttığını gösterir. En sık yapılan hata ise sıvı basıncının kabın şekline veya içindeki sıvının toplam miktarına bağlı olduğunu düşünmektir.",
   "sorular": [
     {
-      "soru": "Boşluğu hangi ifade tamamlar? Aynı yerde, aynı derinlikte tuzlu su tatlı sudan daha yoğundur. Sıvı basıncı ….",
+      "soru": "Özdeş kaplar tamamen doldurulduğunda K kabında su, L kabında ise sudan daha yoğun olan zeytinyağı bulunmaktadır. Kap tabanlarındaki sıvı basınçları eşit ölçüldüğüne göre bu durum sıvı basıncının hangi değişkenlerle ilişkisini kanıtlar?",
+      "median_time_s": 75,
+      "ipucu": "Sıvıların yoğunlukları ve derinlikleri arasındaki dengeye dikkat et.",
+      "aciklama": "Doğru cevap b seçeneğidir çünkü farklı yoğunluktaki sıvıların eşit basınç oluşturması yoğunluk ve derinlik ilişkisini gösterir. Kap şeklinin basıncı etkilediği düşüncesi ise yaygın bir yanılgıdır.",
+      "bilissel": "analiz",
       "secenekler": {
-        "a": "ikisinde eşittir",
-        "b": "tuzlu suda daha büyüktür",
-        "c": "tatlı suda daha büyüktür"
+        "a": "Kap genişliğinin ve sıvı miktarının basınçla doğrudan ilişkili olduğunu gösterir",
+        "b": "Yoğunluğu fazla olan sıvının daha az derinlikte aynı basıncı oluşturabileceğini gösterir",
+        "c": "Sıvıların sıcaklığının basınç miktarını her durumda değiştirdiğini kanıtlar",
+        "d": "Derinlik arttıkça kap tabanındaki sıvı basıncının azaldığını doğrular"
       },
       "dogru": "b",
-      "median_time_s": 35,
-      "ipucu": "Önce verilen durumu incele. Konu: Yoğunluğun etkisi.",
       "id": "s08.fen.u03.k07.orta.1",
       "kaynak": "YZ taslağı (kazanım: F.8.3.1.2)",
       "zorluk": "orta"
     },
     {
-      "soru": "Hangi ifade doğrudur?",
+      "soru": "Bir dalgıç denizde yüzeye doğru ilerlerken kulaklarındaki basınç hissinde bir azalma fark ediyor. Bu deneyim sıvı basıncını etkileyen hangi faktörün değiştiğini açıkça gösterir?",
+      "median_time_s": 60,
+      "ipucu": "Dalgıcın deniz seviyesine olan düşey mesafesindeki değişimi düşün.",
+      "aciklama": "Doğru cevap c seçeneğidir; dalgıç yüzeye çıktıkça derinlik azalır ve sıvı basıncı düşer. Yanlış şıklar genellikle sıvının cinsi veya kabın şekli gibi bu senaryo dışı etkenlere odaklanır.",
+      "bilissel": "uygulama",
       "secenekler": {
-        "a": "Aynı derinlikte sıvının yoğunluğu arttıkça sıvı basıncı sabit kalır.",
-        "b": "Aynı derinlikte sıvının yoğunluğu arttıkça sıvı basıncı azalır.",
-        "c": "Aynı derinlikte sıvının yoğunluğu arttıkça sıvı basıncı artar."
+        "a": "Kullanılan dalgıç kıyafetlerinin renginin basınca etkisini gösterir",
+        "b": "Deniz suyunun yoğunluğunun sürekli olarak azaldığını kanıtlar",
+        "c": "Derinlik azaldıkça sıvı basıncının da azaldığını doğrular",
+        "d": "Deniz tabanındaki toplam su miktarının azaldığını gösterir"
       },
       "dogru": "c",
-      "median_time_s": 30,
-      "ipucu": "Seçeneklerde değişen sözcüğe dikkat et.",
       "id": "s08.fen.u03.k07.orta.2",
       "kaynak": "YZ taslağı (kazanım: F.8.3.1.2)",
       "zorluk": "orta"
     },
     {
-      "soru": "Bu örnek en çok hangi başlıkla ilgilidir? Aynı yerde, aynı derinlikte tuzlu su tatlı sudan daha yoğundur. Sıvı basıncı tuzlu suda daha büyüktür.",
+      "soru": "Özdeş üç delgece sahip bir silindir kap suya daldırıldığında en alt delikten fışkıran suyun daha uzağa gittiği gözlemleniyor. Bu deney sonuçları tablosu incelendiğinde hangi sonuca ulaşılır?",
+      "median_time_s": 90,
+      "ipucu": "Deliklerin kap tabanına olan uzaklıklarını ve suyun fışkırma mesafesini karşılaştır.",
+      "aciklama": "Doğru cevap a seçeneğidir çünkü delik derinliği arttıkça fışkırma mesafesi artar, bu da basıntaki artışı gösterir. Kap taban genişliği ile fışkırma mesafesini bağdaştırmak yanlıştır.",
+      "bilissel": "analiz",
       "secenekler": {
-        "a": "Kaldırma kuvveti",
-        "b": "Yoğunluğun etkisi",
-        "c": "Kap şekli ve basınç"
+        "a": "Sıvı derinliği arttıkça sıvı basıncı da artar ve fışkırma mesafesi uzar",
+        "b": "Kap tabanının genişliği sıvı basıncını doğrudan etkileyen tek değişkendir",
+        "c": "Sıvı miktarı arttıkça sıvının yoğunluğu da doğru orantılı olarak artar",
+        "d": "Bütün deliklerden çıkan suların hızları ve basınçları eşittir"
       },
-      "dogru": "b",
-      "median_time_s": 30,
-      "ipucu": "Örneğin hangi kavramı açıkladığını düşün.",
+      "dogru": "a",
       "id": "s08.fen.u03.k07.orta.3",
       "kaynak": "YZ taslağı (kazanım: F.8.3.1.2)",
       "zorluk": "orta"
@@ -46,29 +55,35 @@
   ],
   "kolay_sorular": [
     {
-      "soru": "Eksik sözü seç. Aynı derinlikte sıvının yoğunluğu arttıkça sıvı basıncı ….",
+      "soru": "Aşağıdakilerden hangisi sıvı basıncını etkileyen iki temel değişkenden biridir?",
+      "median_time_s": 30,
+      "ipucu": "Sıvının cinsi ve derinliği kelimelerini hatırla.",
+      "aciklama": "Doğru cevap d seçeneğidir çünkü sıvı basıncı derinlik ve yoğunluğa bağlıdır. Kap hacmi basıncı doğrudan etkilemez.",
+      "bilissel": "hatirlama",
       "secenekler": {
-        "a": "artar",
-        "b": "sabit kalır",
-        "c": "azalır"
+        "a": "Kabın yapıldığı malzemenin rengi",
+        "b": "Kabın toplam taban alanı",
+        "c": "Sıvının toplam hacmi",
+        "d": "Sıvının yoğunluğu"
       },
-      "dogru": "a",
-      "median_time_s": 20,
-      "ipucu": "Özetteki ilk bilgiye bak.",
+      "dogru": "d",
       "id": "s08.fen.u03.k07.kolay.1",
       "kaynak": "YZ taslağı (kazanım: F.8.3.1.2)",
       "zorluk": "kolay"
     },
     {
-      "soru": "Hangi örnek özetteki bilgiye uygundur?",
+      "soru": "Bir bardaktaki suyun derinliği iki katına çıkarıldığında tabandaki sıvı basıncı nasıl değişir?",
+      "median_time_s": 40,
+      "ipucu": "Derinlik ile basınç arasındaki matematiksel ilişkiyi düşün.",
+      "aciklama": "Doğru cevap c seçeneğidir çünkü derinlik ile sıvı basıncı doğru orantılıdır, derinlik iki katına çıkarsa basınç da iki katına çıkar. Basıncın değişmeyeceğini söylemek yaygın bir yanılgıdır.",
+      "bilissel": "anlama",
       "secenekler": {
-        "a": "Aynı yerde, aynı derinlikte tuzlu su tatlı sudan daha yoğundur. Sıvı basıncı ikisinde eşittir.",
-        "b": "Aynı yerde, aynı derinlikte tuzlu su tatlı sudan daha yoğundur. Sıvı basıncı tuzlu suda daha büyüktür.",
-        "c": "Aynı yerde, aynı derinlikte tuzlu su tatlı sudan daha yoğundur. Sıvı basıncı tatlı suda daha büyüktür."
+        "a": "Basınç yarıya iner",
+        "b": "Basınç değişmez",
+        "c": "Basınç iki katına çıkar",
+        "d": "Basınç dört katına çıkar"
       },
-      "dogru": "b",
-      "median_time_s": 20,
-      "ipucu": "Örnekteki sonucu hatırla.",
+      "dogru": "c",
       "id": "s08.fen.u03.k07.kolay.2",
       "kaynak": "YZ taslağı (kazanım: F.8.3.1.2)",
       "zorluk": "kolay"
@@ -77,8 +92,8 @@
   "node_id": "s08.fen.u03.k07",
   "uretim": "llm",
   "dogrulandi": false,
-  "model": "GPT-6",
-  "olusturma": "2026-12-19T16:45:38.731117+00:00",
+  "model": "gemini-3.5-flash-lite",
+  "olusturma": "2026-12-19T18:30:29.738052+00:00",
   "ozet_kaynak": "YZ taslağı (kazanım: F.8.3.1.2)",
   "video": null
 }

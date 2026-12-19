@@ -1,44 +1,53 @@
 {
-  "ozet": "Dünya’nın cisme uyguladığı çekim kuvvetine ağırlık denir. Bir dinamometrede okunan 10 N değeri bir kuvvet ölçüsüdür.",
+  "ozet": "Katı basıncı, yüzeye uygulanan kuvvetin temas yüzeyi alanına bölünmesiyle hesaplanan ve günlük hayatımızda kardan, sapı geniş bıçaklara kadar pek çok yerde karşılaştığımız fiziksel bir durumdur. Örneğin, karda rahat yürümek için geniş tabanlı kar ayakkabıları giyeriz çünkü bu sayede yüzey alanı artar ve basınç azalır. En sık yapılan hata ise sadece uygulanan kuvvetin arttırılmasının her zaman basıncı arttıracağı düşünülerek yüzey alanının etkisinin göz ardı edilmesidir.",
   "sorular": [
     {
-      "soru": "Boşluğu hangi ifade tamamlar? Bir dinamometrede okunan 10 N değeri bir … ölçüsüdür.",
+      "soru": "Bir öğretmen, özdeş katı cisimler kullanarak şekildeki gibi üç farklı deney düzeneği hazırlıyor. Birinci düzenekte cisim tabanına, ikinci düzenekte yan yüzeyine, üçüncü düzenekte ise en küçük yüzeyi üzerine oturtuluyor. Bu düzeneklerin zemine uyguladıkları basınçların büyüklük sıralaması nasıldır?",
+      "median_time_s": 75,
+      "ipucu": "Cisimlerin ağırlıkları aynı olduğuna göre, temas eden yüzey alanlarına dikkat etmelisin.",
+      "aciklama": "Özdeş cisimlerin ağırlıkları eşit olduğundan yüzey alanı en küçük olan düzenekte basınç en büyük olur. En sık yapılan hata ağırlıkların farklı olduğunu düşünerek hatalı sıralama yapmaktır.",
+      "bilissel": "analiz",
       "secenekler": {
-        "a": "kuvvet",
-        "b": "sıcaklık",
-        "c": "alan"
+        "a": "Birinci düzenek büyüktür ikinci düzenek büyüktür üçüncü düzenek",
+        "b": "Üçüncü düzenek büyüktür ikinci düzenek büyüktür birinci düzenek",
+        "c": "İkinci düzenek büyüktür birinci düzenek eşittir üçüncü düzenek",
+        "d": "Birinci düzenek eşittir ikinci düzenek eşittir üçüncü düzenek"
       },
-      "dogru": "a",
-      "median_time_s": 35,
-      "ipucu": "Önce verilen durumu incele. Konu: Ağırlık.",
+      "dogru": "b",
       "id": "s08.fen.u03.k01.orta.1",
       "kaynak": "YZ taslağı (kazanım: F.8.3.1.1)",
       "zorluk": "orta"
     },
     {
-      "soru": "Hangi ifade doğrudur?",
+      "soru": "Ahmet, kum havuzunda yaptığı deneyde özdeş tuğlaları sırasıyla yatay, dikey ve en küçük yüzeyleri üzerine koyarak kumdaki batma miktarlarını ölçüyor ve elde ettiği verileri bir tabloya kaydediyor. Hangi tuğla konumunda kumdaki batma miktarı en az olur?",
+      "median_time_s": 60,
+      "ipucu": "Basıncın en az olması için yüzey alanının en büyük olması gerekir.",
+      "aciklama": "Tuğla yatay konumda iken temas yüzeyi en büyük olduğu için basınç en az olur ve kumda en az batma gözlenir. Yanlış şıklar yüzey alanı ile basıncın ters orantılı olduğunu unutmaktan kaynaklanır.",
+      "bilissel": "uygulama",
       "secenekler": {
-        "a": "Dünya’nın cisme uyguladığı çekim kuvvetine hacim denir.",
-        "b": "Dünya’nın cisme uyguladığı çekim kuvvetine kütle denir.",
-        "c": "Dünya’nın cisme uyguladığı çekim kuvvetine ağırlık denir."
+        "a": "En küçük yüzeyi üzerine konulan tuğla",
+        "b": "Dikey konumda tutulan tuğla",
+        "c": "Yatay konumda tutulan tuğla",
+        "d": "Tüm konumlarda batma miktarı eşittir"
       },
       "dogru": "c",
-      "median_time_s": 30,
-      "ipucu": "Seçeneklerde değişen sözcüğe dikkat et.",
       "id": "s08.fen.u03.k01.orta.2",
       "kaynak": "YZ taslağı (kazanım: F.8.3.1.1)",
       "zorluk": "orta"
     },
     {
-      "soru": "Bu örnek en çok hangi başlıkla ilgilidir? Bir dinamometrede okunan 10 N değeri bir kuvvet ölçüsüdür.",
+      "soru": "Özdeş tuğlalardan oluşan iki katlı bir yapı, bir kum havuzuna bırakıldığında kuma bir miktar batıyor. Bu yapının kuma daha az batmasını sağlamak için aşağıdakilerden hangisi yapılmalıdır?",
+      "median_time_s": 70,
+      "ipucu": "Basıncı azaltmak için ya kuvveti azaltmalı ya da yüzey alanını arttırmalısın.",
+      "aciklama": "Basıncı azaltmanın yollarından biri temas yüzeyi alanını arttırmaktır, bu yüzden tuğlalar yan yana dizilmelidir. Tuğla eklemek ise basıncı arttıracağı için yanlıştır.",
+      "bilissel": "uygulama",
       "secenekler": {
-        "a": "Ağırlık",
-        "b": "Çevreye uyum",
-        "c": "Katı basıncını karşılaştırma"
+        "a": "Tuğlalar üst üste eklenerek kule yapılmalıdır",
+        "b": "Tuğlalar yatay olarak yan yana dizilmelidir",
+        "c": "Tuğla sayısı iki katına çıkarılmalıdır",
+        "d": "Tuğlalar dikey konuma getirilmelidir"
       },
-      "dogru": "a",
-      "median_time_s": 30,
-      "ipucu": "Örneğin hangi kavramı açıkladığını düşün.",
+      "dogru": "b",
       "id": "s08.fen.u03.k01.orta.3",
       "kaynak": "YZ taslağı (kazanım: F.8.3.1.1)",
       "zorluk": "orta"
@@ -46,29 +55,35 @@
   ],
   "kolay_sorular": [
     {
-      "soru": "Eksik sözü seç. Dünya’nın cisme uyguladığı çekim kuvvetine … denir.",
+      "soru": "Katı maddelerin zemine uyguladığı basınç hangi faktörlere bağlı olarak değişir?",
+      "median_time_s": 40,
+      "ipucu": "Katıların basıncını belirleyen iki temel değişken vardır.",
+      "aciklama": "Katı basıncı, uygulanan kuvvete ve temas yüzeyinin alanına bağlıdır. En yaygın yanlış basıncın sadece ağırlığa bağlı olduğunu düşünmektir.",
+      "bilissel": "hatirlama",
       "secenekler": {
-        "a": "hacim",
-        "b": "ağırlık",
-        "c": "kütle"
+        "a": "Yalnızca cismin rengine ve sıcaklığına",
+        "b": "Yalnızca cismin yapıldığı maddenin cinsine",
+        "c": "Uygulanan kuvvete ve temas yüzeyi alanına",
+        "d": "Ortamın rüzgarlı olup olmadığına"
       },
-      "dogru": "b",
-      "median_time_s": 20,
-      "ipucu": "Özetteki ilk bilgiye bak.",
+      "dogru": "c",
       "id": "s08.fen.u03.k01.kolay.1",
       "kaynak": "YZ taslağı (kazanım: F.8.3.1.1)",
       "zorluk": "kolay"
     },
     {
-      "soru": "Hangi örnek özetteki bilgiye uygundur?",
+      "soru": "Aşağıdaki günlük yaşam durumlarından hangisi katı basıncını arttırmak amacıyla yapılmıştır?",
+      "median_time_s": 45,
+      "ipucu": "Basıncın artması için yüzey alanının küçülmesi gerekir.",
+      "aciklama": "Bıçağın ucunun bilenerek inceltilmesi yüzey alanını küçültür ve basıncı arttırarak kesmeyi kolaylaştırır. Diğer seçenekler basıncı azaltmaya yöneliktir.",
+      "bilissel": "anlama",
       "secenekler": {
-        "a": "Bir dinamometrede okunan 10 N değeri bir alan ölçüsüdür.",
-        "b": "Bir dinamometrede okunan 10 N değeri bir kuvvet ölçüsüdür.",
-        "c": "Bir dinamometrede okunan 10 N değeri bir sıcaklık ölçüsüdür."
+        "a": "Bıçağın ucunun bilenerek inceltilmesi",
+        "b": "Karda yürümek için geniş ayakkabı giyilmesi",
+        "c": "Kamyonlarda tekerlek sayısının çok olması",
+        "d": "Futbolcuların çivili krampon yerine düz ayakkabı giymesi"
       },
-      "dogru": "b",
-      "median_time_s": 20,
-      "ipucu": "Örnekteki sonucu hatırla.",
+      "dogru": "a",
       "id": "s08.fen.u03.k01.kolay.2",
       "kaynak": "YZ taslağı (kazanım: F.8.3.1.1)",
       "zorluk": "kolay"
@@ -77,8 +92,8 @@
   "node_id": "s08.fen.u03.k01",
   "uretim": "llm",
   "dogrulandi": false,
-  "model": "GPT-6",
-  "olusturma": "2026-12-19T16:45:38.723988+00:00",
+  "model": "gemini-3.5-flash-lite",
+  "olusturma": "2026-12-19T18:15:08.282173+00:00",
   "ozet_kaynak": "YZ taslağı (kazanım: F.8.3.1.1)",
   "video": null
 }

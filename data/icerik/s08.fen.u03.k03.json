@@ -16,7 +16,8 @@
       },
       "dogru": "a",
       "ipucu": "Hangisinin yere değen yüzeyi daha küçük?",
-      "kaynak": "Ekip tarafından yazıldı (örnek)"
+      "kaynak": "Ekip tarafından yazıldı (örnek)",
+      "aciklama": "Ağırlık iki durumda da aynıdır; topuklu ayakkabının yere değen yüzeyi çok küçük olduğu için basınç büyür ve daha çok batar. 'İkisi aynı' diyenler kuvvet ile basıncı karıştırır."
     },
     {
       "id": "q_k03_2",
@@ -30,7 +31,8 @@
       },
       "dogru": "a",
       "ipucu": "Kuvvet aynı, yüzey küçülürse basınca ne olur?",
-      "kaynak": "Ekip tarafından yazıldı (örnek)"
+      "kaynak": "Ekip tarafından yazıldı (örnek)",
+      "aciklama": "Kuvvet aynıyken keskin kenarın yüzeyi çok küçüktür; basınç = kuvvet / yüzey olduğundan basınç büyür. Bıçağın ağırlığı kesmeyi açıklamaz."
     },
     {
       "id": "q_k03_3",
@@ -44,7 +46,8 @@
       },
       "dogru": "b",
       "ipucu": "Kuvveti alana böl.",
-      "kaynak": "YZ taslağı (kazanım: F.8.3.1.1)"
+      "kaynak": "YZ taslağı (kazanım: F.8.3.1.1)",
+      "aciklama": "Basınç = kuvvet / yüzey alanı = 60 N / 2 m² = 30 Pa. 120 bulan öğrenci bölmek yerine çarpmıştır."
     }
   ],
   "kolay_sorular": [
@@ -58,7 +61,8 @@
         "b": "Artar"
       },
       "dogru": "a",
-      "kaynak": "Ekip tarafından yazıldı (örnek)"
+      "kaynak": "Ekip tarafından yazıldı (örnek)",
+      "aciklama": "Kuvvet aynı kalıp yüzey büyüyünce kuvvet daha geniş bir alana dağılır, bu yüzden basınç azalır."
     },
     {
       "id": "e_k03_2",
@@ -70,7 +74,8 @@
         "b": "Daha hızlı koşmak için"
       },
       "dogru": "a",
-      "kaynak": "Ekip tarafından yazıldı (örnek)"
+      "kaynak": "Ekip tarafından yazıldı (örnek)",
+      "aciklama": "Geniş taban ağırlığı daha büyük bir yüzeye yayar; basınç küçülür ve kar üzerinde batma azalır."
     }
   ],
   "uretim": "llm",

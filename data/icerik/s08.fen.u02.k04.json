@@ -1,44 +1,53 @@
 {
-  "ozet": "Bir özelliğe ait alel birleşimi genotiptir. Gözlenebilen özelliğe fenotip denir. Mor rengin baskın olduğu bezelyede Mm gösterimi genotipi bildirir.",
+  "ozet": "Kalıtım, anne ve babaya ait kalıtsal özelliklerin yavrulara aktarılması sürecini inceler. Örneğin, kahverengi göz rengi veya kıvırcık saç özellikleri nesilden nesile bu yolla aktarılır. En sık yapılan hata, fenotip ile genotip kavramlarının birbirine karıştırılmasıdır.",
   "sorular": [
     {
-      "soru": "Boşluğu hangi ifade tamamlar? Mor rengin baskın olduğu bezelyede Mm gösterimi … bildirir.",
+      "soru": "Bir araştırmacı, bezelye bitkileri ile yaptığı çaprazlamada homozigot sarı tohumlu ile homozigot yeşil tohumlu bitkileri tozlaştırmıştır. Elde edilen birinci kuşak yavru bezelyelerin tamamının sarı tohumlu olduğunu gözlemlemiştir. Bu durum aşağıdaki kalıtım kavramlarından hangisiyle açıklanır?",
+      "median_time_s": 75,
+      "ipucu": "Yavruların tamamının aynı dış görünüşe sahip olması hangi genin etkisini gösterir?",
+      "aciklama": "Doğru cevap b şıkkıdır çünkü birinci kuşakta etkisini gösteren özellik baskın genin eseridir. En yaygın hata, bu bireylerin homozigot olduğunu düşünmektir.",
+      "bilissel": "analiz",
       "secenekler": {
-        "a": "genotipi",
-        "b": "çiçeğin kokusunu",
-        "c": "bitkinin boyunu"
+        "a": "Saf döl yeşil tohum",
+        "b": "Baskın karakter etkisi",
+        "c": "Çekinik gen aktarımı",
+        "d": "Mutasyonlu gen yapısı"
       },
-      "dogru": "a",
-      "median_time_s": 35,
-      "ipucu": "Önce verilen durumu incele. Konu: Genotip ve fenotip.",
+      "dogru": "b",
       "id": "s08.fen.u02.k04.orta.1",
       "kaynak": "YZ taslağı (kazanım: F.8.2.2.1)",
       "zorluk": "orta"
     },
     {
-      "soru": "Hangi ifade doğrudur?",
+      "soru": "Bir canlıda genotip ile fenotip arasındaki ilişkiyi inceleyen öğrenci bir tablo hazırlamıştır. Tabloda genotipleri verilen özelliklerin dış görünüşe yansımalarını eşleştirecektir. Hangi genotip kombinasyonu saf döl (homozigot) durumu ifade eder?",
+      "median_time_s": 60,
+      "ipucu": "Aynı tip alellerin bir arada bulunması durumunu inceleyin.",
+      "aciklama": "Doğru cevap d şıkkıdır çünkü aynı türden iki alelin yan yana gelmesi homozigot yapıyı gösterir. Yanlış şıklar ise farklı alel çiftlerini içeren melez döl örnekleridir.",
+      "bilissel": "uygulama",
       "secenekler": {
-        "a": "Bir özelliğe ait alel birleşimi genotiptir. Gözlenebilen özelliğe genotip denir.",
-        "b": "Bir özelliğe ait alel birleşimi genotiptir. Gözlenebilen özelliğe nükleotid denir.",
-        "c": "Bir özelliğe ait alel birleşimi genotiptir. Gözlenebilen özelliğe fenotip denir."
+        "a": "Büyük harf ve küçük harf",
+        "b": "Farklı harf kombinasyonu",
+        "c": "Melez genotip yapısı",
+        "d": "Aynı tip harf çifti"
       },
-      "dogru": "c",
-      "median_time_s": 30,
-      "ipucu": "Seçeneklerde değişen sözcüğe dikkat et.",
+      "dogru": "d",
       "id": "s08.fen.u02.k04.orta.2",
       "kaynak": "YZ taslağı (kazanım: F.8.2.2.1)",
       "zorluk": "orta"
     },
     {
-      "soru": "Bu örnek en çok hangi başlıkla ilgilidir? Mor rengin baskın olduğu bezelyede Mm gösterimi genotipi bildirir.",
+      "soru": "Fenotip, bir organizmanın çevrenin etkisiyle de değişebilen dış görünüş özelliklerini kapsar. Buna göre, aşağıdakilerden hangisi doğrudan bir fenotip örneğidir?",
+      "median_time_s": 50,
+      "ipucu": "Gözle görülebilen fiziksel özellikleri düşünün.",
+      "aciklama": "Doğru cevap a şıkkıdır çünkü göz rengi dış görünüşü yani fenotipi ifade eder. Diğer seçenekler ise genetik şifreyi belirleyen genotipe aittir.",
+      "bilissel": "analiz",
       "secenekler": {
-        "a": "Genetik ve çevresel değişim",
-        "b": "Genotip ve fenotip",
-        "c": "Klimatoloji"
+        "a": "Mavi gözlü olma",
+        "b": "Taşınan alel çifti",
+        "c": "Gizli gen yapısı",
+        "d": "Genetik kod dizisi"
       },
-      "dogru": "b",
-      "median_time_s": 30,
-      "ipucu": "Örneğin hangi kavramı açıkladığını düşün.",
+      "dogru": "a",
       "id": "s08.fen.u02.k04.orta.3",
       "kaynak": "YZ taslağı (kazanım: F.8.2.2.1)",
       "zorluk": "orta"
@@ -46,29 +55,35 @@
   ],
   "kolay_sorular": [
     {
-      "soru": "Eksik sözü seç. Bir özelliğe ait alel birleşimi genotiptir. Gözlenebilen özelliğe … denir.",
+      "soru": "Kalıtsal karakterlerin yavrulara aktarılmasını sağlayan DNA üzerindeki anlamlı parça birimine ne ad verilir?",
+      "median_time_s": 30,
+      "ipucu": "Kalıtım birimi olan bu yapı kromozomların üzerinde bulunur.",
+      "aciklama": "Doğru cevap c şıkkıdır çünkü gen, kalıtsal bilgiyi taşıyan temel birimdir. Diğer kavramlar ise nükleotit veya hücre kısımlarıdır.",
+      "bilissel": "hatirlama",
       "secenekler": {
-        "a": "fenotip",
-        "b": "genotip",
-        "c": "nükleotid"
+        "a": "Nükleotit birimi",
+        "b": "Sitoplazma sıvısı",
+        "c": "Gen kalıtım birimi",
+        "d": "Organel yapısı"
       },
-      "dogru": "a",
-      "median_time_s": 20,
-      "ipucu": "Özetteki ilk bilgiye bak.",
+      "dogru": "c",
       "id": "s08.fen.u02.k04.kolay.1",
       "kaynak": "YZ taslağı (kazanım: F.8.2.2.1)",
       "zorluk": "kolay"
     },
     {
-      "soru": "Hangi örnek özetteki bilgiye uygundur?",
+      "soru": "Alel genlerin farklı olduğu durumlarda etkisini dış görünüşte her koşulda gösteremeyen, baskın genin yanında gizli kalan gene ne denir?",
+      "median_time_s": 40,
+      "ipucu": "Baskın kelimesinin zıt anlamlısını düşünün.",
+      "aciklama": "Doğru cevap a şıkkıdır çünkü çekinik genler baskın olmadıkları sürece etkilerini gizler. Baskın şıkkı ise sıkça karıştırılan yanlıştır.",
+      "bilissel": "anlama",
       "secenekler": {
-        "a": "Mor rengin baskın olduğu bezelyede Mm gösterimi bitkinin boyunu bildirir.",
-        "b": "Mor rengin baskın olduğu bezelyede Mm gösterimi genotipi bildirir.",
-        "c": "Mor rengin baskın olduğu bezelyede Mm gösterimi çiçeğin kokusunu bildirir."
+        "a": "Çekinik gen türü",
+        "b": "Baskın gen yapısı",
+        "c": "Saf döl yapısı",
+        "d": "Mutant gen birimi"
       },
-      "dogru": "b",
-      "median_time_s": 20,
-      "ipucu": "Örnekteki sonucu hatırla.",
+      "dogru": "a",
       "id": "s08.fen.u02.k04.kolay.2",
       "kaynak": "YZ taslağı (kazanım: F.8.2.2.1)",
       "zorluk": "kolay"
@@ -77,8 +92,8 @@
   "node_id": "s08.fen.u02.k04",
   "uretim": "llm",
   "dogrulandi": false,
-  "model": "GPT-6",
-  "olusturma": "2026-12-19T16:45:38.699552+00:00",
+  "model": "gemini-3.5-flash-lite",
+  "olusturma": "2026-12-19T18:12:46.501805+00:00",
   "ozet_kaynak": "YZ taslağı (kazanım: F.8.2.2.1)",
   "video": null
 }

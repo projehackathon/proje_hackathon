@@ -1,44 +1,53 @@
 {
-  "ozet": "Bir bölgenin uzun yıllardaki hava koşullarını iklim anlatır. “Yarın yağmur bekleniyor” ifadesi hava durumunu anlatır.",
+  "ozet": "İklim ve hava olayları, atmosferdeki değişimleri inceleyen ancak zaman ölçeği ve kesinlik bakımından birbirinden ayrılan iki temel kavramdır. Örneğin, Ankara'da kış aylarının genellikle karlı ve soğuk geçmesi bir iklim özelliği iken, yarın okul çıkışı kar yağacağı tahmin edilmesi hava olayıdır. Sık yapılan en büyük hata, sadece günlük tahminlere bakarak bir yerin genel iklimini doğru tahmin edebileceğini düşünmektir.",
   "sorular": [
     {
-      "soru": "Boşluğu hangi ifade tamamlar? “Yarın yağmur bekleniyor” ifadesi … anlatır.",
+      "soru": "Bir araştırmacı, Karadeniz bölgesindeki bir dağ yamacında 30 yıl boyunca her gün saat 12.00'de sıcaklık ölçümleri yapmış ve bu verilerin ortalamasını hesaplamıştır. Elde ettiği sonuçları bir raporda paylaşmıştır. Araştırmacının ulaştığı bu sonuç hangi kavramla ifade edilir?",
+      "median_time_s": 75,
+      "ipucu": "Uzun yıllar süren gözlemlerin ortalama sonuçlarına odaklan.",
+      "aciklama": "Uzun süreli (30 yıl gibi) gözlem ve ölçümlerin ortalaması iklimi verir. Yanlış şıklarda ise anlık veya günlük değişimlerden bahsedildiği için hava olayları ile karıştırılmıştır.",
+      "bilissel": "analiz",
       "secenekler": {
-        "a": "otuz yıllık ortalamayı",
-        "b": "hava durumunu",
-        "c": "iklimi"
+        "a": "Dar bir alandaki ani hava değişimi",
+        "b": "Bölgenin uzun yıllar süren iklim özellikleri",
+        "c": "Günlük tahminlere dayalı hava durumu",
+        "d": "Yarın gerçekleşmesi beklenen meteorolojik olay"
       },
       "dogru": "b",
-      "median_time_s": 35,
-      "ipucu": "Önce verilen durumu incele. Konu: İklim ve hava durumu.",
       "id": "s08.fen.u01.k02.orta.1",
       "kaynak": "YZ taslağı (kazanım: F.8.1.2.1)",
       "zorluk": "orta"
     },
     {
-      "soru": "Hangi ifade doğrudur?",
+      "soru": "Aşağıdaki tabloda K ve L şehirlerine ait bazı özellikler verilmiştir. K Şehri: Genellikle kurak ve sıcak yazlar yaşanır, 35 yıllık ortalama veridir. L Şehri: Öğleden sonra ani bastıran dolu yağışı hayatı olumsuz etkiledi. Tablodaki bilgilere göre K ve L şehirlerinin durumları sırasıyla hangi seçenekte doğru verilmiştir?",
+      "median_time_s": 90,
+      "ipucu": "Süre uzunluğuna ve olayın kesinlik durumuna dikkat et.",
+      "aciklama": "K şehri uzun yıllara dayandığı için iklimdir; L şehri ise anlık gerçekleşen bir durum olduğu için hava olayıdır. Öğrenciler genellikle her ikisini de aynı süre sandıkları için hata yapar.",
+      "bilissel": "uygulama",
       "secenekler": {
-        "a": "Bir bölgenin uzun yıllardaki hava koşullarını iklim anlatır.",
-        "b": "Bir bölgenin uzun yıllardaki hava koşullarını rüzgâr yönü anlatır.",
-        "c": "Bir bölgenin uzun yıllardaki hava koşullarını hava tahmini anlatır."
+        "a": "Hava olayı - İklim",
+        "b": "Hava olayı - Hava olayı",
+        "c": "İklim - İklim",
+        "d": "İklim - Hava olayı"
       },
-      "dogru": "a",
-      "median_time_s": 30,
-      "ipucu": "Seçeneklerde değişen sözcüğe dikkat et.",
+      "dogru": "d",
       "id": "s08.fen.u01.k02.orta.2",
       "kaynak": "YZ taslağı (kazanım: F.8.1.2.1)",
       "zorluk": "orta"
     },
     {
-      "soru": "Bu örnek en çok hangi başlıkla ilgilidir? “Yarın yağmur bekleniyor” ifadesi hava durumunu anlatır.",
+      "soru": "Meteoroloji uzmanı Kerem Bey, televizyondaki canlı yayında 'İzmir'de yarın öğleden sonra kuvvetli rüzgar bekleniyor, vatandaşların dikkatli olması rica olunur' demiştir. Kerem Bey'in yaptığı bu açıklama iklim ve hava olayları açısından nasıl değerlendirilmelidir?",
+      "median_time_s": 65,
+      "ipucu": "Açıklamanın yapıldığı zaman dilimine ve kapsamına bak.",
+      "aciklama": "Yarınki durumdan bahsettiği için bu bir hava olayıdır. İklim olsaydı uzun yılların ortalaması gerekirdi.",
+      "bilissel": "analiz",
       "secenekler": {
-        "a": "DNA eşlenmesi",
-        "b": "Klimatoloji",
-        "c": "İklim ve hava durumu"
+        "a": "Geniş bir coğrafyanın yüzyıllık ortalamasını yansıtır",
+        "b": "Anlık ve kısa süreli değişimleri içeren hava olayıdır",
+        "c": "Kesin sonuçlar veren iklim bilimi araştırmasıdır",
+        "d": "Atmosferin sadece basınç farkını inceleyen iklim türüdür"
       },
-      "dogru": "c",
-      "median_time_s": 30,
-      "ipucu": "Örneğin hangi kavramı açıkladığını düşün.",
+      "dogru": "b",
       "id": "s08.fen.u01.k02.orta.3",
       "kaynak": "YZ taslağı (kazanım: F.8.1.2.1)",
       "zorluk": "orta"
@@ -46,29 +55,35 @@
   ],
   "kolay_sorular": [
     {
-      "soru": "Eksik sözü seç. Bir bölgenin uzun yıllardaki hava koşullarını … anlatır.",
+      "soru": "Aşağıdakilerden hangisi bir 'hava olayı'na örnek olarak gösterilebilir?",
+      "median_time_s": 45,
+      "ipucu": "Anlık veya kısa süreli yaşanan değişimleri düşün.",
+      "aciklama": "Sabahki sisin anlık bir durum olması hava olayıdır. Diğer seçenekler uzun yıllara dayanan iklim özellikleridir.",
+      "bilissel": "hatirlama",
       "secenekler": {
-        "a": "hava tahmini",
-        "b": "iklim",
-        "c": "rüzgâr yönü"
+        "a": "Antalya'da yaz mevsiminin genel olarak sıcak ve kurak geçmesi",
+        "b": "İç Anadolu bölgesinde kışların soğuk ve kar yağışlı olması",
+        "c": "Erzurum'da yıllık ortalama sıcaklığın düşük olması",
+        "d": "Ankara'da bugün sabah saatlerinde yoğun sis görülmesi"
       },
-      "dogru": "b",
-      "median_time_s": 20,
-      "ipucu": "Özetteki ilk bilgiye bak.",
+      "dogru": "d",
       "id": "s08.fen.u01.k02.kolay.1",
       "kaynak": "YZ taslağı (kazanım: F.8.1.2.1)",
       "zorluk": "kolay"
     },
     {
-      "soru": "Hangi örnek özetteki bilgiye uygundur?",
+      "soru": "İklim bilimi ile ilgilenen ve hava olaylarını inceleyen bilim insanlarına sırasıyla ne ad verilir?",
+      "median_time_s": 40,
+      "ipucu": "Bilim insanlarının uzmanlık alanlarının adlarına odaklan.",
+      "aciklama": "İklimi inceleyen klimatolog, hava olaylarını inceleyen ise meteorologdur. Öğrenciler bu iki terimi sıkça karıştırır.",
+      "bilissel": "anlama",
       "secenekler": {
-        "a": "“Yarın yağmur bekleniyor” ifadesi hava durumunu anlatır.",
-        "b": "“Yarın yağmur bekleniyor” ifadesi otuz yıllık ortalamayı anlatır.",
-        "c": "“Yarın yağmur bekleniyor” ifadesi iklimi anlatır."
+        "a": "Klimatolog - Meteorolog",
+        "b": "Meteorolog - Klimatolog",
+        "c": "Biyolog - Jeolog",
+        "d": "Astronom - Fizikçi"
       },
       "dogru": "a",
-      "median_time_s": 20,
-      "ipucu": "Örnekteki sonucu hatırla.",
       "id": "s08.fen.u01.k02.kolay.2",
       "kaynak": "YZ taslağı (kazanım: F.8.1.2.1)",
       "zorluk": "kolay"
@@ -77,8 +92,8 @@
   "node_id": "s08.fen.u01.k02",
   "uretim": "llm",
   "dogrulandi": false,
-  "model": "GPT-6",
-  "olusturma": "2026-12-19T16:45:38.677824+00:00",
+  "model": "gemini-3.5-flash-lite",
+  "olusturma": "2026-12-19T18:10:51.834049+00:00",
   "ozet_kaynak": "YZ taslağı (kazanım: F.8.1.2.1)",
   "video": null
 }

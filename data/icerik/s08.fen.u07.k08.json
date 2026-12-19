@@ -1,44 +1,53 @@
 {
-  "ozet": "Bir hidroelektrik santralinde akan su türbini döndürür. Türbinin dönme enerjisini elektrik enerjisine çeviren araç jeneratör olarak adlandırılır.",
+  "ozet": "Güç santralleri, doğal kaynaklardaki enerjiyi jeneratörler yardımıyla elektrik enerjisine dönüştüren büyük tesislerdir. Örneğin evimizde yanan bir lamba, uzaktaki bir hidroelektrik santralinde suyun gücüyle üretilen elektriğin kablolarla gelmesi sayesinde çalışır. En sık yapılan hata ise santrallerin elektriği yoktan var ettiğini, yani yeni bir enerji ürettiğini zannetmektir; oysa santraller sadece bir enerji türünü başka bir enerji türüne dönüştürür.",
   "sorular": [
     {
-      "soru": "Boşluğu hangi ifade tamamlar? Türbinin dönme enerjisini elektrik enerjisine çeviren araç … olarak adlandırılır.",
+      "soru": "Ahmet, fen bilimleri projesi için hazırladığı raporda farklı güç santrallerini incelemektedir. Ahmet raporda, \"Hidroelektrik santrallerinde suyun potansiyel enerjisi önce kinetik enerjiye, ardından türbin ve jeneratör yardımıyla elektrik enerjisine dönüştürülür.\" ifadesine yer vermiştir. Buna göre Ahmet'in incelediği bu sistemde elektrik enerjisinin üretim aşaması hangi ilkeye dayanmaktadır?",
+      "median_time_s": 75,
+      "ipucu": "Enerjinin yoktan var edilemediğini, sadece biçim değiştirdiğini hatırla.",
+      "aciklama": "Doğru cevap a şıkkıdır çünkü güç santralleri bir enerji dönüşümü gerçekleştirir. b şıkkı yanlıştır çünkü enerji kaybolmaz, başka türlere dönüşür; c şıkkı yanlıştır çünkü santral elektrik üretmez, dönüştürür; d şıkkı yanlıştır çünkü kimyasal değil mekanik enerji elektrik enerjisine çevrilir.",
+      "bilissel": "analiz",
       "secenekler": {
-        "a": "jeneratör",
-        "b": "termometre",
-        "c": "barometre"
+        "a": "Enerjinin farklı türlere dönüşebilmesi",
+        "b": "Enerjinin santral içinde yok edilebilmesi",
+        "c": "Doğrudan elektrik enerjisinin yaratılması",
+        "d": "Kimyasal enerjinin ışık enerjisine dönüşmesi"
       },
       "dogru": "a",
-      "median_time_s": 35,
-      "ipucu": "Önce verilen durumu incele. Konu: Elektrik santralleri.",
       "id": "s08.fen.u07.k08.orta.1",
       "kaynak": "YZ taslağı (kazanım: F.8.7.3.3)",
       "zorluk": "orta"
     },
     {
-      "soru": "Hangi ifade doğrudur?",
+      "soru": "Bir fen laboratuvarında öğretmen, öğrencilerinden termik santrallerin çalışma prensibini modellemelerini istemiştir. Öğrenciler ellerindeki verileri incelemiş ve şu tabloyu oluşturmuştur: Taş kömürünün yanmasıyla su ısıtılır, oluşan buhar türbin çarklarını döndürür ve bağlı olan jeneratör elektrik üretir. Bu tabloya göre termik santrallerde elektrik üretiminin gerçekleşmesi için en temel mekanik adım aşağıdakilerden hangisidir?",
+      "median_time_s": 90,
+      "ipucu": "Jeneratörün dönmesini sağlayan akışkan gücüne odaklan.",
+      "aciklama": "Doğru cevap c şıkkıdır çünkü buharın türbin çarklarını döndürmesi jeneratörün çalışması için şarttır. a şıkkı yanlıştır çünkü kömürün yanması tek başına yeterli değildir; b şıkkı yanlıştır çünkü soğutma işlemi elektrik üretmez; d şıkkı yanlıştır çünkü manyetik alan oluşumu mekanik dönme olmadan tek başına elektrik sağlamaz.",
+      "bilissel": "uygulama",
       "secenekler": {
-        "a": "Bir hidroelektrik santralinde akan su pili döndürür.",
-        "b": "Bir hidroelektrik santralinde akan su türbini döndürür.",
-        "c": "Bir hidroelektrik santralinde akan su güneş panelini döndürür."
+        "a": "Kömürün tamamen kül haline gelmesi",
+        "b": "Su depolarının sürekli soğuk tutulması",
+        "c": "Basınçlı buharın türbinleri döndürmesi",
+        "d": "Atık gazların bacadan dışarı atılması"
       },
-      "dogru": "b",
-      "median_time_s": 30,
-      "ipucu": "Seçeneklerde değişen sözcüğe dikkat et.",
+      "dogru": "c",
       "id": "s08.fen.u07.k08.orta.2",
       "kaynak": "YZ taslağı (kazanım: F.8.7.3.3)",
       "zorluk": "orta"
     },
     {
-      "soru": "Bu örnek en çok hangi başlıkla ilgilidir? Türbinin dönme enerjisini elektrik enerjisine çeviren araç jeneratör olarak adlandırılır.",
+      "soru": "Bir rüzgar santralinde esen rüzgar, dev pervaneleri döndürür. Pervanelerin dönmesiyle birlikte iç kısımdaki jeneratörler çalışmaya başlar ve elektrik enerjisi elde edilir. Bu süreçte rüzgar enerjisinin elektrik enerjisine dönüşüm sırası hangi seçenekte doğru verilmiştir?",
+      "median_time_s": 60,
+      "ipucu": "Rüzgarın önce neyi hareket ettirdiğini düşün.",
+      "aciklama": "Doğru cevap b şıkkıdır çünkü rüzgar önce pervaneye kinetik enerji aktararak onu döndürür, ardından jeneratör elektrik üretir. Diğer şıklar enerji dönüşüm sırasını yanlış sıralamaktadır.",
+      "bilissel": "analiz",
       "secenekler": {
-        "a": "Elektrik santralleri",
-        "b": "Topraklama",
-        "c": "Elektrikli model"
+        "a": "Elektrik enerjisi -> Kinetik enerji -> Rüzgar enerjisi",
+        "b": "Rüzgar enerjisi -> Kinetik enerji -> Elektrik enerjisi",
+        "c": "Potansiyel enerji -> Isı enerjisi -> Elektrik enerjisi",
+        "d": "Kimyasal enerji -> Rüzgar enerjisi -> Isı enerjisi"
       },
-      "dogru": "a",
-      "median_time_s": 30,
-      "ipucu": "Örneğin hangi kavramı açıkladığını düşün.",
+      "dogru": "b",
       "id": "s08.fen.u07.k08.orta.3",
       "kaynak": "YZ taslağı (kazanım: F.8.7.3.3)",
       "zorluk": "orta"
@@ -46,29 +55,35 @@
   ],
   "kolay_sorular": [
     {
-      "soru": "Eksik sözü seç. Bir hidroelektrik santralinde akan su … döndürür.",
+      "soru": "Aşağıdakilerden hangisi bir güç santralinde elektrik enerjisi üretilirken kullanılan temel araçlardan biri değildir?",
+      "median_time_s": 40,
+      "ipucu": "Santrallerde mekanik enerjiyi elektrik enerjisine çeviren ana makineyi düşün.",
+      "aciklama": "Doğru cevap d şıkkıdır çünkü ütü elektrik enerjisini ısıya çeviren bir ev aletidir, santral elemanı değildir. Türbin, jeneratör ve kazan ise güç santrallerinde bulunur.",
+      "bilissel": "hatirlama",
       "secenekler": {
-        "a": "pili",
-        "b": "türbini",
-        "c": "güneş panelini"
+        "a": "Türbin",
+        "b": "Jeneratör",
+        "c": "Kazan",
+        "d": "Ütü"
       },
-      "dogru": "b",
-      "median_time_s": 20,
-      "ipucu": "Özetteki ilk bilgiye bak.",
+      "dogru": "d",
       "id": "s08.fen.u07.k08.kolay.1",
       "kaynak": "YZ taslağı (kazanım: F.8.7.3.3)",
       "zorluk": "kolay"
     },
     {
-      "soru": "Hangi örnek özetteki bilgiye uygundur?",
+      "soru": "Güç santrallerinde elektrik enerjisi üretimini sağlayan en önemli cihaz, dönme hareketini elektriğe çeviren yapıdır. Bu cihazın adı nedir?",
+      "median_time_s": 45,
+      "ipucu": "Adı 'j' harfi ile başlayan ve elektrik üretiminin kalbi olan cihazdır.",
+      "aciklama": "Doğru cevap c şıkkıdır çünkü jeneratör mekanik enerjiyi elektrik enerjisine dönüştürür. Pil kimyasal enerji depolar, lamba ışık verir, direnç ise akımı sınırlar.",
+      "bilissel": "anlama",
       "secenekler": {
-        "a": "Türbinin dönme enerjisini elektrik enerjisine çeviren araç termometre olarak adlandırılır.",
-        "b": "Türbinin dönme enerjisini elektrik enerjisine çeviren araç jeneratör olarak adlandırılır.",
-        "c": "Türbinin dönme enerjisini elektrik enerjisine çeviren araç barometre olarak adlandırılır."
+        "a": "Pil",
+        "b": "Lamba",
+        "c": "Jeneratör",
+        "d": "Direnç"
       },
-      "dogru": "b",
-      "median_time_s": 20,
-      "ipucu": "Örnekteki sonucu hatırla.",
+      "dogru": "c",
       "id": "s08.fen.u07.k08.kolay.2",
       "kaynak": "YZ taslağı (kazanım: F.8.7.3.3)",
       "zorluk": "kolay"
@@ -77,8 +92,8 @@
   "node_id": "s08.fen.u07.k08",
   "uretim": "llm",
   "dogrulandi": false,
-  "model": "GPT-6",
-  "olusturma": "2026-12-19T16:45:38.796371+00:00",
+  "model": "gemini-3.5-flash-lite",
+  "olusturma": "2026-12-19T18:28:17.227569+00:00",
   "ozet_kaynak": "YZ taslağı (kazanım: F.8.7.3.3)",
   "video": null
 }

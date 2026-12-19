@@ -1,44 +1,53 @@
 {
-  "ozet": "Sulu çözeltide mavi turnusolü kırmızıya çeviren madde asidik özellik gösterir. Bazik bir çözeltide kırmızı turnusolün rengi maviye döner.",
+  "ozet": "Asitler ve bazlar, günlük hayatta sıkça karşılaştığımız, maddelerin yapısını belirleyen iki önemli kimyasal gruptur. Örneğin limon suyu asidik özellik gösterirken, sabun bazik özellik taşır. En sık yapılan hata, her asit veya bazın güçlü ve tehlikeli olduğunu düşünerek onların tadına bakmaya veya dokunmaya çalışmaktır.",
   "sorular": [
     {
-      "soru": "Boşluğu hangi ifade tamamlar? Bazik bir çözeltide kırmızı turnusolün rengi ….",
+      "soru": "Günlük hayatta kullanılan bazı maddelerin özellikleri şöyledir: Elma suyunda ekşimsi bir tat vardır ve mavi turnusol kağıdını kırmızıya çevirir. Diğer taraftan cam bardakların temizliğinde kullanılan bazı maddeler cam yüzeyleri matlaştırır. Bu bilgilere göre elma suyu ve cam temizleyicinin özellikleri hangi seçenekte doğru verilmiştir?",
+      "median_time_s": 75,
+      "ipucu": "Turnusol kağıdının rengini değiştiren maddeler ile camı matlaştıran maddelerin genel sınıflarını düşün.",
+      "aciklama": "Elma suyu ekşi olup mavi turnusolü kırmızıya çevirdiği için asittir; cam yüzeyleri zamanla matlaştıran maddeler ise baz özelliğine sahiptir. Yaygın hata, tüm sıvıların su gibi nötr olduğunu veya temizlik maddelerinin asit olduğunu sanmaktır.",
+      "bilissel": "analiz",
       "secenekler": {
-        "a": "maviye döner",
-        "b": "sarıya döner",
-        "c": "kırmızı kalır"
+        "a": "Elma suyu asittir, cam temizleyici bazdır.",
+        "b": "Elma suyu bazdır, cam temizleyici asittir.",
+        "c": "Her ikisi de asit özellik gösterir.",
+        "d": "Her ikisi de baz özellik gösterir."
       },
       "dogru": "a",
-      "median_time_s": 35,
-      "ipucu": "Önce verilen durumu incele. Konu: Asit ve bazların özellikleri.",
       "id": "s08.fen.u04.k05.orta.1",
       "kaynak": "YZ taslağı (kazanım: F.8.4.4.1)",
       "zorluk": "orta"
     },
     {
-      "soru": "Hangi ifade doğrudur?",
+      "soru": "Bir laboratuvarda üzerinde etiketleri olmayan K, L ve M sıvılarıyla şu deneyler yapılıyor: K sıvısı mermer yüzeyde aşınmaya neden oluyor ve kırmızı turnusol kağıdında renk değiştirmiyor. L sıvısı ise cam yüzeyleri zamanla matlaştırıyor. Buna göre K ve L sıvılarının genel sınıfı aşağıdakilerden hangisidir?",
+      "median_time_s": 90,
+      "ipucu": "Mermeri aşındıran maddeler ile camı matlaştıran maddelerin özelliklerini hatırla.",
+      "aciklama": "K sıvısı mermeri aşındırdığı için asittir ve kırmızı turnusolün rengini değiştirmez. L sıvısı camı matlaştırdığı için bazdır. Yanılgı, tüm aşındırıcı maddelerin baz olduğunu düşünmektir.",
+      "bilissel": "uygulama",
       "secenekler": {
-        "a": "Sulu çözeltide mavi turnusolü kırmızıya çeviren madde bazik özellik gösterir.",
-        "b": "Sulu çözeltide mavi turnusolü kırmızıya çeviren madde asidik özellik gösterir.",
-        "c": "Sulu çözeltide mavi turnusolü kırmızıya çeviren madde nötr özellik gösterir."
+        "a": "K sıvısı baz, L sıvısı asittir.",
+        "b": "K sıvısı asit, L sıvısı bazdır.",
+        "c": "K sıvısı asit, L sıvısı asittir.",
+        "d": "K sıvısı baz, L sıvısı bazdır."
       },
       "dogru": "b",
-      "median_time_s": 30,
-      "ipucu": "Seçeneklerde değişen sözcüğe dikkat et.",
       "id": "s08.fen.u04.k05.orta.2",
       "kaynak": "YZ taslağı (kazanım: F.8.4.4.1)",
       "zorluk": "orta"
     },
     {
-      "soru": "Bu örnek en çok hangi başlıkla ilgilidir? Bazik bir çözeltide kırmızı turnusolün rengi maviye döner.",
+      "soru": "Öğretmen laboratuvarda elindeki X maddesinin sulu çözeltisinin elektrik akımını ilettiğini, ele kayganlık hissi verdiğini ve kırmızı turnusol kağıdını maviye çevirdiğini gözlemliyor. Buna göre X maddesiyle ilgili aşağıdaki ifadelerden hangisi doğrudur?",
+      "median_time_s": 60,
+      "ipucu": "Ele kayganlık hissi veren ve kırmızı turnusolü maviye çeviren maddeler hangi gruptadır?",
+      "aciklama": "Ele kayganlık hissi veren ve kırmızı turnusolü maviye çeviren maddeler bazdır. Yaygın hata bu özelliklerin asitlere ait olduğunu düşünmektir.",
+      "bilissel": "analiz",
       "secenekler": {
-        "a": "Element sınıfları",
-        "b": "Asit ve bazların özellikleri",
-        "c": "Doğal ayraçlar"
+        "a": "Tadı ekşidir ve metalleri aşındırır.",
+        "b": "Mavi turnusol kağıdını kırmızıya çevirir.",
+        "c": "Sulu çözeltisi elektrik akımını iletir ve bazdır.",
+        "d": "Saf haldeyken sadece katı formda bulunur."
       },
-      "dogru": "b",
-      "median_time_s": 30,
-      "ipucu": "Örneğin hangi kavramı açıkladığını düşün.",
+      "dogru": "c",
       "id": "s08.fen.u04.k05.orta.3",
       "kaynak": "YZ taslağı (kazanım: F.8.4.4.1)",
       "zorluk": "orta"
@@ -46,29 +55,35 @@
   ],
   "kolay_sorular": [
     {
-      "soru": "Eksik sözü seç. Sulu çözeltide mavi turnusolü kırmızıya çeviren madde … özellik gösterir.",
+      "soru": "Aşağıdakilerden hangisi asitlerin genel özelliklerinden biri değildir?",
+      "median_time_s": 45,
+      "ipucu": "Asitlerin tatlarına ve turnusol kağıdına etkilerine dikkat et.",
+      "aciklama": "Asitlerin tadı ekşidir ve mavi turnusol kağıdını kırmızıya çevirirler. Kırmızı turnusolü maviye çevirmek bazların özelliğidir. En yaygın hata asit ile baz özelliklerini karıştırmaktır.",
+      "bilissel": "hatirlama",
       "secenekler": {
-        "a": "asidik",
-        "b": "nötr",
-        "c": "bazik"
+        "a": "Tatlarının ekşi olması",
+        "b": "Mavi turnusol kağıdını kırmızıya çevirmeleri",
+        "c": "Sulu çözeltilerinin elektrik akımını iletmesi",
+        "d": "Kırmızı turnusol kağıdını maviye çevirmeleri"
       },
-      "dogru": "a",
-      "median_time_s": 20,
-      "ipucu": "Özetteki ilk bilgiye bak.",
+      "dogru": "d",
       "id": "s08.fen.u04.k05.kolay.1",
       "kaynak": "YZ taslağı (kazanım: F.8.4.4.1)",
       "zorluk": "kolay"
     },
     {
-      "soru": "Hangi örnek özetteki bilgiye uygundur?",
+      "soru": "Günlük yaşamda tükettiğimiz limon suyunun tadının ekşi olduğu biliniğine göre, limon suyu için hangi ifade söylenebilir?",
+      "median_time_s": 40,
+      "ipucu": "Ekşi tat veren yiyeceklerin kimyasal sınıfını düşün.",
+      "aciklama": "Ekşi tat veren gıdalar asit sınıfına girer. Yanılgı, yenilen her şeyin nötr olduğunu sanmaktır.",
+      "bilissel": "anlama",
       "secenekler": {
-        "a": "Bazik bir çözeltide kırmızı turnusolün rengi kırmızı kalır.",
-        "b": "Bazik bir çözeltide kırmızı turnusolün rengi maviye döner.",
-        "c": "Bazik bir çözeltide kırmızı turnusolün rengi sarıya döner."
+        "a": "Asit özellik gösterir.",
+        "b": "Baz özellik gösterir.",
+        "c": "Nötr maddedir.",
+        "d": "Sadece camı aşındırır."
       },
-      "dogru": "b",
-      "median_time_s": 20,
-      "ipucu": "Örnekteki sonucu hatırla.",
+      "dogru": "a",
       "id": "s08.fen.u04.k05.kolay.2",
       "kaynak": "YZ taslağı (kazanım: F.8.4.4.1)",
       "zorluk": "kolay"
@@ -77,8 +92,8 @@
   "node_id": "s08.fen.u04.k05",
   "uretim": "llm",
   "dogrulandi": false,
-  "model": "GPT-6",
-  "olusturma": "2026-12-19T16:45:38.743160+00:00",
+  "model": "gemini-3.5-flash-lite",
+  "olusturma": "2026-12-19T18:20:03.375050+00:00",
   "ozet_kaynak": "YZ taslağı (kazanım: F.8.4.4.1)",
   "video": null
 }
