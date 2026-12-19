@@ -1,0 +1,84 @@
+{
+  "ozet": "Yolda yürüyerek giden kişiye yaya denir. Ece okula yürüyerek gidiyor. Ece kaldırımı kullanır.",
+  "sorular": [
+    {
+      "soru": "Boşluğu hangi ifade tamamlar? Ece okula yürüyerek gidiyor. Ece … kullanır.",
+      "secenekler": {
+        "a": "taşıt yolunu",
+        "b": "bisiklet şeridini",
+        "c": "kaldırımı"
+      },
+      "dogru": "c",
+      "median_time_s": 35,
+      "ipucu": "Önce verilen durumu incele. Konu: Yaya.",
+      "id": "s04.trafik.u01.k01.orta.1",
+      "kaynak": "YZ taslağı (kazanım: TG.4.1.1)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Hangi ifade doğrudur?",
+      "secenekler": {
+        "a": "Yolda yürüyerek giden kişiye sürücü denir.",
+        "b": "Yolda yürüyerek giden kişiye yaya denir.",
+        "c": "Yolda yürüyerek giden kişiye yolcu denir."
+      },
+      "dogru": "b",
+      "median_time_s": 30,
+      "ipucu": "Seçeneklerde değişen sözcüğe dikkat et.",
+      "id": "s04.trafik.u01.k01.orta.2",
+      "kaynak": "YZ taslağı (kazanım: TG.4.1.1)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bu örnek en çok hangi başlıkla ilgilidir? Ece okula yürüyerek gidiyor. Ece kaldırımı kullanır.",
+      "secenekler": {
+        "a": "Yaya",
+        "b": "Ulaşım türleri",
+        "c": "Acil araçlar"
+      },
+      "dogru": "a",
+      "median_time_s": 30,
+      "ipucu": "Örneğin hangi kavramı açıkladığını düşün.",
+      "id": "s04.trafik.u01.k01.orta.3",
+      "kaynak": "YZ taslağı (kazanım: TG.4.1.1)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Eksik sözü seç. Yolda yürüyerek giden kişiye … denir.",
+      "secenekler": {
+        "a": "yaya",
+        "b": "sürücü",
+        "c": "yolcu"
+      },
+      "dogru": "a",
+      "median_time_s": 20,
+      "ipucu": "Özetteki ilk bilgiye bak.",
+      "id": "s04.trafik.u01.k01.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: TG.4.1.1)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Hangi örnek özetteki bilgiye uygundur?",
+      "secenekler": {
+        "a": "Ece okula yürüyerek gidiyor. Ece bisiklet şeridini kullanır.",
+        "b": "Ece okula yürüyerek gidiyor. Ece kaldırımı kullanır.",
+        "c": "Ece okula yürüyerek gidiyor. Ece taşıt yolunu kullanır."
+      },
+      "dogru": "b",
+      "median_time_s": 20,
+      "ipucu": "Örnekteki sonucu hatırla.",
+      "id": "s04.trafik.u01.k01.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: TG.4.1.1)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s04.trafik.u01.k01",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "GPT-6",
+  "olusturma": "2026-12-19T16:45:38.802371+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: TG.4.1.1)",
+  "video": null
+}

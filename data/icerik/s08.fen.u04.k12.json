@@ -1,0 +1,84 @@
+{
+  "ozet": "Aynı cins maddenin kütlesi arttıkça aynı sıcaklık artışı için gereken ısı artar. Isı kaybı ve hâl değişimi yoksa eşit ısı verilen 100 g ve 200 g sudan 100 g olanın sıcaklık artışı daha fazladır.",
+  "sorular": [
+    {
+      "soru": "Boşluğu hangi ifade tamamlar? Isı kaybı ve hâl değişimi yoksa eşit ısı verilen 100 g ve 200 g sudan … sıcaklık artışı daha fazladır.",
+      "secenekler": {
+        "a": "200 g olanın",
+        "b": "100 g olanın",
+        "c": "iki örnekte de aynı oranda"
+      },
+      "dogru": "b",
+      "median_time_s": 35,
+      "ipucu": "Önce verilen durumu incele. Konu: Isı ve sıcaklık değişimi.",
+      "id": "s08.fen.u04.k12.orta.1",
+      "kaynak": "YZ taslağı (kazanım: F.8.4.5.1)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Hangi ifade doğrudur?",
+      "secenekler": {
+        "a": "Aynı cins maddenin kütlesi arttıkça aynı sıcaklık artışı için gereken ısı azalır.",
+        "b": "Aynı cins maddenin kütlesi arttıkça aynı sıcaklık artışı için gereken ısı artar.",
+        "c": "Aynı cins maddenin kütlesi arttıkça aynı sıcaklık artışı için gereken ısı değişmez."
+      },
+      "dogru": "b",
+      "median_time_s": 30,
+      "ipucu": "Seçeneklerde değişen sözcüğe dikkat et.",
+      "id": "s08.fen.u04.k12.orta.2",
+      "kaynak": "YZ taslağı (kazanım: F.8.4.5.1)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bu örnek en çok hangi başlıkla ilgilidir? Isı kaybı ve hâl değişimi yoksa eşit ısı verilen 100 g ve 200 g sudan 100 g olanın sıcaklık artışı daha fazladır.",
+      "secenekler": {
+        "a": "pH ölçeği",
+        "b": "Temizlik ürünlerinde güvenlik",
+        "c": "Isı ve sıcaklık değişimi"
+      },
+      "dogru": "c",
+      "median_time_s": 30,
+      "ipucu": "Örneğin hangi kavramı açıkladığını düşün.",
+      "id": "s08.fen.u04.k12.orta.3",
+      "kaynak": "YZ taslağı (kazanım: F.8.4.5.1)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Eksik sözü seç. Aynı cins maddenin kütlesi arttıkça aynı sıcaklık artışı için gereken ısı ….",
+      "secenekler": {
+        "a": "artar",
+        "b": "azalır",
+        "c": "değişmez"
+      },
+      "dogru": "a",
+      "median_time_s": 20,
+      "ipucu": "Özetteki ilk bilgiye bak.",
+      "id": "s08.fen.u04.k12.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: F.8.4.5.1)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Hangi örnek özetteki bilgiye uygundur?",
+      "secenekler": {
+        "a": "Isı kaybı ve hâl değişimi yoksa eşit ısı verilen 100 g ve 200 g sudan iki örnekte de aynı oranda sıcaklık artışı daha fazladır.",
+        "b": "Isı kaybı ve hâl değişimi yoksa eşit ısı verilen 100 g ve 200 g sudan 100 g olanın sıcaklık artışı daha fazladır.",
+        "c": "Isı kaybı ve hâl değişimi yoksa eşit ısı verilen 100 g ve 200 g sudan 200 g olanın sıcaklık artışı daha fazladır."
+      },
+      "dogru": "b",
+      "median_time_s": 20,
+      "ipucu": "Örnekteki sonucu hatırla.",
+      "id": "s08.fen.u04.k12.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: F.8.4.5.1)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.fen.u04.k12",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "GPT-6",
+  "olusturma": "2026-12-19T16:45:38.752796+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: F.8.4.5.1)",
+  "video": null
+}

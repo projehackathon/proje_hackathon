@@ -1,0 +1,84 @@
+{
+  "ozet": "Madde döngüleri karbon ve azot gibi elementlerin yeniden kullanılmasını sağlar. Ayrıştırıcılar azaldığında organik atıklardaki maddelerin toprağa dönüşü yavaşlar.",
+  "sorular": [
+    {
+      "soru": "Boşluğu hangi ifade tamamlar? Ayrıştırıcılar azaldığında organik atıklardaki maddelerin toprağa dönüşü ….",
+      "secenekler": {
+        "a": "daima aynı kalır",
+        "b": "hızlanır",
+        "c": "yavaşlar"
+      },
+      "dogru": "c",
+      "median_time_s": 35,
+      "ipucu": "Önce verilen durumu incele. Konu: Madde döngülerinin önemi.",
+      "id": "s08.fen.u06.k06.orta.1",
+      "kaynak": "YZ taslağı (kazanım: F.8.6.3.2)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Hangi ifade doğrudur?",
+      "secenekler": {
+        "a": "Madde döngüleri karbon ve azot gibi elementlerin yok olmasını sağlar.",
+        "b": "Madde döngüleri karbon ve azot gibi elementlerin ışıktan üretilmesini sağlar.",
+        "c": "Madde döngüleri karbon ve azot gibi elementlerin yeniden kullanılmasını sağlar."
+      },
+      "dogru": "c",
+      "median_time_s": 30,
+      "ipucu": "Seçeneklerde değişen sözcüğe dikkat et.",
+      "id": "s08.fen.u06.k06.orta.2",
+      "kaynak": "YZ taslağı (kazanım: F.8.6.3.2)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bu örnek en çok hangi başlıkla ilgilidir? Ayrıştırıcılar azaldığında organik atıklardaki maddelerin toprağa dönüşü yavaşlar.",
+      "secenekler": {
+        "a": "Madde döngülerinin önemi",
+        "b": "Besin zinciri",
+        "c": "Hücresel solunum"
+      },
+      "dogru": "a",
+      "median_time_s": 30,
+      "ipucu": "Örneğin hangi kavramı açıkladığını düşün.",
+      "id": "s08.fen.u06.k06.orta.3",
+      "kaynak": "YZ taslağı (kazanım: F.8.6.3.2)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Eksik sözü seç. Madde döngüleri karbon ve azot gibi elementlerin … sağlar.",
+      "secenekler": {
+        "a": "ışıktan üretilmesini",
+        "b": "yeniden kullanılmasını",
+        "c": "yok olmasını"
+      },
+      "dogru": "b",
+      "median_time_s": 20,
+      "ipucu": "Özetteki ilk bilgiye bak.",
+      "id": "s08.fen.u06.k06.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: F.8.6.3.2)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Hangi örnek özetteki bilgiye uygundur?",
+      "secenekler": {
+        "a": "Ayrıştırıcılar azaldığında organik atıklardaki maddelerin toprağa dönüşü daima aynı kalır.",
+        "b": "Ayrıştırıcılar azaldığında organik atıklardaki maddelerin toprağa dönüşü yavaşlar.",
+        "c": "Ayrıştırıcılar azaldığında organik atıklardaki maddelerin toprağa dönüşü hızlanır."
+      },
+      "dogru": "b",
+      "median_time_s": 20,
+      "ipucu": "Örnekteki sonucu hatırla.",
+      "id": "s08.fen.u06.k06.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: F.8.6.3.2)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.fen.u06.k06",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "GPT-6",
+  "olusturma": "2026-12-19T16:45:38.774536+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: F.8.6.3.2)",
+  "video": null
+}

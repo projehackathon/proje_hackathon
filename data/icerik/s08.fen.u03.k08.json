@@ -1,0 +1,84 @@
+{
+  "ozet": "Açık kaplarda aynı sıvının aynı derinlikteki basıncı kabın şeklinden bağımsızdır. Aynı sıvıyı taşıyan, üstleri açık ve birbirine bağlı geniş kollarda durgun sıvı yüzeyleri aynı hizadadır.",
+  "sorular": [
+    {
+      "soru": "Boşluğu hangi ifade tamamlar? Aynı sıvıyı taşıyan, üstleri açık ve birbirine bağlı geniş kollarda durgun sıvı yüzeyleri ….",
+      "secenekler": {
+        "a": "geniş kolda daha alçaktır",
+        "b": "dar kolda daha alçaktır",
+        "c": "aynı hizadadır"
+      },
+      "dogru": "c",
+      "median_time_s": 35,
+      "ipucu": "Önce verilen durumu incele. Konu: Kap şekli ve basınç.",
+      "id": "s08.fen.u03.k08.orta.1",
+      "kaynak": "YZ taslağı (kazanım: F.8.3.1.2)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Hangi ifade doğrudur?",
+      "secenekler": {
+        "a": "Açık kaplarda aynı sıvının aynı derinlikteki basıncı kabın şeklinden ötürü daima azalır.",
+        "b": "Açık kaplarda aynı sıvının aynı derinlikteki basıncı kabın şeklinden bağımsızdır.",
+        "c": "Açık kaplarda aynı sıvının aynı derinlikteki basıncı kabın şeklinden ötürü daima artar."
+      },
+      "dogru": "b",
+      "median_time_s": 30,
+      "ipucu": "Seçeneklerde değişen sözcüğe dikkat et.",
+      "id": "s08.fen.u03.k08.orta.2",
+      "kaynak": "YZ taslağı (kazanım: F.8.3.1.2)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bu örnek en çok hangi başlıkla ilgilidir? Aynı sıvıyı taşıyan, üstleri açık ve birbirine bağlı geniş kollarda durgun sıvı yüzeyleri aynı hizadadır.",
+      "secenekler": {
+        "a": "Kap şekli ve basınç",
+        "b": "Atmosfer basıncı",
+        "c": "Kar ayakkabısı"
+      },
+      "dogru": "a",
+      "median_time_s": 30,
+      "ipucu": "Örneğin hangi kavramı açıkladığını düşün.",
+      "id": "s08.fen.u03.k08.orta.3",
+      "kaynak": "YZ taslağı (kazanım: F.8.3.1.2)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Eksik sözü seç. Açık kaplarda aynı sıvının aynı derinlikteki basıncı kabın şeklinden ….",
+      "secenekler": {
+        "a": "ötürü daima azalır",
+        "b": "ötürü daima artar",
+        "c": "bağımsızdır"
+      },
+      "dogru": "c",
+      "median_time_s": 20,
+      "ipucu": "Özetteki ilk bilgiye bak.",
+      "id": "s08.fen.u03.k08.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: F.8.3.1.2)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Hangi örnek özetteki bilgiye uygundur?",
+      "secenekler": {
+        "a": "Aynı sıvıyı taşıyan, üstleri açık ve birbirine bağlı geniş kollarda durgun sıvı yüzeyleri geniş kolda daha alçaktır.",
+        "b": "Aynı sıvıyı taşıyan, üstleri açık ve birbirine bağlı geniş kollarda durgun sıvı yüzeyleri aynı hizadadır.",
+        "c": "Aynı sıvıyı taşıyan, üstleri açık ve birbirine bağlı geniş kollarda durgun sıvı yüzeyleri dar kolda daha alçaktır."
+      },
+      "dogru": "b",
+      "median_time_s": 20,
+      "ipucu": "Örnekteki sonucu hatırla.",
+      "id": "s08.fen.u03.k08.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: F.8.3.1.2)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.fen.u03.k08",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "GPT-6",
+  "olusturma": "2026-12-19T16:45:38.732542+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: F.8.3.1.2)",
+  "video": null
+}

@@ -1,0 +1,84 @@
+{
+  "ozet": "Yaya ışığı kırmızıysa kaldırımda bekleriz. Yeşil ışık yanınca önce yolun güvenli olduğunu kontrol ederiz.",
+  "sorular": [
+    {
+      "soru": "Boşluğu hangi ifade tamamlar? Yeşil ışık yanınca önce … kontrol ederiz.",
+      "secenekler": {
+        "a": "çantanın rengini",
+        "b": "havanın sıcaklığını",
+        "c": "yolun güvenli olduğunu"
+      },
+      "dogru": "c",
+      "median_time_s": 35,
+      "ipucu": "Önce verilen durumu incele. Konu: Güvenli geçiş.",
+      "id": "s04.trafik.u01.k04.orta.1",
+      "kaynak": "YZ taslağı (kazanım: TG.4.1.4)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Hangi ifade doğrudur?",
+      "secenekler": {
+        "a": "Yaya ışığı kırmızıysa kaldırımda yola ineriz.",
+        "b": "Yaya ışığı kırmızıysa kaldırımda bekleriz.",
+        "c": "Yaya ışığı kırmızıysa kaldırımda koşarız."
+      },
+      "dogru": "b",
+      "median_time_s": 30,
+      "ipucu": "Seçeneklerde değişen sözcüğe dikkat et.",
+      "id": "s04.trafik.u01.k04.orta.2",
+      "kaynak": "YZ taslağı (kazanım: TG.4.1.4)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bu örnek en çok hangi başlıkla ilgilidir? Yeşil ışık yanınca önce yolun güvenli olduğunu kontrol ederiz.",
+      "secenekler": {
+        "a": "Trafik kurallarının amacı",
+        "b": "Güvenli geçiş",
+        "c": "Yaya"
+      },
+      "dogru": "b",
+      "median_time_s": 30,
+      "ipucu": "Örneğin hangi kavramı açıkladığını düşün.",
+      "id": "s04.trafik.u01.k04.orta.3",
+      "kaynak": "YZ taslağı (kazanım: TG.4.1.4)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Eksik sözü seç. Yaya ışığı kırmızıysa kaldırımda ….",
+      "secenekler": {
+        "a": "yola ineriz",
+        "b": "bekleriz",
+        "c": "koşarız"
+      },
+      "dogru": "b",
+      "median_time_s": 20,
+      "ipucu": "Özetteki ilk bilgiye bak.",
+      "id": "s04.trafik.u01.k04.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: TG.4.1.4)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Hangi örnek özetteki bilgiye uygundur?",
+      "secenekler": {
+        "a": "Yeşil ışık yanınca önce çantanın rengini kontrol ederiz.",
+        "b": "Yeşil ışık yanınca önce yolun güvenli olduğunu kontrol ederiz.",
+        "c": "Yeşil ışık yanınca önce havanın sıcaklığını kontrol ederiz."
+      },
+      "dogru": "b",
+      "median_time_s": 20,
+      "ipucu": "Örnekteki sonucu hatırla.",
+      "id": "s04.trafik.u01.k04.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: TG.4.1.4)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s04.trafik.u01.k04",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "GPT-6",
+  "olusturma": "2026-12-19T16:45:38.805674+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: TG.4.1.4)",
+  "video": null
+}

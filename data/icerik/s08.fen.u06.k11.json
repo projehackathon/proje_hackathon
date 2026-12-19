@@ -1,0 +1,84 @@
+{
+  "ozet": "İkincil ham madde kullanımı yeni ham maddeye duyulan ihtiyacı azaltabilir. Bir tesis 60 tonluk ihtiyacının 20 tonunu geri kazanımla karşılarsa kalan ihtiyaç 40 ton olur.",
+  "sorular": [
+    {
+      "soru": "Boşluğu hangi ifade tamamlar? Bir tesis 60 tonluk ihtiyacının 20 tonunu geri kazanımla karşılarsa kalan ihtiyaç … olur.",
+      "secenekler": {
+        "a": "80 ton",
+        "b": "40 ton",
+        "c": "20 ton"
+      },
+      "dogru": "b",
+      "median_time_s": 35,
+      "ipucu": "Önce verilen durumu incele. Konu: Geri dönüşüm ekonomisi.",
+      "id": "s08.fen.u06.k11.orta.1",
+      "kaynak": "YZ taslağı (kazanım: F.8.6.4.4)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Hangi ifade doğrudur?",
+      "secenekler": {
+        "a": "İkincil ham madde kullanımı yeni ham maddeye duyulan ihtiyacı azaltabilir.",
+        "b": "İkincil ham madde kullanımı yeni ham maddeye duyulan ihtiyacı hiç etkilemez.",
+        "c": "İkincil ham madde kullanımı yeni ham maddeye duyulan ihtiyacı daima artırır."
+      },
+      "dogru": "a",
+      "median_time_s": 30,
+      "ipucu": "Seçeneklerde değişen sözcüğe dikkat et.",
+      "id": "s08.fen.u06.k11.orta.2",
+      "kaynak": "YZ taslağı (kazanım: F.8.6.4.4)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bu örnek en çok hangi başlıkla ilgilidir? Bir tesis 60 tonluk ihtiyacının 20 tonunu geri kazanımla karşılarsa kalan ihtiyaç 40 ton olur.",
+      "secenekler": {
+        "a": "Geri dönüşüm ekonomisi",
+        "b": "Kaynakların sürdürülebilirliği",
+        "c": "İklim değişikliği"
+      },
+      "dogru": "a",
+      "median_time_s": 30,
+      "ipucu": "Örneğin hangi kavramı açıkladığını düşün.",
+      "id": "s08.fen.u06.k11.orta.3",
+      "kaynak": "YZ taslağı (kazanım: F.8.6.4.4)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Eksik sözü seç. İkincil ham madde kullanımı yeni ham maddeye duyulan ihtiyacı ….",
+      "secenekler": {
+        "a": "azaltabilir",
+        "b": "hiç etkilemez",
+        "c": "daima artırır"
+      },
+      "dogru": "a",
+      "median_time_s": 20,
+      "ipucu": "Özetteki ilk bilgiye bak.",
+      "id": "s08.fen.u06.k11.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: F.8.6.4.4)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Hangi örnek özetteki bilgiye uygundur?",
+      "secenekler": {
+        "a": "Bir tesis 60 tonluk ihtiyacının 20 tonunu geri kazanımla karşılarsa kalan ihtiyaç 20 ton olur.",
+        "b": "Bir tesis 60 tonluk ihtiyacının 20 tonunu geri kazanımla karşılarsa kalan ihtiyaç 40 ton olur.",
+        "c": "Bir tesis 60 tonluk ihtiyacının 20 tonunu geri kazanımla karşılarsa kalan ihtiyaç 80 ton olur."
+      },
+      "dogru": "b",
+      "median_time_s": 20,
+      "ipucu": "Örnekteki sonucu hatırla.",
+      "id": "s08.fen.u06.k11.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: F.8.6.4.4)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.fen.u06.k11",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "GPT-6",
+  "olusturma": "2026-12-19T16:45:38.782973+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: F.8.6.4.4)",
+  "video": null
+}

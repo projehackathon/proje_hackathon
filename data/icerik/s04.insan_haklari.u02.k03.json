@@ -1,0 +1,84 @@
+{
+  "ozet": "Herkesin etkinliğe katılabilmesi için engelleri azaltırız. Okul girişine rampa yapılması erişimi kolaylaştırır.",
+  "sorular": [
+    {
+      "soru": "Boşluğu hangi ifade tamamlar? Okul girişine rampa yapılması ….",
+      "secenekler": {
+        "a": "erişimi kolaylaştırır",
+        "b": "kapıyı daraltır",
+        "c": "oyun alanını kapatır"
+      },
+      "dogru": "a",
+      "median_time_s": 35,
+      "ipucu": "Önce verilen durumu incele. Konu: Fırsat eşitliği.",
+      "id": "s04.insan_haklari.u02.k03.orta.1",
+      "kaynak": "YZ taslağı (kazanım: İHVD.4.2.3)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Hangi ifade doğrudur?",
+      "secenekler": {
+        "a": "Herkesin etkinliğe katılabilmesi için engelleri koruruz.",
+        "b": "Herkesin etkinliğe katılabilmesi için engelleri azaltırız.",
+        "c": "Herkesin etkinliğe katılabilmesi için engelleri artırırız."
+      },
+      "dogru": "b",
+      "median_time_s": 30,
+      "ipucu": "Seçeneklerde değişen sözcüğe dikkat et.",
+      "id": "s04.insan_haklari.u02.k03.orta.2",
+      "kaynak": "YZ taslağı (kazanım: İHVD.4.2.3)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bu örnek en çok hangi başlıkla ilgilidir? Okul girişine rampa yapılması erişimi kolaylaştırır.",
+      "secenekler": {
+        "a": "Çocuk hakları afişi",
+        "b": "Dijital vatandaşlık",
+        "c": "Fırsat eşitliği"
+      },
+      "dogru": "c",
+      "median_time_s": 30,
+      "ipucu": "Örneğin hangi kavramı açıkladığını düşün.",
+      "id": "s04.insan_haklari.u02.k03.orta.3",
+      "kaynak": "YZ taslağı (kazanım: İHVD.4.2.3)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Eksik sözü seç. Herkesin etkinliğe katılabilmesi için engelleri ….",
+      "secenekler": {
+        "a": "koruruz",
+        "b": "azaltırız",
+        "c": "artırırız"
+      },
+      "dogru": "b",
+      "median_time_s": 20,
+      "ipucu": "Özetteki ilk bilgiye bak.",
+      "id": "s04.insan_haklari.u02.k03.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: İHVD.4.2.3)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Hangi örnek özetteki bilgiye uygundur?",
+      "secenekler": {
+        "a": "Okul girişine rampa yapılması kapıyı daraltır.",
+        "b": "Okul girişine rampa yapılması oyun alanını kapatır.",
+        "c": "Okul girişine rampa yapılması erişimi kolaylaştırır."
+      },
+      "dogru": "c",
+      "median_time_s": 20,
+      "ipucu": "Örnekteki sonucu hatırla.",
+      "id": "s04.insan_haklari.u02.k03.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: İHVD.4.2.3)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s04.insan_haklari.u02.k03",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "GPT-6",
+  "olusturma": "2026-12-19T16:45:38.828703+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: İHVD.4.2.3)",
+  "video": null
+}

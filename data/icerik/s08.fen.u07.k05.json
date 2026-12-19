@@ -1,0 +1,84 @@
+{
+  "ozet": "Bir iletken ile Dünya arasında yük alışverişine imkân veren bağlantı topraklama olarak adlandırılır. Dış elektrik alan yokken negatif yüklü bir iletken topraklanırsa fazla elektronlar toprağa geçer.",
+  "sorular": [
+    {
+      "soru": "Boşluğu hangi ifade tamamlar? Dış elektrik alan yokken negatif yüklü bir iletken topraklanırsa fazla elektronlar ….",
+      "secenekler": {
+        "a": "protona dönüşür",
+        "b": "toprağa geçer",
+        "c": "iletken üzerinde çoğalır"
+      },
+      "dogru": "b",
+      "median_time_s": 35,
+      "ipucu": "Önce verilen durumu incele. Konu: Topraklama.",
+      "id": "s08.fen.u07.k05.orta.1",
+      "kaynak": "YZ taslağı (kazanım: F.8.7.2.2)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Hangi ifade doğrudur?",
+      "secenekler": {
+        "a": "Bir iletken ile Dünya arasında yük alışverişine imkân veren bağlantı yoğuşma olarak adlandırılır.",
+        "b": "Bir iletken ile Dünya arasında yük alışverişine imkân veren bağlantı topraklama olarak adlandırılır.",
+        "c": "Bir iletken ile Dünya arasında yük alışverişine imkân veren bağlantı aydınlatma olarak adlandırılır."
+      },
+      "dogru": "b",
+      "median_time_s": 30,
+      "ipucu": "Seçeneklerde değişen sözcüğe dikkat et.",
+      "id": "s08.fen.u07.k05.orta.2",
+      "kaynak": "YZ taslağı (kazanım: F.8.7.2.2)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bu örnek en çok hangi başlıkla ilgilidir? Dış elektrik alan yokken negatif yüklü bir iletken topraklanırsa fazla elektronlar toprağa geçer.",
+      "secenekler": {
+        "a": "Enerji dönüşümleri",
+        "b": "Topraklama",
+        "c": "Elektrikli model"
+      },
+      "dogru": "b",
+      "median_time_s": 30,
+      "ipucu": "Örneğin hangi kavramı açıkladığını düşün.",
+      "id": "s08.fen.u07.k05.orta.3",
+      "kaynak": "YZ taslağı (kazanım: F.8.7.2.2)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Eksik sözü seç. Bir iletken ile Dünya arasında yük alışverişine imkân veren bağlantı … olarak adlandırılır.",
+      "secenekler": {
+        "a": "aydınlatma",
+        "b": "yoğuşma",
+        "c": "topraklama"
+      },
+      "dogru": "c",
+      "median_time_s": 20,
+      "ipucu": "Özetteki ilk bilgiye bak.",
+      "id": "s08.fen.u07.k05.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: F.8.7.2.2)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Hangi örnek özetteki bilgiye uygundur?",
+      "secenekler": {
+        "a": "Dış elektrik alan yokken negatif yüklü bir iletken topraklanırsa fazla elektronlar iletken üzerinde çoğalır.",
+        "b": "Dış elektrik alan yokken negatif yüklü bir iletken topraklanırsa fazla elektronlar toprağa geçer.",
+        "c": "Dış elektrik alan yokken negatif yüklü bir iletken topraklanırsa fazla elektronlar protona dönüşür."
+      },
+      "dogru": "b",
+      "median_time_s": 20,
+      "ipucu": "Örnekteki sonucu hatırla.",
+      "id": "s08.fen.u07.k05.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: F.8.7.2.2)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.fen.u07.k05",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "GPT-6",
+  "olusturma": "2026-12-19T16:45:38.792885+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: F.8.7.2.2)",
+  "video": null
+}

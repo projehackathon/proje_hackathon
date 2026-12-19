@@ -1,0 +1,84 @@
+{
+  "ozet": "Sürtünmesiz bir düzende kuvvetten kazanç varsa kuvvetin uygulandığı yoldan kayıp olur. Yükü aynı yüksekliğe daha uzun bir rampadan çıkarmak için gereken kuvvet azalır.",
+  "sorular": [
+    {
+      "soru": "Boşluğu hangi ifade tamamlar? Yükü aynı yüksekliğe daha uzun bir rampadan çıkarmak için gereken kuvvet ….",
+      "secenekler": {
+        "a": "sabit kalır",
+        "b": "azalır",
+        "c": "artar"
+      },
+      "dogru": "b",
+      "median_time_s": 35,
+      "ipucu": "Önce verilen durumu incele. Konu: Basit makinelerde iş.",
+      "id": "s08.fen.u05.k01.orta.1",
+      "kaynak": "YZ taslağı (kazanım: F.8.5.1.1)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Hangi ifade doğrudur?",
+      "secenekler": {
+        "a": "Sürtünmesiz bir düzende kuvvetten kazanç varsa kuvvetin uygulandığı yoldan kayıp olur.",
+        "b": "Sürtünmesiz bir düzende kuvvetten kazanç varsa kuvvetin uygulandığı yoldan kazanç olur.",
+        "c": "Sürtünmesiz bir düzende kuvvetten kazanç varsa kuvvetin uygulandığı yoldan etkilenilmez."
+      },
+      "dogru": "a",
+      "median_time_s": 30,
+      "ipucu": "Seçeneklerde değişen sözcüğe dikkat et.",
+      "id": "s08.fen.u05.k01.orta.2",
+      "kaynak": "YZ taslağı (kazanım: F.8.5.1.1)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bu örnek en çok hangi başlıkla ilgilidir? Yükü aynı yüksekliğe daha uzun bir rampadan çıkarmak için gereken kuvvet azalır.",
+      "secenekler": {
+        "a": "Besin zinciri",
+        "b": "Isınma grafikleri",
+        "c": "Basit makinelerde iş"
+      },
+      "dogru": "c",
+      "median_time_s": 30,
+      "ipucu": "Örneğin hangi kavramı açıkladığını düşün.",
+      "id": "s08.fen.u05.k01.orta.3",
+      "kaynak": "YZ taslağı (kazanım: F.8.5.1.1)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Eksik sözü seç. Sürtünmesiz bir düzende kuvvetten kazanç varsa kuvvetin uygulandığı yoldan ….",
+      "secenekler": {
+        "a": "kazanç olur",
+        "b": "kayıp olur",
+        "c": "etkilenilmez"
+      },
+      "dogru": "b",
+      "median_time_s": 20,
+      "ipucu": "Özetteki ilk bilgiye bak.",
+      "id": "s08.fen.u05.k01.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: F.8.5.1.1)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Hangi örnek özetteki bilgiye uygundur?",
+      "secenekler": {
+        "a": "Yükü aynı yüksekliğe daha uzun bir rampadan çıkarmak için gereken kuvvet azalır.",
+        "b": "Yükü aynı yüksekliğe daha uzun bir rampadan çıkarmak için gereken kuvvet sabit kalır.",
+        "c": "Yükü aynı yüksekliğe daha uzun bir rampadan çıkarmak için gereken kuvvet artar."
+      },
+      "dogru": "a",
+      "median_time_s": 20,
+      "ipucu": "Örnekteki sonucu hatırla.",
+      "id": "s08.fen.u05.k01.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: F.8.5.1.1)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.fen.u05.k01",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "GPT-6",
+  "olusturma": "2026-12-19T16:45:38.761416+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: F.8.5.1.1)",
+  "video": null
+}

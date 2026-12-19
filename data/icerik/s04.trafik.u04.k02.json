@@ -1,0 +1,84 @@
+{
+  "ozet": "Türkiye’de acil yardım numarası 112 olarak belirlenmiştir. Bir kaza gördük. Güvenli yerden yardım isterken olayın yerini söyleriz.",
+  "sorular": [
+    {
+      "soru": "Boşluğu hangi ifade tamamlar? Bir kaza gördük. Güvenli yerden yardım isterken … söyleriz.",
+      "secenekler": {
+        "a": "dünkü oyunu",
+        "b": "en sevdiğimiz rengi",
+        "c": "olayın yerini"
+      },
+      "dogru": "c",
+      "median_time_s": 35,
+      "ipucu": "Önce verilen durumu incele. Konu: Acil yardım.",
+      "id": "s04.trafik.u04.k02.orta.1",
+      "kaynak": "YZ taslağı (kazanım: TG.4.4.2)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Hangi ifade doğrudur?",
+      "secenekler": {
+        "a": "Türkiye’de acil yardım numarası 321 olarak belirlenmiştir.",
+        "b": "Türkiye’de acil yardım numarası 112 olarak belirlenmiştir.",
+        "c": "Türkiye’de acil yardım numarası 123 olarak belirlenmiştir."
+      },
+      "dogru": "b",
+      "median_time_s": 30,
+      "ipucu": "Seçeneklerde değişen sözcüğe dikkat et.",
+      "id": "s04.trafik.u04.k02.orta.2",
+      "kaynak": "YZ taslağı (kazanım: TG.4.4.2)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bu örnek en çok hangi başlıkla ilgilidir? Bir kaza gördük. Güvenli yerden yardım isterken olayın yerini söyleriz.",
+      "secenekler": {
+        "a": "Acil yardım",
+        "b": "Çocuk hakları afişi",
+        "c": "Tehlikeyi fark etme"
+      },
+      "dogru": "a",
+      "median_time_s": 30,
+      "ipucu": "Örneğin hangi kavramı açıkladığını düşün.",
+      "id": "s04.trafik.u04.k02.orta.3",
+      "kaynak": "YZ taslağı (kazanım: TG.4.4.2)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Eksik sözü seç. Türkiye’de acil yardım numarası … olarak belirlenmiştir.",
+      "secenekler": {
+        "a": "321",
+        "b": "123",
+        "c": "112"
+      },
+      "dogru": "c",
+      "median_time_s": 20,
+      "ipucu": "Özetteki ilk bilgiye bak.",
+      "id": "s04.trafik.u04.k02.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: TG.4.4.2)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Hangi örnek özetteki bilgiye uygundur?",
+      "secenekler": {
+        "a": "Bir kaza gördük. Güvenli yerden yardım isterken en sevdiğimiz rengi söyleriz.",
+        "b": "Bir kaza gördük. Güvenli yerden yardım isterken dünkü oyunu söyleriz.",
+        "c": "Bir kaza gördük. Güvenli yerden yardım isterken olayın yerini söyleriz."
+      },
+      "dogru": "c",
+      "median_time_s": 20,
+      "ipucu": "Örnekteki sonucu hatırla.",
+      "id": "s04.trafik.u04.k02.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: TG.4.4.2)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s04.trafik.u04.k02",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "GPT-6",
+  "olusturma": "2026-12-19T16:45:38.819553+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: TG.4.4.2)",
+  "video": null
+}

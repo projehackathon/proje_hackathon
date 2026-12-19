@@ -1,0 +1,84 @@
+{
+  "ozet": "Bir cismin zemine değen bölümünün büyüklüğünü alan ile anlatırız. Kenarları 3 cm ve 4 cm olan dikdörtgen yüzün alanı 12 cm² olur.",
+  "sorular": [
+    {
+      "soru": "Boşluğu hangi ifade tamamlar? Kenarları 3 cm ve 4 cm olan dikdörtgen yüzün alanı … olur.",
+      "secenekler": {
+        "a": "7 cm²",
+        "b": "12 cm²",
+        "c": "14 cm²"
+      },
+      "dogru": "b",
+      "median_time_s": 35,
+      "ipucu": "Önce verilen durumu incele. Konu: Temas alanı.",
+      "id": "s08.fen.u03.k02.orta.1",
+      "kaynak": "YZ taslağı (kazanım: F.8.3.1.1)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Hangi ifade doğrudur?",
+      "secenekler": {
+        "a": "Bir cismin zemine değen bölümünün büyüklüğünü hacim ile anlatırız.",
+        "b": "Bir cismin zemine değen bölümünün büyüklüğünü uzunluk ile anlatırız.",
+        "c": "Bir cismin zemine değen bölümünün büyüklüğünü alan ile anlatırız."
+      },
+      "dogru": "c",
+      "median_time_s": 30,
+      "ipucu": "Seçeneklerde değişen sözcüğe dikkat et.",
+      "id": "s08.fen.u03.k02.orta.2",
+      "kaynak": "YZ taslağı (kazanım: F.8.3.1.1)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bu örnek en çok hangi başlıkla ilgilidir? Kenarları 3 cm ve 4 cm olan dikdörtgen yüzün alanı 12 cm² olur.",
+      "secenekler": {
+        "a": "Temas alanı",
+        "b": "Çevreye uyum",
+        "c": "Katı basıncını karşılaştırma"
+      },
+      "dogru": "a",
+      "median_time_s": 30,
+      "ipucu": "Örneğin hangi kavramı açıkladığını düşün.",
+      "id": "s08.fen.u03.k02.orta.3",
+      "kaynak": "YZ taslağı (kazanım: F.8.3.1.1)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Eksik sözü seç. Bir cismin zemine değen bölümünün büyüklüğünü … ile anlatırız.",
+      "secenekler": {
+        "a": "hacim",
+        "b": "alan",
+        "c": "uzunluk"
+      },
+      "dogru": "b",
+      "median_time_s": 20,
+      "ipucu": "Özetteki ilk bilgiye bak.",
+      "id": "s08.fen.u03.k02.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: F.8.3.1.1)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Hangi örnek özetteki bilgiye uygundur?",
+      "secenekler": {
+        "a": "Kenarları 3 cm ve 4 cm olan dikdörtgen yüzün alanı 7 cm² olur.",
+        "b": "Kenarları 3 cm ve 4 cm olan dikdörtgen yüzün alanı 12 cm² olur.",
+        "c": "Kenarları 3 cm ve 4 cm olan dikdörtgen yüzün alanı 14 cm² olur."
+      },
+      "dogru": "b",
+      "median_time_s": 20,
+      "ipucu": "Örnekteki sonucu hatırla.",
+      "id": "s08.fen.u03.k02.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: F.8.3.1.1)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.fen.u03.k02",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "GPT-6",
+  "olusturma": "2026-12-19T16:45:38.724974+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: F.8.3.1.1)",
+  "video": null
+}

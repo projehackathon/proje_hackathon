@@ -1,0 +1,84 @@
+{
+  "ozet": "Bir yardım çalışmasına başlarken önce ihtiyacı öğreniriz. Sınıf kitaplığı için kitap paylaşımı düzenleyebiliriz.",
+  "sorular": [
+    {
+      "soru": "Boşluğu hangi ifade tamamlar? Sınıf kitaplığı için … düzenleyebiliriz.",
+      "secenekler": {
+        "a": "kitap paylaşımı",
+        "b": "ışık gösterisi",
+        "c": "gürültü yarışı"
+      },
+      "dogru": "a",
+      "median_time_s": 35,
+      "ipucu": "Önce verilen durumu incele. Konu: Yardımlaşma.",
+      "id": "s04.insan_haklari.u03.k04.orta.1",
+      "kaynak": "YZ taslağı (kazanım: İHVD.4.3.4)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Hangi ifade doğrudur?",
+      "secenekler": {
+        "a": "Bir yardım çalışmasına başlarken önce alkış sayısını öğreniriz.",
+        "b": "Bir yardım çalışmasına başlarken önce ihtiyacı öğreniriz.",
+        "c": "Bir yardım çalışmasına başlarken önce ödülü öğreniriz."
+      },
+      "dogru": "b",
+      "median_time_s": 30,
+      "ipucu": "Seçeneklerde değişen sözcüğe dikkat et.",
+      "id": "s04.insan_haklari.u03.k04.orta.2",
+      "kaynak": "YZ taslağı (kazanım: İHVD.4.3.4)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bu örnek en çok hangi başlıkla ilgilidir? Sınıf kitaplığı için kitap paylaşımı düzenleyebiliriz.",
+      "secenekler": {
+        "a": "Uzlaşma",
+        "b": "Birlikte karar verme",
+        "c": "Yardımlaşma"
+      },
+      "dogru": "c",
+      "median_time_s": 30,
+      "ipucu": "Örneğin hangi kavramı açıkladığını düşün.",
+      "id": "s04.insan_haklari.u03.k04.orta.3",
+      "kaynak": "YZ taslağı (kazanım: İHVD.4.3.4)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Eksik sözü seç. Bir yardım çalışmasına başlarken önce … öğreniriz.",
+      "secenekler": {
+        "a": "ödülü",
+        "b": "ihtiyacı",
+        "c": "alkış sayısını"
+      },
+      "dogru": "b",
+      "median_time_s": 20,
+      "ipucu": "Özetteki ilk bilgiye bak.",
+      "id": "s04.insan_haklari.u03.k04.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: İHVD.4.3.4)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Hangi örnek özetteki bilgiye uygundur?",
+      "secenekler": {
+        "a": "Sınıf kitaplığı için gürültü yarışı düzenleyebiliriz.",
+        "b": "Sınıf kitaplığı için kitap paylaşımı düzenleyebiliriz.",
+        "c": "Sınıf kitaplığı için ışık gösterisi düzenleyebiliriz."
+      },
+      "dogru": "b",
+      "median_time_s": 20,
+      "ipucu": "Örnekteki sonucu hatırla.",
+      "id": "s04.insan_haklari.u03.k04.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: İHVD.4.3.4)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s04.insan_haklari.u03.k04",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "GPT-6",
+  "olusturma": "2026-12-19T16:45:38.836511+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: İHVD.4.3.4)",
+  "video": null
+}

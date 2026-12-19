@@ -1,0 +1,84 @@
+{
+  "ozet": "Ürünlerin bileşimini laboratuvarda incelemek bir kimyagerin çalışma alanına girer. Atıkları azaltan üretim süreçleri tasarlamak yeşil kimya alanıyla ilişkilidir.",
+  "sorular": [
+    {
+      "soru": "Boşluğu hangi ifade tamamlar? Atıkları azaltan üretim süreçleri tasarlamak … alanıyla ilişkilidir.",
+      "secenekler": {
+        "a": "yeşil kimya",
+        "b": "gök bilimi",
+        "c": "dil bilimi"
+      },
+      "dogru": "a",
+      "median_time_s": 35,
+      "ipucu": "Önce verilen durumu incele. Konu: Kimya alanında meslekler.",
+      "id": "s08.fen.u04.k17.orta.1",
+      "kaynak": "YZ taslağı (kazanım: F.8.4.6.2)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Hangi ifade doğrudur?",
+      "secenekler": {
+        "a": "Ürünlerin bileşimini laboratuvarda incelemek bir haritacının çalışma alanına girer.",
+        "b": "Ürünlerin bileşimini laboratuvarda incelemek bir mimarın çalışma alanına girer.",
+        "c": "Ürünlerin bileşimini laboratuvarda incelemek bir kimyagerin çalışma alanına girer."
+      },
+      "dogru": "c",
+      "median_time_s": 30,
+      "ipucu": "Seçeneklerde değişen sözcüğe dikkat et.",
+      "id": "s08.fen.u04.k17.orta.2",
+      "kaynak": "YZ taslağı (kazanım: F.8.4.6.2)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bu örnek en çok hangi başlıkla ilgilidir? Atıkları azaltan üretim süreçleri tasarlamak yeşil kimya alanıyla ilişkilidir.",
+      "secenekler": {
+        "a": "Besin zinciri",
+        "b": "Kimya alanında meslekler",
+        "c": "Isı ve sıcaklık değişimi"
+      },
+      "dogru": "b",
+      "median_time_s": 30,
+      "ipucu": "Örneğin hangi kavramı açıkladığını düşün.",
+      "id": "s08.fen.u04.k17.orta.3",
+      "kaynak": "YZ taslağı (kazanım: F.8.4.6.2)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Eksik sözü seç. Ürünlerin bileşimini laboratuvarda incelemek bir … çalışma alanına girer.",
+      "secenekler": {
+        "a": "kimyagerin",
+        "b": "haritacının",
+        "c": "mimarın"
+      },
+      "dogru": "a",
+      "median_time_s": 20,
+      "ipucu": "Özetteki ilk bilgiye bak.",
+      "id": "s08.fen.u04.k17.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: F.8.4.6.2)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Hangi örnek özetteki bilgiye uygundur?",
+      "secenekler": {
+        "a": "Atıkları azaltan üretim süreçleri tasarlamak dil bilimi alanıyla ilişkilidir.",
+        "b": "Atıkları azaltan üretim süreçleri tasarlamak yeşil kimya alanıyla ilişkilidir.",
+        "c": "Atıkları azaltan üretim süreçleri tasarlamak gök bilimi alanıyla ilişkilidir."
+      },
+      "dogru": "b",
+      "median_time_s": 20,
+      "ipucu": "Örnekteki sonucu hatırla.",
+      "id": "s08.fen.u04.k17.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: F.8.4.6.2)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.fen.u04.k17",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "GPT-6",
+  "olusturma": "2026-12-19T16:45:38.760643+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: F.8.4.6.2)",
+  "video": null
+}

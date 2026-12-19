@@ -97,3 +97,20 @@ def test_unsafe_option_is_not_cached(request_content, monkeypatch):
     assert client.call_count == 2
     assert request_content()["durum"] == "yedek"
     assert not list(cache.CACHE_DIR.glob("*.json"))
+
+
+@pytest.mark.parametrize("course", ["s08/fen", "s04/trafik", "s04/insan_haklari"])
+def test_demo_offline(course, monkeypatch):
+    from app.content.storage import DATA, read
+
+    monkeypatch.delenv("LLM_API_KEY", raising=False)
+    lesson = read(DATA / "mufredat" / (course + ".json"))
+    for unit in lesson["uniteler"]:
+        for node in unit["konular"]:
+            doc = content.get_content(node, lesson, unit)
+            assert doc["durum"] == "hazir", node["id"]
+            assert len(doc["sorular"]) == 3 and len(doc["kolay_sorular"]) == 2
+            if doc["uretim"] == "llm":
+                assert not doc["dogrulandi"]
+            if "lab" in node["icerik_turleri"]:
+                assert node["lab_id"] in ("lab_kum", "lab_tank")

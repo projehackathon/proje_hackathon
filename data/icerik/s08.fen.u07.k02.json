@@ -1,0 +1,84 @@
+{
+  "ozet": "Aynı işaretli elektrik yükleri birbirini iter. Biri pozitif diğeri negatif yüklü iki küçük küre arasında çekme gözlenir.",
+  "sorular": [
+    {
+      "soru": "Boşluğu hangi ifade tamamlar? Biri pozitif diğeri negatif yüklü iki küçük küre arasında … gözlenir.",
+      "secenekler": {
+        "a": "çekme",
+        "b": "itme",
+        "c": "sıfır etkileşim"
+      },
+      "dogru": "a",
+      "median_time_s": 35,
+      "ipucu": "Önce verilen durumu incele. Konu: Yüklerin etkileşimi.",
+      "id": "s08.fen.u07.k02.orta.1",
+      "kaynak": "YZ taslağı (kazanım: F.8.7.1.2)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Hangi ifade doğrudur?",
+      "secenekler": {
+        "a": "Aynı işaretli elektrik yükleri birbirini çeker.",
+        "b": "Aynı işaretli elektrik yükleri birbirini iter.",
+        "c": "Aynı işaretli elektrik yükleri birbirini etkilemez."
+      },
+      "dogru": "b",
+      "median_time_s": 30,
+      "ipucu": "Seçeneklerde değişen sözcüğe dikkat et.",
+      "id": "s08.fen.u07.k02.orta.2",
+      "kaynak": "YZ taslağı (kazanım: F.8.7.1.2)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bu örnek en çok hangi başlıkla ilgilidir? Biri pozitif diğeri negatif yüklü iki küçük küre arasında çekme gözlenir.",
+      "secenekler": {
+        "a": "Kaynakların sürdürülebilirliği",
+        "b": "Elektriklenme çeşitleri",
+        "c": "Yüklerin etkileşimi"
+      },
+      "dogru": "c",
+      "median_time_s": 30,
+      "ipucu": "Örneğin hangi kavramı açıkladığını düşün.",
+      "id": "s08.fen.u07.k02.orta.3",
+      "kaynak": "YZ taslağı (kazanım: F.8.7.1.2)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Eksik sözü seç. Aynı işaretli elektrik yükleri birbirini ….",
+      "secenekler": {
+        "a": "iter",
+        "b": "etkilemez",
+        "c": "çeker"
+      },
+      "dogru": "a",
+      "median_time_s": 20,
+      "ipucu": "Özetteki ilk bilgiye bak.",
+      "id": "s08.fen.u07.k02.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: F.8.7.1.2)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Hangi örnek özetteki bilgiye uygundur?",
+      "secenekler": {
+        "a": "Biri pozitif diğeri negatif yüklü iki küçük küre arasında çekme gözlenir.",
+        "b": "Biri pozitif diğeri negatif yüklü iki küçük küre arasında itme gözlenir.",
+        "c": "Biri pozitif diğeri negatif yüklü iki küçük küre arasında sıfır etkileşim gözlenir."
+      },
+      "dogru": "a",
+      "median_time_s": 20,
+      "ipucu": "Örnekteki sonucu hatırla.",
+      "id": "s08.fen.u07.k02.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: F.8.7.1.2)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.fen.u07.k02",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "GPT-6",
+  "olusturma": "2026-12-19T16:45:38.787687+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: F.8.7.1.2)",
+  "video": null
+}

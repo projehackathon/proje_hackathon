@@ -1,0 +1,84 @@
+{
+  "ozet": "Pozitif ve negatif yük miktarları eşit bir cisim nötrdür. Başlangıçta nötr olan bir cisim elektron kazanırsa net yükü negatif olur.",
+  "sorular": [
+    {
+      "soru": "Boşluğu hangi ifade tamamlar? Başlangıçta nötr olan bir cisim elektron kazanırsa net yükü … olur.",
+      "secenekler": {
+        "a": "pozitif",
+        "b": "negatif",
+        "c": "sıfır"
+      },
+      "dogru": "b",
+      "median_time_s": 35,
+      "ipucu": "Önce verilen durumu incele. Konu: Net elektrik yükü.",
+      "id": "s08.fen.u07.k04.orta.1",
+      "kaynak": "YZ taslağı (kazanım: F.8.7.2.1)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Hangi ifade doğrudur?",
+      "secenekler": {
+        "a": "Pozitif ve negatif yük miktarları eşit bir cisim negatiftir.",
+        "b": "Pozitif ve negatif yük miktarları eşit bir cisim pozitiftir.",
+        "c": "Pozitif ve negatif yük miktarları eşit bir cisim nötrdür."
+      },
+      "dogru": "c",
+      "median_time_s": 30,
+      "ipucu": "Seçeneklerde değişen sözcüğe dikkat et.",
+      "id": "s08.fen.u07.k04.orta.2",
+      "kaynak": "YZ taslağı (kazanım: F.8.7.2.1)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bu örnek en çok hangi başlıkla ilgilidir? Başlangıçta nötr olan bir cisim elektron kazanırsa net yükü negatif olur.",
+      "secenekler": {
+        "a": "Enerji dönüşümleri",
+        "b": "Net elektrik yükü",
+        "c": "Kaynakların sürdürülebilirliği"
+      },
+      "dogru": "b",
+      "median_time_s": 30,
+      "ipucu": "Örneğin hangi kavramı açıkladığını düşün.",
+      "id": "s08.fen.u07.k04.orta.3",
+      "kaynak": "YZ taslağı (kazanım: F.8.7.2.1)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Eksik sözü seç. Pozitif ve negatif yük miktarları eşit bir cisim ….",
+      "secenekler": {
+        "a": "pozitiftir",
+        "b": "negatiftir",
+        "c": "nötrdür"
+      },
+      "dogru": "c",
+      "median_time_s": 20,
+      "ipucu": "Özetteki ilk bilgiye bak.",
+      "id": "s08.fen.u07.k04.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: F.8.7.2.1)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Hangi örnek özetteki bilgiye uygundur?",
+      "secenekler": {
+        "a": "Başlangıçta nötr olan bir cisim elektron kazanırsa net yükü sıfır olur.",
+        "b": "Başlangıçta nötr olan bir cisim elektron kazanırsa net yükü pozitif olur.",
+        "c": "Başlangıçta nötr olan bir cisim elektron kazanırsa net yükü negatif olur."
+      },
+      "dogru": "c",
+      "median_time_s": 20,
+      "ipucu": "Örnekteki sonucu hatırla.",
+      "id": "s08.fen.u07.k04.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: F.8.7.2.1)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.fen.u07.k04",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "GPT-6",
+  "olusturma": "2026-12-19T16:45:38.791840+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: F.8.7.2.1)",
+  "video": null
+}

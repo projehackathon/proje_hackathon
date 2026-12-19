@@ -1,0 +1,84 @@
+{
+  "ozet": "Bir rampanın eğimini azaltmak için aynı yükseklikte rampanın uzunluğu artırılır. Yük taşımayı kolaylaştıran iki rampayı karşılaştırmak için aynı yükle çekme kuvveti ölçülür.",
+  "sorular": [
+    {
+      "soru": "Boşluğu hangi ifade tamamlar? Yük taşımayı kolaylaştıran iki rampayı karşılaştırmak için aynı yükle … ölçülür.",
+      "secenekler": {
+        "a": "rampa rengi",
+        "b": "ortam sıcaklığı",
+        "c": "çekme kuvveti"
+      },
+      "dogru": "c",
+      "median_time_s": 35,
+      "ipucu": "Önce verilen durumu incele. Konu: Makine tasarımı.",
+      "id": "s08.fen.u05.k02.orta.1",
+      "kaynak": "YZ taslağı (kazanım: F.8.5.1.2)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Hangi ifade doğrudur?",
+      "secenekler": {
+        "a": "Bir rampanın eğimini azaltmak için aynı yükseklikte rampanın uzunluğu sabit tutulur.",
+        "b": "Bir rampanın eğimini azaltmak için aynı yükseklikte rampanın uzunluğu artırılır.",
+        "c": "Bir rampanın eğimini azaltmak için aynı yükseklikte rampanın uzunluğu azaltılır."
+      },
+      "dogru": "b",
+      "median_time_s": 30,
+      "ipucu": "Seçeneklerde değişen sözcüğe dikkat et.",
+      "id": "s08.fen.u05.k02.orta.2",
+      "kaynak": "YZ taslağı (kazanım: F.8.5.1.2)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bu örnek en çok hangi başlıkla ilgilidir? Yük taşımayı kolaylaştıran iki rampayı karşılaştırmak için aynı yükle çekme kuvveti ölçülür.",
+      "secenekler": {
+        "a": "Basit makinelerde iş",
+        "b": "Makine tasarımı",
+        "c": "Su döngüsü"
+      },
+      "dogru": "b",
+      "median_time_s": 30,
+      "ipucu": "Örneğin hangi kavramı açıkladığını düşün.",
+      "id": "s08.fen.u05.k02.orta.3",
+      "kaynak": "YZ taslağı (kazanım: F.8.5.1.2)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Eksik sözü seç. Bir rampanın eğimini azaltmak için aynı yükseklikte rampanın uzunluğu ….",
+      "secenekler": {
+        "a": "artırılır",
+        "b": "sabit tutulur",
+        "c": "azaltılır"
+      },
+      "dogru": "a",
+      "median_time_s": 20,
+      "ipucu": "Özetteki ilk bilgiye bak.",
+      "id": "s08.fen.u05.k02.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: F.8.5.1.2)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Hangi örnek özetteki bilgiye uygundur?",
+      "secenekler": {
+        "a": "Yük taşımayı kolaylaştıran iki rampayı karşılaştırmak için aynı yükle ortam sıcaklığı ölçülür.",
+        "b": "Yük taşımayı kolaylaştıran iki rampayı karşılaştırmak için aynı yükle rampa rengi ölçülür.",
+        "c": "Yük taşımayı kolaylaştıran iki rampayı karşılaştırmak için aynı yükle çekme kuvveti ölçülür."
+      },
+      "dogru": "c",
+      "median_time_s": 20,
+      "ipucu": "Örnekteki sonucu hatırla.",
+      "id": "s08.fen.u05.k02.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: F.8.5.1.2)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.fen.u05.k02",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "GPT-6",
+  "olusturma": "2026-12-19T16:45:38.762404+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: F.8.5.1.2)",
+  "video": null
+}

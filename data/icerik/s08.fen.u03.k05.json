@@ -1,0 +1,84 @@
+{
+  "ozet": "Aynı ağırlığı geniş alana yaymak zemine uygulanan basıncı azaltır. Yumuşak karda daha az batmak isteyen kişi geniş tabanlı ayakkabı seçer.",
+  "sorular": [
+    {
+      "soru": "Boşluğu hangi ifade tamamlar? Yumuşak karda daha az batmak isteyen kişi … ayakkabı seçer.",
+      "secenekler": {
+        "a": "sivri tabanlı",
+        "b": "geniş tabanlı",
+        "c": "dar topuklu"
+      },
+      "dogru": "b",
+      "median_time_s": 35,
+      "ipucu": "Önce verilen durumu incele. Konu: Kar ayakkabısı.",
+      "id": "s08.fen.u03.k05.orta.1",
+      "kaynak": "YZ taslağı (kazanım: F.8.3.1.3)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Hangi ifade doğrudur?",
+      "secenekler": {
+        "a": "Aynı ağırlığı geniş alana yaymak zemine uygulanan basıncı artırır.",
+        "b": "Aynı ağırlığı geniş alana yaymak zemine uygulanan basıncı değiştirmez.",
+        "c": "Aynı ağırlığı geniş alana yaymak zemine uygulanan basıncı azaltır."
+      },
+      "dogru": "c",
+      "median_time_s": 30,
+      "ipucu": "Seçeneklerde değişen sözcüğe dikkat et.",
+      "id": "s08.fen.u03.k05.orta.2",
+      "kaynak": "YZ taslağı (kazanım: F.8.3.1.3)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bu örnek en çok hangi başlıkla ilgilidir? Yumuşak karda daha az batmak isteyen kişi geniş tabanlı ayakkabı seçer.",
+      "secenekler": {
+        "a": "Atmosfer basıncı",
+        "b": "Yükselti ve basınç",
+        "c": "Kar ayakkabısı"
+      },
+      "dogru": "c",
+      "median_time_s": 30,
+      "ipucu": "Örneğin hangi kavramı açıkladığını düşün.",
+      "id": "s08.fen.u03.k05.orta.3",
+      "kaynak": "YZ taslağı (kazanım: F.8.3.1.3)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Eksik sözü seç. Aynı ağırlığı geniş alana yaymak zemine uygulanan basıncı ….",
+      "secenekler": {
+        "a": "artırır",
+        "b": "değiştirmez",
+        "c": "azaltır"
+      },
+      "dogru": "c",
+      "median_time_s": 20,
+      "ipucu": "Özetteki ilk bilgiye bak.",
+      "id": "s08.fen.u03.k05.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: F.8.3.1.3)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Hangi örnek özetteki bilgiye uygundur?",
+      "secenekler": {
+        "a": "Yumuşak karda daha az batmak isteyen kişi geniş tabanlı ayakkabı seçer.",
+        "b": "Yumuşak karda daha az batmak isteyen kişi dar topuklu ayakkabı seçer.",
+        "c": "Yumuşak karda daha az batmak isteyen kişi sivri tabanlı ayakkabı seçer."
+      },
+      "dogru": "a",
+      "median_time_s": 20,
+      "ipucu": "Örnekteki sonucu hatırla.",
+      "id": "s08.fen.u03.k05.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: F.8.3.1.3)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.fen.u03.k05",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "GPT-6",
+  "olusturma": "2026-12-19T16:45:38.728816+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: F.8.3.1.3)",
+  "video": null
+}

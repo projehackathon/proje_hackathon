@@ -1,0 +1,84 @@
+{
+  "ozet": "Bir isteği yetkili kuruma yazıyla iletmek dilekçe hakkıyla ilgilidir. Parkın onarılması için belediyeye yazılı istek sunabiliriz.",
+  "sorular": [
+    {
+      "soru": "Boşluğu hangi ifade tamamlar? Parkın onarılması için belediyeye … sunabiliriz.",
+      "secenekler": {
+        "a": "alışveriş listesi",
+        "b": "oyun kartı",
+        "c": "yazılı istek"
+      },
+      "dogru": "c",
+      "median_time_s": 35,
+      "ipucu": "Önce verilen durumu incele. Konu: Dilekçe hakkı.",
+      "id": "s04.insan_haklari.u03.k01.orta.1",
+      "kaynak": "YZ taslağı (kazanım: İHVD.4.3.1)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Hangi ifade doğrudur?",
+      "secenekler": {
+        "a": "Bir isteği yetkili kuruma yazıyla iletmek dilekçe hakkıyla ilgilidir.",
+        "b": "Bir isteği yetkili kuruma yazıyla iletmek dinlenme hakkıyla ilgilidir.",
+        "c": "Bir isteği yetkili kuruma yazıyla iletmek oyun hakkıyla ilgilidir."
+      },
+      "dogru": "a",
+      "median_time_s": 30,
+      "ipucu": "Seçeneklerde değişen sözcüğe dikkat et.",
+      "id": "s04.insan_haklari.u03.k01.orta.2",
+      "kaynak": "YZ taslağı (kazanım: İHVD.4.3.1)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bu örnek en çok hangi başlıkla ilgilidir? Parkın onarılması için belediyeye yazılı istek sunabiliriz.",
+      "secenekler": {
+        "a": "Birlikte karar verme",
+        "b": "Dilekçe hakkı",
+        "c": "Ortak alanlar"
+      },
+      "dogru": "b",
+      "median_time_s": 30,
+      "ipucu": "Örneğin hangi kavramı açıkladığını düşün.",
+      "id": "s04.insan_haklari.u03.k01.orta.3",
+      "kaynak": "YZ taslağı (kazanım: İHVD.4.3.1)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Eksik sözü seç. Bir isteği yetkili kuruma yazıyla iletmek … hakkıyla ilgilidir.",
+      "secenekler": {
+        "a": "dilekçe",
+        "b": "dinlenme",
+        "c": "oyun"
+      },
+      "dogru": "a",
+      "median_time_s": 20,
+      "ipucu": "Özetteki ilk bilgiye bak.",
+      "id": "s04.insan_haklari.u03.k01.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: İHVD.4.3.1)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Hangi örnek özetteki bilgiye uygundur?",
+      "secenekler": {
+        "a": "Parkın onarılması için belediyeye alışveriş listesi sunabiliriz.",
+        "b": "Parkın onarılması için belediyeye oyun kartı sunabiliriz.",
+        "c": "Parkın onarılması için belediyeye yazılı istek sunabiliriz."
+      },
+      "dogru": "c",
+      "median_time_s": 20,
+      "ipucu": "Örnekteki sonucu hatırla.",
+      "id": "s04.insan_haklari.u03.k01.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: İHVD.4.3.1)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s04.insan_haklari.u03.k01",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "GPT-6",
+  "olusturma": "2026-12-19T16:45:38.829500+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: İHVD.4.3.1)",
+  "video": null
+}

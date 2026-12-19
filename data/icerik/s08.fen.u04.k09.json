@@ -1,0 +1,84 @@
+{
+  "ozet": "Bazı asitler mermerdeki kalsiyum karbonatla tepkimeye girer. Asitli yağış altında kalan mermer heykelin yüzeyinde zamanla aşınma beklenir.",
+  "sorular": [
+    {
+      "soru": "Boşluğu hangi ifade tamamlar? Asitli yağış altında kalan mermer heykelin yüzeyinde zamanla … beklenir.",
+      "secenekler": {
+        "a": "düzenli büyüme",
+        "b": "aşınma",
+        "c": "mıknatıslanma"
+      },
+      "dogru": "b",
+      "median_time_s": 35,
+      "ipucu": "Önce verilen durumu incele. Konu: Asitlerin yüzeylere etkisi.",
+      "id": "s08.fen.u04.k09.orta.1",
+      "kaynak": "YZ taslağı (kazanım: F.8.4.4.5)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Hangi ifade doğrudur?",
+      "secenekler": {
+        "a": "Bazı asitler mermerdeki kalsiyum karbonatla çekim kuvvetini yok eder.",
+        "b": "Bazı asitler mermerdeki kalsiyum karbonatla tepkimeye girer.",
+        "c": "Bazı asitler mermerdeki kalsiyum karbonatla mıknatıs oluşturur."
+      },
+      "dogru": "b",
+      "median_time_s": 30,
+      "ipucu": "Seçeneklerde değişen sözcüğe dikkat et.",
+      "id": "s08.fen.u04.k09.orta.2",
+      "kaynak": "YZ taslağı (kazanım: F.8.4.4.5)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bu örnek en çok hangi başlıkla ilgilidir? Asitli yağış altında kalan mermer heykelin yüzeyinde zamanla aşınma beklenir.",
+      "secenekler": {
+        "a": "Asitlerin yüzeylere etkisi",
+        "b": "Asit ve bazların özellikleri",
+        "c": "Temizlik ürünlerinde güvenlik"
+      },
+      "dogru": "a",
+      "median_time_s": 30,
+      "ipucu": "Örneğin hangi kavramı açıkladığını düşün.",
+      "id": "s08.fen.u04.k09.orta.3",
+      "kaynak": "YZ taslağı (kazanım: F.8.4.4.5)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Eksik sözü seç. Bazı asitler mermerdeki kalsiyum karbonatla ….",
+      "secenekler": {
+        "a": "çekim kuvvetini yok eder",
+        "b": "mıknatıs oluşturur",
+        "c": "tepkimeye girer"
+      },
+      "dogru": "c",
+      "median_time_s": 20,
+      "ipucu": "Özetteki ilk bilgiye bak.",
+      "id": "s08.fen.u04.k09.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: F.8.4.4.5)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Hangi örnek özetteki bilgiye uygundur?",
+      "secenekler": {
+        "a": "Asitli yağış altında kalan mermer heykelin yüzeyinde zamanla mıknatıslanma beklenir.",
+        "b": "Asitli yağış altında kalan mermer heykelin yüzeyinde zamanla aşınma beklenir.",
+        "c": "Asitli yağış altında kalan mermer heykelin yüzeyinde zamanla düzenli büyüme beklenir."
+      },
+      "dogru": "b",
+      "median_time_s": 20,
+      "ipucu": "Örnekteki sonucu hatırla.",
+      "id": "s08.fen.u04.k09.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: F.8.4.4.5)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.fen.u04.k09",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "GPT-6",
+  "olusturma": "2026-12-19T16:45:38.748522+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: F.8.4.4.5)",
+  "video": null
+}

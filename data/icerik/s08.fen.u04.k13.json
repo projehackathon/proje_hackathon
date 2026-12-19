@@ -1,0 +1,84 @@
+{
+  "ozet": "Erime sıcaklığındaki aynı cins madde için gereken erime ısısı miktarı kütleyle artar. Erime sıcaklığındaki iki özdeş buz küpünü tamamen eritmek için tek küpe göre iki kat ısı gerekir.",
+  "sorular": [
+    {
+      "soru": "Boşluğu hangi ifade tamamlar? Erime sıcaklığındaki iki özdeş buz küpünü tamamen eritmek için tek küpe göre … ısı gerekir.",
+      "secenekler": {
+        "a": "yarısı kadar",
+        "b": "iki kat",
+        "c": "aynı miktarda"
+      },
+      "dogru": "b",
+      "median_time_s": 35,
+      "ipucu": "Önce verilen durumu incele. Konu: Hâl değişimi için gereken ısı.",
+      "id": "s08.fen.u04.k13.orta.1",
+      "kaynak": "YZ taslağı (kazanım: F.8.4.5.2)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Hangi ifade doğrudur?",
+      "secenekler": {
+        "a": "Erime sıcaklığındaki aynı cins madde için gereken erime ısısı miktarı kütleden bağımsızdır.",
+        "b": "Erime sıcaklığındaki aynı cins madde için gereken erime ısısı miktarı kütleyle artar.",
+        "c": "Erime sıcaklığındaki aynı cins madde için gereken erime ısısı miktarı kütleyle azalır."
+      },
+      "dogru": "b",
+      "median_time_s": 30,
+      "ipucu": "Seçeneklerde değişen sözcüğe dikkat et.",
+      "id": "s08.fen.u04.k13.orta.2",
+      "kaynak": "YZ taslağı (kazanım: F.8.4.5.2)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bu örnek en çok hangi başlıkla ilgilidir? Erime sıcaklığındaki iki özdeş buz küpünü tamamen eritmek için tek küpe göre iki kat ısı gerekir.",
+      "secenekler": {
+        "a": "Buharlaşma ve soğuma",
+        "b": "Türkiye’de kimya sanayisi",
+        "c": "Hâl değişimi için gereken ısı"
+      },
+      "dogru": "c",
+      "median_time_s": 30,
+      "ipucu": "Örneğin hangi kavramı açıkladığını düşün.",
+      "id": "s08.fen.u04.k13.orta.3",
+      "kaynak": "YZ taslağı (kazanım: F.8.4.5.2)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Eksik sözü seç. Erime sıcaklığındaki aynı cins madde için gereken erime ısısı miktarı ….",
+      "secenekler": {
+        "a": "kütleyle artar",
+        "b": "kütleyle azalır",
+        "c": "kütleden bağımsızdır"
+      },
+      "dogru": "a",
+      "median_time_s": 20,
+      "ipucu": "Özetteki ilk bilgiye bak.",
+      "id": "s08.fen.u04.k13.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: F.8.4.5.2)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Hangi örnek özetteki bilgiye uygundur?",
+      "secenekler": {
+        "a": "Erime sıcaklığındaki iki özdeş buz küpünü tamamen eritmek için tek küpe göre aynı miktarda ısı gerekir.",
+        "b": "Erime sıcaklığındaki iki özdeş buz küpünü tamamen eritmek için tek küpe göre iki kat ısı gerekir.",
+        "c": "Erime sıcaklığındaki iki özdeş buz küpünü tamamen eritmek için tek küpe göre yarısı kadar ısı gerekir."
+      },
+      "dogru": "b",
+      "median_time_s": 20,
+      "ipucu": "Örnekteki sonucu hatırla.",
+      "id": "s08.fen.u04.k13.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: F.8.4.5.2)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.fen.u04.k13",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "GPT-6",
+  "olusturma": "2026-12-19T16:45:38.754080+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: F.8.4.5.2)",
+  "video": null
+}

@@ -1,0 +1,84 @@
+{
+  "ozet": "Dünya’nın ekseni eğiktir. Dünya Güneş çevresinde dolanırken ışınların geliş açısı değişir. Haziranda aynı gün Türkiye yazı yaşarken Avustralya kışı yaşar.",
+  "sorular": [
+    {
+      "soru": "Boşluğu hangi ifade tamamlar? Haziranda aynı gün Türkiye yazı yaşarken Avustralya … yaşar.",
+      "secenekler": {
+        "a": "ilkbaharı",
+        "b": "kışı",
+        "c": "yazı"
+      },
+      "dogru": "b",
+      "median_time_s": 35,
+      "ipucu": "Önce verilen durumu incele. Konu: Mevsimler.",
+      "id": "s08.fen.u01.k01.orta.1",
+      "kaynak": "YZ taslağı (kazanım: F.8.1.1.1)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Hangi ifade doğrudur?",
+      "secenekler": {
+        "a": "Dünya’nın ekseni eğiktir. Dünya Güneş çevresinde dolanırken ışınların geliş açısı sabit kalır.",
+        "b": "Dünya’nın ekseni eğiktir. Dünya Güneş çevresinde dolanırken ışınların geliş açısı sıfırlanır.",
+        "c": "Dünya’nın ekseni eğiktir. Dünya Güneş çevresinde dolanırken ışınların geliş açısı değişir."
+      },
+      "dogru": "c",
+      "median_time_s": 30,
+      "ipucu": "Seçeneklerde değişen sözcüğe dikkat et.",
+      "id": "s08.fen.u01.k01.orta.2",
+      "kaynak": "YZ taslağı (kazanım: F.8.1.1.1)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bu örnek en çok hangi başlıkla ilgilidir? Haziranda aynı gün Türkiye yazı yaşarken Avustralya kışı yaşar.",
+      "secenekler": {
+        "a": "Mevsimler",
+        "b": "DNA modeli",
+        "c": "Kalıtsal bilginin düzeni"
+      },
+      "dogru": "a",
+      "median_time_s": 30,
+      "ipucu": "Örneğin hangi kavramı açıkladığını düşün.",
+      "id": "s08.fen.u01.k01.orta.3",
+      "kaynak": "YZ taslağı (kazanım: F.8.1.1.1)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Eksik sözü seç. Dünya’nın ekseni eğiktir. Dünya Güneş çevresinde dolanırken ışınların geliş açısı ….",
+      "secenekler": {
+        "a": "değişir",
+        "b": "sıfırlanır",
+        "c": "sabit kalır"
+      },
+      "dogru": "a",
+      "median_time_s": 20,
+      "ipucu": "Özetteki ilk bilgiye bak.",
+      "id": "s08.fen.u01.k01.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: F.8.1.1.1)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Hangi örnek özetteki bilgiye uygundur?",
+      "secenekler": {
+        "a": "Haziranda aynı gün Türkiye yazı yaşarken Avustralya yazı yaşar.",
+        "b": "Haziranda aynı gün Türkiye yazı yaşarken Avustralya ilkbaharı yaşar.",
+        "c": "Haziranda aynı gün Türkiye yazı yaşarken Avustralya kışı yaşar."
+      },
+      "dogru": "c",
+      "median_time_s": 20,
+      "ipucu": "Örnekteki sonucu hatırla.",
+      "id": "s08.fen.u01.k01.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: F.8.1.1.1)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.fen.u01.k01",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "GPT-6",
+  "olusturma": "2026-12-19T16:45:38.676424+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: F.8.1.1.1)",
+  "video": null
+}

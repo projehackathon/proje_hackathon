@@ -1,0 +1,84 @@
+{
+  "ozet": "Vantilatör motorunda elektrik enerjisinin bir kısmı hareket enerjisine dönüşür. Bir su ısıtıcısında amaçlanan temel etki suyun ısınması olur.",
+  "sorular": [
+    {
+      "soru": "Boşluğu hangi ifade tamamlar? Bir su ısıtıcısında amaçlanan temel etki … olur.",
+      "secenekler": {
+        "a": "suyun donması",
+        "b": "suyun ışık vermesi",
+        "c": "suyun ısınması"
+      },
+      "dogru": "c",
+      "median_time_s": 35,
+      "ipucu": "Önce verilen durumu incele. Konu: Enerji dönüşümleri.",
+      "id": "s08.fen.u07.k06.orta.1",
+      "kaynak": "YZ taslağı (kazanım: F.8.7.3.1)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Hangi ifade doğrudur?",
+      "secenekler": {
+        "a": "Vantilatör motorunda elektrik enerjisinin bir kısmı çekirdek enerjisine dönüşür.",
+        "b": "Vantilatör motorunda elektrik enerjisinin bir kısmı hareket enerjisine dönüşür.",
+        "c": "Vantilatör motorunda elektrik enerjisinin bir kısmı kütleye dönüşür."
+      },
+      "dogru": "b",
+      "median_time_s": 30,
+      "ipucu": "Seçeneklerde değişen sözcüğe dikkat et.",
+      "id": "s08.fen.u07.k06.orta.2",
+      "kaynak": "YZ taslağı (kazanım: F.8.7.3.1)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bu örnek en çok hangi başlıkla ilgilidir? Bir su ısıtıcısında amaçlanan temel etki suyun ısınması olur.",
+      "secenekler": {
+        "a": "Enerji dönüşümleri",
+        "b": "Net elektrik yükü",
+        "c": "Elektrikli model"
+      },
+      "dogru": "a",
+      "median_time_s": 30,
+      "ipucu": "Örneğin hangi kavramı açıkladığını düşün.",
+      "id": "s08.fen.u07.k06.orta.3",
+      "kaynak": "YZ taslağı (kazanım: F.8.7.3.1)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Eksik sözü seç. Vantilatör motorunda elektrik enerjisinin bir kısmı … dönüşür.",
+      "secenekler": {
+        "a": "çekirdek enerjisine",
+        "b": "kütleye",
+        "c": "hareket enerjisine"
+      },
+      "dogru": "c",
+      "median_time_s": 20,
+      "ipucu": "Özetteki ilk bilgiye bak.",
+      "id": "s08.fen.u07.k06.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: F.8.7.3.1)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Hangi örnek özetteki bilgiye uygundur?",
+      "secenekler": {
+        "a": "Bir su ısıtıcısında amaçlanan temel etki suyun donması olur.",
+        "b": "Bir su ısıtıcısında amaçlanan temel etki suyun ışık vermesi olur.",
+        "c": "Bir su ısıtıcısında amaçlanan temel etki suyun ısınması olur."
+      },
+      "dogru": "c",
+      "median_time_s": 20,
+      "ipucu": "Örnekteki sonucu hatırla.",
+      "id": "s08.fen.u07.k06.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: F.8.7.3.1)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.fen.u07.k06",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "GPT-6",
+  "olusturma": "2026-12-19T16:45:38.793896+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: F.8.7.3.1)",
+  "video": null
+}

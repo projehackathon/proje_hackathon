@@ -31,7 +31,11 @@ def test_existing_content_is_ready():
     check(out)
 
 
-def test_missing_content_never_empty():
+def test_missing_content_never_empty(monkeypatch, tmp_path):
+    # Demo büyüdükçe örnek konular da hazır olabilir. Boş bir dizinde yedeği sına.
+    monkeypatch.setattr("app.content.ICERIK_DIR", tmp_path / "demo")
+    monkeypatch.setattr("app.content.cache.CACHE_DIR", tmp_path / "cache")
+    monkeypatch.delenv("LLM_API_KEY", raising=False)
     out = get_content(node("s08.fen.u03.k12"), DERS, UNITE)
     assert out["durum"] in ("yedek", "uretiliyor")
     check(out)

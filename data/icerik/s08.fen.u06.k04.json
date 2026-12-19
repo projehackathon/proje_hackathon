@@ -1,0 +1,84 @@
+{
+  "ozet": "Hücreler besinlerdeki enerjinin bir kısmını ATP biçiminde kullanıma hazırlar. Gece ışık almayan canlı bitki hücrelerinde solunum sürer.",
+  "sorular": [
+    {
+      "soru": "Boşluğu hangi ifade tamamlar? Gece ışık almayan canlı bitki hücrelerinde ….",
+      "secenekler": {
+        "a": "tüm enerji ihtiyacı biter",
+        "b": "fotosentez hızlanır",
+        "c": "solunum sürer"
+      },
+      "dogru": "c",
+      "median_time_s": 35,
+      "ipucu": "Önce verilen durumu incele. Konu: Hücresel solunum.",
+      "id": "s08.fen.u06.k04.orta.1",
+      "kaynak": "YZ taslağı (kazanım: F.8.6.2.3)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Hangi ifade doğrudur?",
+      "secenekler": {
+        "a": "Hücreler besinlerdeki enerjinin bir kısmını ışık ışını biçiminde kullanıma hazırlar.",
+        "b": "Hücreler besinlerdeki enerjinin bir kısmını maden biçiminde kullanıma hazırlar.",
+        "c": "Hücreler besinlerdeki enerjinin bir kısmını ATP biçiminde kullanıma hazırlar."
+      },
+      "dogru": "c",
+      "median_time_s": 30,
+      "ipucu": "Seçeneklerde değişen sözcüğe dikkat et.",
+      "id": "s08.fen.u06.k04.orta.2",
+      "kaynak": "YZ taslağı (kazanım: F.8.6.2.3)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bu örnek en çok hangi başlıkla ilgilidir? Gece ışık almayan canlı bitki hücrelerinde solunum sürer.",
+      "secenekler": {
+        "a": "Hücresel solunum",
+        "b": "Madde döngülerinin önemi",
+        "c": "Fotosentez hızının ölçülmesi"
+      },
+      "dogru": "a",
+      "median_time_s": 30,
+      "ipucu": "Örneğin hangi kavramı açıkladığını düşün.",
+      "id": "s08.fen.u06.k04.orta.3",
+      "kaynak": "YZ taslağı (kazanım: F.8.6.2.3)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Eksik sözü seç. Hücreler besinlerdeki enerjinin bir kısmını … biçiminde kullanıma hazırlar.",
+      "secenekler": {
+        "a": "ATP",
+        "b": "ışık ışını",
+        "c": "maden"
+      },
+      "dogru": "a",
+      "median_time_s": 20,
+      "ipucu": "Özetteki ilk bilgiye bak.",
+      "id": "s08.fen.u06.k04.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: F.8.6.2.3)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Hangi örnek özetteki bilgiye uygundur?",
+      "secenekler": {
+        "a": "Gece ışık almayan canlı bitki hücrelerinde tüm enerji ihtiyacı biter.",
+        "b": "Gece ışık almayan canlı bitki hücrelerinde fotosentez hızlanır.",
+        "c": "Gece ışık almayan canlı bitki hücrelerinde solunum sürer."
+      },
+      "dogru": "c",
+      "median_time_s": 20,
+      "ipucu": "Örnekteki sonucu hatırla.",
+      "id": "s08.fen.u06.k04.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: F.8.6.2.3)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.fen.u06.k04",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "GPT-6",
+  "olusturma": "2026-12-19T16:45:38.772167+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: F.8.6.2.3)",
+  "video": null
+}

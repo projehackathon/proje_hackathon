@@ -1,0 +1,84 @@
+{
+  "ozet": "Kükürt ve azot oksitleri havadaki suyla tepkimelere girerek asit yağmuruna yol açabilir. Fabrikalarda uygun baca gazı arıtımı bu gazların atmosfere salınmasını azaltır.",
+  "sorular": [
+    {
+      "soru": "Boşluğu hangi ifade tamamlar? Fabrikalarda uygun baca gazı arıtımı bu gazların atmosfere salınmasını ….",
+      "secenekler": {
+        "a": "artırır",
+        "b": "hiç etkilemez",
+        "c": "azaltır"
+      },
+      "dogru": "c",
+      "median_time_s": 35,
+      "ipucu": "Önce verilen durumu incele. Konu: Asit yağmuru.",
+      "id": "s08.fen.u04.k11.orta.1",
+      "kaynak": "YZ taslağı (kazanım: F.8.4.4.7)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Hangi ifade doğrudur?",
+      "secenekler": {
+        "a": "Kükürt ve azot oksitleri havadaki suyla tepkimelere girerek depreme yol açabilir.",
+        "b": "Kükürt ve azot oksitleri havadaki suyla tepkimelere girerek asit yağmuruna yol açabilir.",
+        "c": "Kükürt ve azot oksitleri havadaki suyla tepkimelere girerek gelgite yol açabilir."
+      },
+      "dogru": "b",
+      "median_time_s": 30,
+      "ipucu": "Seçeneklerde değişen sözcüğe dikkat et.",
+      "id": "s08.fen.u04.k11.orta.2",
+      "kaynak": "YZ taslağı (kazanım: F.8.4.4.7)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bu örnek en çok hangi başlıkla ilgilidir? Fabrikalarda uygun baca gazı arıtımı bu gazların atmosfere salınmasını azaltır.",
+      "secenekler": {
+        "a": "Asit yağmuru",
+        "b": "Asitlerin yüzeylere etkisi",
+        "c": "pH ölçeği"
+      },
+      "dogru": "a",
+      "median_time_s": 30,
+      "ipucu": "Örneğin hangi kavramı açıkladığını düşün.",
+      "id": "s08.fen.u04.k11.orta.3",
+      "kaynak": "YZ taslağı (kazanım: F.8.4.4.7)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Eksik sözü seç. Kükürt ve azot oksitleri havadaki suyla tepkimelere girerek … yol açabilir.",
+      "secenekler": {
+        "a": "depreme",
+        "b": "asit yağmuruna",
+        "c": "gelgite"
+      },
+      "dogru": "b",
+      "median_time_s": 20,
+      "ipucu": "Özetteki ilk bilgiye bak.",
+      "id": "s08.fen.u04.k11.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: F.8.4.4.7)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Hangi örnek özetteki bilgiye uygundur?",
+      "secenekler": {
+        "a": "Fabrikalarda uygun baca gazı arıtımı bu gazların atmosfere salınmasını hiç etkilemez.",
+        "b": "Fabrikalarda uygun baca gazı arıtımı bu gazların atmosfere salınmasını azaltır.",
+        "c": "Fabrikalarda uygun baca gazı arıtımı bu gazların atmosfere salınmasını artırır."
+      },
+      "dogru": "b",
+      "median_time_s": 20,
+      "ipucu": "Örnekteki sonucu hatırla.",
+      "id": "s08.fen.u04.k11.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: F.8.4.4.7)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.fen.u04.k11",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "GPT-6",
+  "olusturma": "2026-12-19T16:45:38.751172+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: F.8.4.4.7)",
+  "video": null
+}

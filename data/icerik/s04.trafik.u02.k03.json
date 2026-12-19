@@ -1,0 +1,84 @@
+{
+  "ozet": "Sesli yaya ışıkları geçiş zamanını sesle bildirir. Bu sistem özellikle görme güçlüğü yaşayan yayalara yardımcı olur.",
+  "sorular": [
+    {
+      "soru": "Boşluğu hangi ifade tamamlar? Bu sistem özellikle … yardımcı olur.",
+      "secenekler": {
+        "a": "uçak pilotlarına",
+        "b": "gemi kaptanlarına",
+        "c": "görme güçlüğü yaşayan yayalara"
+      },
+      "dogru": "c",
+      "median_time_s": 35,
+      "ipucu": "Önce verilen durumu incele. Konu: Trafikte teknoloji.",
+      "id": "s04.trafik.u02.k03.orta.1",
+      "kaynak": "YZ taslağı (kazanım: TG.4.2.3)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Hangi ifade doğrudur?",
+      "secenekler": {
+        "a": "Sesli yaya ışıkları geçiş zamanını dokunarak bildirir.",
+        "b": "Sesli yaya ışıkları geçiş zamanını sesle bildirir.",
+        "c": "Sesli yaya ışıkları geçiş zamanını kokuyla bildirir."
+      },
+      "dogru": "b",
+      "median_time_s": 30,
+      "ipucu": "Seçeneklerde değişen sözcüğe dikkat et.",
+      "id": "s04.trafik.u02.k03.orta.2",
+      "kaynak": "YZ taslağı (kazanım: TG.4.2.3)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bu örnek en çok hangi başlıkla ilgilidir? Bu sistem özellikle görme güçlüğü yaşayan yayalara yardımcı olur.",
+      "secenekler": {
+        "a": "Ulaşım türleri",
+        "b": "İlk yardım çantası",
+        "c": "Trafikte teknoloji"
+      },
+      "dogru": "c",
+      "median_time_s": 30,
+      "ipucu": "Örneğin hangi kavramı açıkladığını düşün.",
+      "id": "s04.trafik.u02.k03.orta.3",
+      "kaynak": "YZ taslağı (kazanım: TG.4.2.3)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Eksik sözü seç. Sesli yaya ışıkları geçiş zamanını … bildirir.",
+      "secenekler": {
+        "a": "sesle",
+        "b": "kokuyla",
+        "c": "dokunarak"
+      },
+      "dogru": "a",
+      "median_time_s": 20,
+      "ipucu": "Özetteki ilk bilgiye bak.",
+      "id": "s04.trafik.u02.k03.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: TG.4.2.3)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Hangi örnek özetteki bilgiye uygundur?",
+      "secenekler": {
+        "a": "Bu sistem özellikle uçak pilotlarına yardımcı olur.",
+        "b": "Bu sistem özellikle gemi kaptanlarına yardımcı olur.",
+        "c": "Bu sistem özellikle görme güçlüğü yaşayan yayalara yardımcı olur."
+      },
+      "dogru": "c",
+      "median_time_s": 20,
+      "ipucu": "Örnekteki sonucu hatırla.",
+      "id": "s04.trafik.u02.k03.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: TG.4.2.3)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s04.trafik.u02.k03",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "GPT-6",
+  "olusturma": "2026-12-19T16:45:38.809717+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: TG.4.2.3)",
+  "video": null
+}

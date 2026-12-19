@@ -1,0 +1,84 @@
+{
+  "ozet": "Bir yeniliğin yararları kadar olası riskleri de değerlendirilir. Yeni bir tarım ürününde verimle birlikte çevreye etkisini incelemek dengeli bir değerlendirme sağlar.",
+  "sorular": [
+    {
+      "soru": "Boşluğu hangi ifade tamamlar? Yeni bir tarım ürününde verimle birlikte … incelemek dengeli bir değerlendirme sağlar.",
+      "secenekler": {
+        "a": "reklam süresini",
+        "b": "etiket rengini",
+        "c": "çevreye etkisini"
+      },
+      "dogru": "c",
+      "median_time_s": 35,
+      "ipucu": "Önce verilen durumu incele. Konu: Biyoteknolojide etik.",
+      "id": "s08.fen.u02.k12.orta.1",
+      "kaynak": "YZ taslağı (kazanım: F.8.2.5.2)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Hangi ifade doğrudur?",
+      "secenekler": {
+        "a": "Bir yeniliğin yararları kadar yalnızca adı de değerlendirilir.",
+        "b": "Bir yeniliğin yararları kadar yalnızca rengi de değerlendirilir.",
+        "c": "Bir yeniliğin yararları kadar olası riskleri de değerlendirilir."
+      },
+      "dogru": "c",
+      "median_time_s": 30,
+      "ipucu": "Seçeneklerde değişen sözcüğe dikkat et.",
+      "id": "s08.fen.u02.k12.orta.2",
+      "kaynak": "YZ taslağı (kazanım: F.8.2.5.2)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bu örnek en çok hangi başlıkla ilgilidir? Yeni bir tarım ürününde verimle birlikte çevreye etkisini incelemek dengeli bir değerlendirme sağlar.",
+      "secenekler": {
+        "a": "Çevreye uyum",
+        "b": "Temas alanı",
+        "c": "Biyoteknolojide etik"
+      },
+      "dogru": "c",
+      "median_time_s": 30,
+      "ipucu": "Örneğin hangi kavramı açıkladığını düşün.",
+      "id": "s08.fen.u02.k12.orta.3",
+      "kaynak": "YZ taslağı (kazanım: F.8.2.5.2)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Eksik sözü seç. Bir yeniliğin yararları kadar … de değerlendirilir.",
+      "secenekler": {
+        "a": "yalnızca adı",
+        "b": "yalnızca rengi",
+        "c": "olası riskleri"
+      },
+      "dogru": "c",
+      "median_time_s": 20,
+      "ipucu": "Özetteki ilk bilgiye bak.",
+      "id": "s08.fen.u02.k12.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: F.8.2.5.2)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Hangi örnek özetteki bilgiye uygundur?",
+      "secenekler": {
+        "a": "Yeni bir tarım ürününde verimle birlikte çevreye etkisini incelemek dengeli bir değerlendirme sağlar.",
+        "b": "Yeni bir tarım ürününde verimle birlikte etiket rengini incelemek dengeli bir değerlendirme sağlar.",
+        "c": "Yeni bir tarım ürününde verimle birlikte reklam süresini incelemek dengeli bir değerlendirme sağlar."
+      },
+      "dogru": "a",
+      "median_time_s": 20,
+      "ipucu": "Örnekteki sonucu hatırla.",
+      "id": "s08.fen.u02.k12.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: F.8.2.5.2)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.fen.u02.k12",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "GPT-6",
+  "olusturma": "2026-12-19T16:45:38.721370+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: F.8.2.5.2)",
+  "video": null
+}

@@ -1,0 +1,84 @@
+{
+  "ozet": "Otobüse binerken önce inenlere yol veririz. Arkadaşımız geçişi kapattı. Ona nazikçe sesleniriz.",
+  "sorular": [
+    {
+      "soru": "Boşluğu hangi ifade tamamlar? Arkadaşımız geçişi kapattı. Ona ….",
+      "secenekler": {
+        "a": "iterek yaklaşırız",
+        "b": "nazikçe sesleniriz",
+        "c": "kızarız"
+      },
+      "dogru": "b",
+      "median_time_s": 35,
+      "ipucu": "Önce verilen durumu incele. Konu: Trafikte saygı.",
+      "id": "s04.trafik.u03.k02.orta.1",
+      "kaynak": "YZ taslağı (kazanım: TG.4.3.2)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Hangi ifade doğrudur?",
+      "secenekler": {
+        "a": "Otobüse binerken önce inenlere bağırırız.",
+        "b": "Otobüse binerken önce inenlere yol veririz.",
+        "c": "Otobüse binerken önce inenlere engel oluruz."
+      },
+      "dogru": "b",
+      "median_time_s": 30,
+      "ipucu": "Seçeneklerde değişen sözcüğe dikkat et.",
+      "id": "s04.trafik.u03.k02.orta.2",
+      "kaynak": "YZ taslağı (kazanım: TG.4.3.2)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bu örnek en çok hangi başlıkla ilgilidir? Arkadaşımız geçişi kapattı. Ona nazikçe sesleniriz.",
+      "secenekler": {
+        "a": "Ulaşım türleri",
+        "b": "Çocuk hakları afişi",
+        "c": "Trafikte saygı"
+      },
+      "dogru": "c",
+      "median_time_s": 30,
+      "ipucu": "Örneğin hangi kavramı açıkladığını düşün.",
+      "id": "s04.trafik.u03.k02.orta.3",
+      "kaynak": "YZ taslağı (kazanım: TG.4.3.2)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Eksik sözü seç. Otobüse binerken önce inenlere ….",
+      "secenekler": {
+        "a": "bağırırız",
+        "b": "engel oluruz",
+        "c": "yol veririz"
+      },
+      "dogru": "c",
+      "median_time_s": 20,
+      "ipucu": "Özetteki ilk bilgiye bak.",
+      "id": "s04.trafik.u03.k02.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: TG.4.3.2)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Hangi örnek özetteki bilgiye uygundur?",
+      "secenekler": {
+        "a": "Arkadaşımız geçişi kapattı. Ona kızarız.",
+        "b": "Arkadaşımız geçişi kapattı. Ona nazikçe sesleniriz.",
+        "c": "Arkadaşımız geçişi kapattı. Ona iterek yaklaşırız."
+      },
+      "dogru": "b",
+      "median_time_s": 20,
+      "ipucu": "Örnekteki sonucu hatırla.",
+      "id": "s04.trafik.u03.k02.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: TG.4.3.2)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s04.trafik.u03.k02",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "GPT-6",
+  "olusturma": "2026-12-19T16:45:38.815936+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: TG.4.3.2)",
+  "video": null
+}
