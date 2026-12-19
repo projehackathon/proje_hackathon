@@ -645,6 +645,12 @@
       ]
     }
   ],
-  "dis_onkosullar": [],
+  "dis_onkosullar": [
+    {
+      "from": "s01.matematik.u01.k01",
+      "to": "s02.matematik.u01.k01",
+      "weight": 0.65
+    }
+  ],
   "not": "PDF metniyle eşleştirilen taslak. Konu sırası ve kapsamı öğretmen incelemesi bekliyor."
 }

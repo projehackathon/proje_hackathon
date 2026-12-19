@@ -67,3 +67,18 @@ def test_batch_resumes_without_network(tmp_path, monkeypatch):
     assert not batch.batch(rows, tmp_path)
     assert not batch.batch(rows, tmp_path)
     fetch.assert_called_once()
+
+
+def test_prerequisites():
+    from onkosul import BASE, connect
+
+    for g in range(2, 13):
+        count = 0
+        for path in (BASE / f"s{g:02}").glob("*.json"):
+            lesson = read(path)
+            edges = lesson.get("dis_onkosullar", [])
+            if edges:
+                prev = read(BASE / f"s{g - 1:02}" / path.name)
+                assert edges == connect(prev, lesson, edges, 10)
+                count += len(edges)
+        assert 0 < count <= 10

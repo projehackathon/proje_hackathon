@@ -310,6 +310,12 @@
       ]
     }
   ],
-  "dis_onkosullar": [],
+  "dis_onkosullar": [
+    {
+      "from": "s01.muzik.u01.k04",
+      "to": "s02.muzik.u01.k03",
+      "weight": 0.65
+    }
+  ],
   "not": "PDF metniyle eşleştirilen taslak. Konu sırası ve kapsamı öğretmen incelemesi bekliyor."
 }

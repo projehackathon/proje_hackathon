@@ -364,6 +364,12 @@
       ]
     }
   ],
-  "dis_onkosullar": [],
+  "dis_onkosullar": [
+    {
+      "from": "s09.tarih.u03.k01",
+      "to": "s10.tarih.u01.k01",
+      "weight": 0.65
+    }
+  ],
   "not": "PDF metniyle eşleştirilen taslak. Konu sırası ve kapsamı öğretmen incelemesi bekliyor."
 }

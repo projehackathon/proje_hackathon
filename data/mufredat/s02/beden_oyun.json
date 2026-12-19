@@ -322,6 +322,12 @@
       ]
     }
   ],
-  "dis_onkosullar": [],
+  "dis_onkosullar": [
+    {
+      "from": "s01.beden_oyun.u01.k04",
+      "to": "s02.beden_oyun.u01.k01",
+      "weight": 0.65
+    }
+  ],
   "not": "PDF metniyle eşleştirilen taslak. Konu sırası ve kapsamı öğretmen incelemesi bekliyor."
 }
