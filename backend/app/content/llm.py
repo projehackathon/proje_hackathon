@@ -1,12 +1,12 @@
 """Gemini REST istemcisi. İstek gövdesi ve anahtar günlüğe yazılmaz."""
 
-from collections import deque
 import json
 import os
-from pathlib import Path
 import re
-from threading import Lock
 import time
+from collections import deque
+from pathlib import Path
+from threading import Lock
 
 import httpx
 from dotenv import load_dotenv
@@ -19,6 +19,10 @@ _calls = deque()
 
 class LLMError(RuntimeError):
     pass
+
+
+class InvalidResponse(LLMError):
+    """Biçim hatasında üretici tek bir yeni taslak isteyebilir."""
 
 
 def model():
@@ -86,7 +90,7 @@ def generate(prompt: str, schema: dict) -> dict:
                         return result
                 except (ValueError, KeyError, IndexError, TypeError, AttributeError):
                     pass
-                raise LLMError("Gemini geçerli JSON nesnesi döndürmedi")
+                raise InvalidResponse("Gemini geçerli JSON nesnesi döndürmedi")
             message = f"Gemini HTTP {response.status_code}"
             if response.status_code not in (408, 429) and response.status_code < 500:
                 break

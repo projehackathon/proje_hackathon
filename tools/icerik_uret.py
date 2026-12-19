@@ -1,13 +1,13 @@
 """Örnek: python tools/icerik_uret.py --sinif 8 --ders fen"""
 
 import argparse
-from pathlib import Path
-import sys
 import re
+import sys
+from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "backend"))
-from app.content import cache, generator, ICERIK_DIR, llm  # noqa: E402
-from app.content.storage import read, write, DATA  # noqa: E402
+from app.content import ICERIK_DIR, cache, generator, llm
+from app.content.storage import DATA, read, write
 
 
 def produce(lesson, folder=ICERIK_DIR):

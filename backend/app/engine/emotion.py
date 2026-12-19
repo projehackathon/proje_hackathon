@@ -127,6 +127,6 @@ def detect(text: str) -> dict:
             out = _detect_llm(text)
             if out.get("label") in LABELS:
                 return out
-        except Exception:
-            pass  # Demo düşmesin: mock'a geri dön
+        except (llm.LLMError, ValueError, TypeError):
+            return _detect_mock(text)
     return _detect_mock(text)

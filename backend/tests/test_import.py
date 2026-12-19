@@ -1,10 +1,11 @@
-from pathlib import Path
 import sys
+from pathlib import Path
+
 import pymupdf
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[2] / "tools"))
-import mufredat_aktar as m  # noqa: E402
-from app.content.storage import read  # noqa: E402
+import mufredat_aktar as m
+from app.content.storage import read
 
 
 def test_local_pdf(tmp_path, monkeypatch):
@@ -15,13 +16,13 @@ def test_local_pdf(tmp_path, monkeypatch):
         )
         doc.save(pdf)
     rows = [
-        dict(kod=f"MAT.1.1.{i}", metin=t, konu=t)
+        {"kod": f"MAT.1.1.{i}", "metin": t, "konu": t}
         for i, t in enumerate(["Rakam bilir.", "Onluk yapar."], 1)
     ]
     monkeypatch.setattr(
         m.llm,
         "generate",
-        lambda *args: dict(uniteler=[dict(ad="Sayılar", kazanimlar=rows)]),
+        lambda *args: {"uniteler": [{"ad": "Sayılar", "kazanimlar": rows}]},
     )
     path = m.transfer(
         1, "matematik", "Matematik", "https://tymm.meb.gov.tr/demo.pdf", pdf, tmp_path
@@ -51,11 +52,12 @@ def test_reject_fabrications(capsys):
 
 
 def test_batch_resumes_without_network(tmp_path, monkeypatch):
-    import toplu_aktar as batch
     from unittest.mock import Mock
 
+    import toplu_aktar as batch
+
     rows = [
-        dict(sinif=g, ders_id="fen", ders_adi="Fen", pdf="url", zorunlu=True)
+        {"sinif": g, "ders_id": "fen", "ders_adi": "Fen", "pdf": "url", "zorunlu": True}
         for g in (5, 6)
     ]
     fetch = Mock(return_value="Kaynak metin.")
@@ -86,6 +88,7 @@ def test_prerequisites():
 
 def test_pretest_bands():
     from collections import Counter
+
     from app.content.storage import DATA
     from app.engine.profile import score_pretest
 
@@ -96,9 +99,11 @@ def test_pretest_bands():
     ]:
         items = read(DATA / "ontest" / f"{band}.json")["items"]
         assert len({x["id"] for x in items}) == 9
-        assert Counter(x["channel"] for x in items) == dict(
-            visual=3, verbal=3, affective=3
-        )
+        assert Counter(x["channel"] for x in items) == {
+            "visual": 3,
+            "verbal": 3,
+            "affective": 3,
+        }
         responses = {x["id"]: x.get("dogru") for x in items}
         for x in items:
             if x["type"] == "secim":

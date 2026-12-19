@@ -1,10 +1,10 @@
 """Kazanıma bağlı özgün özet ve soru üretimi."""
 
-from datetime import datetime, timezone
+from datetime import UTC, datetime
 from typing import Literal
 
-from pydantic import BaseModel, Field, PositiveInt, ValidationError
 from jsonschema import ValidationError as SchemaError
+from pydantic import BaseModel, Field, PositiveInt, ValidationError
 
 from . import llm, safety
 from .storage import validate
@@ -60,7 +60,7 @@ def package(raw, node, model):
         uretim="llm",
         dogrulandi=False,
         model=model,
-        olusturma=datetime.now(timezone.utc).isoformat(),
+        olusturma=datetime.now(UTC).isoformat(),
         ozet_kaynak=source,
         video=None,
     )
@@ -79,10 +79,10 @@ def generate(node, ders, unite):
     soru yaz. Tek doğru seçenek, kısa ipucu ve saniye cinsinden çözüm süresi ekle."""
     )
     for attempt in range(2):
-        raw = llm.generate(prompt, Draft.model_json_schema())
         try:
+            raw = llm.generate(prompt, Draft.model_json_schema())
             return package(raw, node, llm.model())
-        except (ValidationError, SchemaError, ValueError):
+        except (llm.InvalidResponse, ValidationError, SchemaError, ValueError):
             if attempt:
                 raise
             prompt += " Önceki taslak geçersizdi. Şemayı ve seçenekleri kontrol edip yeniden yaz."

@@ -1,30 +1,32 @@
 import time
 from threading import Event
 from unittest.mock import Mock
+
 import pytest
 from app import content
 from app.content import cache, generator, llm
 from app.content.storage import validate
 
-NODE = dict(id="s03.fen.u01.k01", ad="Işık", kazanim_kodlari=["FB.3.1.1"])
-DERS = dict(sinif=3, ders_adi="Fen")
-UNIT = dict(
-    ad="Çevre", kazanimlar=[{"kod": "FB.3.1.1", "metin": "Kaynakları ayırt eder."}]
-)
+NODE = {"id": "s03.fen.u01.k01", "ad": "Işık", "kazanim_kodlari": ["FB.3.1.1"]}
+DERS = {"sinif": 3, "ders_adi": "Fen"}
+UNIT = {
+    "ad": "Çevre",
+    "kazanimlar": [{"kod": "FB.3.1.1", "metin": "Kaynakları ayırt eder."}],
+}
 
 
 def draft():
     qs = [
-        dict(
-            soru=f"Hangisi ışık kaynağıdır ({i})?",
-            secenekler=dict(a="Güneş", b="Taş", c="Ay"),
-            dogru="a",
-            median_time_s=15,
-            ipucu="Kendi ışığını üretir.",
-        )
+        {
+            "soru": f"Hangisi ışık kaynağıdır ({i})?",
+            "secenekler": {"a": "Güneş", "b": "Taş", "c": "Ay"},
+            "dogru": "a",
+            "median_time_s": 15,
+            "ipucu": "Kendi ışığını üretir.",
+        }
         for i in range(5)
     ]
-    return dict(ozet="Güneş ışık verir.", sorular=qs[:3], kolay_sorular=qs[3:])
+    return {"ozet": "Güneş ışık verir.", "sorular": qs[:3], "kolay_sorular": qs[3:]}
 
 
 @pytest.fixture
@@ -56,7 +58,7 @@ def test_pending_to_ready(request_content, monkeypatch):
     monkeypatch.setattr(llm, "generate", client)
     try:
         for _ in range(4):
-            assert request_content() == dict(durum="uretiliyor", tekrar_dene_ms=1500)
+            assert request_content() == {"durum": "uretiliyor", "tekrar_dene_ms": 1500}
     finally:
         release.set()
     wait_done()
@@ -79,8 +81,9 @@ def test_failure(request_content, monkeypatch, reply, count):
     assert client.call_count == count
 
 
-def test_retry(monkeypatch):
-    client = Mock(side_effect=[{}, draft()])
+@pytest.mark.parametrize("invalid", [{}, llm.InvalidResponse("JSON")])
+def test_retry(monkeypatch, invalid):
+    client = Mock(side_effect=[invalid, draft()])
     monkeypatch.setattr(llm, "generate", client)
     assert generator.generate(NODE, DERS, UNIT)["node_id"] == NODE["id"]
     assert client.call_count == 2

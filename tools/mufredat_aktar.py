@@ -1,10 +1,9 @@
 """Bir MEB programını aktar. Kullanım için --help."""
 
 import argparse
-
-from pathlib import Path
 import re
 import sys
+from pathlib import Path
 from urllib.parse import urlsplit
 
 import httpx
@@ -12,9 +11,9 @@ import pymupdf
 from pydantic import BaseModel, Field
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "backend"))
-from app.content import llm  # noqa: E402
-from app.content.storage import validate, write  # noqa: E402
-from katalog import BASE, rebuild  # noqa: E402
+from app.content import llm
+from app.content.storage import validate, write
+from katalog import BASE, rebuild
 
 
 class Outcome(BaseModel):
@@ -72,9 +71,13 @@ def normalized(text):
     return clean(text).replace("İ", "i").replace("I", "ı").lower()
 
 
+def source_codes(text):
+    return set(re.findall(r"(?<![\w.])(?:\w+\.)+[A-Z]*[0-9]+(?!\w|\.\d)", text))
+
+
 def verified(units, text):
     source = normalized(text)
-    codes = set(re.findall(r"(?<![\w.])(?:\w+\.)+[A-Z]*[0-9]+(?!\w|\.\d)", text))
+    codes = source_codes(text)
     for unit in units:
         kept = []
         for row in unit.kazanimlar:
@@ -91,16 +94,16 @@ def verified(units, text):
 def build(grade, slug, name, url, units):
     if not re.fullmatch("[a-z0-9_]+", slug):
         raise ValueError("Geçersiz ders kimliği")
-    result = dict(
-        schema_version="1.0.0",
-        sinif=grade,
-        ders_id=slug,
-        ders_adi=name,
-        durum="taslak_llm",
-        program=dict(ad=name + " Dersi Öğretim Programı", kaynak_url=url),
-        uniteler=[],
-        dis_onkosullar=[],
-    )
+    result = {
+        "schema_version": "1.0.0",
+        "sinif": grade,
+        "ders_id": slug,
+        "ders_adi": name,
+        "durum": "taslak_llm",
+        "program": {"ad": name + " Dersi Öğretim Programı", "kaynak_url": url},
+        "uniteler": [],
+        "dis_onkosullar": [],
+    }
     for unit in units:
         rows = list({(o.kod, o.metin): o for o in unit.kazanimlar}.values())
         if not rows:
@@ -114,24 +117,24 @@ def build(grade, slug, name, url, units):
             if nodes:
                 edges.append({"from": nodes[-1]["id"], "to": nid, "weight": 0.6})
             nodes.append(
-                dict(
-                    id=nid,
-                    ad=row.konu,
-                    zorluk=0.5,
-                    icerik_turleri=["ozet", "soru", "kolay_soru", "kavram_haritasi"],
-                    kazanim_kodlari=[row.kod] if row.kod else [],
-                    kazanim_indeksi=k - 1,
-                )
+                {
+                    "id": nid,
+                    "ad": row.konu,
+                    "zorluk": 0.5,
+                    "icerik_turleri": ["ozet", "soru", "kolay_soru", "kavram_haritasi"],
+                    "kazanim_kodlari": [row.kod] if row.kod else [],
+                    "kazanim_indeksi": k - 1,
+                }
             )
         result["uniteler"].append(
-            dict(
-                id=uid,
-                sira=n,
-                ad=unit.ad,
-                konular=nodes,
-                onkosullar=edges,
-                kazanimlar=[dict(kod=o.kod, metin=o.metin) for o in rows],
-            )
+            {
+                "id": uid,
+                "sira": n,
+                "ad": unit.ad,
+                "konular": nodes,
+                "onkosullar": edges,
+                "kazanimlar": [{"kod": o.kod, "metin": o.metin} for o in rows],
+            }
         )
     if not result["uniteler"]:
         raise ValueError("Hiçbir kazanım aktarılamadı")

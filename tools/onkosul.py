@@ -1,9 +1,13 @@
 """Aynı dersin ardışık sınıfları arasında önkoşul önerir. python tools/onkosul.py [--llm]"""
 
 import argparse
-from katalog import BASE
+import sys
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "backend"))
 from app.content import llm
 from app.content.storage import read, validate, write
+from katalog import BASE
 
 
 def nodes(course):

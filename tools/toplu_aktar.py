@@ -5,12 +5,16 @@ Tamamlanan dersler yeniden çalıştırıldığında atlanır. Aynı PDF bir kez
 """
 
 import argparse
-from pathlib import Path
 import sys
+from pathlib import Path
 
-from mufredat_aktar import BASE, build, extract, structure, verified
-from katalog import rebuild
+import httpx
+from jsonschema import ValidationError
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "backend"))
 from app.content.storage import read, write
+from katalog import rebuild
+from mufredat_aktar import BASE, build, extract, structure, verified
 
 
 def batch(rows, folder):
@@ -36,7 +40,13 @@ def batch(rows, folder):
                 lesson["zorunlu"] = row["zorunlu"]
                 write(path, lesson)
                 print(path, flush=True)
-            except Exception as exc:
+            except (
+                OSError,
+                ValueError,
+                RuntimeError,
+                httpx.HTTPError,
+                ValidationError,
+            ) as exc:
                 print(f"{grade}/{slug}: {type(exc).__name__}", file=sys.stderr)
                 failed.append(path)
     finally:

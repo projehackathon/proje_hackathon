@@ -3,6 +3,7 @@
 import json
 from pathlib import Path
 from tempfile import NamedTemporaryFile
+
 from jsonschema import Draft202012Validator
 
 ROOT = Path(__file__).resolve().parents[3]

@@ -31,12 +31,11 @@ def load(path, nid):
 
 
 def _worker(path, node, lesson, unit):
-    failed = False
+    failed = True
     try:
         doc = generator.generate(node, lesson, unit)
         write(path, doc)
-    except Exception:
-        failed = True
+        failed = False
     finally:
         with _lock:
             _active.discard(path)

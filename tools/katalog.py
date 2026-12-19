@@ -1,10 +1,10 @@
 """Yalnızca aktarılmış programları kataloğa al. python tools/katalog.py"""
 
-from pathlib import Path
 import sys
+from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "backend"))
-from app.content.storage import DATA, read, validate, write  # noqa: E402
+from app.content.storage import DATA, read, validate, write
 
 BASE = DATA / "mufredat"
 SOURCE = "https://ttkb.meb.gov.tr/www/haftalik-ders-cizelgeleri/kategori/7"
@@ -32,18 +32,18 @@ def rebuild(folder=BASE):
                 )
             )
         grades.append(
-            dict(
-                sinif=g,
-                kademe="ilkokul" if g < 5 else "ortaokul" if g < 9 else "lise",
-                dersler=lessons,
-            )
+            {
+                "sinif": g,
+                "kademe": "ilkokul" if g < 5 else "ortaokul" if g < 9 else "lise",
+                "dersler": lessons,
+            }
         )
-    catalog = dict(
-        schema_version="1.0.0",
-        kaynak=SOURCE,
-        programlar="https://tymm.meb.gov.tr/ogretim-programlari",
-        siniflar=grades,
-    )
+    catalog = {
+        "schema_version": "1.0.0",
+        "kaynak": SOURCE,
+        "programlar": "https://tymm.meb.gov.tr/ogretim-programlari",
+        "siniflar": grades,
+    }
     validate("katalog", catalog)
     write(folder / "katalog.json", catalog)
 
