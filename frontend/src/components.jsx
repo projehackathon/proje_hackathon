@@ -26,6 +26,7 @@ const DURUM = {
 }
 
 export function DurumBadge({ durum }) {
+  if (durum === 'taslak_llm') return null
   const [label, cls] = DURUM[durum] ?? [durum, '']
   return <span className={`pill ${cls}`}>{label}</span>
 }
@@ -37,13 +38,6 @@ export function LlmBadge({ content }) {
       <div className="banner warn">
         <AlertTriangle size={17} />
         Basit özet: içerik şu an üretilemedi, kazanım metninden hazırlandı.
-      </div>
-    )
-  if (content.uretim === 'llm' && content.dogrulandi === false)
-    return (
-      <div className="banner warn">
-        <Sparkles size={17} />
-        Yapay zekâ taslağı, öğretmen onayı bekliyor
       </div>
     )
   return null
