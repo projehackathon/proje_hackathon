@@ -51,6 +51,7 @@ class StudentState:
     emotion_label: str = "nötr"
     emotion_conf: float = 0.0
     had_chat: bool = False
+    emotion_history: deque[tuple[str, float]] = field(default_factory=lambda: deque(maxlen=5))  # son sohbet mesajlarının duyguları
     pending_self_report: str | None = None  # son tespit edilen etiket, öz-rapor bekleniyor
 
     risk: float = 0.0

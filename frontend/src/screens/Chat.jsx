@@ -2,7 +2,7 @@
 import { useState } from 'react'
 import { AnimatePresence, motion } from 'framer-motion'
 import { MessageCircle, Send } from 'lucide-react'
-import { askCoach, postEvent } from '../api.js'
+import { STUDENT_ID, askCoach, postEvent } from '../api.js'
 
 const SELF = [
   ['😟', 'kaygı', 'Endişeli'],
@@ -31,7 +31,7 @@ export default function Chat({ onDerived, askSelf, onSelfDone, mismatch, kademe,
       setMsgs((m) => [...m, { from: 'sys', text: `Mesaj gönderilemedi (${err.message})` }])
     }
     try {
-      const { reply } = await askCoach({ message: t, ...context })
+      const { reply } = await askCoach({ message: t, student_id: STUDENT_ID, ...context })
       setMsgs((m) => [...m, { from: 'sys', text: reply }])
     } catch {
       setMsgs((m) => [...m, { from: 'sys', text: 'Koç şu an yanıt veremiyor, biraz sonra tekrar dene.' }])

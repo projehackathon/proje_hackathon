@@ -24,3 +24,16 @@ def test_validation_and_privacy(monkeypatch):
     for invalid in [{"label": "yok"}, {"confidence": 2}, {"evidence": "başka"}]:
         client.return_value = answer | invalid
         assert e.detect("Çok zor") == e._detect_mock("Çok zor")
+
+
+def test_heldout_accuracy():
+    data = json.loads((e.llm.ROOT / "data/duygu_dogrulama.json").read_text(encoding="utf-8"))
+    ok = sum(e._detect_mock(d["text"])["label"] == d["label"] for d in data)
+    assert ok / len(data) >= 0.9
+
+
+def test_ascii_negation_and_emoji():
+    assert e._detect_mock("anlamiyorum")["label"] == "kafa_karışıklığı"
+    assert e._detect_mock("anladım")["label"] == "motivasyonlu"
+    assert e._detect_mock("sıkılmadım")["label"] != "bıkkınlık"
+    assert e._detect_mock("😴")["label"] == "bıkkınlık"

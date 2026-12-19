@@ -81,7 +81,7 @@ export async function postEvent(eventType, payload = {}, studentId = STUDENT_ID)
 export const pick = (derived, type) => derived.findLast((e) => e.event_type === type)?.payload
 
 /** Öğrenme koçu yanıtı: { reply, source }. */
-export async function askCoach({ message, sinif, ders, konu }) {
+export async function askCoach({ message, student_id, sinif, ders, konu }) {
   if (MOCK) return { reply: 'Birlikte düşünelim: konuyu kendi cümlelerinle anlatır mısın?', source: 'local' }
-  return req('/coach', { method: 'POST', body: JSON.stringify({ message, sinif, ders, konu }) })
+  return req('/coach', { method: 'POST', body: JSON.stringify({ message, student_id, sinif, ders, konu }) })
 }

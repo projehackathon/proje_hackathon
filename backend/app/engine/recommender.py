@@ -33,7 +33,7 @@ def recommend(g: ConceptGraph, st: StudentState) -> dict:
             st.current_node = st.returning_to
     cur = st.current_node
     neg = st.emotion_label in NEGATIVE and st.emotion_conf >= 0.6
-    backstep = st.risk >= RED or neg
+    backstep = st.risk >= RED or neg or st.consecutive_wrong >= 3  # art arda 3 yanlış: daha kolay önkoşul paketi
     returning = st.returning_to == cur
 
     in_backstep = bool(st.returning_to) and st.returning_to != cur

@@ -128,6 +128,7 @@ class Engine:
             st.had_chat = True
             det = emotion.detect(p.get("text", ""))
             st.emotion_label, st.emotion_conf = det["label"], det["confidence"]
+            _smooth_emotion(st, det)
             ask = det["label"] != "nötr" and det["confidence"] >= emotion.CONF_THRESHOLD
             st.pending_self_report = det["label"] if ask else None
             emit("EMOTION_DETECTED", "emotion_engine", {**det, "message_id": p.get("message_id"), "ask_self_report": ask})
@@ -189,6 +190,19 @@ class Engine:
                 "explanation": last["payload"]["explanation"] if last and st.risk >= risk.YELLOW else None,
             })
         return sorted(rows, key=lambda r: -r["risk"])
+
+
+def _smooth_emotion(st: StudentState, det: dict) -> None:
+    """Konuşma düzeyi duygu: tek mesaja değil, son mesajların gidişatına bakar.
+    Üst üste olumsuz mesajlar güveni artırır; nötr bir mesaj yakın geçmişteki ısrarlı olumsuz duyguyu silmez."""
+    st.emotion_history.append((det["label"], det["confidence"]))
+    recent = [lb for lb, c in list(st.emotion_history)[-3:] if lb in risk.NEGATIVE and c >= 0.6]
+    if len(recent) >= 2:
+        top = max(set(recent), key=recent.count)
+        if det["label"] == top:
+            st.emotion_conf = round(min(0.95, st.emotion_conf + 0.1), 2)
+        elif det["label"] == "nötr":
+            st.emotion_label, st.emotion_conf = top, 0.65
 
 
 def _parse_ts(value: str | None) -> datetime | None:

@@ -22,3 +22,31 @@ def test_coach_falls_back_on_llm_error(monkeypatch):
 
 def test_coach_rejects_empty():
     assert TestClient(main.app).post("/coach", json={"message": ""}).status_code == 422
+
+
+def test_coach_adapts_to_emotion_and_trend(monkeypatch):
+    monkeypatch.setattr(llm, "configured", lambda: False)
+    c = TestClient(main.app)
+    main.engine.reset("kocTest")
+    for text in ("anlamıyorum hiç", "yine anlamadım"):
+        c.post("/events", json={"event_type": "CHAT_MESSAGE_SENT", "student_id": "kocTest", "payload": {"text": text, "message_id": text}})
+    # nötr mesaj bile ısrarlı kafa karışıklığını silmez
+    c.post("/events", json={"event_type": "CHAT_MESSAGE_SENT", "student_id": "kocTest", "payload": {"text": "peki", "message_id": "n"}})
+    r = c.post("/coach", json={"message": "peki", "student_id": "kocTest", "konu": "Tutulmalar"}).json()
+    assert r["emotion"] == "kafa_karışıklığı"
+    assert "Tutulmalar" in r["reply"]
+
+
+def test_three_wrong_in_a_row_recommends_easier_package():
+    c = TestClient(main.app)
+    sid = "uc_yanlis"
+    main.engine.reset(sid)
+    nid = main.engine.cur.first_node(8, "fen")
+    def ev(t, p):
+        return c.post("/events", json={"event_type": t, "student_id": sid, "payload": p}).json()["derived"]
+    ev("SESSION_STARTED", {"sinif": 8, "ders_id": "fen", "node_id": nid})
+    last = None
+    for _ in range(3):
+        last = ev("ANSWER_SUBMITTED", {"node_id": nid, "correct": False, "time_s": 40, "question_id": None})
+    rec = [e for e in last if e["event_type"] == "CONTENT_RECOMMENDED"][-1]["payload"]
+    assert "kolay_soru" in rec["package"]
