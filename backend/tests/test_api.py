@@ -123,6 +123,7 @@ def test_demo_seed_fills_teacher_panel_with_real_engine_values():
     assert by["Mehmet"]["level"] == "yellow"
     assert by["Zeynep"]["level"] == "green" and by["Can"]["level"] == "green"
     assert rows[0]["student_id"] == "Elif"  # riske göre sıralı
+    assert (by["Elif"]["sinif"], by["Elif"]["ders_id"], by["Elif"]["ders_adi"]) == (8, "fen", "Fen Bilimleri")
     assert "Ayşe" in {r["student_id"] for r in client.get("/teacher/overview").json()["students"]}
     again = client.post("/demo/seed").json()["students"]  # tekrar çağrılabilir, çoğalmaz
     assert len(again) == 5 and len(client.get("/teacher/overview").json()["students"]) == 6

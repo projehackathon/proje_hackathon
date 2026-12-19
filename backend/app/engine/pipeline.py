@@ -179,6 +179,7 @@ class Engine:
                 "student_id": sid,
                 "sinif": st.sinif,
                 "ders_id": st.ders_id,
+                "ders_adi": (self.cur.ders(st.sinif, st.ders_id) or {}).get("ders_adi") if st.sinif else None,
                 "risk": st.risk,
                 "level": risk.level(st.risk),
                 "emotion": st.emotion_label if st.emotion_conf >= 0.6 else "nötr",

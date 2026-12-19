@@ -30,8 +30,20 @@ def _questions(engine: Engine, node_id: str) -> list[tuple[str, float]]:
     return qs or [("seed", 25.0)]
 
 
+# Sunumda anlamlı görünsün diye önce çekirdek dersler; katalogda olmayanlar atlanır.
+PREFERRED = [(8, "fen"), (8, "matematik"), (7, "matematik"), (9, "fizik"), (6, "turkce"),
+             (8, "turkce"), (7, "fen"), (10, "matematik")]
+
+
+def _available(engine: Engine) -> list[tuple[int, str]]:
+    all_ = [(s["sinif"], d["ders_id"]) for s in engine.cur.katalog["siniflar"] for d in s["dersler"]
+            if engine.cur.first_node(s["sinif"], d["ders_id"])]
+    preferred = [k for k in PREFERRED if k in all_]
+    return preferred + [k for k in all_ if k not in preferred]
+
+
 def seed(engine: Engine) -> list[str]:
-    available = [(s["sinif"], d["ders_id"]) for s in engine.cur.katalog["siniflar"] for d in s["dersler"]]
+    available = _available(engine)
     names = []
     for i, (name, scenario) in enumerate(SEED):
         sinif, ders_id = available[i % len(available)]
