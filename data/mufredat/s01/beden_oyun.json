@@ -1,0 +1,351 @@
+{
+  "schema_version": "1.0.0",
+  "sinif": 1,
+  "ders_id": "beden_oyun",
+  "ders_adi": "Beden Eğitimi ve Oyun",
+  "durum": "taslak_llm",
+  "program": {
+    "ad": "Beden Eğitimi ve Oyun Dersi Öğretim Programı",
+    "kaynak_url": "https://tymm.meb.gov.tr/assets/pdf/beden-egitimi-ve-oyun-programi.pdf"
+  },
+  "uniteler": [
+    {
+      "id": "s01.beden_oyun.u01",
+      "sira": 1,
+      "ad": "HAREKET EDIYORUM",
+      "konular": [
+        {
+          "id": "s01.beden_oyun.u01.k01",
+          "ad": "Oyunlarda hareket kavramlarını uygulayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "BEO.1.1.1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s01.beden_oyun.u01.k02",
+          "ad": "Oyunlar sırasında güvenli ortam oluşturabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "BEO.1.1.2"
+          ],
+          "kazanim_indeksi": 1
+        },
+        {
+          "id": "s01.beden_oyun.u01.k03",
+          "ad": "Temel hareket becerilerini açıklayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "BEO.1.1.3"
+          ],
+          "kazanim_indeksi": 2
+        },
+        {
+          "id": "s01.beden_oyun.u01.k04",
+          "ad": "Temel hareket becerilerini sergileyebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "BEO.1.1.4"
+          ],
+          "kazanim_indeksi": 3
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s01.beden_oyun.u01.k01",
+          "to": "s01.beden_oyun.u01.k02",
+          "weight": 0.6
+        },
+        {
+          "from": "s01.beden_oyun.u01.k02",
+          "to": "s01.beden_oyun.u01.k03",
+          "weight": 0.6
+        },
+        {
+          "from": "s01.beden_oyun.u01.k03",
+          "to": "s01.beden_oyun.u01.k04",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "BEO.1.1.1",
+          "metin": "Oyunlarda hareket kavramlarını uygulayabilme"
+        },
+        {
+          "kod": "BEO.1.1.2",
+          "metin": "Oyunlar sırasında güvenli ortam oluşturabilme"
+        },
+        {
+          "kod": "BEO.1.1.3",
+          "metin": "Temel hareket becerilerini açıklayabilme"
+        },
+        {
+          "kod": "BEO.1.1.4",
+          "metin": "Temel hareket becerilerini sergileyebilme"
+        }
+      ]
+    },
+    {
+      "id": "s01.beden_oyun.u02",
+      "sira": 2,
+      "ad": "OYUNU KURALINA GÖRE OYNUYORUM",
+      "konular": [
+        {
+          "id": "s01.beden_oyun.u02.k01",
+          "ad": "Oyunlarda temel hareket becerilerini sergileyebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "BEO.1.2.1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s01.beden_oyun.u02.k02",
+          "ad": "Oyun kurallarını uygulayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "BEO.1.2.2"
+          ],
+          "kazanim_indeksi": 1
+        },
+        {
+          "id": "s01.beden_oyun.u02.k03",
+          "ad": "Oyunlarda taktik ve stratejiyi kullanabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "BEO.1.2.3"
+          ],
+          "kazanim_indeksi": 2
+        },
+        {
+          "id": "s01.beden_oyun.u02.k04",
+          "ad": "Oyunlarda adil oyun anlayışına uygun davranabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "BEO.1.2.4"
+          ],
+          "kazanim_indeksi": 3
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s01.beden_oyun.u02.k01",
+          "to": "s01.beden_oyun.u02.k02",
+          "weight": 0.6
+        },
+        {
+          "from": "s01.beden_oyun.u02.k02",
+          "to": "s01.beden_oyun.u02.k03",
+          "weight": 0.6
+        },
+        {
+          "from": "s01.beden_oyun.u02.k03",
+          "to": "s01.beden_oyun.u02.k04",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "BEO.1.2.1",
+          "metin": "Oyunlarda temel hareket becerilerini sergileyebilme"
+        },
+        {
+          "kod": "BEO.1.2.2",
+          "metin": "Oyun kurallarını uygulayabilme"
+        },
+        {
+          "kod": "BEO.1.2.3",
+          "metin": "Oyunlarda taktik ve stratejiyi kullanabilme"
+        },
+        {
+          "kod": "BEO.1.2.4",
+          "metin": "Oyunlarda adil oyun anlayışına uygun davranabilme"
+        }
+      ]
+    },
+    {
+      "id": "s01.beden_oyun.u03",
+      "sira": 3,
+      "ad": "RITIMLE HAREKET EDIYORUM",
+      "konular": [
+        {
+          "id": "s01.beden_oyun.u03.k01",
+          "ad": "Ritmik hareket edebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "BEO.1.3.1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s01.beden_oyun.u03.k02",
+          "ad": "Eşle veya grupla hareket edebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "BEO.1.3.2"
+          ],
+          "kazanim_indeksi": 1
+        },
+        {
+          "id": "s01.beden_oyun.u03.k03",
+          "ad": "Takım veya grup liderliği sergileyebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "BEO.1.3.3"
+          ],
+          "kazanim_indeksi": 2
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s01.beden_oyun.u03.k01",
+          "to": "s01.beden_oyun.u03.k02",
+          "weight": 0.6
+        },
+        {
+          "from": "s01.beden_oyun.u03.k02",
+          "to": "s01.beden_oyun.u03.k03",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "BEO.1.3.1",
+          "metin": "Ritmik hareket edebilme"
+        },
+        {
+          "kod": "BEO.1.3.2",
+          "metin": "Eşle veya grupla hareket edebilme"
+        },
+        {
+          "kod": "BEO.1.3.3",
+          "metin": "Takım veya grup liderliği sergileyebilme"
+        }
+      ]
+    },
+    {
+      "id": "s01.beden_oyun.u04",
+      "sira": 4,
+      "ad": "FIZIKSEL AKTIVITEYE KATILIYORUM SAĞLIKLI BÜYÜYORUM",
+      "konular": [
+        {
+          "id": "s01.beden_oyun.u04.k01",
+          "ad": "Fiziksel aktivite ve sağlık ilişkisini fark edebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "BEO.1.4.1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s01.beden_oyun.u04.k02",
+          "ad": "Okul içi fiziksel aktiviteye katılabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "BEO.1.4.2"
+          ],
+          "kazanim_indeksi": 1
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s01.beden_oyun.u04.k01",
+          "to": "s01.beden_oyun.u04.k02",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "BEO.1.4.1",
+          "metin": "Fiziksel aktivite ve sağlık ilişkisini fark edebilme"
+        },
+        {
+          "kod": "BEO.1.4.2",
+          "metin": "Okul içi fiziksel aktiviteye katılabilme"
+        }
+      ]
+    }
+  ],
+  "dis_onkosullar": [],
+  "not": "PDF metniyle eşleştirilen taslak. Konu sırası ve kapsamı öğretmen incelemesi bekliyor."
+}

@@ -1,0 +1,650 @@
+{
+  "schema_version": "1.0.0",
+  "sinif": 2,
+  "ders_id": "matematik",
+  "ders_adi": "Matematik",
+  "durum": "taslak_llm",
+  "program": {
+    "ad": "Matematik Dersi Öğretim Programı",
+    "kaynak_url": "https://tymm.meb.gov.tr/assets/pdf/ilkokul-matematik-dersi_20260902_111356_122.pdf"
+  },
+  "uniteler": [
+    {
+      "id": "s02.matematik.u01",
+      "sira": 1,
+      "ad": "SAYILAR VE NİCELİKLER (1)",
+      "konular": [
+        {
+          "id": "s02.matematik.u01.k01",
+          "ad": "100’e kadar olan niceliklerin büyüklüklerini temsil etmede sayıların sembolik temsillerinden yararlanabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "MAT.2.1.1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s02.matematik.u01.k02",
+          "ad": "İki basamaklı sayıları çözümleyebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "MAT.2.1.2"
+          ],
+          "kazanim_indeksi": 1
+        },
+        {
+          "id": "s02.matematik.u01.k03",
+          "ad": "Sayıların sırasını belirleyebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "MAT.2.1.3"
+          ],
+          "kazanim_indeksi": 2
+        },
+        {
+          "id": "s02.matematik.u01.k04",
+          "ad": "İleriye ve geriye doğru ritmik sayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "MAT.2.1.4"
+          ],
+          "kazanim_indeksi": 3
+        },
+        {
+          "id": "s02.matematik.u01.k05",
+          "ad": "Sayı ve sayı temsiline dönüşen şekil örüntülerine dayalı çıkarım yapabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "MAT.2.1.5"
+          ],
+          "kazanim_indeksi": 4
+        },
+        {
+          "id": "s02.matematik.u01.k06",
+          "ad": "Bir çokluktaki ilişkilerden yararlanarak 50’ye kadar olan nesnelerin sayısını tahmin edebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "MAT.2.1.6"
+          ],
+          "kazanim_indeksi": 5
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s02.matematik.u01.k01",
+          "to": "s02.matematik.u01.k02",
+          "weight": 0.6
+        },
+        {
+          "from": "s02.matematik.u01.k02",
+          "to": "s02.matematik.u01.k03",
+          "weight": 0.6
+        },
+        {
+          "from": "s02.matematik.u01.k03",
+          "to": "s02.matematik.u01.k04",
+          "weight": 0.6
+        },
+        {
+          "from": "s02.matematik.u01.k04",
+          "to": "s02.matematik.u01.k05",
+          "weight": 0.6
+        },
+        {
+          "from": "s02.matematik.u01.k05",
+          "to": "s02.matematik.u01.k06",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "MAT.2.1.1",
+          "metin": "100’e kadar olan niceliklerin büyüklüklerini temsil etmede sayıların sembolik temsillerinden yararlanabilme"
+        },
+        {
+          "kod": "MAT.2.1.2",
+          "metin": "İki basamaklı sayıları çözümleyebilme"
+        },
+        {
+          "kod": "MAT.2.1.3",
+          "metin": "Sayıların sırasını belirleyebilme"
+        },
+        {
+          "kod": "MAT.2.1.4",
+          "metin": "İleriye ve geriye doğru ritmik sayabilme"
+        },
+        {
+          "kod": "MAT.2.1.5",
+          "metin": "Sayı ve sayı temsiline dönüşen şekil örüntülerine dayalı çıkarım yapabilme"
+        },
+        {
+          "kod": "MAT.2.1.6",
+          "metin": "Bir çokluktaki ilişkilerden yararlanarak 50’ye kadar olan nesnelerin sayısını tahmin edebilme"
+        }
+      ]
+    },
+    {
+      "id": "s02.matematik.u02",
+      "sira": 2,
+      "ad": "SAYILAR VE NİCELİKLER (2)",
+      "konular": [
+        {
+          "id": "s02.matematik.u02.k01",
+          "ad": "Bütün, yarım ve çeyrek arasındaki ilişkiyi çözümleyebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "MAT.2.1.7"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s02.matematik.u02.k02",
+          "ad": "Paraları değerlerine göre ilişkilendirerek çözümleyebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "MAT.2.1.8"
+          ],
+          "kazanim_indeksi": 1
+        },
+        {
+          "id": "s02.matematik.u02.k03",
+          "ad": "Zaman ölçü birimlerini okuyabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "MAT.2.1.9"
+          ],
+          "kazanim_indeksi": 2
+        },
+        {
+          "id": "s02.matematik.u02.k04",
+          "ad": "Standart uzunluk ve kütle ölçme araçlarının ve birimlerinin gerekliliğini yansıtabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "MAT.2.1.10"
+          ],
+          "kazanim_indeksi": 3
+        },
+        {
+          "id": "s02.matematik.u02.k05",
+          "ad": "Standart uzunluk ve kütle ölçü birimleri cinsinden uzunlukları ve kütleleri tahmin edebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "MAT.2.1.11"
+          ],
+          "kazanim_indeksi": 4
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s02.matematik.u02.k01",
+          "to": "s02.matematik.u02.k02",
+          "weight": 0.6
+        },
+        {
+          "from": "s02.matematik.u02.k02",
+          "to": "s02.matematik.u02.k03",
+          "weight": 0.6
+        },
+        {
+          "from": "s02.matematik.u02.k03",
+          "to": "s02.matematik.u02.k04",
+          "weight": 0.6
+        },
+        {
+          "from": "s02.matematik.u02.k04",
+          "to": "s02.matematik.u02.k05",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "MAT.2.1.7",
+          "metin": "Bütün, yarım ve çeyrek arasındaki ilişkiyi çözümleyebilme"
+        },
+        {
+          "kod": "MAT.2.1.8",
+          "metin": "Paraları değerlerine göre ilişkilendirerek çözümleyebilme"
+        },
+        {
+          "kod": "MAT.2.1.9",
+          "metin": "Zaman ölçü birimlerini okuyabilme"
+        },
+        {
+          "kod": "MAT.2.1.10",
+          "metin": "Standart uzunluk ve kütle ölçme araçlarının ve birimlerinin gerekliliğini yansıtabilme"
+        },
+        {
+          "kod": "MAT.2.1.11",
+          "metin": "Standart uzunluk ve kütle ölçü birimleri cinsinden uzunlukları ve kütleleri tahmin edebilme"
+        }
+      ]
+    },
+    {
+      "id": "s02.matematik.u03",
+      "sira": 3,
+      "ad": "İŞLEMLERDEN CEBİRSEL DÜŞÜNMEYE",
+      "konular": [
+        {
+          "id": "s02.matematik.u03.k01",
+          "ad": "Toplama ve çıkarma işlemleri gerektiren günlük yaşam problemlerini çözebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "MAT.2.2.1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s02.matematik.u03.k02",
+          "ad": "Toplama ve çıkarma işlemlerinin sonuçlarını tahminde bulunarak ve zihinden işlem yaparak muhakeme edebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "MAT.2.2.2"
+          ],
+          "kazanim_indeksi": 1
+        },
+        {
+          "id": "s02.matematik.u03.k03",
+          "ad": "Toplama ve çıkarma işlemlerinin ilişkisini yorumlayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "MAT.2.2.3"
+          ],
+          "kazanim_indeksi": 2
+        },
+        {
+          "id": "s02.matematik.u03.k04",
+          "ad": "Çarpma ve bölme işlemlerini toplama ve çıkarma işlemlerine dayalı olarak çözümleyebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "MAT.2.2.4"
+          ],
+          "kazanim_indeksi": 3
+        },
+        {
+          "id": "s02.matematik.u03.k05",
+          "ad": "Çarpma ve bölme işlemlerinin sonuçlarını tahminde bulunarak ve zihinden işlem yaparak muhakeme edebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "MAT.2.2.5"
+          ],
+          "kazanim_indeksi": 4
+        },
+        {
+          "id": "s02.matematik.u03.k06",
+          "ad": "Dört işlem bağlamında eşitliğin farklı anlamlarını yorumlayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "MAT.2.2.6"
+          ],
+          "kazanim_indeksi": 5
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s02.matematik.u03.k01",
+          "to": "s02.matematik.u03.k02",
+          "weight": 0.6
+        },
+        {
+          "from": "s02.matematik.u03.k02",
+          "to": "s02.matematik.u03.k03",
+          "weight": 0.6
+        },
+        {
+          "from": "s02.matematik.u03.k03",
+          "to": "s02.matematik.u03.k04",
+          "weight": 0.6
+        },
+        {
+          "from": "s02.matematik.u03.k04",
+          "to": "s02.matematik.u03.k05",
+          "weight": 0.6
+        },
+        {
+          "from": "s02.matematik.u03.k05",
+          "to": "s02.matematik.u03.k06",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "MAT.2.2.1",
+          "metin": "Toplama ve çıkarma işlemleri gerektiren günlük yaşam problemlerini çözebilme"
+        },
+        {
+          "kod": "MAT.2.2.2",
+          "metin": "Toplama ve çıkarma işlemlerinin sonuçlarını tahminde bulunarak ve zihinden işlem yaparak muhakeme edebilme"
+        },
+        {
+          "kod": "MAT.2.2.3",
+          "metin": "Toplama ve çıkarma işlemlerinin ilişkisini yorumlayabilme"
+        },
+        {
+          "kod": "MAT.2.2.4",
+          "metin": "Çarpma ve bölme işlemlerini toplama ve çıkarma işlemlerine dayalı olarak çözümleyebilme"
+        },
+        {
+          "kod": "MAT.2.2.5",
+          "metin": "Çarpma ve bölme işlemlerinin sonuçlarını tahminde bulunarak ve zihinden işlem yaparak muhakeme edebilme"
+        },
+        {
+          "kod": "MAT.2.2.6",
+          "metin": "Dört işlem bağlamında eşitliğin farklı anlamlarını yorumlayabilme"
+        }
+      ]
+    },
+    {
+      "id": "s02.matematik.u04",
+      "sira": 4,
+      "ad": "NESNELERİN GEOMETRİSİ (1)",
+      "konular": [
+        {
+          "id": "s02.matematik.u04.k01",
+          "ad": "Günlük yaşamda kullanılan nesneleri biçimsel özelliklerine göre geometrik cisim olarak sınıflandırabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "MAT.2.3.1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s02.matematik.u04.k02",
+          "ad": "Geometrik cisim modellerini kullanarak yapılar sentezleyebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "MAT.2.3.2"
+          ],
+          "kazanim_indeksi": 1
+        },
+        {
+          "id": "s02.matematik.u04.k03",
+          "ad": "Geometrik şekiller kullanarak modeller sentezleyebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "MAT.2.3.3"
+          ],
+          "kazanim_indeksi": 2
+        },
+        {
+          "id": "s02.matematik.u04.k04",
+          "ad": "Geometrik şekil ve cisimlerin yön, konum veya büyüklükleri değiştiğinde biçimsel özelliklerinin değişmediğini yorumlayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "MAT.2.3.4"
+          ],
+          "kazanim_indeksi": 3
+        },
+        {
+          "id": "s02.matematik.u04.k05",
+          "ad": "Standart olmayan sıvı ölçme araçları ile sıvı miktarını tahmin edebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "MAT.2.3.5"
+          ],
+          "kazanim_indeksi": 4
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s02.matematik.u04.k01",
+          "to": "s02.matematik.u04.k02",
+          "weight": 0.6
+        },
+        {
+          "from": "s02.matematik.u04.k02",
+          "to": "s02.matematik.u04.k03",
+          "weight": 0.6
+        },
+        {
+          "from": "s02.matematik.u04.k03",
+          "to": "s02.matematik.u04.k04",
+          "weight": 0.6
+        },
+        {
+          "from": "s02.matematik.u04.k04",
+          "to": "s02.matematik.u04.k05",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "MAT.2.3.1",
+          "metin": "Günlük yaşamda kullanılan nesneleri biçimsel özelliklerine göre geometrik cisim olarak sınıflandırabilme"
+        },
+        {
+          "kod": "MAT.2.3.2",
+          "metin": "Geometrik cisim modellerini kullanarak yapılar sentezleyebilme"
+        },
+        {
+          "kod": "MAT.2.3.3",
+          "metin": "Geometrik şekiller kullanarak modeller sentezleyebilme"
+        },
+        {
+          "kod": "MAT.2.3.4",
+          "metin": "Geometrik şekil ve cisimlerin yön, konum veya büyüklükleri değiştiğinde biçimsel özelliklerinin değişmediğini yorumlayabilme"
+        },
+        {
+          "kod": "MAT.2.3.5",
+          "metin": "Standart olmayan sıvı ölçme araçları ile sıvı miktarını tahmin edebilme"
+        }
+      ]
+    },
+    {
+      "id": "s02.matematik.u05",
+      "sira": 5,
+      "ad": "NESNELERİN GEOMETRİSİ (2)",
+      "konular": [
+        {
+          "id": "s02.matematik.u05.k01",
+          "ad": "Mesafe ve yönleri içerecek şekilde hedefe ulaşmak için uygun stratejilere karar verebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "MAT.2.3.6"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s02.matematik.u05.k02",
+          "ad": "Verilen şekiller arasından simetrik olanları ayırt edebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "MAT.2.3.7"
+          ],
+          "kazanim_indeksi": 1
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s02.matematik.u05.k01",
+          "to": "s02.matematik.u05.k02",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "MAT.2.3.6",
+          "metin": "Mesafe ve yönleri içerecek şekilde hedefe ulaşmak için uygun stratejilere karar verebilme"
+        },
+        {
+          "kod": "MAT.2.3.7",
+          "metin": "Verilen şekiller arasından simetrik olanları ayırt edebilme"
+        }
+      ]
+    },
+    {
+      "id": "s02.matematik.u06",
+      "sira": 6,
+      "ad": "VERİYE DAYALI ARAŞTIRMA",
+      "konular": [
+        {
+          "id": "s02.matematik.u06.k01",
+          "ad": "Kategorik veriye dayalı en çok iki veri grubu ile çalışabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "MAT.2.4.1"
+          ],
+          "kazanim_indeksi": 0
+        }
+      ],
+      "onkosullar": [],
+      "kazanimlar": [
+        {
+          "kod": "MAT.2.4.1",
+          "metin": "Kategorik veriye dayalı en çok iki veri grubu ile çalışabilme"
+        }
+      ]
+    }
+  ],
+  "dis_onkosullar": [],
+  "not": "PDF metniyle eşleştirilen taslak. Konu sırası ve kapsamı öğretmen incelemesi bekliyor."
+}

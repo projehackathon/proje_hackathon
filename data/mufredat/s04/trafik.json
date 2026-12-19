@@ -1,0 +1,327 @@
+{
+  "schema_version": "1.0.0",
+  "sinif": 4,
+  "ders_id": "trafik",
+  "ders_adi": "Trafik Güvenliği",
+  "durum": "taslak_llm",
+  "program": {
+    "ad": "Trafik Güvenliği Dersi Öğretim Programı",
+    "kaynak_url": "https://tymm.meb.gov.tr/assets/pdf/trafik-guvenligi-programi-tegm.pdf"
+  },
+  "uniteler": [
+    {
+      "id": "s04.trafik.u01",
+      "sira": 1,
+      "ad": "TRAFiKTE GÜVENLİ ADIMLAR",
+      "konular": [
+        {
+          "id": "s04.trafik.u01.k01",
+          "ad": "Trafik ile ilgili temel kavramlar hakkında bilgi toplayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TG.4.1.1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s04.trafik.u01.k02",
+          "ad": "Trafik işaret levhalarını sınıflandırabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TG.4.1.2"
+          ],
+          "kazanim_indeksi": 1
+        },
+        {
+          "id": "s04.trafik.u01.k03",
+          "ad": "Trafik kurallarının gereği ve önemini özetleyebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TG.4.1.3"
+          ],
+          "kazanim_indeksi": 2
+        },
+        {
+          "id": "s04.trafik.u01.k04",
+          "ad": "Temel trafik kurallarına uyabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TG.4.1.4"
+          ],
+          "kazanim_indeksi": 3
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s04.trafik.u01.k01",
+          "to": "s04.trafik.u01.k02",
+          "weight": 0.6
+        },
+        {
+          "from": "s04.trafik.u01.k02",
+          "to": "s04.trafik.u01.k03",
+          "weight": 0.6
+        },
+        {
+          "from": "s04.trafik.u01.k03",
+          "to": "s04.trafik.u01.k04",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "TG.4.1.1",
+          "metin": "Trafik ile ilgili temel kavramlar hakkında bilgi toplayabilme"
+        },
+        {
+          "kod": "TG.4.1.2",
+          "metin": "Trafik işaret levhalarını sınıflandırabilme"
+        },
+        {
+          "kod": "TG.4.1.3",
+          "metin": "Trafik kurallarının gereği ve önemini özetleyebilme"
+        },
+        {
+          "kod": "TG.4.1.4",
+          "metin": "Temel trafik kurallarına uyabilme"
+        }
+      ]
+    },
+    {
+      "id": "s04.trafik.u02",
+      "sira": 2,
+      "ad": "ULAŞIM ARAÇLARI VE GÜVENLİ YOLCULUK",
+      "konular": [
+        {
+          "id": "s04.trafik.u02.k01",
+          "ad": "Trafikteki ulaşım araçlarını karşılaştırabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TG.4.2.1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s04.trafik.u02.k02",
+          "ad": "Trafikte geçiş üstünlüğü olan ulaşım araçlarını tanıyabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TG.4.2.2"
+          ],
+          "kazanim_indeksi": 1
+        },
+        {
+          "id": "s04.trafik.u02.k03",
+          "ad": "Teknolojinin trafik güvenliği ve ulaşım araçları üzerindeki etkisini sorgulayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TG.4.2.3"
+          ],
+          "kazanim_indeksi": 2
+        },
+        {
+          "id": "s04.trafik.u02.k04",
+          "ad": "Trafikte tehlike oluşturabilecek durumları güvenlik açısından gözleme dayalı tahmin edebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TG.4.2.4"
+          ],
+          "kazanim_indeksi": 3
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s04.trafik.u02.k01",
+          "to": "s04.trafik.u02.k02",
+          "weight": 0.6
+        },
+        {
+          "from": "s04.trafik.u02.k02",
+          "to": "s04.trafik.u02.k03",
+          "weight": 0.6
+        },
+        {
+          "from": "s04.trafik.u02.k03",
+          "to": "s04.trafik.u02.k04",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "TG.4.2.1",
+          "metin": "Trafikteki ulaşım araçlarını karşılaştırabilme"
+        },
+        {
+          "kod": "TG.4.2.2",
+          "metin": "Trafikte geçiş üstünlüğü olan ulaşım araçlarını tanıyabilme"
+        },
+        {
+          "kod": "TG.4.2.3",
+          "metin": "Teknolojinin trafik güvenliği ve ulaşım araçları üzerindeki etkisini sorgulayabilme"
+        },
+        {
+          "kod": "TG.4.2.4",
+          "metin": "Trafikte tehlike oluşturabilecek durumları güvenlik açısından gözleme dayalı tahmin edebilme"
+        }
+      ]
+    },
+    {
+      "id": "s04.trafik.u03",
+      "sira": 3,
+      "ad": "TRAFİKTE HAKLAR, SORUMLULUKLAR VE İLETİŞİM",
+      "konular": [
+        {
+          "id": "s04.trafik.u03.k01",
+          "ad": "Trafikteki hak ve sorumluluklarını sorgulayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TG.4.3.1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s04.trafik.u03.k02",
+          "ad": "Davranış biçimlerinin trafikteki iletişime etkisini değerlendirebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TG.4.3.2"
+          ],
+          "kazanim_indeksi": 1
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s04.trafik.u03.k01",
+          "to": "s04.trafik.u03.k02",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "TG.4.3.1",
+          "metin": "Trafikteki hak ve sorumluluklarını sorgulayabilme"
+        },
+        {
+          "kod": "TG.4.3.2",
+          "metin": "Davranış biçimlerinin trafikteki iletişime etkisini değerlendirebilme"
+        }
+      ]
+    },
+    {
+      "id": "s04.trafik.u04",
+      "sira": 4,
+      "ad": "TRAFİKTE İLK YARDIM VE ACİL DURUMLAR",
+      "konular": [
+        {
+          "id": "s04.trafik.u04.k01",
+          "ad": "Taşıtlarda bulunması gereken ilk yardım malzemelerine ilişkin bilgi toplayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TG.4.4.1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s04.trafik.u04.k02",
+          "ad": "Trafikte acil durumlarda doğru davranış biçimlerini belirleyebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TG.4.4.2"
+          ],
+          "kazanim_indeksi": 1
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s04.trafik.u04.k01",
+          "to": "s04.trafik.u04.k02",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "TG.4.4.1",
+          "metin": "Taşıtlarda bulunması gereken ilk yardım malzemelerine ilişkin bilgi toplayabilme"
+        },
+        {
+          "kod": "TG.4.4.2",
+          "metin": "Trafikte acil durumlarda doğru davranış biçimlerini belirleyebilme"
+        }
+      ]
+    }
+  ],
+  "dis_onkosullar": [],
+  "not": "PDF metniyle eşleştirilen taslak. Konu sırası ve kapsamı öğretmen incelemesi bekliyor."
+}

@@ -1,0 +1,297 @@
+{
+  "schema_version": "1.0.0",
+  "sinif": 11,
+  "ders_id": "tarih",
+  "ders_adi": "Tarih",
+  "durum": "taslak_llm",
+  "program": {
+    "ad": "Tarih Dersi Öğretim Programı",
+    "kaynak_url": "https://tymm.meb.gov.tr/assets/pdf/tarih-dersi_20260819_143303_057.pdf"
+  },
+  "uniteler": [
+    {
+      "id": "s11.tarih.u01",
+      "sira": 1,
+      "ad": "DEĞİŞEN DÜNYADA OSMANLI (1683-1789)",
+      "konular": [
+        {
+          "id": "s11.tarih.u01.k01",
+          "ad": "Osmanlı Devleti’nin 1683-1789 yılları arasındaki siyasi ve askerî mücadelelerini sonuçları açısından değerlendirebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TAR.11.1.1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s11.tarih.u01.k02",
+          "ad": "Lale Devri’nde Osmanlı devlet ve toplum hayatında meydana gelen değişimi tarihsel bağlamı içerisinde yorumlayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TAR.11.1.2"
+          ],
+          "kazanim_indeksi": 1
+        },
+        {
+          "id": "s11.tarih.u01.k03",
+          "ad": "1755 Lizbon ve 1766 İstanbul depremlerini ortaya çıkardığı etkiler bakımından karşılaştırabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TAR.11.1.3"
+          ],
+          "kazanim_indeksi": 2
+        },
+        {
+          "id": "s11.tarih.u01.k04",
+          "ad": "Sanayi Devrimi’nin meydana getirdiği siyasi, sosyal ve ekonomik değişimi neden ve sonuçlarıyla birlikte yorumlayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TAR.11.1.4"
+          ],
+          "kazanim_indeksi": 3
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s11.tarih.u01.k01",
+          "to": "s11.tarih.u01.k02",
+          "weight": 0.6
+        },
+        {
+          "from": "s11.tarih.u01.k02",
+          "to": "s11.tarih.u01.k03",
+          "weight": 0.6
+        },
+        {
+          "from": "s11.tarih.u01.k03",
+          "to": "s11.tarih.u01.k04",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "TAR.11.1.1",
+          "metin": "Osmanlı Devleti’nin 1683-1789 yılları arasındaki siyasi ve askerî mücadelelerini sonuçları açısından değerlendirebilme"
+        },
+        {
+          "kod": "TAR.11.1.2",
+          "metin": "Lale Devri’nde Osmanlı devlet ve toplum hayatında meydana gelen değişimi tarihsel bağlamı içerisinde yorumlayabilme"
+        },
+        {
+          "kod": "TAR.11.1.3",
+          "metin": "1755 Lizbon ve 1766 İstanbul depremlerini ortaya çıkardığı etkiler bakımından karşılaştırabilme"
+        },
+        {
+          "kod": "TAR.11.1.4",
+          "metin": "Sanayi Devrimi’nin meydana getirdiği siyasi, sosyal ve ekonomik değişimi neden ve sonuçlarıyla birlikte yorumlayabilme"
+        }
+      ]
+    },
+    {
+      "id": "s11.tarih.u02",
+      "sira": 2,
+      "ad": "DÖNÜŞÜM SÜRECİNDE OSMANLI (1789-1908)",
+      "konular": [
+        {
+          "id": "s11.tarih.u02.k01",
+          "ad": "Fransız İhtilali’nin devlet ve toplum hayatında meydana getirdiği değişimi neden ve sonuçlarıyla yorumlayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TAR.11.2.1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s11.tarih.u02.k02",
+          "ad": "1789-1908 yılları arasında meydana gelen siyasi, askerî ve idari gelişmelerin Osmanlı Devleti’nin yönetim ve toplum yapısına etkilerini sorgulayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TAR.11.2.2"
+          ],
+          "kazanim_indeksi": 1
+        },
+        {
+          "id": "s11.tarih.u02.k03",
+          "ad": "1789-1908 yılları arasında Osmanlı Devleti’nde bilim, sanat ve teknoloji alanlarında yapılan uygulamaları yorumlayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TAR.11.2.3"
+          ],
+          "kazanim_indeksi": 2
+        },
+        {
+          "id": "s11.tarih.u02.k04",
+          "ad": "Osmanlı Devleti’nin sanayileşmede geri kalmasına neden olan etmenleri ortadan kaldırmaya yönelik alternatif fikirler üretebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TAR.11.2.4"
+          ],
+          "kazanim_indeksi": 3
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s11.tarih.u02.k01",
+          "to": "s11.tarih.u02.k02",
+          "weight": 0.6
+        },
+        {
+          "from": "s11.tarih.u02.k02",
+          "to": "s11.tarih.u02.k03",
+          "weight": 0.6
+        },
+        {
+          "from": "s11.tarih.u02.k03",
+          "to": "s11.tarih.u02.k04",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "TAR.11.2.1",
+          "metin": "Fransız İhtilali’nin devlet ve toplum hayatında meydana getirdiği değişimi neden ve sonuçlarıyla yorumlayabilme"
+        },
+        {
+          "kod": "TAR.11.2.2",
+          "metin": "1789-1908 yılları arasında meydana gelen siyasi, askerî ve idari gelişmelerin Osmanlı Devleti’nin yönetim ve toplum yapısına etkilerini sorgulayabilme"
+        },
+        {
+          "kod": "TAR.11.2.3",
+          "metin": "1789-1908 yılları arasında Osmanlı Devleti’nde bilim, sanat ve teknoloji alanlarında yapılan uygulamaları yorumlayabilme"
+        },
+        {
+          "kod": "TAR.11.2.4",
+          "metin": "Osmanlı Devleti’nin sanayileşmede geri kalmasına neden olan etmenleri ortadan kaldırmaya yönelik alternatif fikirler üretebilme"
+        }
+      ]
+    },
+    {
+      "id": "s11.tarih.u03",
+      "sira": 3,
+      "ad": "SAVAŞLAR SARMALINDA OSMANLI (1908-1918)",
+      "konular": [
+        {
+          "id": "s11.tarih.u03.k01",
+          "ad": "1908-1918 yılları arasında Osmanlı Devleti’nde meydana gelen siyasi ve askerî gelişmelerin sonuçlarını tarihsel bağlamı içerisinde değerlendirebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TAR.11.3.1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s11.tarih.u03.k02",
+          "ad": "1908-1918 yılları arasında yaşanan kitlesel göç ve salgınların Osmanlı devlet ve toplum hayatına etkilerine ilişkin bakış açısı geliştirebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TAR.11.3.2"
+          ],
+          "kazanim_indeksi": 1
+        },
+        {
+          "id": "s11.tarih.u03.k03",
+          "ad": "Osmanlı Devleti’nin insanlık tarihine katkılarına ilişkin oluşturduğu özgün ürünleri paylaşabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TAR.11.3.3"
+          ],
+          "kazanim_indeksi": 2
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s11.tarih.u03.k01",
+          "to": "s11.tarih.u03.k02",
+          "weight": 0.6
+        },
+        {
+          "from": "s11.tarih.u03.k02",
+          "to": "s11.tarih.u03.k03",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "TAR.11.3.1",
+          "metin": "1908-1918 yılları arasında Osmanlı Devleti’nde meydana gelen siyasi ve askerî gelişmelerin sonuçlarını tarihsel bağlamı içerisinde değerlendirebilme"
+        },
+        {
+          "kod": "TAR.11.3.2",
+          "metin": "1908-1918 yılları arasında yaşanan kitlesel göç ve salgınların Osmanlı devlet ve toplum hayatına etkilerine ilişkin bakış açısı geliştirebilme"
+        },
+        {
+          "kod": "TAR.11.3.3",
+          "metin": "Osmanlı Devleti’nin insanlık tarihine katkılarına ilişkin oluşturduğu özgün ürünleri paylaşabilme"
+        }
+      ]
+    }
+  ],
+  "dis_onkosullar": [],
+  "not": "PDF metniyle eşleştirilen taslak. Konu sırası ve kapsamı öğretmen incelemesi bekliyor."
+}

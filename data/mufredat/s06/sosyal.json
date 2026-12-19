@@ -1,0 +1,435 @@
+{
+  "schema_version": "1.0.0",
+  "sinif": 6,
+  "ders_id": "sosyal",
+  "ders_adi": "Sosyal Bilgiler",
+  "durum": "taslak_llm",
+  "program": {
+    "ad": "Sosyal Bilgiler Dersi Öğretim Programı",
+    "kaynak_url": "https://tymm.meb.gov.tr/assets/pdf/sosyal-bilgiler-dersi_20260902_111029_619.pdf"
+  },
+  "uniteler": [
+    {
+      "id": "s06.sosyal.u01",
+      "sira": 1,
+      "ad": "BİRLİKTE YAŞAMAK",
+      "konular": [
+        {
+          "id": "s06.sosyal.u01.k01",
+          "ad": "Dâhil olduğu grupların ve bu gruplardaki rollerinin zaman içerisinde değişebileceğine ilişkin çıkarım yapabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "SB.6.1.1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s06.sosyal.u01.k02",
+          "ad": "Kültürel bağlarımızın ve millî değerlerimizin toplumsal birliğe etkisini yorumlayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "SB.6.1.2"
+          ],
+          "kazanim_indeksi": 1
+        },
+        {
+          "id": "s06.sosyal.u01.k03",
+          "ad": "Toplumsal hayatta karşılaşılan sorunlara yönelik çözüm önerilerini müzakere edebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "SB.6.1.3"
+          ],
+          "kazanim_indeksi": 2
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s06.sosyal.u01.k01",
+          "to": "s06.sosyal.u01.k02",
+          "weight": 0.6
+        },
+        {
+          "from": "s06.sosyal.u01.k02",
+          "to": "s06.sosyal.u01.k03",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "SB.6.1.1",
+          "metin": "Dâhil olduğu grupların ve bu gruplardaki rollerinin zaman içerisinde değişebileceğine ilişkin çıkarım yapabilme"
+        },
+        {
+          "kod": "SB.6.1.2",
+          "metin": "Kültürel bağlarımızın ve millî değerlerimizin toplumsal birliğe etkisini yorumlayabilme"
+        },
+        {
+          "kod": "SB.6.1.3",
+          "metin": "Toplumsal hayatta karşılaşılan sorunlara yönelik çözüm önerilerini müzakere edebilme"
+        }
+      ]
+    },
+    {
+      "id": "s06.sosyal.u02",
+      "sira": 2,
+      "ad": "EVİMİZ DÜNYA",
+      "konular": [
+        {
+          "id": "s06.sosyal.u02.k01",
+          "ad": "Ülkemizin, kıtaların ve okyanusların konum özelliklerini algılayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "SB.6.2.1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s06.sosyal.u02.k02",
+          "ad": "Ülkemizin doğal ve beşerî çevre özellikleri arasındaki ilişkiyi çözümleyebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "SB.6.2.2"
+          ],
+          "kazanim_indeksi": 1
+        },
+        {
+          "id": "s06.sosyal.u02.k03",
+          "ad": "Ülkemizin Türk dünyasıyla kültürel iş birliklerini yorumlayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "SB.6.2.3"
+          ],
+          "kazanim_indeksi": 2
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s06.sosyal.u02.k01",
+          "to": "s06.sosyal.u02.k02",
+          "weight": 0.6
+        },
+        {
+          "from": "s06.sosyal.u02.k02",
+          "to": "s06.sosyal.u02.k03",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "SB.6.2.1",
+          "metin": "Ülkemizin, kıtaların ve okyanusların konum özelliklerini algılayabilme"
+        },
+        {
+          "kod": "SB.6.2.2",
+          "metin": "Ülkemizin doğal ve beşerî çevre özellikleri arasındaki ilişkiyi çözümleyebilme"
+        },
+        {
+          "kod": "SB.6.2.3",
+          "metin": "Ülkemizin Türk dünyasıyla kültürel iş birliklerini yorumlayabilme"
+        }
+      ]
+    },
+    {
+      "id": "s06.sosyal.u03",
+      "sira": 3,
+      "ad": "ORTAK MİRASIMIZ",
+      "konular": [
+        {
+          "id": "s06.sosyal.u03.k01",
+          "ad": "Türkistan’da kurulan ilk Türk devletlerinin medeniyetimize katkılarını sorgulayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "SB.6.3.1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s06.sosyal.u03.k02",
+          "ad": "İslamiyet’in kabulüyle Türklerin sosyal ve kültürel hayatlarında meydana gelen değişime tarihsel bağlam oluşturabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "SB.6.3.3"
+          ],
+          "kazanim_indeksi": 1
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s06.sosyal.u03.k01",
+          "to": "s06.sosyal.u03.k02",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "SB.6.3.1",
+          "metin": "Türkistan’da kurulan ilk Türk devletlerinin medeniyetimize katkılarını sorgulayabilme"
+        },
+        {
+          "kod": "SB.6.3.3",
+          "metin": "İslamiyet’in kabulüyle Türklerin sosyal ve kültürel hayatlarında meydana gelen değişime tarihsel bağlam oluşturabilme"
+        }
+      ]
+    },
+    {
+      "id": "s06.sosyal.u04",
+      "sira": 4,
+      "ad": "YAŞAYAN DEMOKRASİMİZ",
+      "konular": [
+        {
+          "id": "s06.sosyal.u04.k01",
+          "ad": "Yönetimin karar alma sürecini etkileyen unsurları çözümleyebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "SB.6.4.1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s06.sosyal.u04.k02",
+          "ad": "Toplumsal düzenin sürdürülmesinde temel hak ve sorumlulukların önemini yorumlayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "SB.6.4.2"
+          ],
+          "kazanim_indeksi": 1
+        },
+        {
+          "id": "s06.sosyal.u04.k03",
+          "ad": "Vatandaşlık haklarının kullanımında dijitalleşme ve teknolojik gelişmelerin etkilerini sorgulayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "SB.6.4.3"
+          ],
+          "kazanim_indeksi": 2
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s06.sosyal.u04.k01",
+          "to": "s06.sosyal.u04.k02",
+          "weight": 0.6
+        },
+        {
+          "from": "s06.sosyal.u04.k02",
+          "to": "s06.sosyal.u04.k03",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "SB.6.4.1",
+          "metin": "Yönetimin karar alma sürecini etkileyen unsurları çözümleyebilme"
+        },
+        {
+          "kod": "SB.6.4.2",
+          "metin": "Toplumsal düzenin sürdürülmesinde temel hak ve sorumlulukların önemini yorumlayabilme"
+        },
+        {
+          "kod": "SB.6.4.3",
+          "metin": "Vatandaşlık haklarının kullanımında dijitalleşme ve teknolojik gelişmelerin etkilerini sorgulayabilme"
+        }
+      ]
+    },
+    {
+      "id": "s06.sosyal.u05",
+      "sira": 5,
+      "ad": "HAYATIMIZDAKİ EKONOMİ",
+      "konular": [
+        {
+          "id": "s06.sosyal.u05.k01",
+          "ad": "Ülkemizin kaynakları ile ekonomik faaliyetler arasındaki ilişkiyi çözümleyebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "SB.6.5.1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s06.sosyal.u05.k02",
+          "ad": "Ekonomik faaliyetler ve meslekler arasındaki ilişki hakkında kanıta dayalı öngörüde bulunabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "SB.6.5.2"
+          ],
+          "kazanim_indeksi": 1
+        },
+        {
+          "id": "s06.sosyal.u05.k03",
+          "ad": "Tasarladığı bir ürün için yatırım ve pazarlama proje önerisi hazırlayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "SB.6.5.3"
+          ],
+          "kazanim_indeksi": 2
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s06.sosyal.u05.k01",
+          "to": "s06.sosyal.u05.k02",
+          "weight": 0.6
+        },
+        {
+          "from": "s06.sosyal.u05.k02",
+          "to": "s06.sosyal.u05.k03",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "SB.6.5.1",
+          "metin": "Ülkemizin kaynakları ile ekonomik faaliyetler arasındaki ilişkiyi çözümleyebilme"
+        },
+        {
+          "kod": "SB.6.5.2",
+          "metin": "Ekonomik faaliyetler ve meslekler arasındaki ilişki hakkında kanıta dayalı öngörüde bulunabilme"
+        },
+        {
+          "kod": "SB.6.5.3",
+          "metin": "Tasarladığı bir ürün için yatırım ve pazarlama proje önerisi hazırlayabilme"
+        }
+      ]
+    },
+    {
+      "id": "s06.sosyal.u06",
+      "sira": 6,
+      "ad": "TEKNOLOJİ VE SOSYAL BİLİMLER",
+      "konular": [
+        {
+          "id": "s06.sosyal.u06.k01",
+          "ad": "Ulaşım ve iletişim teknolojilerindeki gelişmelerin kültürel etkileşimdeki rolünü yapılandırabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "SB.6.6.1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s06.sosyal.u06.k02",
+          "ad": "Bir ürün veya fikrin patent ve telif haklarıyla ilgili bilgi toplayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "SB.6.6.2"
+          ],
+          "kazanim_indeksi": 1
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s06.sosyal.u06.k01",
+          "to": "s06.sosyal.u06.k02",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "SB.6.6.1",
+          "metin": "Ulaşım ve iletişim teknolojilerindeki gelişmelerin kültürel etkileşimdeki rolünü yapılandırabilme"
+        },
+        {
+          "kod": "SB.6.6.2",
+          "metin": "Bir ürün veya fikrin patent ve telif haklarıyla ilgili bilgi toplayabilme"
+        }
+      ]
+    }
+  ],
+  "dis_onkosullar": [],
+  "not": "PDF metniyle eşleştirilen taslak. Konu sırası ve kapsamı öğretmen incelemesi bekliyor."
+}

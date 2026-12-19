@@ -1,0 +1,339 @@
+{
+  "schema_version": "1.0.0",
+  "sinif": 11,
+  "ders_id": "felsefe",
+  "ders_adi": "Felsefe",
+  "durum": "taslak_llm",
+  "program": {
+    "ad": "Felsefe Dersi Öğretim Programı",
+    "kaynak_url": "https://tymm.meb.gov.tr/assets/pdf/felsefe-dersi_20260819_142831_736.pdf"
+  },
+  "uniteler": [
+    {
+      "id": "s11.felsefe.u01",
+      "sira": 1,
+      "ad": "ÇEVRE SORUNLARI VE FELSEFE",
+      "konular": [
+        {
+          "id": "s11.felsefe.u01.k01",
+          "ad": "Çevre ile ilgili felsefi soru ve problemleri anlayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "FEL.11.1.1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s11.felsefe.u01.k02",
+          "ad": "Çevre sorunlarıyla ilgili felsefi düşünce ortaya koyabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "FEL.11.1.2"
+          ],
+          "kazanim_indeksi": 1
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s11.felsefe.u01.k01",
+          "to": "s11.felsefe.u01.k02",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "FEL.11.1.1",
+          "metin": "Çevre ile ilgili felsefi soru ve problemleri anlayabilme"
+        },
+        {
+          "kod": "FEL.11.1.2",
+          "metin": "Çevre sorunlarıyla ilgili felsefi düşünce ortaya koyabilme"
+        }
+      ]
+    },
+    {
+      "id": "s11.felsefe.u02",
+      "sira": 2,
+      "ad": "TEKNOLOJİ VE HAYAT",
+      "konular": [
+        {
+          "id": "s11.felsefe.u02.k01",
+          "ad": "Teknoloji ile ilgili felsefi soru ve problemleri anlayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "FEL.11.2.1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s11.felsefe.u02.k02",
+          "ad": "Teknoloji ve hayat ilişkisiyle ilgili felsefi düşünce ortaya koyabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "FEL.11.2.2"
+          ],
+          "kazanim_indeksi": 1
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s11.felsefe.u02.k01",
+          "to": "s11.felsefe.u02.k02",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "FEL.11.2.1",
+          "metin": "Teknoloji ile ilgili felsefi soru ve problemleri anlayabilme"
+        },
+        {
+          "kod": "FEL.11.2.2",
+          "metin": "Teknoloji ve hayat ilişkisiyle ilgili felsefi düşünce ortaya koyabilme"
+        }
+      ]
+    },
+    {
+      "id": "s11.felsefe.u03",
+      "sira": 3,
+      "ad": "AKIL VE İNANÇ",
+      "konular": [
+        {
+          "id": "s11.felsefe.u03.k01",
+          "ad": "Akıl-inanç ilişkisiyle ilgili felsefi soru ve problemleri anlayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "FEL.11.3.1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s11.felsefe.u03.k02",
+          "ad": "Akıl-inanç ilişkisiyle ilgili felsefi düşünce ortaya koyabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "FEL.11.3.2"
+          ],
+          "kazanim_indeksi": 1
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s11.felsefe.u03.k01",
+          "to": "s11.felsefe.u03.k02",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "FEL.11.3.1",
+          "metin": "Akıl-inanç ilişkisiyle ilgili felsefi soru ve problemleri anlayabilme"
+        },
+        {
+          "kod": "FEL.11.3.2",
+          "metin": "Akıl-inanç ilişkisiyle ilgili felsefi düşünce ortaya koyabilme"
+        }
+      ]
+    },
+    {
+      "id": "s11.felsefe.u04",
+      "sira": 4,
+      "ad": "EDEBİYAT VE FELSEFE",
+      "konular": [
+        {
+          "id": "s11.felsefe.u04.k01",
+          "ad": "Edebiyat felsefe ilişkisi ile ilgili soru ve problemleri anlayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "FEL.11.4.1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s11.felsefe.u04.k02",
+          "ad": "Edebiyat felsefe ilişkisi ile ilgili felsefi düşünce ortaya koyabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "FEL.11.4.2"
+          ],
+          "kazanim_indeksi": 1
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s11.felsefe.u04.k01",
+          "to": "s11.felsefe.u04.k02",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "FEL.11.4.1",
+          "metin": "Edebiyat felsefe ilişkisi ile ilgili soru ve problemleri anlayabilme"
+        },
+        {
+          "kod": "FEL.11.4.2",
+          "metin": "Edebiyat felsefe ilişkisi ile ilgili felsefi düşünce ortaya koyabilme"
+        }
+      ]
+    },
+    {
+      "id": "s11.felsefe.u05",
+      "sira": 5,
+      "ad": "HAYATIN ANLAMI",
+      "konular": [
+        {
+          "id": "s11.felsefe.u05.k01",
+          "ad": "Hayatın anlamına ilişkin felsefi soru ve problemleri anlayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "FEL.11.5.1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s11.felsefe.u05.k02",
+          "ad": "Hayatın anlamına ilişkin felsefi düşünce ortaya koyabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "FEL.11.5.2"
+          ],
+          "kazanim_indeksi": 1
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s11.felsefe.u05.k01",
+          "to": "s11.felsefe.u05.k02",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "FEL.11.5.1",
+          "metin": "Hayatın anlamına ilişkin felsefi soru ve problemleri anlayabilme"
+        },
+        {
+          "kod": "FEL.11.5.2",
+          "metin": "Hayatın anlamına ilişkin felsefi düşünce ortaya koyabilme"
+        }
+      ]
+    },
+    {
+      "id": "s11.felsefe.u06",
+      "sira": 6,
+      "ad": "HUKUK VE FELSEFE",
+      "konular": [
+        {
+          "id": "s11.felsefe.u06.k01",
+          "ad": "Hukukun doğasına yönelik soru ve felsefi problemleri anlayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "FEL.11.6.1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s11.felsefe.u06.k02",
+          "ad": "Hukuk sorunları üzerine felsefi düşünce ortaya koyabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "FEL.11.6.2"
+          ],
+          "kazanim_indeksi": 1
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s11.felsefe.u06.k01",
+          "to": "s11.felsefe.u06.k02",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "FEL.11.6.1",
+          "metin": "Hukukun doğasına yönelik soru ve felsefi problemleri anlayabilme"
+        },
+        {
+          "kod": "FEL.11.6.2",
+          "metin": "Hukuk sorunları üzerine felsefi düşünce ortaya koyabilme"
+        }
+      ]
+    }
+  ],
+  "dis_onkosullar": [],
+  "not": "PDF metniyle eşleştirilen taslak. Konu sırası ve kapsamı öğretmen incelemesi bekliyor."
+}

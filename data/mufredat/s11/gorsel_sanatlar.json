@@ -1,0 +1,640 @@
+{
+  "schema_version": "1.0.0",
+  "sinif": 11,
+  "ders_id": "gorsel_sanatlar",
+  "ders_adi": "Görsel Sanatlar",
+  "durum": "taslak_llm",
+  "program": {
+    "ad": "Görsel Sanatlar Dersi Öğretim Programı",
+    "kaynak_url": "https://tymm.meb.gov.tr/assets/pdf/gorsel-sanatlar-ogretim-programi.pdf"
+  },
+  "uniteler": [
+    {
+      "id": "s11.gorsel_sanatlar.u01",
+      "sira": 1,
+      "ad": "SANATA BAKIŞ",
+      "konular": [
+        {
+          "id": "s11.gorsel_sanatlar.u01.k01",
+          "ad": "Sanat ve özgünlük ilişkisini tartışabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "GS.11.1.1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s11.gorsel_sanatlar.u01.k02",
+          "ad": "Sanat ve özgünlük konusunda karikatür tasarlayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "GS.11.1.2"
+          ],
+          "kazanim_indeksi": 1
+        },
+        {
+          "id": "s11.gorsel_sanatlar.u01.k03",
+          "ad": "Sanat ve özgünlük konusunda karikatür oluşturabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "GS.11.1.3"
+          ],
+          "kazanim_indeksi": 2
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s11.gorsel_sanatlar.u01.k01",
+          "to": "s11.gorsel_sanatlar.u01.k02",
+          "weight": 0.6
+        },
+        {
+          "from": "s11.gorsel_sanatlar.u01.k02",
+          "to": "s11.gorsel_sanatlar.u01.k03",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "GS.11.1.1",
+          "metin": "Sanat ve özgünlük ilişkisini tartışabilme"
+        },
+        {
+          "kod": "GS.11.1.2",
+          "metin": "Sanat ve özgünlük konusunda karikatür tasarlayabilme"
+        },
+        {
+          "kod": "GS.11.1.3",
+          "metin": "Sanat ve özgünlük konusunda karikatür oluşturabilme"
+        }
+      ]
+    },
+    {
+      "id": "s11.gorsel_sanatlar.u02",
+      "sira": 2,
+      "ad": "ÇİZGİDEN BOYUTA",
+      "konular": [
+        {
+          "id": "s11.gorsel_sanatlar.u02.k01",
+          "ad": "Renk ilişkileri ile kompozisyon oluşturabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "GS.11.2.1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s11.gorsel_sanatlar.u02.k02",
+          "ad": "Belirlenen konuya yönelik kolaj çalışması oluşturabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "GS.11.2.2"
+          ],
+          "kazanim_indeksi": 1
+        },
+        {
+          "id": "s11.gorsel_sanatlar.u02.k03",
+          "ad": "Portre ile ilgili sanatsal ürün tasarlayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "GS.11.2.3"
+          ],
+          "kazanim_indeksi": 2
+        },
+        {
+          "id": "s11.gorsel_sanatlar.u02.k04",
+          "ad": "Portre konusunda sanatsal ürün oluşturabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "GS.11.2.4"
+          ],
+          "kazanim_indeksi": 3
+        },
+        {
+          "id": "s11.gorsel_sanatlar.u02.k05",
+          "ad": "Sözlü ve yazılı kültürümüzdeki karakterlerle ilgili üç boyutlu figür tasarlayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "GS.11.2.5"
+          ],
+          "kazanim_indeksi": 4
+        },
+        {
+          "id": "s11.gorsel_sanatlar.u02.k06",
+          "ad": "Sözlü ve yazılı kültürümüzdeki karakterlerle ilgili üç boyutlu figür oluşturabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "GS.11.2.6"
+          ],
+          "kazanim_indeksi": 5
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s11.gorsel_sanatlar.u02.k01",
+          "to": "s11.gorsel_sanatlar.u02.k02",
+          "weight": 0.6
+        },
+        {
+          "from": "s11.gorsel_sanatlar.u02.k02",
+          "to": "s11.gorsel_sanatlar.u02.k03",
+          "weight": 0.6
+        },
+        {
+          "from": "s11.gorsel_sanatlar.u02.k03",
+          "to": "s11.gorsel_sanatlar.u02.k04",
+          "weight": 0.6
+        },
+        {
+          "from": "s11.gorsel_sanatlar.u02.k04",
+          "to": "s11.gorsel_sanatlar.u02.k05",
+          "weight": 0.6
+        },
+        {
+          "from": "s11.gorsel_sanatlar.u02.k05",
+          "to": "s11.gorsel_sanatlar.u02.k06",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "GS.11.2.1",
+          "metin": "Renk ilişkileri ile kompozisyon oluşturabilme"
+        },
+        {
+          "kod": "GS.11.2.2",
+          "metin": "Belirlenen konuya yönelik kolaj çalışması oluşturabilme"
+        },
+        {
+          "kod": "GS.11.2.3",
+          "metin": "Portre ile ilgili sanatsal ürün tasarlayabilme"
+        },
+        {
+          "kod": "GS.11.2.4",
+          "metin": "Portre konusunda sanatsal ürün oluşturabilme"
+        },
+        {
+          "kod": "GS.11.2.5",
+          "metin": "Sözlü ve yazılı kültürümüzdeki karakterlerle ilgili üç boyutlu figür tasarlayabilme"
+        },
+        {
+          "kod": "GS.11.2.6",
+          "metin": "Sözlü ve yazılı kültürümüzdeki karakterlerle ilgili üç boyutlu figür oluşturabilme"
+        }
+      ]
+    },
+    {
+      "id": "s11.gorsel_sanatlar.u03",
+      "sira": 3,
+      "ad": "ZAMANIN İZİNDE SANAT",
+      "konular": [
+        {
+          "id": "s11.gorsel_sanatlar.u03.k01",
+          "ad": "Osmanlı Dönemi Türk sanat eserini sanatsal olarak betimleyebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "GS.11.3.1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s11.gorsel_sanatlar.u03.k02",
+          "ad": "Osmanlı Dönemi Türk sanat eserini sanatsal olarak çözümleyebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "GS.11.3.2"
+          ],
+          "kazanim_indeksi": 1
+        },
+        {
+          "id": "s11.gorsel_sanatlar.u03.k03",
+          "ad": "Osmanlı Dönemi Türk sanat eserinin eserini sanatsal olarak yorumlayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "GS.11.3.3"
+          ],
+          "kazanim_indeksi": 2
+        },
+        {
+          "id": "s11.gorsel_sanatlar.u03.k04",
+          "ad": "Osmanlı Dönemi Türk sanat eseri ile ilgili sanatsal yargıda bulunabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "GS.11.3.4"
+          ],
+          "kazanim_indeksi": 3
+        },
+        {
+          "id": "s11.gorsel_sanatlar.u03.k05",
+          "ad": "Osmanlı Dönemi minyatür, hat ve tezhip sanatları ile ilgili sanatsal ürün tasarlayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "GS.11.3.5"
+          ],
+          "kazanim_indeksi": 4
+        },
+        {
+          "id": "s11.gorsel_sanatlar.u03.k06",
+          "ad": "Osmanlı Dönemi minyatür, hat ve tezhip sanatları ile ilgili sanatsal ürün oluşturabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "GS.11.3.6"
+          ],
+          "kazanim_indeksi": 5
+        },
+        {
+          "id": "s11.gorsel_sanatlar.u03.k07",
+          "ad": "Avrupa Sanatının Empresyonizm, ekspresyonizm, kübizm, Dadaizm, sürrealizm ve soyut sanat akımlarını sanatsal olarak karşılaştırabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "GS.11.3.7"
+          ],
+          "kazanim_indeksi": 6
+        },
+        {
+          "id": "s11.gorsel_sanatlar.u03.k08",
+          "ad": "Avrupa sanatı ile ilgili empresyonizm, ekspresyonizm, kübizm, Dadaizm, sürrealizm ve soyut sanat akımlarından bir eseri renk armonisi açısından sanatsal olarak çözümleyebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "GS.11.3.8"
+          ],
+          "kazanim_indeksi": 7
+        },
+        {
+          "id": "s11.gorsel_sanatlar.u03.k09",
+          "ad": "İslam sanatının Türk ve dünya sanatına etkilerini yorumlayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "GS.11.3.9"
+          ],
+          "kazanim_indeksi": 8
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s11.gorsel_sanatlar.u03.k01",
+          "to": "s11.gorsel_sanatlar.u03.k02",
+          "weight": 0.6
+        },
+        {
+          "from": "s11.gorsel_sanatlar.u03.k02",
+          "to": "s11.gorsel_sanatlar.u03.k03",
+          "weight": 0.6
+        },
+        {
+          "from": "s11.gorsel_sanatlar.u03.k03",
+          "to": "s11.gorsel_sanatlar.u03.k04",
+          "weight": 0.6
+        },
+        {
+          "from": "s11.gorsel_sanatlar.u03.k04",
+          "to": "s11.gorsel_sanatlar.u03.k05",
+          "weight": 0.6
+        },
+        {
+          "from": "s11.gorsel_sanatlar.u03.k05",
+          "to": "s11.gorsel_sanatlar.u03.k06",
+          "weight": 0.6
+        },
+        {
+          "from": "s11.gorsel_sanatlar.u03.k06",
+          "to": "s11.gorsel_sanatlar.u03.k07",
+          "weight": 0.6
+        },
+        {
+          "from": "s11.gorsel_sanatlar.u03.k07",
+          "to": "s11.gorsel_sanatlar.u03.k08",
+          "weight": 0.6
+        },
+        {
+          "from": "s11.gorsel_sanatlar.u03.k08",
+          "to": "s11.gorsel_sanatlar.u03.k09",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "GS.11.3.1",
+          "metin": "Osmanlı Dönemi Türk sanat eserini sanatsal olarak betimleyebilme"
+        },
+        {
+          "kod": "GS.11.3.2",
+          "metin": "Osmanlı Dönemi Türk sanat eserini sanatsal olarak çözümleyebilme"
+        },
+        {
+          "kod": "GS.11.3.3",
+          "metin": "Osmanlı Dönemi Türk sanat eserinin eserini sanatsal olarak yorumlayabilme"
+        },
+        {
+          "kod": "GS.11.3.4",
+          "metin": "Osmanlı Dönemi Türk sanat eseri ile ilgili sanatsal yargıda bulunabilme"
+        },
+        {
+          "kod": "GS.11.3.5",
+          "metin": "Osmanlı Dönemi minyatür, hat ve tezhip sanatları ile ilgili sanatsal ürün tasarlayabilme"
+        },
+        {
+          "kod": "GS.11.3.6",
+          "metin": "Osmanlı Dönemi minyatür, hat ve tezhip sanatları ile ilgili sanatsal ürün oluşturabilme"
+        },
+        {
+          "kod": "GS.11.3.7",
+          "metin": "Avrupa Sanatının Empresyonizm, ekspresyonizm, kübizm, Dadaizm, sürrealizm ve soyut sanat akımlarını sanatsal olarak karşılaştırabilme"
+        },
+        {
+          "kod": "GS.11.3.8",
+          "metin": "Avrupa sanatı ile ilgili empresyonizm, ekspresyonizm, kübizm, Dadaizm, sürrealizm ve soyut sanat akımlarından bir eseri renk armonisi açısından sanatsal olarak çözümleyebilme"
+        },
+        {
+          "kod": "GS.11.3.9",
+          "metin": "İslam sanatının Türk ve dünya sanatına etkilerini yorumlayabilme"
+        }
+      ]
+    },
+    {
+      "id": "s11.gorsel_sanatlar.u04",
+      "sira": 4,
+      "ad": "SANAT VE TEKNOLOJİ EVRENİ",
+      "konular": [
+        {
+          "id": "s11.gorsel_sanatlar.u04.k01",
+          "ad": "Ambalaj tasarım taslağı oluşturabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "GS.11.4.1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s11.gorsel_sanatlar.u04.k02",
+          "ad": "Artırılmış gerçeklik uygulama taslağı oluşturabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "GS.11.4.2"
+          ],
+          "kazanim_indeksi": 1
+        },
+        {
+          "id": "s11.gorsel_sanatlar.u04.k03",
+          "ad": "Özgün baskı resim tasarlayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "GS.11.4.3"
+          ],
+          "kazanim_indeksi": 2
+        },
+        {
+          "id": "s11.gorsel_sanatlar.u04.k04",
+          "ad": "Özgün baskı resim oluşturabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "GS.11.4.4"
+          ],
+          "kazanim_indeksi": 3
+        },
+        {
+          "id": "s11.gorsel_sanatlar.u04.k05",
+          "ad": "Işık gölge düzenlemeleri tasarlayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "GS.11.4.5"
+          ],
+          "kazanim_indeksi": 4
+        },
+        {
+          "id": "s11.gorsel_sanatlar.u04.k06",
+          "ad": "Işık gölge düzenlemeleri oluşturabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "GS.11.4.6"
+          ],
+          "kazanim_indeksi": 5
+        },
+        {
+          "id": "s11.gorsel_sanatlar.u04.k07",
+          "ad": "Animasyon karakteri taslağı oluşturabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "GS.11.4.7"
+          ],
+          "kazanim_indeksi": 6
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s11.gorsel_sanatlar.u04.k01",
+          "to": "s11.gorsel_sanatlar.u04.k02",
+          "weight": 0.6
+        },
+        {
+          "from": "s11.gorsel_sanatlar.u04.k02",
+          "to": "s11.gorsel_sanatlar.u04.k03",
+          "weight": 0.6
+        },
+        {
+          "from": "s11.gorsel_sanatlar.u04.k03",
+          "to": "s11.gorsel_sanatlar.u04.k04",
+          "weight": 0.6
+        },
+        {
+          "from": "s11.gorsel_sanatlar.u04.k04",
+          "to": "s11.gorsel_sanatlar.u04.k05",
+          "weight": 0.6
+        },
+        {
+          "from": "s11.gorsel_sanatlar.u04.k05",
+          "to": "s11.gorsel_sanatlar.u04.k06",
+          "weight": 0.6
+        },
+        {
+          "from": "s11.gorsel_sanatlar.u04.k06",
+          "to": "s11.gorsel_sanatlar.u04.k07",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "GS.11.4.1",
+          "metin": "Ambalaj tasarım taslağı oluşturabilme"
+        },
+        {
+          "kod": "GS.11.4.2",
+          "metin": "Artırılmış gerçeklik uygulama taslağı oluşturabilme"
+        },
+        {
+          "kod": "GS.11.4.3",
+          "metin": "Özgün baskı resim tasarlayabilme"
+        },
+        {
+          "kod": "GS.11.4.4",
+          "metin": "Özgün baskı resim oluşturabilme"
+        },
+        {
+          "kod": "GS.11.4.5",
+          "metin": "Işık gölge düzenlemeleri tasarlayabilme"
+        },
+        {
+          "kod": "GS.11.4.6",
+          "metin": "Işık gölge düzenlemeleri oluşturabilme"
+        },
+        {
+          "kod": "GS.11.4.7",
+          "metin": "Animasyon karakteri taslağı oluşturabilme"
+        }
+      ]
+    }
+  ],
+  "dis_onkosullar": [],
+  "zorunlu": false,
+  "not": "PDF metniyle eşleştirilen taslak. Konu sırası ve kapsamı öğretmen incelemesi bekliyor."
+}

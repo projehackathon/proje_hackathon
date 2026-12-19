@@ -1,0 +1,318 @@
+{
+  "schema_version": "1.0.0",
+  "sinif": 1,
+  "ders_id": "gorsel_sanatlar",
+  "ders_adi": "Görsel Sanatlar",
+  "durum": "taslak_llm",
+  "program": {
+    "ad": "Görsel Sanatlar Dersi Öğretim Programı",
+    "kaynak_url": "https://tymm.meb.gov.tr/assets/pdf/gorsel-sanatlar-ogretim-programi-temel-egitim.pdf"
+  },
+  "uniteler": [
+    {
+      "id": "s01.gorsel_sanatlar.u01",
+      "sira": 1,
+      "ad": "HAYAT VE SANAT",
+      "konular": [
+        {
+          "id": "s01.gorsel_sanatlar.u01.k01",
+          "ad": "Çevresindeki nesnelerin renklerini ve geometrik şekillerini algılayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "GS.1.1.1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s01.gorsel_sanatlar.u01.k02",
+          "ad": "Farklı renkler ve geometrik şekillerdeki doğal ve yapay malzemelerle kolaj yapabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "GS.1.1.2"
+          ],
+          "kazanim_indeksi": 1
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s01.gorsel_sanatlar.u01.k01",
+          "to": "s01.gorsel_sanatlar.u01.k02",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "GS.1.1.1",
+          "metin": "Çevresindeki nesnelerin renklerini ve geometrik şekillerini algılayabilme"
+        },
+        {
+          "kod": "GS.1.1.2",
+          "metin": "Farklı renkler ve geometrik şekillerdeki doğal ve yapay malzemelerle kolaj yapabilme"
+        }
+      ]
+    },
+    {
+      "id": "s01.gorsel_sanatlar.u02",
+      "sira": 2,
+      "ad": "SANATIN GÖRSEL DİLİ",
+      "konular": [
+        {
+          "id": "s01.gorsel_sanatlar.u02.k01",
+          "ad": "Görsel işaret ve sembollerdeki mesajları okuyabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "GS.1.2.1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s01.gorsel_sanatlar.u02.k02",
+          "ad": "Renkleri, şekilleri ve sembolleri kullanarak çevreye ilişkin bilgilendirici levha yapabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "GS.1.2.2"
+          ],
+          "kazanim_indeksi": 1
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s01.gorsel_sanatlar.u02.k01",
+          "to": "s01.gorsel_sanatlar.u02.k02",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "GS.1.2.1",
+          "metin": "Görsel işaret ve sembollerdeki mesajları okuyabilme"
+        },
+        {
+          "kod": "GS.1.2.2",
+          "metin": "Renkleri, şekilleri ve sembolleri kullanarak çevreye ilişkin bilgilendirici levha yapabilme"
+        }
+      ]
+    },
+    {
+      "id": "s01.gorsel_sanatlar.u03",
+      "sira": 3,
+      "ad": "SANATÇILAR VE ESERLERİ",
+      "konular": [
+        {
+          "id": "s01.gorsel_sanatlar.u03.k01",
+          "ad": "Çağdaş Türk resim sanatında peyzaj temalı eserleri inceleyebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "GS.1.3.1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s01.gorsel_sanatlar.u03.k02",
+          "ad": "Renk ve şekil tekrarlarıyla doğa izlenimlerini yansıtan peyzaj yapabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "GS.1.3.2"
+          ],
+          "kazanim_indeksi": 1
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s01.gorsel_sanatlar.u03.k01",
+          "to": "s01.gorsel_sanatlar.u03.k02",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "GS.1.3.1",
+          "metin": "Çağdaş Türk resim sanatında peyzaj temalı eserleri inceleyebilme"
+        },
+        {
+          "kod": "GS.1.3.2",
+          "metin": "Renk ve şekil tekrarlarıyla doğa izlenimlerini yansıtan peyzaj yapabilme"
+        }
+      ]
+    },
+    {
+      "id": "s01.gorsel_sanatlar.u04",
+      "sira": 4,
+      "ad": "ÇİZİM VE GÖRSEL İFADE",
+      "konular": [
+        {
+          "id": "s01.gorsel_sanatlar.u04.k01",
+          "ad": "Temel çizgi türlerini kullanarak serbest çizim yapabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "GS.1.4.1"
+          ],
+          "kazanim_indeksi": 0
+        }
+      ],
+      "onkosullar": [],
+      "kazanimlar": [
+        {
+          "kod": "GS.1.4.1",
+          "metin": "Temel çizgi türlerini kullanarak serbest çizim yapabilme"
+        }
+      ]
+    },
+    {
+      "id": "s01.gorsel_sanatlar.u05",
+      "sira": 5,
+      "ad": "RENK VE ESTETİK",
+      "konular": [
+        {
+          "id": "s01.gorsel_sanatlar.u05.k01",
+          "ad": "Büyük-küçük şekiller ve renklerle resim yapabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "GS.1.5.1"
+          ],
+          "kazanim_indeksi": 0
+        }
+      ],
+      "onkosullar": [],
+      "kazanimlar": [
+        {
+          "kod": "GS.1.5.1",
+          "metin": "Büyük-küçük şekiller ve renklerle resim yapabilme"
+        }
+      ]
+    },
+    {
+      "id": "s01.gorsel_sanatlar.u06",
+      "sira": 6,
+      "ad": "MİLLÎ DEĞERLER VE SANAT",
+      "konular": [
+        {
+          "id": "s01.gorsel_sanatlar.u06.k01",
+          "ad": "23 Nisan Ulusal Egemenlik ve Çocuk Bayramı’nın önemine ilişkin düşüncelerini yansıtan renkli resim yapabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "GS.1.6.1"
+          ],
+          "kazanim_indeksi": 0
+        }
+      ],
+      "onkosullar": [],
+      "kazanimlar": [
+        {
+          "kod": "GS.1.6.1",
+          "metin": "23 Nisan Ulusal Egemenlik ve Çocuk Bayramı’nın önemine ilişkin düşüncelerini yansıtan renkli resim yapabilme"
+        }
+      ]
+    },
+    {
+      "id": "s01.gorsel_sanatlar.u07",
+      "sira": 7,
+      "ad": "MÜZE VE KÜLTÜR",
+      "konular": [
+        {
+          "id": "s01.gorsel_sanatlar.u07.k01",
+          "ad": "Tabiat tarihi müzesi koleksiyonunu sınıflandırabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "GS.1.7.1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s01.gorsel_sanatlar.u07.k02",
+          "ad": "Okulunda tabiat tarihi müzesi yapabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "GS.1.7.2"
+          ],
+          "kazanim_indeksi": 1
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s01.gorsel_sanatlar.u07.k01",
+          "to": "s01.gorsel_sanatlar.u07.k02",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "GS.1.7.1",
+          "metin": "Tabiat tarihi müzesi koleksiyonunu sınıflandırabilme"
+        },
+        {
+          "kod": "GS.1.7.2",
+          "metin": "Okulunda tabiat tarihi müzesi yapabilme"
+        }
+      ]
+    }
+  ],
+  "dis_onkosullar": [],
+  "not": "PDF metniyle eşleştirilen taslak. Konu sırası ve kapsamı öğretmen incelemesi bekliyor."
+}

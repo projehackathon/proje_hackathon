@@ -1,0 +1,293 @@
+{
+  "schema_version": "1.0.0",
+  "sinif": 7,
+  "ders_id": "gorsel_sanatlar",
+  "ders_adi": "Görsel Sanatlar",
+  "durum": "taslak_llm",
+  "program": {
+    "ad": "Görsel Sanatlar Dersi Öğretim Programı",
+    "kaynak_url": "https://tymm.meb.gov.tr/assets/pdf/gorsel-sanatlar-ogretim-programi-temel-egitim.pdf"
+  },
+  "uniteler": [
+    {
+      "id": "s07.gorsel_sanatlar.u01",
+      "sira": 1,
+      "ad": "HAYAT VE SANAT",
+      "konular": [
+        {
+          "id": "s07.gorsel_sanatlar.u01.k01",
+          "ad": "Toplum ve çevre bağlamında renk, doku ve biçim ilişkilerini kurarak biyofilik yapabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "GS.7.1.1"
+          ],
+          "kazanim_indeksi": 0
+        }
+      ],
+      "onkosullar": [],
+      "kazanimlar": [
+        {
+          "kod": "GS.7.1.1",
+          "metin": "Toplum ve çevre bağlamında renk, doku ve biçim ilişkilerini kurarak biyofilik yapabilme"
+        }
+      ]
+    },
+    {
+      "id": "s07.gorsel_sanatlar.u02",
+      "sira": 2,
+      "ad": "SANATIN GÖRSEL DİLİ",
+      "konular": [
+        {
+          "id": "s07.gorsel_sanatlar.u02.k01",
+          "ad": "Tasarım ürünleri ve logolardaki göstergelerin mesajlarını okuyabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "GS.7.2.1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s07.gorsel_sanatlar.u02.k02",
+          "ad": "Stilizasyon ve deformasyon tekniklerini kullanarak seçilen temaya uygun logo veya amblem yapabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "GS.7.2.2"
+          ],
+          "kazanim_indeksi": 1
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s07.gorsel_sanatlar.u02.k01",
+          "to": "s07.gorsel_sanatlar.u02.k02",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "GS.7.2.1",
+          "metin": "Tasarım ürünleri ve logolardaki göstergelerin mesajlarını okuyabilme"
+        },
+        {
+          "kod": "GS.7.2.2",
+          "metin": "Stilizasyon ve deformasyon tekniklerini kullanarak seçilen temaya uygun logo veya amblem yapabilme"
+        }
+      ]
+    },
+    {
+      "id": "s07.gorsel_sanatlar.u03",
+      "sira": 3,
+      "ad": "SANATÇILAR VE ESERLERİ",
+      "konular": [
+        {
+          "id": "s07.gorsel_sanatlar.u03.k01",
+          "ad": "Çağdaş Türk resim sanatındaki izlenimci eserleri inceleyebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "GS.7.3.1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s07.gorsel_sanatlar.u03.k02",
+          "ad": "Doğa izlenimleri yansıtan resim yapabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "GS.7.3.2"
+          ],
+          "kazanim_indeksi": 1
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s07.gorsel_sanatlar.u03.k01",
+          "to": "s07.gorsel_sanatlar.u03.k02",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "GS.7.3.1",
+          "metin": "Çağdaş Türk resim sanatındaki izlenimci eserleri inceleyebilme"
+        },
+        {
+          "kod": "GS.7.3.2",
+          "metin": "Doğa izlenimleri yansıtan resim yapabilme"
+        }
+      ]
+    },
+    {
+      "id": "s07.gorsel_sanatlar.u04",
+      "sira": 4,
+      "ad": "ÇİZİM VE GÖRSEL İFADE",
+      "konular": [
+        {
+          "id": "s07.gorsel_sanatlar.u04.k01",
+          "ad": "Perspektif kurallarına uygun iç mekân çizimi yapabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "GS.7.4.1"
+          ],
+          "kazanim_indeksi": 0
+        }
+      ],
+      "onkosullar": [],
+      "kazanimlar": [
+        {
+          "kod": "GS.7.4.1",
+          "metin": "Perspektif kurallarına uygun iç mekân çizimi yapabilme"
+        }
+      ]
+    },
+    {
+      "id": "s07.gorsel_sanatlar.u05",
+      "sira": 5,
+      "ad": "RENK VE ESTETİK",
+      "konular": [
+        {
+          "id": "s07.gorsel_sanatlar.u05.k01",
+          "ad": "Mekân ile natürmortu birleştiren renkli resim yapabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "GS.7.5.1"
+          ],
+          "kazanim_indeksi": 0
+        }
+      ],
+      "onkosullar": [],
+      "kazanimlar": [
+        {
+          "kod": "GS.7.5.1",
+          "metin": "Mekân ile natürmortu birleştiren renkli resim yapabilme"
+        }
+      ]
+    },
+    {
+      "id": "s07.gorsel_sanatlar.u06",
+      "sira": 6,
+      "ad": "MİLLÎ DEĞERLER VE SANAT",
+      "konular": [
+        {
+          "id": "s07.gorsel_sanatlar.u06.k01",
+          "ad": "Dünya çocuklarına yönelik barış ve dostluk mesajlarını yansıtan sanatsal üretim yapabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "GS.7.6.1"
+          ],
+          "kazanim_indeksi": 0
+        }
+      ],
+      "onkosullar": [],
+      "kazanimlar": [
+        {
+          "kod": "GS.7.6.1",
+          "metin": "Dünya çocuklarına yönelik barış ve dostluk mesajlarını yansıtan sanatsal üretim yapabilme"
+        }
+      ]
+    },
+    {
+      "id": "s07.gorsel_sanatlar.u07",
+      "sira": 7,
+      "ad": "MÜZE VE KÜLTÜR",
+      "konular": [
+        {
+          "id": "s07.gorsel_sanatlar.u07.k01",
+          "ad": "Türk müzeciliğine ilişkin bilgi toplayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "GS.7.7.1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s07.gorsel_sanatlar.u07.k02",
+          "ad": "Dijital araçları kullanarak sanal müze yapabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "GS.7.7.2"
+          ],
+          "kazanim_indeksi": 1
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s07.gorsel_sanatlar.u07.k01",
+          "to": "s07.gorsel_sanatlar.u07.k02",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "GS.7.7.1",
+          "metin": "Türk müzeciliğine ilişkin bilgi toplayabilme"
+        },
+        {
+          "kod": "GS.7.7.2",
+          "metin": "Dijital araçları kullanarak sanal müze yapabilme"
+        }
+      ]
+    }
+  ],
+  "dis_onkosullar": [],
+  "not": "PDF metniyle eşleştirilen taslak. Konu sırası ve kapsamı öğretmen incelemesi bekliyor."
+}

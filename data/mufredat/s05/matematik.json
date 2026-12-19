@@ -1,0 +1,555 @@
+{
+  "schema_version": "1.0.0",
+  "sinif": 5,
+  "ders_id": "matematik",
+  "ders_adi": "Matematik",
+  "durum": "taslak_llm",
+  "program": {
+    "ad": "Matematik Dersi Öğretim Programı",
+    "kaynak_url": "https://tymm.meb.gov.tr/assets/pdf/ortaokul-matematik-dersi_20260902_111111_630.pdf"
+  },
+  "uniteler": [
+    {
+      "id": "s05.matematik.u01",
+      "sira": 1,
+      "ad": "SAYILAR VE NİCELİKLER (2)",
+      "konular": [
+        {
+          "id": "s05.matematik.u01.k01",
+          "ad": "Gerçek yaşam durumlarına karşılık gelen kesirleri farklı biçimlerde temsil edebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "MAT.5.1.3"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s05.matematik.u01.k02",
+          "ad": "Farklı gösterimlerle ifade edilen kesirlerin karşılaştırılmasına yönelik çıkarım yapabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "MAT.5.1.4"
+          ],
+          "kazanim_indeksi": 1
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s05.matematik.u01.k01",
+          "to": "s05.matematik.u01.k02",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "MAT.5.1.3",
+          "metin": "Gerçek yaşam durumlarına karşılık gelen kesirleri farklı biçimlerde temsil edebilme"
+        },
+        {
+          "kod": "MAT.5.1.4",
+          "metin": "Farklı gösterimlerle ifade edilen kesirlerin karşılaştırılmasına yönelik çıkarım yapabilme"
+        }
+      ]
+    },
+    {
+      "id": "s05.matematik.u02",
+      "sira": 2,
+      "ad": "İŞLEMLERLE CEBİRSEL DÜŞÜNME",
+      "konular": [
+        {
+          "id": "s05.matematik.u02.k01",
+          "ad": "Eşitliğin korunumuna ve işlem özelliklerine yönelik çıkarım yapabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "MAT.5.2.1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s05.matematik.u02.k02",
+          "ad": "Karşılaştığı günlük hayat ya da matematiksel durumlarda işlem önceliğini yorumlayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "MAT.5.2.2"
+          ],
+          "kazanim_indeksi": 1
+        },
+        {
+          "id": "s05.matematik.u02.k03",
+          "ad": "Sayı ve şekil örüntülerinin kuralına ilişkin muhakeme yapabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "MAT.5.2.3"
+          ],
+          "kazanim_indeksi": 2
+        },
+        {
+          "id": "s05.matematik.u02.k04",
+          "ad": "Temel aritmetik işlem içeren durumlardaki algoritmaları yorumlayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "MAT.5.2.4"
+          ],
+          "kazanim_indeksi": 3
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s05.matematik.u02.k01",
+          "to": "s05.matematik.u02.k02",
+          "weight": 0.6
+        },
+        {
+          "from": "s05.matematik.u02.k02",
+          "to": "s05.matematik.u02.k03",
+          "weight": 0.6
+        },
+        {
+          "from": "s05.matematik.u02.k03",
+          "to": "s05.matematik.u02.k04",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "MAT.5.2.1",
+          "metin": "Eşitliğin korunumuna ve işlem özelliklerine yönelik çıkarım yapabilme"
+        },
+        {
+          "kod": "MAT.5.2.2",
+          "metin": "Karşılaştığı günlük hayat ya da matematiksel durumlarda işlem önceliğini yorumlayabilme"
+        },
+        {
+          "kod": "MAT.5.2.3",
+          "metin": "Sayı ve şekil örüntülerinin kuralına ilişkin muhakeme yapabilme"
+        },
+        {
+          "kod": "MAT.5.2.4",
+          "metin": "Temel aritmetik işlem içeren durumlardaki algoritmaları yorumlayabilme"
+        }
+      ]
+    },
+    {
+      "id": "s05.matematik.u03",
+      "sira": 3,
+      "ad": "GEOMETRİK ŞEKİLLER",
+      "konular": [
+        {
+          "id": "s05.matematik.u03.k01",
+          "ad": "Temel geometrik çizimler için matematiksel araç ve teknolojiden yararlanabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "MAT.5.3.1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s05.matematik.u03.k02",
+          "ad": "Temel geometrik çizimlere dayalı deneyimlerini yansıtabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "MAT.5.3.2"
+          ],
+          "kazanim_indeksi": 1
+        },
+        {
+          "id": "s05.matematik.u03.k03",
+          "ad": "Açıları ölçmek için matematiksel araç ve teknolojiden yararlanabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "MAT.5.3.3"
+          ],
+          "kazanim_indeksi": 2
+        },
+        {
+          "id": "s05.matematik.u03.k04",
+          "ad": "Düzlemde iki veya üç doğrunun birbirine göre durumuna bağlı olarak oluşabilecek açılara dair çıkarım yapabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "MAT.5.3.4"
+          ],
+          "kazanim_indeksi": 3
+        },
+        {
+          "id": "s05.matematik.u03.k05",
+          "ad": "Çokgenleri düzlemde ardışık olarak kesişen doğruların oluşturduğu kapalı şekiller olarak yorumlayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "MAT.5.3.5"
+          ],
+          "kazanim_indeksi": 4
+        },
+        {
+          "id": "s05.matematik.u03.k06",
+          "ad": "Çokgenlerin özellikleri ile ilgili edindiği deneyimleri yansıtabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "MAT.5.3.6"
+          ],
+          "kazanim_indeksi": 5
+        },
+        {
+          "id": "s05.matematik.u03.k07",
+          "ad": "Matematiksel araç ve teknoloji yardımıyla düzlemde iki noktada kesişen çember çiftinin merkezleri ve kesişim noktalarından biri ile inşa edilen üçgenlerin kenar özelliklerine yönelik çıkarım yapabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "MAT.5.3.7"
+          ],
+          "kazanim_indeksi": 6
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s05.matematik.u03.k01",
+          "to": "s05.matematik.u03.k02",
+          "weight": 0.6
+        },
+        {
+          "from": "s05.matematik.u03.k02",
+          "to": "s05.matematik.u03.k03",
+          "weight": 0.6
+        },
+        {
+          "from": "s05.matematik.u03.k03",
+          "to": "s05.matematik.u03.k04",
+          "weight": 0.6
+        },
+        {
+          "from": "s05.matematik.u03.k04",
+          "to": "s05.matematik.u03.k05",
+          "weight": 0.6
+        },
+        {
+          "from": "s05.matematik.u03.k05",
+          "to": "s05.matematik.u03.k06",
+          "weight": 0.6
+        },
+        {
+          "from": "s05.matematik.u03.k06",
+          "to": "s05.matematik.u03.k07",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "MAT.5.3.1",
+          "metin": "Temel geometrik çizimler için matematiksel araç ve teknolojiden yararlanabilme"
+        },
+        {
+          "kod": "MAT.5.3.2",
+          "metin": "Temel geometrik çizimlere dayalı deneyimlerini yansıtabilme"
+        },
+        {
+          "kod": "MAT.5.3.3",
+          "metin": "Açıları ölçmek için matematiksel araç ve teknolojiden yararlanabilme"
+        },
+        {
+          "kod": "MAT.5.3.4",
+          "metin": "Düzlemde iki veya üç doğrunun birbirine göre durumuna bağlı olarak oluşabilecek açılara dair çıkarım yapabilme"
+        },
+        {
+          "kod": "MAT.5.3.5",
+          "metin": "Çokgenleri düzlemde ardışık olarak kesişen doğruların oluşturduğu kapalı şekiller olarak yorumlayabilme"
+        },
+        {
+          "kod": "MAT.5.3.6",
+          "metin": "Çokgenlerin özellikleri ile ilgili edindiği deneyimleri yansıtabilme"
+        },
+        {
+          "kod": "MAT.5.3.7",
+          "metin": "Matematiksel araç ve teknoloji yardımıyla düzlemde iki noktada kesişen çember çiftinin merkezleri ve kesişim noktalarından biri ile inşa edilen üçgenlerin kenar özelliklerine yönelik çıkarım yapabilme"
+        }
+      ]
+    },
+    {
+      "id": "s05.matematik.u04",
+      "sira": 4,
+      "ad": "GEOMETRİK NİCELİKLER",
+      "konular": [
+        {
+          "id": "s05.matematik.u04.k01",
+          "ad": "Kenar uzunlukları doğal sayı olan bir dikdörtgenin çevre uzunluğu verildiğinde kenar uzunluklarını yorumlayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "MAT.5.4.1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s05.matematik.u04.k02",
+          "ad": "Birim karelerden yola çıkarak dikdörtgenin alanını değerlendirebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "MAT.5.4.2"
+          ],
+          "kazanim_indeksi": 1
+        },
+        {
+          "id": "s05.matematik.u04.k03",
+          "ad": "Kenar uzunlukları doğal sayı olan bir dikdörtgenin alanının ölçüsü verildiğinde çevre uzunluğunu, çevre uzunluğu verildiğinde alanını yorumlayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "MAT.5.4.3"
+          ],
+          "kazanim_indeksi": 2
+        },
+        {
+          "id": "s05.matematik.u04.k04",
+          "ad": "Dikdörtgenin çevre uzunluğu ve alanı ile ilgili problemleri çözebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "MAT.5.4.4"
+          ],
+          "kazanim_indeksi": 3
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s05.matematik.u04.k01",
+          "to": "s05.matematik.u04.k02",
+          "weight": 0.6
+        },
+        {
+          "from": "s05.matematik.u04.k02",
+          "to": "s05.matematik.u04.k03",
+          "weight": 0.6
+        },
+        {
+          "from": "s05.matematik.u04.k03",
+          "to": "s05.matematik.u04.k04",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "MAT.5.4.1",
+          "metin": "Kenar uzunlukları doğal sayı olan bir dikdörtgenin çevre uzunluğu verildiğinde kenar uzunluklarını yorumlayabilme"
+        },
+        {
+          "kod": "MAT.5.4.2",
+          "metin": "Birim karelerden yola çıkarak dikdörtgenin alanını değerlendirebilme"
+        },
+        {
+          "kod": "MAT.5.4.3",
+          "metin": "Kenar uzunlukları doğal sayı olan bir dikdörtgenin alanının ölçüsü verildiğinde çevre uzunluğunu, çevre uzunluğu verildiğinde alanını yorumlayabilme"
+        },
+        {
+          "kod": "MAT.5.4.4",
+          "metin": "Dikdörtgenin çevre uzunluğu ve alanı ile ilgili problemleri çözebilme"
+        }
+      ]
+    },
+    {
+      "id": "s05.matematik.u05",
+      "sira": 5,
+      "ad": "İSTATİSTİKSEL ARAŞTIRMA SÜRECİ",
+      "konular": [
+        {
+          "id": "s05.matematik.u05.k01",
+          "ad": "Kategorik veri ile çalışabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "MAT.5.5.1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s05.matematik.u05.k02",
+          "ad": "Başkaları tarafından oluşturulan kategorik veriye dayalı istatistiksel sonuç veya yorumları tartışabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "MAT.5.5.2"
+          ],
+          "kazanim_indeksi": 1
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s05.matematik.u05.k01",
+          "to": "s05.matematik.u05.k02",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "MAT.5.5.1",
+          "metin": "Kategorik veri ile çalışabilme"
+        },
+        {
+          "kod": "MAT.5.5.2",
+          "metin": "Başkaları tarafından oluşturulan kategorik veriye dayalı istatistiksel sonuç veya yorumları tartışabilme"
+        }
+      ]
+    },
+    {
+      "id": "s05.matematik.u06",
+      "sira": 6,
+      "ad": "VERİDEN OLASILIĞA",
+      "konular": [
+        {
+          "id": "s05.matematik.u06.k01",
+          "ad": "Herhangi bir olayın olasılığının 0 (imkânsız) ile 1 (kesin) arasında (0 ve 1 dâhil) olduğunu (olasılık spektrumu) yorumlayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "MAT.5.6.1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s05.matematik.u06.k02",
+          "ad": "Olayları az ya da çok olasılıklı şeklinde yapılandırabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "MAT.5.6.2"
+          ],
+          "kazanim_indeksi": 1
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s05.matematik.u06.k01",
+          "to": "s05.matematik.u06.k02",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "MAT.5.6.1",
+          "metin": "Herhangi bir olayın olasılığının 0 (imkânsız) ile 1 (kesin) arasında (0 ve 1 dâhil) olduğunu (olasılık spektrumu) yorumlayabilme"
+        },
+        {
+          "kod": "MAT.5.6.2",
+          "metin": "Olayları az ya da çok olasılıklı şeklinde yapılandırabilme"
+        }
+      ]
+    }
+  ],
+  "dis_onkosullar": [],
+  "not": "PDF metniyle eşleştirilen taslak. Konu sırası ve kapsamı öğretmen incelemesi bekliyor."
+}

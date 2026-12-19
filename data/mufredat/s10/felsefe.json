@@ -1,0 +1,301 @@
+{
+  "schema_version": "1.0.0",
+  "sinif": 10,
+  "ders_id": "felsefe",
+  "ders_adi": "Felsefe",
+  "durum": "taslak_llm",
+  "program": {
+    "ad": "Felsefe Dersi Öğretim Programı",
+    "kaynak_url": "https://tymm.meb.gov.tr/assets/pdf/felsefe-dersi_20260819_142831_736.pdf"
+  },
+  "uniteler": [
+    {
+      "id": "s10.felsefe.u01",
+      "sira": 1,
+      "ad": "FELSEFENİN DOĞASI",
+      "konular": [
+        {
+          "id": "s10.felsefe.u01.k01",
+          "ad": "Felsefenin anlamını, gelişim sürecini ve işlevini sorgulayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "FEL.10.1.1"
+          ],
+          "kazanim_indeksi": 0
+        }
+      ],
+      "onkosullar": [],
+      "kazanimlar": [
+        {
+          "kod": "FEL.10.1.1",
+          "metin": "Felsefenin anlamını, gelişim sürecini ve işlevini sorgulayabilme"
+        }
+      ]
+    },
+    {
+      "id": "s10.felsefe.u02",
+      "sira": 2,
+      "ad": "FELSEFE, MANTIK VE ARGÜMANTASYON",
+      "konular": [
+        {
+          "id": "s10.felsefe.u02.k01",
+          "ad": "Düşünme ve dil ilişkisini yapılandırabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "FEL.10.2.1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s10.felsefe.u02.k02",
+          "ad": "Mantığın temel kavramlarını ve argümantasyon sürecini yorumlayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "FEL.10.2.2"
+          ],
+          "kazanim_indeksi": 1
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s10.felsefe.u02.k01",
+          "to": "s10.felsefe.u02.k02",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "FEL.10.2.1",
+          "metin": "Düşünme ve dil ilişkisini yapılandırabilme"
+        },
+        {
+          "kod": "FEL.10.2.2",
+          "metin": "Mantığın temel kavramlarını ve argümantasyon sürecini yorumlayabilme"
+        }
+      ]
+    },
+    {
+      "id": "s10.felsefe.u03",
+      "sira": 3,
+      "ad": "VARLIK FELSEFESİ",
+      "konular": [
+        {
+          "id": "s10.felsefe.u03.k01",
+          "ad": "Varlık felsefesinin konusunu, kavramlarını ve problemlerini muhakeme edebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "FEL.10.3.1"
+          ],
+          "kazanim_indeksi": 0
+        }
+      ],
+      "onkosullar": [],
+      "kazanimlar": [
+        {
+          "kod": "FEL.10.3.1",
+          "metin": "Varlık felsefesinin konusunu, kavramlarını ve problemlerini muhakeme edebilme"
+        }
+      ]
+    },
+    {
+      "id": "s10.felsefe.u04",
+      "sira": 4,
+      "ad": "BİLGİ FELSEFESİ",
+      "konular": [
+        {
+          "id": "s10.felsefe.u04.k01",
+          "ad": "Bilgi felsefesinin konusunu, kavramlarını ve problemlerini muhakeme edebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "FEL.10.4.1"
+          ],
+          "kazanim_indeksi": 0
+        }
+      ],
+      "onkosullar": [],
+      "kazanimlar": [
+        {
+          "kod": "FEL.10.4.1",
+          "metin": "Bilgi felsefesinin konusunu, kavramlarını ve problemlerini muhakeme edebilme"
+        }
+      ]
+    },
+    {
+      "id": "s10.felsefe.u05",
+      "sira": 5,
+      "ad": "AHLAK FELSEFESİ",
+      "konular": [
+        {
+          "id": "s10.felsefe.u05.k01",
+          "ad": "Ahlak felsefesinin konusunu, kavramlarını ve problemlerini muhakeme edebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "FEL.10.5.1"
+          ],
+          "kazanim_indeksi": 0
+        }
+      ],
+      "onkosullar": [],
+      "kazanimlar": [
+        {
+          "kod": "FEL.10.5.1",
+          "metin": "Ahlak felsefesinin konusunu, kavramlarını ve problemlerini muhakeme edebilme"
+        }
+      ]
+    },
+    {
+      "id": "s10.felsefe.u06",
+      "sira": 6,
+      "ad": "ESTETİK VE SANAT FELSEFESİ",
+      "konular": [
+        {
+          "id": "s10.felsefe.u06.k01",
+          "ad": "Estetik ve sanat felsefesinin konusunu, kavramlarını ve problemlerini muhakeme edebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "FEL.10.6.1"
+          ],
+          "kazanim_indeksi": 0
+        }
+      ],
+      "onkosullar": [],
+      "kazanimlar": [
+        {
+          "kod": "FEL.10.6.1",
+          "metin": "Estetik ve sanat felsefesinin konusunu, kavramlarını ve problemlerini muhakeme edebilme"
+        }
+      ]
+    },
+    {
+      "id": "s10.felsefe.u07",
+      "sira": 7,
+      "ad": "SİYASET FELSEFESİ",
+      "konular": [
+        {
+          "id": "s10.felsefe.u07.k01",
+          "ad": "Siyaset felsefesinin konusunu, kavramlarını ve problemlerini muhakeme edebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "FEL.10.7.1"
+          ],
+          "kazanim_indeksi": 0
+        }
+      ],
+      "onkosullar": [],
+      "kazanimlar": [
+        {
+          "kod": "FEL.10.7.1",
+          "metin": "Siyaset felsefesinin konusunu, kavramlarını ve problemlerini muhakeme edebilme"
+        }
+      ]
+    },
+    {
+      "id": "s10.felsefe.u08",
+      "sira": 8,
+      "ad": "DİN FELSEFESİ",
+      "konular": [
+        {
+          "id": "s10.felsefe.u08.k01",
+          "ad": "Din felsefesinin konusunu, kavramlarını ve problemlerini muhakeme edebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "FEL.10.8.1"
+          ],
+          "kazanim_indeksi": 0
+        }
+      ],
+      "onkosullar": [],
+      "kazanimlar": [
+        {
+          "kod": "FEL.10.8.1",
+          "metin": "Din felsefesinin konusunu, kavramlarını ve problemlerini muhakeme edebilme"
+        }
+      ]
+    },
+    {
+      "id": "s10.felsefe.u09",
+      "sira": 9,
+      "ad": "BİLİM FELSEFESİ",
+      "konular": [
+        {
+          "id": "s10.felsefe.u09.k01",
+          "ad": "Bilim felsefesinin konusunu, kavramlarını ve problemlerini muhakeme edebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "FEL.10.9.1"
+          ],
+          "kazanim_indeksi": 0
+        }
+      ],
+      "onkosullar": [],
+      "kazanimlar": [
+        {
+          "kod": "FEL.10.9.1",
+          "metin": "Bilim felsefesinin konusunu, kavramlarını ve problemlerini muhakeme edebilme"
+        }
+      ]
+    }
+  ],
+  "dis_onkosullar": [],
+  "not": "PDF metniyle eşleştirilen taslak. Konu sırası ve kapsamı öğretmen incelemesi bekliyor."
+}

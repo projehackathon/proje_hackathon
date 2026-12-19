@@ -1,0 +1,318 @@
+{
+  "schema_version": "1.0.0",
+  "sinif": 4,
+  "ders_id": "gorsel_sanatlar",
+  "ders_adi": "Görsel Sanatlar",
+  "durum": "taslak_llm",
+  "program": {
+    "ad": "Görsel Sanatlar Dersi Öğretim Programı",
+    "kaynak_url": "https://tymm.meb.gov.tr/assets/pdf/gorsel-sanatlar-ogretim-programi-temel-egitim.pdf"
+  },
+  "uniteler": [
+    {
+      "id": "s04.gorsel_sanatlar.u01",
+      "sira": 1,
+      "ad": "HAYAT VE SANAT",
+      "konular": [
+        {
+          "id": "s04.gorsel_sanatlar.u01.k01",
+          "ad": "Doğadaki ve sanat eserlerindeki ton dağılımını algılayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "GS.4.1.1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s04.gorsel_sanatlar.u01.k02",
+          "ad": "Canlıların korunmasına ilişkin düşüncelerine yönelik sanatsal üretim yapabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "GS.4.1.2"
+          ],
+          "kazanim_indeksi": 1
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s04.gorsel_sanatlar.u01.k01",
+          "to": "s04.gorsel_sanatlar.u01.k02",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "GS.4.1.1",
+          "metin": "Doğadaki ve sanat eserlerindeki ton dağılımını algılayabilme"
+        },
+        {
+          "kod": "GS.4.1.2",
+          "metin": "Canlıların korunmasına ilişkin düşüncelerine yönelik sanatsal üretim yapabilme"
+        }
+      ]
+    },
+    {
+      "id": "s04.gorsel_sanatlar.u02",
+      "sira": 2,
+      "ad": "SANATIN GÖRSEL DİLİ",
+      "konular": [
+        {
+          "id": "s04.gorsel_sanatlar.u02.k01",
+          "ad": "Sanat eserlerinde yer alan kültürel ve yerel göstergelerin mesajlarını okuyabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "GS.4.2.1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s04.gorsel_sanatlar.u02.k02",
+          "ad": "Kültürel ve yerel motiflerle resim yapabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "GS.4.2.2"
+          ],
+          "kazanim_indeksi": 1
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s04.gorsel_sanatlar.u02.k01",
+          "to": "s04.gorsel_sanatlar.u02.k02",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "GS.4.2.1",
+          "metin": "Sanat eserlerinde yer alan kültürel ve yerel göstergelerin mesajlarını okuyabilme"
+        },
+        {
+          "kod": "GS.4.2.2",
+          "metin": "Kültürel ve yerel motiflerle resim yapabilme"
+        }
+      ]
+    },
+    {
+      "id": "s04.gorsel_sanatlar.u03",
+      "sira": 3,
+      "ad": "SANATÇILAR VE ESERLERİ",
+      "konular": [
+        {
+          "id": "s04.gorsel_sanatlar.u03.k01",
+          "ad": "Çağdaş Türk heykel sanatındaki figüratif eserleri inceleyebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "GS.4.3.1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s04.gorsel_sanatlar.u03.k02",
+          "ad": "Türkiye’ye özgü bitki ve hayvan türlerini yansıtan üç boyutlu figüratif heykel yapabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "GS.4.3.2"
+          ],
+          "kazanim_indeksi": 1
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s04.gorsel_sanatlar.u03.k01",
+          "to": "s04.gorsel_sanatlar.u03.k02",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "GS.4.3.1",
+          "metin": "Çağdaş Türk heykel sanatındaki figüratif eserleri inceleyebilme"
+        },
+        {
+          "kod": "GS.4.3.2",
+          "metin": "Türkiye’ye özgü bitki ve hayvan türlerini yansıtan üç boyutlu figüratif heykel yapabilme"
+        }
+      ]
+    },
+    {
+      "id": "s04.gorsel_sanatlar.u04",
+      "sira": 4,
+      "ad": "ÇİZİM VE GÖRSEL İFADE",
+      "konular": [
+        {
+          "id": "s04.gorsel_sanatlar.u04.k01",
+          "ad": "Açık, orta ve koyu değerlerle desen yapabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "GS.4.4.1"
+          ],
+          "kazanim_indeksi": 0
+        }
+      ],
+      "onkosullar": [],
+      "kazanimlar": [
+        {
+          "kod": "GS.4.4.1",
+          "metin": "Açık, orta ve koyu değerlerle desen yapabilme"
+        }
+      ]
+    },
+    {
+      "id": "s04.gorsel_sanatlar.u05",
+      "sira": 5,
+      "ad": "RENK VE ESTETİK",
+      "konular": [
+        {
+          "id": "s04.gorsel_sanatlar.u05.k01",
+          "ad": "Nesnelerdeki kademeli ton geçişlerini yansıtan tek renkli natürmort yapabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "GS.4.5.1"
+          ],
+          "kazanim_indeksi": 0
+        }
+      ],
+      "onkosullar": [],
+      "kazanimlar": [
+        {
+          "kod": "GS.4.5.1",
+          "metin": "Nesnelerdeki kademeli ton geçişlerini yansıtan tek renkli natürmort yapabilme"
+        }
+      ]
+    },
+    {
+      "id": "s04.gorsel_sanatlar.u06",
+      "sira": 6,
+      "ad": "MİLLÎ DEĞERLER VE SANAT",
+      "konular": [
+        {
+          "id": "s04.gorsel_sanatlar.u06.k01",
+          "ad": "Posta pullarındaki sembol ve motiflerden hareketle posta sanatı yapabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "GS.4.6.1"
+          ],
+          "kazanim_indeksi": 0
+        }
+      ],
+      "onkosullar": [],
+      "kazanimlar": [
+        {
+          "kod": "GS.4.6.1",
+          "metin": "Posta pullarındaki sembol ve motiflerden hareketle posta sanatı yapabilme"
+        }
+      ]
+    },
+    {
+      "id": "s04.gorsel_sanatlar.u07",
+      "sira": 7,
+      "ad": "MÜZE VE KÜLTÜR",
+      "konular": [
+        {
+          "id": "s04.gorsel_sanatlar.u07.k01",
+          "ad": "Anadolu coğrafyasının etnografik çeşitliliği hakkında genelleme yapabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "GS.4.7.1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s04.gorsel_sanatlar.u07.k02",
+          "ad": "Okulunda etnografya müzesi yapabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "GS.4.7.2"
+          ],
+          "kazanim_indeksi": 1
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s04.gorsel_sanatlar.u07.k01",
+          "to": "s04.gorsel_sanatlar.u07.k02",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "GS.4.7.1",
+          "metin": "Anadolu coğrafyasının etnografik çeşitliliği hakkında genelleme yapabilme"
+        },
+        {
+          "kod": "GS.4.7.2",
+          "metin": "Okulunda etnografya müzesi yapabilme"
+        }
+      ]
+    }
+  ],
+  "dis_onkosullar": [],
+  "not": "PDF metniyle eşleştirilen taslak. Konu sırası ve kapsamı öğretmen incelemesi bekliyor."
+}

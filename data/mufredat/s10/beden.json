@@ -1,0 +1,249 @@
+{
+  "schema_version": "1.0.0",
+  "sinif": 10,
+  "ders_id": "beden",
+  "ders_adi": "Beden Eğitimi ve Spor",
+  "durum": "taslak_llm",
+  "program": {
+    "ad": "Beden Eğitimi ve Spor Dersi Öğretim Programı",
+    "kaynak_url": "https://tymm.meb.gov.tr/assets/pdf/beden-egitimi-ve-spor-dersi_20260907_192825_148.pdf"
+  },
+  "uniteler": [
+    {
+      "id": "s10.beden.u01",
+      "sira": 1,
+      "ad": "ZİNDELİK VE FİZİKSEL AKTİVİTE",
+      "konular": [
+        {
+          "id": "s10.beden.u01.k01",
+          "ad": "Sağlıklı beslenme ile fiziksel etkinlik arasındaki ilişkiyi yorumlayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "BES.10.1.1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s10.beden.u01.k02",
+          "ad": "Fiziksel uygunluk bileşenlerinden dengeyi sağlayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "BES.10.1.2"
+          ],
+          "kazanim_indeksi": 1
+        },
+        {
+          "id": "s10.beden.u01.k03",
+          "ad": "Fiziksel etkinliklerde ritmik hareket edebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "BES.10.1.3"
+          ],
+          "kazanim_indeksi": 2
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s10.beden.u01.k01",
+          "to": "s10.beden.u01.k02",
+          "weight": 0.6
+        },
+        {
+          "from": "s10.beden.u01.k02",
+          "to": "s10.beden.u01.k03",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "BES.10.1.1",
+          "metin": "Sağlıklı beslenme ile fiziksel etkinlik arasındaki ilişkiyi yorumlayabilme"
+        },
+        {
+          "kod": "BES.10.1.2",
+          "metin": "Fiziksel uygunluk bileşenlerinden dengeyi sağlayabilme"
+        },
+        {
+          "kod": "BES.10.1.3",
+          "metin": "Fiziksel etkinliklerde ritmik hareket edebilme"
+        }
+      ]
+    },
+    {
+      "id": "s10.beden.u02",
+      "sira": 2,
+      "ad": "SPOR EĞİTİMİ",
+      "konular": [
+        {
+          "id": "s10.beden.u02.k01",
+          "ad": "Belirlenen bireysel mücadele sporunun özelleşmiş hareket becerilerini sergileyebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "BES.10.2.1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s10.beden.u02.k02",
+          "ad": "Belirlenen bireysel mücadele sporunda taktik ve strateji geliştirebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "BES.10.2.2"
+          ],
+          "kazanim_indeksi": 1
+        },
+        {
+          "id": "s10.beden.u02.k03",
+          "ad": "Belirlenen alan/doğa sporunun özelleşmiş hareket becerilerini sergileyebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "BES.10.2.3"
+          ],
+          "kazanim_indeksi": 2
+        },
+        {
+          "id": "s10.beden.u02.k04",
+          "ad": "Belirlenen alan/doğa sporunda taktik ve strateji geliştirebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "BES.10.2.4"
+          ],
+          "kazanim_indeksi": 3
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s10.beden.u02.k01",
+          "to": "s10.beden.u02.k02",
+          "weight": 0.6
+        },
+        {
+          "from": "s10.beden.u02.k02",
+          "to": "s10.beden.u02.k03",
+          "weight": 0.6
+        },
+        {
+          "from": "s10.beden.u02.k03",
+          "to": "s10.beden.u02.k04",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "BES.10.2.1",
+          "metin": "Belirlenen bireysel mücadele sporunun özelleşmiş hareket becerilerini sergileyebilme"
+        },
+        {
+          "kod": "BES.10.2.2",
+          "metin": "Belirlenen bireysel mücadele sporunda taktik ve strateji geliştirebilme"
+        },
+        {
+          "kod": "BES.10.2.3",
+          "metin": "Belirlenen alan/doğa sporunun özelleşmiş hareket becerilerini sergileyebilme"
+        },
+        {
+          "kod": "BES.10.2.4",
+          "metin": "Belirlenen alan/doğa sporunda taktik ve strateji geliştirebilme"
+        }
+      ]
+    },
+    {
+      "id": "s10.beden.u03",
+      "sira": 3,
+      "ad": "SPOR KÜLTÜRÜ",
+      "konular": [
+        {
+          "id": "s10.beden.u03.k01",
+          "ad": "Sporda adil oyun anlayışına uygun hareket edebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "BES.10.3.1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s10.beden.u03.k02",
+          "ad": "Millî spor politikalarının Türk sporuna etkisini yorumlayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "BES.10.3.2"
+          ],
+          "kazanim_indeksi": 1
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s10.beden.u03.k01",
+          "to": "s10.beden.u03.k02",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "BES.10.3.1",
+          "metin": "Sporda adil oyun anlayışına uygun hareket edebilme"
+        },
+        {
+          "kod": "BES.10.3.2",
+          "metin": "Millî spor politikalarının Türk sporuna etkisini yorumlayabilme"
+        }
+      ]
+    }
+  ],
+  "dis_onkosullar": [],
+  "not": "PDF metniyle eşleştirilen taslak. Konu sırası ve kapsamı öğretmen incelemesi bekliyor."
+}

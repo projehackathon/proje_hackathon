@@ -1,0 +1,511 @@
+{
+  "schema_version": "1.0.0",
+  "sinif": 9,
+  "ders_id": "cografya",
+  "ders_adi": "Coğrafya",
+  "durum": "taslak_llm",
+  "program": {
+    "ad": "Coğrafya Dersi Öğretim Programı",
+    "kaynak_url": "https://tymm.meb.gov.tr/assets/pdf/cografya-dersi_20260819_142604_415.pdf"
+  },
+  "uniteler": [
+    {
+      "id": "s09.cografya.u01",
+      "sira": 1,
+      "ad": "COĞRAFYANIN DOĞASI",
+      "konular": [
+        {
+          "id": "s09.cografya.u01.k01",
+          "ad": "Coğrafya biliminin konusu ve bölümlerini çözümleyebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "COĞ.9.1.1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s09.cografya.u01.k02",
+          "ad": "Örnek olay, olgu veya konu üzerinden mekânsal düşünme ile coğrafya öğrenmenin önemini çözümleyebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "COĞ.9.1.2"
+          ],
+          "kazanim_indeksi": 1
+        },
+        {
+          "id": "s09.cografya.u01.k03",
+          "ad": "Coğrafya biliminin gelişimi hakkında bilgi toplayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "COĞ.9.1.3"
+          ],
+          "kazanim_indeksi": 2
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s09.cografya.u01.k01",
+          "to": "s09.cografya.u01.k02",
+          "weight": 0.6
+        },
+        {
+          "from": "s09.cografya.u01.k02",
+          "to": "s09.cografya.u01.k03",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "COĞ.9.1.1",
+          "metin": "Coğrafya biliminin konusu ve bölümlerini çözümleyebilme"
+        },
+        {
+          "kod": "COĞ.9.1.2",
+          "metin": "Örnek olay, olgu veya konu üzerinden mekânsal düşünme ile coğrafya öğrenmenin önemini çözümleyebilme"
+        },
+        {
+          "kod": "COĞ.9.1.3",
+          "metin": "Coğrafya biliminin gelişimi hakkında bilgi toplayabilme"
+        }
+      ]
+    },
+    {
+      "id": "s09.cografya.u02",
+      "sira": 2,
+      "ad": "MEKÂNSAL BİLGİ TEKNOLOJİLERİ",
+      "konular": [
+        {
+          "id": "s09.cografya.u02.k01",
+          "ad": "Harita uygulamaları yapabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "COĞ.9.2.1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s09.cografya.u02.k02",
+          "ad": "Türkiye’nin konum özelliklerini algılayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "COĞ.9.2.2"
+          ],
+          "kazanim_indeksi": 1
+        },
+        {
+          "id": "s09.cografya.u02.k03",
+          "ad": "Mekânsal bilgi teknolojilerini oluşturan bileşenleri çözümleyebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "COĞ.9.2.3"
+          ],
+          "kazanim_indeksi": 2
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s09.cografya.u02.k01",
+          "to": "s09.cografya.u02.k02",
+          "weight": 0.6
+        },
+        {
+          "from": "s09.cografya.u02.k02",
+          "to": "s09.cografya.u02.k03",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "COĞ.9.2.1",
+          "metin": "Harita uygulamaları yapabilme"
+        },
+        {
+          "kod": "COĞ.9.2.2",
+          "metin": "Türkiye’nin konum özelliklerini algılayabilme"
+        },
+        {
+          "kod": "COĞ.9.2.3",
+          "metin": "Mekânsal bilgi teknolojilerini oluşturan bileşenleri çözümleyebilme"
+        }
+      ]
+    },
+    {
+      "id": "s09.cografya.u03",
+      "sira": 3,
+      "ad": "DOĞAL SİSTEMLER VE SÜREÇLER",
+      "konular": [
+        {
+          "id": "s09.cografya.u03.k01",
+          "ad": "Hava olaylarının günlük hayata etkisini gözleme dayalı tahmin edebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "COĞ.9.3.1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s09.cografya.u03.k02",
+          "ad": "İklim sisteminin bileşen ve değişkenlerini çözümleyebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "COĞ.9.3.2"
+          ],
+          "kazanim_indeksi": 1
+        },
+        {
+          "id": "s09.cografya.u03.k03",
+          "ad": "Türkiye ve dünyadaki farklı iklim türlerine sahip yerlerin iklim verilerini kullanarak tablo, grafik, şekil ve/veya diyagram hazırlayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "COĞ.9.3.3"
+          ],
+          "kazanim_indeksi": 2
+        },
+        {
+          "id": "s09.cografya.u03.k04",
+          "ad": "İklim sistemi ve sürecinde meydana gelen değişiklikleri algılayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "COĞ.9.3.4"
+          ],
+          "kazanim_indeksi": 3
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s09.cografya.u03.k01",
+          "to": "s09.cografya.u03.k02",
+          "weight": 0.6
+        },
+        {
+          "from": "s09.cografya.u03.k02",
+          "to": "s09.cografya.u03.k03",
+          "weight": 0.6
+        },
+        {
+          "from": "s09.cografya.u03.k03",
+          "to": "s09.cografya.u03.k04",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "COĞ.9.3.1",
+          "metin": "Hava olaylarının günlük hayata etkisini gözleme dayalı tahmin edebilme"
+        },
+        {
+          "kod": "COĞ.9.3.2",
+          "metin": "İklim sisteminin bileşen ve değişkenlerini çözümleyebilme"
+        },
+        {
+          "kod": "COĞ.9.3.3",
+          "metin": "Türkiye ve dünyadaki farklı iklim türlerine sahip yerlerin iklim verilerini kullanarak tablo, grafik, şekil ve/veya diyagram hazırlayabilme"
+        },
+        {
+          "kod": "COĞ.9.3.4",
+          "metin": "İklim sistemi ve sürecinde meydana gelen değişiklikleri algılayabilme"
+        }
+      ]
+    },
+    {
+      "id": "s09.cografya.u04",
+      "sira": 4,
+      "ad": "BEŞERÎ SİSTEMLER VE SÜREÇLER",
+      "konular": [
+        {
+          "id": "s09.cografya.u04.k01",
+          "ad": "Nüfusun zaman içerisindeki değişimini tablo ve grafikler aracılığı ile yorumlayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "COĞ.9.4.1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s09.cografya.u04.k02",
+          "ad": "Dünya ve Türkiye’deki nüfusun dağılışı ve hareketlerini etkileyen faktörler hakkında haritalar üzerinden çıkarımda bulunabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "COĞ.9.4.2"
+          ],
+          "kazanim_indeksi": 1
+        },
+        {
+          "id": "s09.cografya.u04.k03",
+          "ad": "Türkiye ve farklı ülkelerin nüfus piramitlerinden yararlanarak demografik dönüşüm sürecini yorumlayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "COĞ.9.4.3"
+          ],
+          "kazanim_indeksi": 2
+        },
+        {
+          "id": "s09.cografya.u04.k04",
+          "ad": "Türkiye ve farklı ülkelerdeki nüfusla ilgili fırsat ve sorunların nüfus politikalarının belirlenmesindeki etkisini sorgulayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "COĞ.9.4.4"
+          ],
+          "kazanim_indeksi": 3
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s09.cografya.u04.k01",
+          "to": "s09.cografya.u04.k02",
+          "weight": 0.6
+        },
+        {
+          "from": "s09.cografya.u04.k02",
+          "to": "s09.cografya.u04.k03",
+          "weight": 0.6
+        },
+        {
+          "from": "s09.cografya.u04.k03",
+          "to": "s09.cografya.u04.k04",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "COĞ.9.4.1",
+          "metin": "Nüfusun zaman içerisindeki değişimini tablo ve grafikler aracılığı ile yorumlayabilme"
+        },
+        {
+          "kod": "COĞ.9.4.2",
+          "metin": "Dünya ve Türkiye’deki nüfusun dağılışı ve hareketlerini etkileyen faktörler hakkında haritalar üzerinden çıkarımda bulunabilme"
+        },
+        {
+          "kod": "COĞ.9.4.3",
+          "metin": "Türkiye ve farklı ülkelerin nüfus piramitlerinden yararlanarak demografik dönüşüm sürecini yorumlayabilme"
+        },
+        {
+          "kod": "COĞ.9.4.4",
+          "metin": "Türkiye ve farklı ülkelerdeki nüfusla ilgili fırsat ve sorunların nüfus politikalarının belirlenmesindeki etkisini sorgulayabilme"
+        }
+      ]
+    },
+    {
+      "id": "s09.cografya.u05",
+      "sira": 5,
+      "ad": "EKONOMİK FAALİYETLER VE ETKİLERİ",
+      "konular": [
+        {
+          "id": "s09.cografya.u05.k01",
+          "ad": "Doğal ve beşerî faktörlerin ekonomik faaliyetlere etkilerini sorgulayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "COĞ.9.5.1"
+          ],
+          "kazanim_indeksi": 0
+        }
+      ],
+      "onkosullar": [],
+      "kazanimlar": [
+        {
+          "kod": "COĞ.9.5.1",
+          "metin": "Doğal ve beşerî faktörlerin ekonomik faaliyetlere etkilerini sorgulayabilme"
+        }
+      ]
+    },
+    {
+      "id": "s09.cografya.u06",
+      "sira": 6,
+      "ad": "AFETLER VE SÜRDÜRÜLEBİLİR ÇEVRE",
+      "konular": [
+        {
+          "id": "s09.cografya.u06.k01",
+          "ad": "Tehlike, risk ve afet kavramlarını çözümleyebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "COĞ.9.6.1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s09.cografya.u06.k02",
+          "ad": "Afetleri sınıflandırabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "COĞ.9.6.2"
+          ],
+          "kazanim_indeksi": 1
+        },
+        {
+          "id": "s09.cografya.u06.k03",
+          "ad": "Bütüncül afet yönetimi uygulamalarını tablo, grafik, şekil ve/veya diyagramlar aracılığıyla yorumlayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "COĞ.9.6.3"
+          ],
+          "kazanim_indeksi": 2
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s09.cografya.u06.k01",
+          "to": "s09.cografya.u06.k02",
+          "weight": 0.6
+        },
+        {
+          "from": "s09.cografya.u06.k02",
+          "to": "s09.cografya.u06.k03",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "COĞ.9.6.1",
+          "metin": "Tehlike, risk ve afet kavramlarını çözümleyebilme"
+        },
+        {
+          "kod": "COĞ.9.6.2",
+          "metin": "Afetleri sınıflandırabilme"
+        },
+        {
+          "kod": "COĞ.9.6.3",
+          "metin": "Bütüncül afet yönetimi uygulamalarını tablo, grafik, şekil ve/veya diyagramlar aracılığıyla yorumlayabilme"
+        }
+      ]
+    },
+    {
+      "id": "s09.cografya.u07",
+      "sira": 7,
+      "ad": "BÖLGELER, ÜLKELER VE KÜRESEL BAĞLANTILAR",
+      "konular": [
+        {
+          "id": "s09.cografya.u07.k01",
+          "ad": "Bölgelerin belirlenmesinde kullanılan kriterlere göre bölge hakkında çıkarım yapabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "COĞ.9.7.1"
+          ],
+          "kazanim_indeksi": 0
+        }
+      ],
+      "onkosullar": [],
+      "kazanimlar": [
+        {
+          "kod": "COĞ.9.7.1",
+          "metin": "Bölgelerin belirlenmesinde kullanılan kriterlere göre bölge hakkında çıkarım yapabilme"
+        }
+      ]
+    }
+  ],
+  "dis_onkosullar": [],
+  "not": "PDF metniyle eşleştirilen taslak. Konu sırası ve kapsamı öğretmen incelemesi bekliyor."
+}

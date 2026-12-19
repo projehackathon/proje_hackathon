@@ -1,0 +1,318 @@
+{
+  "schema_version": "1.0.0",
+  "sinif": 3,
+  "ders_id": "gorsel_sanatlar",
+  "ders_adi": "Görsel Sanatlar",
+  "durum": "taslak_llm",
+  "program": {
+    "ad": "Görsel Sanatlar Dersi Öğretim Programı",
+    "kaynak_url": "https://tymm.meb.gov.tr/assets/pdf/gorsel-sanatlar-ogretim-programi-temel-egitim.pdf"
+  },
+  "uniteler": [
+    {
+      "id": "s03.gorsel_sanatlar.u01",
+      "sira": 1,
+      "ad": "HAYAT VE SANAT",
+      "konular": [
+        {
+          "id": "s03.gorsel_sanatlar.u01.k01",
+          "ad": "Doğadaki ve sanat eserlerindeki sıcak ve soğuk renk uyumlarını algılayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "GS.3.1.1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s03.gorsel_sanatlar.u01.k02",
+          "ad": "Sıcak veya soğuk renk uyumunu kullanarak Türkiye’deki tarihî mekânlara ve doğal güzelliklere ilişkin izlenimlerini yansıtan resim yapabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "GS.3.1.2"
+          ],
+          "kazanim_indeksi": 1
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s03.gorsel_sanatlar.u01.k01",
+          "to": "s03.gorsel_sanatlar.u01.k02",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "GS.3.1.1",
+          "metin": "Doğadaki ve sanat eserlerindeki sıcak ve soğuk renk uyumlarını algılayabilme"
+        },
+        {
+          "kod": "GS.3.1.2",
+          "metin": "Sıcak veya soğuk renk uyumunu kullanarak Türkiye’deki tarihî mekânlara ve doğal güzelliklere ilişkin izlenimlerini yansıtan resim yapabilme"
+        }
+      ]
+    },
+    {
+      "id": "s03.gorsel_sanatlar.u02",
+      "sira": 2,
+      "ad": "SANATIN GÖRSEL DİLİ",
+      "konular": [
+        {
+          "id": "s03.gorsel_sanatlar.u02.k01",
+          "ad": "Anadolu halk kültüründeki sembol ve karakterlerin görsel mesajlarını okuyabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "GS.3.2.1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s03.gorsel_sanatlar.u02.k02",
+          "ad": "Anadolu halk kültüründeki sembolleri ve karakterleri kullanarak mozaik çalışması yapabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "GS.3.2.2"
+          ],
+          "kazanim_indeksi": 1
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s03.gorsel_sanatlar.u02.k01",
+          "to": "s03.gorsel_sanatlar.u02.k02",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "GS.3.2.1",
+          "metin": "Anadolu halk kültüründeki sembol ve karakterlerin görsel mesajlarını okuyabilme"
+        },
+        {
+          "kod": "GS.3.2.2",
+          "metin": "Anadolu halk kültüründeki sembolleri ve karakterleri kullanarak mozaik çalışması yapabilme"
+        }
+      ]
+    },
+    {
+      "id": "s03.gorsel_sanatlar.u03",
+      "sira": 3,
+      "ad": "SANATÇILAR VE ESERLERİ",
+      "konular": [
+        {
+          "id": "s03.gorsel_sanatlar.u03.k01",
+          "ad": "Çağdaş Türk resim sanatındaki figüratif resimleri inceleyebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "GS.3.3.1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s03.gorsel_sanatlar.u03.k02",
+          "ad": "Günlük yaşam sahnelerini yansıtan figüratif resim yapabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "GS.3.3.2"
+          ],
+          "kazanim_indeksi": 1
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s03.gorsel_sanatlar.u03.k01",
+          "to": "s03.gorsel_sanatlar.u03.k02",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "GS.3.3.1",
+          "metin": "Çağdaş Türk resim sanatındaki figüratif resimleri inceleyebilme"
+        },
+        {
+          "kod": "GS.3.3.2",
+          "metin": "Günlük yaşam sahnelerini yansıtan figüratif resim yapabilme"
+        }
+      ]
+    },
+    {
+      "id": "s03.gorsel_sanatlar.u04",
+      "sira": 4,
+      "ad": "ÇİZİM VE GÖRSEL İFADE",
+      "konular": [
+        {
+          "id": "s03.gorsel_sanatlar.u04.k01",
+          "ad": "Hikâyeden hareketle imgesel çizim yapabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "GS.3.4.1"
+          ],
+          "kazanim_indeksi": 0
+        }
+      ],
+      "onkosullar": [],
+      "kazanimlar": [
+        {
+          "kod": "GS.3.4.1",
+          "metin": "Hikâyeden hareketle imgesel çizim yapabilme"
+        }
+      ]
+    },
+    {
+      "id": "s03.gorsel_sanatlar.u05",
+      "sira": 5,
+      "ad": "RENK VE ESTETİK",
+      "konular": [
+        {
+          "id": "s03.gorsel_sanatlar.u05.k01",
+          "ad": "Zıt renkleri kullanarak imgesel resim yapabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "GS.3.5.1"
+          ],
+          "kazanim_indeksi": 0
+        }
+      ],
+      "onkosullar": [],
+      "kazanimlar": [
+        {
+          "kod": "GS.3.5.1",
+          "metin": "Zıt renkleri kullanarak imgesel resim yapabilme"
+        }
+      ]
+    },
+    {
+      "id": "s03.gorsel_sanatlar.u06",
+      "sira": 6,
+      "ad": "MİLLÎ DEĞERLER VE SANAT",
+      "konular": [
+        {
+          "id": "s03.gorsel_sanatlar.u06.k01",
+          "ad": "Cumhuriyet’in ilk yıllarında görsel sanatlara verilen önemi yansıtan sanatsal üretim yapabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "GS.3.6.1"
+          ],
+          "kazanim_indeksi": 0
+        }
+      ],
+      "onkosullar": [],
+      "kazanimlar": [
+        {
+          "kod": "GS.3.6.1",
+          "metin": "Cumhuriyet’in ilk yıllarında görsel sanatlara verilen önemi yansıtan sanatsal üretim yapabilme"
+        }
+      ]
+    },
+    {
+      "id": "s03.gorsel_sanatlar.u07",
+      "sira": 7,
+      "ad": "MÜZE VE KÜLTÜR",
+      "konular": [
+        {
+          "id": "s03.gorsel_sanatlar.u07.k01",
+          "ad": "Geçmiş ve günümüz teknolojilerini estetik ve işlevsel açıdan karşılaştırabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "GS.3.7.1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s03.gorsel_sanatlar.u07.k02",
+          "ad": "Okulunda bilim ve teknoloji müzesi yapabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "GS.3.7.2"
+          ],
+          "kazanim_indeksi": 1
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s03.gorsel_sanatlar.u07.k01",
+          "to": "s03.gorsel_sanatlar.u07.k02",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "GS.3.7.1",
+          "metin": "Geçmiş ve günümüz teknolojilerini estetik ve işlevsel açıdan karşılaştırabilme"
+        },
+        {
+          "kod": "GS.3.7.2",
+          "metin": "Okulunda bilim ve teknoloji müzesi yapabilme"
+        }
+      ]
+    }
+  ],
+  "dis_onkosullar": [],
+  "not": "PDF metniyle eşleştirilen taslak. Konu sırası ve kapsamı öğretmen incelemesi bekliyor."
+}

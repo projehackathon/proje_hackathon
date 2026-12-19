@@ -1,0 +1,1575 @@
+{
+  "schema_version": "1.0.0",
+  "sinif": 12,
+  "ders_id": "edebiyat",
+  "ders_adi": "Türk Dili ve Edebiyatı",
+  "durum": "taslak_llm",
+  "program": {
+    "ad": "Türk Dili ve Edebiyatı Dersi Öğretim Programı",
+    "kaynak_url": "https://tymm.meb.gov.tr/assets/pdf/turk-dili-ve-edebiyati-dersi_20260819_143230_512.pdf"
+  },
+  "uniteler": [
+    {
+      "id": "s12.edebiyat.u01",
+      "sira": 1,
+      "ad": "BENİM YOLCULUĞUM",
+      "konular": [
+        {
+          "id": "s12.edebiyat.u01.k01",
+          "ad": "“Benim Yolculuğum” temasında farklı insanların yaşamlarını, hedeflerini ve başarılarını ele alan metinlerde dinlemeyi/izlemeyi yönetebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TDE1.1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s12.edebiyat.u01.k02",
+          "ad": "“Benim Yolculuğum” temasında ele alınan metinlerde anlam oluşturabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TDE1.2"
+          ],
+          "kazanim_indeksi": 1
+        },
+        {
+          "id": "s12.edebiyat.u01.k03",
+          "ad": "“Benim Yolculuğum” temasında ele alınan metinleri çözümleyebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TDE1.3"
+          ],
+          "kazanim_indeksi": 2
+        },
+        {
+          "id": "s12.edebiyat.u01.k04",
+          "ad": "“Benim Yolculuğum” temasında ele alınan metinlerdeki çözümlemelerini kendi kişisel gelişimleriyle birleştirip süreci değerlendirebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TDE1.4"
+          ],
+          "kazanim_indeksi": 3
+        },
+        {
+          "id": "s12.edebiyat.u01.k05",
+          "ad": "“Benim Yolculuğum” temasında ele alınan metinlerde okumayı yönetebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TDE2.1"
+          ],
+          "kazanim_indeksi": 4
+        },
+        {
+          "id": "s12.edebiyat.u01.k06",
+          "ad": "“Benim Yolculuğum” temasında ele alınan metinlerde anlam oluşturabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TDE2.2"
+          ],
+          "kazanim_indeksi": 5
+        },
+        {
+          "id": "s12.edebiyat.u01.k07",
+          "ad": "“Benim Yolculuğum” temasında ele alınan metinlerde yazarın zamana bağlı olarak karakter, duygu ve düşünce değişimini çözümleyebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TDE2.3"
+          ],
+          "kazanim_indeksi": 6
+        },
+        {
+          "id": "s12.edebiyat.u01.k08",
+          "ad": "“Benim Yolculuğum” temasında ele alınan metinlerde okuma sürecini değerlendirebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TDE2.4"
+          ],
+          "kazanim_indeksi": 7
+        },
+        {
+          "id": "s12.edebiyat.u01.k09",
+          "ad": "Kişisel gelişimini etkileyen unsurlar hakkında yapacağı konuşmasını yönetebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TDE3.1"
+          ],
+          "kazanim_indeksi": 8
+        },
+        {
+          "id": "s12.edebiyat.u01.k10",
+          "ad": "Başkalarının deneyimleriyle empati kuracağı ve kendi görüşlerini şekillendireceği konuşma içeriğini oluşturabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TDE3.2"
+          ],
+          "kazanim_indeksi": 9
+        },
+        {
+          "id": "s12.edebiyat.u01.k11",
+          "ad": "Kişisel gelişimini ve özelliklerini keşfettiği, kendi dünyasını yansıttığı konuşmasında kural uygulayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TDE3.3"
+          ],
+          "kazanim_indeksi": 10
+        },
+        {
+          "id": "s12.edebiyat.u01.k12",
+          "ad": "Deneyimlerini, kişisel özelliklerini ve gelişimlerini aktardığı konuşmasına yönelik süreci değerlendirebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TDE3.4"
+          ],
+          "kazanim_indeksi": 11
+        },
+        {
+          "id": "s12.edebiyat.u01.k13",
+          "ad": "Geleceğe dair planlarını dijital bir platformda aktarmak için oluşturacağı yazma sürecini yönetebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TDE4.1"
+          ],
+          "kazanim_indeksi": 12
+        },
+        {
+          "id": "s12.edebiyat.u01.k14",
+          "ad": "Kariyer hedefleri, eğitim planları ve diğer kişisel gelişim hedeflerine yönelik yazısında içerik oluşturabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TDE4.2"
+          ],
+          "kazanim_indeksi": 13
+        },
+        {
+          "id": "s12.edebiyat.u01.k15",
+          "ad": "Kariyer hedefleri, eğitim planları ve diğer kişisel gelişim hedeflerine yönelik yazısında kural uygulayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TDE4.3"
+          ],
+          "kazanim_indeksi": 14
+        },
+        {
+          "id": "s12.edebiyat.u01.k16",
+          "ad": "Geleceğe dair planlarını dijital ortamda aktardığı yazısına yönelik yazma sürecini değerlendirebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TDE4.4"
+          ],
+          "kazanim_indeksi": 15
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s12.edebiyat.u01.k01",
+          "to": "s12.edebiyat.u01.k02",
+          "weight": 0.6
+        },
+        {
+          "from": "s12.edebiyat.u01.k02",
+          "to": "s12.edebiyat.u01.k03",
+          "weight": 0.6
+        },
+        {
+          "from": "s12.edebiyat.u01.k03",
+          "to": "s12.edebiyat.u01.k04",
+          "weight": 0.6
+        },
+        {
+          "from": "s12.edebiyat.u01.k04",
+          "to": "s12.edebiyat.u01.k05",
+          "weight": 0.6
+        },
+        {
+          "from": "s12.edebiyat.u01.k05",
+          "to": "s12.edebiyat.u01.k06",
+          "weight": 0.6
+        },
+        {
+          "from": "s12.edebiyat.u01.k06",
+          "to": "s12.edebiyat.u01.k07",
+          "weight": 0.6
+        },
+        {
+          "from": "s12.edebiyat.u01.k07",
+          "to": "s12.edebiyat.u01.k08",
+          "weight": 0.6
+        },
+        {
+          "from": "s12.edebiyat.u01.k08",
+          "to": "s12.edebiyat.u01.k09",
+          "weight": 0.6
+        },
+        {
+          "from": "s12.edebiyat.u01.k09",
+          "to": "s12.edebiyat.u01.k10",
+          "weight": 0.6
+        },
+        {
+          "from": "s12.edebiyat.u01.k10",
+          "to": "s12.edebiyat.u01.k11",
+          "weight": 0.6
+        },
+        {
+          "from": "s12.edebiyat.u01.k11",
+          "to": "s12.edebiyat.u01.k12",
+          "weight": 0.6
+        },
+        {
+          "from": "s12.edebiyat.u01.k12",
+          "to": "s12.edebiyat.u01.k13",
+          "weight": 0.6
+        },
+        {
+          "from": "s12.edebiyat.u01.k13",
+          "to": "s12.edebiyat.u01.k14",
+          "weight": 0.6
+        },
+        {
+          "from": "s12.edebiyat.u01.k14",
+          "to": "s12.edebiyat.u01.k15",
+          "weight": 0.6
+        },
+        {
+          "from": "s12.edebiyat.u01.k15",
+          "to": "s12.edebiyat.u01.k16",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "TDE1.1",
+          "metin": "“Benim Yolculuğum” temasında farklı insanların yaşamlarını, hedeflerini ve başarılarını ele alan metinlerde dinlemeyi/izlemeyi yönetebilme"
+        },
+        {
+          "kod": "TDE1.2",
+          "metin": "“Benim Yolculuğum” temasında ele alınan metinlerde anlam oluşturabilme"
+        },
+        {
+          "kod": "TDE1.3",
+          "metin": "“Benim Yolculuğum” temasında ele alınan metinleri çözümleyebilme"
+        },
+        {
+          "kod": "TDE1.4",
+          "metin": "“Benim Yolculuğum” temasında ele alınan metinlerdeki çözümlemelerini kendi kişisel gelişimleriyle birleştirip süreci değerlendirebilme"
+        },
+        {
+          "kod": "TDE2.1",
+          "metin": "“Benim Yolculuğum” temasında ele alınan metinlerde okumayı yönetebilme"
+        },
+        {
+          "kod": "TDE2.2",
+          "metin": "“Benim Yolculuğum” temasında ele alınan metinlerde anlam oluşturabilme"
+        },
+        {
+          "kod": "TDE2.3",
+          "metin": "“Benim Yolculuğum” temasında ele alınan metinlerde yazarın zamana bağlı olarak karakter, duygu ve düşünce değişimini çözümleyebilme"
+        },
+        {
+          "kod": "TDE2.4",
+          "metin": "“Benim Yolculuğum” temasında ele alınan metinlerde okuma sürecini değerlendirebilme"
+        },
+        {
+          "kod": "TDE3.1",
+          "metin": "Kişisel gelişimini etkileyen unsurlar hakkında yapacağı konuşmasını yönetebilme"
+        },
+        {
+          "kod": "TDE3.2",
+          "metin": "Başkalarının deneyimleriyle empati kuracağı ve kendi görüşlerini şekillendireceği konuşma içeriğini oluşturabilme"
+        },
+        {
+          "kod": "TDE3.3",
+          "metin": "Kişisel gelişimini ve özelliklerini keşfettiği, kendi dünyasını yansıttığı konuşmasında kural uygulayabilme"
+        },
+        {
+          "kod": "TDE3.4",
+          "metin": "Deneyimlerini, kişisel özelliklerini ve gelişimlerini aktardığı konuşmasına yönelik süreci değerlendirebilme"
+        },
+        {
+          "kod": "TDE4.1",
+          "metin": "Geleceğe dair planlarını dijital bir platformda aktarmak için oluşturacağı yazma sürecini yönetebilme"
+        },
+        {
+          "kod": "TDE4.2",
+          "metin": "Kariyer hedefleri, eğitim planları ve diğer kişisel gelişim hedeflerine yönelik yazısında içerik oluşturabilme"
+        },
+        {
+          "kod": "TDE4.3",
+          "metin": "Kariyer hedefleri, eğitim planları ve diğer kişisel gelişim hedeflerine yönelik yazısında kural uygulayabilme"
+        },
+        {
+          "kod": "TDE4.4",
+          "metin": "Geleceğe dair planlarını dijital ortamda aktardığı yazısına yönelik yazma sürecini değerlendirebilme"
+        }
+      ]
+    },
+    {
+      "id": "s12.edebiyat.u02",
+      "sira": 2,
+      "ad": "TOPLUMUN AHENGİ",
+      "konular": [
+        {
+          "id": "s12.edebiyat.u02.k01",
+          "ad": "“Toplumun Ahengi” temasında ele alınan metinlerde dinleme/izlemeyi yönetebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TDE1.1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s12.edebiyat.u02.k02",
+          "ad": "“Toplumun Ahengi” temasında ele alınan metinlerde anlam oluşturabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TDE1.2"
+          ],
+          "kazanim_indeksi": 1
+        },
+        {
+          "id": "s12.edebiyat.u02.k03",
+          "ad": "“Toplumun Ahengi” temasında ele alınan metinleri çözümleyebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TDE1.3"
+          ],
+          "kazanim_indeksi": 2
+        },
+        {
+          "id": "s12.edebiyat.u02.k04",
+          "ad": "“Toplumun Ahengi” temasında ele alınan metinlerde dinleme/izleme sürecini değerlendirebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TDE1.4"
+          ],
+          "kazanim_indeksi": 3
+        },
+        {
+          "id": "s12.edebiyat.u02.k05",
+          "ad": "“Toplumun Ahengi” temasında ele alınan metinlerde okumayı yönetebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TDE2.1"
+          ],
+          "kazanim_indeksi": 4
+        },
+        {
+          "id": "s12.edebiyat.u02.k06",
+          "ad": "“Toplumun Ahengi” temasında ele alınan metinlerde anlam oluşturabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TDE2.2"
+          ],
+          "kazanim_indeksi": 5
+        },
+        {
+          "id": "s12.edebiyat.u02.k07",
+          "ad": "“Toplumun Ahengi” temasında ele alınan metinleri çözümleyebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TDE2.3"
+          ],
+          "kazanim_indeksi": 6
+        },
+        {
+          "id": "s12.edebiyat.u02.k08",
+          "ad": "“Toplumun Ahengi” temasında ele alınan metinlerde okuma sürecini değerlendirebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TDE2.4"
+          ],
+          "kazanim_indeksi": 7
+        },
+        {
+          "id": "s12.edebiyat.u02.k09",
+          "ad": "Güncel olayları takip edip toplumsal konulara duyarlı bir konuşmayı yönetebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TDE3.1"
+          ],
+          "kazanim_indeksi": 8
+        },
+        {
+          "id": "s12.edebiyat.u02.k10",
+          "ad": "Toplumsal sorunları anlama ve bu sorunlara çözüm üretme ile ilgili konuşması için içerik oluşturabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TDE3.2"
+          ],
+          "kazanim_indeksi": 9
+        },
+        {
+          "id": "s12.edebiyat.u02.k11",
+          "ad": "Toplumsal sorunları anlama ve bu sorunlara çözüm üretme ile ilgili konuşması için kural uygulayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TDE3.3"
+          ],
+          "kazanim_indeksi": 10
+        },
+        {
+          "id": "s12.edebiyat.u02.k12",
+          "ad": "Temel hak ve özgürlükler bağlamında gerçekleştirdiği konuşmasına yönelik süreci değerlendirebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TDE3.4"
+          ],
+          "kazanim_indeksi": 11
+        },
+        {
+          "id": "s12.edebiyat.u02.k13",
+          "ad": "Toplumu farklı yönleriyle ele aldığı yazılı anlatım sürecini yönetebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TDE4.1"
+          ],
+          "kazanim_indeksi": 12
+        },
+        {
+          "id": "s12.edebiyat.u02.k14",
+          "ad": "Temel hak ve özgürlüklerin toplumsal düzen için gerekliliğini farklı bakış açılarıyla bir araya getirdiği yazısına içerik oluşturabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TDE4.2"
+          ],
+          "kazanim_indeksi": 13
+        },
+        {
+          "id": "s12.edebiyat.u02.k15",
+          "ad": "Temel hak ve özgürlüklerin toplumsal düzen için gerekliliğini farklı bakış açılarıyla oluşturduğu yazısı için kural uygulayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TDE4.3"
+          ],
+          "kazanim_indeksi": 14
+        },
+        {
+          "id": "s12.edebiyat.u02.k16",
+          "ad": "Toplumsal duyarlılık bağlamında ortaya koyduğu yazısına yönelik yazma sürecini değerlendirebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TDE4.4"
+          ],
+          "kazanim_indeksi": 15
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s12.edebiyat.u02.k01",
+          "to": "s12.edebiyat.u02.k02",
+          "weight": 0.6
+        },
+        {
+          "from": "s12.edebiyat.u02.k02",
+          "to": "s12.edebiyat.u02.k03",
+          "weight": 0.6
+        },
+        {
+          "from": "s12.edebiyat.u02.k03",
+          "to": "s12.edebiyat.u02.k04",
+          "weight": 0.6
+        },
+        {
+          "from": "s12.edebiyat.u02.k04",
+          "to": "s12.edebiyat.u02.k05",
+          "weight": 0.6
+        },
+        {
+          "from": "s12.edebiyat.u02.k05",
+          "to": "s12.edebiyat.u02.k06",
+          "weight": 0.6
+        },
+        {
+          "from": "s12.edebiyat.u02.k06",
+          "to": "s12.edebiyat.u02.k07",
+          "weight": 0.6
+        },
+        {
+          "from": "s12.edebiyat.u02.k07",
+          "to": "s12.edebiyat.u02.k08",
+          "weight": 0.6
+        },
+        {
+          "from": "s12.edebiyat.u02.k08",
+          "to": "s12.edebiyat.u02.k09",
+          "weight": 0.6
+        },
+        {
+          "from": "s12.edebiyat.u02.k09",
+          "to": "s12.edebiyat.u02.k10",
+          "weight": 0.6
+        },
+        {
+          "from": "s12.edebiyat.u02.k10",
+          "to": "s12.edebiyat.u02.k11",
+          "weight": 0.6
+        },
+        {
+          "from": "s12.edebiyat.u02.k11",
+          "to": "s12.edebiyat.u02.k12",
+          "weight": 0.6
+        },
+        {
+          "from": "s12.edebiyat.u02.k12",
+          "to": "s12.edebiyat.u02.k13",
+          "weight": 0.6
+        },
+        {
+          "from": "s12.edebiyat.u02.k13",
+          "to": "s12.edebiyat.u02.k14",
+          "weight": 0.6
+        },
+        {
+          "from": "s12.edebiyat.u02.k14",
+          "to": "s12.edebiyat.u02.k15",
+          "weight": 0.6
+        },
+        {
+          "from": "s12.edebiyat.u02.k15",
+          "to": "s12.edebiyat.u02.k16",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "TDE1.1",
+          "metin": "“Toplumun Ahengi” temasında ele alınan metinlerde dinleme/izlemeyi yönetebilme"
+        },
+        {
+          "kod": "TDE1.2",
+          "metin": "“Toplumun Ahengi” temasında ele alınan metinlerde anlam oluşturabilme"
+        },
+        {
+          "kod": "TDE1.3",
+          "metin": "“Toplumun Ahengi” temasında ele alınan metinleri çözümleyebilme"
+        },
+        {
+          "kod": "TDE1.4",
+          "metin": "“Toplumun Ahengi” temasında ele alınan metinlerde dinleme/izleme sürecini değerlendirebilme"
+        },
+        {
+          "kod": "TDE2.1",
+          "metin": "“Toplumun Ahengi” temasında ele alınan metinlerde okumayı yönetebilme"
+        },
+        {
+          "kod": "TDE2.2",
+          "metin": "“Toplumun Ahengi” temasında ele alınan metinlerde anlam oluşturabilme"
+        },
+        {
+          "kod": "TDE2.3",
+          "metin": "“Toplumun Ahengi” temasında ele alınan metinleri çözümleyebilme"
+        },
+        {
+          "kod": "TDE2.4",
+          "metin": "“Toplumun Ahengi” temasında ele alınan metinlerde okuma sürecini değerlendirebilme"
+        },
+        {
+          "kod": "TDE3.1",
+          "metin": "Güncel olayları takip edip toplumsal konulara duyarlı bir konuşmayı yönetebilme"
+        },
+        {
+          "kod": "TDE3.2",
+          "metin": "Toplumsal sorunları anlama ve bu sorunlara çözüm üretme ile ilgili konuşması için içerik oluşturabilme"
+        },
+        {
+          "kod": "TDE3.3",
+          "metin": "Toplumsal sorunları anlama ve bu sorunlara çözüm üretme ile ilgili konuşması için kural uygulayabilme"
+        },
+        {
+          "kod": "TDE3.4",
+          "metin": "Temel hak ve özgürlükler bağlamında gerçekleştirdiği konuşmasına yönelik süreci değerlendirebilme"
+        },
+        {
+          "kod": "TDE4.1",
+          "metin": "Toplumu farklı yönleriyle ele aldığı yazılı anlatım sürecini yönetebilme"
+        },
+        {
+          "kod": "TDE4.2",
+          "metin": "Temel hak ve özgürlüklerin toplumsal düzen için gerekliliğini farklı bakış açılarıyla bir araya getirdiği yazısına içerik oluşturabilme"
+        },
+        {
+          "kod": "TDE4.3",
+          "metin": "Temel hak ve özgürlüklerin toplumsal düzen için gerekliliğini farklı bakış açılarıyla oluşturduğu yazısı için kural uygulayabilme"
+        },
+        {
+          "kod": "TDE4.4",
+          "metin": "Toplumsal duyarlılık bağlamında ortaya koyduğu yazısına yönelik yazma sürecini değerlendirebilme"
+        }
+      ]
+    },
+    {
+      "id": "s12.edebiyat.u03",
+      "sira": 3,
+      "ad": "HAYATIN DENGESİ",
+      "konular": [
+        {
+          "id": "s12.edebiyat.u03.k01",
+          "ad": "“Hayatın Dengesi” temasında ele alınan metinlerde dinleme/izlemeyi yönetebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TDE1.1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s12.edebiyat.u03.k02",
+          "ad": "“Hayatın Dengesi” temasında ele alınan metinlerde anlam oluşturabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TDE1.2"
+          ],
+          "kazanim_indeksi": 1
+        },
+        {
+          "id": "s12.edebiyat.u03.k03",
+          "ad": "“Hayatın Dengesi” temasında ele alınan metinleri çözümleyebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TDE1.3"
+          ],
+          "kazanim_indeksi": 2
+        },
+        {
+          "id": "s12.edebiyat.u03.k04",
+          "ad": "“Hayatın Dengesi” temasında ele alınan metinlerde dinleme/izleme sürecini değerlendirebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TDE1.4"
+          ],
+          "kazanim_indeksi": 3
+        },
+        {
+          "id": "s12.edebiyat.u03.k05",
+          "ad": "“Hayatın Dengesi” temasında ele alınan metinlerde okumayı yönetebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TDE2.1"
+          ],
+          "kazanim_indeksi": 4
+        },
+        {
+          "id": "s12.edebiyat.u03.k06",
+          "ad": "“Hayatın Dengesi” temasında ele alınan metinlerde anlam oluşturabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TDE2.2"
+          ],
+          "kazanim_indeksi": 5
+        },
+        {
+          "id": "s12.edebiyat.u03.k07",
+          "ad": "“Hayatın Dengesi” temasında ele alınan metinleri çözümleyebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TDE2.3"
+          ],
+          "kazanim_indeksi": 6
+        },
+        {
+          "id": "s12.edebiyat.u03.k08",
+          "ad": "“Hayatın Dengesi” temasında ele alınan metinlerde okuma sürecini değerlendirebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TDE2.4"
+          ],
+          "kazanim_indeksi": 7
+        },
+        {
+          "id": "s12.edebiyat.u03.k09",
+          "ad": "Güncel teknoloji ve çevre konusunda yaşadığı dünyayı güzelleştirme farkındalığı oluşturmak için yapacağı konuşmasını yönetebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TDE3.1"
+          ],
+          "kazanim_indeksi": 8
+        },
+        {
+          "id": "s12.edebiyat.u03.k10",
+          "ad": "Sürdürülebilirlik ve teknolojinin çevresel etkileri konusunda gerçekleştireceği konuşması için içerik oluşturabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TDE3.2"
+          ],
+          "kazanim_indeksi": 9
+        },
+        {
+          "id": "s12.edebiyat.u03.k11",
+          "ad": "Sürdürülebilirlik ve teknolojinin çevresel etkileri konusunda gerçekleştireceği konuşması için kural uygulayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TDE3.3"
+          ],
+          "kazanim_indeksi": 10
+        },
+        {
+          "id": "s12.edebiyat.u03.k12",
+          "ad": "Sürdürülebilirlik ve teknolojinin çevresel etkileri konusunda gerçekleştireceği konuşmasına yönelik süreci değerlendirebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TDE3.4"
+          ],
+          "kazanim_indeksi": 11
+        },
+        {
+          "id": "s12.edebiyat.u03.k13",
+          "ad": "Sürdürülebilir hayata yönelik toplumsal sorumluluklarını ortaya koyacakları yazma sürecini yönetebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TDE4.1"
+          ],
+          "kazanim_indeksi": 12
+        },
+        {
+          "id": "s12.edebiyat.u03.k14",
+          "ad": "Toplumsal yaşam, sürdürülebilirlik, kültürel ve çevresel unsurlara yönelik başkalarının görüşlerini alabileceği kendi yazısına içerik oluşturabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TDE4.2"
+          ],
+          "kazanim_indeksi": 13
+        },
+        {
+          "id": "s12.edebiyat.u03.k15",
+          "ad": "Toplumsal yaşam, sürdürülebilirlik, kültürel ve çevresel unsurlara yönelik başkalarının görüşlerini alabileceği yazısı için kural uygulayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TDE4.3"
+          ],
+          "kazanim_indeksi": 14
+        },
+        {
+          "id": "s12.edebiyat.u03.k16",
+          "ad": "Sürdürülebilir hayat için toplumsal sorumluluklara yönelik farklı görüşleri ve kendi görüşlerini bir araya getirdiği yazısı hakkındaki yazma sürecini değerlendirebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TDE4.4"
+          ],
+          "kazanim_indeksi": 15
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s12.edebiyat.u03.k01",
+          "to": "s12.edebiyat.u03.k02",
+          "weight": 0.6
+        },
+        {
+          "from": "s12.edebiyat.u03.k02",
+          "to": "s12.edebiyat.u03.k03",
+          "weight": 0.6
+        },
+        {
+          "from": "s12.edebiyat.u03.k03",
+          "to": "s12.edebiyat.u03.k04",
+          "weight": 0.6
+        },
+        {
+          "from": "s12.edebiyat.u03.k04",
+          "to": "s12.edebiyat.u03.k05",
+          "weight": 0.6
+        },
+        {
+          "from": "s12.edebiyat.u03.k05",
+          "to": "s12.edebiyat.u03.k06",
+          "weight": 0.6
+        },
+        {
+          "from": "s12.edebiyat.u03.k06",
+          "to": "s12.edebiyat.u03.k07",
+          "weight": 0.6
+        },
+        {
+          "from": "s12.edebiyat.u03.k07",
+          "to": "s12.edebiyat.u03.k08",
+          "weight": 0.6
+        },
+        {
+          "from": "s12.edebiyat.u03.k08",
+          "to": "s12.edebiyat.u03.k09",
+          "weight": 0.6
+        },
+        {
+          "from": "s12.edebiyat.u03.k09",
+          "to": "s12.edebiyat.u03.k10",
+          "weight": 0.6
+        },
+        {
+          "from": "s12.edebiyat.u03.k10",
+          "to": "s12.edebiyat.u03.k11",
+          "weight": 0.6
+        },
+        {
+          "from": "s12.edebiyat.u03.k11",
+          "to": "s12.edebiyat.u03.k12",
+          "weight": 0.6
+        },
+        {
+          "from": "s12.edebiyat.u03.k12",
+          "to": "s12.edebiyat.u03.k13",
+          "weight": 0.6
+        },
+        {
+          "from": "s12.edebiyat.u03.k13",
+          "to": "s12.edebiyat.u03.k14",
+          "weight": 0.6
+        },
+        {
+          "from": "s12.edebiyat.u03.k14",
+          "to": "s12.edebiyat.u03.k15",
+          "weight": 0.6
+        },
+        {
+          "from": "s12.edebiyat.u03.k15",
+          "to": "s12.edebiyat.u03.k16",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "TDE1.1",
+          "metin": "“Hayatın Dengesi” temasında ele alınan metinlerde dinleme/izlemeyi yönetebilme"
+        },
+        {
+          "kod": "TDE1.2",
+          "metin": "“Hayatın Dengesi” temasında ele alınan metinlerde anlam oluşturabilme"
+        },
+        {
+          "kod": "TDE1.3",
+          "metin": "“Hayatın Dengesi” temasında ele alınan metinleri çözümleyebilme"
+        },
+        {
+          "kod": "TDE1.4",
+          "metin": "“Hayatın Dengesi” temasında ele alınan metinlerde dinleme/izleme sürecini değerlendirebilme"
+        },
+        {
+          "kod": "TDE2.1",
+          "metin": "“Hayatın Dengesi” temasında ele alınan metinlerde okumayı yönetebilme"
+        },
+        {
+          "kod": "TDE2.2",
+          "metin": "“Hayatın Dengesi” temasında ele alınan metinlerde anlam oluşturabilme"
+        },
+        {
+          "kod": "TDE2.3",
+          "metin": "“Hayatın Dengesi” temasında ele alınan metinleri çözümleyebilme"
+        },
+        {
+          "kod": "TDE2.4",
+          "metin": "“Hayatın Dengesi” temasında ele alınan metinlerde okuma sürecini değerlendirebilme"
+        },
+        {
+          "kod": "TDE3.1",
+          "metin": "Güncel teknoloji ve çevre konusunda yaşadığı dünyayı güzelleştirme farkındalığı oluşturmak için yapacağı konuşmasını yönetebilme"
+        },
+        {
+          "kod": "TDE3.2",
+          "metin": "Sürdürülebilirlik ve teknolojinin çevresel etkileri konusunda gerçekleştireceği konuşması için içerik oluşturabilme"
+        },
+        {
+          "kod": "TDE3.3",
+          "metin": "Sürdürülebilirlik ve teknolojinin çevresel etkileri konusunda gerçekleştireceği konuşması için kural uygulayabilme"
+        },
+        {
+          "kod": "TDE3.4",
+          "metin": "Sürdürülebilirlik ve teknolojinin çevresel etkileri konusunda gerçekleştireceği konuşmasına yönelik süreci değerlendirebilme"
+        },
+        {
+          "kod": "TDE4.1",
+          "metin": "Sürdürülebilir hayata yönelik toplumsal sorumluluklarını ortaya koyacakları yazma sürecini yönetebilme"
+        },
+        {
+          "kod": "TDE4.2",
+          "metin": "Toplumsal yaşam, sürdürülebilirlik, kültürel ve çevresel unsurlara yönelik başkalarının görüşlerini alabileceği kendi yazısına içerik oluşturabilme"
+        },
+        {
+          "kod": "TDE4.3",
+          "metin": "Toplumsal yaşam, sürdürülebilirlik, kültürel ve çevresel unsurlara yönelik başkalarının görüşlerini alabileceği yazısı için kural uygulayabilme"
+        },
+        {
+          "kod": "TDE4.4",
+          "metin": "Sürdürülebilir hayat için toplumsal sorumluluklara yönelik farklı görüşleri ve kendi görüşlerini bir araya getirdiği yazısı hakkındaki yazma sürecini değerlendirebilme"
+        }
+      ]
+    },
+    {
+      "id": "s12.edebiyat.u04",
+      "sira": 4,
+      "ad": "HAYALİMDEKİ YARIN",
+      "konular": [
+        {
+          "id": "s12.edebiyat.u04.k01",
+          "ad": "“Hayalimdeki Yarın” temasında ele alınan metinlerde dinlemeyi/izlemeyi yönetebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TDE1.1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s12.edebiyat.u04.k02",
+          "ad": "“Hayalimdeki Yarın” temasında ele alınan metinlerde anlam oluşturabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TDE1.2"
+          ],
+          "kazanim_indeksi": 1
+        },
+        {
+          "id": "s12.edebiyat.u04.k03",
+          "ad": "“Hayalimdeki Yarın” temasında ele alınan metinleri çözümleyebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TDE1.3"
+          ],
+          "kazanim_indeksi": 2
+        },
+        {
+          "id": "s12.edebiyat.u04.k04",
+          "ad": "“Hayalimdeki Yarın” temasında ele alınan metinlerde dinleme/izleme sürecini değerlendirebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TDE1.4"
+          ],
+          "kazanim_indeksi": 3
+        },
+        {
+          "id": "s12.edebiyat.u04.k05",
+          "ad": "“Hayalimdeki Yarın” temasında ele alınan metinlerde okumayı yönetebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TDE2.1"
+          ],
+          "kazanim_indeksi": 4
+        },
+        {
+          "id": "s12.edebiyat.u04.k06",
+          "ad": "“Hayalimdeki Yarın” temasında ele alınan metinlerde anlam oluşturabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TDE2.2"
+          ],
+          "kazanim_indeksi": 5
+        },
+        {
+          "id": "s12.edebiyat.u04.k07",
+          "ad": "“Hayalimdeki Yarın” temasında ele alınan metinleri çözümleyebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TDE2.3"
+          ],
+          "kazanim_indeksi": 6
+        },
+        {
+          "id": "s12.edebiyat.u04.k08",
+          "ad": "“Hayalimdeki Yarın” temasında ele alınan metinlerde okuma sürecini değerlendirebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TDE2.4"
+          ],
+          "kazanim_indeksi": 7
+        },
+        {
+          "id": "s12.edebiyat.u04.k09",
+          "ad": "Farklı mesleklerdeki kişilerin deneyimlerinden faydalanarak gerçekleştireceği konuşmasını yönetebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TDE3.1"
+          ],
+          "kazanim_indeksi": 8
+        },
+        {
+          "id": "s12.edebiyat.u04.k10",
+          "ad": "Mesleklerin özelliklerini, keyifli yanlarını, zorluklarını ve merak ettiği diğer unsurları ele alan konuşması için içerik oluşturabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TDE3.2"
+          ],
+          "kazanim_indeksi": 9
+        },
+        {
+          "id": "s12.edebiyat.u04.k11",
+          "ad": "Mesleklerin özelliklerini, keyifli yanlarını, zorluklarını ve merak ettiği diğer unsurları ele alan kendi konuşması için kural uygulayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TDE3.3"
+          ],
+          "kazanim_indeksi": 10
+        },
+        {
+          "id": "s12.edebiyat.u04.k12",
+          "ad": "Farklı mesleklerdeki kişilerin deneyimlerinden faydalanarak gerçekleştireceği kendi konuşmasına yönelik süreci değerlendirebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TDE3.4"
+          ],
+          "kazanim_indeksi": 11
+        },
+        {
+          "id": "s12.edebiyat.u04.k13",
+          "ad": "Hayalindeki mesleklere yönelik bilgi edinmek amacıyla gerçekleştireceği bir meslek tanıtımı yazma sürecini yönetebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TDE4.1"
+          ],
+          "kazanim_indeksi": 12
+        },
+        {
+          "id": "s12.edebiyat.u04.k14",
+          "ad": "Araştırma, bilgi toplama, analitik düşünme gibi süreçler sonrasında mesleklerle ilgili ulaştığı bilgilerle yazısının içeriğini oluşturabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TDE4.2"
+          ],
+          "kazanim_indeksi": 13
+        },
+        {
+          "id": "s12.edebiyat.u04.k15",
+          "ad": "Mesleklerin özellikleri ve kendi özelliklerini ele aldığı yazısı için kural uygulayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TDE4.3"
+          ],
+          "kazanim_indeksi": 14
+        },
+        {
+          "id": "s12.edebiyat.u04.k16",
+          "ad": "Hayalindeki mesleklerin özelliklerini farklı açılardan ele aldığı yazısına yönelik yazma sürecini değerlendirebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TDE4.4"
+          ],
+          "kazanim_indeksi": 15
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s12.edebiyat.u04.k01",
+          "to": "s12.edebiyat.u04.k02",
+          "weight": 0.6
+        },
+        {
+          "from": "s12.edebiyat.u04.k02",
+          "to": "s12.edebiyat.u04.k03",
+          "weight": 0.6
+        },
+        {
+          "from": "s12.edebiyat.u04.k03",
+          "to": "s12.edebiyat.u04.k04",
+          "weight": 0.6
+        },
+        {
+          "from": "s12.edebiyat.u04.k04",
+          "to": "s12.edebiyat.u04.k05",
+          "weight": 0.6
+        },
+        {
+          "from": "s12.edebiyat.u04.k05",
+          "to": "s12.edebiyat.u04.k06",
+          "weight": 0.6
+        },
+        {
+          "from": "s12.edebiyat.u04.k06",
+          "to": "s12.edebiyat.u04.k07",
+          "weight": 0.6
+        },
+        {
+          "from": "s12.edebiyat.u04.k07",
+          "to": "s12.edebiyat.u04.k08",
+          "weight": 0.6
+        },
+        {
+          "from": "s12.edebiyat.u04.k08",
+          "to": "s12.edebiyat.u04.k09",
+          "weight": 0.6
+        },
+        {
+          "from": "s12.edebiyat.u04.k09",
+          "to": "s12.edebiyat.u04.k10",
+          "weight": 0.6
+        },
+        {
+          "from": "s12.edebiyat.u04.k10",
+          "to": "s12.edebiyat.u04.k11",
+          "weight": 0.6
+        },
+        {
+          "from": "s12.edebiyat.u04.k11",
+          "to": "s12.edebiyat.u04.k12",
+          "weight": 0.6
+        },
+        {
+          "from": "s12.edebiyat.u04.k12",
+          "to": "s12.edebiyat.u04.k13",
+          "weight": 0.6
+        },
+        {
+          "from": "s12.edebiyat.u04.k13",
+          "to": "s12.edebiyat.u04.k14",
+          "weight": 0.6
+        },
+        {
+          "from": "s12.edebiyat.u04.k14",
+          "to": "s12.edebiyat.u04.k15",
+          "weight": 0.6
+        },
+        {
+          "from": "s12.edebiyat.u04.k15",
+          "to": "s12.edebiyat.u04.k16",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "TDE1.1",
+          "metin": "“Hayalimdeki Yarın” temasında ele alınan metinlerde dinlemeyi/izlemeyi yönetebilme"
+        },
+        {
+          "kod": "TDE1.2",
+          "metin": "“Hayalimdeki Yarın” temasında ele alınan metinlerde anlam oluşturabilme"
+        },
+        {
+          "kod": "TDE1.3",
+          "metin": "“Hayalimdeki Yarın” temasında ele alınan metinleri çözümleyebilme"
+        },
+        {
+          "kod": "TDE1.4",
+          "metin": "“Hayalimdeki Yarın” temasında ele alınan metinlerde dinleme/izleme sürecini değerlendirebilme"
+        },
+        {
+          "kod": "TDE2.1",
+          "metin": "“Hayalimdeki Yarın” temasında ele alınan metinlerde okumayı yönetebilme"
+        },
+        {
+          "kod": "TDE2.2",
+          "metin": "“Hayalimdeki Yarın” temasında ele alınan metinlerde anlam oluşturabilme"
+        },
+        {
+          "kod": "TDE2.3",
+          "metin": "“Hayalimdeki Yarın” temasında ele alınan metinleri çözümleyebilme"
+        },
+        {
+          "kod": "TDE2.4",
+          "metin": "“Hayalimdeki Yarın” temasında ele alınan metinlerde okuma sürecini değerlendirebilme"
+        },
+        {
+          "kod": "TDE3.1",
+          "metin": "Farklı mesleklerdeki kişilerin deneyimlerinden faydalanarak gerçekleştireceği konuşmasını yönetebilme"
+        },
+        {
+          "kod": "TDE3.2",
+          "metin": "Mesleklerin özelliklerini, keyifli yanlarını, zorluklarını ve merak ettiği diğer unsurları ele alan konuşması için içerik oluşturabilme"
+        },
+        {
+          "kod": "TDE3.3",
+          "metin": "Mesleklerin özelliklerini, keyifli yanlarını, zorluklarını ve merak ettiği diğer unsurları ele alan kendi konuşması için kural uygulayabilme"
+        },
+        {
+          "kod": "TDE3.4",
+          "metin": "Farklı mesleklerdeki kişilerin deneyimlerinden faydalanarak gerçekleştireceği kendi konuşmasına yönelik süreci değerlendirebilme"
+        },
+        {
+          "kod": "TDE4.1",
+          "metin": "Hayalindeki mesleklere yönelik bilgi edinmek amacıyla gerçekleştireceği bir meslek tanıtımı yazma sürecini yönetebilme"
+        },
+        {
+          "kod": "TDE4.2",
+          "metin": "Araştırma, bilgi toplama, analitik düşünme gibi süreçler sonrasında mesleklerle ilgili ulaştığı bilgilerle yazısının içeriğini oluşturabilme"
+        },
+        {
+          "kod": "TDE4.3",
+          "metin": "Mesleklerin özellikleri ve kendi özelliklerini ele aldığı yazısı için kural uygulayabilme"
+        },
+        {
+          "kod": "TDE4.4",
+          "metin": "Hayalindeki mesleklerin özelliklerini farklı açılardan ele aldığı yazısına yönelik yazma sürecini değerlendirebilme"
+        }
+      ]
+    }
+  ],
+  "dis_onkosullar": [],
+  "not": "PDF metniyle eşleştirilen taslak. Konu sırası ve kapsamı öğretmen incelemesi bekliyor."
+}

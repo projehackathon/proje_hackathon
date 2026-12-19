@@ -1,0 +1,897 @@
+{
+  "schema_version": "1.0.0",
+  "sinif": 7,
+  "ders_id": "fen",
+  "ders_adi": "Fen Bilimleri",
+  "durum": "taslak_llm",
+  "program": {
+    "ad": "Fen Bilimleri Dersi Öğretim Programı",
+    "kaynak_url": "https://tymm.meb.gov.tr/assets/pdf/fen-bilimleri-dersi_20260902_111309_119.pdf"
+  },
+  "uniteler": [
+    {
+      "id": "s07.fen.u01",
+      "sira": 1,
+      "ad": "UZAY ÇAĞI",
+      "konular": [
+        {
+          "id": "s07.fen.u01.k01",
+          "ad": "Uzay araştırmaları için geliştirilen teknolojileri karşılaştırabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "FB.7.1.1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s07.fen.u01.k02",
+          "ad": "Uzay gözlem araçları ile ilgili bilimsel model oluşturabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "FB.7.1.2"
+          ],
+          "kazanim_indeksi": 1
+        },
+        {
+          "id": "s07.fen.u01.k03",
+          "ad": "Uzay araştırmalarının yol açabileceği problemleri çözebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "FB.7.1.3"
+          ],
+          "kazanim_indeksi": 2
+        },
+        {
+          "id": "s07.fen.u01.k04",
+          "ad": "Yıldızların yaşamını açıklayarak yapılandırabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "FB.7.1.4"
+          ],
+          "kazanim_indeksi": 3
+        },
+        {
+          "id": "s07.fen.u01.k05",
+          "ad": "Yıldız, galaksi ve evren kavramlarını açıklayarak yapılandırabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "FB.7.1.5"
+          ],
+          "kazanim_indeksi": 4
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s07.fen.u01.k01",
+          "to": "s07.fen.u01.k02",
+          "weight": 0.6
+        },
+        {
+          "from": "s07.fen.u01.k02",
+          "to": "s07.fen.u01.k03",
+          "weight": 0.6
+        },
+        {
+          "from": "s07.fen.u01.k03",
+          "to": "s07.fen.u01.k04",
+          "weight": 0.6
+        },
+        {
+          "from": "s07.fen.u01.k04",
+          "to": "s07.fen.u01.k05",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "FB.7.1.1",
+          "metin": "Uzay araştırmaları için geliştirilen teknolojileri karşılaştırabilme"
+        },
+        {
+          "kod": "FB.7.1.2",
+          "metin": "Uzay gözlem araçları ile ilgili bilimsel model oluşturabilme"
+        },
+        {
+          "kod": "FB.7.1.3",
+          "metin": "Uzay araştırmalarının yol açabileceği problemleri çözebilme"
+        },
+        {
+          "kod": "FB.7.1.4",
+          "metin": "Yıldızların yaşamını açıklayarak yapılandırabilme"
+        },
+        {
+          "kod": "FB.7.1.5",
+          "metin": "Yıldız, galaksi ve evren kavramlarını açıklayarak yapılandırabilme"
+        }
+      ]
+    },
+    {
+      "id": "s07.fen.u02",
+      "sira": 2,
+      "ad": "KUVVET VE ENERJİYİ KEŞFEDELİM",
+      "konular": [
+        {
+          "id": "s07.fen.u02.k01",
+          "ad": "Fiziksel anlamda yapılan işin bağlı olduğu faktörlere ilişkin bilimsel çıkarım yapabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "FB.7.2.1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s07.fen.u02.k02",
+          "ad": "Enerji çeşitlerinden kinetik ve potansiyel enerjiyi karşılaştırabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "FB.7.2.2"
+          ],
+          "kazanim_indeksi": 1
+        },
+        {
+          "id": "s07.fen.u02.k03",
+          "ad": "Enerji dönüşümünden hareketle enerjinin korunduğuna yönelik tümevarımsal akıl yürütebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "FB.7.2.3"
+          ],
+          "kazanim_indeksi": 2
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s07.fen.u02.k01",
+          "to": "s07.fen.u02.k02",
+          "weight": 0.6
+        },
+        {
+          "from": "s07.fen.u02.k02",
+          "to": "s07.fen.u02.k03",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "FB.7.2.1",
+          "metin": "Fiziksel anlamda yapılan işin bağlı olduğu faktörlere ilişkin bilimsel çıkarım yapabilme"
+        },
+        {
+          "kod": "FB.7.2.2",
+          "metin": "Enerji çeşitlerinden kinetik ve potansiyel enerjiyi karşılaştırabilme"
+        },
+        {
+          "kod": "FB.7.2.3",
+          "metin": "Enerji dönüşümünden hareketle enerjinin korunduğuna yönelik tümevarımsal akıl yürütebilme"
+        }
+      ]
+    },
+    {
+      "id": "s07.fen.u03",
+      "sira": 3,
+      "ad": "VÜCUDUMUZDAKİ SİSTEMLER",
+      "konular": [
+        {
+          "id": "s07.fen.u03.k01",
+          "ad": "Sindirim sistemini oluşturan yapı ve organların görevlerini model üzerinde bilimsel olarak gözlemleyebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "FB.7.3.1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s07.fen.u03.k02",
+          "ad": "Sindirim sisteminin sağlığı için yapılması gerekenler konusunda bilgi toplayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "FB.7.3.2"
+          ],
+          "kazanim_indeksi": 1
+        },
+        {
+          "id": "s07.fen.u03.k03",
+          "ad": "Dolaşım sistemini oluşturan yapı ve organların görevlerini model üzerinde bilimsel olarak gözlemleyebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "FB.7.3.3"
+          ],
+          "kazanim_indeksi": 2
+        },
+        {
+          "id": "s07.fen.u03.k04",
+          "ad": "Kan bağışının toplumsal dayanışma açısından önemini tartışabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "FB.7.3.4"
+          ],
+          "kazanim_indeksi": 3
+        },
+        {
+          "id": "s07.fen.u03.k05",
+          "ad": "Dolaşım sisteminin sağlığı için yapılması gerekenler konusunda bilgi toplayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "FB.7.3.5"
+          ],
+          "kazanim_indeksi": 4
+        },
+        {
+          "id": "s07.fen.u03.k06",
+          "ad": "Solunum sistemini oluşturan yapı ve organların görevlerini model üzerinde bilimsel olarak gözlemleyebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "FB.7.3.6"
+          ],
+          "kazanim_indeksi": 5
+        },
+        {
+          "id": "s07.fen.u03.k07",
+          "ad": "Solunum sisteminin sağlığı için yapılması gerekenler konusunda bilgi toplayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "FB.7.3.7"
+          ],
+          "kazanim_indeksi": 6
+        },
+        {
+          "id": "s07.fen.u03.k08",
+          "ad": "Boşaltım sistemini oluşturan yapı ve organları model üzerinde bilimsel olarak gözlemleyebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "FB.7.3.8"
+          ],
+          "kazanim_indeksi": 7
+        },
+        {
+          "id": "s07.fen.u03.k09",
+          "ad": "Boşaltım sisteminin sağlığı için yapılması gerekenler konusunda bilgi toplayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "FB.7.3.9"
+          ],
+          "kazanim_indeksi": 8
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s07.fen.u03.k01",
+          "to": "s07.fen.u03.k02",
+          "weight": 0.6
+        },
+        {
+          "from": "s07.fen.u03.k02",
+          "to": "s07.fen.u03.k03",
+          "weight": 0.6
+        },
+        {
+          "from": "s07.fen.u03.k03",
+          "to": "s07.fen.u03.k04",
+          "weight": 0.6
+        },
+        {
+          "from": "s07.fen.u03.k04",
+          "to": "s07.fen.u03.k05",
+          "weight": 0.6
+        },
+        {
+          "from": "s07.fen.u03.k05",
+          "to": "s07.fen.u03.k06",
+          "weight": 0.6
+        },
+        {
+          "from": "s07.fen.u03.k06",
+          "to": "s07.fen.u03.k07",
+          "weight": 0.6
+        },
+        {
+          "from": "s07.fen.u03.k07",
+          "to": "s07.fen.u03.k08",
+          "weight": 0.6
+        },
+        {
+          "from": "s07.fen.u03.k08",
+          "to": "s07.fen.u03.k09",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "FB.7.3.1",
+          "metin": "Sindirim sistemini oluşturan yapı ve organların görevlerini model üzerinde bilimsel olarak gözlemleyebilme"
+        },
+        {
+          "kod": "FB.7.3.2",
+          "metin": "Sindirim sisteminin sağlığı için yapılması gerekenler konusunda bilgi toplayabilme"
+        },
+        {
+          "kod": "FB.7.3.3",
+          "metin": "Dolaşım sistemini oluşturan yapı ve organların görevlerini model üzerinde bilimsel olarak gözlemleyebilme"
+        },
+        {
+          "kod": "FB.7.3.4",
+          "metin": "Kan bağışının toplumsal dayanışma açısından önemini tartışabilme"
+        },
+        {
+          "kod": "FB.7.3.5",
+          "metin": "Dolaşım sisteminin sağlığı için yapılması gerekenler konusunda bilgi toplayabilme"
+        },
+        {
+          "kod": "FB.7.3.6",
+          "metin": "Solunum sistemini oluşturan yapı ve organların görevlerini model üzerinde bilimsel olarak gözlemleyebilme"
+        },
+        {
+          "kod": "FB.7.3.7",
+          "metin": "Solunum sisteminin sağlığı için yapılması gerekenler konusunda bilgi toplayabilme"
+        },
+        {
+          "kod": "FB.7.3.8",
+          "metin": "Boşaltım sistemini oluşturan yapı ve organları model üzerinde bilimsel olarak gözlemleyebilme"
+        },
+        {
+          "kod": "FB.7.3.9",
+          "metin": "Boşaltım sisteminin sağlığı için yapılması gerekenler konusunda bilgi toplayabilme"
+        }
+      ]
+    },
+    {
+      "id": "s07.fen.u04",
+      "sira": 4,
+      "ad": "IŞIĞIN KIRILMASI VE MERCEKLER",
+      "konular": [
+        {
+          "id": "s07.fen.u04.k01",
+          "ad": "Ortam değiştiren ışığın izlediği yolu gözlemleyerek kırılma olayına yönelik bilimsel çıkarım yapabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "FB.7.4.1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s07.fen.u04.k02",
+          "ad": "Mercek çeşitlerine yönelik bilimsel çıkarım yapabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "FB.7.4.2"
+          ],
+          "kazanim_indeksi": 1
+        },
+        {
+          "id": "s07.fen.u04.k03",
+          "ad": "Merceklerin günlük hayatta kullanım alanlarını örneklerle sınıflandırabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "FB.7.4.3"
+          ],
+          "kazanim_indeksi": 2
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s07.fen.u04.k01",
+          "to": "s07.fen.u04.k02",
+          "weight": 0.6
+        },
+        {
+          "from": "s07.fen.u04.k02",
+          "to": "s07.fen.u04.k03",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "FB.7.4.1",
+          "metin": "Ortam değiştiren ışığın izlediği yolu gözlemleyerek kırılma olayına yönelik bilimsel çıkarım yapabilme"
+        },
+        {
+          "kod": "FB.7.4.2",
+          "metin": "Mercek çeşitlerine yönelik bilimsel çıkarım yapabilme"
+        },
+        {
+          "kod": "FB.7.4.3",
+          "metin": "Merceklerin günlük hayatta kullanım alanlarını örneklerle sınıflandırabilme"
+        }
+      ]
+    },
+    {
+      "id": "s07.fen.u05",
+      "sira": 5,
+      "ad": "MADDENİN DOĞASINA YOLCULUK",
+      "konular": [
+        {
+          "id": "s07.fen.u05.k01",
+          "ad": "Atomun yapısını ve yapısındaki temel parçacıkları çözümleyebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "FB.7.5.1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s07.fen.u05.k02",
+          "ad": "Geçmişten günümüze atom kavramı ile ilgili bilimsel bilgilerin değişebileceğini sorgulayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "FB.7.5.2"
+          ],
+          "kazanim_indeksi": 1
+        },
+        {
+          "id": "s07.fen.u05.k03",
+          "ad": "Farklı moleküllere ait bilimsel model oluşturabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "FB.7.5.3"
+          ],
+          "kazanim_indeksi": 2
+        },
+        {
+          "id": "s07.fen.u05.k04",
+          "ad": "Saf maddeleri element ve bileşik olarak sınıflandırabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "FB.7.5.4"
+          ],
+          "kazanim_indeksi": 3
+        },
+        {
+          "id": "s07.fen.u05.k05",
+          "ad": "Periyodik tablodaki ilk 18 elementin isimlerini sembolleriyle yapılandırabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "FB.7.5.5"
+          ],
+          "kazanim_indeksi": 4
+        },
+        {
+          "id": "s07.fen.u05.k06",
+          "ad": "Periyodik tabloda grup ve periyotları karşılaştırabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "FB.7.5.6"
+          ],
+          "kazanim_indeksi": 5
+        },
+        {
+          "id": "s07.fen.u05.k07",
+          "ad": "Bileşiklerin isimlerini formülleriyle yapılandırabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "FB.7.5.7"
+          ],
+          "kazanim_indeksi": 6
+        },
+        {
+          "id": "s07.fen.u05.k08",
+          "ad": "Karışımları homojen ve heterojen olarak sınıﬂandırabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "FB.7.5.8"
+          ],
+          "kazanim_indeksi": 7
+        },
+        {
+          "id": "s07.fen.u05.k09",
+          "ad": "Çözünme hızına etki eden faktörler ile ilgili hipotez oluşturabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "FB.7.5.9"
+          ],
+          "kazanim_indeksi": 8
+        },
+        {
+          "id": "s07.fen.u05.k10",
+          "ad": "Karışımları ayırmak için deney yapabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "FB.7.5.10"
+          ],
+          "kazanim_indeksi": 9
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s07.fen.u05.k01",
+          "to": "s07.fen.u05.k02",
+          "weight": 0.6
+        },
+        {
+          "from": "s07.fen.u05.k02",
+          "to": "s07.fen.u05.k03",
+          "weight": 0.6
+        },
+        {
+          "from": "s07.fen.u05.k03",
+          "to": "s07.fen.u05.k04",
+          "weight": 0.6
+        },
+        {
+          "from": "s07.fen.u05.k04",
+          "to": "s07.fen.u05.k05",
+          "weight": 0.6
+        },
+        {
+          "from": "s07.fen.u05.k05",
+          "to": "s07.fen.u05.k06",
+          "weight": 0.6
+        },
+        {
+          "from": "s07.fen.u05.k06",
+          "to": "s07.fen.u05.k07",
+          "weight": 0.6
+        },
+        {
+          "from": "s07.fen.u05.k07",
+          "to": "s07.fen.u05.k08",
+          "weight": 0.6
+        },
+        {
+          "from": "s07.fen.u05.k08",
+          "to": "s07.fen.u05.k09",
+          "weight": 0.6
+        },
+        {
+          "from": "s07.fen.u05.k09",
+          "to": "s07.fen.u05.k10",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "FB.7.5.1",
+          "metin": "Atomun yapısını ve yapısındaki temel parçacıkları çözümleyebilme"
+        },
+        {
+          "kod": "FB.7.5.2",
+          "metin": "Geçmişten günümüze atom kavramı ile ilgili bilimsel bilgilerin değişebileceğini sorgulayabilme"
+        },
+        {
+          "kod": "FB.7.5.3",
+          "metin": "Farklı moleküllere ait bilimsel model oluşturabilme"
+        },
+        {
+          "kod": "FB.7.5.4",
+          "metin": "Saf maddeleri element ve bileşik olarak sınıflandırabilme"
+        },
+        {
+          "kod": "FB.7.5.5",
+          "metin": "Periyodik tablodaki ilk 18 elementin isimlerini sembolleriyle yapılandırabilme"
+        },
+        {
+          "kod": "FB.7.5.6",
+          "metin": "Periyodik tabloda grup ve periyotları karşılaştırabilme"
+        },
+        {
+          "kod": "FB.7.5.7",
+          "metin": "Bileşiklerin isimlerini formülleriyle yapılandırabilme"
+        },
+        {
+          "kod": "FB.7.5.8",
+          "metin": "Karışımları homojen ve heterojen olarak sınıﬂandırabilme"
+        },
+        {
+          "kod": "FB.7.5.9",
+          "metin": "Çözünme hızına etki eden faktörler ile ilgili hipotez oluşturabilme"
+        },
+        {
+          "kod": "FB.7.5.10",
+          "metin": "Karışımları ayırmak için deney yapabilme"
+        }
+      ]
+    },
+    {
+      "id": "s07.fen.u06",
+      "sira": 6,
+      "ad": "ELEKTRİKLENME",
+      "konular": [
+        {
+          "id": "s07.fen.u06.k01",
+          "ad": "Elektriklenme ile ilgili bilgi toplayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "FB.7.6.1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s07.fen.u06.k02",
+          "ad": "Elektriklenme çeşitlerini belirlemeye yönelik deney yapabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "FB.7.6.2"
+          ],
+          "kazanim_indeksi": 1
+        },
+        {
+          "id": "s07.fen.u06.k03",
+          "ad": "Cisimlerin elektrik yüklerini sınıflandırabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "FB.7.6.3"
+          ],
+          "kazanim_indeksi": 2
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s07.fen.u06.k01",
+          "to": "s07.fen.u06.k02",
+          "weight": 0.6
+        },
+        {
+          "from": "s07.fen.u06.k02",
+          "to": "s07.fen.u06.k03",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "FB.7.6.1",
+          "metin": "Elektriklenme ile ilgili bilgi toplayabilme"
+        },
+        {
+          "kod": "FB.7.6.2",
+          "metin": "Elektriklenme çeşitlerini belirlemeye yönelik deney yapabilme"
+        },
+        {
+          "kod": "FB.7.6.3",
+          "metin": "Cisimlerin elektrik yüklerini sınıflandırabilme"
+        }
+      ]
+    },
+    {
+      "id": "s07.fen.u07",
+      "sira": 7,
+      "ad": "SÜRDÜRÜLEBİLİR YAŞAM VE ENERJİ",
+      "konular": [
+        {
+          "id": "s07.fen.u07.k01",
+          "ad": "Besin zincirindeki canlılar arasındaki ilişkileri yapılandırabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "FB.7.7.1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s07.fen.u07.k02",
+          "ad": "Kaynakların tasarruflu kullanımının önemini sorgulayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "FB.7.7.2"
+          ],
+          "kazanim_indeksi": 1
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s07.fen.u07.k01",
+          "to": "s07.fen.u07.k02",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "FB.7.7.1",
+          "metin": "Besin zincirindeki canlılar arasındaki ilişkileri yapılandırabilme"
+        },
+        {
+          "kod": "FB.7.7.2",
+          "metin": "Kaynakların tasarruflu kullanımının önemini sorgulayabilme"
+        }
+      ]
+    }
+  ],
+  "dis_onkosullar": [],
+  "not": "PDF metniyle eşleştirilen taslak. Konu sırası ve kapsamı öğretmen incelemesi bekliyor."
+}

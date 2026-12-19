@@ -1,0 +1,891 @@
+[
+  {
+    "sinif": 1,
+    "ders_id": "hayat_bilgisi",
+    "ders_adi": "Hayat Bilgisi",
+    "pdf": "https://tymm.meb.gov.tr/assets/pdf/hayat-bilgisi-dersi_20260902_111246_099.pdf",
+    "zorunlu": true
+  },
+  {
+    "sinif": 1,
+    "ders_id": "matematik",
+    "ders_adi": "Matematik",
+    "pdf": "https://tymm.meb.gov.tr/assets/pdf/ilkokul-matematik-dersi_20260902_111356_122.pdf",
+    "zorunlu": true
+  },
+  {
+    "sinif": 1,
+    "ders_id": "turkce",
+    "ders_adi": "Türkçe",
+    "pdf": "https://tymm.meb.gov.tr/assets/pdf/ilkokul-turkce-dersi_20260902_111433_940.pdf",
+    "zorunlu": true
+  },
+  {
+    "sinif": 2,
+    "ders_id": "hayat_bilgisi",
+    "ders_adi": "Hayat Bilgisi",
+    "pdf": "https://tymm.meb.gov.tr/assets/pdf/hayat-bilgisi-dersi_20260902_111246_099.pdf",
+    "zorunlu": true
+  },
+  {
+    "sinif": 2,
+    "ders_id": "ingilizce",
+    "ders_adi": "İngilizce",
+    "pdf": "https://tymm.meb.gov.tr/assets/pdf/ingilizce-dersi-2-8.pdf",
+    "zorunlu": true
+  },
+  {
+    "sinif": 2,
+    "ders_id": "matematik",
+    "ders_adi": "Matematik",
+    "pdf": "https://tymm.meb.gov.tr/assets/pdf/ilkokul-matematik-dersi_20260902_111356_122.pdf",
+    "zorunlu": true
+  },
+  {
+    "sinif": 2,
+    "ders_id": "turkce",
+    "ders_adi": "Türkçe",
+    "pdf": "https://tymm.meb.gov.tr/assets/pdf/ilkokul-turkce-dersi_20260902_111433_940.pdf",
+    "zorunlu": true
+  },
+  {
+    "sinif": 3,
+    "ders_id": "fen",
+    "ders_adi": "Fen Bilimleri",
+    "pdf": "https://tymm.meb.gov.tr/assets/pdf/fen-bilimleri-dersi_20260902_111309_119.pdf",
+    "zorunlu": true
+  },
+  {
+    "sinif": 3,
+    "ders_id": "hayat_bilgisi",
+    "ders_adi": "Hayat Bilgisi",
+    "pdf": "https://tymm.meb.gov.tr/assets/pdf/hayat-bilgisi-dersi_20260902_111246_099.pdf",
+    "zorunlu": true
+  },
+  {
+    "sinif": 3,
+    "ders_id": "ingilizce",
+    "ders_adi": "İngilizce",
+    "pdf": "https://tymm.meb.gov.tr/assets/pdf/ingilizce-dersi-2-8.pdf",
+    "zorunlu": true
+  },
+  {
+    "sinif": 3,
+    "ders_id": "matematik",
+    "ders_adi": "Matematik",
+    "pdf": "https://tymm.meb.gov.tr/assets/pdf/ilkokul-matematik-dersi_20260902_111356_122.pdf",
+    "zorunlu": true
+  },
+  {
+    "sinif": 3,
+    "ders_id": "turkce",
+    "ders_adi": "Türkçe",
+    "pdf": "https://tymm.meb.gov.tr/assets/pdf/ilkokul-turkce-dersi_20260902_111433_940.pdf",
+    "zorunlu": true
+  },
+  {
+    "sinif": 4,
+    "ders_id": "fen",
+    "ders_adi": "Fen Bilimleri",
+    "pdf": "https://tymm.meb.gov.tr/assets/pdf/fen-bilimleri-dersi_20260902_111309_119.pdf",
+    "zorunlu": true
+  },
+  {
+    "sinif": 4,
+    "ders_id": "ingilizce",
+    "ders_adi": "İngilizce",
+    "pdf": "https://tymm.meb.gov.tr/assets/pdf/ingilizce-dersi-2-8.pdf",
+    "zorunlu": true
+  },
+  {
+    "sinif": 4,
+    "ders_id": "matematik",
+    "ders_adi": "Matematik",
+    "pdf": "https://tymm.meb.gov.tr/assets/pdf/ilkokul-matematik-dersi_20260902_111356_122.pdf",
+    "zorunlu": true
+  },
+  {
+    "sinif": 4,
+    "ders_id": "sosyal",
+    "ders_adi": "Sosyal Bilgiler",
+    "pdf": "https://tymm.meb.gov.tr/assets/pdf/sosyal-bilgiler-dersi_20260902_111029_619.pdf",
+    "zorunlu": true
+  },
+  {
+    "sinif": 4,
+    "ders_id": "turkce",
+    "ders_adi": "Türkçe",
+    "pdf": "https://tymm.meb.gov.tr/assets/pdf/ilkokul-turkce-dersi_20260902_111433_940.pdf",
+    "zorunlu": true
+  },
+  {
+    "sinif": 5,
+    "ders_id": "fen",
+    "ders_adi": "Fen Bilimleri",
+    "pdf": "https://tymm.meb.gov.tr/assets/pdf/fen-bilimleri-dersi_20260902_111309_119.pdf",
+    "zorunlu": true
+  },
+  {
+    "sinif": 5,
+    "ders_id": "ingilizce",
+    "ders_adi": "İngilizce",
+    "pdf": "https://tymm.meb.gov.tr/assets/pdf/ingilizce-dersi-2-8.pdf",
+    "zorunlu": true
+  },
+  {
+    "sinif": 5,
+    "ders_id": "matematik",
+    "ders_adi": "Matematik",
+    "pdf": "https://tymm.meb.gov.tr/assets/pdf/ortaokul-matematik-dersi_20260902_111111_630.pdf",
+    "zorunlu": true
+  },
+  {
+    "sinif": 5,
+    "ders_id": "sosyal",
+    "ders_adi": "Sosyal Bilgiler",
+    "pdf": "https://tymm.meb.gov.tr/assets/pdf/sosyal-bilgiler-dersi_20260902_111029_619.pdf",
+    "zorunlu": true
+  },
+  {
+    "sinif": 5,
+    "ders_id": "turkce",
+    "ders_adi": "Türkçe",
+    "pdf": "https://tymm.meb.gov.tr/assets/pdf/ortaokul-turkce-dersi_20260902_111157_977.pdf",
+    "zorunlu": true
+  },
+  {
+    "sinif": 6,
+    "ders_id": "fen",
+    "ders_adi": "Fen Bilimleri",
+    "pdf": "https://tymm.meb.gov.tr/assets/pdf/fen-bilimleri-dersi_20260902_111309_119.pdf",
+    "zorunlu": true
+  },
+  {
+    "sinif": 6,
+    "ders_id": "ingilizce",
+    "ders_adi": "İngilizce",
+    "pdf": "https://tymm.meb.gov.tr/assets/pdf/ingilizce-dersi-2-8.pdf",
+    "zorunlu": true
+  },
+  {
+    "sinif": 6,
+    "ders_id": "matematik",
+    "ders_adi": "Matematik",
+    "pdf": "https://tymm.meb.gov.tr/assets/pdf/ortaokul-matematik-dersi_20260902_111111_630.pdf",
+    "zorunlu": true
+  },
+  {
+    "sinif": 6,
+    "ders_id": "sosyal",
+    "ders_adi": "Sosyal Bilgiler",
+    "pdf": "https://tymm.meb.gov.tr/assets/pdf/sosyal-bilgiler-dersi_20260902_111029_619.pdf",
+    "zorunlu": true
+  },
+  {
+    "sinif": 6,
+    "ders_id": "turkce",
+    "ders_adi": "Türkçe",
+    "pdf": "https://tymm.meb.gov.tr/assets/pdf/ortaokul-turkce-dersi_20260902_111157_977.pdf",
+    "zorunlu": true
+  },
+  {
+    "sinif": 7,
+    "ders_id": "fen",
+    "ders_adi": "Fen Bilimleri",
+    "pdf": "https://tymm.meb.gov.tr/assets/pdf/fen-bilimleri-dersi_20260902_111309_119.pdf",
+    "zorunlu": true
+  },
+  {
+    "sinif": 7,
+    "ders_id": "ingilizce",
+    "ders_adi": "İngilizce",
+    "pdf": "https://tymm.meb.gov.tr/assets/pdf/ingilizce-dersi-2-8.pdf",
+    "zorunlu": true
+  },
+  {
+    "sinif": 7,
+    "ders_id": "matematik",
+    "ders_adi": "Matematik",
+    "pdf": "https://tymm.meb.gov.tr/assets/pdf/ortaokul-matematik-dersi_20260902_111111_630.pdf",
+    "zorunlu": true
+  },
+  {
+    "sinif": 7,
+    "ders_id": "sosyal",
+    "ders_adi": "Sosyal Bilgiler",
+    "pdf": "https://tymm.meb.gov.tr/assets/pdf/sosyal-bilgiler-dersi_20260902_111029_619.pdf",
+    "zorunlu": true
+  },
+  {
+    "sinif": 7,
+    "ders_id": "turkce",
+    "ders_adi": "Türkçe",
+    "pdf": "https://tymm.meb.gov.tr/assets/pdf/ortaokul-turkce-dersi_20260902_111157_977.pdf",
+    "zorunlu": true
+  },
+  {
+    "sinif": 8,
+    "ders_id": "fen",
+    "ders_adi": "Fen Bilimleri",
+    "pdf": "https://mufredat.meb.gov.tr/Dosyalar/201812312311937-FEN%20B%C4%B0L%C4%B0MLER%C4%B0%20%C3%96%C4%9ERET%C4%B0M%20PROGRAMI2018.pdf",
+    "zorunlu": true
+  },
+  {
+    "sinif": 8,
+    "ders_id": "ingilizce",
+    "ders_adi": "İngilizce",
+    "pdf": "https://tymm.meb.gov.tr/assets/pdf/ingilizce-dersi-2-8.pdf",
+    "zorunlu": true
+  },
+  {
+    "sinif": 8,
+    "ders_id": "matematik",
+    "ders_adi": "Matematik",
+    "pdf": "https://tymm.meb.gov.tr/assets/pdf/ortaokul-matematik-dersi_20260902_111111_630.pdf",
+    "zorunlu": true
+  },
+  {
+    "sinif": 8,
+    "ders_id": "turkce",
+    "ders_adi": "Türkçe",
+    "pdf": "https://tymm.meb.gov.tr/assets/pdf/ortaokul-turkce-dersi_20260902_111157_977.pdf",
+    "zorunlu": true
+  },
+  {
+    "sinif": 9,
+    "ders_id": "biyoloji",
+    "ders_adi": "Biyoloji",
+    "pdf": "https://tymm.meb.gov.tr/assets/pdf/biyoloji-dersi_20260819_142444_074.pdf",
+    "zorunlu": true
+  },
+  {
+    "sinif": 9,
+    "ders_id": "cografya",
+    "ders_adi": "Coğrafya",
+    "pdf": "https://tymm.meb.gov.tr/assets/pdf/cografya-dersi_20260819_142604_415.pdf",
+    "zorunlu": true
+  },
+  {
+    "sinif": 9,
+    "ders_id": "edebiyat",
+    "ders_adi": "Türk Dili ve Edebiyatı",
+    "pdf": "https://tymm.meb.gov.tr/assets/pdf/turk-dili-ve-edebiyati-dersi_20260819_143230_512.pdf",
+    "zorunlu": true
+  },
+  {
+    "sinif": 9,
+    "ders_id": "fizik",
+    "ders_adi": "Fizik",
+    "pdf": "https://tymm.meb.gov.tr/assets/pdf/fizik-dersi_20260819_142915_270.pdf",
+    "zorunlu": true
+  },
+  {
+    "sinif": 9,
+    "ders_id": "ingilizce",
+    "ders_adi": "İngilizce",
+    "pdf": "https://tymm.meb.gov.tr/assets/pdf/ingilizce_9_12_ogretim_programi.pdf",
+    "zorunlu": true
+  },
+  {
+    "sinif": 9,
+    "ders_id": "kimya",
+    "ders_adi": "Kimya",
+    "pdf": "https://tymm.meb.gov.tr/assets/pdf/kimya-dersi_20260819_143012_862.pdf",
+    "zorunlu": true
+  },
+  {
+    "sinif": 9,
+    "ders_id": "matematik",
+    "ders_adi": "Matematik",
+    "pdf": "https://tymm.meb.gov.tr/assets/pdf/matematik-dersi_20260819_143102_154.pdf",
+    "zorunlu": true
+  },
+  {
+    "sinif": 9,
+    "ders_id": "tarih",
+    "ders_adi": "Tarih",
+    "pdf": "https://tymm.meb.gov.tr/assets/pdf/tarih-dersi_20260819_143303_057.pdf",
+    "zorunlu": true
+  },
+  {
+    "sinif": 10,
+    "ders_id": "biyoloji",
+    "ders_adi": "Biyoloji",
+    "pdf": "https://tymm.meb.gov.tr/assets/pdf/biyoloji-dersi_20260819_142444_074.pdf",
+    "zorunlu": true
+  },
+  {
+    "sinif": 10,
+    "ders_id": "cografya",
+    "ders_adi": "Coğrafya",
+    "pdf": "https://tymm.meb.gov.tr/assets/pdf/cografya-dersi_20260819_142604_415.pdf",
+    "zorunlu": true
+  },
+  {
+    "sinif": 10,
+    "ders_id": "edebiyat",
+    "ders_adi": "Türk Dili ve Edebiyatı",
+    "pdf": "https://tymm.meb.gov.tr/assets/pdf/turk-dili-ve-edebiyati-dersi_20260819_143230_512.pdf",
+    "zorunlu": true
+  },
+  {
+    "sinif": 10,
+    "ders_id": "fizik",
+    "ders_adi": "Fizik",
+    "pdf": "https://tymm.meb.gov.tr/assets/pdf/fizik-dersi_20260819_142915_270.pdf",
+    "zorunlu": true
+  },
+  {
+    "sinif": 10,
+    "ders_id": "ingilizce",
+    "ders_adi": "İngilizce",
+    "pdf": "https://tymm.meb.gov.tr/assets/pdf/ingilizce_9_12_ogretim_programi.pdf",
+    "zorunlu": true
+  },
+  {
+    "sinif": 10,
+    "ders_id": "kimya",
+    "ders_adi": "Kimya",
+    "pdf": "https://tymm.meb.gov.tr/assets/pdf/kimya-dersi_20260819_143012_862.pdf",
+    "zorunlu": true
+  },
+  {
+    "sinif": 10,
+    "ders_id": "matematik",
+    "ders_adi": "Matematik",
+    "pdf": "https://tymm.meb.gov.tr/assets/pdf/matematik-dersi_20260819_143102_154.pdf",
+    "zorunlu": true
+  },
+  {
+    "sinif": 10,
+    "ders_id": "tarih",
+    "ders_adi": "Tarih",
+    "pdf": "https://tymm.meb.gov.tr/assets/pdf/tarih-dersi_20260819_143303_057.pdf",
+    "zorunlu": true
+  },
+  {
+    "sinif": 11,
+    "ders_id": "biyoloji",
+    "ders_adi": "Biyoloji",
+    "pdf": "https://tymm.meb.gov.tr/assets/pdf/biyoloji-dersi_20260819_142444_074.pdf",
+    "zorunlu": false
+  },
+  {
+    "sinif": 11,
+    "ders_id": "cografya",
+    "ders_adi": "Coğrafya",
+    "pdf": "https://tymm.meb.gov.tr/assets/pdf/cografya-dersi_20260819_142604_415.pdf",
+    "zorunlu": false
+  },
+  {
+    "sinif": 11,
+    "ders_id": "edebiyat",
+    "ders_adi": "Türk Dili ve Edebiyatı",
+    "pdf": "https://tymm.meb.gov.tr/assets/pdf/turk-dili-ve-edebiyati-dersi_20260819_143230_512.pdf",
+    "zorunlu": true
+  },
+  {
+    "sinif": 11,
+    "ders_id": "fizik",
+    "ders_adi": "Fizik",
+    "pdf": "https://tymm.meb.gov.tr/assets/pdf/fizik-dersi_20260819_142915_270.pdf",
+    "zorunlu": false
+  },
+  {
+    "sinif": 11,
+    "ders_id": "ingilizce",
+    "ders_adi": "İngilizce",
+    "pdf": "https://tymm.meb.gov.tr/assets/pdf/ingilizce_9_12_ogretim_programi.pdf",
+    "zorunlu": true
+  },
+  {
+    "sinif": 11,
+    "ders_id": "kimya",
+    "ders_adi": "Kimya",
+    "pdf": "https://tymm.meb.gov.tr/assets/pdf/kimya-dersi_20260819_143012_862.pdf",
+    "zorunlu": false
+  },
+  {
+    "sinif": 11,
+    "ders_id": "matematik",
+    "ders_adi": "Matematik",
+    "pdf": "https://tymm.meb.gov.tr/assets/pdf/matematik-dersi_20260819_143102_154.pdf",
+    "zorunlu": false
+  },
+  {
+    "sinif": 11,
+    "ders_id": "tarih",
+    "ders_adi": "Tarih",
+    "pdf": "https://tymm.meb.gov.tr/assets/pdf/tarih-dersi_20260819_143303_057.pdf",
+    "zorunlu": true
+  },
+  {
+    "sinif": 12,
+    "ders_id": "biyoloji",
+    "ders_adi": "Biyoloji",
+    "pdf": "https://tymm.meb.gov.tr/assets/pdf/biyoloji-dersi_20260819_142444_074.pdf",
+    "zorunlu": false
+  },
+  {
+    "sinif": 12,
+    "ders_id": "cografya",
+    "ders_adi": "Coğrafya",
+    "pdf": "https://tymm.meb.gov.tr/assets/pdf/cografya-dersi_20260819_142604_415.pdf",
+    "zorunlu": false
+  },
+  {
+    "sinif": 12,
+    "ders_id": "edebiyat",
+    "ders_adi": "Türk Dili ve Edebiyatı",
+    "pdf": "https://tymm.meb.gov.tr/assets/pdf/turk-dili-ve-edebiyati-dersi_20260819_143230_512.pdf",
+    "zorunlu": true
+  },
+  {
+    "sinif": 12,
+    "ders_id": "fizik",
+    "ders_adi": "Fizik",
+    "pdf": "https://tymm.meb.gov.tr/assets/pdf/fizik-dersi_20260819_142915_270.pdf",
+    "zorunlu": false
+  },
+  {
+    "sinif": 12,
+    "ders_id": "ingilizce",
+    "ders_adi": "İngilizce",
+    "pdf": "https://tymm.meb.gov.tr/assets/pdf/ingilizce_9_12_ogretim_programi.pdf",
+    "zorunlu": true
+  },
+  {
+    "sinif": 12,
+    "ders_id": "kimya",
+    "ders_adi": "Kimya",
+    "pdf": "https://tymm.meb.gov.tr/assets/pdf/kimya-dersi_20260819_143012_862.pdf",
+    "zorunlu": false
+  },
+  {
+    "sinif": 12,
+    "ders_id": "matematik",
+    "ders_adi": "Matematik",
+    "pdf": "https://tymm.meb.gov.tr/assets/pdf/matematik-dersi_20260819_143102_154.pdf",
+    "zorunlu": false
+  },
+  {
+    "sinif": 1,
+    "ders_id": "beden_oyun",
+    "ders_adi": "Beden Eğitimi ve Oyun",
+    "pdf": "https://tymm.meb.gov.tr/assets/pdf/beden-egitimi-ve-oyun-programi.pdf",
+    "zorunlu": true
+  },
+  {
+    "sinif": 1,
+    "ders_id": "gorsel_sanatlar",
+    "ders_adi": "Görsel Sanatlar",
+    "pdf": "https://tymm.meb.gov.tr/assets/pdf/gorsel-sanatlar-ogretim-programi-temel-egitim.pdf",
+    "zorunlu": true
+  },
+  {
+    "sinif": 1,
+    "ders_id": "muzik",
+    "ders_adi": "Müzik",
+    "pdf": "https://tymm.meb.gov.tr/assets/pdf/muzik-dersi-programi-tegm.pdf",
+    "zorunlu": true
+  },
+  {
+    "sinif": 2,
+    "ders_id": "beden_oyun",
+    "ders_adi": "Beden Eğitimi ve Oyun",
+    "pdf": "https://tymm.meb.gov.tr/assets/pdf/beden-egitimi-ve-oyun-programi.pdf",
+    "zorunlu": true
+  },
+  {
+    "sinif": 2,
+    "ders_id": "gorsel_sanatlar",
+    "ders_adi": "Görsel Sanatlar",
+    "pdf": "https://tymm.meb.gov.tr/assets/pdf/gorsel-sanatlar-ogretim-programi-temel-egitim.pdf",
+    "zorunlu": true
+  },
+  {
+    "sinif": 2,
+    "ders_id": "muzik",
+    "ders_adi": "Müzik",
+    "pdf": "https://tymm.meb.gov.tr/assets/pdf/muzik-dersi-programi-tegm.pdf",
+    "zorunlu": true
+  },
+  {
+    "sinif": 3,
+    "ders_id": "beden_oyun",
+    "ders_adi": "Beden Eğitimi ve Oyun",
+    "pdf": "https://tymm.meb.gov.tr/assets/pdf/beden-egitimi-ve-oyun-programi.pdf",
+    "zorunlu": true
+  },
+  {
+    "sinif": 3,
+    "ders_id": "gorsel_sanatlar",
+    "ders_adi": "Görsel Sanatlar",
+    "pdf": "https://tymm.meb.gov.tr/assets/pdf/gorsel-sanatlar-ogretim-programi-temel-egitim.pdf",
+    "zorunlu": true
+  },
+  {
+    "sinif": 3,
+    "ders_id": "muzik",
+    "ders_adi": "Müzik",
+    "pdf": "https://tymm.meb.gov.tr/assets/pdf/muzik-dersi-programi-tegm.pdf",
+    "zorunlu": true
+  },
+  {
+    "sinif": 4,
+    "ders_id": "beden_oyun",
+    "ders_adi": "Beden Eğitimi ve Oyun",
+    "pdf": "https://tymm.meb.gov.tr/assets/pdf/beden-egitimi-ve-oyun-programi.pdf",
+    "zorunlu": true
+  },
+  {
+    "sinif": 4,
+    "ders_id": "din",
+    "ders_adi": "Din Kültürü ve Ahlak Bilgisi",
+    "pdf": "https://mufredat.meb.gov.tr/Dosyalar/202631310725635-dkab48.pdf",
+    "zorunlu": true
+  },
+  {
+    "sinif": 4,
+    "ders_id": "gorsel_sanatlar",
+    "ders_adi": "Görsel Sanatlar",
+    "pdf": "https://tymm.meb.gov.tr/assets/pdf/gorsel-sanatlar-ogretim-programi-temel-egitim.pdf",
+    "zorunlu": true
+  },
+  {
+    "sinif": 4,
+    "ders_id": "insan_haklari",
+    "ders_adi": "İnsan Hakları, Vatandaşlık ve Demokrasi",
+    "pdf": "https://tymm.meb.gov.tr/assets/pdf/2024programvat4Onayli.pdf",
+    "zorunlu": true
+  },
+  {
+    "sinif": 4,
+    "ders_id": "muzik",
+    "ders_adi": "Müzik",
+    "pdf": "https://tymm.meb.gov.tr/assets/pdf/muzik-dersi-programi-tegm.pdf",
+    "zorunlu": true
+  },
+  {
+    "sinif": 4,
+    "ders_id": "trafik",
+    "ders_adi": "Trafik Güvenliği",
+    "pdf": "https://tymm.meb.gov.tr/assets/pdf/trafik-guvenligi-programi-tegm.pdf",
+    "zorunlu": true
+  },
+  {
+    "sinif": 5,
+    "ders_id": "beden",
+    "ders_adi": "Beden Eğitimi ve Spor",
+    "pdf": "https://tymm.meb.gov.tr/assets/pdf/beden-egitimi-ve-spor-tegm.pdf",
+    "zorunlu": true
+  },
+  {
+    "sinif": 5,
+    "ders_id": "bilisim",
+    "ders_adi": "Bilişim Teknolojileri ve Yazılım",
+    "pdf": "https://tymm.meb.gov.tr/assets/pdf/bilisim-teknolojileri-ve-yazilim-tegm.pdf",
+    "zorunlu": true
+  },
+  {
+    "sinif": 5,
+    "ders_id": "din",
+    "ders_adi": "Din Kültürü ve Ahlak Bilgisi",
+    "pdf": "https://mufredat.meb.gov.tr/Dosyalar/202631310725635-dkab48.pdf",
+    "zorunlu": true
+  },
+  {
+    "sinif": 5,
+    "ders_id": "gorsel_sanatlar",
+    "ders_adi": "Görsel Sanatlar",
+    "pdf": "https://tymm.meb.gov.tr/assets/pdf/gorsel-sanatlar-ogretim-programi-temel-egitim.pdf",
+    "zorunlu": true
+  },
+  {
+    "sinif": 5,
+    "ders_id": "muzik",
+    "ders_adi": "Müzik",
+    "pdf": "https://tymm.meb.gov.tr/assets/pdf/muzik-dersi-programi-tegm.pdf",
+    "zorunlu": true
+  },
+  {
+    "sinif": 5,
+    "ders_id": "rehberlik",
+    "ders_adi": "Rehberlik ve Yönlendirme",
+    "pdf": "https://mufredat.meb.gov.tr/Dosyalar/20209159337507-17143025_SINIF_REHBERLYK_PROGRAMI_2020.pdf",
+    "zorunlu": true
+  },
+  {
+    "sinif": 6,
+    "ders_id": "beden",
+    "ders_adi": "Beden Eğitimi ve Spor",
+    "pdf": "https://tymm.meb.gov.tr/assets/pdf/beden-egitimi-ve-spor-tegm.pdf",
+    "zorunlu": true
+  },
+  {
+    "sinif": 6,
+    "ders_id": "bilisim",
+    "ders_adi": "Bilişim Teknolojileri ve Yazılım",
+    "pdf": "https://tymm.meb.gov.tr/assets/pdf/bilisim-teknolojileri-ve-yazilim-tegm.pdf",
+    "zorunlu": true
+  },
+  {
+    "sinif": 6,
+    "ders_id": "din",
+    "ders_adi": "Din Kültürü ve Ahlak Bilgisi",
+    "pdf": "https://mufredat.meb.gov.tr/Dosyalar/202631310725635-dkab48.pdf",
+    "zorunlu": true
+  },
+  {
+    "sinif": 6,
+    "ders_id": "gorsel_sanatlar",
+    "ders_adi": "Görsel Sanatlar",
+    "pdf": "https://tymm.meb.gov.tr/assets/pdf/gorsel-sanatlar-ogretim-programi-temel-egitim.pdf",
+    "zorunlu": true
+  },
+  {
+    "sinif": 6,
+    "ders_id": "muzik",
+    "ders_adi": "Müzik",
+    "pdf": "https://tymm.meb.gov.tr/assets/pdf/muzik-dersi-programi-tegm.pdf",
+    "zorunlu": true
+  },
+  {
+    "sinif": 6,
+    "ders_id": "rehberlik",
+    "ders_adi": "Rehberlik ve Yönlendirme",
+    "pdf": "https://mufredat.meb.gov.tr/Dosyalar/20209159337507-17143025_SINIF_REHBERLYK_PROGRAMI_2020.pdf",
+    "zorunlu": true
+  },
+  {
+    "sinif": 7,
+    "ders_id": "beden",
+    "ders_adi": "Beden Eğitimi ve Spor",
+    "pdf": "https://tymm.meb.gov.tr/assets/pdf/beden-egitimi-ve-spor-tegm.pdf",
+    "zorunlu": true
+  },
+  {
+    "sinif": 7,
+    "ders_id": "din",
+    "ders_adi": "Din Kültürü ve Ahlak Bilgisi",
+    "pdf": "https://mufredat.meb.gov.tr/Dosyalar/202631310725635-dkab48.pdf",
+    "zorunlu": true
+  },
+  {
+    "sinif": 7,
+    "ders_id": "gorsel_sanatlar",
+    "ders_adi": "Görsel Sanatlar",
+    "pdf": "https://tymm.meb.gov.tr/assets/pdf/gorsel-sanatlar-ogretim-programi-temel-egitim.pdf",
+    "zorunlu": true
+  },
+  {
+    "sinif": 7,
+    "ders_id": "muzik",
+    "ders_adi": "Müzik",
+    "pdf": "https://tymm.meb.gov.tr/assets/pdf/muzik-dersi-programi-tegm.pdf",
+    "zorunlu": true
+  },
+  {
+    "sinif": 7,
+    "ders_id": "rehberlik",
+    "ders_adi": "Rehberlik ve Yönlendirme",
+    "pdf": "https://mufredat.meb.gov.tr/Dosyalar/20209159337507-17143025_SINIF_REHBERLYK_PROGRAMI_2020.pdf",
+    "zorunlu": true
+  },
+  {
+    "sinif": 7,
+    "ders_id": "teknoloji",
+    "ders_adi": "Teknoloji ve Tasarım",
+    "pdf": "https://tymm.meb.gov.tr/assets/pdf/teknoloji-ve-tasarim-dersi_20260902_110033_392.pdf",
+    "zorunlu": true
+  },
+  {
+    "sinif": 8,
+    "ders_id": "beden",
+    "ders_adi": "Beden Eğitimi ve Spor",
+    "pdf": "https://tymm.meb.gov.tr/assets/pdf/beden-egitimi-ve-spor-tegm.pdf",
+    "zorunlu": true
+  },
+  {
+    "sinif": 8,
+    "ders_id": "din",
+    "ders_adi": "Din Kültürü ve Ahlak Bilgisi",
+    "pdf": "https://mufredat.meb.gov.tr/Dosyalar/202631310725635-dkab48.pdf",
+    "zorunlu": true
+  },
+  {
+    "sinif": 8,
+    "ders_id": "gorsel_sanatlar",
+    "ders_adi": "Görsel Sanatlar",
+    "pdf": "https://tymm.meb.gov.tr/assets/pdf/gorsel-sanatlar-ogretim-programi-temel-egitim.pdf",
+    "zorunlu": true
+  },
+  {
+    "sinif": 8,
+    "ders_id": "inkilap",
+    "ders_adi": "T.C. İnkılap Tarihi ve Atatürkçülük",
+    "pdf": "https://tymm.meb.gov.tr/assets/pdf/2024programink8Onayli.pdf",
+    "zorunlu": true
+  },
+  {
+    "sinif": 8,
+    "ders_id": "muzik",
+    "ders_adi": "Müzik",
+    "pdf": "https://tymm.meb.gov.tr/assets/pdf/muzik-dersi-programi-tegm.pdf",
+    "zorunlu": true
+  },
+  {
+    "sinif": 8,
+    "ders_id": "rehberlik",
+    "ders_adi": "Rehberlik ve Yönlendirme",
+    "pdf": "https://mufredat.meb.gov.tr/Dosyalar/20209159337507-17143025_SINIF_REHBERLYK_PROGRAMI_2020.pdf",
+    "zorunlu": true
+  },
+  {
+    "sinif": 8,
+    "ders_id": "teknoloji",
+    "ders_adi": "Teknoloji ve Tasarım",
+    "pdf": "https://tymm.meb.gov.tr/assets/pdf/teknoloji-ve-tasarim-dersi_20260902_110033_392.pdf",
+    "zorunlu": true
+  },
+  {
+    "sinif": 9,
+    "ders_id": "beden",
+    "ders_adi": "Beden Eğitimi ve Spor",
+    "pdf": "https://tymm.meb.gov.tr/assets/pdf/beden-egitimi-ve-spor-dersi_20260907_192825_148.pdf",
+    "zorunlu": true
+  },
+  {
+    "sinif": 9,
+    "ders_id": "din",
+    "ders_adi": "Din Kültürü ve Ahlak Bilgisi",
+    "pdf": "https://mufredat.meb.gov.tr/Dosyalar/2026313101155916-dkab912.pdf",
+    "zorunlu": true
+  },
+  {
+    "sinif": 9,
+    "ders_id": "gorsel_sanatlar",
+    "ders_adi": "Görsel Sanatlar",
+    "pdf": "https://tymm.meb.gov.tr/assets/pdf/gorsel-sanatlar-ogretim-programi.pdf",
+    "zorunlu": false
+  },
+  {
+    "sinif": 9,
+    "ders_id": "muzik",
+    "ders_adi": "Müzik",
+    "pdf": "https://tymm.meb.gov.tr/assets/pdf/muzik-dersi-ogretim-programi.pdf",
+    "zorunlu": false
+  },
+  {
+    "sinif": 9,
+    "ders_id": "saglik_trafik",
+    "ders_adi": "Sağlık Bilgisi ve Trafik Kültürü",
+    "pdf": "https://tymm.meb.gov.tr/assets/pdf/saglik-bilgisi-ve-trafik-kulturu-dersi_20260908_183434_364.pdf",
+    "zorunlu": true
+  },
+  {
+    "sinif": 10,
+    "ders_id": "beden",
+    "ders_adi": "Beden Eğitimi ve Spor",
+    "pdf": "https://tymm.meb.gov.tr/assets/pdf/beden-egitimi-ve-spor-dersi_20260907_192825_148.pdf",
+    "zorunlu": true
+  },
+  {
+    "sinif": 10,
+    "ders_id": "din",
+    "ders_adi": "Din Kültürü ve Ahlak Bilgisi",
+    "pdf": "https://mufredat.meb.gov.tr/Dosyalar/2026313101155916-dkab912.pdf",
+    "zorunlu": true
+  },
+  {
+    "sinif": 10,
+    "ders_id": "felsefe",
+    "ders_adi": "Felsefe",
+    "pdf": "https://tymm.meb.gov.tr/assets/pdf/felsefe-dersi_20260819_142831_736.pdf",
+    "zorunlu": true
+  },
+  {
+    "sinif": 10,
+    "ders_id": "gorsel_sanatlar",
+    "ders_adi": "Görsel Sanatlar",
+    "pdf": "https://tymm.meb.gov.tr/assets/pdf/gorsel-sanatlar-ogretim-programi.pdf",
+    "zorunlu": false
+  },
+  {
+    "sinif": 10,
+    "ders_id": "muzik",
+    "ders_adi": "Müzik",
+    "pdf": "https://tymm.meb.gov.tr/assets/pdf/muzik-dersi-ogretim-programi.pdf",
+    "zorunlu": false
+  },
+  {
+    "sinif": 11,
+    "ders_id": "beden",
+    "ders_adi": "Beden Eğitimi ve Spor",
+    "pdf": "https://tymm.meb.gov.tr/assets/pdf/beden-egitimi-ve-spor-dersi_20260907_192825_148.pdf",
+    "zorunlu": true
+  },
+  {
+    "sinif": 11,
+    "ders_id": "din",
+    "ders_adi": "Din Kültürü ve Ahlak Bilgisi",
+    "pdf": "https://mufredat.meb.gov.tr/Dosyalar/2026313101155916-dkab912.pdf",
+    "zorunlu": true
+  },
+  {
+    "sinif": 11,
+    "ders_id": "felsefe",
+    "ders_adi": "Felsefe",
+    "pdf": "https://tymm.meb.gov.tr/assets/pdf/felsefe-dersi_20260819_142831_736.pdf",
+    "zorunlu": true
+  },
+  {
+    "sinif": 11,
+    "ders_id": "gorsel_sanatlar",
+    "ders_adi": "Görsel Sanatlar",
+    "pdf": "https://tymm.meb.gov.tr/assets/pdf/gorsel-sanatlar-ogretim-programi.pdf",
+    "zorunlu": false
+  },
+  {
+    "sinif": 11,
+    "ders_id": "muzik",
+    "ders_adi": "Müzik",
+    "pdf": "https://tymm.meb.gov.tr/assets/pdf/muzik-dersi-ogretim-programi.pdf",
+    "zorunlu": false
+  },
+  {
+    "sinif": 12,
+    "ders_id": "beden",
+    "ders_adi": "Beden Eğitimi ve Spor",
+    "pdf": "https://tymm.meb.gov.tr/assets/pdf/beden-egitimi-ve-spor-dersi_20260907_192825_148.pdf",
+    "zorunlu": false
+  },
+  {
+    "sinif": 12,
+    "ders_id": "din",
+    "ders_adi": "Din Kültürü ve Ahlak Bilgisi",
+    "pdf": "https://mufredat.meb.gov.tr/Dosyalar/2026313101155916-dkab912.pdf",
+    "zorunlu": true
+  },
+  {
+    "sinif": 12,
+    "ders_id": "gorsel_sanatlar",
+    "ders_adi": "Görsel Sanatlar",
+    "pdf": "https://tymm.meb.gov.tr/assets/pdf/gorsel-sanatlar-ogretim-programi.pdf",
+    "zorunlu": false
+  },
+  {
+    "sinif": 12,
+    "ders_id": "inkilap",
+    "ders_adi": "T.C. İnkılap Tarihi ve Atatürkçülük",
+    "pdf": "https://tymm.meb.gov.tr/assets/pdf/tc-inkilap-tarihi-ve-ataturkculuk-dersi_20260819_143332_827.pdf",
+    "zorunlu": true
+  },
+  {
+    "sinif": 12,
+    "ders_id": "muzik",
+    "ders_adi": "Müzik",
+    "pdf": "https://tymm.meb.gov.tr/assets/pdf/muzik-dersi-ogretim-programi.pdf",
+    "zorunlu": false
+  }
+]

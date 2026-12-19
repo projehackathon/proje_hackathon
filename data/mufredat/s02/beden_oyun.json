@@ -1,0 +1,327 @@
+{
+  "schema_version": "1.0.0",
+  "sinif": 2,
+  "ders_id": "beden_oyun",
+  "ders_adi": "Beden Eğitimi ve Oyun",
+  "durum": "taslak_llm",
+  "program": {
+    "ad": "Beden Eğitimi ve Oyun Dersi Öğretim Programı",
+    "kaynak_url": "https://tymm.meb.gov.tr/assets/pdf/beden-egitimi-ve-oyun-programi.pdf"
+  },
+  "uniteler": [
+    {
+      "id": "s02.beden_oyun.u01",
+      "sira": 1,
+      "ad": "HAREKETİMİ GELİŞTİRİYORUM",
+      "konular": [
+        {
+          "id": "s02.beden_oyun.u01.k01",
+          "ad": "Temel hareket becerilerini sergileyebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "BEO.2.1.1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s02.beden_oyun.u01.k02",
+          "ad": "Oyunlarda grupla hareket edebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "BEO.2.1.2"
+          ],
+          "kazanim_indeksi": 1
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s02.beden_oyun.u01.k01",
+          "to": "s02.beden_oyun.u01.k02",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "BEO.2.1.1",
+          "metin": "Temel hareket becerilerini sergileyebilme"
+        },
+        {
+          "kod": "BEO.2.1.2",
+          "metin": "Oyunlarda grupla hareket edebilme"
+        }
+      ]
+    },
+    {
+      "id": "s02.beden_oyun.u02",
+      "sira": 2,
+      "ad": "OYUNUN KURALLARINI UYGULUYORUM",
+      "konular": [
+        {
+          "id": "s02.beden_oyun.u02.k01",
+          "ad": "Oyunlarda hareket kavramlarını uygulayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "BEO.2.2.1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s02.beden_oyun.u02.k02",
+          "ad": "Oyun kurallarını uygulayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "BEO.2.2.2"
+          ],
+          "kazanim_indeksi": 1
+        },
+        {
+          "id": "s02.beden_oyun.u02.k03",
+          "ad": "Oyunlarda belirlenen taktik ve stratejiyi geliştirebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "BEO.2.2.3"
+          ],
+          "kazanim_indeksi": 2
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s02.beden_oyun.u02.k01",
+          "to": "s02.beden_oyun.u02.k02",
+          "weight": 0.6
+        },
+        {
+          "from": "s02.beden_oyun.u02.k02",
+          "to": "s02.beden_oyun.u02.k03",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "BEO.2.2.1",
+          "metin": "Oyunlarda hareket kavramlarını uygulayabilme"
+        },
+        {
+          "kod": "BEO.2.2.2",
+          "metin": "Oyun kurallarını uygulayabilme"
+        },
+        {
+          "kod": "BEO.2.2.3",
+          "metin": "Oyunlarda belirlenen taktik ve stratejiyi geliştirebilme"
+        }
+      ]
+    },
+    {
+      "id": "s02.beden_oyun.u03",
+      "sira": 3,
+      "ad": "RİTİMLE HAREKET EDİYORUM",
+      "konular": [
+        {
+          "id": "s02.beden_oyun.u03.k01",
+          "ad": "Belirlenen tempodaki müziğe uygun hareket edebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "BEO.2.3.1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s02.beden_oyun.u03.k02",
+          "ad": "Eşle veya grupla ritmik hareket etme becerisini sergileyebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "BEO.2.3.2"
+          ],
+          "kazanim_indeksi": 1
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s02.beden_oyun.u03.k01",
+          "to": "s02.beden_oyun.u03.k02",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "BEO.2.3.1",
+          "metin": "Belirlenen tempodaki müziğe uygun hareket edebilme"
+        },
+        {
+          "kod": "BEO.2.3.2",
+          "metin": "Eşle veya grupla ritmik hareket etme becerisini sergileyebilme"
+        }
+      ]
+    },
+    {
+      "id": "s02.beden_oyun.u04",
+      "sira": 4,
+      "ad": "SAĞLIĞIM İÇİN FİZİKSEL AKTİVİTEYE KATILIYORUM",
+      "konular": [
+        {
+          "id": "s02.beden_oyun.u04.k01",
+          "ad": "Fiziksel aktivite sırasında vücudunda meydana gelen değişimleri açıklayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "BEO.2.4.1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s02.beden_oyun.u04.k02",
+          "ad": "Kendisinin ve yakın çevresinin fiziksel aktiviteye katılımlarını karşılaştırabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "BEO.2.4.2"
+          ],
+          "kazanim_indeksi": 1
+        },
+        {
+          "id": "s02.beden_oyun.u04.k03",
+          "ad": "Fiziksel aktiviteye katılım hedefleri belirleyebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "BEO.2.4.3"
+          ],
+          "kazanim_indeksi": 2
+        },
+        {
+          "id": "s02.beden_oyun.u04.k04",
+          "ad": "Fiziksel aktivite ve sağlık arasındaki ilişkiyi açıklayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "BEO.2.4.4"
+          ],
+          "kazanim_indeksi": 3
+        },
+        {
+          "id": "s02.beden_oyun.u04.k05",
+          "ad": "Oyun ve fiziksel aktiviteler sırasında güvenli ortam oluşturabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "BEO.2.4.5"
+          ],
+          "kazanim_indeksi": 4
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s02.beden_oyun.u04.k01",
+          "to": "s02.beden_oyun.u04.k02",
+          "weight": 0.6
+        },
+        {
+          "from": "s02.beden_oyun.u04.k02",
+          "to": "s02.beden_oyun.u04.k03",
+          "weight": 0.6
+        },
+        {
+          "from": "s02.beden_oyun.u04.k03",
+          "to": "s02.beden_oyun.u04.k04",
+          "weight": 0.6
+        },
+        {
+          "from": "s02.beden_oyun.u04.k04",
+          "to": "s02.beden_oyun.u04.k05",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "BEO.2.4.1",
+          "metin": "Fiziksel aktivite sırasında vücudunda meydana gelen değişimleri açıklayabilme"
+        },
+        {
+          "kod": "BEO.2.4.2",
+          "metin": "Kendisinin ve yakın çevresinin fiziksel aktiviteye katılımlarını karşılaştırabilme"
+        },
+        {
+          "kod": "BEO.2.4.3",
+          "metin": "Fiziksel aktiviteye katılım hedefleri belirleyebilme"
+        },
+        {
+          "kod": "BEO.2.4.4",
+          "metin": "Fiziksel aktivite ve sağlık arasındaki ilişkiyi açıklayabilme"
+        },
+        {
+          "kod": "BEO.2.4.5",
+          "metin": "Oyun ve fiziksel aktiviteler sırasında güvenli ortam oluşturabilme"
+        }
+      ]
+    }
+  ],
+  "dis_onkosullar": [],
+  "not": "PDF metniyle eşleştirilen taslak. Konu sırası ve kapsamı öğretmen incelemesi bekliyor."
+}

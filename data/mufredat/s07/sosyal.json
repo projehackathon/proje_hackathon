@@ -1,0 +1,459 @@
+{
+  "schema_version": "1.0.0",
+  "sinif": 7,
+  "ders_id": "sosyal",
+  "ders_adi": "Sosyal Bilgiler",
+  "durum": "taslak_llm",
+  "program": {
+    "ad": "Sosyal Bilgiler Dersi Öğretim Programı",
+    "kaynak_url": "https://tymm.meb.gov.tr/assets/pdf/sosyal-bilgiler-dersi_20260902_111029_619.pdf"
+  },
+  "uniteler": [
+    {
+      "id": "s07.sosyal.u01",
+      "sira": 1,
+      "ad": "BİRLİKTE YAŞAMAK",
+      "konular": [
+        {
+          "id": "s07.sosyal.u01.k01",
+          "ad": "Dâhil olduğu gruplarda ve sosyal hayatta etkili iletişimin önemini sorgulayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "SB.7.1.1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s07.sosyal.u01.k02",
+          "ad": "Özel gereksinimli bireyler için fırsat eşitliğini sürdürmeye yönelik fikir üretebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "SB.7.1.2"
+          ],
+          "kazanim_indeksi": 1
+        },
+        {
+          "id": "s07.sosyal.u01.k03",
+          "ad": "Türk toplumunun millî meseleler karşısında gösterdiği tutum ve davranışlara ilişkin çıkarım yapabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "SB.7.1.3"
+          ],
+          "kazanim_indeksi": 2
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s07.sosyal.u01.k01",
+          "to": "s07.sosyal.u01.k02",
+          "weight": 0.6
+        },
+        {
+          "from": "s07.sosyal.u01.k02",
+          "to": "s07.sosyal.u01.k03",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "SB.7.1.1",
+          "metin": "Dâhil olduğu gruplarda ve sosyal hayatta etkili iletişimin önemini sorgulayabilme"
+        },
+        {
+          "kod": "SB.7.1.2",
+          "metin": "Özel gereksinimli bireyler için fırsat eşitliğini sürdürmeye yönelik fikir üretebilme"
+        },
+        {
+          "kod": "SB.7.1.3",
+          "metin": "Türk toplumunun millî meseleler karşısında gösterdiği tutum ve davranışlara ilişkin çıkarım yapabilme"
+        }
+      ]
+    },
+    {
+      "id": "s07.sosyal.u02",
+      "sira": 2,
+      "ad": "EVİMİZ DÜNYA",
+      "konular": [
+        {
+          "id": "s07.sosyal.u02.k01",
+          "ad": "Küreselleşmenin insan ve toplum hayatında meydana getirdiği değişimi yorumlayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "SB.7.2.1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s07.sosyal.u02.k02",
+          "ad": "Bölgesel ve küresel sorunların çözümünde ülkemizin rolünü özetleyebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "SB.7.2.2"
+          ],
+          "kazanim_indeksi": 1
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s07.sosyal.u02.k01",
+          "to": "s07.sosyal.u02.k02",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "SB.7.2.1",
+          "metin": "Küreselleşmenin insan ve toplum hayatında meydana getirdiği değişimi yorumlayabilme"
+        },
+        {
+          "kod": "SB.7.2.2",
+          "metin": "Bölgesel ve küresel sorunların çözümünde ülkemizin rolünü özetleyebilme"
+        }
+      ]
+    },
+    {
+      "id": "s07.sosyal.u03",
+      "sira": 3,
+      "ad": "ORTAK MİRASIMIZ",
+      "konular": [
+        {
+          "id": "s07.sosyal.u03.k01",
+          "ad": "Osmanlı Devleti’nin cihan devleti hâline gelmesini sağlayan politikaları sorgulayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "SB.7.3.1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s07.sosyal.u03.k02",
+          "ad": "Değişen dünya dengeleri karşısında Osmanlı Devleti’nin uyguladığı yenilikleri neden ve sonuçlarıyla yorumlayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "SB.7.3.2"
+          ],
+          "kazanim_indeksi": 1
+        },
+        {
+          "id": "s07.sosyal.u03.k03",
+          "ad": "Osmanlı kültür ve medeniyet unsurlarına ilişkin oluşturduğu ürünü paylaşabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "SB.7.3.3"
+          ],
+          "kazanim_indeksi": 2
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s07.sosyal.u03.k01",
+          "to": "s07.sosyal.u03.k02",
+          "weight": 0.6
+        },
+        {
+          "from": "s07.sosyal.u03.k02",
+          "to": "s07.sosyal.u03.k03",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "SB.7.3.1",
+          "metin": "Osmanlı Devleti’nin cihan devleti hâline gelmesini sağlayan politikaları sorgulayabilme"
+        },
+        {
+          "kod": "SB.7.3.2",
+          "metin": "Değişen dünya dengeleri karşısında Osmanlı Devleti’nin uyguladığı yenilikleri neden ve sonuçlarıyla yorumlayabilme"
+        },
+        {
+          "kod": "SB.7.3.3",
+          "metin": "Osmanlı kültür ve medeniyet unsurlarına ilişkin oluşturduğu ürünü paylaşabilme"
+        }
+      ]
+    },
+    {
+      "id": "s07.sosyal.u04",
+      "sira": 4,
+      "ad": "YAŞAYAN DEMOKRASİMİZ",
+      "konular": [
+        {
+          "id": "s07.sosyal.u04.k01",
+          "ad": "Türkiye Cumhuriyeti’nin temel niteliklerini özetleyebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "SB.7.4.1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s07.sosyal.u04.k02",
+          "ad": "Türkiye Cumhuriyeti Devleti’nin yönetim yapısını çözümleyebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "SB.7.4.2"
+          ],
+          "kazanim_indeksi": 1
+        },
+        {
+          "id": "s07.sosyal.u04.k03",
+          "ad": "Ülkemizdeki demokrasinin gelişimini, demokrasinin temel ilkeleri açısından yorumlayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "SB.7.4.3"
+          ],
+          "kazanim_indeksi": 2
+        },
+        {
+          "id": "s07.sosyal.u04.k04",
+          "ad": "Demokrasinin uygulama sürecinde karşılaşılan sorunları özetleyebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "SB.7.4.4"
+          ],
+          "kazanim_indeksi": 3
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s07.sosyal.u04.k01",
+          "to": "s07.sosyal.u04.k02",
+          "weight": 0.6
+        },
+        {
+          "from": "s07.sosyal.u04.k02",
+          "to": "s07.sosyal.u04.k03",
+          "weight": 0.6
+        },
+        {
+          "from": "s07.sosyal.u04.k03",
+          "to": "s07.sosyal.u04.k04",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "SB.7.4.1",
+          "metin": "Türkiye Cumhuriyeti’nin temel niteliklerini özetleyebilme"
+        },
+        {
+          "kod": "SB.7.4.2",
+          "metin": "Türkiye Cumhuriyeti Devleti’nin yönetim yapısını çözümleyebilme"
+        },
+        {
+          "kod": "SB.7.4.3",
+          "metin": "Ülkemizdeki demokrasinin gelişimini, demokrasinin temel ilkeleri açısından yorumlayabilme"
+        },
+        {
+          "kod": "SB.7.4.4",
+          "metin": "Demokrasinin uygulama sürecinde karşılaşılan sorunları özetleyebilme"
+        }
+      ]
+    },
+    {
+      "id": "s07.sosyal.u05",
+      "sira": 5,
+      "ad": "HAYATIMIZDAKİ EKONOMİ",
+      "konular": [
+        {
+          "id": "s07.sosyal.u05.k01",
+          "ad": "Millî kalkınma hamlelerini neden ve sonuçlarıyla yorumlayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "SB.7.5.1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s07.sosyal.u05.k02",
+          "ad": "Ekonomik gelişmişlik ile üretim, dağıtım ve tüketim döngüsü arasındaki ilişkiyi çözümleyebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "SB.7.5.2"
+          ],
+          "kazanim_indeksi": 1
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s07.sosyal.u05.k01",
+          "to": "s07.sosyal.u05.k02",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "SB.7.5.1",
+          "metin": "Millî kalkınma hamlelerini neden ve sonuçlarıyla yorumlayabilme"
+        },
+        {
+          "kod": "SB.7.5.2",
+          "metin": "Ekonomik gelişmişlik ile üretim, dağıtım ve tüketim döngüsü arasındaki ilişkiyi çözümleyebilme"
+        }
+      ]
+    },
+    {
+      "id": "s07.sosyal.u06",
+      "sira": 6,
+      "ad": "TEKNOLOJİ VE SOSYAL BİLİMLER",
+      "konular": [
+        {
+          "id": "s07.sosyal.u06.k01",
+          "ad": "Bilimsel ve teknolojik gelişmelerin gelecekteki toplum hayatına etkilerine ilişkin öngörüde bulunabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "SB.7.6.1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s07.sosyal.u06.k02",
+          "ad": "Örnek metinler üzerinden sosyal bilimlerin çalışma alanlarına dair genelleme yapabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "SB.7.6.2"
+          ],
+          "kazanim_indeksi": 1
+        },
+        {
+          "id": "s07.sosyal.u06.k03",
+          "ad": "Toplumsal hayatta karşılaşabileceği bir probleme yönelik bilimsel sorgulama yapabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "SB.7.6.3"
+          ],
+          "kazanim_indeksi": 2
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s07.sosyal.u06.k01",
+          "to": "s07.sosyal.u06.k02",
+          "weight": 0.6
+        },
+        {
+          "from": "s07.sosyal.u06.k02",
+          "to": "s07.sosyal.u06.k03",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "SB.7.6.1",
+          "metin": "Bilimsel ve teknolojik gelişmelerin gelecekteki toplum hayatına etkilerine ilişkin öngörüde bulunabilme"
+        },
+        {
+          "kod": "SB.7.6.2",
+          "metin": "Örnek metinler üzerinden sosyal bilimlerin çalışma alanlarına dair genelleme yapabilme"
+        },
+        {
+          "kod": "SB.7.6.3",
+          "metin": "Toplumsal hayatta karşılaşabileceği bir probleme yönelik bilimsel sorgulama yapabilme"
+        }
+      ]
+    }
+  ],
+  "dis_onkosullar": [],
+  "not": "PDF metniyle eşleştirilen taslak. Konu sırası ve kapsamı öğretmen incelemesi bekliyor."
+}

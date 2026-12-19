@@ -1,0 +1,541 @@
+{
+  "schema_version": "1.0.0",
+  "sinif": 8,
+  "ders_id": "teknoloji",
+  "ders_adi": "Teknoloji ve Tasarım",
+  "durum": "taslak_llm",
+  "program": {
+    "ad": "Teknoloji ve Tasarım Dersi Öğretim Programı",
+    "kaynak_url": "https://tymm.meb.gov.tr/assets/pdf/teknoloji-ve-tasarim-dersi_20260902_110033_392.pdf"
+  },
+  "uniteler": [
+    {
+      "id": "s08.teknoloji.u01",
+      "sira": 1,
+      "ad": "İNOVATİF DÜŞÜNCENİN GELİŞTİRİLMESİ, FİKİRLERİN KORUNMASI VE ETİK",
+      "konular": [
+        {
+          "id": "s08.teknoloji.u01.k01",
+          "ad": "İnovasyon ve AR-GE kavramlarını sorgulayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TT.8.1.1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s08.teknoloji.u01.k02",
+          "ad": "İnovatif bir ürünün taslağını oluşturabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TT.8.1.2"
+          ],
+          "kazanim_indeksi": 1
+        },
+        {
+          "id": "s08.teknoloji.u01.k03",
+          "ad": "Fikrî ve Sınai Mülkiyet Haklarının Korunması hakkında bilgi toplayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TT.8.1.3"
+          ],
+          "kazanim_indeksi": 2
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s08.teknoloji.u01.k01",
+          "to": "s08.teknoloji.u01.k02",
+          "weight": 0.6
+        },
+        {
+          "from": "s08.teknoloji.u01.k02",
+          "to": "s08.teknoloji.u01.k03",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "TT.8.1.1",
+          "metin": "İnovasyon ve AR-GE kavramlarını sorgulayabilme"
+        },
+        {
+          "kod": "TT.8.1.2",
+          "metin": "İnovatif bir ürünün taslağını oluşturabilme"
+        },
+        {
+          "kod": "TT.8.1.3",
+          "metin": "Fikrî ve Sınai Mülkiyet Haklarının Korunması hakkında bilgi toplayabilme"
+        }
+      ]
+    },
+    {
+      "id": "s08.teknoloji.u02",
+      "sira": 2,
+      "ad": "TANITIM VE PAZARLAMA",
+      "konular": [
+        {
+          "id": "s08.teknoloji.u02.k01",
+          "ad": "Tanıtım ve pazarlama teknik ve stratejileri hakkında bilgi toplayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TT.8.2.1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s08.teknoloji.u02.k02",
+          "ad": "Kurumlar veya şirketlere ait kurumsal kimlik çalışmalarını ve pazarlama tekniklerini genelleyebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TT.8.2.2"
+          ],
+          "kazanim_indeksi": 1
+        },
+        {
+          "id": "s08.teknoloji.u02.k03",
+          "ad": "İnovatif ürünün tanıtım ve pazarlaması için çoklu ortam sunumu yapabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TT.8.2.3"
+          ],
+          "kazanim_indeksi": 2
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s08.teknoloji.u02.k01",
+          "to": "s08.teknoloji.u02.k02",
+          "weight": 0.6
+        },
+        {
+          "from": "s08.teknoloji.u02.k02",
+          "to": "s08.teknoloji.u02.k03",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "TT.8.2.1",
+          "metin": "Tanıtım ve pazarlama teknik ve stratejileri hakkında bilgi toplayabilme"
+        },
+        {
+          "kod": "TT.8.2.2",
+          "metin": "Kurumlar veya şirketlere ait kurumsal kimlik çalışmalarını ve pazarlama tekniklerini genelleyebilme"
+        },
+        {
+          "kod": "TT.8.2.3",
+          "metin": "İnovatif ürünün tanıtım ve pazarlaması için çoklu ortam sunumu yapabilme"
+        }
+      ]
+    },
+    {
+      "id": "s08.teknoloji.u03",
+      "sira": 3,
+      "ad": "GÖRSEL İLETİŞİM TASARIMI",
+      "konular": [
+        {
+          "id": "s08.teknoloji.u03.k01",
+          "ad": "Görsel iletişim tasarımı kavramı, içeriği, türleri ve önemini sorgulayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TT.8.3.1"
+          ],
+          "kazanim_indeksi": 0
+        }
+      ],
+      "onkosullar": [],
+      "kazanimlar": [
+        {
+          "kod": "TT.8.3.1",
+          "metin": "Görsel iletişim tasarımı kavramı, içeriği, türleri ve önemini sorgulayabilme"
+        }
+      ]
+    },
+    {
+      "id": "s08.teknoloji.u04",
+      "sira": 4,
+      "ad": "ÜRÜN GELİŞTİRME",
+      "konular": [
+        {
+          "id": "s08.teknoloji.u04.k01",
+          "ad": "Ergonomi ve tasarım ilişkisini sorgulayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TT.8.4.1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s08.teknoloji.u04.k02",
+          "ad": "Ürünleri ergonomik açıdan gözlemleyebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TT.8.4.2"
+          ],
+          "kazanim_indeksi": 1
+        },
+        {
+          "id": "s08.teknoloji.u04.k03",
+          "ad": "Ergonomik bir ürün oluşturabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TT.8.4.3"
+          ],
+          "kazanim_indeksi": 2
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s08.teknoloji.u04.k01",
+          "to": "s08.teknoloji.u04.k02",
+          "weight": 0.6
+        },
+        {
+          "from": "s08.teknoloji.u04.k02",
+          "to": "s08.teknoloji.u04.k03",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "TT.8.4.1",
+          "metin": "Ergonomi ve tasarım ilişkisini sorgulayabilme"
+        },
+        {
+          "kod": "TT.8.4.2",
+          "metin": "Ürünleri ergonomik açıdan gözlemleyebilme"
+        },
+        {
+          "kod": "TT.8.4.3",
+          "metin": "Ergonomik bir ürün oluşturabilme"
+        }
+      ]
+    },
+    {
+      "id": "s08.teknoloji.u05",
+      "sira": 5,
+      "ad": "MÜHENDİSLİK VE TASARIM",
+      "konular": [
+        {
+          "id": "s08.teknoloji.u05.k01",
+          "ad": "Mühendislik ve tasarım arasındaki ilişkiyi sorgulayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TT.8.5.1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s08.teknoloji.u05.k02",
+          "ad": "Çevresindeki ürünleri mühendislik açısından inceleyerek tasarım süreçlerini gözlemleyebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TT.8.5.2"
+          ],
+          "kazanim_indeksi": 1
+        },
+        {
+          "id": "s08.teknoloji.u05.k03",
+          "ad": "Mühendislik tasarım sürecindeki sınırlılıkları değerlendirebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TT.8.5.3"
+          ],
+          "kazanim_indeksi": 2
+        },
+        {
+          "id": "s08.teknoloji.u05.k04",
+          "ad": "Tasarım ürünü oluşturabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TT.8.5.4"
+          ],
+          "kazanim_indeksi": 3
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s08.teknoloji.u05.k01",
+          "to": "s08.teknoloji.u05.k02",
+          "weight": 0.6
+        },
+        {
+          "from": "s08.teknoloji.u05.k02",
+          "to": "s08.teknoloji.u05.k03",
+          "weight": 0.6
+        },
+        {
+          "from": "s08.teknoloji.u05.k03",
+          "to": "s08.teknoloji.u05.k04",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "TT.8.5.1",
+          "metin": "Mühendislik ve tasarım arasındaki ilişkiyi sorgulayabilme"
+        },
+        {
+          "kod": "TT.8.5.2",
+          "metin": "Çevresindeki ürünleri mühendislik açısından inceleyerek tasarım süreçlerini gözlemleyebilme"
+        },
+        {
+          "kod": "TT.8.5.3",
+          "metin": "Mühendislik tasarım sürecindeki sınırlılıkları değerlendirebilme"
+        },
+        {
+          "kod": "TT.8.5.4",
+          "metin": "Tasarım ürünü oluşturabilme"
+        }
+      ]
+    },
+    {
+      "id": "s08.teknoloji.u06",
+      "sira": 6,
+      "ad": "ULAŞIM TEKNOLOJİLERİ",
+      "konular": [
+        {
+          "id": "s08.teknoloji.u06.k01",
+          "ad": "Ulaşım araçlarının tasarımında dikkate alınan temel prensipleri genelleyebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TT.8.6.1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s08.teknoloji.u06.k02",
+          "ad": "Farklı ortamlarda kullanılan ulaşım araçlarını temel prensiplerine göre kendi içinde sınıflandırabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TT.8.6.2"
+          ],
+          "kazanim_indeksi": 1
+        },
+        {
+          "id": "s08.teknoloji.u06.k03",
+          "ad": "Farklı ortamlarda çalışabilecek bir ulaşım aracı tasarımını ürüne dönüştürebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TT.8.6.3"
+          ],
+          "kazanim_indeksi": 2
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s08.teknoloji.u06.k01",
+          "to": "s08.teknoloji.u06.k02",
+          "weight": 0.6
+        },
+        {
+          "from": "s08.teknoloji.u06.k02",
+          "to": "s08.teknoloji.u06.k03",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "TT.8.6.1",
+          "metin": "Ulaşım araçlarının tasarımında dikkate alınan temel prensipleri genelleyebilme"
+        },
+        {
+          "kod": "TT.8.6.2",
+          "metin": "Farklı ortamlarda kullanılan ulaşım araçlarını temel prensiplerine göre kendi içinde sınıflandırabilme"
+        },
+        {
+          "kod": "TT.8.6.3",
+          "metin": "Farklı ortamlarda çalışabilecek bir ulaşım aracı tasarımını ürüne dönüştürebilme"
+        }
+      ]
+    },
+    {
+      "id": "s08.teknoloji.u07",
+      "sira": 7,
+      "ad": "ÖZGÜN ÜRÜNÜMÜ TASARLIYORUM",
+      "konular": [
+        {
+          "id": "s08.teknoloji.u07.k01",
+          "ad": "Günlük hayatta karşılaştığı tasarım problemlerini çözebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TT.8.7.1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s08.teknoloji.u07.k02",
+          "ad": "Tasarımı ürüne dönüştürebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TT.8.7.2"
+          ],
+          "kazanim_indeksi": 1
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s08.teknoloji.u07.k01",
+          "to": "s08.teknoloji.u07.k02",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "TT.8.7.1",
+          "metin": "Günlük hayatta karşılaştığı tasarım problemlerini çözebilme"
+        },
+        {
+          "kod": "TT.8.7.2",
+          "metin": "Tasarımı ürüne dönüştürebilme"
+        }
+      ]
+    },
+    {
+      "id": "s08.teknoloji.u08",
+      "sira": 8,
+      "ad": "BUNU BEN YAPTIM",
+      "konular": [
+        {
+          "id": "s08.teknoloji.u08.k01",
+          "ad": "Ürünlerine yönelik çoklu ortam sunumu yapabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TT.8.8.1"
+          ],
+          "kazanim_indeksi": 0
+        }
+      ],
+      "onkosullar": [],
+      "kazanimlar": [
+        {
+          "kod": "TT.8.8.1",
+          "metin": "Ürünlerine yönelik çoklu ortam sunumu yapabilme"
+        }
+      ]
+    }
+  ],
+  "dis_onkosullar": [],
+  "not": "PDF metniyle eşleştirilen taslak. Konu sırası ve kapsamı öğretmen incelemesi bekliyor."
+}

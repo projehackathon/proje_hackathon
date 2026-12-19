@@ -1,0 +1,315 @@
+{
+  "schema_version": "1.0.0",
+  "sinif": 2,
+  "ders_id": "muzik",
+  "ders_adi": "Müzik",
+  "durum": "taslak_llm",
+  "program": {
+    "ad": "Müzik Dersi Öğretim Programı",
+    "kaynak_url": "https://tymm.meb.gov.tr/assets/pdf/muzik-dersi-programi-tegm.pdf"
+  },
+  "uniteler": [
+    {
+      "id": "s02.muzik.u01",
+      "sira": 1,
+      "ad": "MÜZİK DİLİ",
+      "konular": [
+        {
+          "id": "s02.muzik.u01.k01",
+          "ad": "İstiklâl Marşı’nın sözcüklerini yorumlayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "MÜZ.2.1.1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s02.muzik.u01.k02",
+          "ad": "Doğadan/çevreden/nesnelerden duyulan seslerin incelik-kalınlık özelliklerini karşılaştırabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "MÜZ.2.1.2"
+          ],
+          "kazanim_indeksi": 1
+        },
+        {
+          "id": "s02.muzik.u01.k03",
+          "ad": "Farklı türdeki eserleri söyleyebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "MÜZ.2.1.3"
+          ],
+          "kazanim_indeksi": 2
+        },
+        {
+          "id": "s02.muzik.u01.k04",
+          "ad": "Belirli gün ve haftalarla ilgili eserleri söyleyebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "MÜZ.2.1.4"
+          ],
+          "kazanim_indeksi": 3
+        },
+        {
+          "id": "s02.muzik.u01.k05",
+          "ad": "Ortak repertuvardaki eserleri söyleyebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "MÜZ.2.1.5"
+          ],
+          "kazanim_indeksi": 4
+        },
+        {
+          "id": "s02.muzik.u01.k06",
+          "ad": "Müzik eserlerine bedensel hareketlerle eşlik edebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "MÜZ.2.1.6"
+          ],
+          "kazanim_indeksi": 5
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s02.muzik.u01.k01",
+          "to": "s02.muzik.u01.k02",
+          "weight": 0.6
+        },
+        {
+          "from": "s02.muzik.u01.k02",
+          "to": "s02.muzik.u01.k03",
+          "weight": 0.6
+        },
+        {
+          "from": "s02.muzik.u01.k03",
+          "to": "s02.muzik.u01.k04",
+          "weight": 0.6
+        },
+        {
+          "from": "s02.muzik.u01.k04",
+          "to": "s02.muzik.u01.k05",
+          "weight": 0.6
+        },
+        {
+          "from": "s02.muzik.u01.k05",
+          "to": "s02.muzik.u01.k06",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "MÜZ.2.1.1",
+          "metin": "İstiklâl Marşı’nın sözcüklerini yorumlayabilme"
+        },
+        {
+          "kod": "MÜZ.2.1.2",
+          "metin": "Doğadan/çevreden/nesnelerden duyulan seslerin incelik-kalınlık özelliklerini karşılaştırabilme"
+        },
+        {
+          "kod": "MÜZ.2.1.3",
+          "metin": "Farklı türdeki eserleri söyleyebilme"
+        },
+        {
+          "kod": "MÜZ.2.1.4",
+          "metin": "Belirli gün ve haftalarla ilgili eserleri söyleyebilme"
+        },
+        {
+          "kod": "MÜZ.2.1.5",
+          "metin": "Ortak repertuvardaki eserleri söyleyebilme"
+        },
+        {
+          "kod": "MÜZ.2.1.6",
+          "metin": "Müzik eserlerine bedensel hareketlerle eşlik edebilme"
+        }
+      ]
+    },
+    {
+      "id": "s02.muzik.u02",
+      "sira": 2,
+      "ad": "MÜZİK KÜLTÜRÜ",
+      "konular": [
+        {
+          "id": "s02.muzik.u02.k01",
+          "ad": "İstiklâl Marşı’nın başlıca ögelerini çözümleyebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "MÜZ.2.2.1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s02.muzik.u02.k02",
+          "ad": "Ezgi veren vurmalı çalgıların özelliklerini karşılaştırabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "MÜZ.2.2.2"
+          ],
+          "kazanim_indeksi": 1
+        },
+        {
+          "id": "s02.muzik.u02.k03",
+          "ad": "Farklı türdeki eserleri söyleyebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "MÜZ.2.2.3"
+          ],
+          "kazanim_indeksi": 2
+        },
+        {
+          "id": "s02.muzik.u02.k04",
+          "ad": "Belirli gün ve haftalarla ilgili eserleri söyleyebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "MÜZ.2.2.4"
+          ],
+          "kazanim_indeksi": 3
+        },
+        {
+          "id": "s02.muzik.u02.k05",
+          "ad": "Ortak repertuvardaki eserleri söyleyebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "MÜZ.2.2.5"
+          ],
+          "kazanim_indeksi": 4
+        },
+        {
+          "id": "s02.muzik.u02.k06",
+          "ad": "Müzik eserlerine bedensel hareketlerle eşlik edebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "MÜZ.2.2.6"
+          ],
+          "kazanim_indeksi": 5
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s02.muzik.u02.k01",
+          "to": "s02.muzik.u02.k02",
+          "weight": 0.6
+        },
+        {
+          "from": "s02.muzik.u02.k02",
+          "to": "s02.muzik.u02.k03",
+          "weight": 0.6
+        },
+        {
+          "from": "s02.muzik.u02.k03",
+          "to": "s02.muzik.u02.k04",
+          "weight": 0.6
+        },
+        {
+          "from": "s02.muzik.u02.k04",
+          "to": "s02.muzik.u02.k05",
+          "weight": 0.6
+        },
+        {
+          "from": "s02.muzik.u02.k05",
+          "to": "s02.muzik.u02.k06",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "MÜZ.2.2.1",
+          "metin": "İstiklâl Marşı’nın başlıca ögelerini çözümleyebilme"
+        },
+        {
+          "kod": "MÜZ.2.2.2",
+          "metin": "Ezgi veren vurmalı çalgıların özelliklerini karşılaştırabilme"
+        },
+        {
+          "kod": "MÜZ.2.2.3",
+          "metin": "Farklı türdeki eserleri söyleyebilme"
+        },
+        {
+          "kod": "MÜZ.2.2.4",
+          "metin": "Belirli gün ve haftalarla ilgili eserleri söyleyebilme"
+        },
+        {
+          "kod": "MÜZ.2.2.5",
+          "metin": "Ortak repertuvardaki eserleri söyleyebilme"
+        },
+        {
+          "kod": "MÜZ.2.2.6",
+          "metin": "Müzik eserlerine bedensel hareketlerle eşlik edebilme"
+        }
+      ]
+    }
+  ],
+  "dis_onkosullar": [],
+  "not": "PDF metniyle eşleştirilen taslak. Konu sırası ve kapsamı öğretmen incelemesi bekliyor."
+}

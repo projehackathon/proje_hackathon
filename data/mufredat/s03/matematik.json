@@ -1,0 +1,842 @@
+{
+  "schema_version": "1.0.0",
+  "sinif": 3,
+  "ders_id": "matematik",
+  "ders_adi": "Matematik",
+  "durum": "taslak_llm",
+  "program": {
+    "ad": "Matematik Dersi Öğretim Programı",
+    "kaynak_url": "https://tymm.meb.gov.tr/assets/pdf/ilkokul-matematik-dersi_20260902_111356_122.pdf"
+  },
+  "uniteler": [
+    {
+      "id": "s03.matematik.u01",
+      "sira": 1,
+      "ad": "SAYILAR VE NİCELİKLER (1)",
+      "konular": [
+        {
+          "id": "s03.matematik.u01.k01",
+          "ad": "Niceliklerin büyüklüklerine karşılık gelen 1000’e kadar olan sayıların temsillerinden yararlanabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "MAT.3.1.1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s03.matematik.u01.k02",
+          "ad": "1000’e kadar olan sayıları çözümleyebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "MAT.3.1.2"
+          ],
+          "kazanim_indeksi": 1
+        },
+        {
+          "id": "s03.matematik.u01.k03",
+          "ad": "Sayıları sıralayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "MAT.3.1.3"
+          ],
+          "kazanim_indeksi": 2
+        },
+        {
+          "id": "s03.matematik.u01.k04",
+          "ad": "Sayıları ileriye ve geriye doğru ritmik sayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "MAT.3.1.4"
+          ],
+          "kazanim_indeksi": 3
+        },
+        {
+          "id": "s03.matematik.u01.k05",
+          "ad": "Sayıları tek-çift olarak sınıflandırabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "MAT.3.1.5"
+          ],
+          "kazanim_indeksi": 4
+        },
+        {
+          "id": "s03.matematik.u01.k06",
+          "ad": "Tek ve çift sayıların toplamlarının tek ya da çift olma durumu arasındaki ilişkiye yönelik tümevarımsal akıl yürütebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "MAT.3.1.6"
+          ],
+          "kazanim_indeksi": 5
+        },
+        {
+          "id": "s03.matematik.u01.k07",
+          "ad": "Sayı ve sayı temsiline dönüşen şekil örüntülerine dayalı çıkarım yapabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "MAT.3.1.7"
+          ],
+          "kazanim_indeksi": 6
+        },
+        {
+          "id": "s03.matematik.u01.k08",
+          "ad": "Bir çokluktaki ilişkilerden yararlanarak 100’e kadar olan nesnelerin sayısını tahmin edebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "MAT.3.1.8"
+          ],
+          "kazanim_indeksi": 7
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s03.matematik.u01.k01",
+          "to": "s03.matematik.u01.k02",
+          "weight": 0.6
+        },
+        {
+          "from": "s03.matematik.u01.k02",
+          "to": "s03.matematik.u01.k03",
+          "weight": 0.6
+        },
+        {
+          "from": "s03.matematik.u01.k03",
+          "to": "s03.matematik.u01.k04",
+          "weight": 0.6
+        },
+        {
+          "from": "s03.matematik.u01.k04",
+          "to": "s03.matematik.u01.k05",
+          "weight": 0.6
+        },
+        {
+          "from": "s03.matematik.u01.k05",
+          "to": "s03.matematik.u01.k06",
+          "weight": 0.6
+        },
+        {
+          "from": "s03.matematik.u01.k06",
+          "to": "s03.matematik.u01.k07",
+          "weight": 0.6
+        },
+        {
+          "from": "s03.matematik.u01.k07",
+          "to": "s03.matematik.u01.k08",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "MAT.3.1.1",
+          "metin": "Niceliklerin büyüklüklerine karşılık gelen 1000’e kadar olan sayıların temsillerinden yararlanabilme"
+        },
+        {
+          "kod": "MAT.3.1.2",
+          "metin": "1000’e kadar olan sayıları çözümleyebilme"
+        },
+        {
+          "kod": "MAT.3.1.3",
+          "metin": "Sayıları sıralayabilme"
+        },
+        {
+          "kod": "MAT.3.1.4",
+          "metin": "Sayıları ileriye ve geriye doğru ritmik sayabilme"
+        },
+        {
+          "kod": "MAT.3.1.5",
+          "metin": "Sayıları tek-çift olarak sınıflandırabilme"
+        },
+        {
+          "kod": "MAT.3.1.6",
+          "metin": "Tek ve çift sayıların toplamlarının tek ya da çift olma durumu arasındaki ilişkiye yönelik tümevarımsal akıl yürütebilme"
+        },
+        {
+          "kod": "MAT.3.1.7",
+          "metin": "Sayı ve sayı temsiline dönüşen şekil örüntülerine dayalı çıkarım yapabilme"
+        },
+        {
+          "kod": "MAT.3.1.8",
+          "metin": "Bir çokluktaki ilişkilerden yararlanarak 100’e kadar olan nesnelerin sayısını tahmin edebilme"
+        }
+      ]
+    },
+    {
+      "id": "s03.matematik.u02",
+      "sira": 2,
+      "ad": "SAYILAR VE NİCELİKLER (2)",
+      "konular": [
+        {
+          "id": "s03.matematik.u02.k01",
+          "ad": "Bütün, yarım ve çeyreğin kesirle gösterimi için modellerden yararlanabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "MAT.3.1.9"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s03.matematik.u02.k02",
+          "ad": "Bir bütünü eş parçalar oluşturacak şekilde birim kesir olarak çözümleyebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "MAT.3.1.10"
+          ],
+          "kazanim_indeksi": 1
+        },
+        {
+          "id": "s03.matematik.u02.k03",
+          "ad": "Bir kesrin payı ile paydası arasındaki ilişkiyi çözümleyebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "MAT.3.1.11"
+          ],
+          "kazanim_indeksi": 2
+        },
+        {
+          "id": "s03.matematik.u02.k04",
+          "ad": "Analog ve dijital saatlerde zamanı okuyabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "MAT.3.1.12"
+          ],
+          "kazanim_indeksi": 3
+        },
+        {
+          "id": "s03.matematik.u02.k05",
+          "ad": "Zaman ölçü birimlerini çözümleyebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "MAT.3.1.13"
+          ],
+          "kazanim_indeksi": 4
+        },
+        {
+          "id": "s03.matematik.u02.k06",
+          "ad": "Olayların oluş sürelerini tahmin ederek yargıda bulunabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "MAT.3.1.14"
+          ],
+          "kazanim_indeksi": 5
+        },
+        {
+          "id": "s03.matematik.u02.k07",
+          "ad": "Uzunluk ve kütle birimleri arasındaki ilişkileri kullanarak bu birimleri kendi içerisinde çözümleyebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "MAT.3.1.15"
+          ],
+          "kazanim_indeksi": 6
+        },
+        {
+          "id": "s03.matematik.u02.k08",
+          "ad": "Madenî ve kâğıt paraları değerlerine göre ilişkilendirerek yorumlayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "MAT.3.1.16"
+          ],
+          "kazanim_indeksi": 7
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s03.matematik.u02.k01",
+          "to": "s03.matematik.u02.k02",
+          "weight": 0.6
+        },
+        {
+          "from": "s03.matematik.u02.k02",
+          "to": "s03.matematik.u02.k03",
+          "weight": 0.6
+        },
+        {
+          "from": "s03.matematik.u02.k03",
+          "to": "s03.matematik.u02.k04",
+          "weight": 0.6
+        },
+        {
+          "from": "s03.matematik.u02.k04",
+          "to": "s03.matematik.u02.k05",
+          "weight": 0.6
+        },
+        {
+          "from": "s03.matematik.u02.k05",
+          "to": "s03.matematik.u02.k06",
+          "weight": 0.6
+        },
+        {
+          "from": "s03.matematik.u02.k06",
+          "to": "s03.matematik.u02.k07",
+          "weight": 0.6
+        },
+        {
+          "from": "s03.matematik.u02.k07",
+          "to": "s03.matematik.u02.k08",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "MAT.3.1.9",
+          "metin": "Bütün, yarım ve çeyreğin kesirle gösterimi için modellerden yararlanabilme"
+        },
+        {
+          "kod": "MAT.3.1.10",
+          "metin": "Bir bütünü eş parçalar oluşturacak şekilde birim kesir olarak çözümleyebilme"
+        },
+        {
+          "kod": "MAT.3.1.11",
+          "metin": "Bir kesrin payı ile paydası arasındaki ilişkiyi çözümleyebilme"
+        },
+        {
+          "kod": "MAT.3.1.12",
+          "metin": "Analog ve dijital saatlerde zamanı okuyabilme"
+        },
+        {
+          "kod": "MAT.3.1.13",
+          "metin": "Zaman ölçü birimlerini çözümleyebilme"
+        },
+        {
+          "kod": "MAT.3.1.14",
+          "metin": "Olayların oluş sürelerini tahmin ederek yargıda bulunabilme"
+        },
+        {
+          "kod": "MAT.3.1.15",
+          "metin": "Uzunluk ve kütle birimleri arasındaki ilişkileri kullanarak bu birimleri kendi içerisinde çözümleyebilme"
+        },
+        {
+          "kod": "MAT.3.1.16",
+          "metin": "Madenî ve kâğıt paraları değerlerine göre ilişkilendirerek yorumlayabilme"
+        }
+      ]
+    },
+    {
+      "id": "s03.matematik.u03",
+      "sira": 3,
+      "ad": "İŞLEMLERDEN CEBİRSEL DÜŞÜNMEYE",
+      "konular": [
+        {
+          "id": "s03.matematik.u03.k01",
+          "ad": "Toplama ve çıkarma işlemlerinin sonuçlarını tahminde bulunarak ve zihinden işlem yaparak muhakeme edebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "MAT.3.2.1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s03.matematik.u03.k02",
+          "ad": "Toplama ve çıkarma işlemlerini çözümleyebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "MAT.3.2.2"
+          ],
+          "kazanim_indeksi": 1
+        },
+        {
+          "id": "s03.matematik.u03.k03",
+          "ad": "Çarpma ve bölme işlemlerinin sonuçlarını tahminde bulunarak ve zihinden işlem yaparak muhakeme edebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "MAT.3.2.3"
+          ],
+          "kazanim_indeksi": 2
+        },
+        {
+          "id": "s03.matematik.u03.k04",
+          "ad": "Çarpma ve bölme işlemlerini çözümleyebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "MAT.3.2.4"
+          ],
+          "kazanim_indeksi": 3
+        },
+        {
+          "id": "s03.matematik.u03.k05",
+          "ad": "Dört işlem gerektiren durumlar için verilen yönergeleri takip ederek yorumlayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "MAT.3.2.5"
+          ],
+          "kazanim_indeksi": 4
+        },
+        {
+          "id": "s03.matematik.u03.k06",
+          "ad": "Dört işlem gerektiren günlük yaşam problemlerini çözebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "MAT.3.2.6"
+          ],
+          "kazanim_indeksi": 5
+        },
+        {
+          "id": "s03.matematik.u03.k07",
+          "ad": "Dört işlem gerektiren problem durumlarını yapılandırabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "MAT.3.2.7"
+          ],
+          "kazanim_indeksi": 6
+        },
+        {
+          "id": "s03.matematik.u03.k08",
+          "ad": "Dört işlem bağlamında eşitliğin farklı anlamlarını yorumlayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "MAT.3.2.8"
+          ],
+          "kazanim_indeksi": 7
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s03.matematik.u03.k01",
+          "to": "s03.matematik.u03.k02",
+          "weight": 0.6
+        },
+        {
+          "from": "s03.matematik.u03.k02",
+          "to": "s03.matematik.u03.k03",
+          "weight": 0.6
+        },
+        {
+          "from": "s03.matematik.u03.k03",
+          "to": "s03.matematik.u03.k04",
+          "weight": 0.6
+        },
+        {
+          "from": "s03.matematik.u03.k04",
+          "to": "s03.matematik.u03.k05",
+          "weight": 0.6
+        },
+        {
+          "from": "s03.matematik.u03.k05",
+          "to": "s03.matematik.u03.k06",
+          "weight": 0.6
+        },
+        {
+          "from": "s03.matematik.u03.k06",
+          "to": "s03.matematik.u03.k07",
+          "weight": 0.6
+        },
+        {
+          "from": "s03.matematik.u03.k07",
+          "to": "s03.matematik.u03.k08",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "MAT.3.2.1",
+          "metin": "Toplama ve çıkarma işlemlerinin sonuçlarını tahminde bulunarak ve zihinden işlem yaparak muhakeme edebilme"
+        },
+        {
+          "kod": "MAT.3.2.2",
+          "metin": "Toplama ve çıkarma işlemlerini çözümleyebilme"
+        },
+        {
+          "kod": "MAT.3.2.3",
+          "metin": "Çarpma ve bölme işlemlerinin sonuçlarını tahminde bulunarak ve zihinden işlem yaparak muhakeme edebilme"
+        },
+        {
+          "kod": "MAT.3.2.4",
+          "metin": "Çarpma ve bölme işlemlerini çözümleyebilme"
+        },
+        {
+          "kod": "MAT.3.2.5",
+          "metin": "Dört işlem gerektiren durumlar için verilen yönergeleri takip ederek yorumlayabilme"
+        },
+        {
+          "kod": "MAT.3.2.6",
+          "metin": "Dört işlem gerektiren günlük yaşam problemlerini çözebilme"
+        },
+        {
+          "kod": "MAT.3.2.7",
+          "metin": "Dört işlem gerektiren problem durumlarını yapılandırabilme"
+        },
+        {
+          "kod": "MAT.3.2.8",
+          "metin": "Dört işlem bağlamında eşitliğin farklı anlamlarını yorumlayabilme"
+        }
+      ]
+    },
+    {
+      "id": "s03.matematik.u04",
+      "sira": 4,
+      "ad": "NESNELERİN GEOMETRİSİ (1)",
+      "konular": [
+        {
+          "id": "s03.matematik.u04.k01",
+          "ad": "Geometrik cisimlerin özelliklerini yorumlayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "MAT.3.3.1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s03.matematik.u04.k02",
+          "ad": "Kenar sayılarına göre geometrik şekilleri sınıflandırabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "MAT.3.3.2"
+          ],
+          "kazanim_indeksi": 1
+        },
+        {
+          "id": "s03.matematik.u04.k03",
+          "ad": "Matematiksel araç ve teknolojileri kullanarak çeşitli geometrik şekilleri ve cisimleri çizebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "MAT.3.3.3"
+          ],
+          "kazanim_indeksi": 2
+        },
+        {
+          "id": "s03.matematik.u04.k04",
+          "ad": "Standart olmayan ve standart ölçme araçları ile geometrik şekillerin çevre uzunluğunu tahmin edebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "MAT.3.3.4"
+          ],
+          "kazanim_indeksi": 3
+        },
+        {
+          "id": "s03.matematik.u04.k05",
+          "ad": "Standart sıvı ölçü birimleri cinsinden sıvı miktarını tahmin edebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "MAT.3.3.5"
+          ],
+          "kazanim_indeksi": 4
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s03.matematik.u04.k01",
+          "to": "s03.matematik.u04.k02",
+          "weight": 0.6
+        },
+        {
+          "from": "s03.matematik.u04.k02",
+          "to": "s03.matematik.u04.k03",
+          "weight": 0.6
+        },
+        {
+          "from": "s03.matematik.u04.k03",
+          "to": "s03.matematik.u04.k04",
+          "weight": 0.6
+        },
+        {
+          "from": "s03.matematik.u04.k04",
+          "to": "s03.matematik.u04.k05",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "MAT.3.3.1",
+          "metin": "Geometrik cisimlerin özelliklerini yorumlayabilme"
+        },
+        {
+          "kod": "MAT.3.3.2",
+          "metin": "Kenar sayılarına göre geometrik şekilleri sınıflandırabilme"
+        },
+        {
+          "kod": "MAT.3.3.3",
+          "metin": "Matematiksel araç ve teknolojileri kullanarak çeşitli geometrik şekilleri ve cisimleri çizebilme"
+        },
+        {
+          "kod": "MAT.3.3.4",
+          "metin": "Standart olmayan ve standart ölçme araçları ile geometrik şekillerin çevre uzunluğunu tahmin edebilme"
+        },
+        {
+          "kod": "MAT.3.3.5",
+          "metin": "Standart sıvı ölçü birimleri cinsinden sıvı miktarını tahmin edebilme"
+        }
+      ]
+    },
+    {
+      "id": "s03.matematik.u05",
+      "sira": 5,
+      "ad": "NESNELERİN GEOMETRİSİ (2)",
+      "konular": [
+        {
+          "id": "s03.matematik.u05.k01",
+          "ad": "Birden fazla simetri doğrusu olan şekilleri çözümleyebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "MAT.3.3.6"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s03.matematik.u05.k02",
+          "ad": "Bir parçası verilen simetrik şekli simetri doğrusuna göre yapılandırabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "MAT.3.3.7"
+          ],
+          "kazanim_indeksi": 1
+        },
+        {
+          "id": "s03.matematik.u05.k03",
+          "ad": "Yönerge ile yapılandırılan ve bir parçası verilen bir şekli tamamlayarak simetrisini oluşturmaya ilişkin kodlama stratejilerini kullanarak yargıda bulunabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "MAT.3.3.8"
+          ],
+          "kazanim_indeksi": 2
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s03.matematik.u05.k01",
+          "to": "s03.matematik.u05.k02",
+          "weight": 0.6
+        },
+        {
+          "from": "s03.matematik.u05.k02",
+          "to": "s03.matematik.u05.k03",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "MAT.3.3.6",
+          "metin": "Birden fazla simetri doğrusu olan şekilleri çözümleyebilme"
+        },
+        {
+          "kod": "MAT.3.3.7",
+          "metin": "Bir parçası verilen simetrik şekli simetri doğrusuna göre yapılandırabilme"
+        },
+        {
+          "kod": "MAT.3.3.8",
+          "metin": "Yönerge ile yapılandırılan ve bir parçası verilen bir şekli tamamlayarak simetrisini oluşturmaya ilişkin kodlama stratejilerini kullanarak yargıda bulunabilme"
+        }
+      ]
+    },
+    {
+      "id": "s03.matematik.u06",
+      "sira": 6,
+      "ad": "VERİYE DAYALI ARAŞTIRMA",
+      "konular": [
+        {
+          "id": "s03.matematik.u06.k01",
+          "ad": "Kategorik ve sayma ile elde edilen nicel veriye dayalı tek veri grubu ile çalışabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "MAT.3.4.1"
+          ],
+          "kazanim_indeksi": 0
+        }
+      ],
+      "onkosullar": [],
+      "kazanimlar": [
+        {
+          "kod": "MAT.3.4.1",
+          "metin": "Kategorik ve sayma ile elde edilen nicel veriye dayalı tek veri grubu ile çalışabilme"
+        }
+      ]
+    }
+  ],
+  "dis_onkosullar": [],
+  "not": "PDF metniyle eşleştirilen taslak. Konu sırası ve kapsamı öğretmen incelemesi bekliyor."
+}

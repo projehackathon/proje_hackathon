@@ -1,0 +1,544 @@
+{
+  "schema_version": "1.0.0",
+  "sinif": 10,
+  "ders_id": "gorsel_sanatlar",
+  "ders_adi": "Görsel Sanatlar",
+  "durum": "taslak_llm",
+  "program": {
+    "ad": "Görsel Sanatlar Dersi Öğretim Programı",
+    "kaynak_url": "https://tymm.meb.gov.tr/assets/pdf/gorsel-sanatlar-ogretim-programi.pdf"
+  },
+  "uniteler": [
+    {
+      "id": "s10.gorsel_sanatlar.u01",
+      "sira": 1,
+      "ad": "SANATA BAKIŞ",
+      "konular": [
+        {
+          "id": "s10.gorsel_sanatlar.u01.k01",
+          "ad": "Plastik sanatların temel özelliklerini özetleyebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "GS.10.1.1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s10.gorsel_sanatlar.u01.k02",
+          "ad": "Plastik sanatlarla ilgili sanatsal ürün tasarlayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "GS.10.1.2"
+          ],
+          "kazanim_indeksi": 1
+        },
+        {
+          "id": "s10.gorsel_sanatlar.u01.k03",
+          "ad": "Plastik sanatlarla ilgili sanatsal ürün oluşturabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "GS.10.1.3"
+          ],
+          "kazanim_indeksi": 2
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s10.gorsel_sanatlar.u01.k01",
+          "to": "s10.gorsel_sanatlar.u01.k02",
+          "weight": 0.6
+        },
+        {
+          "from": "s10.gorsel_sanatlar.u01.k02",
+          "to": "s10.gorsel_sanatlar.u01.k03",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "GS.10.1.1",
+          "metin": "Plastik sanatların temel özelliklerini özetleyebilme"
+        },
+        {
+          "kod": "GS.10.1.2",
+          "metin": "Plastik sanatlarla ilgili sanatsal ürün tasarlayabilme"
+        },
+        {
+          "kod": "GS.10.1.3",
+          "metin": "Plastik sanatlarla ilgili sanatsal ürün oluşturabilme"
+        }
+      ]
+    },
+    {
+      "id": "s10.gorsel_sanatlar.u02",
+      "sira": 2,
+      "ad": "ÇİZGİDEN BOYUTA",
+      "konular": [
+        {
+          "id": "s10.gorsel_sanatlar.u02.k01",
+          "ad": "İç mekânların perspektif çizimini oluşturabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "GS.10.2.1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s10.gorsel_sanatlar.u02.k02",
+          "ad": "Dış mekânların perspektif çizimini oluşturabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "GS.10.2.2"
+          ],
+          "kazanim_indeksi": 1
+        },
+        {
+          "id": "s10.gorsel_sanatlar.u02.k03",
+          "ad": "İnsan figürü çizimi ile ilgili sanatsal ürün tasarlayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "GS.10.2.3"
+          ],
+          "kazanim_indeksi": 2
+        },
+        {
+          "id": "s10.gorsel_sanatlar.u02.k04",
+          "ad": "İnsan figürü çizimi ile ilgili sanatsal ürün oluşturabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "GS.10.2.4"
+          ],
+          "kazanim_indeksi": 3
+        },
+        {
+          "id": "s10.gorsel_sanatlar.u02.k05",
+          "ad": "Üç boyutlu insan veya hayvan figürü tasarlayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "GS.10.2.5"
+          ],
+          "kazanim_indeksi": 4
+        },
+        {
+          "id": "s10.gorsel_sanatlar.u02.k06",
+          "ad": "Üç boyutlu insan veya hayvan figürü oluşturabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "GS.10.2.6"
+          ],
+          "kazanim_indeksi": 5
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s10.gorsel_sanatlar.u02.k01",
+          "to": "s10.gorsel_sanatlar.u02.k02",
+          "weight": 0.6
+        },
+        {
+          "from": "s10.gorsel_sanatlar.u02.k02",
+          "to": "s10.gorsel_sanatlar.u02.k03",
+          "weight": 0.6
+        },
+        {
+          "from": "s10.gorsel_sanatlar.u02.k03",
+          "to": "s10.gorsel_sanatlar.u02.k04",
+          "weight": 0.6
+        },
+        {
+          "from": "s10.gorsel_sanatlar.u02.k04",
+          "to": "s10.gorsel_sanatlar.u02.k05",
+          "weight": 0.6
+        },
+        {
+          "from": "s10.gorsel_sanatlar.u02.k05",
+          "to": "s10.gorsel_sanatlar.u02.k06",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "GS.10.2.1",
+          "metin": "İç mekânların perspektif çizimini oluşturabilme"
+        },
+        {
+          "kod": "GS.10.2.2",
+          "metin": "Dış mekânların perspektif çizimini oluşturabilme"
+        },
+        {
+          "kod": "GS.10.2.3",
+          "metin": "İnsan figürü çizimi ile ilgili sanatsal ürün tasarlayabilme"
+        },
+        {
+          "kod": "GS.10.2.4",
+          "metin": "İnsan figürü çizimi ile ilgili sanatsal ürün oluşturabilme"
+        },
+        {
+          "kod": "GS.10.2.5",
+          "metin": "Üç boyutlu insan veya hayvan figürü tasarlayabilme"
+        },
+        {
+          "kod": "GS.10.2.6",
+          "metin": "Üç boyutlu insan veya hayvan figürü oluşturabilme"
+        }
+      ]
+    },
+    {
+      "id": "s10.gorsel_sanatlar.u03",
+      "sira": 3,
+      "ad": "ZAMANIN İZİNDE SANAT",
+      "konular": [
+        {
+          "id": "s10.gorsel_sanatlar.u03.k01",
+          "ad": "Selçuklu Dönemi Türk sanat eserini sanatsal olarak çözümleyebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "GS.10.3.2"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s10.gorsel_sanatlar.u03.k02",
+          "ad": "Selçuklu Dönemi Türk sanat eserini sanatsal olarak yorumlayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "GS.10.3.3"
+          ],
+          "kazanim_indeksi": 1
+        },
+        {
+          "id": "s10.gorsel_sanatlar.u03.k03",
+          "ad": "Selçuklu Dönemi Türk sanat eseri ile ilgili sanatsal yargıda bulunabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "GS.10.3.4"
+          ],
+          "kazanim_indeksi": 2
+        },
+        {
+          "id": "s10.gorsel_sanatlar.u03.k04",
+          "ad": "Selçuklu Dönemi desenleriyle çini motifi tasarlayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "GS.10.3.5"
+          ],
+          "kazanim_indeksi": 3
+        },
+        {
+          "id": "s10.gorsel_sanatlar.u03.k05",
+          "ad": "Selçuklu Dönemi desenleriyle çini motifi oluşturabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "GS.10.3.6"
+          ],
+          "kazanim_indeksi": 4
+        },
+        {
+          "id": "s10.gorsel_sanatlar.u03.k06",
+          "ad": "Avrupa sanatının neoklasisizm, romantizm, realizm dönemlerini sanatsal olarak karşılaştırabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "GS.10.3.7"
+          ],
+          "kazanim_indeksi": 5
+        },
+        {
+          "id": "s10.gorsel_sanatlar.u03.k07",
+          "ad": "Avrupa sanatının neoklasisizm, romantizm, realizm dönemlerinden bir eseri perspektif açısından sanatsal olarak çözümleyebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "GS.10.3.8"
+          ],
+          "kazanim_indeksi": 6
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s10.gorsel_sanatlar.u03.k01",
+          "to": "s10.gorsel_sanatlar.u03.k02",
+          "weight": 0.6
+        },
+        {
+          "from": "s10.gorsel_sanatlar.u03.k02",
+          "to": "s10.gorsel_sanatlar.u03.k03",
+          "weight": 0.6
+        },
+        {
+          "from": "s10.gorsel_sanatlar.u03.k03",
+          "to": "s10.gorsel_sanatlar.u03.k04",
+          "weight": 0.6
+        },
+        {
+          "from": "s10.gorsel_sanatlar.u03.k04",
+          "to": "s10.gorsel_sanatlar.u03.k05",
+          "weight": 0.6
+        },
+        {
+          "from": "s10.gorsel_sanatlar.u03.k05",
+          "to": "s10.gorsel_sanatlar.u03.k06",
+          "weight": 0.6
+        },
+        {
+          "from": "s10.gorsel_sanatlar.u03.k06",
+          "to": "s10.gorsel_sanatlar.u03.k07",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "GS.10.3.2",
+          "metin": "Selçuklu Dönemi Türk sanat eserini sanatsal olarak çözümleyebilme"
+        },
+        {
+          "kod": "GS.10.3.3",
+          "metin": "Selçuklu Dönemi Türk sanat eserini sanatsal olarak yorumlayabilme"
+        },
+        {
+          "kod": "GS.10.3.4",
+          "metin": "Selçuklu Dönemi Türk sanat eseri ile ilgili sanatsal yargıda bulunabilme"
+        },
+        {
+          "kod": "GS.10.3.5",
+          "metin": "Selçuklu Dönemi desenleriyle çini motifi tasarlayabilme"
+        },
+        {
+          "kod": "GS.10.3.6",
+          "metin": "Selçuklu Dönemi desenleriyle çini motifi oluşturabilme"
+        },
+        {
+          "kod": "GS.10.3.7",
+          "metin": "Avrupa sanatının neoklasisizm, romantizm, realizm dönemlerini sanatsal olarak karşılaştırabilme"
+        },
+        {
+          "kod": "GS.10.3.8",
+          "metin": "Avrupa sanatının neoklasisizm, romantizm, realizm dönemlerinden bir eseri perspektif açısından sanatsal olarak çözümleyebilme"
+        }
+      ]
+    },
+    {
+      "id": "s10.gorsel_sanatlar.u04",
+      "sira": 4,
+      "ad": "SANAT VE TEKNOLOJİ EVRENİ",
+      "konular": [
+        {
+          "id": "s10.gorsel_sanatlar.u04.k01",
+          "ad": "Grafiksel kullanıcı arayüzü tasarım taslağı oluşturabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "GS.10.4.1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s10.gorsel_sanatlar.u04.k02",
+          "ad": "Sosyal medya tasarım taslağı oluşturabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "GS.10.4.2"
+          ],
+          "kazanim_indeksi": 1
+        },
+        {
+          "id": "s10.gorsel_sanatlar.u04.k03",
+          "ad": "Endüstriyel ürün tasarım taslağı oluşturabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "GS.10.4.3"
+          ],
+          "kazanim_indeksi": 2
+        },
+        {
+          "id": "s10.gorsel_sanatlar.u04.k04",
+          "ad": "Ben müzesi ile ilgili tasarım taslağı oluşturabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "GS.10.4.4"
+          ],
+          "kazanim_indeksi": 3
+        },
+        {
+          "id": "s10.gorsel_sanatlar.u04.k05",
+          "ad": "Ben müzesi oluşturabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "GS.10.4.5"
+          ],
+          "kazanim_indeksi": 4
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s10.gorsel_sanatlar.u04.k01",
+          "to": "s10.gorsel_sanatlar.u04.k02",
+          "weight": 0.6
+        },
+        {
+          "from": "s10.gorsel_sanatlar.u04.k02",
+          "to": "s10.gorsel_sanatlar.u04.k03",
+          "weight": 0.6
+        },
+        {
+          "from": "s10.gorsel_sanatlar.u04.k03",
+          "to": "s10.gorsel_sanatlar.u04.k04",
+          "weight": 0.6
+        },
+        {
+          "from": "s10.gorsel_sanatlar.u04.k04",
+          "to": "s10.gorsel_sanatlar.u04.k05",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "GS.10.4.1",
+          "metin": "Grafiksel kullanıcı arayüzü tasarım taslağı oluşturabilme"
+        },
+        {
+          "kod": "GS.10.4.2",
+          "metin": "Sosyal medya tasarım taslağı oluşturabilme"
+        },
+        {
+          "kod": "GS.10.4.3",
+          "metin": "Endüstriyel ürün tasarım taslağı oluşturabilme"
+        },
+        {
+          "kod": "GS.10.4.4",
+          "metin": "Ben müzesi ile ilgili tasarım taslağı oluşturabilme"
+        },
+        {
+          "kod": "GS.10.4.5",
+          "metin": "Ben müzesi oluşturabilme"
+        }
+      ]
+    }
+  ],
+  "dis_onkosullar": [],
+  "zorunlu": false,
+  "not": "PDF metniyle eşleştirilen taslak. Konu sırası ve kapsamı öğretmen incelemesi bekliyor."
+}

@@ -1,0 +1,249 @@
+{
+  "schema_version": "1.0.0",
+  "sinif": 9,
+  "ders_id": "beden",
+  "ders_adi": "Beden Eğitimi ve Spor",
+  "durum": "taslak_llm",
+  "program": {
+    "ad": "Beden Eğitimi ve Spor Dersi Öğretim Programı",
+    "kaynak_url": "https://tymm.meb.gov.tr/assets/pdf/beden-egitimi-ve-spor-dersi_20260907_192825_148.pdf"
+  },
+  "uniteler": [
+    {
+      "id": "s09.beden.u01",
+      "sira": 1,
+      "ad": "ZİNDELİK VE FİZİKSEL AKTİVİTE",
+      "konular": [
+        {
+          "id": "s09.beden.u01.k01",
+          "ad": "Hayat boyu egzersiz alışkanlığı edinmenin sağlığa etkilerini yorumlayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "BES.9.1.1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s09.beden.u01.k02",
+          "ad": "Fiziksel uygunluk bileşenlerinden gücü sağlayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "BES.9.1.2"
+          ],
+          "kazanim_indeksi": 1
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s09.beden.u01.k01",
+          "to": "s09.beden.u01.k02",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "BES.9.1.1",
+          "metin": "Hayat boyu egzersiz alışkanlığı edinmenin sağlığa etkilerini yorumlayabilme"
+        },
+        {
+          "kod": "BES.9.1.2",
+          "metin": "Fiziksel uygunluk bileşenlerinden gücü sağlayabilme"
+        }
+      ]
+    },
+    {
+      "id": "s09.beden.u02",
+      "sira": 2,
+      "ad": "SPOR EĞİTİMİ",
+      "konular": [
+        {
+          "id": "s09.beden.u02.k01",
+          "ad": "Belirlenen takım mücadele sporunun özelleşmiş hareket becerilerini sergileyebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "BES.9.2.1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s09.beden.u02.k02",
+          "ad": "Belirlenen takım mücadele sporunda taktik ve strateji geliştirebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "BES.9.2.2"
+          ],
+          "kazanim_indeksi": 1
+        },
+        {
+          "id": "s09.beden.u02.k03",
+          "ad": "Belirlenen file/raket sporunun özelleşmiş hareket becerilerini sergileyebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "BES.9.2.3"
+          ],
+          "kazanim_indeksi": 2
+        },
+        {
+          "id": "s09.beden.u02.k04",
+          "ad": "Belirlenen file/raket sporunda taktik ve strateji geliştirebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "BES.9.2.4"
+          ],
+          "kazanim_indeksi": 3
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s09.beden.u02.k01",
+          "to": "s09.beden.u02.k02",
+          "weight": 0.6
+        },
+        {
+          "from": "s09.beden.u02.k02",
+          "to": "s09.beden.u02.k03",
+          "weight": 0.6
+        },
+        {
+          "from": "s09.beden.u02.k03",
+          "to": "s09.beden.u02.k04",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "BES.9.2.1",
+          "metin": "Belirlenen takım mücadele sporunun özelleşmiş hareket becerilerini sergileyebilme"
+        },
+        {
+          "kod": "BES.9.2.2",
+          "metin": "Belirlenen takım mücadele sporunda taktik ve strateji geliştirebilme"
+        },
+        {
+          "kod": "BES.9.2.3",
+          "metin": "Belirlenen file/raket sporunun özelleşmiş hareket becerilerini sergileyebilme"
+        },
+        {
+          "kod": "BES.9.2.4",
+          "metin": "Belirlenen file/raket sporunda taktik ve strateji geliştirebilme"
+        }
+      ]
+    },
+    {
+      "id": "s09.beden.u03",
+      "sira": 3,
+      "ad": "SPOR KÜLTÜRÜ",
+      "konular": [
+        {
+          "id": "s09.beden.u03.k01",
+          "ad": "Spor ile ahlak arasındaki ilişkiyi yorumlayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "BES.9.3.1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s09.beden.u03.k02",
+          "ad": "Antik ve Modern Olimpiyat Oyunları’nı karşılaştırabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "BES.9.3.2"
+          ],
+          "kazanim_indeksi": 1
+        },
+        {
+          "id": "s09.beden.u03.k03",
+          "ad": "Atatürk’ün spora ve sporcuya verdiği önem hakkında bilgi toplayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "BES.9.3.3"
+          ],
+          "kazanim_indeksi": 2
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s09.beden.u03.k01",
+          "to": "s09.beden.u03.k02",
+          "weight": 0.6
+        },
+        {
+          "from": "s09.beden.u03.k02",
+          "to": "s09.beden.u03.k03",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "BES.9.3.1",
+          "metin": "Spor ile ahlak arasındaki ilişkiyi yorumlayabilme"
+        },
+        {
+          "kod": "BES.9.3.2",
+          "metin": "Antik ve Modern Olimpiyat Oyunları’nı karşılaştırabilme"
+        },
+        {
+          "kod": "BES.9.3.3",
+          "metin": "Atatürk’ün spora ve sporcuya verdiği önem hakkında bilgi toplayabilme"
+        }
+      ]
+    }
+  ],
+  "dis_onkosullar": [],
+  "not": "PDF metniyle eşleştirilen taslak. Konu sırası ve kapsamı öğretmen incelemesi bekliyor."
+}

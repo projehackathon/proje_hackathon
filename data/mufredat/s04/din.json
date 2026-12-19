@@ -1,0 +1,621 @@
+{
+  "schema_version": "1.0.0",
+  "sinif": 4,
+  "ders_id": "din",
+  "ders_adi": "Din Kültürü ve Ahlak Bilgisi",
+  "durum": "taslak_llm",
+  "program": {
+    "ad": "Din Kültürü ve Ahlak Bilgisi Dersi Öğretim Programı",
+    "kaynak_url": "https://mufredat.meb.gov.tr/Dosyalar/202631310725635-dkab48.pdf"
+  },
+  "uniteler": [
+    {
+      "id": "s04.din.u01",
+      "sira": 1,
+      "ad": "GÜNLÜK HAYAT VE DİN",
+      "konular": [
+        {
+          "id": "s04.din.u01.k01",
+          "ad": "Günlük hayatta kullanılan dinî ifadeleri ayırt edebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "DKAB.4.1.1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s04.din.u01.k02",
+          "ad": "İslam’ın temizliğe verdiği önemi müşahede edebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "DKAB.4.1.2"
+          ],
+          "kazanim_indeksi": 1
+        },
+        {
+          "id": "s04.din.u01.k03",
+          "ad": "Allah’a (cc) şükrün önemini hayatına yansıtabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "DKAB.4.1.3"
+          ],
+          "kazanim_indeksi": 2
+        },
+        {
+          "id": "s04.din.u01.k04",
+          "ad": "İslam’a göre helal ve sağlıklı beslenmenin önemi konusunda bilgi toplayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "DKAB.4.1.4"
+          ],
+          "kazanim_indeksi": 3
+        },
+        {
+          "id": "s04.din.u01.k05",
+          "ad": "Sübhaneke duasını ve bu duanın anlamını okuyarak yorumlayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "DKAB.4.1.5"
+          ],
+          "kazanim_indeksi": 4
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s04.din.u01.k01",
+          "to": "s04.din.u01.k02",
+          "weight": 0.6
+        },
+        {
+          "from": "s04.din.u01.k02",
+          "to": "s04.din.u01.k03",
+          "weight": 0.6
+        },
+        {
+          "from": "s04.din.u01.k03",
+          "to": "s04.din.u01.k04",
+          "weight": 0.6
+        },
+        {
+          "from": "s04.din.u01.k04",
+          "to": "s04.din.u01.k05",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "DKAB.4.1.1",
+          "metin": "Günlük hayatta kullanılan dinî ifadeleri ayırt edebilme"
+        },
+        {
+          "kod": "DKAB.4.1.2",
+          "metin": "İslam’ın temizliğe verdiği önemi müşahede edebilme"
+        },
+        {
+          "kod": "DKAB.4.1.3",
+          "metin": "Allah’a (cc) şükrün önemini hayatına yansıtabilme"
+        },
+        {
+          "kod": "DKAB.4.1.4",
+          "metin": "İslam’a göre helal ve sağlıklı beslenmenin önemi konusunda bilgi toplayabilme"
+        },
+        {
+          "kod": "DKAB.4.1.5",
+          "metin": "Sübhaneke duasını ve bu duanın anlamını okuyarak yorumlayabilme"
+        }
+      ]
+    },
+    {
+      "id": "s04.din.u02",
+      "sira": 2,
+      "ad": "ALLAH SEVGİSİ",
+      "konular": [
+        {
+          "id": "s04.din.u02.k01",
+          "ad": "Allah’ın (cc) birliğini ve yüceliğini kavrayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "DKAB.4.2.1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s04.din.u02.k02",
+          "ad": "Allah’ın (cc) kullarına olan sevgisini müşahede edebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "DKAB.4.2.2"
+          ],
+          "kazanim_indeksi": 1
+        },
+        {
+          "id": "s04.din.u02.k03",
+          "ad": "Dua etme ihtiyacı konusunda analitik düşünebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "DKAB.4.2.3"
+          ],
+          "kazanim_indeksi": 2
+        },
+        {
+          "id": "s04.din.u02.k04",
+          "ad": "Kelimeitevhit ve kelimeişehadet hakkında bilgi toplayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "DKAB.4.2.4"
+          ],
+          "kazanim_indeksi": 3
+        },
+        {
+          "id": "s04.din.u02.k05",
+          "ad": "Amentü duasını ve bu duanın anlamını okuyarak yorumlayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "DKAB.4.2.5"
+          ],
+          "kazanim_indeksi": 4
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s04.din.u02.k01",
+          "to": "s04.din.u02.k02",
+          "weight": 0.6
+        },
+        {
+          "from": "s04.din.u02.k02",
+          "to": "s04.din.u02.k03",
+          "weight": 0.6
+        },
+        {
+          "from": "s04.din.u02.k03",
+          "to": "s04.din.u02.k04",
+          "weight": 0.6
+        },
+        {
+          "from": "s04.din.u02.k04",
+          "to": "s04.din.u02.k05",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "DKAB.4.2.1",
+          "metin": "Allah’ın (cc) birliğini ve yüceliğini kavrayabilme"
+        },
+        {
+          "kod": "DKAB.4.2.2",
+          "metin": "Allah’ın (cc) kullarına olan sevgisini müşahede edebilme"
+        },
+        {
+          "kod": "DKAB.4.2.3",
+          "metin": "Dua etme ihtiyacı konusunda analitik düşünebilme"
+        },
+        {
+          "kod": "DKAB.4.2.4",
+          "metin": "Kelimeitevhit ve kelimeişehadet hakkında bilgi toplayabilme"
+        },
+        {
+          "kod": "DKAB.4.2.5",
+          "metin": "Amentü duasını ve bu duanın anlamını okuyarak yorumlayabilme"
+        }
+      ]
+    },
+    {
+      "id": "s04.din.u03",
+      "sira": 3,
+      "ad": "PEYGAMBERLERİN SEVGİSİ",
+      "konular": [
+        {
+          "id": "s04.din.u03.k01",
+          "ad": "Peygamberlerin çocuk sevgisiyle ilgili naklî delilleri kullanabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "DKAB.4.3.1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s04.din.u03.k02",
+          "ad": "Peygamberlerin toplumlarına olan sevgisini idrak edebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "DKAB.4.3.2"
+          ],
+          "kazanim_indeksi": 1
+        },
+        {
+          "id": "s04.din.u03.k03",
+          "ad": "Peygamberlerin çevre sevgisine ilişkin akıl yürütebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "DKAB.4.3.3"
+          ],
+          "kazanim_indeksi": 2
+        },
+        {
+          "id": "s04.din.u03.k04",
+          "ad": "Peygamberlerin çalışmayı sevdiğine dair çıkarım yapabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "DKAB.4.3.4"
+          ],
+          "kazanim_indeksi": 3
+        },
+        {
+          "id": "s04.din.u03.k05",
+          "ad": "Salli ve Barik dualarını ve bu duaların anlamlarını okuyarak yorumlayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "DKAB.4.3.5"
+          ],
+          "kazanim_indeksi": 4
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s04.din.u03.k01",
+          "to": "s04.din.u03.k02",
+          "weight": 0.6
+        },
+        {
+          "from": "s04.din.u03.k02",
+          "to": "s04.din.u03.k03",
+          "weight": 0.6
+        },
+        {
+          "from": "s04.din.u03.k03",
+          "to": "s04.din.u03.k04",
+          "weight": 0.6
+        },
+        {
+          "from": "s04.din.u03.k04",
+          "to": "s04.din.u03.k05",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "DKAB.4.3.1",
+          "metin": "Peygamberlerin çocuk sevgisiyle ilgili naklî delilleri kullanabilme"
+        },
+        {
+          "kod": "DKAB.4.3.2",
+          "metin": "Peygamberlerin toplumlarına olan sevgisini idrak edebilme"
+        },
+        {
+          "kod": "DKAB.4.3.3",
+          "metin": "Peygamberlerin çevre sevgisine ilişkin akıl yürütebilme"
+        },
+        {
+          "kod": "DKAB.4.3.4",
+          "metin": "Peygamberlerin çalışmayı sevdiğine dair çıkarım yapabilme"
+        },
+        {
+          "kod": "DKAB.4.3.5",
+          "metin": "Salli ve Barik dualarını ve bu duaların anlamlarını okuyarak yorumlayabilme"
+        }
+      ]
+    },
+    {
+      "id": "s04.din.u04",
+      "sira": 4,
+      "ad": "AHLAKİ DEĞERLERİMİZ",
+      "konular": [
+        {
+          "id": "s04.din.u04.k01",
+          "ad": "Adaletli davranmayı sorgulayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "DKAB.4.4.1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s04.din.u04.k02",
+          "ad": "Sabır değerinin önemini yapılandırabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "DKAB.4.4.2"
+          ],
+          "kazanim_indeksi": 1
+        },
+        {
+          "id": "s04.din.u04.k03",
+          "ad": "Yardımseverliğin insan ilişkilerindeki rolünü ve önemini müşahede edebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "DKAB.4.4.3"
+          ],
+          "kazanim_indeksi": 2
+        },
+        {
+          "id": "s04.din.u04.k04",
+          "ad": "Fatiha suresini ve bu surenin anlamını okuyarak yorumlayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "DKAB.4.4.4"
+          ],
+          "kazanim_indeksi": 3
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s04.din.u04.k01",
+          "to": "s04.din.u04.k02",
+          "weight": 0.6
+        },
+        {
+          "from": "s04.din.u04.k02",
+          "to": "s04.din.u04.k03",
+          "weight": 0.6
+        },
+        {
+          "from": "s04.din.u04.k03",
+          "to": "s04.din.u04.k04",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "DKAB.4.4.1",
+          "metin": "Adaletli davranmayı sorgulayabilme"
+        },
+        {
+          "kod": "DKAB.4.4.2",
+          "metin": "Sabır değerinin önemini yapılandırabilme"
+        },
+        {
+          "kod": "DKAB.4.4.3",
+          "metin": "Yardımseverliğin insan ilişkilerindeki rolünü ve önemini müşahede edebilme"
+        },
+        {
+          "kod": "DKAB.4.4.4",
+          "metin": "Fatiha suresini ve bu surenin anlamını okuyarak yorumlayabilme"
+        }
+      ]
+    },
+    {
+      "id": "s04.din.u05",
+      "sira": 5,
+      "ad": "HAKLAR VE SORUMLULUKLAR",
+      "konular": [
+        {
+          "id": "s04.din.u05.k01",
+          "ad": "Kişisel hakları sentezleyebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "DKAB.4.5.1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s04.din.u05.k02",
+          "ad": "Mahremiyeti anlayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "DKAB.4.5.2"
+          ],
+          "kazanim_indeksi": 1
+        },
+        {
+          "id": "s04.din.u05.k03",
+          "ad": "İnsanlara karşı sorumluluklarını özetleyebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "DKAB.4.5.3"
+          ],
+          "kazanim_indeksi": 2
+        },
+        {
+          "id": "s04.din.u05.k04",
+          "ad": "Allah’a (cc) karşı sorumluluklarını çözümleyebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "DKAB.4.5.4"
+          ],
+          "kazanim_indeksi": 3
+        },
+        {
+          "id": "s04.din.u05.k05",
+          "ad": "Rabbena dualarını ve bu duaların anlamlarını okuyarak yorumlayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "DKAB.4.5.5"
+          ],
+          "kazanim_indeksi": 4
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s04.din.u05.k01",
+          "to": "s04.din.u05.k02",
+          "weight": 0.6
+        },
+        {
+          "from": "s04.din.u05.k02",
+          "to": "s04.din.u05.k03",
+          "weight": 0.6
+        },
+        {
+          "from": "s04.din.u05.k03",
+          "to": "s04.din.u05.k04",
+          "weight": 0.6
+        },
+        {
+          "from": "s04.din.u05.k04",
+          "to": "s04.din.u05.k05",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "DKAB.4.5.1",
+          "metin": "Kişisel hakları sentezleyebilme"
+        },
+        {
+          "kod": "DKAB.4.5.2",
+          "metin": "Mahremiyeti anlayabilme"
+        },
+        {
+          "kod": "DKAB.4.5.3",
+          "metin": "İnsanlara karşı sorumluluklarını özetleyebilme"
+        },
+        {
+          "kod": "DKAB.4.5.4",
+          "metin": "Allah’a (cc) karşı sorumluluklarını çözümleyebilme"
+        },
+        {
+          "kod": "DKAB.4.5.5",
+          "metin": "Rabbena dualarını ve bu duaların anlamlarını okuyarak yorumlayabilme"
+        }
+      ]
+    }
+  ],
+  "dis_onkosullar": [],
+  "not": "PDF metniyle eşleştirilen taslak. Konu sırası ve kapsamı öğretmen incelemesi bekliyor."
+}

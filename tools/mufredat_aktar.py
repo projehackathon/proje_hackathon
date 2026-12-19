@@ -64,7 +64,7 @@ def structure(text, grade, name):
 
 def clean(text):
     # PDF satır sonunda hecelere ayrılan sözcükleri birleştir.
-    text = re.sub(r"(?<=\w)-[ \t]*\n\s*(?=[a-zçğıöşü])", "", text)
+    text = re.sub(r"(?<=\w)[-\u00ad][ \t]*\n\s*(?=[a-zçğıöşü])", "", text)
     return " ".join(text.replace("\u00ad", "").split())
 
 
@@ -74,7 +74,7 @@ def normalized(text):
 
 def verified(units, text):
     source = normalized(text)
-    codes = set(re.findall(r"(?<![\w.])(?:[\w]+\.)+[0-9]+(?!\w|\.\w)", text))
+    codes = set(re.findall(r"(?<![\w.])(?:\w+\.)+[A-Z]*[0-9]+(?!\w|\.\d)", text))
     for unit in units:
         kept = []
         for row in unit.kazanimlar:

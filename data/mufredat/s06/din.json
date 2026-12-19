@@ -1,0 +1,403 @@
+{
+  "schema_version": "1.0.0",
+  "sinif": 6,
+  "ders_id": "din",
+  "ders_adi": "Din Kültürü ve Ahlak Bilgisi",
+  "durum": "taslak_llm",
+  "program": {
+    "ad": "Din Kültürü ve Ahlak Bilgisi Dersi Öğretim Programı",
+    "kaynak_url": "https://mufredat.meb.gov.tr/Dosyalar/202631310725635-dkab48.pdf"
+  },
+  "uniteler": [
+    {
+      "id": "s06.din.u01",
+      "sira": 1,
+      "ad": "PEYGAMBER VE İLAHİ KİTAP İNANCI",
+      "konular": [
+        {
+          "id": "s06.din.u01.k01",
+          "ad": "Peygamberlerin insanlara rehber olarak gönderilmesi hakkında bilgi toplayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "DKAB.6.1.1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s06.din.u01.k02",
+          "ad": "Vahyin gönderiliş amacını idrak edebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "DKAB.6.1.2"
+          ],
+          "kazanim_indeksi": 1
+        },
+        {
+          "id": "s06.din.u01.k03",
+          "ad": "İlahi kitaplarla ilgili bilgileri çözümleyebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "DKAB.6.1.3"
+          ],
+          "kazanim_indeksi": 2
+        },
+        {
+          "id": "s06.din.u01.k04",
+          "ad": "Felak suresini ve bu surenin anlamını okuyarak yorumlayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "DKAB.6.1.4"
+          ],
+          "kazanim_indeksi": 3
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s06.din.u01.k01",
+          "to": "s06.din.u01.k02",
+          "weight": 0.6
+        },
+        {
+          "from": "s06.din.u01.k02",
+          "to": "s06.din.u01.k03",
+          "weight": 0.6
+        },
+        {
+          "from": "s06.din.u01.k03",
+          "to": "s06.din.u01.k04",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "DKAB.6.1.1",
+          "metin": "Peygamberlerin insanlara rehber olarak gönderilmesi hakkında bilgi toplayabilme"
+        },
+        {
+          "kod": "DKAB.6.1.2",
+          "metin": "Vahyin gönderiliş amacını idrak edebilme"
+        },
+        {
+          "kod": "DKAB.6.1.3",
+          "metin": "İlahi kitaplarla ilgili bilgileri çözümleyebilme"
+        },
+        {
+          "kod": "DKAB.6.1.4",
+          "metin": "Felak suresini ve bu surenin anlamını okuyarak yorumlayabilme"
+        }
+      ]
+    },
+    {
+      "id": "s06.din.u02",
+      "sira": 2,
+      "ad": "RAMAZAN VE ORUÇ",
+      "konular": [
+        {
+          "id": "s06.din.u02.k01",
+          "ad": "Ramazan ayının oruç ve Kur’an ayı olduğunu çözümleyebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "DKAB.6.2.1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s06.din.u02.k02",
+          "ad": "Oruç ibadeti hakkında bilgi toplayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "DKAB.6.2.2"
+          ],
+          "kazanim_indeksi": 1
+        },
+        {
+          "id": "s06.din.u02.k03",
+          "ad": "Orucun insana kazandırdıkları konusunda analitik düşünebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "DKAB.6.2.3"
+          ],
+          "kazanim_indeksi": 2
+        },
+        {
+          "id": "s06.din.u02.k04",
+          "ad": "İftar duasını ve bu duanın anlamını okuyarak yorumlayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "DKAB.6.2.4"
+          ],
+          "kazanim_indeksi": 3
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s06.din.u02.k01",
+          "to": "s06.din.u02.k02",
+          "weight": 0.6
+        },
+        {
+          "from": "s06.din.u02.k02",
+          "to": "s06.din.u02.k03",
+          "weight": 0.6
+        },
+        {
+          "from": "s06.din.u02.k03",
+          "to": "s06.din.u02.k04",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "DKAB.6.2.1",
+          "metin": "Ramazan ayının oruç ve Kur’an ayı olduğunu çözümleyebilme"
+        },
+        {
+          "kod": "DKAB.6.2.2",
+          "metin": "Oruç ibadeti hakkında bilgi toplayabilme"
+        },
+        {
+          "kod": "DKAB.6.2.3",
+          "metin": "Orucun insana kazandırdıkları konusunda analitik düşünebilme"
+        },
+        {
+          "kod": "DKAB.6.2.4",
+          "metin": "İftar duasını ve bu duanın anlamını okuyarak yorumlayabilme"
+        }
+      ]
+    },
+    {
+      "id": "s06.din.u03",
+      "sira": 3,
+      "ad": "AHLAKİ DAVRANIŞLAR",
+      "konular": [
+        {
+          "id": "s06.din.u03.k01",
+          "ad": "Doğru sözlü olmayı kendi hayatına yansıtabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "DKAB.6.3.1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s06.din.u03.k02",
+          "ad": "Merhamet kavramını ayırt edebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "DKAB.6.3.2"
+          ],
+          "kazanim_indeksi": 1
+        },
+        {
+          "id": "s06.din.u03.k03",
+          "ad": "Adap ve nezaket kurallarını özetleyebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "DKAB.6.3.3"
+          ],
+          "kazanim_indeksi": 2
+        },
+        {
+          "id": "s06.din.u03.k04",
+          "ad": "Vatanını sevmenin önemi hakkında çıkarım yapabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "DKAB.6.3.4"
+          ],
+          "kazanim_indeksi": 3
+        },
+        {
+          "id": "s06.din.u03.k05",
+          "ad": "Kunut dualarını ve bu duaların anlamlarını okuyarak yorumlayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "DKAB.6.3.5"
+          ],
+          "kazanim_indeksi": 4
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s06.din.u03.k01",
+          "to": "s06.din.u03.k02",
+          "weight": 0.6
+        },
+        {
+          "from": "s06.din.u03.k02",
+          "to": "s06.din.u03.k03",
+          "weight": 0.6
+        },
+        {
+          "from": "s06.din.u03.k03",
+          "to": "s06.din.u03.k04",
+          "weight": 0.6
+        },
+        {
+          "from": "s06.din.u03.k04",
+          "to": "s06.din.u03.k05",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "DKAB.6.3.1",
+          "metin": "Doğru sözlü olmayı kendi hayatına yansıtabilme"
+        },
+        {
+          "kod": "DKAB.6.3.2",
+          "metin": "Merhamet kavramını ayırt edebilme"
+        },
+        {
+          "kod": "DKAB.6.3.3",
+          "metin": "Adap ve nezaket kurallarını özetleyebilme"
+        },
+        {
+          "kod": "DKAB.6.3.4",
+          "metin": "Vatanını sevmenin önemi hakkında çıkarım yapabilme"
+        },
+        {
+          "kod": "DKAB.6.3.5",
+          "metin": "Kunut dualarını ve bu duaların anlamlarını okuyarak yorumlayabilme"
+        }
+      ]
+    },
+    {
+      "id": "s06.din.u04",
+      "sira": 4,
+      "ad": "PEYGAMBERLİĞİNDEN ÖNCE HZ. MUHAMMED",
+      "konular": [
+        {
+          "id": "s06.din.u04.k01",
+          "ad": "Fil suresini ve bu surenin anlamını okuyarak yorumlayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "DKAB.6.4.4"
+          ],
+          "kazanim_indeksi": 0
+        }
+      ],
+      "onkosullar": [],
+      "kazanimlar": [
+        {
+          "kod": "DKAB.6.4.4",
+          "metin": "Fil suresini ve bu surenin anlamını okuyarak yorumlayabilme"
+        }
+      ]
+    },
+    {
+      "id": "s06.din.u05",
+      "sira": 5,
+      "ad": "KÜLTÜRÜMÜZDEKİ DİNÎ MOTİFLER",
+      "konular": [
+        {
+          "id": "s06.din.u05.k01",
+          "ad": "Geleneğimizde, edebiyatımızda ve musikimizde dinin izlerini özetleyebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "DKAB.6.5.1"
+          ],
+          "kazanim_indeksi": 0
+        }
+      ],
+      "onkosullar": [],
+      "kazanimlar": [
+        {
+          "kod": "DKAB.6.5.1",
+          "metin": "Geleneğimizde, edebiyatımızda ve musikimizde dinin izlerini özetleyebilme"
+        }
+      ]
+    }
+  ],
+  "dis_onkosullar": [],
+  "not": "PDF metniyle eşleştirilen taslak. Konu sırası ve kapsamı öğretmen incelemesi bekliyor."
+}

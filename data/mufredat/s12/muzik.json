@@ -1,0 +1,224 @@
+{
+  "schema_version": "1.0.0",
+  "sinif": 12,
+  "ders_id": "muzik",
+  "ders_adi": "Müzik",
+  "durum": "taslak_llm",
+  "program": {
+    "ad": "Müzik Dersi Öğretim Programı",
+    "kaynak_url": "https://tymm.meb.gov.tr/assets/pdf/muzik-dersi-ogretim-programi.pdf"
+  },
+  "uniteler": [
+    {
+      "id": "s12.muzik.u01",
+      "sira": 1,
+      "ad": "MÜZİK DİLİ",
+      "konular": [
+        {
+          "id": "s12.muzik.u01.k01",
+          "ad": "Çeşitli ölçü türlerindeki eserlerin yönetimini yansıtabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "MÜZ.12.1.1"
+          ],
+          "kazanim_indeksi": 0
+        }
+      ],
+      "onkosullar": [],
+      "kazanimlar": [
+        {
+          "kod": "MÜZ.12.1.1",
+          "metin": "Çeşitli ölçü türlerindeki eserlerin yönetimini yansıtabilme"
+        }
+      ]
+    },
+    {
+      "id": "s12.muzik.u02",
+      "sira": 2,
+      "ad": "MÜZİK KÜLTÜRÜ",
+      "konular": [
+        {
+          "id": "s12.muzik.u02.k01",
+          "ad": "Geleneklerimizde kullanılan müzikler hakkında bilgi toplayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "MÜZ.12.2.1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s12.muzik.u02.k02",
+          "ad": "Dünya müziğine ait eserleri müziksel dinleyebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "MÜZ.12.2.2"
+          ],
+          "kazanim_indeksi": 1
+        },
+        {
+          "id": "s12.muzik.u02.k03",
+          "ad": "Çok sesli eserleri müziksel söyleyebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "MÜZ.12.2.3"
+          ],
+          "kazanim_indeksi": 2
+        },
+        {
+          "id": "s12.muzik.u02.k04",
+          "ad": "Marşları, şarkıları ve türküleri müziksel söyleyebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "MÜZ.12.2.4"
+          ],
+          "kazanim_indeksi": 3
+        },
+        {
+          "id": "s12.muzik.u02.k05",
+          "ad": "Yaşanılan şehrin müzik etkinlikleri hakkında tümevarımsal akıl yürütebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "MÜZ.12.2.5"
+          ],
+          "kazanim_indeksi": 4
+        },
+        {
+          "id": "s12.muzik.u02.k06",
+          "ad": "Müzik endüstrisini gözlemleyebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "MÜZ.12.2.6"
+          ],
+          "kazanim_indeksi": 5
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s12.muzik.u02.k01",
+          "to": "s12.muzik.u02.k02",
+          "weight": 0.6
+        },
+        {
+          "from": "s12.muzik.u02.k02",
+          "to": "s12.muzik.u02.k03",
+          "weight": 0.6
+        },
+        {
+          "from": "s12.muzik.u02.k03",
+          "to": "s12.muzik.u02.k04",
+          "weight": 0.6
+        },
+        {
+          "from": "s12.muzik.u02.k04",
+          "to": "s12.muzik.u02.k05",
+          "weight": 0.6
+        },
+        {
+          "from": "s12.muzik.u02.k05",
+          "to": "s12.muzik.u02.k06",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "MÜZ.12.2.1",
+          "metin": "Geleneklerimizde kullanılan müzikler hakkında bilgi toplayabilme"
+        },
+        {
+          "kod": "MÜZ.12.2.2",
+          "metin": "Dünya müziğine ait eserleri müziksel dinleyebilme"
+        },
+        {
+          "kod": "MÜZ.12.2.3",
+          "metin": "Çok sesli eserleri müziksel söyleyebilme"
+        },
+        {
+          "kod": "MÜZ.12.2.4",
+          "metin": "Marşları, şarkıları ve türküleri müziksel söyleyebilme"
+        },
+        {
+          "kod": "MÜZ.12.2.5",
+          "metin": "Yaşanılan şehrin müzik etkinlikleri hakkında tümevarımsal akıl yürütebilme"
+        },
+        {
+          "kod": "MÜZ.12.2.6",
+          "metin": "Müzik endüstrisini gözlemleyebilme"
+        }
+      ]
+    },
+    {
+      "id": "s12.muzik.u03",
+      "sira": 3,
+      "ad": "MÜZİKSEL TASARIM",
+      "konular": [
+        {
+          "id": "s12.muzik.u03.k01",
+          "ad": "Kendi sahnesini yapılandırabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "MÜZ.12.3.1"
+          ],
+          "kazanim_indeksi": 0
+        }
+      ],
+      "onkosullar": [],
+      "kazanimlar": [
+        {
+          "kod": "MÜZ.12.3.1",
+          "metin": "Kendi sahnesini yapılandırabilme"
+        }
+      ]
+    }
+  ],
+  "dis_onkosullar": [],
+  "zorunlu": false,
+  "not": "PDF metniyle eşleştirilen taslak. Konu sırası ve kapsamı öğretmen incelemesi bekliyor."
+}

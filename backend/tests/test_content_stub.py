@@ -10,7 +10,7 @@ ROOT = Path(__file__).resolve().parents[2]
 SCHEMA = json.loads((ROOT / "contracts" / "curriculum.schema.json").read_text(encoding="utf-8"))
 ICERIK = Draft202012Validator({"$ref": "#/$defs/icerik", "$defs": SCHEMA["$defs"]})
 DERS = json.loads((ROOT / "data" / "mufredat" / "s08" / "fen.json").read_text(encoding="utf-8"))
-UNITE = DERS["uniteler"][0]
+UNITE = next(u for u in DERS["uniteler"] if u["id"] == "s08.fen.u03")
 
 
 def node(nid):

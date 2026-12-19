@@ -1,0 +1,634 @@
+{
+  "schema_version": "1.0.0",
+  "sinif": 11,
+  "ders_id": "kimya",
+  "ders_adi": "Kimya",
+  "durum": "taslak_llm",
+  "program": {
+    "ad": "Kimya Dersi Öğretim Programı",
+    "kaynak_url": "https://tymm.meb.gov.tr/assets/pdf/kimya-dersi_20260819_143012_862.pdf"
+  },
+  "uniteler": [
+    {
+      "id": "s11.kimya.u01",
+      "sira": 1,
+      "ad": "ETKİLEŞİM",
+      "konular": [
+        {
+          "id": "s11.kimya.u01.k01",
+          "ad": "Fiziksel ve kimyasal olaylardaki enerji değişimine ilişkin deney yapabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "KİM.11.1.1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s11.kimya.u01.k02",
+          "ad": "Maddelerin enerji kaynağı olma potansiyeline ilişkin hipotezler oluşturabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "KİM.11.1.2"
+          ],
+          "kazanim_indeksi": 1
+        },
+        {
+          "id": "s11.kimya.u01.k03",
+          "ad": "Bağ enerjileri temelinde tepkimelerin entalpi değişimine ilişkin tümevarımsal akıl yürütebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "KİM.11.1.3"
+          ],
+          "kazanim_indeksi": 2
+        },
+        {
+          "id": "s11.kimya.u01.k04",
+          "ad": "Kimyasal tepkimelerin standart tepkime entalpilerini standart oluşum entalpi verilerini kullanarak tahmin edebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "KİM.11.1.4"
+          ],
+          "kazanim_indeksi": 3
+        },
+        {
+          "id": "s11.kimya.u01.k05",
+          "ad": "Kimyasal tepkimelerin gerçekleşme şartlarını açıklamak için kanıt kullanabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "KİM.11.1.5"
+          ],
+          "kazanim_indeksi": 4
+        },
+        {
+          "id": "s11.kimya.u01.k06",
+          "ad": "Tepkime hızının zamanla değişimini bilimsel veriye dayalı tahmin edebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "KİM.11.1.6"
+          ],
+          "kazanim_indeksi": 5
+        },
+        {
+          "id": "s11.kimya.u01.k07",
+          "ad": "Tepkime hızına etki eden faktörleri bilimsel sorgulayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "KİM.11.1.7"
+          ],
+          "kazanim_indeksi": 6
+        },
+        {
+          "id": "s11.kimya.u01.k08",
+          "ad": "Kimyasal tepkimelerin hız denklemini bilimsel veriye dayalı tahmin edebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "KİM.11.1.8"
+          ],
+          "kazanim_indeksi": 7
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s11.kimya.u01.k01",
+          "to": "s11.kimya.u01.k02",
+          "weight": 0.6
+        },
+        {
+          "from": "s11.kimya.u01.k02",
+          "to": "s11.kimya.u01.k03",
+          "weight": 0.6
+        },
+        {
+          "from": "s11.kimya.u01.k03",
+          "to": "s11.kimya.u01.k04",
+          "weight": 0.6
+        },
+        {
+          "from": "s11.kimya.u01.k04",
+          "to": "s11.kimya.u01.k05",
+          "weight": 0.6
+        },
+        {
+          "from": "s11.kimya.u01.k05",
+          "to": "s11.kimya.u01.k06",
+          "weight": 0.6
+        },
+        {
+          "from": "s11.kimya.u01.k06",
+          "to": "s11.kimya.u01.k07",
+          "weight": 0.6
+        },
+        {
+          "from": "s11.kimya.u01.k07",
+          "to": "s11.kimya.u01.k08",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "KİM.11.1.1",
+          "metin": "Fiziksel ve kimyasal olaylardaki enerji değişimine ilişkin deney yapabilme"
+        },
+        {
+          "kod": "KİM.11.1.2",
+          "metin": "Maddelerin enerji kaynağı olma potansiyeline ilişkin hipotezler oluşturabilme"
+        },
+        {
+          "kod": "KİM.11.1.3",
+          "metin": "Bağ enerjileri temelinde tepkimelerin entalpi değişimine ilişkin tümevarımsal akıl yürütebilme"
+        },
+        {
+          "kod": "KİM.11.1.4",
+          "metin": "Kimyasal tepkimelerin standart tepkime entalpilerini standart oluşum entalpi verilerini kullanarak tahmin edebilme"
+        },
+        {
+          "kod": "KİM.11.1.5",
+          "metin": "Kimyasal tepkimelerin gerçekleşme şartlarını açıklamak için kanıt kullanabilme"
+        },
+        {
+          "kod": "KİM.11.1.6",
+          "metin": "Tepkime hızının zamanla değişimini bilimsel veriye dayalı tahmin edebilme"
+        },
+        {
+          "kod": "KİM.11.1.7",
+          "metin": "Tepkime hızına etki eden faktörleri bilimsel sorgulayabilme"
+        },
+        {
+          "kod": "KİM.11.1.8",
+          "metin": "Kimyasal tepkimelerin hız denklemini bilimsel veriye dayalı tahmin edebilme"
+        }
+      ]
+    },
+    {
+      "id": "s11.kimya.u02",
+      "sira": 2,
+      "ad": "ÇEŞİTLİLİK",
+      "konular": [
+        {
+          "id": "s11.kimya.u02.k01",
+          "ad": "Tepkimelerin tersinir olabileceğine ilişkin bilimsel gözlem yapabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "KİM.11.2.1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s11.kimya.u02.k02",
+          "ad": "Tepkimelerdeki denge sürecine ilişkin bilimsel gözleme dayalı tahminde bulunabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "KİM.11.2.2"
+          ],
+          "kazanim_indeksi": 1
+        },
+        {
+          "id": "s11.kimya.u02.k03",
+          "ad": "Denge sabiti ifadesinin oluşturulmasına ilişkin tümevarımsal akıl yürütebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "KİM.11.2.3"
+          ],
+          "kazanim_indeksi": 2
+        },
+        {
+          "id": "s11.kimya.u02.k04",
+          "ad": "Tersinir tepkimelerin dengeye ulaşıp ulaşmadığını bilimsel veriye dayalı tahmin edebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "KİM.11.2.4"
+          ],
+          "kazanim_indeksi": 3
+        },
+        {
+          "id": "s11.kimya.u02.k05",
+          "ad": "Dengeye etki eden faktörleri bilimsel sorgulayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "KİM.11.2.5"
+          ],
+          "kazanim_indeksi": 4
+        },
+        {
+          "id": "s11.kimya.u02.k06",
+          "ad": "Saf suyun otoiyonizasyonuna ilişkin bilimsel gözlem yapabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "KİM.11.2.6"
+          ],
+          "kazanim_indeksi": 5
+        },
+        {
+          "id": "s11.kimya.u02.k07",
+          "ad": "Asit ve baz teorilerini karşılaştırabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "KİM.11.2.7"
+          ],
+          "kazanim_indeksi": 6
+        },
+        {
+          "id": "s11.kimya.u02.k08",
+          "ad": "Asitlerin ve bazların kuvvetlerine ilişkin bilimsel sorgulama yapabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "KİM.11.2.8"
+          ],
+          "kazanim_indeksi": 7
+        },
+        {
+          "id": "s11.kimya.u02.k09",
+          "ad": "Kuvvetli asit-zayıf asit ve kuvvetli baz-zayıf baz sulu çözeltilerindeki pH hesaplamalarını karşılaştırabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "KİM.11.2.9"
+          ],
+          "kazanim_indeksi": 8
+        },
+        {
+          "id": "s11.kimya.u02.k10",
+          "ad": "Nötralleşme olayını operasyonel tanımlayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "KİM.11.2.10"
+          ],
+          "kazanim_indeksi": 9
+        },
+        {
+          "id": "s11.kimya.u02.k11",
+          "ad": "Kuvvetli asit ve kuvvetli baz çözeltilerinin derişimlerini titrasyon yöntemiyle belirlemeye yönelik deney yapabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "KİM.11.2.11"
+          ],
+          "kazanim_indeksi": 10
+        },
+        {
+          "id": "s11.kimya.u02.k12",
+          "ad": "Asidik ya da bazik ürünlerin en uygun olanına karar verebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "KİM.11.2.12"
+          ],
+          "kazanim_indeksi": 11
+        },
+        {
+          "id": "s11.kimya.u02.k13",
+          "ad": "Suda az çözünen tuzların çözünürlüğüne ilişkin bilimsel model oluşturabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "KİM.11.2.13"
+          ],
+          "kazanim_indeksi": 12
+        },
+        {
+          "id": "s11.kimya.u02.k14",
+          "ad": "Suda az çözünen tuzların çözünürlüğüne etki eden faktörlere ilişkin bilimsel çıkarım yapabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "KİM.11.2.14"
+          ],
+          "kazanim_indeksi": 13
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s11.kimya.u02.k01",
+          "to": "s11.kimya.u02.k02",
+          "weight": 0.6
+        },
+        {
+          "from": "s11.kimya.u02.k02",
+          "to": "s11.kimya.u02.k03",
+          "weight": 0.6
+        },
+        {
+          "from": "s11.kimya.u02.k03",
+          "to": "s11.kimya.u02.k04",
+          "weight": 0.6
+        },
+        {
+          "from": "s11.kimya.u02.k04",
+          "to": "s11.kimya.u02.k05",
+          "weight": 0.6
+        },
+        {
+          "from": "s11.kimya.u02.k05",
+          "to": "s11.kimya.u02.k06",
+          "weight": 0.6
+        },
+        {
+          "from": "s11.kimya.u02.k06",
+          "to": "s11.kimya.u02.k07",
+          "weight": 0.6
+        },
+        {
+          "from": "s11.kimya.u02.k07",
+          "to": "s11.kimya.u02.k08",
+          "weight": 0.6
+        },
+        {
+          "from": "s11.kimya.u02.k08",
+          "to": "s11.kimya.u02.k09",
+          "weight": 0.6
+        },
+        {
+          "from": "s11.kimya.u02.k09",
+          "to": "s11.kimya.u02.k10",
+          "weight": 0.6
+        },
+        {
+          "from": "s11.kimya.u02.k10",
+          "to": "s11.kimya.u02.k11",
+          "weight": 0.6
+        },
+        {
+          "from": "s11.kimya.u02.k11",
+          "to": "s11.kimya.u02.k12",
+          "weight": 0.6
+        },
+        {
+          "from": "s11.kimya.u02.k12",
+          "to": "s11.kimya.u02.k13",
+          "weight": 0.6
+        },
+        {
+          "from": "s11.kimya.u02.k13",
+          "to": "s11.kimya.u02.k14",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "KİM.11.2.1",
+          "metin": "Tepkimelerin tersinir olabileceğine ilişkin bilimsel gözlem yapabilme"
+        },
+        {
+          "kod": "KİM.11.2.2",
+          "metin": "Tepkimelerdeki denge sürecine ilişkin bilimsel gözleme dayalı tahminde bulunabilme"
+        },
+        {
+          "kod": "KİM.11.2.3",
+          "metin": "Denge sabiti ifadesinin oluşturulmasına ilişkin tümevarımsal akıl yürütebilme"
+        },
+        {
+          "kod": "KİM.11.2.4",
+          "metin": "Tersinir tepkimelerin dengeye ulaşıp ulaşmadığını bilimsel veriye dayalı tahmin edebilme"
+        },
+        {
+          "kod": "KİM.11.2.5",
+          "metin": "Dengeye etki eden faktörleri bilimsel sorgulayabilme"
+        },
+        {
+          "kod": "KİM.11.2.6",
+          "metin": "Saf suyun otoiyonizasyonuna ilişkin bilimsel gözlem yapabilme"
+        },
+        {
+          "kod": "KİM.11.2.7",
+          "metin": "Asit ve baz teorilerini karşılaştırabilme"
+        },
+        {
+          "kod": "KİM.11.2.8",
+          "metin": "Asitlerin ve bazların kuvvetlerine ilişkin bilimsel sorgulama yapabilme"
+        },
+        {
+          "kod": "KİM.11.2.9",
+          "metin": "Kuvvetli asit-zayıf asit ve kuvvetli baz-zayıf baz sulu çözeltilerindeki pH hesaplamalarını karşılaştırabilme"
+        },
+        {
+          "kod": "KİM.11.2.10",
+          "metin": "Nötralleşme olayını operasyonel tanımlayabilme"
+        },
+        {
+          "kod": "KİM.11.2.11",
+          "metin": "Kuvvetli asit ve kuvvetli baz çözeltilerinin derişimlerini titrasyon yöntemiyle belirlemeye yönelik deney yapabilme"
+        },
+        {
+          "kod": "KİM.11.2.12",
+          "metin": "Asidik ya da bazik ürünlerin en uygun olanına karar verebilme"
+        },
+        {
+          "kod": "KİM.11.2.13",
+          "metin": "Suda az çözünen tuzların çözünürlüğüne ilişkin bilimsel model oluşturabilme"
+        },
+        {
+          "kod": "KİM.11.2.14",
+          "metin": "Suda az çözünen tuzların çözünürlüğüne etki eden faktörlere ilişkin bilimsel çıkarım yapabilme"
+        }
+      ]
+    },
+    {
+      "id": "s11.kimya.u03",
+      "sira": 3,
+      "ad": "SÜRDÜRÜLEBİLİRLİK",
+      "konular": [
+        {
+          "id": "s11.kimya.u03.k01",
+          "ad": "Evsel atıklardan fermantasyon yöntemi ile yeşil hidrojen enerjisi elde etme sürecine yönelik hipotez oluşturabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "KİM.11.3.1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s11.kimya.u03.k02",
+          "ad": "Nanoteknolojik ürünlerin seçimine yönelik eleştirel düşünebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "KİM.11.3.2"
+          ],
+          "kazanim_indeksi": 1
+        },
+        {
+          "id": "s11.kimya.u03.k03",
+          "ad": "Mikroplastik ve nanoplastiklerin etkilerini sorgulayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "KİM.11.3.3"
+          ],
+          "kazanim_indeksi": 2
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s11.kimya.u03.k01",
+          "to": "s11.kimya.u03.k02",
+          "weight": 0.6
+        },
+        {
+          "from": "s11.kimya.u03.k02",
+          "to": "s11.kimya.u03.k03",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "KİM.11.3.1",
+          "metin": "Evsel atıklardan fermantasyon yöntemi ile yeşil hidrojen enerjisi elde etme sürecine yönelik hipotez oluşturabilme"
+        },
+        {
+          "kod": "KİM.11.3.2",
+          "metin": "Nanoteknolojik ürünlerin seçimine yönelik eleştirel düşünebilme"
+        },
+        {
+          "kod": "KİM.11.3.3",
+          "metin": "Mikroplastik ve nanoplastiklerin etkilerini sorgulayabilme"
+        }
+      ]
+    }
+  ],
+  "dis_onkosullar": [],
+  "zorunlu": false,
+  "not": "PDF metniyle eşleştirilen taslak. Konu sırası ve kapsamı öğretmen incelemesi bekliyor."
+}

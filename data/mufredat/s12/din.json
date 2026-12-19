@@ -1,0 +1,428 @@
+{
+  "schema_version": "1.0.0",
+  "sinif": 12,
+  "ders_id": "din",
+  "ders_adi": "Din Kültürü ve Ahlak Bilgisi",
+  "durum": "taslak_llm",
+  "program": {
+    "ad": "Din Kültürü ve Ahlak Bilgisi Dersi Öğretim Programı",
+    "kaynak_url": "https://mufredat.meb.gov.tr/Dosyalar/2026313101155916-dkab912.pdf"
+  },
+  "uniteler": [
+    {
+      "id": "s12.din.u01",
+      "sira": 1,
+      "ad": "KUR’AN-I KERİM",
+      "konular": [
+        {
+          "id": "s12.din.u01.k01",
+          "ad": "Kur’an-ı Kerim’in tarihî süreci hakkında bilgi toplayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "DKAB.12.1.1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s12.din.u01.k02",
+          "ad": "Kur’an-ı Kerim’in ana konularını ve temel özelliklerini sentezleyebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "DKAB.12.1.2"
+          ],
+          "kazanim_indeksi": 1
+        },
+        {
+          "id": "s12.din.u01.k03",
+          "ad": "Kur’an-ı Kerim’in anlaşılmasında temel ilkeleri özetleyebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "DKAB.12.1.3"
+          ],
+          "kazanim_indeksi": 2
+        },
+        {
+          "id": "s12.din.u01.k04",
+          "ad": "Kur’an-ı Kerim’in kültürümüze etkisini yorumlayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "DKAB.12.1.4"
+          ],
+          "kazanim_indeksi": 3
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s12.din.u01.k01",
+          "to": "s12.din.u01.k02",
+          "weight": 0.6
+        },
+        {
+          "from": "s12.din.u01.k02",
+          "to": "s12.din.u01.k03",
+          "weight": 0.6
+        },
+        {
+          "from": "s12.din.u01.k03",
+          "to": "s12.din.u01.k04",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "DKAB.12.1.1",
+          "metin": "Kur’an-ı Kerim’in tarihî süreci hakkında bilgi toplayabilme"
+        },
+        {
+          "kod": "DKAB.12.1.2",
+          "metin": "Kur’an-ı Kerim’in ana konularını ve temel özelliklerini sentezleyebilme"
+        },
+        {
+          "kod": "DKAB.12.1.3",
+          "metin": "Kur’an-ı Kerim’in anlaşılmasında temel ilkeleri özetleyebilme"
+        },
+        {
+          "kod": "DKAB.12.1.4",
+          "metin": "Kur’an-ı Kerim’in kültürümüze etkisini yorumlayabilme"
+        }
+      ]
+    },
+    {
+      "id": "s12.din.u02",
+      "sira": 2,
+      "ad": "DİN VE AİLE",
+      "konular": [
+        {
+          "id": "s12.din.u02.k01",
+          "ad": "İslam’ın aile kurumuna verdiği önemi yorumlayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "DKAB.12.2.1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s12.din.u02.k02",
+          "ad": "Aile içi iletişim ve etkileşim sürecini çözümleyebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "DKAB.12.2.2"
+          ],
+          "kazanim_indeksi": 1
+        },
+        {
+          "id": "s12.din.u02.k03",
+          "ad": "Aile hayatında dikkat edilmesi gereken ahlaki değerleri özetleyebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "DKAB.12.2.3"
+          ],
+          "kazanim_indeksi": 2
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s12.din.u02.k01",
+          "to": "s12.din.u02.k02",
+          "weight": 0.6
+        },
+        {
+          "from": "s12.din.u02.k02",
+          "to": "s12.din.u02.k03",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "DKAB.12.2.1",
+          "metin": "İslam’ın aile kurumuna verdiği önemi yorumlayabilme"
+        },
+        {
+          "kod": "DKAB.12.2.2",
+          "metin": "Aile içi iletişim ve etkileşim sürecini çözümleyebilme"
+        },
+        {
+          "kod": "DKAB.12.2.3",
+          "metin": "Aile hayatında dikkat edilmesi gereken ahlaki değerleri özetleyebilme"
+        }
+      ]
+    },
+    {
+      "id": "s12.din.u03",
+      "sira": 3,
+      "ad": "GÜNCEL DİNÎ MESELELER",
+      "konular": [
+        {
+          "id": "s12.din.u03.k01",
+          "ad": "Güncel dinî meselelerin çözümünde temel ilke ve yöntemleri özetleyebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "DKAB.12.3.1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s12.din.u03.k02",
+          "ad": "Gıda maddeleriyle ilgili meseleleri yorumlayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "DKAB.12.3.2"
+          ],
+          "kazanim_indeksi": 1
+        },
+        {
+          "id": "s12.din.u03.k03",
+          "ad": "Bağımlılıkla ilgili meseleleri sorgulayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "DKAB.12.3.3"
+          ],
+          "kazanim_indeksi": 2
+        },
+        {
+          "id": "s12.din.u03.k04",
+          "ad": "Günlük hayatla ilgili meseleleri sorgulayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "DKAB.12.3.4"
+          ],
+          "kazanim_indeksi": 3
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s12.din.u03.k01",
+          "to": "s12.din.u03.k02",
+          "weight": 0.6
+        },
+        {
+          "from": "s12.din.u03.k02",
+          "to": "s12.din.u03.k03",
+          "weight": 0.6
+        },
+        {
+          "from": "s12.din.u03.k03",
+          "to": "s12.din.u03.k04",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "DKAB.12.3.1",
+          "metin": "Güncel dinî meselelerin çözümünde temel ilke ve yöntemleri özetleyebilme"
+        },
+        {
+          "kod": "DKAB.12.3.2",
+          "metin": "Gıda maddeleriyle ilgili meseleleri yorumlayabilme"
+        },
+        {
+          "kod": "DKAB.12.3.3",
+          "metin": "Bağımlılıkla ilgili meseleleri sorgulayabilme"
+        },
+        {
+          "kod": "DKAB.12.3.4",
+          "metin": "Günlük hayatla ilgili meseleleri sorgulayabilme"
+        }
+      ]
+    },
+    {
+      "id": "s12.din.u04",
+      "sira": 4,
+      "ad": "İSLAM DÜŞÜNCESİNDE TASAVVUFİ YORUMLAR",
+      "konular": [
+        {
+          "id": "s12.din.u04.k01",
+          "ad": "Tasavvufi düşüncenin oluşum sürecini çözümleyebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "DKAB.12.4.1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s12.din.u04.k02",
+          "ad": "Tasavvufi düşüncenin ahlaki boyutunu özetleyebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "DKAB.12.4.2"
+          ],
+          "kazanim_indeksi": 1
+        },
+        {
+          "id": "s12.din.u04.k03",
+          "ad": "Kültürümüzde etkin olan tasavvufi görüşleri irdeleyebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "DKAB.12.4.3"
+          ],
+          "kazanim_indeksi": 2
+        },
+        {
+          "id": "s12.din.u04.k04",
+          "ad": "Alevilik Bektaşilikte temel kavramlar ve cem erkânını sentezleyebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "DKAB.12.4.4"
+          ],
+          "kazanim_indeksi": 3
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s12.din.u04.k01",
+          "to": "s12.din.u04.k02",
+          "weight": 0.6
+        },
+        {
+          "from": "s12.din.u04.k02",
+          "to": "s12.din.u04.k03",
+          "weight": 0.6
+        },
+        {
+          "from": "s12.din.u04.k03",
+          "to": "s12.din.u04.k04",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "DKAB.12.4.1",
+          "metin": "Tasavvufi düşüncenin oluşum sürecini çözümleyebilme"
+        },
+        {
+          "kod": "DKAB.12.4.2",
+          "metin": "Tasavvufi düşüncenin ahlaki boyutunu özetleyebilme"
+        },
+        {
+          "kod": "DKAB.12.4.3",
+          "metin": "Kültürümüzde etkin olan tasavvufi görüşleri irdeleyebilme"
+        },
+        {
+          "kod": "DKAB.12.4.4",
+          "metin": "Alevilik Bektaşilikte temel kavramlar ve cem erkânını sentezleyebilme"
+        }
+      ]
+    },
+    {
+      "id": "s12.din.u05",
+      "sira": 5,
+      "ad": "HİNT VE ÇİN DİNLERİ",
+      "konular": [
+        {
+          "id": "s12.din.u05.k01",
+          "ad": "Hinduizm, Budizm, Sihizm, Konfüçyanizm, Taoizm dinlerinin tarihini ve temel özelliklerini özetleyebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "DKAB.12.5.1"
+          ],
+          "kazanim_indeksi": 0
+        }
+      ],
+      "onkosullar": [],
+      "kazanimlar": [
+        {
+          "kod": "DKAB.12.5.1",
+          "metin": "Hinduizm, Budizm, Sihizm, Konfüçyanizm, Taoizm dinlerinin tarihini ve temel özelliklerini özetleyebilme"
+        }
+      ]
+    }
+  ],
+  "dis_onkosullar": [],
+  "not": "PDF metniyle eşleştirilen taslak. Konu sırası ve kapsamı öğretmen incelemesi bekliyor."
+}

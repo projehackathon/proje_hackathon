@@ -1,0 +1,610 @@
+{
+  "schema_version": "1.0.0",
+  "sinif": 12,
+  "ders_id": "kimya",
+  "ders_adi": "Kimya",
+  "durum": "taslak_llm",
+  "program": {
+    "ad": "Kimya Dersi Öğretim Programı",
+    "kaynak_url": "https://tymm.meb.gov.tr/assets/pdf/kimya-dersi_20260819_143012_862.pdf"
+  },
+  "uniteler": [
+    {
+      "id": "s12.kimya.u01",
+      "sira": 1,
+      "ad": "ETKİLEŞİM",
+      "konular": [
+        {
+          "id": "s12.kimya.u01.k01",
+          "ad": "İndirgenme-yükseltgenme (redoks) tepkime sürecine ilişkin bilimsel gözlem yapabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "KİM.12.1.1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s12.kimya.u01.k02",
+          "ad": "Metallerin aktiflik sıralamasını belirlemeye ilişkin bilimsel sorgulama yapabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "KİM.12.1.2"
+          ],
+          "kazanim_indeksi": 1
+        },
+        {
+          "id": "s12.kimya.u01.k03",
+          "ad": "Galvanik bir hücrenin özelliklerini bilimsel gözleme dayalı tahmin edebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "KİM.12.1.3"
+          ],
+          "kazanim_indeksi": 2
+        },
+        {
+          "id": "s12.kimya.u01.k04",
+          "ad": "Standart hücre potansiyelinin hesaplanmasına ilişkin tümevarımsal akıl yürütebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "KİM.12.1.4"
+          ],
+          "kazanim_indeksi": 3
+        },
+        {
+          "id": "s12.kimya.u01.k05",
+          "ad": "Galvanik hücrelerin potansiyelini etkileyen faktörlere ilişkin hipotez oluşturabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "KİM.12.1.5"
+          ],
+          "kazanim_indeksi": 4
+        },
+        {
+          "id": "s12.kimya.u01.k06",
+          "ad": "Elektrolitik bir hücrenin özelliklerini bilimsel gözlemlere dayalı tahmin edebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "KİM.12.1.6"
+          ],
+          "kazanim_indeksi": 5
+        },
+        {
+          "id": "s12.kimya.u01.k07",
+          "ad": "Elektroliz olayında madde-elektrik akımı miktarı ilişkisini açıklayabilmek",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "KİM.12.1.7"
+          ],
+          "kazanim_indeksi": 6
+        },
+        {
+          "id": "s12.kimya.u01.k08",
+          "ad": "Metallerin elektrolizle kaplanmasına yönelik deney yapabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "KİM.12.1.8"
+          ],
+          "kazanim_indeksi": 7
+        },
+        {
+          "id": "s12.kimya.u01.k09",
+          "ad": "Korozyonu önlemeye yönelik bilimsel sorgulama yapabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "KİM.12.1.9"
+          ],
+          "kazanim_indeksi": 8
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s12.kimya.u01.k01",
+          "to": "s12.kimya.u01.k02",
+          "weight": 0.6
+        },
+        {
+          "from": "s12.kimya.u01.k02",
+          "to": "s12.kimya.u01.k03",
+          "weight": 0.6
+        },
+        {
+          "from": "s12.kimya.u01.k03",
+          "to": "s12.kimya.u01.k04",
+          "weight": 0.6
+        },
+        {
+          "from": "s12.kimya.u01.k04",
+          "to": "s12.kimya.u01.k05",
+          "weight": 0.6
+        },
+        {
+          "from": "s12.kimya.u01.k05",
+          "to": "s12.kimya.u01.k06",
+          "weight": 0.6
+        },
+        {
+          "from": "s12.kimya.u01.k06",
+          "to": "s12.kimya.u01.k07",
+          "weight": 0.6
+        },
+        {
+          "from": "s12.kimya.u01.k07",
+          "to": "s12.kimya.u01.k08",
+          "weight": 0.6
+        },
+        {
+          "from": "s12.kimya.u01.k08",
+          "to": "s12.kimya.u01.k09",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "KİM.12.1.1",
+          "metin": "İndirgenme-yükseltgenme (redoks) tepkime sürecine ilişkin bilimsel gözlem yapabilme"
+        },
+        {
+          "kod": "KİM.12.1.2",
+          "metin": "Metallerin aktiflik sıralamasını belirlemeye ilişkin bilimsel sorgulama yapabilme"
+        },
+        {
+          "kod": "KİM.12.1.3",
+          "metin": "Galvanik bir hücrenin özelliklerini bilimsel gözleme dayalı tahmin edebilme"
+        },
+        {
+          "kod": "KİM.12.1.4",
+          "metin": "Standart hücre potansiyelinin hesaplanmasına ilişkin tümevarımsal akıl yürütebilme"
+        },
+        {
+          "kod": "KİM.12.1.5",
+          "metin": "Galvanik hücrelerin potansiyelini etkileyen faktörlere ilişkin hipotez oluşturabilme"
+        },
+        {
+          "kod": "KİM.12.1.6",
+          "metin": "Elektrolitik bir hücrenin özelliklerini bilimsel gözlemlere dayalı tahmin edebilme"
+        },
+        {
+          "kod": "KİM.12.1.7",
+          "metin": "Elektroliz olayında madde-elektrik akımı miktarı ilişkisini açıklayabilmek"
+        },
+        {
+          "kod": "KİM.12.1.8",
+          "metin": "Metallerin elektrolizle kaplanmasına yönelik deney yapabilme"
+        },
+        {
+          "kod": "KİM.12.1.9",
+          "metin": "Korozyonu önlemeye yönelik bilimsel sorgulama yapabilme"
+        }
+      ]
+    },
+    {
+      "id": "s12.kimya.u02",
+      "sira": 2,
+      "ad": "ÇEŞİTLİLİK",
+      "konular": [
+        {
+          "id": "s12.kimya.u02.k01",
+          "ad": "Molekülleri oluşturan atomlar arasındaki sigma ve pi bağlarını açıklamak için kanıt kullanabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "KİM.12.2.1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s12.kimya.u02.k02",
+          "ad": "Hibrit orbitallerinin oluşumunu açıklamak için kanıt kullanabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "KİM.12.2.2"
+          ],
+          "kazanim_indeksi": 1
+        },
+        {
+          "id": "s12.kimya.u02.k03",
+          "ad": "Moleküllerin geometrisinin belirlenmesine ilişkin çıkarımda bulunabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "KİM.12.2.3"
+          ],
+          "kazanim_indeksi": 2
+        },
+        {
+          "id": "s12.kimya.u02.k04",
+          "ad": "Organik bileşiklerin gösterimi için kullanılan farklı formüllere ilişkin tümevarımsal akıl yürütebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "KİM.12.2.4"
+          ],
+          "kazanim_indeksi": 3
+        },
+        {
+          "id": "s12.kimya.u02.k05",
+          "ad": "Hidrokarbonları sınıflandırabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "KİM.12.2.5"
+          ],
+          "kazanim_indeksi": 4
+        },
+        {
+          "id": "s12.kimya.u02.k06",
+          "ad": "Alifatik hidrokarbonların sistematik adlandırılmasına ilişkin tümevarımsal akıl yürütebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "KİM.12.2.6"
+          ],
+          "kazanim_indeksi": 5
+        },
+        {
+          "id": "s12.kimya.u02.k07",
+          "ad": "Alifatik hidrokarbonların izomerliklerini sınıflandırabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "KİM.12.2.7"
+          ],
+          "kazanim_indeksi": 6
+        },
+        {
+          "id": "s12.kimya.u02.k08",
+          "ad": "Alifatik hidrokarbonların fiziksel ve kimyasal özelliklerini karşılaştırabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "KİM.12.2.8"
+          ],
+          "kazanim_indeksi": 7
+        },
+        {
+          "id": "s12.kimya.u02.k09",
+          "ad": "Organik bileşikleri fonksiyonel grubuna göre sınıflandırabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "KİM.12.2.9"
+          ],
+          "kazanim_indeksi": 8
+        },
+        {
+          "id": "s12.kimya.u02.k10",
+          "ad": "Fonksiyonel gruba sahip organik bileşiklerin sistematik adlandırılma kurallarına ilişkin tümdengelimsel akıl yürütebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "KİM.12.2.10"
+          ],
+          "kazanim_indeksi": 9
+        },
+        {
+          "id": "s12.kimya.u02.k11",
+          "ad": "Fonksiyonel grup izomeri olan organik bileşiklerin bilimsel modelini oluşturabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "KİM.12.2.11"
+          ],
+          "kazanim_indeksi": 10
+        },
+        {
+          "id": "s12.kimya.u02.k12",
+          "ad": "Karbon temelli enerji kaynaklarının yanma tepkimelerinin sonuçlarına ilişkin çıkarım yapabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "KİM.12.2.12"
+          ],
+          "kazanim_indeksi": 11
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s12.kimya.u02.k01",
+          "to": "s12.kimya.u02.k02",
+          "weight": 0.6
+        },
+        {
+          "from": "s12.kimya.u02.k02",
+          "to": "s12.kimya.u02.k03",
+          "weight": 0.6
+        },
+        {
+          "from": "s12.kimya.u02.k03",
+          "to": "s12.kimya.u02.k04",
+          "weight": 0.6
+        },
+        {
+          "from": "s12.kimya.u02.k04",
+          "to": "s12.kimya.u02.k05",
+          "weight": 0.6
+        },
+        {
+          "from": "s12.kimya.u02.k05",
+          "to": "s12.kimya.u02.k06",
+          "weight": 0.6
+        },
+        {
+          "from": "s12.kimya.u02.k06",
+          "to": "s12.kimya.u02.k07",
+          "weight": 0.6
+        },
+        {
+          "from": "s12.kimya.u02.k07",
+          "to": "s12.kimya.u02.k08",
+          "weight": 0.6
+        },
+        {
+          "from": "s12.kimya.u02.k08",
+          "to": "s12.kimya.u02.k09",
+          "weight": 0.6
+        },
+        {
+          "from": "s12.kimya.u02.k09",
+          "to": "s12.kimya.u02.k10",
+          "weight": 0.6
+        },
+        {
+          "from": "s12.kimya.u02.k10",
+          "to": "s12.kimya.u02.k11",
+          "weight": 0.6
+        },
+        {
+          "from": "s12.kimya.u02.k11",
+          "to": "s12.kimya.u02.k12",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "KİM.12.2.1",
+          "metin": "Molekülleri oluşturan atomlar arasındaki sigma ve pi bağlarını açıklamak için kanıt kullanabilme"
+        },
+        {
+          "kod": "KİM.12.2.2",
+          "metin": "Hibrit orbitallerinin oluşumunu açıklamak için kanıt kullanabilme"
+        },
+        {
+          "kod": "KİM.12.2.3",
+          "metin": "Moleküllerin geometrisinin belirlenmesine ilişkin çıkarımda bulunabilme"
+        },
+        {
+          "kod": "KİM.12.2.4",
+          "metin": "Organik bileşiklerin gösterimi için kullanılan farklı formüllere ilişkin tümevarımsal akıl yürütebilme"
+        },
+        {
+          "kod": "KİM.12.2.5",
+          "metin": "Hidrokarbonları sınıflandırabilme"
+        },
+        {
+          "kod": "KİM.12.2.6",
+          "metin": "Alifatik hidrokarbonların sistematik adlandırılmasına ilişkin tümevarımsal akıl yürütebilme"
+        },
+        {
+          "kod": "KİM.12.2.7",
+          "metin": "Alifatik hidrokarbonların izomerliklerini sınıflandırabilme"
+        },
+        {
+          "kod": "KİM.12.2.8",
+          "metin": "Alifatik hidrokarbonların fiziksel ve kimyasal özelliklerini karşılaştırabilme"
+        },
+        {
+          "kod": "KİM.12.2.9",
+          "metin": "Organik bileşikleri fonksiyonel grubuna göre sınıflandırabilme"
+        },
+        {
+          "kod": "KİM.12.2.10",
+          "metin": "Fonksiyonel gruba sahip organik bileşiklerin sistematik adlandırılma kurallarına ilişkin tümdengelimsel akıl yürütebilme"
+        },
+        {
+          "kod": "KİM.12.2.11",
+          "metin": "Fonksiyonel grup izomeri olan organik bileşiklerin bilimsel modelini oluşturabilme"
+        },
+        {
+          "kod": "KİM.12.2.12",
+          "metin": "Karbon temelli enerji kaynaklarının yanma tepkimelerinin sonuçlarına ilişkin çıkarım yapabilme"
+        }
+      ]
+    },
+    {
+      "id": "s12.kimya.u03",
+      "sira": 3,
+      "ad": "SÜRDÜRÜLEBİLİRLİK",
+      "konular": [
+        {
+          "id": "s12.kimya.u03.k01",
+          "ad": "Boyaya duyarlı güneş pillerinin verimliliklerine ilişkin bilimsel çıkarım yapabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "KİM.12.3.1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s12.kimya.u03.k02",
+          "ad": "Biyobozunur polimer eldesinde kullanılacak bileşenlere karar verebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "KİM.12.3.2"
+          ],
+          "kazanim_indeksi": 1
+        },
+        {
+          "id": "s12.kimya.u03.k03",
+          "ad": "Yapay zekâ uygulamalarının sürdürülebilirliğe etkilerine yönelik eleştirel düşünebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "KİM.12.3.3"
+          ],
+          "kazanim_indeksi": 2
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s12.kimya.u03.k01",
+          "to": "s12.kimya.u03.k02",
+          "weight": 0.6
+        },
+        {
+          "from": "s12.kimya.u03.k02",
+          "to": "s12.kimya.u03.k03",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "KİM.12.3.1",
+          "metin": "Boyaya duyarlı güneş pillerinin verimliliklerine ilişkin bilimsel çıkarım yapabilme"
+        },
+        {
+          "kod": "KİM.12.3.2",
+          "metin": "Biyobozunur polimer eldesinde kullanılacak bileşenlere karar verebilme"
+        },
+        {
+          "kod": "KİM.12.3.3",
+          "metin": "Yapay zekâ uygulamalarının sürdürülebilirliğe etkilerine yönelik eleştirel düşünebilme"
+        }
+      ]
+    }
+  ],
+  "dis_onkosullar": [],
+  "zorunlu": false,
+  "not": "PDF metniyle eşleştirilen taslak. Konu sırası ve kapsamı öğretmen incelemesi bekliyor."
+}

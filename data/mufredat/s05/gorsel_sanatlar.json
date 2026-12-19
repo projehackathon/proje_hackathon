@@ -1,0 +1,293 @@
+{
+  "schema_version": "1.0.0",
+  "sinif": 5,
+  "ders_id": "gorsel_sanatlar",
+  "ders_adi": "Görsel Sanatlar",
+  "durum": "taslak_llm",
+  "program": {
+    "ad": "Görsel Sanatlar Dersi Öğretim Programı",
+    "kaynak_url": "https://tymm.meb.gov.tr/assets/pdf/gorsel-sanatlar-ogretim-programi-temel-egitim.pdf"
+  },
+  "uniteler": [
+    {
+      "id": "s05.gorsel_sanatlar.u01",
+      "sira": 1,
+      "ad": "HAYAT VE SANAT",
+      "konular": [
+        {
+          "id": "s05.gorsel_sanatlar.u01.k01",
+          "ad": "Edebî metinlerden ve yazı düzeninden faydalanarak çevre duyarlılığını yansıtan resimleme yapabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "GS.5.1.1"
+          ],
+          "kazanim_indeksi": 0
+        }
+      ],
+      "onkosullar": [],
+      "kazanimlar": [
+        {
+          "kod": "GS.5.1.1",
+          "metin": "Edebî metinlerden ve yazı düzeninden faydalanarak çevre duyarlılığını yansıtan resimleme yapabilme"
+        }
+      ]
+    },
+    {
+      "id": "s05.gorsel_sanatlar.u02",
+      "sira": 2,
+      "ad": "SANATIN GÖRSEL DİLİ",
+      "konular": [
+        {
+          "id": "s05.gorsel_sanatlar.u02.k01",
+          "ad": "Anadolu Türk kültürüne ait motiflerdeki görsel mesajları okuyabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "GS.5.2.1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s05.gorsel_sanatlar.u02.k02",
+          "ad": "Anadolu Türk kültürüne ait estetik motiflerle kolaj yapabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "GS.5.2.2"
+          ],
+          "kazanim_indeksi": 1
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s05.gorsel_sanatlar.u02.k01",
+          "to": "s05.gorsel_sanatlar.u02.k02",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "GS.5.2.1",
+          "metin": "Anadolu Türk kültürüne ait motiflerdeki görsel mesajları okuyabilme"
+        },
+        {
+          "kod": "GS.5.2.2",
+          "metin": "Anadolu Türk kültürüne ait estetik motiflerle kolaj yapabilme"
+        }
+      ]
+    },
+    {
+      "id": "s05.gorsel_sanatlar.u03",
+      "sira": 3,
+      "ad": "SANATÇILAR VE ESERLERİ",
+      "konular": [
+        {
+          "id": "s05.gorsel_sanatlar.u03.k01",
+          "ad": "Geleneksel minyatürlerle minyatür etkisi taşıyan çağdaş sanat eserlerini karşılaştırmalı olarak inceleyebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "GS.5.3.1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s05.gorsel_sanatlar.u03.k02",
+          "ad": "Tarihî ve mitolojik konularda minyatür özelliği gösteren sanatsal üretim yapabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "GS.5.3.2"
+          ],
+          "kazanim_indeksi": 1
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s05.gorsel_sanatlar.u03.k01",
+          "to": "s05.gorsel_sanatlar.u03.k02",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "GS.5.3.1",
+          "metin": "Geleneksel minyatürlerle minyatür etkisi taşıyan çağdaş sanat eserlerini karşılaştırmalı olarak inceleyebilme"
+        },
+        {
+          "kod": "GS.5.3.2",
+          "metin": "Tarihî ve mitolojik konularda minyatür özelliği gösteren sanatsal üretim yapabilme"
+        }
+      ]
+    },
+    {
+      "id": "s05.gorsel_sanatlar.u04",
+      "sira": 4,
+      "ad": "ÇİZİM VE GÖRSEL İFADE",
+      "konular": [
+        {
+          "id": "s05.gorsel_sanatlar.u04.k01",
+          "ad": "Doğal nesnelerin doku özelliklerini yansıtan desen yapabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "GS.5.4.1"
+          ],
+          "kazanim_indeksi": 0
+        }
+      ],
+      "onkosullar": [],
+      "kazanimlar": [
+        {
+          "kod": "GS.5.4.1",
+          "metin": "Doğal nesnelerin doku özelliklerini yansıtan desen yapabilme"
+        }
+      ]
+    },
+    {
+      "id": "s05.gorsel_sanatlar.u05",
+      "sira": 5,
+      "ad": "RENK VE ESTETİK",
+      "konular": [
+        {
+          "id": "s05.gorsel_sanatlar.u05.k01",
+          "ad": "Doğal ve yapay nesnelerin doku özelliklerini yansıtan iki renkli natürmort yapabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "GS.5.5.1"
+          ],
+          "kazanim_indeksi": 0
+        }
+      ],
+      "onkosullar": [],
+      "kazanimlar": [
+        {
+          "kod": "GS.5.5.1",
+          "metin": "Doğal ve yapay nesnelerin doku özelliklerini yansıtan iki renkli natürmort yapabilme"
+        }
+      ]
+    },
+    {
+      "id": "s05.gorsel_sanatlar.u06",
+      "sira": 6,
+      "ad": "MİLLÎ DEĞERLER VE SANAT",
+      "konular": [
+        {
+          "id": "s05.gorsel_sanatlar.u06.k01",
+          "ad": "Millî bayramlarla ilgili değerleri geleneksel çocuk oyunlarıyla ilişkilendirerek sanatsal üretim yapabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "GS.5.6.1"
+          ],
+          "kazanim_indeksi": 0
+        }
+      ],
+      "onkosullar": [],
+      "kazanimlar": [
+        {
+          "kod": "GS.5.6.1",
+          "metin": "Millî bayramlarla ilgili değerleri geleneksel çocuk oyunlarıyla ilişkilendirerek sanatsal üretim yapabilme"
+        }
+      ]
+    },
+    {
+      "id": "s05.gorsel_sanatlar.u07",
+      "sira": 7,
+      "ad": "MÜZE VE KÜLTÜR",
+      "konular": [
+        {
+          "id": "s05.gorsel_sanatlar.u07.k01",
+          "ad": "Sergileme mekânlarına göre müzeleri karşılaştırabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "GS.5.7.1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s05.gorsel_sanatlar.u07.k02",
+          "ad": "Okulunda arkeoloji müzesi yapabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "GS.5.7.2"
+          ],
+          "kazanim_indeksi": 1
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s05.gorsel_sanatlar.u07.k01",
+          "to": "s05.gorsel_sanatlar.u07.k02",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "GS.5.7.1",
+          "metin": "Sergileme mekânlarına göre müzeleri karşılaştırabilme"
+        },
+        {
+          "kod": "GS.5.7.2",
+          "metin": "Okulunda arkeoloji müzesi yapabilme"
+        }
+      ]
+    }
+  ],
+  "dis_onkosullar": [],
+  "not": "PDF metniyle eşleştirilen taslak. Konu sırası ve kapsamı öğretmen incelemesi bekliyor."
+}

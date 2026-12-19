@@ -6,47 +6,579 @@
     {
       "sinif": 1,
       "kademe": "ilkokul",
-      "dersler": []
+      "dersler": [
+        {
+          "ders_id": "beden_oyun",
+          "ders_adi": "Beden Eğitimi ve Oyun",
+          "durum": "taslak_llm",
+          "dosya": "s01/beden_oyun.json",
+          "zorunlu": true
+        },
+        {
+          "ders_id": "gorsel_sanatlar",
+          "ders_adi": "Görsel Sanatlar",
+          "durum": "taslak_llm",
+          "dosya": "s01/gorsel_sanatlar.json",
+          "zorunlu": true
+        },
+        {
+          "ders_id": "hayat_bilgisi",
+          "ders_adi": "Hayat Bilgisi",
+          "durum": "taslak_llm",
+          "dosya": "s01/hayat_bilgisi.json",
+          "zorunlu": true
+        },
+        {
+          "ders_id": "matematik",
+          "ders_adi": "Matematik",
+          "durum": "taslak_llm",
+          "dosya": "s01/matematik.json",
+          "zorunlu": true
+        },
+        {
+          "ders_id": "muzik",
+          "ders_adi": "Müzik",
+          "durum": "taslak_llm",
+          "dosya": "s01/muzik.json",
+          "zorunlu": true
+        },
+        {
+          "ders_id": "turkce",
+          "ders_adi": "Türkçe",
+          "durum": "taslak_llm",
+          "dosya": "s01/turkce.json",
+          "zorunlu": true
+        }
+      ]
     },
     {
       "sinif": 2,
       "kademe": "ilkokul",
-      "dersler": []
+      "dersler": [
+        {
+          "ders_id": "beden_oyun",
+          "ders_adi": "Beden Eğitimi ve Oyun",
+          "durum": "taslak_llm",
+          "dosya": "s02/beden_oyun.json",
+          "zorunlu": true
+        },
+        {
+          "ders_id": "gorsel_sanatlar",
+          "ders_adi": "Görsel Sanatlar",
+          "durum": "taslak_llm",
+          "dosya": "s02/gorsel_sanatlar.json",
+          "zorunlu": true
+        },
+        {
+          "ders_id": "hayat_bilgisi",
+          "ders_adi": "Hayat Bilgisi",
+          "durum": "taslak_llm",
+          "dosya": "s02/hayat_bilgisi.json",
+          "zorunlu": true
+        },
+        {
+          "ders_id": "ingilizce",
+          "ders_adi": "İngilizce",
+          "durum": "taslak_llm",
+          "dosya": "s02/ingilizce.json",
+          "zorunlu": true
+        },
+        {
+          "ders_id": "matematik",
+          "ders_adi": "Matematik",
+          "durum": "taslak_llm",
+          "dosya": "s02/matematik.json",
+          "zorunlu": true
+        },
+        {
+          "ders_id": "muzik",
+          "ders_adi": "Müzik",
+          "durum": "taslak_llm",
+          "dosya": "s02/muzik.json",
+          "zorunlu": true
+        },
+        {
+          "ders_id": "turkce",
+          "ders_adi": "Türkçe",
+          "durum": "taslak_llm",
+          "dosya": "s02/turkce.json",
+          "zorunlu": true
+        }
+      ]
     },
     {
       "sinif": 3,
       "kademe": "ilkokul",
-      "dersler": []
+      "dersler": [
+        {
+          "ders_id": "beden_oyun",
+          "ders_adi": "Beden Eğitimi ve Oyun",
+          "durum": "taslak_llm",
+          "dosya": "s03/beden_oyun.json",
+          "zorunlu": true
+        },
+        {
+          "ders_id": "fen",
+          "ders_adi": "Fen Bilimleri",
+          "durum": "taslak_llm",
+          "dosya": "s03/fen.json",
+          "zorunlu": true
+        },
+        {
+          "ders_id": "gorsel_sanatlar",
+          "ders_adi": "Görsel Sanatlar",
+          "durum": "taslak_llm",
+          "dosya": "s03/gorsel_sanatlar.json",
+          "zorunlu": true
+        },
+        {
+          "ders_id": "hayat_bilgisi",
+          "ders_adi": "Hayat Bilgisi",
+          "durum": "taslak_llm",
+          "dosya": "s03/hayat_bilgisi.json",
+          "zorunlu": true
+        },
+        {
+          "ders_id": "ingilizce",
+          "ders_adi": "İngilizce",
+          "durum": "taslak_llm",
+          "dosya": "s03/ingilizce.json",
+          "zorunlu": true
+        },
+        {
+          "ders_id": "matematik",
+          "ders_adi": "Matematik",
+          "durum": "taslak_llm",
+          "dosya": "s03/matematik.json",
+          "zorunlu": true
+        },
+        {
+          "ders_id": "muzik",
+          "ders_adi": "Müzik",
+          "durum": "taslak_llm",
+          "dosya": "s03/muzik.json",
+          "zorunlu": true
+        },
+        {
+          "ders_id": "turkce",
+          "ders_adi": "Türkçe",
+          "durum": "taslak_llm",
+          "dosya": "s03/turkce.json",
+          "zorunlu": true
+        }
+      ]
     },
     {
       "sinif": 4,
       "kademe": "ilkokul",
-      "dersler": []
+      "dersler": [
+        {
+          "ders_id": "beden_oyun",
+          "ders_adi": "Beden Eğitimi ve Oyun",
+          "durum": "taslak_llm",
+          "dosya": "s04/beden_oyun.json",
+          "zorunlu": true
+        },
+        {
+          "ders_id": "din",
+          "ders_adi": "Din Kültürü ve Ahlak Bilgisi",
+          "durum": "taslak_llm",
+          "dosya": "s04/din.json",
+          "zorunlu": true
+        },
+        {
+          "ders_id": "fen",
+          "ders_adi": "Fen Bilimleri",
+          "durum": "taslak_llm",
+          "dosya": "s04/fen.json",
+          "zorunlu": true
+        },
+        {
+          "ders_id": "gorsel_sanatlar",
+          "ders_adi": "Görsel Sanatlar",
+          "durum": "taslak_llm",
+          "dosya": "s04/gorsel_sanatlar.json",
+          "zorunlu": true
+        },
+        {
+          "ders_id": "ingilizce",
+          "ders_adi": "İngilizce",
+          "durum": "taslak_llm",
+          "dosya": "s04/ingilizce.json",
+          "zorunlu": true
+        },
+        {
+          "ders_id": "insan_haklari",
+          "ders_adi": "İnsan Hakları, Vatandaşlık ve Demokrasi",
+          "durum": "taslak_llm",
+          "dosya": "s04/insan_haklari.json",
+          "zorunlu": true
+        },
+        {
+          "ders_id": "matematik",
+          "ders_adi": "Matematik",
+          "durum": "taslak_llm",
+          "dosya": "s04/matematik.json",
+          "zorunlu": true
+        },
+        {
+          "ders_id": "muzik",
+          "ders_adi": "Müzik",
+          "durum": "taslak_llm",
+          "dosya": "s04/muzik.json",
+          "zorunlu": true
+        },
+        {
+          "ders_id": "sosyal",
+          "ders_adi": "Sosyal Bilgiler",
+          "durum": "taslak_llm",
+          "dosya": "s04/sosyal.json",
+          "zorunlu": true
+        },
+        {
+          "ders_id": "trafik",
+          "ders_adi": "Trafik Güvenliği",
+          "durum": "taslak_llm",
+          "dosya": "s04/trafik.json",
+          "zorunlu": true
+        },
+        {
+          "ders_id": "turkce",
+          "ders_adi": "Türkçe",
+          "durum": "taslak_llm",
+          "dosya": "s04/turkce.json",
+          "zorunlu": true
+        }
+      ]
     },
     {
       "sinif": 5,
       "kademe": "ortaokul",
-      "dersler": []
+      "dersler": [
+        {
+          "ders_id": "beden",
+          "ders_adi": "Beden Eğitimi ve Spor",
+          "durum": "taslak_llm",
+          "dosya": "s05/beden.json",
+          "zorunlu": true
+        },
+        {
+          "ders_id": "bilisim",
+          "ders_adi": "Bilişim Teknolojileri ve Yazılım",
+          "durum": "taslak_llm",
+          "dosya": "s05/bilisim.json",
+          "zorunlu": true
+        },
+        {
+          "ders_id": "din",
+          "ders_adi": "Din Kültürü ve Ahlak Bilgisi",
+          "durum": "taslak_llm",
+          "dosya": "s05/din.json",
+          "zorunlu": true
+        },
+        {
+          "ders_id": "fen",
+          "ders_adi": "Fen Bilimleri",
+          "durum": "taslak_llm",
+          "dosya": "s05/fen.json",
+          "zorunlu": true
+        },
+        {
+          "ders_id": "gorsel_sanatlar",
+          "ders_adi": "Görsel Sanatlar",
+          "durum": "taslak_llm",
+          "dosya": "s05/gorsel_sanatlar.json",
+          "zorunlu": true
+        },
+        {
+          "ders_id": "ingilizce",
+          "ders_adi": "İngilizce",
+          "durum": "taslak_llm",
+          "dosya": "s05/ingilizce.json",
+          "zorunlu": true
+        },
+        {
+          "ders_id": "matematik",
+          "ders_adi": "Matematik",
+          "durum": "taslak_llm",
+          "dosya": "s05/matematik.json",
+          "zorunlu": true
+        },
+        {
+          "ders_id": "muzik",
+          "ders_adi": "Müzik",
+          "durum": "taslak_llm",
+          "dosya": "s05/muzik.json",
+          "zorunlu": true
+        },
+        {
+          "ders_id": "rehberlik",
+          "ders_adi": "Rehberlik ve Yönlendirme",
+          "durum": "taslak_llm",
+          "dosya": "s05/rehberlik.json",
+          "zorunlu": true
+        },
+        {
+          "ders_id": "sosyal",
+          "ders_adi": "Sosyal Bilgiler",
+          "durum": "taslak_llm",
+          "dosya": "s05/sosyal.json",
+          "zorunlu": true
+        },
+        {
+          "ders_id": "turkce",
+          "ders_adi": "Türkçe",
+          "durum": "taslak_llm",
+          "dosya": "s05/turkce.json",
+          "zorunlu": true
+        }
+      ]
     },
     {
       "sinif": 6,
       "kademe": "ortaokul",
-      "dersler": []
+      "dersler": [
+        {
+          "ders_id": "beden",
+          "ders_adi": "Beden Eğitimi ve Spor",
+          "durum": "taslak_llm",
+          "dosya": "s06/beden.json",
+          "zorunlu": true
+        },
+        {
+          "ders_id": "bilisim",
+          "ders_adi": "Bilişim Teknolojileri ve Yazılım",
+          "durum": "taslak_llm",
+          "dosya": "s06/bilisim.json",
+          "zorunlu": true
+        },
+        {
+          "ders_id": "din",
+          "ders_adi": "Din Kültürü ve Ahlak Bilgisi",
+          "durum": "taslak_llm",
+          "dosya": "s06/din.json",
+          "zorunlu": true
+        },
+        {
+          "ders_id": "fen",
+          "ders_adi": "Fen Bilimleri",
+          "durum": "taslak_llm",
+          "dosya": "s06/fen.json",
+          "zorunlu": true
+        },
+        {
+          "ders_id": "gorsel_sanatlar",
+          "ders_adi": "Görsel Sanatlar",
+          "durum": "taslak_llm",
+          "dosya": "s06/gorsel_sanatlar.json",
+          "zorunlu": true
+        },
+        {
+          "ders_id": "ingilizce",
+          "ders_adi": "İngilizce",
+          "durum": "taslak_llm",
+          "dosya": "s06/ingilizce.json",
+          "zorunlu": true
+        },
+        {
+          "ders_id": "matematik",
+          "ders_adi": "Matematik",
+          "durum": "taslak_llm",
+          "dosya": "s06/matematik.json",
+          "zorunlu": true
+        },
+        {
+          "ders_id": "muzik",
+          "ders_adi": "Müzik",
+          "durum": "taslak_llm",
+          "dosya": "s06/muzik.json",
+          "zorunlu": true
+        },
+        {
+          "ders_id": "rehberlik",
+          "ders_adi": "Rehberlik ve Yönlendirme",
+          "durum": "taslak_llm",
+          "dosya": "s06/rehberlik.json",
+          "zorunlu": true
+        },
+        {
+          "ders_id": "sosyal",
+          "ders_adi": "Sosyal Bilgiler",
+          "durum": "taslak_llm",
+          "dosya": "s06/sosyal.json",
+          "zorunlu": true
+        },
+        {
+          "ders_id": "turkce",
+          "ders_adi": "Türkçe",
+          "durum": "taslak_llm",
+          "dosya": "s06/turkce.json",
+          "zorunlu": true
+        }
+      ]
     },
     {
       "sinif": 7,
       "kademe": "ortaokul",
-      "dersler": []
+      "dersler": [
+        {
+          "ders_id": "beden",
+          "ders_adi": "Beden Eğitimi ve Spor",
+          "durum": "taslak_llm",
+          "dosya": "s07/beden.json",
+          "zorunlu": true
+        },
+        {
+          "ders_id": "din",
+          "ders_adi": "Din Kültürü ve Ahlak Bilgisi",
+          "durum": "taslak_llm",
+          "dosya": "s07/din.json",
+          "zorunlu": true
+        },
+        {
+          "ders_id": "fen",
+          "ders_adi": "Fen Bilimleri",
+          "durum": "taslak_llm",
+          "dosya": "s07/fen.json",
+          "zorunlu": true
+        },
+        {
+          "ders_id": "gorsel_sanatlar",
+          "ders_adi": "Görsel Sanatlar",
+          "durum": "taslak_llm",
+          "dosya": "s07/gorsel_sanatlar.json",
+          "zorunlu": true
+        },
+        {
+          "ders_id": "ingilizce",
+          "ders_adi": "İngilizce",
+          "durum": "taslak_llm",
+          "dosya": "s07/ingilizce.json",
+          "zorunlu": true
+        },
+        {
+          "ders_id": "matematik",
+          "ders_adi": "Matematik",
+          "durum": "taslak_llm",
+          "dosya": "s07/matematik.json",
+          "zorunlu": true
+        },
+        {
+          "ders_id": "muzik",
+          "ders_adi": "Müzik",
+          "durum": "taslak_llm",
+          "dosya": "s07/muzik.json",
+          "zorunlu": true
+        },
+        {
+          "ders_id": "rehberlik",
+          "ders_adi": "Rehberlik ve Yönlendirme",
+          "durum": "taslak_llm",
+          "dosya": "s07/rehberlik.json",
+          "zorunlu": true
+        },
+        {
+          "ders_id": "sosyal",
+          "ders_adi": "Sosyal Bilgiler",
+          "durum": "taslak_llm",
+          "dosya": "s07/sosyal.json",
+          "zorunlu": true
+        },
+        {
+          "ders_id": "teknoloji",
+          "ders_adi": "Teknoloji ve Tasarım",
+          "durum": "taslak_llm",
+          "dosya": "s07/teknoloji.json",
+          "zorunlu": true
+        },
+        {
+          "ders_id": "turkce",
+          "ders_adi": "Türkçe",
+          "durum": "taslak_llm",
+          "dosya": "s07/turkce.json",
+          "zorunlu": true
+        }
+      ]
     },
     {
       "sinif": 8,
       "kademe": "ortaokul",
       "dersler": [
         {
+          "ders_id": "beden",
+          "ders_adi": "Beden Eğitimi ve Spor",
+          "durum": "taslak_llm",
+          "dosya": "s08/beden.json",
+          "zorunlu": true
+        },
+        {
+          "ders_id": "din",
+          "ders_adi": "Din Kültürü ve Ahlak Bilgisi",
+          "durum": "taslak_llm",
+          "dosya": "s08/din.json",
+          "zorunlu": true
+        },
+        {
           "ders_id": "fen",
           "ders_adi": "Fen Bilimleri",
-          "durum": "ornek",
+          "durum": "taslak_llm",
           "dosya": "s08/fen.json",
+          "zorunlu": true
+        },
+        {
+          "ders_id": "gorsel_sanatlar",
+          "ders_adi": "Görsel Sanatlar",
+          "durum": "taslak_llm",
+          "dosya": "s08/gorsel_sanatlar.json",
+          "zorunlu": true
+        },
+        {
+          "ders_id": "ingilizce",
+          "ders_adi": "İngilizce",
+          "durum": "taslak_llm",
+          "dosya": "s08/ingilizce.json",
+          "zorunlu": true
+        },
+        {
+          "ders_id": "inkilap",
+          "ders_adi": "T.C. İnkılap Tarihi ve Atatürkçülük",
+          "durum": "taslak_llm",
+          "dosya": "s08/inkilap.json",
+          "zorunlu": true
+        },
+        {
+          "ders_id": "matematik",
+          "ders_adi": "Matematik",
+          "durum": "taslak_llm",
+          "dosya": "s08/matematik.json",
+          "zorunlu": true
+        },
+        {
+          "ders_id": "muzik",
+          "ders_adi": "Müzik",
+          "durum": "taslak_llm",
+          "dosya": "s08/muzik.json",
+          "zorunlu": true
+        },
+        {
+          "ders_id": "rehberlik",
+          "ders_adi": "Rehberlik ve Yönlendirme",
+          "durum": "taslak_llm",
+          "dosya": "s08/rehberlik.json",
+          "zorunlu": true
+        },
+        {
+          "ders_id": "teknoloji",
+          "ders_adi": "Teknoloji ve Tasarım",
+          "durum": "taslak_llm",
+          "dosya": "s08/teknoloji.json",
+          "zorunlu": true
+        },
+        {
+          "ders_id": "turkce",
+          "ders_adi": "Türkçe",
+          "durum": "taslak_llm",
+          "dosya": "s08/turkce.json",
           "zorunlu": true
         }
       ]
@@ -54,22 +586,383 @@
     {
       "sinif": 9,
       "kademe": "lise",
-      "dersler": []
+      "dersler": [
+        {
+          "ders_id": "beden",
+          "ders_adi": "Beden Eğitimi ve Spor",
+          "durum": "taslak_llm",
+          "dosya": "s09/beden.json",
+          "zorunlu": true
+        },
+        {
+          "ders_id": "biyoloji",
+          "ders_adi": "Biyoloji",
+          "durum": "taslak_llm",
+          "dosya": "s09/biyoloji.json",
+          "zorunlu": true
+        },
+        {
+          "ders_id": "cografya",
+          "ders_adi": "Coğrafya",
+          "durum": "taslak_llm",
+          "dosya": "s09/cografya.json",
+          "zorunlu": true
+        },
+        {
+          "ders_id": "din",
+          "ders_adi": "Din Kültürü ve Ahlak Bilgisi",
+          "durum": "taslak_llm",
+          "dosya": "s09/din.json",
+          "zorunlu": true
+        },
+        {
+          "ders_id": "edebiyat",
+          "ders_adi": "Türk Dili ve Edebiyatı",
+          "durum": "taslak_llm",
+          "dosya": "s09/edebiyat.json",
+          "zorunlu": true
+        },
+        {
+          "ders_id": "fizik",
+          "ders_adi": "Fizik",
+          "durum": "taslak_llm",
+          "dosya": "s09/fizik.json",
+          "zorunlu": true
+        },
+        {
+          "ders_id": "gorsel_sanatlar",
+          "ders_adi": "Görsel Sanatlar",
+          "durum": "taslak_llm",
+          "dosya": "s09/gorsel_sanatlar.json",
+          "zorunlu": false
+        },
+        {
+          "ders_id": "ingilizce",
+          "ders_adi": "İngilizce",
+          "durum": "taslak_llm",
+          "dosya": "s09/ingilizce.json",
+          "zorunlu": true
+        },
+        {
+          "ders_id": "kimya",
+          "ders_adi": "Kimya",
+          "durum": "taslak_llm",
+          "dosya": "s09/kimya.json",
+          "zorunlu": true
+        },
+        {
+          "ders_id": "matematik",
+          "ders_adi": "Matematik",
+          "durum": "taslak_llm",
+          "dosya": "s09/matematik.json",
+          "zorunlu": true
+        },
+        {
+          "ders_id": "muzik",
+          "ders_adi": "Müzik",
+          "durum": "taslak_llm",
+          "dosya": "s09/muzik.json",
+          "zorunlu": false
+        },
+        {
+          "ders_id": "saglik_trafik",
+          "ders_adi": "Sağlık Bilgisi ve Trafik Kültürü",
+          "durum": "taslak_llm",
+          "dosya": "s09/saglik_trafik.json",
+          "zorunlu": true
+        },
+        {
+          "ders_id": "tarih",
+          "ders_adi": "Tarih",
+          "durum": "taslak_llm",
+          "dosya": "s09/tarih.json",
+          "zorunlu": true
+        }
+      ]
     },
     {
       "sinif": 10,
       "kademe": "lise",
-      "dersler": []
+      "dersler": [
+        {
+          "ders_id": "beden",
+          "ders_adi": "Beden Eğitimi ve Spor",
+          "durum": "taslak_llm",
+          "dosya": "s10/beden.json",
+          "zorunlu": true
+        },
+        {
+          "ders_id": "biyoloji",
+          "ders_adi": "Biyoloji",
+          "durum": "taslak_llm",
+          "dosya": "s10/biyoloji.json",
+          "zorunlu": true
+        },
+        {
+          "ders_id": "cografya",
+          "ders_adi": "Coğrafya",
+          "durum": "taslak_llm",
+          "dosya": "s10/cografya.json",
+          "zorunlu": true
+        },
+        {
+          "ders_id": "din",
+          "ders_adi": "Din Kültürü ve Ahlak Bilgisi",
+          "durum": "taslak_llm",
+          "dosya": "s10/din.json",
+          "zorunlu": true
+        },
+        {
+          "ders_id": "edebiyat",
+          "ders_adi": "Türk Dili ve Edebiyatı",
+          "durum": "taslak_llm",
+          "dosya": "s10/edebiyat.json",
+          "zorunlu": true
+        },
+        {
+          "ders_id": "felsefe",
+          "ders_adi": "Felsefe",
+          "durum": "taslak_llm",
+          "dosya": "s10/felsefe.json",
+          "zorunlu": true
+        },
+        {
+          "ders_id": "fizik",
+          "ders_adi": "Fizik",
+          "durum": "taslak_llm",
+          "dosya": "s10/fizik.json",
+          "zorunlu": true
+        },
+        {
+          "ders_id": "gorsel_sanatlar",
+          "ders_adi": "Görsel Sanatlar",
+          "durum": "taslak_llm",
+          "dosya": "s10/gorsel_sanatlar.json",
+          "zorunlu": false
+        },
+        {
+          "ders_id": "ingilizce",
+          "ders_adi": "İngilizce",
+          "durum": "taslak_llm",
+          "dosya": "s10/ingilizce.json",
+          "zorunlu": true
+        },
+        {
+          "ders_id": "kimya",
+          "ders_adi": "Kimya",
+          "durum": "taslak_llm",
+          "dosya": "s10/kimya.json",
+          "zorunlu": true
+        },
+        {
+          "ders_id": "matematik",
+          "ders_adi": "Matematik",
+          "durum": "taslak_llm",
+          "dosya": "s10/matematik.json",
+          "zorunlu": true
+        },
+        {
+          "ders_id": "muzik",
+          "ders_adi": "Müzik",
+          "durum": "taslak_llm",
+          "dosya": "s10/muzik.json",
+          "zorunlu": false
+        },
+        {
+          "ders_id": "tarih",
+          "ders_adi": "Tarih",
+          "durum": "taslak_llm",
+          "dosya": "s10/tarih.json",
+          "zorunlu": true
+        }
+      ]
     },
     {
       "sinif": 11,
       "kademe": "lise",
-      "dersler": []
+      "dersler": [
+        {
+          "ders_id": "beden",
+          "ders_adi": "Beden Eğitimi ve Spor",
+          "durum": "taslak_llm",
+          "dosya": "s11/beden.json",
+          "zorunlu": true
+        },
+        {
+          "ders_id": "biyoloji",
+          "ders_adi": "Biyoloji",
+          "durum": "taslak_llm",
+          "dosya": "s11/biyoloji.json",
+          "zorunlu": false
+        },
+        {
+          "ders_id": "cografya",
+          "ders_adi": "Coğrafya",
+          "durum": "taslak_llm",
+          "dosya": "s11/cografya.json",
+          "zorunlu": false
+        },
+        {
+          "ders_id": "din",
+          "ders_adi": "Din Kültürü ve Ahlak Bilgisi",
+          "durum": "taslak_llm",
+          "dosya": "s11/din.json",
+          "zorunlu": true
+        },
+        {
+          "ders_id": "edebiyat",
+          "ders_adi": "Türk Dili ve Edebiyatı",
+          "durum": "taslak_llm",
+          "dosya": "s11/edebiyat.json",
+          "zorunlu": true
+        },
+        {
+          "ders_id": "felsefe",
+          "ders_adi": "Felsefe",
+          "durum": "taslak_llm",
+          "dosya": "s11/felsefe.json",
+          "zorunlu": true
+        },
+        {
+          "ders_id": "fizik",
+          "ders_adi": "Fizik",
+          "durum": "taslak_llm",
+          "dosya": "s11/fizik.json",
+          "zorunlu": false
+        },
+        {
+          "ders_id": "gorsel_sanatlar",
+          "ders_adi": "Görsel Sanatlar",
+          "durum": "taslak_llm",
+          "dosya": "s11/gorsel_sanatlar.json",
+          "zorunlu": false
+        },
+        {
+          "ders_id": "ingilizce",
+          "ders_adi": "İngilizce",
+          "durum": "taslak_llm",
+          "dosya": "s11/ingilizce.json",
+          "zorunlu": true
+        },
+        {
+          "ders_id": "kimya",
+          "ders_adi": "Kimya",
+          "durum": "taslak_llm",
+          "dosya": "s11/kimya.json",
+          "zorunlu": false
+        },
+        {
+          "ders_id": "matematik",
+          "ders_adi": "Matematik",
+          "durum": "taslak_llm",
+          "dosya": "s11/matematik.json",
+          "zorunlu": false
+        },
+        {
+          "ders_id": "muzik",
+          "ders_adi": "Müzik",
+          "durum": "taslak_llm",
+          "dosya": "s11/muzik.json",
+          "zorunlu": false
+        },
+        {
+          "ders_id": "tarih",
+          "ders_adi": "Tarih",
+          "durum": "taslak_llm",
+          "dosya": "s11/tarih.json",
+          "zorunlu": true
+        }
+      ]
     },
     {
       "sinif": 12,
       "kademe": "lise",
-      "dersler": []
+      "dersler": [
+        {
+          "ders_id": "beden",
+          "ders_adi": "Beden Eğitimi ve Spor",
+          "durum": "taslak_llm",
+          "dosya": "s12/beden.json",
+          "zorunlu": false
+        },
+        {
+          "ders_id": "biyoloji",
+          "ders_adi": "Biyoloji",
+          "durum": "taslak_llm",
+          "dosya": "s12/biyoloji.json",
+          "zorunlu": false
+        },
+        {
+          "ders_id": "cografya",
+          "ders_adi": "Coğrafya",
+          "durum": "taslak_llm",
+          "dosya": "s12/cografya.json",
+          "zorunlu": false
+        },
+        {
+          "ders_id": "din",
+          "ders_adi": "Din Kültürü ve Ahlak Bilgisi",
+          "durum": "taslak_llm",
+          "dosya": "s12/din.json",
+          "zorunlu": true
+        },
+        {
+          "ders_id": "edebiyat",
+          "ders_adi": "Türk Dili ve Edebiyatı",
+          "durum": "taslak_llm",
+          "dosya": "s12/edebiyat.json",
+          "zorunlu": true
+        },
+        {
+          "ders_id": "fizik",
+          "ders_adi": "Fizik",
+          "durum": "taslak_llm",
+          "dosya": "s12/fizik.json",
+          "zorunlu": false
+        },
+        {
+          "ders_id": "gorsel_sanatlar",
+          "ders_adi": "Görsel Sanatlar",
+          "durum": "taslak_llm",
+          "dosya": "s12/gorsel_sanatlar.json",
+          "zorunlu": false
+        },
+        {
+          "ders_id": "ingilizce",
+          "ders_adi": "İngilizce",
+          "durum": "taslak_llm",
+          "dosya": "s12/ingilizce.json",
+          "zorunlu": true
+        },
+        {
+          "ders_id": "inkilap",
+          "ders_adi": "T.C. İnkılap Tarihi ve Atatürkçülük",
+          "durum": "taslak_llm",
+          "dosya": "s12/inkilap.json",
+          "zorunlu": true
+        },
+        {
+          "ders_id": "kimya",
+          "ders_adi": "Kimya",
+          "durum": "taslak_llm",
+          "dosya": "s12/kimya.json",
+          "zorunlu": false
+        },
+        {
+          "ders_id": "matematik",
+          "ders_adi": "Matematik",
+          "durum": "taslak_llm",
+          "dosya": "s12/matematik.json",
+          "zorunlu": false
+        },
+        {
+          "ders_id": "muzik",
+          "ders_adi": "Müzik",
+          "durum": "taslak_llm",
+          "dosya": "s12/muzik.json",
+          "zorunlu": false
+        }
+      ]
     }
   ]
 }

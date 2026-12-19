@@ -1,0 +1,249 @@
+{
+  "schema_version": "1.0.0",
+  "sinif": 11,
+  "ders_id": "beden",
+  "ders_adi": "Beden Eğitimi ve Spor",
+  "durum": "taslak_llm",
+  "program": {
+    "ad": "Beden Eğitimi ve Spor Dersi Öğretim Programı",
+    "kaynak_url": "https://tymm.meb.gov.tr/assets/pdf/beden-egitimi-ve-spor-dersi_20260907_192825_148.pdf"
+  },
+  "uniteler": [
+    {
+      "id": "s11.beden.u01",
+      "sira": 1,
+      "ad": "ZİNDELİK VE FİZİKSEL AKTİVİTE",
+      "konular": [
+        {
+          "id": "s11.beden.u01.k01",
+          "ad": "Sporcu sakatlanma/yaralanmalarını önlemeye yönelik güvenli ortam oluşturabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "BES.11.1.1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s11.beden.u01.k02",
+          "ad": "Fiziksel uygunluk bileşenlerinden sürati sağlayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "BES.11.1.2"
+          ],
+          "kazanim_indeksi": 1
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s11.beden.u01.k01",
+          "to": "s11.beden.u01.k02",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "BES.11.1.1",
+          "metin": "Sporcu sakatlanma/yaralanmalarını önlemeye yönelik güvenli ortam oluşturabilme"
+        },
+        {
+          "kod": "BES.11.1.2",
+          "metin": "Fiziksel uygunluk bileşenlerinden sürati sağlayabilme"
+        }
+      ]
+    },
+    {
+      "id": "s11.beden.u02",
+      "sira": 2,
+      "ad": "SPOR EĞİTİMİ",
+      "konular": [
+        {
+          "id": "s11.beden.u02.k01",
+          "ad": "Belirlenen takım mücadele sporunun özelleşmiş hareket becerilerini sergileyebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "BES.11.2.1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s11.beden.u02.k02",
+          "ad": "Belirlenen takım mücadele sporunda taktik ve strateji geliştirebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "BES.11.2.2"
+          ],
+          "kazanim_indeksi": 1
+        },
+        {
+          "id": "s11.beden.u02.k03",
+          "ad": "Belirlenen file/raket sporunun özelleşmiş hareket becerilerini sergileyebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "BES.11.2.3"
+          ],
+          "kazanim_indeksi": 2
+        },
+        {
+          "id": "s11.beden.u02.k04",
+          "ad": "Belirlenen file/raket sporunda taktik ve strateji geliştirebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "BES.11.2.4"
+          ],
+          "kazanim_indeksi": 3
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s11.beden.u02.k01",
+          "to": "s11.beden.u02.k02",
+          "weight": 0.6
+        },
+        {
+          "from": "s11.beden.u02.k02",
+          "to": "s11.beden.u02.k03",
+          "weight": 0.6
+        },
+        {
+          "from": "s11.beden.u02.k03",
+          "to": "s11.beden.u02.k04",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "BES.11.2.1",
+          "metin": "Belirlenen takım mücadele sporunun özelleşmiş hareket becerilerini sergileyebilme"
+        },
+        {
+          "kod": "BES.11.2.2",
+          "metin": "Belirlenen takım mücadele sporunda taktik ve strateji geliştirebilme"
+        },
+        {
+          "kod": "BES.11.2.3",
+          "metin": "Belirlenen file/raket sporunun özelleşmiş hareket becerilerini sergileyebilme"
+        },
+        {
+          "kod": "BES.11.2.4",
+          "metin": "Belirlenen file/raket sporunda taktik ve strateji geliştirebilme"
+        }
+      ]
+    },
+    {
+      "id": "s11.beden.u03",
+      "sira": 3,
+      "ad": "SPOR KÜLTÜRÜ",
+      "konular": [
+        {
+          "id": "s11.beden.u03.k01",
+          "ad": "Olimpizmin toplumlar arası ilişkiye etkisini yorumlayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "BES.11.3.1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s11.beden.u03.k02",
+          "ad": "Geleneksel Türk sporları hakkında bilgi toplayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "BES.11.3.2"
+          ],
+          "kazanim_indeksi": 1
+        },
+        {
+          "id": "s11.beden.u03.k03",
+          "ad": "E-spor ile modern sporu karşılaştırabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "BES.11.3.3"
+          ],
+          "kazanim_indeksi": 2
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s11.beden.u03.k01",
+          "to": "s11.beden.u03.k02",
+          "weight": 0.6
+        },
+        {
+          "from": "s11.beden.u03.k02",
+          "to": "s11.beden.u03.k03",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "BES.11.3.1",
+          "metin": "Olimpizmin toplumlar arası ilişkiye etkisini yorumlayabilme"
+        },
+        {
+          "kod": "BES.11.3.2",
+          "metin": "Geleneksel Türk sporları hakkında bilgi toplayabilme"
+        },
+        {
+          "kod": "BES.11.3.3",
+          "metin": "E-spor ile modern sporu karşılaştırabilme"
+        }
+      ]
+    }
+  ],
+  "dis_onkosullar": [],
+  "not": "PDF metniyle eşleştirilen taslak. Konu sırası ve kapsamı öğretmen incelemesi bekliyor."
+}

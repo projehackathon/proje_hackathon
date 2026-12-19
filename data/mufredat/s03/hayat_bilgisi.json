@@ -1,0 +1,531 @@
+{
+  "schema_version": "1.0.0",
+  "sinif": 3,
+  "ders_id": "hayat_bilgisi",
+  "ders_adi": "Hayat Bilgisi",
+  "durum": "taslak_llm",
+  "program": {
+    "ad": "Hayat Bilgisi Dersi Öğretim Programı",
+    "kaynak_url": "https://tymm.meb.gov.tr/assets/pdf/hayat-bilgisi-dersi_20260902_111246_099.pdf"
+  },
+  "uniteler": [
+    {
+      "id": "s03.hayat_bilgisi.u01",
+      "sira": 1,
+      "ad": "BEN VE OKULUM",
+      "konular": [
+        {
+          "id": "s03.hayat_bilgisi.u01.k01",
+          "ad": "Güçlü ve gelişime açık olduğu alanlara karar verebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "HB.3.1.1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s03.hayat_bilgisi.u01.k02",
+          "ad": "Okuldaki hak ve sorumluluklarına uygun davranabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "HB.3.1.2"
+          ],
+          "kazanim_indeksi": 1
+        },
+        {
+          "id": "s03.hayat_bilgisi.u01.k03",
+          "ad": "Çocuk haklarını tanıtmak için fikirlerini eyleme dönüştürebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "HB.3.1.3"
+          ],
+          "kazanim_indeksi": 2
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s03.hayat_bilgisi.u01.k01",
+          "to": "s03.hayat_bilgisi.u01.k02",
+          "weight": 0.6
+        },
+        {
+          "from": "s03.hayat_bilgisi.u01.k02",
+          "to": "s03.hayat_bilgisi.u01.k03",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "HB.3.1.1",
+          "metin": "Güçlü ve gelişime açık olduğu alanlara karar verebilme"
+        },
+        {
+          "kod": "HB.3.1.2",
+          "metin": "Okuldaki hak ve sorumluluklarına uygun davranabilme"
+        },
+        {
+          "kod": "HB.3.1.3",
+          "metin": "Çocuk haklarını tanıtmak için fikirlerini eyleme dönüştürebilme"
+        }
+      ]
+    },
+    {
+      "id": "s03.hayat_bilgisi.u02",
+      "sira": 2,
+      "ad": "SAĞLIĞIM VE GÜVENLİĞİM",
+      "konular": [
+        {
+          "id": "s03.hayat_bilgisi.u02.k01",
+          "ad": "Sağlığını korumaya yönelik davranışlarını düzenleyebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "HB.3.2.1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s03.hayat_bilgisi.u02.k02",
+          "ad": "Güvenliğini tehdit eden bir durumla karşılaştığında yapılması gerekenleri sorgulayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "HB.3.2.2"
+          ],
+          "kazanim_indeksi": 1
+        },
+        {
+          "id": "s03.hayat_bilgisi.u02.k03",
+          "ad": "Trafik kurallarına uymanın önemine ilişkin özgün ürünler sentezleyebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "HB.3.2.3"
+          ],
+          "kazanim_indeksi": 2
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s03.hayat_bilgisi.u02.k01",
+          "to": "s03.hayat_bilgisi.u02.k02",
+          "weight": 0.6
+        },
+        {
+          "from": "s03.hayat_bilgisi.u02.k02",
+          "to": "s03.hayat_bilgisi.u02.k03",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "HB.3.2.1",
+          "metin": "Sağlığını korumaya yönelik davranışlarını düzenleyebilme"
+        },
+        {
+          "kod": "HB.3.2.2",
+          "metin": "Güvenliğini tehdit eden bir durumla karşılaştığında yapılması gerekenleri sorgulayabilme"
+        },
+        {
+          "kod": "HB.3.2.3",
+          "metin": "Trafik kurallarına uymanın önemine ilişkin özgün ürünler sentezleyebilme"
+        }
+      ]
+    },
+    {
+      "id": "s03.hayat_bilgisi.u03",
+      "sira": 3,
+      "ad": "AİLEM VE TOPLUM",
+      "konular": [
+        {
+          "id": "s03.hayat_bilgisi.u03.k01",
+          "ad": "Aile ve toplum arasındaki ilişkiyi çözümleyebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "HB.3.3.1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s03.hayat_bilgisi.u03.k02",
+          "ad": "Yardıma ihtiyacı olan bireylerin yaşamını kolaylaştırmak için fikirlerini eyleme dönüştürebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "HB.3.3.2"
+          ],
+          "kazanim_indeksi": 1
+        },
+        {
+          "id": "s03.hayat_bilgisi.u03.k03",
+          "ad": "Mesleklerin toplumsal yaşamdaki önemini yorumlayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "HB.3.3.3"
+          ],
+          "kazanim_indeksi": 2
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s03.hayat_bilgisi.u03.k01",
+          "to": "s03.hayat_bilgisi.u03.k02",
+          "weight": 0.6
+        },
+        {
+          "from": "s03.hayat_bilgisi.u03.k02",
+          "to": "s03.hayat_bilgisi.u03.k03",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "HB.3.3.1",
+          "metin": "Aile ve toplum arasındaki ilişkiyi çözümleyebilme"
+        },
+        {
+          "kod": "HB.3.3.2",
+          "metin": "Yardıma ihtiyacı olan bireylerin yaşamını kolaylaştırmak için fikirlerini eyleme dönüştürebilme"
+        },
+        {
+          "kod": "HB.3.3.3",
+          "metin": "Mesleklerin toplumsal yaşamdaki önemini yorumlayabilme"
+        }
+      ]
+    },
+    {
+      "id": "s03.hayat_bilgisi.u04",
+      "sira": 4,
+      "ad": "YAŞADIĞIM YER VE ÜLKEM",
+      "konular": [
+        {
+          "id": "s03.hayat_bilgisi.u04.k01",
+          "ad": "Yakın çevresindeki tarihî mekân ve doğal güzelliklerin korunmasının önemini fark edebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "HB.3.4.1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s03.hayat_bilgisi.u04.k02",
+          "ad": "Ülkemizin yönetim şekli ile ilgili kaynaklardan bilgi toplayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "HB.3.4.2"
+          ],
+          "kazanim_indeksi": 1
+        },
+        {
+          "id": "s03.hayat_bilgisi.u04.k03",
+          "ad": "Mustafa Kemal Atatürk’ün kişilik özelliklerini çözümleyebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "HB.3.4.3"
+          ],
+          "kazanim_indeksi": 2
+        },
+        {
+          "id": "s03.hayat_bilgisi.u04.k04",
+          "ad": "Millî birlik ve beraberliğimizin ülkemize katkılarını açıklayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "HB.3.4.4"
+          ],
+          "kazanim_indeksi": 3
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s03.hayat_bilgisi.u04.k01",
+          "to": "s03.hayat_bilgisi.u04.k02",
+          "weight": 0.6
+        },
+        {
+          "from": "s03.hayat_bilgisi.u04.k02",
+          "to": "s03.hayat_bilgisi.u04.k03",
+          "weight": 0.6
+        },
+        {
+          "from": "s03.hayat_bilgisi.u04.k03",
+          "to": "s03.hayat_bilgisi.u04.k04",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "HB.3.4.1",
+          "metin": "Yakın çevresindeki tarihî mekân ve doğal güzelliklerin korunmasının önemini fark edebilme"
+        },
+        {
+          "kod": "HB.3.4.2",
+          "metin": "Ülkemizin yönetim şekli ile ilgili kaynaklardan bilgi toplayabilme"
+        },
+        {
+          "kod": "HB.3.4.3",
+          "metin": "Mustafa Kemal Atatürk’ün kişilik özelliklerini çözümleyebilme"
+        },
+        {
+          "kod": "HB.3.4.4",
+          "metin": "Millî birlik ve beraberliğimizin ülkemize katkılarını açıklayabilme"
+        }
+      ]
+    },
+    {
+      "id": "s03.hayat_bilgisi.u05",
+      "sira": 5,
+      "ad": "DOĞA VE ÇEVRE",
+      "konular": [
+        {
+          "id": "s03.hayat_bilgisi.u05.k01",
+          "ad": "Doğadaki varlıkların insan yaşamı için önemini yorumlayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "HB.3.5.1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s03.hayat_bilgisi.u05.k02",
+          "ad": "Krokiyi kullanarak bulunduğu yerin konumunu algılayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "HB.3.5.2"
+          ],
+          "kazanim_indeksi": 1
+        },
+        {
+          "id": "s03.hayat_bilgisi.u05.k03",
+          "ad": "Afetlere yönelik yapılması gerekenleri sınıflandırabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "HB.3.5.3"
+          ],
+          "kazanim_indeksi": 2
+        },
+        {
+          "id": "s03.hayat_bilgisi.u05.k04",
+          "ad": "Çevresel sürdürülebilirliğe yönelik kaynaklardan bilgi toplayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "HB.3.5.4"
+          ],
+          "kazanim_indeksi": 3
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s03.hayat_bilgisi.u05.k01",
+          "to": "s03.hayat_bilgisi.u05.k02",
+          "weight": 0.6
+        },
+        {
+          "from": "s03.hayat_bilgisi.u05.k02",
+          "to": "s03.hayat_bilgisi.u05.k03",
+          "weight": 0.6
+        },
+        {
+          "from": "s03.hayat_bilgisi.u05.k03",
+          "to": "s03.hayat_bilgisi.u05.k04",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "HB.3.5.1",
+          "metin": "Doğadaki varlıkların insan yaşamı için önemini yorumlayabilme"
+        },
+        {
+          "kod": "HB.3.5.2",
+          "metin": "Krokiyi kullanarak bulunduğu yerin konumunu algılayabilme"
+        },
+        {
+          "kod": "HB.3.5.3",
+          "metin": "Afetlere yönelik yapılması gerekenleri sınıflandırabilme"
+        },
+        {
+          "kod": "HB.3.5.4",
+          "metin": "Çevresel sürdürülebilirliğe yönelik kaynaklardan bilgi toplayabilme"
+        }
+      ]
+    },
+    {
+      "id": "s03.hayat_bilgisi.u06",
+      "sira": 6,
+      "ad": "BİLİM, TEKNOLOJİ VE SANAT",
+      "konular": [
+        {
+          "id": "s03.hayat_bilgisi.u06.k01",
+          "ad": "Bilimsel gelişmelerin günlük yaşama etkisini yorumlayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "HB.3.6.1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s03.hayat_bilgisi.u06.k02",
+          "ad": "Teknolojik gelişmelerin günlük yaşama etkisini çözümleyebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "HB.3.6.2"
+          ],
+          "kazanim_indeksi": 1
+        },
+        {
+          "id": "s03.hayat_bilgisi.u06.k03",
+          "ad": "Sanatçıların sanata katkılarına yönelik kaynaklardan bilgi toplayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "HB.3.6.3"
+          ],
+          "kazanim_indeksi": 2
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s03.hayat_bilgisi.u06.k01",
+          "to": "s03.hayat_bilgisi.u06.k02",
+          "weight": 0.6
+        },
+        {
+          "from": "s03.hayat_bilgisi.u06.k02",
+          "to": "s03.hayat_bilgisi.u06.k03",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "HB.3.6.1",
+          "metin": "Bilimsel gelişmelerin günlük yaşama etkisini yorumlayabilme"
+        },
+        {
+          "kod": "HB.3.6.2",
+          "metin": "Teknolojik gelişmelerin günlük yaşama etkisini çözümleyebilme"
+        },
+        {
+          "kod": "HB.3.6.3",
+          "metin": "Sanatçıların sanata katkılarına yönelik kaynaklardan bilgi toplayabilme"
+        }
+      ]
+    }
+  ],
+  "dis_onkosullar": [],
+  "not": "PDF metniyle eşleştirilen taslak. Konu sırası ve kapsamı öğretmen incelemesi bekliyor."
+}

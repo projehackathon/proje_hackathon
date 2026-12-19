@@ -1,0 +1,387 @@
+{
+  "schema_version": "1.0.0",
+  "sinif": 3,
+  "ders_id": "beden_oyun",
+  "ders_adi": "Beden Eğitimi ve Oyun",
+  "durum": "taslak_llm",
+  "program": {
+    "ad": "Beden Eğitimi ve Oyun Dersi Öğretim Programı",
+    "kaynak_url": "https://tymm.meb.gov.tr/assets/pdf/beden-egitimi-ve-oyun-programi.pdf"
+  },
+  "uniteler": [
+    {
+      "id": "s03.beden_oyun.u01",
+      "sira": 1,
+      "ad": "İŞ BIRLIKLI OYUNLARLA HAREKET EDIYORUM",
+      "konular": [
+        {
+          "id": "s03.beden_oyun.u01.k01",
+          "ad": "İş birlikli oyunlarda adil oyun anlayışına uygun davranabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "BEO.3.1.1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s03.beden_oyun.u01.k02",
+          "ad": "İş birlikli oyunlarda birleştirilmiş hareket becerilerini sergileyebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "BEO.3.1.2"
+          ],
+          "kazanim_indeksi": 1
+        },
+        {
+          "id": "s03.beden_oyun.u01.k03",
+          "ad": "İş birlikli oyunlarda taktik ve strateji geliştirebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "BEO.3.1.3"
+          ],
+          "kazanim_indeksi": 2
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s03.beden_oyun.u01.k01",
+          "to": "s03.beden_oyun.u01.k02",
+          "weight": 0.6
+        },
+        {
+          "from": "s03.beden_oyun.u01.k02",
+          "to": "s03.beden_oyun.u01.k03",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "BEO.3.1.1",
+          "metin": "İş birlikli oyunlarda adil oyun anlayışına uygun davranabilme"
+        },
+        {
+          "kod": "BEO.3.1.2",
+          "metin": "İş birlikli oyunlarda birleştirilmiş hareket becerilerini sergileyebilme"
+        },
+        {
+          "kod": "BEO.3.1.3",
+          "metin": "İş birlikli oyunlarda taktik ve strateji geliştirebilme"
+        }
+      ]
+    },
+    {
+      "id": "s03.beden_oyun.u02",
+      "sira": 2,
+      "ad": "OYUNUN KURALLARINI YENIDEN OLUŞTURUYORUM",
+      "konular": [
+        {
+          "id": "s03.beden_oyun.u02.k01",
+          "ad": "Oyunlarda birleştirilmiş hareket becerilerini sergileyebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "BEO.3.2.1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s03.beden_oyun.u02.k02",
+          "ad": "Oyunun kurallarını yeniden belirleyebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "BEO.3.2.2"
+          ],
+          "kazanim_indeksi": 1
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s03.beden_oyun.u02.k01",
+          "to": "s03.beden_oyun.u02.k02",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "BEO.3.2.1",
+          "metin": "Oyunlarda birleştirilmiş hareket becerilerini sergileyebilme"
+        },
+        {
+          "kod": "BEO.3.2.2",
+          "metin": "Oyunun kurallarını yeniden belirleyebilme"
+        }
+      ]
+    },
+    {
+      "id": "s03.beden_oyun.u03",
+      "sira": 3,
+      "ad": "FARKLI RITIMLERLE HAREKET EDIYORUM",
+      "konular": [
+        {
+          "id": "s03.beden_oyun.u03.k01",
+          "ad": "Farklı tempodaki müziğe uygun hareket edebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "BEO.3.3.1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s03.beden_oyun.u03.k02",
+          "ad": "Eşle veya grupla ritmik hareket edebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "BEO.3.3.2"
+          ],
+          "kazanim_indeksi": 1
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s03.beden_oyun.u03.k01",
+          "to": "s03.beden_oyun.u03.k02",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "BEO.3.3.1",
+          "metin": "Farklı tempodaki müziğe uygun hareket edebilme"
+        },
+        {
+          "kod": "BEO.3.3.2",
+          "metin": "Eşle veya grupla ritmik hareket edebilme"
+        }
+      ]
+    },
+    {
+      "id": "s03.beden_oyun.u04",
+      "sira": 4,
+      "ad": "SAĞLIĞIM İÇIN FIZIKSEL AKTIVITEYE KATILIYORUM",
+      "konular": [
+        {
+          "id": "s03.beden_oyun.u04.k01",
+          "ad": "Fiziksel Aktivite sırasında vücudunda meydana gelen değişimleri sorgulayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "BEO.3.4.1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s03.beden_oyun.u04.k02",
+          "ad": "Fiziksel hareketsizliğin sonuçlarını açıklayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "BEO.3.4.2"
+          ],
+          "kazanim_indeksi": 1
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s03.beden_oyun.u04.k01",
+          "to": "s03.beden_oyun.u04.k02",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "BEO.3.4.1",
+          "metin": "Fiziksel Aktivite sırasında vücudunda meydana gelen değişimleri sorgulayabilme"
+        },
+        {
+          "kod": "BEO.3.4.2",
+          "metin": "Fiziksel hareketsizliğin sonuçlarını açıklayabilme"
+        }
+      ]
+    },
+    {
+      "id": "s03.beden_oyun.u05",
+      "sira": 5,
+      "ad": "HAREKET EDEREK ÇEVREMI KEŞFEDIYORUM",
+      "konular": [
+        {
+          "id": "s03.beden_oyun.u05.k01",
+          "ad": "Fiziksel aktiviteye katılabileceği farklı çevreleri belirleyebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "BEO.3.5.1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s03.beden_oyun.u05.k02",
+          "ad": "Farklı çevre koşullarında fiziksel aktiviteye katılabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "BEO.3.5.2"
+          ],
+          "kazanim_indeksi": 1
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s03.beden_oyun.u05.k01",
+          "to": "s03.beden_oyun.u05.k02",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "BEO.3.5.1",
+          "metin": "Fiziksel aktiviteye katılabileceği farklı çevreleri belirleyebilme"
+        },
+        {
+          "kod": "BEO.3.5.2",
+          "metin": "Farklı çevre koşullarında fiziksel aktiviteye katılabilme"
+        }
+      ]
+    },
+    {
+      "id": "s03.beden_oyun.u06",
+      "sira": 6,
+      "ad": "KÜLTÜREL BIRIKIMLERIMIZ VE GELENEKSEL OYUNLAR",
+      "konular": [
+        {
+          "id": "s03.beden_oyun.u06.k01",
+          "ad": "Geleneksel çocuk oyunlarında hareket becerilerini sergileyebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "BEO.3.6.1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s03.beden_oyun.u06.k02",
+          "ad": "Başarılı Türk sporcuları tanıyabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "BEO.3.6.2"
+          ],
+          "kazanim_indeksi": 1
+        },
+        {
+          "id": "s03.beden_oyun.u06.k03",
+          "ad": "Mustafa Kemal Atatürk’ün ilgilendiği sporları açıklayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "BEO.3.6.3"
+          ],
+          "kazanim_indeksi": 2
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s03.beden_oyun.u06.k01",
+          "to": "s03.beden_oyun.u06.k02",
+          "weight": 0.6
+        },
+        {
+          "from": "s03.beden_oyun.u06.k02",
+          "to": "s03.beden_oyun.u06.k03",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "BEO.3.6.1",
+          "metin": "Geleneksel çocuk oyunlarında hareket becerilerini sergileyebilme"
+        },
+        {
+          "kod": "BEO.3.6.2",
+          "metin": "Başarılı Türk sporcuları tanıyabilme"
+        },
+        {
+          "kod": "BEO.3.6.3",
+          "metin": "Mustafa Kemal Atatürk’ün ilgilendiği sporları açıklayabilme"
+        }
+      ]
+    }
+  ],
+  "dis_onkosullar": [],
+  "not": "PDF metniyle eşleştirilen taslak. Konu sırası ve kapsamı öğretmen incelemesi bekliyor."
+}

@@ -48,3 +48,22 @@ def test_reject_fabrications(capsys):
     (unit,) = m.verified([m.Unit(ad="Test", kazanimlar=rows)], source)
     assert [r.kod for r in unit.kazanimlar] == ["F.8.1.1", None]
     assert "Kuşları" in capsys.readouterr().err
+
+
+def test_batch_resumes_without_network(tmp_path, monkeypatch):
+    import toplu_aktar as batch
+    from unittest.mock import Mock
+
+    rows = [
+        dict(sinif=g, ders_id="fen", ders_adi="Fen", pdf="url", zorunlu=True)
+        for g in (5, 6)
+    ]
+    fetch = Mock(return_value="Kaynak metin.")
+    monkeypatch.setattr(batch, "extract", fetch)
+    unit = m.Unit(
+        ad="Test", kazanimlar=[m.Outcome(kod=None, metin="Kaynak metin.", konu="Test")]
+    )
+    monkeypatch.setattr(batch, "structure", lambda *args: [unit])
+    assert not batch.batch(rows, tmp_path)
+    assert not batch.batch(rows, tmp_path)
+    fetch.assert_called_once()

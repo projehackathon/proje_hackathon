@@ -1,0 +1,369 @@
+{
+  "schema_version": "1.0.0",
+  "sinif": 12,
+  "ders_id": "inkilap",
+  "ders_adi": "T.C. İnkılap Tarihi ve Atatürkçülük",
+  "durum": "taslak_llm",
+  "program": {
+    "ad": "T.C. İnkılap Tarihi ve Atatürkçülük Dersi Öğretim Programı",
+    "kaynak_url": "https://tymm.meb.gov.tr/assets/pdf/tc-inkilap-tarihi-ve-ataturkculuk-dersi_20260819_143332_827.pdf"
+  },
+  "uniteler": [
+    {
+      "id": "s12.inkilap.u01",
+      "sira": 1,
+      "ad": "MODERN TÜRK DEVLETİNİN DOĞUŞU",
+      "konular": [
+        {
+          "id": "s12.inkilap.u01.k01",
+          "ad": "Mustafa Kemal Paşa’nın kişilik özelliklerinin oluşmasında etkili olan unsurları çözümleyebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "İTA.12.1.1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s12.inkilap.u01.k02",
+          "ad": "Millî Mücadele’nin hazırlık sürecinde yaşanan olaylara ilişkin bakış açısı geliştirebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "İTA.12.1.2"
+          ],
+          "kazanim_indeksi": 1
+        },
+        {
+          "id": "s12.inkilap.u01.k03",
+          "ad": "Millî Mücadele Dönemi’ndeki siyasi ve askerî gelişmelerin yeni Türk devletinin kuruluşuna etkilerini değerlendirebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "İTA.12.1.3"
+          ],
+          "kazanim_indeksi": 2
+        },
+        {
+          "id": "s12.inkilap.u01.k04",
+          "ad": "Atatürk Dönemi’nde meydana gelen iç siyasi gelişmelerin yeni Türk devletinin kurumsallaşmasındaki rolüne ilişkin özgün ürün üretebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "İTA.12.1.4"
+          ],
+          "kazanim_indeksi": 3
+        },
+        {
+          "id": "s12.inkilap.u01.k05",
+          "ad": "Atatürk Dönemi’nde meydana gelen dış siyasi gelişmeleri yeni devletin öncelikleri açısından karşılaştırabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "İTA.12.1.5"
+          ],
+          "kazanim_indeksi": 4
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s12.inkilap.u01.k01",
+          "to": "s12.inkilap.u01.k02",
+          "weight": 0.6
+        },
+        {
+          "from": "s12.inkilap.u01.k02",
+          "to": "s12.inkilap.u01.k03",
+          "weight": 0.6
+        },
+        {
+          "from": "s12.inkilap.u01.k03",
+          "to": "s12.inkilap.u01.k04",
+          "weight": 0.6
+        },
+        {
+          "from": "s12.inkilap.u01.k04",
+          "to": "s12.inkilap.u01.k05",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "İTA.12.1.1",
+          "metin": "Mustafa Kemal Paşa’nın kişilik özelliklerinin oluşmasında etkili olan unsurları çözümleyebilme"
+        },
+        {
+          "kod": "İTA.12.1.2",
+          "metin": "Millî Mücadele’nin hazırlık sürecinde yaşanan olaylara ilişkin bakış açısı geliştirebilme"
+        },
+        {
+          "kod": "İTA.12.1.3",
+          "metin": "Millî Mücadele Dönemi’ndeki siyasi ve askerî gelişmelerin yeni Türk devletinin kuruluşuna etkilerini değerlendirebilme"
+        },
+        {
+          "kod": "İTA.12.1.4",
+          "metin": "Atatürk Dönemi’nde meydana gelen iç siyasi gelişmelerin yeni Türk devletinin kurumsallaşmasındaki rolüne ilişkin özgün ürün üretebilme"
+        },
+        {
+          "kod": "İTA.12.1.5",
+          "metin": "Atatürk Dönemi’nde meydana gelen dış siyasi gelişmeleri yeni devletin öncelikleri açısından karşılaştırabilme"
+        }
+      ]
+    },
+    {
+      "id": "s12.inkilap.u02",
+      "sira": 2,
+      "ad": "TÜRK İNKILABI VE ATATÜRKÇÜLÜK",
+      "konular": [
+        {
+          "id": "s12.inkilap.u02.k01",
+          "ad": "Türk modernleşmesi çerçevesinde Atatürk Dönemi’nde siyasi alanda yapılan inkılapları neden ve sonuçlarıyla yorumlayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "İTA.12.2.1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s12.inkilap.u02.k02",
+          "ad": "Türk modernleşmesi çerçevesinde Atatürk Dönemi’nde toplumsal alan ile hukuk ve sağlıkta yapılan inkılapları günlük yaşama etkisi açısından değerlendirebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "İTA.12.2.2"
+          ],
+          "kazanim_indeksi": 1
+        },
+        {
+          "id": "s12.inkilap.u02.k03",
+          "ad": "Türk modernleşmesi çerçevesinde Atatürk Dönemi’ndeki devletçi politika anlayışının ekonomi alanında yapılan inkılaplara etkisini sorgulayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "İTA.12.2.3"
+          ],
+          "kazanim_indeksi": 2
+        },
+        {
+          "id": "s12.inkilap.u02.k04",
+          "ad": "Türk modernleşmesi çerçevesinde Atatürk Dönemi’nde eğitim, bilim ve kültür alanlarında yapılan inkılapları değişim ve süreklilik açısından karşılaştırabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "İTA.12.2.4"
+          ],
+          "kazanim_indeksi": 3
+        },
+        {
+          "id": "s12.inkilap.u02.k05",
+          "ad": "Türk modernleşmesinin Atatürk ilkelerinin oluşumuna etkisini yorumlayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "İTA.12.2.5"
+          ],
+          "kazanim_indeksi": 4
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s12.inkilap.u02.k01",
+          "to": "s12.inkilap.u02.k02",
+          "weight": 0.6
+        },
+        {
+          "from": "s12.inkilap.u02.k02",
+          "to": "s12.inkilap.u02.k03",
+          "weight": 0.6
+        },
+        {
+          "from": "s12.inkilap.u02.k03",
+          "to": "s12.inkilap.u02.k04",
+          "weight": 0.6
+        },
+        {
+          "from": "s12.inkilap.u02.k04",
+          "to": "s12.inkilap.u02.k05",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "İTA.12.2.1",
+          "metin": "Türk modernleşmesi çerçevesinde Atatürk Dönemi’nde siyasi alanda yapılan inkılapları neden ve sonuçlarıyla yorumlayabilme"
+        },
+        {
+          "kod": "İTA.12.2.2",
+          "metin": "Türk modernleşmesi çerçevesinde Atatürk Dönemi’nde toplumsal alan ile hukuk ve sağlıkta yapılan inkılapları günlük yaşama etkisi açısından değerlendirebilme"
+        },
+        {
+          "kod": "İTA.12.2.3",
+          "metin": "Türk modernleşmesi çerçevesinde Atatürk Dönemi’ndeki devletçi politika anlayışının ekonomi alanında yapılan inkılaplara etkisini sorgulayabilme"
+        },
+        {
+          "kod": "İTA.12.2.4",
+          "metin": "Türk modernleşmesi çerçevesinde Atatürk Dönemi’nde eğitim, bilim ve kültür alanlarında yapılan inkılapları değişim ve süreklilik açısından karşılaştırabilme"
+        },
+        {
+          "kod": "İTA.12.2.5",
+          "metin": "Türk modernleşmesinin Atatürk ilkelerinin oluşumuna etkisini yorumlayabilme"
+        }
+      ]
+    },
+    {
+      "id": "s12.inkilap.u03",
+      "sira": 3,
+      "ad": "II. DÜNYA SAVAŞI’NDAN KÜRESELLEŞME SÜRECİNE TÜRKİYE",
+      "konular": [
+        {
+          "id": "s12.inkilap.u03.k01",
+          "ad": "Soğuk Savaş Dönemi’nin başlangıcından itibaren Türkiye’nin dış politikasındaki değişim ve sürekliliği neden ve sonuçlarıyla yorumlayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "İTA.12.3.3"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s12.inkilap.u03.k02",
+          "ad": "Soğuk Savaş Dönemi’nin başlangıcından itibaren Türkiye’de meydana gelen siyasi gelişmelerin demokratikleşme sürecine etkilerini yorumlayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "İTA.12.3.4"
+          ],
+          "kazanim_indeksi": 1
+        },
+        {
+          "id": "s12.inkilap.u03.k03",
+          "ad": "Soğuk Savaş Dönemi’nin başlangıcından itibaren Türkiye’deki sosyal ve ekonomik gelişmeleri toplumsal etkileri açısından değerlendirebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "İTA.12.3.5"
+          ],
+          "kazanim_indeksi": 2
+        },
+        {
+          "id": "s12.inkilap.u03.k04",
+          "ad": "Soğuk Savaş Dönemi’nin başlangıcından itibaren Türkiye’de bilim, teknoloji, kültür, eğitim ve spor alanlarında yaşanan gelişmelere ilişkin oluşturduğu özgün ürünleri paylaşabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "İTA.12.3.6"
+          ],
+          "kazanim_indeksi": 3
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s12.inkilap.u03.k01",
+          "to": "s12.inkilap.u03.k02",
+          "weight": 0.6
+        },
+        {
+          "from": "s12.inkilap.u03.k02",
+          "to": "s12.inkilap.u03.k03",
+          "weight": 0.6
+        },
+        {
+          "from": "s12.inkilap.u03.k03",
+          "to": "s12.inkilap.u03.k04",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "İTA.12.3.3",
+          "metin": "Soğuk Savaş Dönemi’nin başlangıcından itibaren Türkiye’nin dış politikasındaki değişim ve sürekliliği neden ve sonuçlarıyla yorumlayabilme"
+        },
+        {
+          "kod": "İTA.12.3.4",
+          "metin": "Soğuk Savaş Dönemi’nin başlangıcından itibaren Türkiye’de meydana gelen siyasi gelişmelerin demokratikleşme sürecine etkilerini yorumlayabilme"
+        },
+        {
+          "kod": "İTA.12.3.5",
+          "metin": "Soğuk Savaş Dönemi’nin başlangıcından itibaren Türkiye’deki sosyal ve ekonomik gelişmeleri toplumsal etkileri açısından değerlendirebilme"
+        },
+        {
+          "kod": "İTA.12.3.6",
+          "metin": "Soğuk Savaş Dönemi’nin başlangıcından itibaren Türkiye’de bilim, teknoloji, kültür, eğitim ve spor alanlarında yaşanan gelişmelere ilişkin oluşturduğu özgün ürünleri paylaşabilme"
+        }
+      ]
+    }
+  ],
+  "dis_onkosullar": [],
+  "not": "PDF metniyle eşleştirilen taslak. Konu sırası ve kapsamı öğretmen incelemesi bekliyor."
+}

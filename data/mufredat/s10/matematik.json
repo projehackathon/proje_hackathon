@@ -1,0 +1,537 @@
+{
+  "schema_version": "1.0.0",
+  "sinif": 10,
+  "ders_id": "matematik",
+  "ders_adi": "Matematik",
+  "durum": "taslak_llm",
+  "program": {
+    "ad": "Matematik Dersi Öğretim Programı",
+    "kaynak_url": "https://tymm.meb.gov.tr/assets/pdf/matematik-dersi_20260819_143102_154.pdf"
+  },
+  "uniteler": [
+    {
+      "id": "s10.matematik.u01",
+      "sira": 1,
+      "ad": "GEOMETRİK ŞEKİLLER",
+      "konular": [
+        {
+          "id": "s10.matematik.u01.k01",
+          "ad": "Dik üçgende trigonometrik oranlara (sinüs, kosinüs, tanjant, kotanjant) ve trigonometrik özdeşliklere ilişkin çıkarım yapabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "MAT.10.1.1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s10.matematik.u01.k02",
+          "ad": "Üçgenin yardımcı elemanlarının özellikleri ile ilgili çıkarım yapabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "MAT.10.1.2"
+          ],
+          "kazanim_indeksi": 1
+        },
+        {
+          "id": "s10.matematik.u01.k03",
+          "ad": "Üçgenin bir kenarı ve o kenara ait yüksekliğinin değişimine bağlı olarak alanının değişimine ilişkin çıkarım yapabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "MAT.10.1.3"
+          ],
+          "kazanim_indeksi": 2
+        },
+        {
+          "id": "s10.matematik.u01.k04",
+          "ad": "Sinüs ve kosinüs teoremlerini doğrulayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "MAT.10.1.4"
+          ],
+          "kazanim_indeksi": 3
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s10.matematik.u01.k01",
+          "to": "s10.matematik.u01.k02",
+          "weight": 0.6
+        },
+        {
+          "from": "s10.matematik.u01.k02",
+          "to": "s10.matematik.u01.k03",
+          "weight": 0.6
+        },
+        {
+          "from": "s10.matematik.u01.k03",
+          "to": "s10.matematik.u01.k04",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "MAT.10.1.1",
+          "metin": "Dik üçgende trigonometrik oranlara (sinüs, kosinüs, tanjant, kotanjant) ve trigonometrik özdeşliklere ilişkin çıkarım yapabilme"
+        },
+        {
+          "kod": "MAT.10.1.2",
+          "metin": "Üçgenin yardımcı elemanlarının özellikleri ile ilgili çıkarım yapabilme"
+        },
+        {
+          "kod": "MAT.10.1.3",
+          "metin": "Üçgenin bir kenarı ve o kenara ait yüksekliğinin değişimine bağlı olarak alanının değişimine ilişkin çıkarım yapabilme"
+        },
+        {
+          "kod": "MAT.10.1.4",
+          "metin": "Sinüs ve kosinüs teoremlerini doğrulayabilme"
+        }
+      ]
+    },
+    {
+      "id": "s10.matematik.u02",
+      "sira": 2,
+      "ad": "İSTATİSTİKSEL ARAŞTIRMA SÜRECİ",
+      "konular": [
+        {
+          "id": "s10.matematik.u02.k01",
+          "ad": "İki kategorik değişkenli veri ile çalışabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "MAT.10.2.1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s10.matematik.u02.k02",
+          "ad": "Başkaları tarafından oluşturulan iki kategorik değişkenli verilerin ilişkililiğine dayalı istatistiksel sonuç veya yorumları tartışabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "MAT.10.2.2"
+          ],
+          "kazanim_indeksi": 1
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s10.matematik.u02.k01",
+          "to": "s10.matematik.u02.k02",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "MAT.10.2.1",
+          "metin": "İki kategorik değişkenli veri ile çalışabilme"
+        },
+        {
+          "kod": "MAT.10.2.2",
+          "metin": "Başkaları tarafından oluşturulan iki kategorik değişkenli verilerin ilişkililiğine dayalı istatistiksel sonuç veya yorumları tartışabilme"
+        }
+      ]
+    },
+    {
+      "id": "s10.matematik.u03",
+      "sira": 3,
+      "ad": "SAYILAR",
+      "konular": [
+        {
+          "id": "s10.matematik.u03.k01",
+          "ad": "Bir doğal sayı ile asal çarpanları ve bölenleri arasındaki ilişkilere dair çıkarım yapabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "MAT.10.3.1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s10.matematik.u03.k02",
+          "ad": "Birden çok doğal sayının ortak bölenleriyle bunların en büyüğü ve ortak katlarıyla bunların en küçüğü arasındaki ilişkilere dair muhakeme yapabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "MAT.10.3.2"
+          ],
+          "kazanim_indeksi": 1
+        },
+        {
+          "id": "s10.matematik.u03.k03",
+          "ad": "Bir doğal sayının belirli doğal sayılara bölümünden kalanlarına dair muhakeme yapabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "MAT.10.3.3"
+          ],
+          "kazanim_indeksi": 2
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s10.matematik.u03.k01",
+          "to": "s10.matematik.u03.k02",
+          "weight": 0.6
+        },
+        {
+          "from": "s10.matematik.u03.k02",
+          "to": "s10.matematik.u03.k03",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "MAT.10.3.1",
+          "metin": "Bir doğal sayı ile asal çarpanları ve bölenleri arasındaki ilişkilere dair çıkarım yapabilme"
+        },
+        {
+          "kod": "MAT.10.3.2",
+          "metin": "Birden çok doğal sayının ortak bölenleriyle bunların en büyüğü ve ortak katlarıyla bunların en küçüğü arasındaki ilişkilere dair muhakeme yapabilme"
+        },
+        {
+          "kod": "MAT.10.3.3",
+          "metin": "Bir doğal sayının belirli doğal sayılara bölümünden kalanlarına dair muhakeme yapabilme"
+        }
+      ]
+    },
+    {
+      "id": "s10.matematik.u04",
+      "sira": 4,
+      "ad": "NİCELİKLER VE DEĞİŞİMLER",
+      "konular": [
+        {
+          "id": "s10.matematik.u04.k01",
+          "ad": "Gerçek sayılarda fonksiyon olma şartları ile gerçek sayılarda tanımlı fonksiyonların nitel özelliklerini matematiksel temsillerle değerlendirebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "MAT.10.4.1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s10.matematik.u04.k02",
+          "ad": "Gerçek sayılarda f(x) = x2 şeklinde tanımlı karesel referans fonksiyonun nitel özellikleri ile bu fonksiyondan türetilen (g(x) = a ∙ f(x ± r) ± k (a, r, k ∈ ℝ, a ≠ 0)) karesel fonksiyonların nitel özelliklerine ilişkin matematiksel muhakeme yapabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "MAT.10.4.2"
+          ],
+          "kazanim_indeksi": 1
+        },
+        {
+          "id": "s10.matematik.u04.k03",
+          "ad": "Gerçek sayılarda f(x) = x (x ≥ 0) şeklinde tanımlı karekök referans fonksiyonun nitel özellikleri ile bu fonksiyondan türetilen (g(x) = a ∙ f(x ± r) ± k (a, r, k ∈ ℝ, a ≠ 0)) karekök fonksiyonlarının nitel özelliklerine ilişkin matematiksel muhakeme yapabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "MAT.10.4.3"
+          ],
+          "kazanim_indeksi": 2
+        },
+        {
+          "id": "s10.matematik.u04.k04",
+          "ad": "Doğrusal, karesel, karekök ve rasyonel referans fonksiyonlar ile bu fonksiyonlardan türetilebilen fonksiyonların ters fonksiyonlarına dair çıkarım yapabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "MAT.10.4.5"
+          ],
+          "kazanim_indeksi": 3
+        },
+        {
+          "id": "s10.matematik.u04.k05",
+          "ad": "Doğrusal, karesel, karekök, rasyonel referans fonksiyonlar ve bunlardan türetilen fonksiyonlarla ifade edilebilen denklem ve eşitsizlikler içeren problemleri çözebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "MAT.10.4.6"
+          ],
+          "kazanim_indeksi": 4
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s10.matematik.u04.k01",
+          "to": "s10.matematik.u04.k02",
+          "weight": 0.6
+        },
+        {
+          "from": "s10.matematik.u04.k02",
+          "to": "s10.matematik.u04.k03",
+          "weight": 0.6
+        },
+        {
+          "from": "s10.matematik.u04.k03",
+          "to": "s10.matematik.u04.k04",
+          "weight": 0.6
+        },
+        {
+          "from": "s10.matematik.u04.k04",
+          "to": "s10.matematik.u04.k05",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "MAT.10.4.1",
+          "metin": "Gerçek sayılarda fonksiyon olma şartları ile gerçek sayılarda tanımlı fonksiyonların nitel özelliklerini matematiksel temsillerle değerlendirebilme"
+        },
+        {
+          "kod": "MAT.10.4.2",
+          "metin": "Gerçek sayılarda f(x) = x2 şeklinde tanımlı karesel referans fonksiyonun nitel özellikleri ile bu fonksiyondan türetilen (g(x) = a ∙ f(x ± r) ± k (a, r, k ∈ ℝ, a ≠ 0)) karesel fonksiyonların nitel özelliklerine ilişkin matematiksel muhakeme yapabilme"
+        },
+        {
+          "kod": "MAT.10.4.3",
+          "metin": "Gerçek sayılarda f(x) = x (x ≥ 0) şeklinde tanımlı karekök referans fonksiyonun nitel özellikleri ile bu fonksiyondan türetilen (g(x) = a ∙ f(x ± r) ± k (a, r, k ∈ ℝ, a ≠ 0)) karekök fonksiyonlarının nitel özelliklerine ilişkin matematiksel muhakeme yapabilme"
+        },
+        {
+          "kod": "MAT.10.4.5",
+          "metin": "Doğrusal, karesel, karekök ve rasyonel referans fonksiyonlar ile bu fonksiyonlardan türetilebilen fonksiyonların ters fonksiyonlarına dair çıkarım yapabilme"
+        },
+        {
+          "kod": "MAT.10.4.6",
+          "metin": "Doğrusal, karesel, karekök, rasyonel referans fonksiyonlar ve bunlardan türetilen fonksiyonlarla ifade edilebilen denklem ve eşitsizlikler içeren problemleri çözebilme"
+        }
+      ]
+    },
+    {
+      "id": "s10.matematik.u05",
+      "sira": 5,
+      "ad": "SAYMA, ALGORİTMA VE BİLİŞİM",
+      "konular": [
+        {
+          "id": "s10.matematik.u05.k01",
+          "ad": "Sayma stratejileri kullanarak problem çözebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "MAT.10.5.1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s10.matematik.u05.k02",
+          "ad": "Cebirsel ve fonksiyonel işlemleri algoritmik bir dille yapılandırabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "MAT.10.5.2"
+          ],
+          "kazanim_indeksi": 1
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s10.matematik.u05.k01",
+          "to": "s10.matematik.u05.k02",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "MAT.10.5.1",
+          "metin": "Sayma stratejileri kullanarak problem çözebilme"
+        },
+        {
+          "kod": "MAT.10.5.2",
+          "metin": "Cebirsel ve fonksiyonel işlemleri algoritmik bir dille yapılandırabilme"
+        }
+      ]
+    },
+    {
+      "id": "s10.matematik.u06",
+      "sira": 6,
+      "ad": "ANALİTİK İNCELEME",
+      "konular": [
+        {
+          "id": "s10.matematik.u06.k01",
+          "ad": "Dik koordinat sisteminde iki nokta arasındaki uzaklık ve bir doğru parçasını belli oranda bölen noktanın koordinatlarıyla ilgili çıkarım yapabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "MAT.10.6.1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s10.matematik.u06.k02",
+          "ad": "Dik koordinat sistemini doğrunun özelliklerini incelemek ve doğru ile ilgili problemleri çözebilmek için uygun bir temsil aracı olarak kullanabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "MAT.10.6.2"
+          ],
+          "kazanim_indeksi": 1
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s10.matematik.u06.k01",
+          "to": "s10.matematik.u06.k02",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "MAT.10.6.1",
+          "metin": "Dik koordinat sisteminde iki nokta arasındaki uzaklık ve bir doğru parçasını belli oranda bölen noktanın koordinatlarıyla ilgili çıkarım yapabilme"
+        },
+        {
+          "kod": "MAT.10.6.2",
+          "metin": "Dik koordinat sistemini doğrunun özelliklerini incelemek ve doğru ile ilgili problemleri çözebilmek için uygun bir temsil aracı olarak kullanabilme"
+        }
+      ]
+    },
+    {
+      "id": "s10.matematik.u07",
+      "sira": 7,
+      "ad": "VERİDEN OLASILIĞA",
+      "konular": [
+        {
+          "id": "s10.matematik.u07.k01",
+          "ad": "Koşullu olasılık ile çıkarım yapabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "MAT.10.7.1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s10.matematik.u07.k02",
+          "ad": "Bir olayın gerçekleşmesinin diğer bir olayın meydana gelmesine bağlı olduğu durumların olasılığını mevcut bilgiye/veriye dayalı tahmin edebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "MAT.10.7.2"
+          ],
+          "kazanim_indeksi": 1
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s10.matematik.u07.k01",
+          "to": "s10.matematik.u07.k02",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "MAT.10.7.1",
+          "metin": "Koşullu olasılık ile çıkarım yapabilme"
+        },
+        {
+          "kod": "MAT.10.7.2",
+          "metin": "Bir olayın gerçekleşmesinin diğer bir olayın meydana gelmesine bağlı olduğu durumların olasılığını mevcut bilgiye/veriye dayalı tahmin edebilme"
+        }
+      ]
+    }
+  ],
+  "dis_onkosullar": [],
+  "not": "PDF metniyle eşleştirilen taslak. Konu sırası ve kapsamı öğretmen incelemesi bekliyor."
+}

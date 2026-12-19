@@ -1,0 +1,453 @@
+{
+  "schema_version": "1.0.0",
+  "sinif": 6,
+  "ders_id": "beden",
+  "ders_adi": "Beden Eğitimi ve Spor",
+  "durum": "taslak_llm",
+  "program": {
+    "ad": "Beden Eğitimi ve Spor Dersi Öğretim Programı",
+    "kaynak_url": "https://tymm.meb.gov.tr/assets/pdf/beden-egitimi-ve-spor-tegm.pdf"
+  },
+  "uniteler": [
+    {
+      "id": "s06.beden.u01",
+      "sira": 1,
+      "ad": "SAĞLIKLA İLGİLİ FİZİKSEL UYGUNLUK",
+      "konular": [
+        {
+          "id": "s06.beden.u01.k01",
+          "ad": "Sağlıkla ilgili fiziksel uygunluğu sağlayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "BES.6.1.1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s06.beden.u01.k02",
+          "ad": "Fiziksel uygunluk ve zindelik arasındaki ilişkiyi çözümleyebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "BES.6.1.2"
+          ],
+          "kazanim_indeksi": 1
+        },
+        {
+          "id": "s06.beden.u01.k03",
+          "ad": "Fiziksel aktivite sırasında meydana gelebilecek yaralanmalarda temel ilk yardım uygulamalarını sergileyebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "BES.6.1.3"
+          ],
+          "kazanim_indeksi": 2
+        },
+        {
+          "id": "s06.beden.u01.k04",
+          "ad": "Fiziksel aktiviteye katılımı destekleyen teknolojik araçları belirleyebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "BES.6.1.4"
+          ],
+          "kazanim_indeksi": 3
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s06.beden.u01.k01",
+          "to": "s06.beden.u01.k02",
+          "weight": 0.6
+        },
+        {
+          "from": "s06.beden.u01.k02",
+          "to": "s06.beden.u01.k03",
+          "weight": 0.6
+        },
+        {
+          "from": "s06.beden.u01.k03",
+          "to": "s06.beden.u01.k04",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "BES.6.1.1",
+          "metin": "Sağlıkla ilgili fiziksel uygunluğu sağlayabilme"
+        },
+        {
+          "kod": "BES.6.1.2",
+          "metin": "Fiziksel uygunluk ve zindelik arasındaki ilişkiyi çözümleyebilme"
+        },
+        {
+          "kod": "BES.6.1.3",
+          "metin": "Fiziksel aktivite sırasında meydana gelebilecek yaralanmalarda temel ilk yardım uygulamalarını sergileyebilme"
+        },
+        {
+          "kod": "BES.6.1.4",
+          "metin": "Fiziksel aktiviteye katılımı destekleyen teknolojik araçları belirleyebilme"
+        }
+      ]
+    },
+    {
+      "id": "s06.beden.u02",
+      "sira": 2,
+      "ad": "HEDEF OYUNLARI",
+      "konular": [
+        {
+          "id": "s06.beden.u02.k01",
+          "ad": "Hedef oyunlarına ilişkin hareket kavramlarını uygulayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "BES.6.2.1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s06.beden.u02.k02",
+          "ad": "Hedef oyunlarına ilişkin hareket becerilerini sergileyebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "BES.6.2.2"
+          ],
+          "kazanim_indeksi": 1
+        },
+        {
+          "id": "s06.beden.u02.k03",
+          "ad": "Hedef oyunlarına ilişkin taktik ve strateji geliştirebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "BES.6.2.3"
+          ],
+          "kazanim_indeksi": 2
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s06.beden.u02.k01",
+          "to": "s06.beden.u02.k02",
+          "weight": 0.6
+        },
+        {
+          "from": "s06.beden.u02.k02",
+          "to": "s06.beden.u02.k03",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "BES.6.2.1",
+          "metin": "Hedef oyunlarına ilişkin hareket kavramlarını uygulayabilme"
+        },
+        {
+          "kod": "BES.6.2.2",
+          "metin": "Hedef oyunlarına ilişkin hareket becerilerini sergileyebilme"
+        },
+        {
+          "kod": "BES.6.2.3",
+          "metin": "Hedef oyunlarına ilişkin taktik ve strateji geliştirebilme"
+        }
+      ]
+    },
+    {
+      "id": "s06.beden.u03",
+      "sira": 3,
+      "ad": "SPOR ENGEL TANIMAZ",
+      "konular": [
+        {
+          "id": "s06.beden.u03.k01",
+          "ad": "Engelli sporlarına ilişkin hareket kavramlarını uygulayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "BES.6.3.1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s06.beden.u03.k02",
+          "ad": "Engelli sporlarına ilişkin hareket becerilerini sergileyebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "BES.6.3.2"
+          ],
+          "kazanim_indeksi": 1
+        },
+        {
+          "id": "s06.beden.u03.k03",
+          "ad": "Engelli sporlarına ilişkin taktik ve strateji geliştirebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "BES.6.3.3"
+          ],
+          "kazanim_indeksi": 2
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s06.beden.u03.k01",
+          "to": "s06.beden.u03.k02",
+          "weight": 0.6
+        },
+        {
+          "from": "s06.beden.u03.k02",
+          "to": "s06.beden.u03.k03",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "BES.6.3.1",
+          "metin": "Engelli sporlarına ilişkin hareket kavramlarını uygulayabilme"
+        },
+        {
+          "kod": "BES.6.3.2",
+          "metin": "Engelli sporlarına ilişkin hareket becerilerini sergileyebilme"
+        },
+        {
+          "kod": "BES.6.3.3",
+          "metin": "Engelli sporlarına ilişkin taktik ve strateji geliştirebilme"
+        }
+      ]
+    },
+    {
+      "id": "s06.beden.u04",
+      "sira": 4,
+      "ad": "KÜLTÜREL BİRİKİMLERİMİZ VE OYUN",
+      "konular": [
+        {
+          "id": "s06.beden.u04.k01",
+          "ad": "Mustafa Kemal Atatürk’ün spora verdiği önemi yorumlayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "BES.6.4.1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s06.beden.u04.k02",
+          "ad": "Seçili halk oyununa ilişkin hareket becerilerini sergileyebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "BES.6.4.2"
+          ],
+          "kazanim_indeksi": 1
+        },
+        {
+          "id": "s06.beden.u04.k03",
+          "ad": "Geleneksel oyunlara ilişkin hareket becerilerini sergileyebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "BES.6.4.3"
+          ],
+          "kazanim_indeksi": 2
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s06.beden.u04.k01",
+          "to": "s06.beden.u04.k02",
+          "weight": 0.6
+        },
+        {
+          "from": "s06.beden.u04.k02",
+          "to": "s06.beden.u04.k03",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "BES.6.4.1",
+          "metin": "Mustafa Kemal Atatürk’ün spora verdiği önemi yorumlayabilme"
+        },
+        {
+          "kod": "BES.6.4.2",
+          "metin": "Seçili halk oyununa ilişkin hareket becerilerini sergileyebilme"
+        },
+        {
+          "kod": "BES.6.4.3",
+          "metin": "Geleneksel oyunlara ilişkin hareket becerilerini sergileyebilme"
+        }
+      ]
+    },
+    {
+      "id": "s06.beden.u05",
+      "sira": 5,
+      "ad": "HÜCUM OYUNLARI",
+      "konular": [
+        {
+          "id": "s06.beden.u05.k01",
+          "ad": "Hücum oyunlarında güvenli ortam oluşturabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "BES.6.5.1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s06.beden.u05.k02",
+          "ad": "Hücum oyunlarına ilişkin hareket kavramlarını uygulayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "BES.6.5.2"
+          ],
+          "kazanim_indeksi": 1
+        },
+        {
+          "id": "s06.beden.u05.k03",
+          "ad": "Hücum oyunlarına ilişkin hareket becerilerini sergileyebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "BES.6.5.3"
+          ],
+          "kazanim_indeksi": 2
+        },
+        {
+          "id": "s06.beden.u05.k04",
+          "ad": "Hücum oyunlarına ilişkin taktik ve strateji geliştirebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "BES.6.5.4"
+          ],
+          "kazanim_indeksi": 3
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s06.beden.u05.k01",
+          "to": "s06.beden.u05.k02",
+          "weight": 0.6
+        },
+        {
+          "from": "s06.beden.u05.k02",
+          "to": "s06.beden.u05.k03",
+          "weight": 0.6
+        },
+        {
+          "from": "s06.beden.u05.k03",
+          "to": "s06.beden.u05.k04",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "BES.6.5.1",
+          "metin": "Hücum oyunlarında güvenli ortam oluşturabilme"
+        },
+        {
+          "kod": "BES.6.5.2",
+          "metin": "Hücum oyunlarına ilişkin hareket kavramlarını uygulayabilme"
+        },
+        {
+          "kod": "BES.6.5.3",
+          "metin": "Hücum oyunlarına ilişkin hareket becerilerini sergileyebilme"
+        },
+        {
+          "kod": "BES.6.5.4",
+          "metin": "Hücum oyunlarına ilişkin taktik ve strateji geliştirebilme"
+        }
+      ]
+    }
+  ],
+  "dis_onkosullar": [],
+  "not": "PDF metniyle eşleştirilen taslak. Konu sırası ve kapsamı öğretmen incelemesi bekliyor."
+}

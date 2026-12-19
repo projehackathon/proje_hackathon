@@ -1,0 +1,318 @@
+{
+  "schema_version": "1.0.0",
+  "sinif": 2,
+  "ders_id": "gorsel_sanatlar",
+  "ders_adi": "Görsel Sanatlar",
+  "durum": "taslak_llm",
+  "program": {
+    "ad": "Görsel Sanatlar Dersi Öğretim Programı",
+    "kaynak_url": "https://tymm.meb.gov.tr/assets/pdf/gorsel-sanatlar-ogretim-programi-temel-egitim.pdf"
+  },
+  "uniteler": [
+    {
+      "id": "s02.gorsel_sanatlar.u01",
+      "sira": 1,
+      "ad": "HAYAT VE SANAT",
+      "konular": [
+        {
+          "id": "s02.gorsel_sanatlar.u01.k01",
+          "ad": "Çevresindeki nesnelerin ana renklerini, ara renklerini ve doğadaki tekrarlarını algılayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "GS.2.1.1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s02.gorsel_sanatlar.u01.k02",
+          "ad": "Renk ve biçim ilişkisini kurarak insan ve çevre bağlamındaki düşüncelerine yönelik sanatsal üretim yapabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "GS.2.1.2"
+          ],
+          "kazanim_indeksi": 1
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s02.gorsel_sanatlar.u01.k01",
+          "to": "s02.gorsel_sanatlar.u01.k02",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "GS.2.1.1",
+          "metin": "Çevresindeki nesnelerin ana renklerini, ara renklerini ve doğadaki tekrarlarını algılayabilme"
+        },
+        {
+          "kod": "GS.2.1.2",
+          "metin": "Renk ve biçim ilişkisini kurarak insan ve çevre bağlamındaki düşüncelerine yönelik sanatsal üretim yapabilme"
+        }
+      ]
+    },
+    {
+      "id": "s02.gorsel_sanatlar.u02",
+      "sira": 2,
+      "ad": "SANATIN GÖRSEL DİLİ",
+      "konular": [
+        {
+          "id": "s02.gorsel_sanatlar.u02.k01",
+          "ad": "Türk devletlerinin bayraklarındaki görsel mesajları okuyabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "GS.2.2.1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s02.gorsel_sanatlar.u02.k02",
+          "ad": "Millî kültüre ait motiflerle birim ve biçim ilişkisi kurarak sanatsal üretim yapabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "GS.2.2.2"
+          ],
+          "kazanim_indeksi": 1
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s02.gorsel_sanatlar.u02.k01",
+          "to": "s02.gorsel_sanatlar.u02.k02",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "GS.2.2.1",
+          "metin": "Türk devletlerinin bayraklarındaki görsel mesajları okuyabilme"
+        },
+        {
+          "kod": "GS.2.2.2",
+          "metin": "Millî kültüre ait motiflerle birim ve biçim ilişkisi kurarak sanatsal üretim yapabilme"
+        }
+      ]
+    },
+    {
+      "id": "s02.gorsel_sanatlar.u03",
+      "sira": 3,
+      "ad": "SANATÇILAR VE ESERLERİ",
+      "konular": [
+        {
+          "id": "s02.gorsel_sanatlar.u03.k01",
+          "ad": "Çağdaş Türk resim sanatında natürmort temalı eserleri inceleyebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "GS.2.3.1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s02.gorsel_sanatlar.u03.k02",
+          "ad": "Ana renkler, ara renkler ve biçim zıtlıklarıyla natürmort yapabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "GS.2.3.2"
+          ],
+          "kazanim_indeksi": 1
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s02.gorsel_sanatlar.u03.k01",
+          "to": "s02.gorsel_sanatlar.u03.k02",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "GS.2.3.1",
+          "metin": "Çağdaş Türk resim sanatında natürmort temalı eserleri inceleyebilme"
+        },
+        {
+          "kod": "GS.2.3.2",
+          "metin": "Ana renkler, ara renkler ve biçim zıtlıklarıyla natürmort yapabilme"
+        }
+      ]
+    },
+    {
+      "id": "s02.gorsel_sanatlar.u04",
+      "sira": 4,
+      "ad": "ÇİZİM VE GÖRSEL İFADE",
+      "konular": [
+        {
+          "id": "s02.gorsel_sanatlar.u04.k01",
+          "ad": "Farklı çizgi türlerini kullanarak doğa peyzajı yapabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "GS.2.4.1"
+          ],
+          "kazanim_indeksi": 0
+        }
+      ],
+      "onkosullar": [],
+      "kazanimlar": [
+        {
+          "kod": "GS.2.4.1",
+          "metin": "Farklı çizgi türlerini kullanarak doğa peyzajı yapabilme"
+        }
+      ]
+    },
+    {
+      "id": "s02.gorsel_sanatlar.u05",
+      "sira": 5,
+      "ad": "RENK VE ESTETİK",
+      "konular": [
+        {
+          "id": "s02.gorsel_sanatlar.u05.k01",
+          "ad": "Ana, ara renkleri ve farklı çizgi türlerini kullanarak kent peyzajı yapabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "GS.2.5.1"
+          ],
+          "kazanim_indeksi": 0
+        }
+      ],
+      "onkosullar": [],
+      "kazanimlar": [
+        {
+          "kod": "GS.2.5.1",
+          "metin": "Ana, ara renkleri ve farklı çizgi türlerini kullanarak kent peyzajı yapabilme"
+        }
+      ]
+    },
+    {
+      "id": "s02.gorsel_sanatlar.u06",
+      "sira": 6,
+      "ad": "MİLLÎ DEĞERLER VE SANAT",
+      "konular": [
+        {
+          "id": "s02.gorsel_sanatlar.u06.k01",
+          "ad": "Doğa ve vatan sevgisini ilişkilendirerek sanatsal üretim yapabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "GS.2.6.1"
+          ],
+          "kazanim_indeksi": 0
+        }
+      ],
+      "onkosullar": [],
+      "kazanimlar": [
+        {
+          "kod": "GS.2.6.1",
+          "metin": "Doğa ve vatan sevgisini ilişkilendirerek sanatsal üretim yapabilme"
+        }
+      ]
+    },
+    {
+      "id": "s02.gorsel_sanatlar.u07",
+      "sira": 7,
+      "ad": "MÜZE VE KÜLTÜR",
+      "konular": [
+        {
+          "id": "s02.gorsel_sanatlar.u07.k01",
+          "ad": "Oyuncak müzesi koleksiyonunu sınıflandırabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "GS.2.7.1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s02.gorsel_sanatlar.u07.k02",
+          "ad": "Okulunda oyuncak müzesi yapabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "GS.2.7.2"
+          ],
+          "kazanim_indeksi": 1
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s02.gorsel_sanatlar.u07.k01",
+          "to": "s02.gorsel_sanatlar.u07.k02",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "GS.2.7.1",
+          "metin": "Oyuncak müzesi koleksiyonunu sınıflandırabilme"
+        },
+        {
+          "kod": "GS.2.7.2",
+          "metin": "Okulunda oyuncak müzesi yapabilme"
+        }
+      ]
+    }
+  ],
+  "dis_onkosullar": [],
+  "not": "PDF metniyle eşleştirilen taslak. Konu sırası ve kapsamı öğretmen incelemesi bekliyor."
+}

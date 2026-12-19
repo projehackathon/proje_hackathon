@@ -1,0 +1,1311 @@
+{
+  "schema_version": "1.0.0",
+  "sinif": 9,
+  "ders_id": "edebiyat",
+  "ders_adi": "Türk Dili ve Edebiyatı",
+  "durum": "taslak_llm",
+  "program": {
+    "ad": "Türk Dili ve Edebiyatı Dersi Öğretim Programı",
+    "kaynak_url": "https://tymm.meb.gov.tr/assets/pdf/turk-dili-ve-edebiyati-dersi_20260819_143230_512.pdf"
+  },
+  "uniteler": [
+    {
+      "id": "s09.edebiyat.u01",
+      "sira": 1,
+      "ad": "SÖZÜN İNCELİĞİ",
+      "konular": [
+        {
+          "id": "s09.edebiyat.u01.k01",
+          "ad": "“Sözün İnceliği” temasında ele alınan metinlerde dinlemeyi/izlemeyi yönetebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TDE1.1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s09.edebiyat.u01.k02",
+          "ad": "“Sözün İnceliği” temasında ele alınan metinlerde anlam oluşturabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TDE1.2"
+          ],
+          "kazanim_indeksi": 1
+        },
+        {
+          "id": "s09.edebiyat.u01.k03",
+          "ad": "“Sözün İnceliği” temasında ele alınan metinlerde okumayı yönetebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TDE2.1"
+          ],
+          "kazanim_indeksi": 2
+        },
+        {
+          "id": "s09.edebiyat.u01.k04",
+          "ad": "“Sözün İnceliği” temasında ele alınan metinlerde anlam oluşturabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TDE2.2"
+          ],
+          "kazanim_indeksi": 3
+        },
+        {
+          "id": "s09.edebiyat.u01.k05",
+          "ad": "Söyleyişin inceliğini kullanarak akıcı bir konuşma süreci yönetebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TDE3.1"
+          ],
+          "kazanim_indeksi": 4
+        },
+        {
+          "id": "s09.edebiyat.u01.k06",
+          "ad": "Muhatabını ikna etmek için söyleyiş inceliklerine yer veren bir konuşma içeriği oluşturabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TDE3.2"
+          ],
+          "kazanim_indeksi": 5
+        },
+        {
+          "id": "s09.edebiyat.u01.k07",
+          "ad": "Muhatabını ikna etmek için söyleyiş inceliklerine yer veren bir konuşmada kural uygulayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TDE3.3"
+          ],
+          "kazanim_indeksi": 6
+        },
+        {
+          "id": "s09.edebiyat.u01.k08",
+          "ad": "Söyleyiş inceliğinin konuşmasına etkisiyle ilgili süreci değerlendirebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TDE3.4"
+          ],
+          "kazanim_indeksi": 7
+        },
+        {
+          "id": "s09.edebiyat.u01.k09",
+          "ad": "Edebî söyleyişin inceliğini yansıtmak için paragraf düzeyindeki bir yazısında süreci yönetebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TDE4.1"
+          ],
+          "kazanim_indeksi": 8
+        },
+        {
+          "id": "s09.edebiyat.u01.k10",
+          "ad": "Edebî söyleyişin inceliğini yansıtan metinlerden edindiği söz varlığını kullanarak yazısına içerik oluşturabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TDE4.2"
+          ],
+          "kazanim_indeksi": 9
+        },
+        {
+          "id": "s09.edebiyat.u01.k11",
+          "ad": "Edebî söyleyişin inceliğini yansıttığı yazısında yazma sürecini değerlendirebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TDE4.4"
+          ],
+          "kazanim_indeksi": 10
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s09.edebiyat.u01.k01",
+          "to": "s09.edebiyat.u01.k02",
+          "weight": 0.6
+        },
+        {
+          "from": "s09.edebiyat.u01.k02",
+          "to": "s09.edebiyat.u01.k03",
+          "weight": 0.6
+        },
+        {
+          "from": "s09.edebiyat.u01.k03",
+          "to": "s09.edebiyat.u01.k04",
+          "weight": 0.6
+        },
+        {
+          "from": "s09.edebiyat.u01.k04",
+          "to": "s09.edebiyat.u01.k05",
+          "weight": 0.6
+        },
+        {
+          "from": "s09.edebiyat.u01.k05",
+          "to": "s09.edebiyat.u01.k06",
+          "weight": 0.6
+        },
+        {
+          "from": "s09.edebiyat.u01.k06",
+          "to": "s09.edebiyat.u01.k07",
+          "weight": 0.6
+        },
+        {
+          "from": "s09.edebiyat.u01.k07",
+          "to": "s09.edebiyat.u01.k08",
+          "weight": 0.6
+        },
+        {
+          "from": "s09.edebiyat.u01.k08",
+          "to": "s09.edebiyat.u01.k09",
+          "weight": 0.6
+        },
+        {
+          "from": "s09.edebiyat.u01.k09",
+          "to": "s09.edebiyat.u01.k10",
+          "weight": 0.6
+        },
+        {
+          "from": "s09.edebiyat.u01.k10",
+          "to": "s09.edebiyat.u01.k11",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "TDE1.1",
+          "metin": "“Sözün İnceliği” temasında ele alınan metinlerde dinlemeyi/izlemeyi yönetebilme"
+        },
+        {
+          "kod": "TDE1.2",
+          "metin": "“Sözün İnceliği” temasında ele alınan metinlerde anlam oluşturabilme"
+        },
+        {
+          "kod": "TDE2.1",
+          "metin": "“Sözün İnceliği” temasında ele alınan metinlerde okumayı yönetebilme"
+        },
+        {
+          "kod": "TDE2.2",
+          "metin": "“Sözün İnceliği” temasında ele alınan metinlerde anlam oluşturabilme"
+        },
+        {
+          "kod": "TDE3.1",
+          "metin": "Söyleyişin inceliğini kullanarak akıcı bir konuşma süreci yönetebilme"
+        },
+        {
+          "kod": "TDE3.2",
+          "metin": "Muhatabını ikna etmek için söyleyiş inceliklerine yer veren bir konuşma içeriği oluşturabilme"
+        },
+        {
+          "kod": "TDE3.3",
+          "metin": "Muhatabını ikna etmek için söyleyiş inceliklerine yer veren bir konuşmada kural uygulayabilme"
+        },
+        {
+          "kod": "TDE3.4",
+          "metin": "Söyleyiş inceliğinin konuşmasına etkisiyle ilgili süreci değerlendirebilme"
+        },
+        {
+          "kod": "TDE4.1",
+          "metin": "Edebî söyleyişin inceliğini yansıtmak için paragraf düzeyindeki bir yazısında süreci yönetebilme"
+        },
+        {
+          "kod": "TDE4.2",
+          "metin": "Edebî söyleyişin inceliğini yansıtan metinlerden edindiği söz varlığını kullanarak yazısına içerik oluşturabilme"
+        },
+        {
+          "kod": "TDE4.4",
+          "metin": "Edebî söyleyişin inceliğini yansıttığı yazısında yazma sürecini değerlendirebilme"
+        }
+      ]
+    },
+    {
+      "id": "s09.edebiyat.u02",
+      "sira": 2,
+      "ad": "ANLAM ARAYIŞI",
+      "konular": [
+        {
+          "id": "s09.edebiyat.u02.k01",
+          "ad": "“Anlam Arayışı” temasında ele alınan metinlerde dinlemeyi/izlemeyi yönetebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TDE1.1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s09.edebiyat.u02.k02",
+          "ad": "“Anlam Arayışı” temasında ele alınan metinlerde anlam oluşturabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TDE1.2"
+          ],
+          "kazanim_indeksi": 1
+        },
+        {
+          "id": "s09.edebiyat.u02.k03",
+          "ad": "“Anlam Arayışı” temasında ele alınan metinlerde okumayı yönetebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TDE2.1"
+          ],
+          "kazanim_indeksi": 2
+        },
+        {
+          "id": "s09.edebiyat.u02.k04",
+          "ad": "“Anlam Arayışı” temasında ele alınan metinlerde anlam oluşturabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TDE2.2"
+          ],
+          "kazanim_indeksi": 3
+        },
+        {
+          "id": "s09.edebiyat.u02.k05",
+          "ad": "Konusunu ana düşünce etrafında detaylandırdığı akıcı bir konuşma sürecini yönetebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TDE3.1"
+          ],
+          "kazanim_indeksi": 4
+        },
+        {
+          "id": "s09.edebiyat.u02.k06",
+          "ad": "Konusunu ana düşünce etrafında detaylandırdığı konuşma içeriğini oluşturabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TDE3.2"
+          ],
+          "kazanim_indeksi": 5
+        },
+        {
+          "id": "s09.edebiyat.u02.k07",
+          "ad": "Konusunu ana düşünce etrafında detaylandırdığı konuşmasında kural uygulayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TDE3.3"
+          ],
+          "kazanim_indeksi": 6
+        },
+        {
+          "id": "s09.edebiyat.u02.k08",
+          "ad": "Konuşmasının içeriğinde kullandığı unsurların konuşmasına olan etkisine yönelik süreci değerlendirebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TDE3.4"
+          ],
+          "kazanim_indeksi": 7
+        },
+        {
+          "id": "s09.edebiyat.u02.k09",
+          "ad": "Konu zenginliği ve çeşitliliğini sağlayan edebî metinlerde yazma sürecini yönetebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TDE4.1"
+          ],
+          "kazanim_indeksi": 8
+        },
+        {
+          "id": "s09.edebiyat.u02.k10",
+          "ad": "Yazısını zenginleştirecek içerik oluşturabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TDE4.2"
+          ],
+          "kazanim_indeksi": 9
+        },
+        {
+          "id": "s09.edebiyat.u02.k11",
+          "ad": "Konu zenginliği ve çeşitliliğini sağlayan yazısında kural uygulayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TDE4.3"
+          ],
+          "kazanim_indeksi": 10
+        },
+        {
+          "id": "s09.edebiyat.u02.k12",
+          "ad": "Beğeni ve eleştirilerini dile getirdiği yazısına yönelik yazma sürecini değerlendirebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TDE4.4"
+          ],
+          "kazanim_indeksi": 11
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s09.edebiyat.u02.k01",
+          "to": "s09.edebiyat.u02.k02",
+          "weight": 0.6
+        },
+        {
+          "from": "s09.edebiyat.u02.k02",
+          "to": "s09.edebiyat.u02.k03",
+          "weight": 0.6
+        },
+        {
+          "from": "s09.edebiyat.u02.k03",
+          "to": "s09.edebiyat.u02.k04",
+          "weight": 0.6
+        },
+        {
+          "from": "s09.edebiyat.u02.k04",
+          "to": "s09.edebiyat.u02.k05",
+          "weight": 0.6
+        },
+        {
+          "from": "s09.edebiyat.u02.k05",
+          "to": "s09.edebiyat.u02.k06",
+          "weight": 0.6
+        },
+        {
+          "from": "s09.edebiyat.u02.k06",
+          "to": "s09.edebiyat.u02.k07",
+          "weight": 0.6
+        },
+        {
+          "from": "s09.edebiyat.u02.k07",
+          "to": "s09.edebiyat.u02.k08",
+          "weight": 0.6
+        },
+        {
+          "from": "s09.edebiyat.u02.k08",
+          "to": "s09.edebiyat.u02.k09",
+          "weight": 0.6
+        },
+        {
+          "from": "s09.edebiyat.u02.k09",
+          "to": "s09.edebiyat.u02.k10",
+          "weight": 0.6
+        },
+        {
+          "from": "s09.edebiyat.u02.k10",
+          "to": "s09.edebiyat.u02.k11",
+          "weight": 0.6
+        },
+        {
+          "from": "s09.edebiyat.u02.k11",
+          "to": "s09.edebiyat.u02.k12",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "TDE1.1",
+          "metin": "“Anlam Arayışı” temasında ele alınan metinlerde dinlemeyi/izlemeyi yönetebilme"
+        },
+        {
+          "kod": "TDE1.2",
+          "metin": "“Anlam Arayışı” temasında ele alınan metinlerde anlam oluşturabilme"
+        },
+        {
+          "kod": "TDE2.1",
+          "metin": "“Anlam Arayışı” temasında ele alınan metinlerde okumayı yönetebilme"
+        },
+        {
+          "kod": "TDE2.2",
+          "metin": "“Anlam Arayışı” temasında ele alınan metinlerde anlam oluşturabilme"
+        },
+        {
+          "kod": "TDE3.1",
+          "metin": "Konusunu ana düşünce etrafında detaylandırdığı akıcı bir konuşma sürecini yönetebilme"
+        },
+        {
+          "kod": "TDE3.2",
+          "metin": "Konusunu ana düşünce etrafında detaylandırdığı konuşma içeriğini oluşturabilme"
+        },
+        {
+          "kod": "TDE3.3",
+          "metin": "Konusunu ana düşünce etrafında detaylandırdığı konuşmasında kural uygulayabilme"
+        },
+        {
+          "kod": "TDE3.4",
+          "metin": "Konuşmasının içeriğinde kullandığı unsurların konuşmasına olan etkisine yönelik süreci değerlendirebilme"
+        },
+        {
+          "kod": "TDE4.1",
+          "metin": "Konu zenginliği ve çeşitliliğini sağlayan edebî metinlerde yazma sürecini yönetebilme"
+        },
+        {
+          "kod": "TDE4.2",
+          "metin": "Yazısını zenginleştirecek içerik oluşturabilme"
+        },
+        {
+          "kod": "TDE4.3",
+          "metin": "Konu zenginliği ve çeşitliliğini sağlayan yazısında kural uygulayabilme"
+        },
+        {
+          "kod": "TDE4.4",
+          "metin": "Beğeni ve eleştirilerini dile getirdiği yazısına yönelik yazma sürecini değerlendirebilme"
+        }
+      ]
+    },
+    {
+      "id": "s09.edebiyat.u03",
+      "sira": 3,
+      "ad": "ANLAMIN YAPI TAŞLARI",
+      "konular": [
+        {
+          "id": "s09.edebiyat.u03.k01",
+          "ad": "“Anlamın Yapı Taşları” temasında ele alınan metinlerde dinleme/izlemeyi yönetebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TDE1.1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s09.edebiyat.u03.k02",
+          "ad": "“Anlamın Yapı Taşları” temasında ele alınan metinlerde anlam oluşturabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TDE1.2"
+          ],
+          "kazanim_indeksi": 1
+        },
+        {
+          "id": "s09.edebiyat.u03.k03",
+          "ad": "“Anlamın Yapı Taşları” temasında ele alınan metinleri çözümleyebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TDE1.3"
+          ],
+          "kazanim_indeksi": 2
+        },
+        {
+          "id": "s09.edebiyat.u03.k04",
+          "ad": "“Anlamın Yapı Taşları” temasında ele alınan metinlerde okumayı yönetebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TDE2.1"
+          ],
+          "kazanim_indeksi": 3
+        },
+        {
+          "id": "s09.edebiyat.u03.k05",
+          "ad": "“Anlamın Yapı Taşları” temasında ele alınan metinlerde anlam oluşturabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TDE2.2"
+          ],
+          "kazanim_indeksi": 4
+        },
+        {
+          "id": "s09.edebiyat.u03.k06",
+          "ad": "“Anlamın Yapı Taşları” temasında ele alınan metinleri çözümleyebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TDE2.3"
+          ],
+          "kazanim_indeksi": 5
+        },
+        {
+          "id": "s09.edebiyat.u03.k07",
+          "ad": "Edebî metinlerde yapısal inceliklere odaklanan akıcı bir konuşma sürecini yönetebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TDE3.1"
+          ],
+          "kazanim_indeksi": 6
+        },
+        {
+          "id": "s09.edebiyat.u03.k08",
+          "ad": "Benzetme, karşılaştırma yaparak yapısal özellikleri ortaya koyduğu bir konuşma içeriği oluşturabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TDE3.2"
+          ],
+          "kazanim_indeksi": 7
+        },
+        {
+          "id": "s09.edebiyat.u03.k09",
+          "ad": "Benzetme, karşılaştırma yaparak yapısal özellikleri ortaya koyduğu bir konuşmada kural uygulayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TDE3.3"
+          ],
+          "kazanim_indeksi": 8
+        },
+        {
+          "id": "s09.edebiyat.u03.k10",
+          "ad": "Edebî metinlerdeki yapısal inceliklerin konuşmaya etkisine yönelik süreci değerlendirebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TDE3.4"
+          ],
+          "kazanim_indeksi": 9
+        },
+        {
+          "id": "s09.edebiyat.u03.k11",
+          "ad": "Yapısını incelikle ördüğü bir yazılı anlatım sürecini yönetebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TDE4.1"
+          ],
+          "kazanim_indeksi": 10
+        },
+        {
+          "id": "s09.edebiyat.u03.k12",
+          "ad": "Yapısı incelikle örülmüş edebî metinlerden edindiği söz varlığını kullanarak yazısı için içerik oluşturabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TDE4.2"
+          ],
+          "kazanim_indeksi": 11
+        },
+        {
+          "id": "s09.edebiyat.u03.k13",
+          "ad": "Yapısını incelikle ördüğü yazısında kural uygulayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TDE4.3"
+          ],
+          "kazanim_indeksi": 12
+        },
+        {
+          "id": "s09.edebiyat.u03.k14",
+          "ad": "Yapısını incelikle ördüğü yazısına yönelik yazma sürecini değerlendirebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TDE4.4"
+          ],
+          "kazanim_indeksi": 13
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s09.edebiyat.u03.k01",
+          "to": "s09.edebiyat.u03.k02",
+          "weight": 0.6
+        },
+        {
+          "from": "s09.edebiyat.u03.k02",
+          "to": "s09.edebiyat.u03.k03",
+          "weight": 0.6
+        },
+        {
+          "from": "s09.edebiyat.u03.k03",
+          "to": "s09.edebiyat.u03.k04",
+          "weight": 0.6
+        },
+        {
+          "from": "s09.edebiyat.u03.k04",
+          "to": "s09.edebiyat.u03.k05",
+          "weight": 0.6
+        },
+        {
+          "from": "s09.edebiyat.u03.k05",
+          "to": "s09.edebiyat.u03.k06",
+          "weight": 0.6
+        },
+        {
+          "from": "s09.edebiyat.u03.k06",
+          "to": "s09.edebiyat.u03.k07",
+          "weight": 0.6
+        },
+        {
+          "from": "s09.edebiyat.u03.k07",
+          "to": "s09.edebiyat.u03.k08",
+          "weight": 0.6
+        },
+        {
+          "from": "s09.edebiyat.u03.k08",
+          "to": "s09.edebiyat.u03.k09",
+          "weight": 0.6
+        },
+        {
+          "from": "s09.edebiyat.u03.k09",
+          "to": "s09.edebiyat.u03.k10",
+          "weight": 0.6
+        },
+        {
+          "from": "s09.edebiyat.u03.k10",
+          "to": "s09.edebiyat.u03.k11",
+          "weight": 0.6
+        },
+        {
+          "from": "s09.edebiyat.u03.k11",
+          "to": "s09.edebiyat.u03.k12",
+          "weight": 0.6
+        },
+        {
+          "from": "s09.edebiyat.u03.k12",
+          "to": "s09.edebiyat.u03.k13",
+          "weight": 0.6
+        },
+        {
+          "from": "s09.edebiyat.u03.k13",
+          "to": "s09.edebiyat.u03.k14",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "TDE1.1",
+          "metin": "“Anlamın Yapı Taşları” temasında ele alınan metinlerde dinleme/izlemeyi yönetebilme"
+        },
+        {
+          "kod": "TDE1.2",
+          "metin": "“Anlamın Yapı Taşları” temasında ele alınan metinlerde anlam oluşturabilme"
+        },
+        {
+          "kod": "TDE1.3",
+          "metin": "“Anlamın Yapı Taşları” temasında ele alınan metinleri çözümleyebilme"
+        },
+        {
+          "kod": "TDE2.1",
+          "metin": "“Anlamın Yapı Taşları” temasında ele alınan metinlerde okumayı yönetebilme"
+        },
+        {
+          "kod": "TDE2.2",
+          "metin": "“Anlamın Yapı Taşları” temasında ele alınan metinlerde anlam oluşturabilme"
+        },
+        {
+          "kod": "TDE2.3",
+          "metin": "“Anlamın Yapı Taşları” temasında ele alınan metinleri çözümleyebilme"
+        },
+        {
+          "kod": "TDE3.1",
+          "metin": "Edebî metinlerde yapısal inceliklere odaklanan akıcı bir konuşma sürecini yönetebilme"
+        },
+        {
+          "kod": "TDE3.2",
+          "metin": "Benzetme, karşılaştırma yaparak yapısal özellikleri ortaya koyduğu bir konuşma içeriği oluşturabilme"
+        },
+        {
+          "kod": "TDE3.3",
+          "metin": "Benzetme, karşılaştırma yaparak yapısal özellikleri ortaya koyduğu bir konuşmada kural uygulayabilme"
+        },
+        {
+          "kod": "TDE3.4",
+          "metin": "Edebî metinlerdeki yapısal inceliklerin konuşmaya etkisine yönelik süreci değerlendirebilme"
+        },
+        {
+          "kod": "TDE4.1",
+          "metin": "Yapısını incelikle ördüğü bir yazılı anlatım sürecini yönetebilme"
+        },
+        {
+          "kod": "TDE4.2",
+          "metin": "Yapısı incelikle örülmüş edebî metinlerden edindiği söz varlığını kullanarak yazısı için içerik oluşturabilme"
+        },
+        {
+          "kod": "TDE4.3",
+          "metin": "Yapısını incelikle ördüğü yazısında kural uygulayabilme"
+        },
+        {
+          "kod": "TDE4.4",
+          "metin": "Yapısını incelikle ördüğü yazısına yönelik yazma sürecini değerlendirebilme"
+        }
+      ]
+    },
+    {
+      "id": "s09.edebiyat.u04",
+      "sira": 4,
+      "ad": "DİLİN ZENGİNLİĞİ",
+      "konular": [
+        {
+          "id": "s09.edebiyat.u04.k01",
+          "ad": "“Dilin Zenginliği” temasında ele alınan metinlerde dinlemeyi/izlemeyi yönetebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TDE1.1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s09.edebiyat.u04.k02",
+          "ad": "“Dilin Zenginliği” temasında ele alınan metinlerde anlam oluşturabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TDE1.2"
+          ],
+          "kazanim_indeksi": 1
+        },
+        {
+          "id": "s09.edebiyat.u04.k03",
+          "ad": "“Dilin Zenginliği” temasında ele alınan metinleri çözümleyebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TDE1.3"
+          ],
+          "kazanim_indeksi": 2
+        },
+        {
+          "id": "s09.edebiyat.u04.k04",
+          "ad": "“Dilin Zenginliği” temasında ele alınan metinlerde dinleme/izleme sürecini değerlendirebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TDE1.4"
+          ],
+          "kazanim_indeksi": 3
+        },
+        {
+          "id": "s09.edebiyat.u04.k05",
+          "ad": "“Dilin Zenginliği” temasında ele alınan metinlerde okumayı yönetebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TDE2.1"
+          ],
+          "kazanim_indeksi": 4
+        },
+        {
+          "id": "s09.edebiyat.u04.k06",
+          "ad": "“Dilin Zenginliği” temasında ele alınan metinlerde anlam oluşturabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TDE2.2"
+          ],
+          "kazanim_indeksi": 5
+        },
+        {
+          "id": "s09.edebiyat.u04.k07",
+          "ad": "“Dilin Zenginliği” temasında ele alınan metinleri çözümleyebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TDE2.3"
+          ],
+          "kazanim_indeksi": 6
+        },
+        {
+          "id": "s09.edebiyat.u04.k08",
+          "ad": "“Dilin Zenginliği” temasında ele alınan metinlere yönelik okuma sürecini değerlendirebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TDE2.4"
+          ],
+          "kazanim_indeksi": 7
+        },
+        {
+          "id": "s09.edebiyat.u04.k09",
+          "ad": "Dilin zenginliğini kullandığı akıcı bir konuşma sürecini yönetebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TDE3.1"
+          ],
+          "kazanim_indeksi": 8
+        },
+        {
+          "id": "s09.edebiyat.u04.k10",
+          "ad": "Konusunu dilin zenginliğinden yararlanarak oluşturduğu konuşma içeriğini oluşturabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TDE3.2"
+          ],
+          "kazanim_indeksi": 9
+        },
+        {
+          "id": "s09.edebiyat.u04.k11",
+          "ad": "Konusunu dilin zenginliğinden yararlanarak oluşturduğu konuşmasında kural uygulayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TDE3.3"
+          ],
+          "kazanim_indeksi": 10
+        },
+        {
+          "id": "s09.edebiyat.u04.k12",
+          "ad": "Kullandığı dil özelliklerinin konuşmasına etkisine yönelik süreci değerlendirebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TDE3.4"
+          ],
+          "kazanim_indeksi": 11
+        },
+        {
+          "id": "s09.edebiyat.u04.k13",
+          "ad": "Öz yaşam öyküsünü oluşturabilmek",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TDE4.1"
+          ],
+          "kazanim_indeksi": 12
+        },
+        {
+          "id": "s09.edebiyat.u04.k14",
+          "ad": "Öz yaşam öyküsünü aktarmak için kendi üslup özelliklerini yansıtan bir yazılı anlatım içeriği oluşturabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TDE4.2"
+          ],
+          "kazanim_indeksi": 13
+        },
+        {
+          "id": "s09.edebiyat.u04.k15",
+          "ad": "Öz yaşam öyküsünü aktarmak için kendi üslup özelliklerini yansıtan yazısında kural uygulayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TDE4.3"
+          ],
+          "kazanim_indeksi": 14
+        },
+        {
+          "id": "s09.edebiyat.u04.k16",
+          "ad": "Beğeni ve eleştirilerini dile getirdiği yazısına yönelik yazma sürecini değerlendirebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TDE4.4"
+          ],
+          "kazanim_indeksi": 15
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s09.edebiyat.u04.k01",
+          "to": "s09.edebiyat.u04.k02",
+          "weight": 0.6
+        },
+        {
+          "from": "s09.edebiyat.u04.k02",
+          "to": "s09.edebiyat.u04.k03",
+          "weight": 0.6
+        },
+        {
+          "from": "s09.edebiyat.u04.k03",
+          "to": "s09.edebiyat.u04.k04",
+          "weight": 0.6
+        },
+        {
+          "from": "s09.edebiyat.u04.k04",
+          "to": "s09.edebiyat.u04.k05",
+          "weight": 0.6
+        },
+        {
+          "from": "s09.edebiyat.u04.k05",
+          "to": "s09.edebiyat.u04.k06",
+          "weight": 0.6
+        },
+        {
+          "from": "s09.edebiyat.u04.k06",
+          "to": "s09.edebiyat.u04.k07",
+          "weight": 0.6
+        },
+        {
+          "from": "s09.edebiyat.u04.k07",
+          "to": "s09.edebiyat.u04.k08",
+          "weight": 0.6
+        },
+        {
+          "from": "s09.edebiyat.u04.k08",
+          "to": "s09.edebiyat.u04.k09",
+          "weight": 0.6
+        },
+        {
+          "from": "s09.edebiyat.u04.k09",
+          "to": "s09.edebiyat.u04.k10",
+          "weight": 0.6
+        },
+        {
+          "from": "s09.edebiyat.u04.k10",
+          "to": "s09.edebiyat.u04.k11",
+          "weight": 0.6
+        },
+        {
+          "from": "s09.edebiyat.u04.k11",
+          "to": "s09.edebiyat.u04.k12",
+          "weight": 0.6
+        },
+        {
+          "from": "s09.edebiyat.u04.k12",
+          "to": "s09.edebiyat.u04.k13",
+          "weight": 0.6
+        },
+        {
+          "from": "s09.edebiyat.u04.k13",
+          "to": "s09.edebiyat.u04.k14",
+          "weight": 0.6
+        },
+        {
+          "from": "s09.edebiyat.u04.k14",
+          "to": "s09.edebiyat.u04.k15",
+          "weight": 0.6
+        },
+        {
+          "from": "s09.edebiyat.u04.k15",
+          "to": "s09.edebiyat.u04.k16",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "TDE1.1",
+          "metin": "“Dilin Zenginliği” temasında ele alınan metinlerde dinlemeyi/izlemeyi yönetebilme"
+        },
+        {
+          "kod": "TDE1.2",
+          "metin": "“Dilin Zenginliği” temasında ele alınan metinlerde anlam oluşturabilme"
+        },
+        {
+          "kod": "TDE1.3",
+          "metin": "“Dilin Zenginliği” temasında ele alınan metinleri çözümleyebilme"
+        },
+        {
+          "kod": "TDE1.4",
+          "metin": "“Dilin Zenginliği” temasında ele alınan metinlerde dinleme/izleme sürecini değerlendirebilme"
+        },
+        {
+          "kod": "TDE2.1",
+          "metin": "“Dilin Zenginliği” temasında ele alınan metinlerde okumayı yönetebilme"
+        },
+        {
+          "kod": "TDE2.2",
+          "metin": "“Dilin Zenginliği” temasında ele alınan metinlerde anlam oluşturabilme"
+        },
+        {
+          "kod": "TDE2.3",
+          "metin": "“Dilin Zenginliği” temasında ele alınan metinleri çözümleyebilme"
+        },
+        {
+          "kod": "TDE2.4",
+          "metin": "“Dilin Zenginliği” temasında ele alınan metinlere yönelik okuma sürecini değerlendirebilme"
+        },
+        {
+          "kod": "TDE3.1",
+          "metin": "Dilin zenginliğini kullandığı akıcı bir konuşma sürecini yönetebilme"
+        },
+        {
+          "kod": "TDE3.2",
+          "metin": "Konusunu dilin zenginliğinden yararlanarak oluşturduğu konuşma içeriğini oluşturabilme"
+        },
+        {
+          "kod": "TDE3.3",
+          "metin": "Konusunu dilin zenginliğinden yararlanarak oluşturduğu konuşmasında kural uygulayabilme"
+        },
+        {
+          "kod": "TDE3.4",
+          "metin": "Kullandığı dil özelliklerinin konuşmasına etkisine yönelik süreci değerlendirebilme"
+        },
+        {
+          "kod": "TDE4.1",
+          "metin": "Öz yaşam öyküsünü oluşturabilmek"
+        },
+        {
+          "kod": "TDE4.2",
+          "metin": "Öz yaşam öyküsünü aktarmak için kendi üslup özelliklerini yansıtan bir yazılı anlatım içeriği oluşturabilme"
+        },
+        {
+          "kod": "TDE4.3",
+          "metin": "Öz yaşam öyküsünü aktarmak için kendi üslup özelliklerini yansıtan yazısında kural uygulayabilme"
+        },
+        {
+          "kod": "TDE4.4",
+          "metin": "Beğeni ve eleştirilerini dile getirdiği yazısına yönelik yazma sürecini değerlendirebilme"
+        }
+      ]
+    }
+  ],
+  "dis_onkosullar": [],
+  "not": "PDF metniyle eşleştirilen taslak. Konu sırası ve kapsamı öğretmen incelemesi bekliyor."
+}

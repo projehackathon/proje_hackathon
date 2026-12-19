@@ -1,0 +1,323 @@
+{
+  "schema_version": "1.0.0",
+  "sinif": 8,
+  "ders_id": "beden",
+  "ders_adi": "Beden Eğitimi ve Spor",
+  "durum": "taslak_llm",
+  "program": {
+    "ad": "Beden Eğitimi ve Spor Dersi Öğretim Programı",
+    "kaynak_url": "https://tymm.meb.gov.tr/assets/pdf/beden-egitimi-ve-spor-tegm.pdf"
+  },
+  "uniteler": [
+    {
+      "id": "s08.beden.u01",
+      "sira": 1,
+      "ad": "EGZERSIZE KATILIM",
+      "konular": [
+        {
+          "id": "s08.beden.u01.k01",
+          "ad": "Egzersiz sırasında vücudunda meydana gelen fizyolojik değişimleri açıklayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "BES.8.1.1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s08.beden.u01.k02",
+          "ad": "Fiziksel uygunluğunu geliştirebilmek",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "BES.8.1.2"
+          ],
+          "kazanim_indeksi": 1
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s08.beden.u01.k01",
+          "to": "s08.beden.u01.k02",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "BES.8.1.1",
+          "metin": "Egzersiz sırasında vücudunda meydana gelen fizyolojik değişimleri açıklayabilme"
+        },
+        {
+          "kod": "BES.8.1.2",
+          "metin": "Fiziksel uygunluğunu geliştirebilmek"
+        }
+      ]
+    },
+    {
+      "id": "s08.beden.u02",
+      "sira": 2,
+      "ad": "SPOR EĞITIMI",
+      "konular": [
+        {
+          "id": "s08.beden.u02.k01",
+          "ad": "Seçilen spor branşına ilişkin hareket becerilerini sergileyebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "BES.8.2.1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s08.beden.u02.k02",
+          "ad": "Takımdaki sorumluluğuna uygun hareket edebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "BES.8.2.2"
+          ],
+          "kazanim_indeksi": 1
+        },
+        {
+          "id": "s08.beden.u02.k03",
+          "ad": "Seçilen spor branşına ilişkin oyunlarda grup liderliği sergileyebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "BES.8.2.3"
+          ],
+          "kazanim_indeksi": 2
+        },
+        {
+          "id": "s08.beden.u02.k04",
+          "ad": "Seçilen spor branşına ilişkin oyunlarda adil oyun anlayışına uygun davranabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [],
+          "kazanim_indeksi": 3
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s08.beden.u02.k01",
+          "to": "s08.beden.u02.k02",
+          "weight": 0.6
+        },
+        {
+          "from": "s08.beden.u02.k02",
+          "to": "s08.beden.u02.k03",
+          "weight": 0.6
+        },
+        {
+          "from": "s08.beden.u02.k03",
+          "to": "s08.beden.u02.k04",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "BES.8.2.1",
+          "metin": "Seçilen spor branşına ilişkin hareket becerilerini sergileyebilme"
+        },
+        {
+          "kod": "BES.8.2.2",
+          "metin": "Takımdaki sorumluluğuna uygun hareket edebilme"
+        },
+        {
+          "kod": "BES.8.2.3",
+          "metin": "Seçilen spor branşına ilişkin oyunlarda grup liderliği sergileyebilme"
+        },
+        {
+          "kod": null,
+          "metin": "Seçilen spor branşına ilişkin oyunlarda adil oyun anlayışına uygun davranabilme"
+        }
+      ]
+    },
+    {
+      "id": "s08.beden.u03",
+      "sira": 3,
+      "ad": "TURNUVAYA KATILIM",
+      "konular": [
+        {
+          "id": "s08.beden.u03.k01",
+          "ad": "Seçilen spor branşına ilişkin hareket becerilerini sergileyebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "BES.8.3.1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s08.beden.u03.k02",
+          "ad": "Seçilen spor branşına ilişkin taktik ve strateji geliştirebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "BES.8.3.2"
+          ],
+          "kazanim_indeksi": 1
+        },
+        {
+          "id": "s08.beden.u03.k03",
+          "ad": "Turnuvadaki sorumluluğuna uygun hareket edebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "BES.8.3.3"
+          ],
+          "kazanim_indeksi": 2
+        },
+        {
+          "id": "s08.beden.u03.k04",
+          "ad": "Turnuvada adil oyun anlayışına uygun davranabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [],
+          "kazanim_indeksi": 3
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s08.beden.u03.k01",
+          "to": "s08.beden.u03.k02",
+          "weight": 0.6
+        },
+        {
+          "from": "s08.beden.u03.k02",
+          "to": "s08.beden.u03.k03",
+          "weight": 0.6
+        },
+        {
+          "from": "s08.beden.u03.k03",
+          "to": "s08.beden.u03.k04",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "BES.8.3.1",
+          "metin": "Seçilen spor branşına ilişkin hareket becerilerini sergileyebilme"
+        },
+        {
+          "kod": "BES.8.3.2",
+          "metin": "Seçilen spor branşına ilişkin taktik ve strateji geliştirebilme"
+        },
+        {
+          "kod": "BES.8.3.3",
+          "metin": "Turnuvadaki sorumluluğuna uygun hareket edebilme"
+        },
+        {
+          "kod": null,
+          "metin": "Turnuvada adil oyun anlayışına uygun davranabilme"
+        }
+      ]
+    },
+    {
+      "id": "s08.beden.u04",
+      "sira": 4,
+      "ad": "SPOR ŞENLIĞI",
+      "konular": [
+        {
+          "id": "s08.beden.u04.k01",
+          "ad": "Spor organizasyonlarını inceleyebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "BES.8.4.1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s08.beden.u04.k02",
+          "ad": "Organizasyondaki sorumluluğuna uygun hareket edebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "BES.8.4.2"
+          ],
+          "kazanim_indeksi": 1
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s08.beden.u04.k01",
+          "to": "s08.beden.u04.k02",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "BES.8.4.1",
+          "metin": "Spor organizasyonlarını inceleyebilme"
+        },
+        {
+          "kod": "BES.8.4.2",
+          "metin": "Organizasyondaki sorumluluğuna uygun hareket edebilme"
+        }
+      ]
+    }
+  ],
+  "dis_onkosullar": [],
+  "not": "PDF metniyle eşleştirilen taslak. Konu sırası ve kapsamı öğretmen incelemesi bekliyor."
+}
