@@ -1,27 +1,33 @@
-// Ön-test (tanı). Oturum varsa o derse ve sınıfa özel 9 madde (GET /pretest?sinif=&ders_id=; yoksa üretilir: 202),
-// yoksa sınıf bandının genel testi. Tek ekranda tek soru. Bitince DIAGNOSTIC_COMPLETED; dönen PROFILE_ASSIGNED
-// "başlangıç hipotezi" olarak gösterilir (öğrenciyi bir stile kilitlemez).
-import { ArrowLeft, ArrowRight, Check, ClipboardCheck, Compass, Eye, HeartHandshake, PenLine } from 'lucide-react'
+// Ön-Test: GET /pretest?sinif= → 9 madde, ProgressRing, SparkleBurst, akıcı soru geçişleri ve başlangıç hipotezi profili.
 import { useEffect, useRef, useState } from 'react'
+import { AnimatePresence, motion } from 'framer-motion'
+import { ArrowLeft, ArrowRight, CheckCircle2, ChevronDown, ChevronUp, RotateCcw, Sparkles } from 'lucide-react'
 import { getPretest, pick, postEvent } from '../api.js'
-import { Badge, Button, Card, ErrorBox, Progress, Spinner, SubjectIcon, QuestionText } from '../components.jsx'
-import { cx } from '../utils.js'
+import { ErrorBox, QuestionText } from '../components.jsx'
+import { ProgressRing, SparkleBurst } from '../components/Gamification.jsx'
 
 const LIKERT = ['Hiç katılmıyorum', 'Katılmıyorum', 'Kararsızım', 'Katılıyorum', 'Tamamen katılıyorum']
-const CHANNEL = { visual: ['Görsel', Eye, 'accent'], verbal: ['Sözel', PenLine, 'violet'], affective: ['Sen nasılsın?', HeartHandshake, 'amber'] }
+const band = (s) => (s <= 4 ? '1–4' : s <= 8 ? '5–8' : '9–12')
 
 function OrderItem({ item, value, onChange }) {
   const order = value ?? Object.keys(item.adimlar)
-  const move = (i, d) => { const n = [...order]; [n[i], n[i + d]] = [n[i + d], n[i]]; onChange(n) }
+  const move = (i, d) => {
+    const next = [...order]
+    ;[next[i], next[i + d]] = [next[i + d], next[i]]
+    onChange(next)
+  }
   return (
-    <ol className="space-y-2">
+    <ol className="order">
       {order.map((k, i) => (
-        <li key={k} className="flex items-center gap-3 rounded-xl border border-slate-200 bg-white p-3">
-          <span className="grid size-7 place-items-center rounded-lg bg-slate-100 text-sm font-bold text-slate-600">{i + 1}</span>
-          <span className="flex-1">{item.adimlar[k]}</span>
-          <span className="flex gap-1">
-            <Button size="sm" variant="secondary" disabled={i === 0} onClick={() => move(i, -1)} aria-label="Yukarı">▲</Button>
-            <Button size="sm" variant="secondary" disabled={i === order.length - 1} onClick={() => move(i, 1)} aria-label="Aşağı">▼</Button>
+        <li key={k}>
+          <span>{item.adimlar[k]}</span>
+          <span className="order-btns">
+            <button className="ghost" disabled={i === 0} onClick={() => move(i, -1)} aria-label="Yukarı taşı">
+              <ChevronUp size={15} />
+            </button>
+            <button className="ghost" disabled={i === order.length - 1} onClick={() => move(i, 1)} aria-label="Aşağı taşı">
+              <ChevronDown size={15} />
+            </button>
           </span>
         </li>
       ))}
@@ -30,74 +36,89 @@ function OrderItem({ item, value, onChange }) {
 }
 
 function Item({ item, value, onChange }) {
-  if (item.type === 'secim' || item.type === 'senaryo')
-    return (
-      <div className="grid gap-2.5">
-        {Object.entries(item.secenekler ?? {}).map(([k, v]) => (
-          <button key={k} onClick={() => onChange(k)} aria-pressed={value === k}
-            className={cx('flex items-center gap-3 rounded-2xl border-2 px-4 py-3.5 text-left font-medium transition',
-              value === k ? 'border-accent bg-accent-soft text-accent-ink' : 'border-slate-200 hover:border-slate-300 hover:bg-slate-50')}>
-            <span className={cx('grid size-8 shrink-0 place-items-center rounded-lg text-sm font-extrabold', value === k ? 'bg-accent text-white' : 'bg-slate-100 text-slate-600')}>{k.toUpperCase()}</span>
-            {v}
-          </button>
-        ))}
-      </div>
-    )
-  if (item.type === 'acik_uclu')
-    return <textarea rows={3} value={value ?? ''} onChange={(e) => onChange(e.target.value)} placeholder="1–2 cümleyle yaz…"
-      className="w-full rounded-2xl border border-slate-200 p-4 outline-none focus:border-accent" />
-  if (item.type === 'sira') return <OrderItem item={item} value={value} onChange={onChange} />
-  if (item.type === 'likert')
-    return (
-      <div className="grid grid-cols-5 gap-2">
-        {LIKERT.map((l, i) => (
-          <button key={l} onClick={() => onChange(i + 1)} aria-pressed={value === i + 1}
-            className={cx('flex flex-col items-center gap-1 rounded-2xl border-2 p-3 text-center transition',
-              value === i + 1 ? 'border-accent bg-accent text-white' : 'border-slate-200 hover:bg-slate-50')}>
-            <span className="text-xl font-extrabold">{i + 1}</span><span className="text-[11px] leading-tight">{l}</span>
-          </button>
-        ))}
-      </div>
-    )
-  return <p className="text-slate-500">Desteklenmeyen madde tipi: {item.type}</p>
+  switch (item.type) {
+    case 'secim':
+    case 'senaryo':
+      return (
+        <div className="options">
+          {Object.entries(item.secenekler ?? {}).map(([k, v]) => (
+            <button
+              key={k}
+              className={`option ${value === k ? 'chosen' : ''}`}
+              onClick={() => onChange(k)}
+              aria-pressed={value === k}
+            >
+              <span className="opt-key">{k.toUpperCase()}</span>
+              <span>{v}</span>
+            </button>
+          ))}
+        </div>
+      )
+    case 'acik_uclu':
+      return <textarea rows={3} value={value ?? ''} onChange={(e) => onChange(e.target.value)} placeholder="1–2 cümleyle açıkla…" />
+    case 'sira':
+      return <OrderItem item={item} value={value} onChange={onChange} />
+    case 'likert':
+      return (
+        <div className="likert">
+          {LIKERT.map((l, i) => (
+            <button key={l} className={value === i + 1 ? 'chosen' : ''} onClick={() => onChange(i + 1)} aria-pressed={value === i + 1}>
+              <b className="mono">{i + 1}</b>
+              <small>{l}</small>
+            </button>
+          ))}
+        </div>
+      )
+    default:
+      return <p className="muted">Desteklenmeyen madde tipi: {item.type}</p>
+  }
 }
 
-function Bar({ icon: Icon, label, value, hint }) {
+function Bar({ label, value }) {
   return (
-    <div>
-      <div className="mb-1.5 flex items-center justify-between text-sm">
-        <span className="flex items-center gap-2 font-semibold text-slate-700"><Icon className="size-4 text-accent" />{label}</span>
-        <span className="font-bold text-slate-900">%{Math.round(value * 100)}</span>
-      </div>
-      <Progress value={value} />
-      {hint && <p className="mt-1 text-xs text-slate-500">{hint}</p>}
+    <div className="pbar">
+      <span>{label}</span>
+      <span className="mastery">
+        <span className="mastery-fill" style={{ width: `${Math.round(value * 100)}%` }} />
+      </span>
+      <b className="mono">{Math.round(value * 100)}%</b>
     </div>
   )
 }
 
-export default function Pretest({ session, onRec, onBack }) {
-  const sinif = session?.sinif ?? 8
-  const [doc, setDoc] = useState(null)
-  const [waiting, setWaiting] = useState(0)
+export default function Pretest({ sinif: initialSinif = 8, dersId, onRec, onReward }) {
+  const [sinif, setSinif] = useState(initialSinif)
+  const [items, setItems] = useState(null)
   const [answers, setAnswers] = useState({})
   const [i, setI] = useState(0)
   const [profile, setProfile] = useState(null)
   const [rec, setRec] = useState(null)
   const [error, setError] = useState(null)
   const [busy, setBusy] = useState(false)
+  const [burst, setBurst] = useState(0)
   const started = useRef(false)
 
   useEffect(() => {
     let alive = true
-    getPretest(sinif, session?.ders_id, { onWaiting: (n) => alive && setWaiting(n) })
-      .then((d) => alive && setDoc(d))
+    getPretest(sinif, dersId)
+      .then((d) => {
+        if (!alive) return
+        setItems(d.items)
+        setAnswers({})
+        setI(0)
+        setProfile(null)
+      })
       .catch((e) => alive && setError(e))
-    return () => { alive = false }
-  }, [sinif, session?.ders_id])
+    return () => {
+      alive = false
+    }
+  }, [sinif, dersId])
 
-  const items = doc?.items
   useEffect(() => {
-    if (items && !started.current) { started.current = true; postEvent('DIAGNOSTIC_STARTED', {}).catch(() => {}) }
+    if (items && !started.current) {
+      started.current = true
+      postEvent('DIAGNOSTIC_STARTED', {}).catch(() => {})
+    }
   }, [items])
 
   async function submit() {
@@ -106,9 +127,11 @@ export default function Pretest({ session, onRec, onBack }) {
     try {
       const responses = { ...answers }
       for (const it of items) if (it.type === 'sira' && !responses[it.id]) responses[it.id] = Object.keys(it.adimlar)
-      const derived = await postEvent('DIAGNOSTIC_COMPLETED', { responses, sinif, ders_id: session?.ders_id })
+      const derived = await postEvent('DIAGNOSTIC_COMPLETED', { responses, sinif, ders_id: dersId })
       setProfile(pick(derived, 'PROFILE_ASSIGNED') ?? null)
       setRec(pick(derived, 'CONTENT_RECOMMENDED') ?? null)
+      setBurst((b) => b + 1)
+      onReward?.({ xp: 60 })
     } catch (e) {
       setError(e)
     } finally {
@@ -116,76 +139,108 @@ export default function Pretest({ session, onRec, onBack }) {
     }
   }
 
-  const header = (
-    <div className="mb-6 flex flex-wrap items-center gap-4">
-      <button onClick={onBack} className="inline-flex items-center gap-1 text-sm font-semibold text-slate-500 hover:text-slate-800"><ArrowLeft className="size-4" />Geri</button>
-      <div className="flex items-center gap-3">
-        {session ? <SubjectIcon dersId={session.ders_id} size="sm" /> : <ClipboardCheck className="size-6 text-accent" />}
-        <div>
-          <p className="text-xs font-semibold text-slate-500">Seviye tanısı</p>
-          <p className="font-bold text-slate-900">{session ? `${sinif}. sınıf · ${session.ders_adi}` : `${sinif}. sınıf (genel)`}</p>
-        </div>
-      </div>
-      {doc && <Badge tone={doc.kapsam === 'ders' ? 'green' : 'slate'} className="ml-auto">{doc.kapsam === 'ders' ? 'Bu derse özel' : 'Genel test'}</Badge>}
-    </div>
-  )
-
   if (profile)
     return (
-      <div className="mx-auto max-w-2xl">
-        {header}
-        <Card className="animate-pop space-y-6 p-8">
-          <div className="text-center">
-            <span className="mx-auto grid size-14 place-items-center rounded-2xl bg-accent-soft text-accent"><Compass className="size-7" /></span>
-            <h1 className="mt-3 text-2xl font-extrabold text-slate-900">Başlangıç profilin hazır</h1>
-            <p className="mx-auto mt-2 max-w-md text-sm text-slate-500">Bu bir etiket değil, bir <b>başlangıç hipotezi</b>. Ders ilerledikçe senin gerçek cevaplarına göre güncellenir; çelişirse cevapların kazanır.</p>
+      <div className="pretest-wrap">
+        <motion.div
+          className="card lesson-stage stack"
+          initial={{ opacity: 0, scale: 0.97 }}
+          animate={{ opacity: 1, scale: 1 }}
+        >
+          <SparkleBurst trigger={burst} />
+          <div className="toolbar">
+            <h2 style={{ margin: 0 }}>Başlangıç Profilin</h2>
+            <span className="pill lab-pill"><Sparkles size={13} /> +60 XP</span>
           </div>
-          <div className="space-y-4">
-            <Bar icon={Eye} label="Görsel anlatım" value={profile.w_visual} hint="Şema, tablo ve deneyler ne kadar öne çıkarılacak" />
-            <Bar icon={PenLine} label="Sözel anlatım" value={profile.w_verbal} hint="Tanım, örnek ve açıklamalar ne kadar öne çıkarılacak" />
-            <Bar icon={HeartHandshake} label="Destek ihtiyacı" value={profile.w_affective} hint="Kısa adımlar ve cesaretlendirme dozu" />
+          <div className="banner info">
+            Bu bir etiket değil, başlangıç hipotezi. Ders ilerledikçe cevaplarına göre otomatik güncellenir.
           </div>
-          {profile.mixed && <p className="rounded-xl bg-slate-50 px-4 py-3 text-sm text-slate-600">Dengeli bir profilin var: iki anlatım türü de birlikte kullanılacak.</p>}
-          <div className="flex flex-wrap justify-center gap-3">
-            {rec && <Button size="lg" onClick={() => onRec(rec)}>Derse başla: {rec.node_name} <ArrowRight className="size-5" /></Button>}
-            <Button size="lg" variant="secondary" onClick={() => { setProfile(null); setI(0); setAnswers({}) }}>Testi tekrar çöz</Button>
+          <Bar label="Görsel anlatım" value={profile.w_visual} />
+          <Bar label="Sözel anlatım" value={profile.w_verbal} />
+          <Bar label="Duyuşsal destek ihtiyacı" value={profile.w_affective} />
+          {profile.mixed && (
+            <p className="muted">Dengeli bir profilin var: hem görsel hem sözel anlatım sana uygun görünüyor.</p>
+          )}
+          <div className="toolbar">
+            {rec && onRec && (
+              <button className="primary big" onClick={() => onRec(rec)}>
+                Derse Başla: {rec.node_name} <ArrowRight size={17} />
+              </button>
+            )}
+            <button className="ghost" onClick={() => { setProfile(null); setI(0); setAnswers({}) }}>
+              <RotateCcw size={15} /> Testi Tekrar Çöz
+            </button>
           </div>
-        </Card>
+        </motion.div>
       </div>
     )
 
   const item = items?.[i]
   const answered = (it) => it.type === 'sira' || (answers[it.id] !== undefined && answers[it.id] !== '')
-  const [chLabel, ChIcon, chTone] = CHANNEL[item?.channel] ?? ['Soru', ClipboardCheck, 'slate']
+
   return (
-    <div className="mx-auto max-w-2xl">
-      {header}
-      <ErrorBox error={error} />
-      {!items && !error && (
-        <Card className="p-6"><Spinner label={waiting ? 'Bu derse özel test hazırlanıyor ve kontrol ediliyor… (bir kez yapılır)' : 'Yükleniyor…'} /></Card>
-      )}
-      {item && (
-        <Card className="overflow-hidden">
-          <div className="border-b border-slate-100 px-6 py-4">
-            <div className="flex items-center justify-between">
-              <Badge tone={chTone}><ChIcon className="size-3.5" />{chLabel}</Badge>
-              <span className="text-xs font-semibold text-slate-500">{i + 1} / {items.length}</span>
-            </div>
-            <Progress className="mt-3" value={(i + 1) / items.length} />
+    <div className="pretest-wrap">
+      <div className="card stack">
+        <div className="toolbar">
+          <div>
+            <h2 style={{ margin: 0 }}>Ön-Test</h2>
+            <small className="muted">Sınıf bandı: {band(sinif)}. sınıf</small>
           </div>
-          <div className="space-y-5 p-6 animate-rise" key={item.id}>
-            <QuestionText text={item.soru} />
-            {item.gorsel && <p className="rounded-xl bg-slate-50 px-4 py-3 text-sm text-slate-600">{item.gorsel}</p>}
-            <Item item={item} value={answers[item.id]} onChange={(v) => setAnswers((a) => ({ ...a, [item.id]: v }))} />
-            <div className="flex items-center justify-between pt-2">
-              <Button variant="ghost" disabled={i === 0} onClick={() => setI(i - 1)}><ArrowLeft className="size-4" />Geri</Button>
-              {i < items.length - 1
-                ? <Button disabled={!answered(item)} onClick={() => setI(i + 1)}>İleri <ArrowRight className="size-4" /></Button>
-                : <Button disabled={busy || !items.every(answered)} onClick={submit}><Check className="size-4" />{busy ? 'Hesaplanıyor…' : 'Bitir'}</Button>}
-            </div>
-          </div>
-        </Card>
-      )}
+          <span className="spacer" />
+          <label className="toolbar" style={{ gap: 8 }}>
+            <span className="muted small">Sınıf</span>
+            <select
+              value={sinif}
+              onChange={(e) => {
+                setItems(null)
+                setSinif(Number(e.target.value))
+              }}
+            >
+              {Array.from({ length: 12 }, (_, k) => (
+                <option key={k + 1} value={k + 1}>
+                  {k + 1}. Sınıf
+                </option>
+              ))}
+            </select>
+          </label>
+          {items && <ProgressRing value={i + 1} total={items.length} />}
+        </div>
+
+        <ErrorBox error={error} />
+        {!items && !error && <p className="muted">Sorular yükleniyor…</p>}
+
+        {item && (
+          <AnimatePresence mode="wait">
+            <motion.div
+              key={item.id}
+              className="stack"
+              initial={{ opacity: 0, x: 14 }}
+              animate={{ opacity: 1, x: 0 }}
+              exit={{ opacity: 0, x: -14 }}
+              transition={{ duration: 0.2 }}
+            >
+              <QuestionText text={item.soru} />
+              {item.gorsel && <p className="gorsel">{item.gorsel}</p>}
+              <Item item={item} value={answers[item.id]} onChange={(v) => setAnswers((a) => ({ ...a, [item.id]: v }))} />
+              <div className="toolbar" style={{ paddingTop: 6 }}>
+                <button className="ghost" disabled={i === 0} onClick={() => setI(i - 1)}>
+                  <ArrowLeft size={16} /> Geri
+                </button>
+                <span className="spacer" />
+                {i < items.length - 1 ? (
+                  <button className="primary" disabled={!answered(item)} onClick={() => setI(i + 1)}>
+                    İleri <ArrowRight size={16} />
+                  </button>
+                ) : (
+                  <button className="primary big" disabled={busy || !items.every(answered)} onClick={submit}>
+                    <CheckCircle2 size={17} /> Testi Bitir
+                  </button>
+                )}
+              </div>
+            </motion.div>
+          </AnimatePresence>
+        )}
+      </div>
     </div>
   )
 }

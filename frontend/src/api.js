@@ -36,7 +36,7 @@ const qs = (params) => {
 
 export const getCatalog = () => req('/catalog')
 export const getCurriculum = (sinif, dersId) => req(`/curriculum/${sinif}/${encodeURIComponent(dersId)}`)
-/** Ön-test: dersId verilirse o derse özel (yoksa üretilir: 202 → bekleyip tekrar dener), verilmezse sınıf bandı. */
+/** Ön-test: dersId verilirse o derse özel (yoksa üretilir: 202 → tekrar dener), yoksa sınıf bandı. */
 export async function getPretest(sinif, dersId, { onWaiting, maxTries = 30 } = {}) {
   for (let i = 1; i <= maxTries; i++) {
     const { status, body } = await raw(`/pretest${qs({ sinif, ders_id: dersId })}`)

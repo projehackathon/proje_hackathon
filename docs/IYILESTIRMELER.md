@@ -43,7 +43,8 @@
 - Aynı bağımsız çözücü kullanılıyor. Puanlama kural tabanlı; LLM seviyeye karar vermiyor, yalnızca maddeyi yazıyor.
 - Üretim bir kez yapılıp önbelleğe yazılıyor, böylece öğrencinin gördüğü ve puanlanan maddeler hep aynı. 8. sınıf Fen ön-testi internetsiz demo için repoda (`data/ontest/s08.fen.json`).
 
-## 4. Yeni arayüz (Tailwind CSS 4 + lucide-react)
+## 4. Arayüz: Kişi 3'ün "Kitabım" tasarımı + yeni özellikler
+Kişi 3'ün koyu temalı Kitabım arayüzü (XP, seri, 4 yeni laboratuvar) esas alındı; ilk denememizdeki Tailwind arayüzü bırakıldı. Üstüne eklenenler: kısa konu başlığı (kazanım altta), yanlış cevapta "Neden?" açıklaması, tablo gösterimi, derse özel ön-test (202 bekleme). Aşağıdaki maddeler Tailwind sürümünü anlatır, artık geçerli değildir (tarihçe için bırakıldı).
 - **Tanıtım sayfası:** ürün ne yapar, nasıl çalışır; sayılar canlı katalogdan.
 - **Sınıf seçimi:** kademe kademe (ilkokul turuncu, ortaokul indigo, lise zümrüt); ders kartlarında derse özel ikon ve renk.
 - **Öğrenme yolu:** her ünite bir bölüm, her konu bir durak; Khan Academy'deki gibi ustalık halkaları. Kısa başlık büyük, kazanım altta.
