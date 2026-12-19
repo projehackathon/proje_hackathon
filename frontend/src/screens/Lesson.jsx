@@ -1,22 +1,24 @@
-// Ders ekranı (ana ekran). Akış:
-// - GET /content/{node_id}: 202 → "İçerik hazırlanıyor…", 1,5 sn sonra tekrar (en fazla 10).
-// - Öneri paketindeki (CONTENT_RECOMMENDED.package) her öğe sırayla gösterilir: ozet, soru, kolay_soru, lab…
-// - Soru: süre performance.now() ile → ANSWER_SUBMITTED. İpucu → HINT_REQUESTED. Özet kapanınca → CONTENT_VIEWED.
-// - Dönen CONTENT_RECOMMENDED sıradaki içeriktir; backstep ise cesaretlendirici bir geçiş gösterilir.
-// - Arayüz karar vermez: risk ve öneri backend'den gelir.
+// Ders Ekranı: 202 polling, LLM taslak etiketi, süre ölçümü, ProgressRing, StreakBar, SparkleBurst ve HintDrawer.
 import { useCallback, useEffect, useRef, useState } from 'react'
+import { motion } from 'framer-motion'
+import { ArrowLeft, ArrowRight, CheckCircle2, Sparkles } from 'lucide-react'
 import { getContent, pick, postEvent } from '../api.js'
 import { ErrorBox, LlmBadge, RiskBadge } from '../components.jsx'
+import { HintDrawer, ProgressRing, SparkleBurst, StreakBar } from '../components/Gamification.jsx'
 import { getLab } from '../labs/index.js'
 import Chat from './Chat.jsx'
 
 const TYPE_LABEL = {
-  ozet: '📄 Özet', video: '🎬 Video', kavram_haritasi: '🗺️ Kavram haritası', flashcard: '🃏 Kartlar',
-  soru: '❓ Soru', kolay_soru: '🙂 Kolay soru', lab: '🧪 Sanal deney',
+  ozet: 'Özet',
+  video: 'Video',
+  kavram_haritasi: 'Kavram Haritası',
+  flashcard: 'Kartlar',
+  soru: 'Soru',
+  kolay_soru: 'Kolay Soru',
+  lab: 'Sanal Deney',
 }
 const elapsedSeconds = (startMs) => Math.round((performance.now() - startMs) / 100) / 10
 
-/** Öneri paketini somut gösterim öğelerine çevirir. Bilinmeyen lab ve biten sorular atlanır. */
 function buildItems(rec, content) {
   const node = content.node ?? {}
   let pkg = rec.package
@@ -43,16 +45,17 @@ function buildItems(rec, content) {
   return items
 }
 
-function SummaryCard({ type, content, nodeId, onDerived, onNext }) {
+function SummaryCard({ type, content, nodeId, onDerived, onNext, onReward }) {
   const t0 = useRef(0)
   const done = useRef(false)
   const words = (content.ozet ?? '').split(/\s+/).length
+
   useEffect(() => {
     t0.current = performance.now()
     return () => {
       if (done.current) return
       const elapsed = (performance.now() - t0.current) / 1000
-      if (elapsed < 1) return // StrictMode'un çift bağlaması; gerçek kapanış değil
+      if (elapsed < 1) return
       const progress = Math.round(Math.min(1, elapsed / Math.max(5, words * 0.3)) * 100) / 100
       postEvent('CONTENT_VIEWED', { node_id: nodeId, content_type: type, progress }).then(onDerived).catch(() => {})
     }
@@ -60,6 +63,7 @@ function SummaryCard({ type, content, nodeId, onDerived, onNext }) {
 
   async function finish() {
     done.current = true
+    onReward?.({ xp: 15 })
     try {
       onDerived(await postEvent('CONTENT_VIEWED', { node_id: nodeId, content_type: type, progress: 1 }))
     } catch (e) {
@@ -71,20 +75,29 @@ function SummaryCard({ type, content, nodeId, onDerived, onNext }) {
   return (
     <div className="stack">
       {type === 'video' && content.video && (
-        <a href={content.video} target="_blank" rel="noreferrer">🎬 Videoyu aç</a>
+        <a href={content.video} target="_blank" rel="noreferrer" style={{ color: 'var(--primary)' }}>
+          Videoyu yeni sekmede aç
+        </a>
       )}
-      {type !== 'ozet' && type !== 'video' && <p className="muted small">Bu içerik türü henüz özet olarak gösteriliyor.</p>}
+      {type !== 'ozet' && type !== 'video' && (
+        <p className="muted small">Bu içerik türü özet kartı olarak sunuluyor.</p>
+      )}
       <p className="ozet">{content.ozet}</p>
       {content.ozet_kaynak && <p className="muted small">Kaynak: {content.ozet_kaynak}</p>}
-      <button className="primary" onClick={finish}>Okudum, devam →</button>
+      <div className="toolbar">
+        <button className="primary big" onClick={finish}>
+          Okudum, Devam Et <ArrowRight size={17} />
+        </button>
+      </div>
     </div>
   )
 }
 
-function QuestionCard({ q, nodeId, onDerived, onNext }) {
+function QuestionCard({ q, nodeId, onDerived, onNext, onReward, onSparkle }) {
   const t0 = useRef(0)
   const [chosen, setChosen] = useState(null)
   const [hint, setHint] = useState(false)
+
   useEffect(() => {
     t0.current = performance.now()
   }, [q.id])
@@ -92,9 +105,24 @@ function QuestionCard({ q, nodeId, onDerived, onNext }) {
   async function answer(k) {
     if (chosen) return
     const time_s = elapsedSeconds(t0.current)
+    const isRight = k === q.dogru
     setChosen(k)
+    if (isRight) {
+      onSparkle?.()
+      onReward?.({ xp: 25, streakDelta: 1 })
+    } else {
+      onReward?.({ resetStreak: true })
+    }
     try {
-      onDerived(await postEvent('ANSWER_SUBMITTED', { node_id: nodeId, question_id: q.id, correct: k === q.dogru, time_s, presentation: 'verbal' }))
+      onDerived(
+        await postEvent('ANSWER_SUBMITTED', {
+          node_id: nodeId,
+          question_id: q.id,
+          correct: isRight,
+          time_s,
+          presentation: 'verbal',
+        }),
+      )
     } catch (e) {
       console.warn(e)
     }
@@ -114,34 +142,58 @@ function QuestionCard({ q, nodeId, onDerived, onNext }) {
     <div className="stack">
       <p className="soru">{q.soru}</p>
       <div className="options">
-        {Object.entries(q.secenekler).map(([k, v]) => (
-          <button key={k} disabled={!!chosen} onClick={() => answer(k)}
-            className={`option ${chosen === k ? (correct ? 'ok' : 'bad') : ''} ${chosen && k === q.dogru ? 'ok' : ''}`}>
-            <b>{k.toUpperCase()})</b> {v}
-          </button>
-        ))}
+        {Object.entries(q.secenekler).map(([k, v]) => {
+          const isPicked = chosen === k
+          const stateCls = chosen ? (k === q.dogru ? 'ok' : isPicked ? 'bad' : '') : ''
+          return (
+            <motion.button
+              key={k}
+              disabled={!!chosen}
+              onClick={() => answer(k)}
+              className={`option ${stateCls}`}
+              whileHover={!chosen ? { x: 4 } : undefined}
+              whileTap={!chosen ? { scale: 0.99 } : undefined}
+              animate={isPicked && !correct ? { x: [0, -6, 6, -4, 0] } : undefined}
+              transition={{ duration: 0.28 }}
+            >
+              <span className="opt-key">{k.toUpperCase()}</span>
+              <span>{v}</span>
+            </motion.button>
+          )
+        })}
       </div>
-      {!chosen && q.ipucu && !hint && <button className="link" onClick={askHint}>💡 İpucu ister misin?</button>}
-      {hint && q.ipucu && <p className="banner info">💡 {q.ipucu}</p>}
+
+      <HintDrawer open={hint} text={q.ipucu} onOpen={askHint} disabled={!!chosen} />
+
       {chosen && (
-        <>
-          <p className={`banner ${correct ? 'ok' : 'warn'}`}>
-            {correct ? '✅ Doğru, aferin!' : `Bu sefer olmadı. Doğru cevap: ${q.secenekler[q.dogru]}`}
-          </p>
-          <button className="primary" onClick={onNext}>Devam →</button>
-        </>
+        <motion.div className="stack-sm" initial={{ opacity: 0, y: 8 }} animate={{ opacity: 1, y: 0 }}>
+          <div className={`banner ${correct ? 'ok' : 'warn'}`}>
+            {correct ? (
+              <>
+                <CheckCircle2 size={18} /> Doğru cevap! (+25 XP)
+              </>
+            ) : (
+              <span>Bu sefer olmadı. Doğru cevap: <b>{q.secenekler[q.dogru]}</b></span>
+            )}
+          </div>
+          <div className="toolbar">
+            <button className="primary big" onClick={onNext}>
+              Sıradaki Adım <ArrowRight size={17} />
+            </button>
+          </div>
+        </motion.div>
       )}
     </div>
   )
 }
 
-/** Tek bir önerinin (rec) içeriğini yükler ve paketini adım adım oynatır. */
-function RecPlayer({ rec, onDerived, onFinished, onLoaded }) {
+function RecPlayer({ rec, onDerived, onFinished, onLoaded, onReward }) {
   const [content, setContent] = useState(null)
   const [waiting, setWaiting] = useState(0)
   const [error, setError] = useState(null)
   const [step, setStep] = useState(0)
   const [tries, setTries] = useState(0)
+  const [burst, setBurst] = useState(0)
 
   useEffect(() => {
     const ctrl = new AbortController()
@@ -166,7 +218,7 @@ function RecPlayer({ rec, onDerived, onFinished, onLoaded }) {
     return (
       <div className="card center">
         <div className="spinner" aria-hidden="true" />
-        <p>{waiting ? `✨ İçerik hazırlanıyor… (${waiting}/10)` : 'Yükleniyor…'}</p>
+        <p>{waiting ? `İçerik hazırlanıyor… (${waiting}/10)` : 'Yükleniyor…'}</p>
       </div>
     )
 
@@ -176,18 +228,37 @@ function RecPlayer({ rec, onDerived, onFinished, onLoaded }) {
   if (!item) return <EndOfItems onFinished={onFinished} />
 
   return (
-    <div className="card">
+    <div className="card lesson-stage stack">
+      <SparkleBurst trigger={burst} />
       <LlmBadge content={content} />
       <div className="toolbar">
-        <span className="pill">{TYPE_LABEL[item.type] ?? item.type}</span>
-        <span className="muted small">Adım {step + 1} / {items.length}</span>
+        <span className="pill lab-pill">{TYPE_LABEL[item.type] ?? item.type}</span>
+        <span className="spacer" />
+        <ProgressRing value={step + 1} total={items.length} />
       </div>
+
       {item.type === 'soru' || item.type === 'kolay_soru' ? (
-        <QuestionCard key={item.q.id} q={item.q} nodeId={rec.node_id} onDerived={onDerived} onNext={next} />
+        <QuestionCard
+          key={item.q.id}
+          q={item.q}
+          nodeId={rec.node_id}
+          onDerived={onDerived}
+          onNext={next}
+          onReward={onReward}
+          onSparkle={() => setBurst((b) => b + 1)}
+        />
       ) : item.type === 'lab' ? (
-        <item.Lab key={`lab-${step}`} nodeId={rec.node_id} onDerived={onDerived} onDone={next} />
+        <item.Lab key={`lab-${step}`} nodeId={rec.node_id} onDerived={onDerived} onDone={next} onReward={onReward} />
       ) : (
-        <SummaryCard key={`s-${step}`} type={item.type} content={content} nodeId={rec.node_id} onDerived={onDerived} onNext={next} />
+        <SummaryCard
+          key={`s-${step}`}
+          type={item.type}
+          content={content}
+          nodeId={rec.node_id}
+          onDerived={onDerived}
+          onNext={next}
+          onReward={onReward}
+        />
       )}
     </div>
   )
@@ -200,7 +271,7 @@ function EndOfItems({ onFinished }) {
   return null
 }
 
-export default function Lesson({ session, start, onBack }) {
+export default function Lesson({ session, start, xp = 0, streak = 0, onReward, onBack }) {
   const [rec, setRec] = useState(() => start.rec ?? { node_id: start.node_id, package: null, backstep: false })
   const [loadedName, setLoadedName] = useState(null)
   const [playKey, setPlayKey] = useState(0)
@@ -238,6 +309,7 @@ export default function Lesson({ session, start, onBack }) {
     setFinished(false)
     setPlayKey((k) => k + 1)
   }
+
   const onFinished = useCallback(() => setFinished(true), [])
   const onLoaded = useCallback((c) => {
     const name = c?.node?.ad ?? c?.node?.name
@@ -247,46 +319,72 @@ export default function Lesson({ session, start, onBack }) {
   const title = rec.node_name ?? loadedName ?? 'Ders'
 
   return (
-    <div className="lesson">
-      <div className="lesson-main stack">
-        <div className="toolbar">
-          <button onClick={onBack}>← Konu haritası</button>
-          <h2 style={{ margin: 0 }}>{title}</h2>
-          {rec.backstep && <span className="pill durum-ornek">🔙 Önkoşul tekrarı</span>}
+    <div className="lesson-grid">
+      <div className="stack">
+        <div className="card toolbar">
+          <button className="ghost" onClick={onBack}>
+            <ArrowLeft size={16} /> Harita
+          </button>
+          <div>
+            <h2 style={{ margin: 0 }}>{title}</h2>
+            {rec.reason && <small className="muted">Öneri: {rec.reason}</small>}
+          </div>
+          {rec.backstep && <span className="pill durum-ornek">Önkoşul Tekrarı</span>}
           <span className="spacer" />
+          <StreakBar xp={xp} streak={streak} />
           <RiskBadge risk={risk} />
         </div>
-        {rec.reason && <p className="muted small">🧭 Neden bu içerik? {rec.reason}</p>}
 
         {transition ? (
-          <div className="card transition">
+          <motion.div
+            className="card transition-card stack"
+            initial={{ opacity: 0, scale: 0.96 }}
+            animate={{ opacity: 1, scale: 1 }}
+          >
             <h2>Hadi önce şunu toparlayalım 💪</h2>
-            <p>
+            <p className="ozet">
               Biraz zorlandığını fark ettik, bu çok normal. Önce <b>{transition.node_name}</b> konusuna kısaca bakalım,
-              sonra kaldığın yere daha güçlü döneceksin.
+              ardından kaldığın yere çok daha güçlü döneceksin.
             </p>
             {transition.reason && <p className="muted small">{transition.reason}</p>}
-            <button className="primary big" onClick={() => openRec(transition)}>Hadi başlayalım →</button>
-          </div>
+            <div className="toolbar">
+              <button className="primary big" onClick={() => openRec(transition)}>
+                Hadi Başlayalım <ArrowRight size={17} />
+              </button>
+            </div>
+          </motion.div>
         ) : finished ? (
-          <div className="card">
-            <h3>🎯 Bu bölümü bitirdin!</h3>
+          <motion.div className="card stack" initial={{ opacity: 0, y: 10 }} animate={{ opacity: 1, y: 0 }}>
+            <div className="banner ok">
+              <Sparkles size={19} />
+              <strong>Bu bölümü tamamladın!</strong>
+            </div>
             {nextRec ? (
               <>
-                <p>
-                  Sıradaki: <b>{nextRec.node_name}</b>{' '}
-                  <span className="muted">({(nextRec.package ?? [nextRec.content_type]).map((t) => TYPE_LABEL[t] ?? t).join(' · ')})</span>
+                <p className="ozet">
+                  Sıradaki öneri: <b>{nextRec.node_name}</b>{' '}
+                  <span className="muted">
+                    ({(nextRec.package ?? [nextRec.content_type]).map((t) => TYPE_LABEL[t] ?? t).join(' · ')})
+                  </span>
                 </p>
                 {nextRec.reason && <p className="muted small">{nextRec.reason}</p>}
-                <button className="primary" onClick={() => openRec(nextRec)}>Devam →</button>{' '}
               </>
             ) : (
-              <p className="muted">Bu konuda şimdilik başka içerik yok.</p>
+              <p className="muted">Bu konuda şimdilik tüm içerikleri bitirdin.</p>
             )}
-            <button onClick={onBack}>Konu haritasına dön</button>
-          </div>
+            <div className="toolbar">
+              {nextRec && (
+                <button className="primary" onClick={() => openRec(nextRec)}>
+                  Sıradakine Geç <ArrowRight size={16} />
+                </button>
+              )}
+              <button className="ghost" onClick={onBack}>
+                Konu Haritasına Dön
+              </button>
+            </div>
+          </motion.div>
         ) : (
-          <RecPlayer key={playKey} rec={rec} onDerived={onDerived} onFinished={onFinished} onLoaded={onLoaded} />
+          <RecPlayer key={playKey} rec={rec} onDerived={onDerived} onFinished={onFinished} onLoaded={onLoaded} onReward={onReward} />
         )}
       </div>
 

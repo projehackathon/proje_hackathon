@@ -1,11 +1,27 @@
-// Ana uygulama: sınıf/ders seçimi → konu haritası → ders ekranı, ön-test, laboratuvarlar ve öğretmen paneli.
-// Kademeye göre tema (ilkokul 1-4, ortaokul 5-8, lise 9-12) uygulanır.
+// Kitabım — Tam ekran karanlık stüdyo kabuğu (sol daraltılabilir menü + geniş çalışma alanı + Framer Motion).
 // DevPanel sunumda gizlidir; yalnızca adres çubuğunda ?dev=1 varken görünür.
-import { useState } from 'react'
+import { useCallback, useState } from 'react'
+import { AnimatePresence, motion } from 'framer-motion'
+import {
+  BookOpen,
+  ClipboardCheck,
+  Flame,
+  FlaskConical,
+  PanelLeftClose,
+  PanelLeftOpen,
+  Sparkles,
+  Terminal,
+  Users,
+} from 'lucide-react'
 import { MOCK, STUDENT_ID } from './api.js'
+import LabBiyoloji from './labs/LabBiyoloji.jsx'
+import LabElektrik from './labs/LabElektrik.jsx'
+import LabKimya from './labs/LabKimya.jsx'
 import LabKum from './labs/LabKum.jsx'
+import LabMatematik from './labs/LabMatematik.jsx'
 import LabTank from './labs/LabTank.jsx'
 import DevPanel from './screens/DevPanel.jsx'
+import LabHub from './screens/LabHub.jsx'
 import Lesson from './screens/Lesson.jsx'
 import Pretest from './screens/Pretest.jsx'
 import Select from './screens/Select.jsx'
@@ -14,13 +30,45 @@ import TopicMap from './screens/TopicMap.jsx'
 
 const SHOW_DEV = new URLSearchParams(location.search).get('dev') === '1'
 const kademeOf = (s) => (s <= 4 ? 'ilkokul' : s <= 8 ? 'ortaokul' : 'lise')
+const KADEME_AD = { ilkokul: 'İlkokul (1–4)', ortaokul: 'Ortaokul (5–8)', lise: 'Lise (9–12)' }
+
+function StudioLab({ labId, onBack, onDone, onReward }) {
+  switch (labId) {
+    case 'lab_kimya':
+      return <LabKimya onBack={onBack} onDone={onDone} onReward={onReward} />
+    case 'lab_tank':
+      return <LabTank reportEvents={false} onBack={onBack} onDone={onDone} onReward={onReward} />
+    case 'lab_kum':
+      return <LabKum reportEvents={false} onBack={onBack} onDone={onDone} onReward={onReward} />
+    case 'lab_elektrik':
+      return <LabElektrik onBack={onBack} onDone={onDone} onReward={onReward} />
+    case 'lab_matematik':
+      return <LabMatematik onBack={onBack} onDone={onDone} onReward={onReward} />
+    case 'lab_biyoloji':
+      return <LabBiyoloji onBack={onBack} onDone={onDone} onReward={onReward} />
+    default:
+      return null
+  }
+}
 
 export default function App() {
-  const [tab, setTab] = useState('student') // student | pretest | teacher | labTank | labKum | dev
+  const [tab, setTab] = useState('student') // student | labs | pretest | teacher | dev
+  const [collapsed, setCollapsed] = useState(false)
   const [kademe, setKademe] = useState('ortaokul')
-  const [session, setSession] = useState(null) // { sinif, kademe, ders_id, ders_adi, durum }
+  const [session, setSession] = useState(null)
   const [startRec, setStartRec] = useState(null)
-  const [lessonStart, setLessonStart] = useState(null) // { node_id, rec? }
+  const [lessonStart, setLessonStart] = useState(null)
+  const [activeLabId, setActiveLabId] = useState(null)
+  const [xp, setXp] = useState(120)
+  const [streak, setStreak] = useState(0)
+  const [completedLabs, setCompletedLabs] = useState([])
+
+  const handleReward = useCallback(({ xp: gain = 0, streakDelta, resetStreak, labId } = {}) => {
+    if (gain) setXp((v) => v + gain)
+    if (resetStreak) setStreak(0)
+    else if (streakDelta) setStreak((s) => Math.max(0, s + streakDelta))
+    if (labId) setCompletedLabs((prev) => (prev.includes(labId) ? prev : [...prev, labId]))
+  }, [])
 
   function handleStartSession(sess, rec) {
     setSession(sess)
@@ -35,6 +83,11 @@ export default function App() {
     setTab('student')
   }
 
+  function openStudioLab(labId) {
+    setActiveLabId(labId)
+    setTab('labs')
+  }
+
   function openFromPretest(rec) {
     if (!session) {
       setSession({ sinif: 8, kademe: 'ortaokul', ders_id: 'fen', ders_adi: 'Fen Bilimleri', durum: 'ornek' })
@@ -45,61 +98,191 @@ export default function App() {
   }
 
   const navItems = [
-    ['student', kademe === 'ilkokul' ? '🎒 Dersim' : '📚 Ders'],
-    ['pretest', kademe === 'ilkokul' ? '📝 Tanıma Testi' : '📝 Ön-Test'],
-    ['labTank', '🧪 Su Tankı'],
-    ['labKum', '🧪 Kumda Batma'],
-    ['teacher', '👩‍🏫 Öğretmen Paneli'],
-    ...(SHOW_DEV ? [['dev', '🛠️ Geliştirici']] : []),
+    { id: 'student', label: kademe === 'ilkokul' ? 'Derslerim' : 'Keşfet & Dersler', icon: BookOpen },
+    { id: 'labs', label: 'Sanal Laboratuvar', icon: FlaskConical },
+    { id: 'pretest', label: kademe === 'ilkokul' ? 'Tanıma Testi' : 'Ön-Test', icon: ClipboardCheck },
+    { id: 'teacher', label: 'Öğretmen Paneli', icon: Users },
+    ...(SHOW_DEV ? [{ id: 'dev', label: 'Geliştirici', icon: Terminal }] : []),
   ]
 
+  const initial = (STUDENT_ID || 'K').trim().charAt(0).toLocaleUpperCase('tr')
+  const viewKey = `${tab}-${session?.sinif ?? 'none'}-${session?.ders_id ?? 'none'}-${lessonStart?.node_id ?? 'map'}-${activeLabId ?? 'hub'}`
+
   return (
-    <div className={`app theme-${kademe}`}>
-      <header className="topbar">
-        <button className="brand" onClick={() => { setLessonStart(null); setSession(null); setTab('student') }}>
-          <strong>MindGraph</strong>
-          {MOCK && <span className="pill mock-pill">MOCK</span>}
+    <div className={`shell theme-${kademe} ${collapsed ? 'collapsed' : ''}`}>
+      {/* Masaüstü Sol Menü */}
+      <aside className="sidebar" aria-label="Yan menü">
+        <div className="sidebar-top">
+          <button
+            className="brand-btn"
+            onClick={() => {
+              setLessonStart(null)
+              setSession(null)
+              setActiveLabId(null)
+              setTab('student')
+            }}
+          >
+            <span className="brand-mark" aria-hidden="true">K</span>
+            {!collapsed && <span>Kitabım</span>}
+            {!collapsed && MOCK && <span className="pill mock-pill">MOCK</span>}
+          </button>
+          <button
+            className="collapse-btn"
+            onClick={() => setCollapsed((c) => !c)}
+            aria-label={collapsed ? 'Menüyü genişlet' : 'Menüyü daralt'}
+            title={collapsed ? 'Menüyü genişlet' : 'Menüyü daralt'}
+          >
+            {collapsed ? <PanelLeftOpen size={16} /> : <PanelLeftClose size={16} />}
+          </button>
+        </div>
+
+        <nav className="side-nav" aria-label="Ana menü">
+          {navItems.map(({ id, label, icon: Icon }) => {
+            const active = tab === id
+            return (
+              <button
+                key={id}
+                className={`side-item ${active ? 'active' : ''}`}
+                title={collapsed ? label : undefined}
+                onClick={() => {
+                  if (id === 'labs') setActiveLabId(null)
+                  setTab(id)
+                }}
+              >
+                {active && (
+                  <motion.div
+                    layoutId="sidebarActivePill"
+                    className="side-active-bg"
+                    transition={{ type: 'spring', stiffness: 360, damping: 32 }}
+                  />
+                )}
+                <Icon size={19} />
+                {!collapsed && <span>{label}</span>}
+              </button>
+            )
+          })}
+        </nav>
+
+        <div className="sidebar-footer">
+          {!collapsed && (
+            <div className="xp-card">
+              <div className="xp-row">
+                <span className="muted">Oturum İlerlemesi</span>
+                <span className="streak-val"><Flame size={14} /> {streak}</span>
+              </div>
+              <div className="xp-row">
+                <span className="xp-val"><Sparkles size={14} /> {xp} XP</span>
+                <span className="muted small">{completedLabs.length}/6 lab</span>
+              </div>
+            </div>
+          )}
+          <div className="profile-card">
+            <span className="avatar" aria-hidden="true">{initial}</span>
+            {!collapsed && (
+              <div className="profile-meta">
+                <strong>{STUDENT_ID}</strong>
+                <small>{KADEME_AD[kademe]}</small>
+              </div>
+            )}
+          </div>
+        </div>
+      </aside>
+
+      {/* Mobil Üst Çubuk */}
+      <div className="mobile-bar">
+        <button
+          className="brand-btn"
+          onClick={() => {
+            setLessonStart(null)
+            setSession(null)
+            setActiveLabId(null)
+            setTab('student')
+          }}
+        >
+          <span className="brand-mark" aria-hidden="true">K</span>
+          <span>Kitabım</span>
         </button>
-        <nav aria-label="Ana menü">
-          {navItems.map(([k, label]) => (
-            <button key={k} className={k === tab ? 'active' : ''} onClick={() => setTab(k)}>
+        <span className="spacer" />
+        <span className="xp-val"><Sparkles size={14} /> {xp}</span>
+        <nav className="mobile-nav" aria-label="Mobil menü">
+          {navItems.map(({ id, label }) => (
+            <button
+              key={id}
+              className={tab === id ? 'active' : ''}
+              onClick={() => {
+                if (id === 'labs') setActiveLabId(null)
+                setTab(id)
+              }}
+            >
               {label}
             </button>
           ))}
         </nav>
-        <div className="who">
-          <span className="kademe-tag" title="Yaş grubu teması">
-            {kademe === 'ilkokul' ? '🌈 İlkokul' : kademe === 'lise' ? '🎓 Lise' : '📘 Ortaokul'}
-          </span>
-          <span>👤 {STUDENT_ID}</span>
-        </div>
-      </header>
+      </div>
 
-      <main className="container">
-        {tab === 'student' && !session && (
-          <Select onStart={handleStartSession} onKademe={setKademe} initialSinif={session?.sinif} />
-        )}
-        {tab === 'student' && session && !lessonStart && (
-          <TopicMap
-            session={session}
-            rec={startRec}
-            onOpen={openLesson}
-            onBack={() => { setSession(null); setStartRec(null) }}
-          />
-        )}
-        {tab === 'student' && session && lessonStart && (
-          <Lesson
-            key={lessonStart.node_id}
-            session={session}
-            start={lessonStart}
-            onBack={() => setLessonStart(null)}
-          />
-        )}
-        {tab === 'pretest' && <Pretest sinif={session?.sinif ?? 8} onRec={openFromPretest} />}
-        {tab === 'labTank' && <LabTank onDone={() => setTab('student')} />}
-        {tab === 'labKum' && <LabKum onDone={() => setTab('student')} />}
-        {tab === 'teacher' && <Teacher />}
-        {tab === 'dev' && SHOW_DEV && <DevPanel />}
+      {/* Geniş Ana Çalışma Alanı */}
+      <main className="workspace">
+        <AnimatePresence mode="wait">
+          <motion.div
+            key={viewKey}
+            initial={{ opacity: 0, y: 10 }}
+            animate={{ opacity: 1, y: 0 }}
+            exit={{ opacity: 0, y: -6 }}
+            transition={{ duration: 0.22, ease: 'easeOut' }}
+          >
+            {tab === 'student' && !session && (
+              <Select
+                onStart={handleStartSession}
+                onKademe={setKademe}
+                onPretest={() => setTab('pretest')}
+                onOpenLabHub={() => {
+                  setActiveLabId(null)
+                  setTab('labs')
+                }}
+                initialSinif={session?.sinif}
+              />
+            )}
+            {tab === 'student' && session && !lessonStart && (
+              <TopicMap
+                session={session}
+                rec={startRec}
+                onOpen={openLesson}
+                onOpenLab={openStudioLab}
+                onBack={() => {
+                  setSession(null)
+                  setStartRec(null)
+                }}
+              />
+            )}
+            {tab === 'student' && session && lessonStart && (
+              <Lesson
+                key={lessonStart.node_id}
+                session={session}
+                start={lessonStart}
+                xp={xp}
+                streak={streak}
+                onReward={handleReward}
+                onBack={() => setLessonStart(null)}
+              />
+            )}
+            {tab === 'labs' && !activeLabId && (
+              <LabHub onOpenLab={(id) => setActiveLabId(id)} completedLabs={completedLabs} />
+            )}
+            {tab === 'labs' && activeLabId && (
+              <StudioLab
+                labId={activeLabId}
+                onBack={() => setActiveLabId(null)}
+                onDone={() => setActiveLabId(null)}
+                onReward={handleReward}
+              />
+            )}
+            {tab === 'pretest' && (
+              <Pretest sinif={session?.sinif ?? 8} onRec={openFromPretest} onReward={handleReward} />
+            )}
+            {tab === 'teacher' && <Teacher />}
+            {tab === 'dev' && SHOW_DEV && <DevPanel />}
+          </motion.div>
+        </AnimatePresence>
       </main>
     </div>
   )
