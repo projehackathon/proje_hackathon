@@ -2,6 +2,7 @@
 // DevPanel sunumda gizlidir; yalnızca adres çubuğunda ?dev=1 varken görünür.
 import { useCallback, useState } from 'react'
 import GradePicker from '../components/GradePicker.jsx'
+import PretestRunner from '../pretest/PretestRunner.jsx'
 import { profileService } from '../services/profileService.js'
 import { gradeToTier } from '../utils/grade.js'
 import { AnimatePresence, motion } from 'framer-motion'
@@ -14,6 +15,7 @@ import {
   PanelLeftClose,
   PanelLeftOpen,
   Sparkles,
+  Stethoscope,
   Terminal,
   Users,
 } from 'lucide-react'
@@ -118,7 +120,8 @@ export default function StudentApp() {
   const navItems = [
     { id: 'student', label: kademe === 'ilkokul' ? 'Derslerim' : 'Keşfet & Dersler', icon: BookOpen },
     { id: 'labs', label: 'Sanal Laboratuvar', icon: FlaskConical },
-    { id: 'pretest', label: kademe === 'ilkokul' ? 'Tanıma Testi' : 'Ön-Test', icon: ClipboardCheck },
+    { id: 'pretest', label: 'Öğrenme Profili', icon: ClipboardCheck },
+    { id: 'diagnostic', label: 'Ders Tanısı', icon: Stethoscope },
     { id: 'teacher', label: 'Öğretmen Paneli', icon: Users },
     ...(SHOW_DEV ? [{ id: 'dev', label: 'Geliştirici', icon: Terminal }] : []),
   ]
@@ -309,7 +312,10 @@ export default function StudentApp() {
                 onReward={handleReward}
               />
             )}
-            {tab === 'pretest' && (
+            {tab === 'pretest' && grade && (
+              <PretestRunner key={`${account.id}-${grade}`} grade={grade} studentId={account.id} onLearn={() => setTab('student')} />
+            )}
+            {tab === 'diagnostic' && (
               <Pretest key={grade} sinif={grade ?? 8} onRec={openFromPretest} onReward={handleReward} />
             )}
             {tab === 'teacher' && <Teacher />}

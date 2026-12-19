@@ -2,6 +2,7 @@
 import { Link2 } from 'lucide-react'
 import { useEffect, useState } from 'react'
 import { getStudent } from '../api.js'
+import ProfileSummary from '../components/ProfileSummary.jsx'
 import { useAuth } from '../auth/useAuth.js'
 import { authService } from '../services/authService.js'
 import RoleLayout from './RoleLayout.jsx'
@@ -36,6 +37,7 @@ export default function ParentLayout() {
             </span>
           </div>
         ))}
+        {students.map((s) => <ProfileSummary key={s.id} studentId={s.id} name={s.name} />)}
         <form className="link-form" onSubmit={link}>
           <Link2 size={16} />
           <input value={code} onChange={(e) => setCode(e.target.value)} placeholder="Öğrenci eşleşme kodu (örn. AYSE-2026)" aria-label="Eşleşme kodu" />
