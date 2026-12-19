@@ -27,7 +27,8 @@
           "kazanim_kodlari": [
             "MAT.9.1.1"
           ],
-          "kazanim_indeksi": 0
+          "kazanim_indeksi": 0,
+          "baslik": "Üslü ve köklü sayılar"
         },
         {
           "id": "s09.matematik.u01.k02",
@@ -42,7 +43,8 @@
           "kazanim_kodlari": [
             "MAT.9.1.2"
           ],
-          "kazanim_indeksi": 1
+          "kazanim_indeksi": 1,
+          "baslik": "Gerçek sayı aralıkları"
         },
         {
           "id": "s09.matematik.u01.k03",
@@ -57,7 +59,8 @@
           "kazanim_kodlari": [
             "MAT.9.1.3"
           ],
-          "kazanim_indeksi": 2
+          "kazanim_indeksi": 2,
+          "baslik": "Sayı kümelerinin özellikleri"
         },
         {
           "id": "s09.matematik.u01.k04",
@@ -72,7 +75,8 @@
           "kazanim_kodlari": [
             "MAT.9.1.4"
           ],
-          "kazanim_indeksi": 3
+          "kazanim_indeksi": 3,
+          "baslik": "Cebirsel işlem özellikleri"
         }
       ],
       "onkosullar": [
@@ -129,7 +133,8 @@
           "kazanim_kodlari": [
             "MAT.9.2.3"
           ],
-          "kazanim_indeksi": 0
+          "kazanim_indeksi": 0,
+          "baslik": "Doğrusal denklem problemleri"
         },
         {
           "id": "s09.matematik.u02.k02",
@@ -144,7 +149,8 @@
           "kazanim_kodlari": [
             "MAT.9.2.2"
           ],
-          "kazanim_indeksi": 1
+          "kazanim_indeksi": 1,
+          "baslik": "Mutlak değer fonksiyonları"
         }
       ],
       "onkosullar": [
@@ -183,7 +189,8 @@
           "kazanim_kodlari": [
             "MAT.9.3.1"
           ],
-          "kazanim_indeksi": 0
+          "kazanim_indeksi": 0,
+          "baslik": "Üçgende açı ve kenar"
         }
       ],
       "onkosullar": [],
@@ -212,7 +219,8 @@
           "kazanim_kodlari": [
             "MAT.9.4.1"
           ],
-          "kazanim_indeksi": 0
+          "kazanim_indeksi": 0,
+          "baslik": "Geometrik dönüşümler"
         },
         {
           "id": "s09.matematik.u04.k02",
@@ -227,7 +235,8 @@
           "kazanim_kodlari": [
             "MAT.9.4.2"
           ],
-          "kazanim_indeksi": 1
+          "kazanim_indeksi": 1,
+          "baslik": "Üçgenlerde eşlik ve benzerlik"
         },
         {
           "id": "s09.matematik.u04.k03",
@@ -242,7 +251,8 @@
           "kazanim_kodlari": [
             "MAT.9.4.3"
           ],
-          "kazanim_indeksi": 2
+          "kazanim_indeksi": 2,
+          "baslik": "Benzer üçgen oluşturma"
         },
         {
           "id": "s09.matematik.u04.k04",
@@ -257,7 +267,8 @@
           "kazanim_kodlari": [
             "MAT.9.4.4"
           ],
-          "kazanim_indeksi": 3
+          "kazanim_indeksi": 3,
+          "baslik": "Temel geometri teoremleri"
         },
         {
           "id": "s09.matematik.u04.k05",
@@ -272,7 +283,8 @@
           "kazanim_kodlari": [
             "MAT.9.4.5"
           ],
-          "kazanim_indeksi": 4
+          "kazanim_indeksi": 4,
+          "baslik": "Benzerlik problemleri"
         }
       ],
       "onkosullar": [
@@ -338,7 +350,8 @@
           "kazanim_kodlari": [
             "MAT.9.5.1"
           ],
-          "kazanim_indeksi": 0
+          "kazanim_indeksi": 0,
+          "baslik": "Algoritmik problem çözme"
         },
         {
           "id": "s09.matematik.u05.k02",
@@ -353,7 +366,8 @@
           "kazanim_kodlari": [
             "MAT.9.5.2"
           ],
-          "kazanim_indeksi": 1
+          "kazanim_indeksi": 1,
+          "baslik": "Mantık bağlaçları"
         },
         {
           "id": "s09.matematik.u05.k03",
@@ -368,7 +382,8 @@
           "kazanim_kodlari": [
             "MAT.9.5.3"
           ],
-          "kazanim_indeksi": 2
+          "kazanim_indeksi": 2,
+          "baslik": "Algoritmalarda mantık"
         }
       ],
       "onkosullar": [
@@ -416,7 +431,8 @@
           "kazanim_kodlari": [
             "MAT.9.6.1"
           ],
-          "kazanim_indeksi": 0
+          "kazanim_indeksi": 0,
+          "baslik": "Veri dağılımları"
         },
         {
           "id": "s09.matematik.u06.k02",
@@ -431,7 +447,8 @@
           "kazanim_kodlari": [
             "MAT.9.6.2"
           ],
-          "kazanim_indeksi": 1
+          "kazanim_indeksi": 1,
+          "baslik": "İstatistiksel yorumlar"
         }
       ],
       "onkosullar": [
@@ -470,7 +487,8 @@
           "kazanim_kodlari": [
             "MAT.9.7.1"
           ],
-          "kazanim_indeksi": 0
+          "kazanim_indeksi": 0,
+          "baslik": "Olayların olasılığı"
         },
         {
           "id": "s09.matematik.u07.k02",
@@ -485,7 +503,8 @@
           "kazanim_kodlari": [
             "MAT.9.7.2"
           ],
-          "kazanim_indeksi": 1
+          "kazanim_indeksi": 1,
+          "baslik": "Olasılık akıl yürütme"
         }
       ],
       "onkosullar": [

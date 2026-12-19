@@ -27,7 +27,8 @@
           "kazanim_kodlari": [
             "FİZ.9.1.1"
           ],
-          "kazanim_indeksi": 0
+          "kazanim_indeksi": 0,
+          "baslik": "Fizik Biliminin Tanımı"
         },
         {
           "id": "s09.fizik.u01.k02",
@@ -42,7 +43,8 @@
           "kazanim_kodlari": [
             "FİZ.9.1.2"
           ],
-          "kazanim_indeksi": 1
+          "kazanim_indeksi": 1,
+          "baslik": "Fiziğin Alt Dalları"
         },
         {
           "id": "s09.fizik.u01.k03",
@@ -57,7 +59,8 @@
           "kazanim_kodlari": [
             "FİZ.9.1.3"
           ],
-          "kazanim_indeksi": 2
+          "kazanim_indeksi": 2,
+          "baslik": "Bilim İnsanlarının Deneyimleri"
         },
         {
           "id": "s09.fizik.u01.k04",
@@ -72,7 +75,8 @@
           "kazanim_kodlari": [
             "FİZ.9.1.4"
           ],
-          "kazanim_indeksi": 3
+          "kazanim_indeksi": 3,
+          "baslik": "Fizikte Kariyer Olanakları"
         }
       ],
       "onkosullar": [
@@ -129,7 +133,8 @@
           "kazanim_kodlari": [
             "FİZ.9.2.1"
           ],
-          "kazanim_indeksi": 0
+          "kazanim_indeksi": 0,
+          "baslik": "Temel ve Türetilmiş Nicelikler"
         },
         {
           "id": "s09.fizik.u02.k02",
@@ -144,7 +149,8 @@
           "kazanim_kodlari": [
             "FİZ.9.2.2"
           ],
-          "kazanim_indeksi": 1
+          "kazanim_indeksi": 1,
+          "baslik": "Skaler ve Vektörel Nicelikler"
         },
         {
           "id": "s09.fizik.u02.k03",
@@ -159,7 +165,8 @@
           "kazanim_kodlari": [
             "FİZ.9.2.3"
           ],
-          "kazanim_indeksi": 2
+          "kazanim_indeksi": 2,
+          "baslik": "Vektörlerin Yönü ve Büyüklüğü"
         },
         {
           "id": "s09.fizik.u02.k04",
@@ -174,7 +181,8 @@
           "kazanim_kodlari": [
             "FİZ.9.2.4"
           ],
-          "kazanim_indeksi": 3
+          "kazanim_indeksi": 3,
+          "baslik": "Vektörlerde Toplama İşlemi"
         },
         {
           "id": "s09.fizik.u02.k05",
@@ -189,7 +197,8 @@
           "kazanim_kodlari": [
             "FİZ.9.2.5"
           ],
-          "kazanim_indeksi": 4
+          "kazanim_indeksi": 4,
+          "baslik": "Doğadaki Temel Kuvvetler"
         },
         {
           "id": "s09.fizik.u02.k06",
@@ -204,7 +213,8 @@
           "kazanim_kodlari": [
             "FİZ.9.2.6"
           ],
-          "kazanim_indeksi": 5
+          "kazanim_indeksi": 5,
+          "baslik": "Hareketin Temel Kavramları"
         },
         {
           "id": "s09.fizik.u02.k07",
@@ -219,7 +229,8 @@
           "kazanim_kodlari": [
             "FİZ.9.2.7"
           ],
-          "kazanim_indeksi": 6
+          "kazanim_indeksi": 6,
+          "baslik": "Hareket Türleri"
         }
       ],
       "onkosullar": [
@@ -303,7 +314,8 @@
           "kazanim_kodlari": [
             "FİZ.9.3.1"
           ],
-          "kazanim_indeksi": 0
+          "kazanim_indeksi": 0,
+          "baslik": "Basınç Kavramı"
         },
         {
           "id": "s09.fizik.u03.k02",
@@ -318,7 +330,8 @@
           "kazanim_kodlari": [
             "FİZ.9.3.2"
           ],
-          "kazanim_indeksi": 1
+          "kazanim_indeksi": 1,
+          "baslik": "Durgun Sıvılarda Basınç"
         },
         {
           "id": "s09.fizik.u03.k03",
@@ -333,7 +346,8 @@
           "kazanim_kodlari": [
             "FİZ.9.3.3"
           ],
-          "kazanim_indeksi": 2
+          "kazanim_indeksi": 2,
+          "baslik": "Sıvı Basıncının Kullanım Alanları"
         },
         {
           "id": "s09.fizik.u03.k04",
@@ -348,7 +362,8 @@
           "kazanim_kodlari": [
             "FİZ.9.3.4"
           ],
-          "kazanim_indeksi": 3
+          "kazanim_indeksi": 3,
+          "baslik": "Açık Hava Basıncı"
         },
         {
           "id": "s09.fizik.u03.k05",
@@ -363,7 +378,8 @@
           "kazanim_kodlari": [
             "FİZ.9.3.5"
           ],
-          "kazanim_indeksi": 4
+          "kazanim_indeksi": 4,
+          "baslik": "Kaldırma Kuvveti Değişkenleri"
         },
         {
           "id": "s09.fizik.u03.k06",
@@ -378,7 +394,8 @@
           "kazanim_kodlari": [
             "FİZ.9.3.6"
           ],
-          "kazanim_indeksi": 5
+          "kazanim_indeksi": 5,
+          "baslik": "Kaldırma ve Sıvı Basıncı"
         },
         {
           "id": "s09.fizik.u03.k07",
@@ -393,7 +410,8 @@
           "kazanim_kodlari": [
             "FİZ.9.3.7"
           ],
-          "kazanim_indeksi": 6
+          "kazanim_indeksi": 6,
+          "baslik": "Akışkan Hızı ve Basınç"
         }
       ],
       "onkosullar": [
@@ -477,7 +495,8 @@
           "kazanim_kodlari": [
             "FİZ.9.4.1"
           ],
-          "kazanim_indeksi": 0
+          "kazanim_indeksi": 0,
+          "baslik": "İç Enerji ve Sıcaklık"
         },
         {
           "id": "s09.fizik.u04.k02",
@@ -492,7 +511,8 @@
           "kazanim_kodlari": [
             "FİZ.9.4.2"
           ],
-          "kazanim_indeksi": 1
+          "kazanim_indeksi": 1,
+          "baslik": "Isı ve Sıcaklık İlişkisi"
         },
         {
           "id": "s09.fizik.u04.k03",
@@ -507,7 +527,8 @@
           "kazanim_kodlari": [
             "FİZ.9.4.3"
           ],
-          "kazanim_indeksi": 2
+          "kazanim_indeksi": 2,
+          "baslik": "Maddelerin Hâl Değişimi"
         },
         {
           "id": "s09.fizik.u04.k04",
@@ -522,7 +543,8 @@
           "kazanim_kodlari": [
             "FİZ.9.4.4"
           ],
-          "kazanim_indeksi": 3
+          "kazanim_indeksi": 3,
+          "baslik": "Isıl Denge Durumu"
         },
         {
           "id": "s09.fizik.u04.k05",
@@ -537,7 +559,8 @@
           "kazanim_kodlari": [
             "FİZ.9.4.5"
           ],
-          "kazanim_indeksi": 4
+          "kazanim_indeksi": 4,
+          "baslik": "Isı Aktarım Yolları"
         },
         {
           "id": "s09.fizik.u04.k06",
@@ -552,7 +575,8 @@
           "kazanim_kodlari": [
             "FİZ.9.4.6"
           ],
-          "kazanim_indeksi": 5
+          "kazanim_indeksi": 5,
+          "baslik": "Katılarda Isı İletim Hızı"
         }
       ],
       "onkosullar": [

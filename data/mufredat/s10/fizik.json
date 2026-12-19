@@ -27,7 +27,8 @@
           "kazanim_kodlari": [
             "FİZ.10.1.1"
           ],
-          "kazanim_indeksi": 0
+          "kazanim_indeksi": 0,
+          "baslik": "Sabit Hızlı Hareket"
         },
         {
           "id": "s10.fizik.u01.k02",
@@ -42,7 +43,8 @@
           "kazanim_kodlari": [
             "FİZ.10.1.2"
           ],
-          "kazanim_indeksi": 1
+          "kazanim_indeksi": 1,
+          "baslik": "İvme ve Hız Değişimi"
         },
         {
           "id": "s10.fizik.u01.k03",
@@ -57,7 +59,8 @@
           "kazanim_kodlari": [
             "FİZ.10.1.3"
           ],
-          "kazanim_indeksi": 2
+          "kazanim_indeksi": 2,
+          "baslik": "İvmeli Hareket Grafikleri"
         }
       ],
       "onkosullar": [
@@ -105,7 +108,8 @@
           "kazanim_kodlari": [
             "FİZ.10.2.1"
           ],
-          "kazanim_indeksi": 0
+          "kazanim_indeksi": 0,
+          "baslik": "Kuvvet ve İş İlişkisi"
         },
         {
           "id": "s10.fizik.u02.k02",
@@ -120,7 +124,8 @@
           "kazanim_kodlari": [
             "FİZ.10.2.2"
           ],
-          "kazanim_indeksi": 1
+          "kazanim_indeksi": 1,
+          "baslik": "İş, Enerji ve Güç"
         },
         {
           "id": "s10.fizik.u02.k03",
@@ -135,7 +140,8 @@
           "kazanim_kodlari": [
             "FİZ.10.2.3"
           ],
-          "kazanim_indeksi": 2
+          "kazanim_indeksi": 2,
+          "baslik": "Enerji Biçimleri"
         },
         {
           "id": "s10.fizik.u02.k04",
@@ -150,7 +156,8 @@
           "kazanim_kodlari": [
             "FİZ.10.2.4"
           ],
-          "kazanim_indeksi": 3
+          "kazanim_indeksi": 3,
+          "baslik": "Mekanik Enerji"
         },
         {
           "id": "s10.fizik.u02.k05",
@@ -165,7 +172,8 @@
           "kazanim_kodlari": [
             "FİZ.10.2.5"
           ],
-          "kazanim_indeksi": 4
+          "kazanim_indeksi": 4,
+          "baslik": "Enerji Kaynakları"
         }
       ],
       "onkosullar": [
@@ -231,7 +239,8 @@
           "kazanim_kodlari": [
             "FİZ.10.3.1"
           ],
-          "kazanim_indeksi": 0
+          "kazanim_indeksi": 0,
+          "baslik": "Temel Elektrik Kavramları"
         },
         {
           "id": "s10.fizik.u03.k02",
@@ -246,7 +255,8 @@
           "kazanim_kodlari": [
             "FİZ.10.3.2"
           ],
-          "kazanim_indeksi": 1
+          "kazanim_indeksi": 1,
+          "baslik": "Elektrik Akımı"
         },
         {
           "id": "s10.fizik.u03.k03",
@@ -261,7 +271,8 @@
           "kazanim_kodlari": [
             "FİZ.10.3.3"
           ],
-          "kazanim_indeksi": 2
+          "kazanim_indeksi": 2,
+          "baslik": "Ohm Yasası"
         },
         {
           "id": "s10.fizik.u03.k04",
@@ -276,7 +287,8 @@
           "kazanim_kodlari": [
             "FİZ.10.3.4"
           ],
-          "kazanim_indeksi": 3
+          "kazanim_indeksi": 3,
+          "baslik": "Dirençlerin Bağlanması"
         },
         {
           "id": "s10.fizik.u03.k05",
@@ -291,7 +303,8 @@
           "kazanim_kodlari": [
             "FİZ.10.3.5"
           ],
-          "kazanim_indeksi": 4
+          "kazanim_indeksi": 4,
+          "baslik": "Üreteçlerin Bağlanması"
         },
         {
           "id": "s10.fizik.u03.k06",
@@ -306,7 +319,8 @@
           "kazanim_kodlari": [
             "FİZ.10.3.6"
           ],
-          "kazanim_indeksi": 5
+          "kazanim_indeksi": 5,
+          "baslik": "Elektrik Güvenliği"
         },
         {
           "id": "s10.fizik.u03.k07",
@@ -321,7 +335,8 @@
           "kazanim_kodlari": [
             "FİZ.10.3.7"
           ],
-          "kazanim_indeksi": 6
+          "kazanim_indeksi": 6,
+          "baslik": "Topraklama Olayı"
         }
       ],
       "onkosullar": [
@@ -405,7 +420,8 @@
           "kazanim_kodlari": [
             "FİZ.10.4.1"
           ],
-          "kazanim_indeksi": 0
+          "kazanim_indeksi": 0,
+          "baslik": "Periyodik Hareketler"
         },
         {
           "id": "s10.fizik.u04.k02",
@@ -420,7 +436,8 @@
           "kazanim_kodlari": [
             "FİZ.10.4.2"
           ],
-          "kazanim_indeksi": 1
+          "kazanim_indeksi": 1,
+          "baslik": "Dalgaların Temel Kavramları"
         },
         {
           "id": "s10.fizik.u04.k03",
@@ -435,7 +452,8 @@
           "kazanim_kodlari": [
             "FİZ.10.4.3"
           ],
-          "kazanim_indeksi": 2
+          "kazanim_indeksi": 2,
+          "baslik": "Dalga Çeşitleri"
         },
         {
           "id": "s10.fizik.u04.k04",
@@ -450,7 +468,8 @@
           "kazanim_kodlari": [
             "FİZ.10.4.4"
           ],
-          "kazanim_indeksi": 3
+          "kazanim_indeksi": 3,
+          "baslik": "Dalga Sürati"
         },
         {
           "id": "s10.fizik.u04.k05",
@@ -465,7 +484,8 @@
           "kazanim_kodlari": [
             "FİZ.10.4.5"
           ],
-          "kazanim_indeksi": 4
+          "kazanim_indeksi": 4,
+          "baslik": "Su Dalgalarında Yansıma"
         },
         {
           "id": "s10.fizik.u04.k06",
@@ -480,7 +500,8 @@
           "kazanim_kodlari": [
             "FİZ.10.4.6"
           ],
-          "kazanim_indeksi": 5
+          "kazanim_indeksi": 5,
+          "baslik": "Rezonans ve Deprem"
         },
         {
           "id": "s10.fizik.u04.k07",
@@ -495,7 +516,8 @@
           "kazanim_kodlari": [
             "FİZ.10.4.7"
           ],
-          "kazanim_indeksi": 6
+          "kazanim_indeksi": 6,
+          "baslik": "Deprem Modelleri"
         }
       ],
       "onkosullar": [

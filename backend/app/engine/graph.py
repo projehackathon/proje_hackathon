@@ -44,6 +44,11 @@ class ConceptGraph:
             raise ValueError(f"Çizgede döngü var; ilgili düğümler: {stuck}")
 
 
+def display_name(node: dict) -> str:
+    """Öğrenciye/öğretmene gösterilen konu adı: kısa 'baslik' varsa o, yoksa MEB kazanım cümlesi ('ad')."""
+    return node.get("baslik") or node["ad"]
+
+
 def sinif_of(node_id: str) -> int:
     """'s08.fen.u03.k01' -> 8"""
     return int(node_id[1:3])

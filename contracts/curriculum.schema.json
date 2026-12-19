@@ -6,46 +6,131 @@
   "description": "Üç dosya türü: (1) data/mufredat/katalog.json: hangi sınıfta hangi dersler var. (2) data/mufredat/sNN/<ders_id>.json: bir dersin üniteleri, kazanımları, konu çizgesi. (3) İçerik (özet/sorular): içerik servisinin çıktısı (bkz. $defs.icerik). Kimlik formatı: ünite 's08.fen.u03', konu 's08.fen.u03.k01'. Kimlikler küresel olarak benzersizdir; sınıflar arası önkoşul bu sayede kurulabilir.",
   "$defs": {
     "durum": {
-      "enum": ["resmi", "taslak_llm", "ornek"],
+      "enum": [
+        "resmi",
+        "taslak_llm",
+        "ornek"
+      ],
       "description": "resmi: MEB programından aktarıldı ve kodlar doğrulandı. taslak_llm: LLM ile çıkarıldı/üretildi, insan doğrulaması yok. ornek: elle yazılmış örnek veri."
     },
-    "icerik_turu": {"enum": ["video", "ozet", "soru", "kolay_soru", "kavram_haritasi", "flashcard", "lab"]},
-    "konu_id": {"type": "string", "pattern": "^s(0[1-9]|1[0-2])\\.[a-z0-9_]+\\.u[0-9]{2}\\.k[0-9]{2}$"},
-    "unite_id": {"type": "string", "pattern": "^s(0[1-9]|1[0-2])\\.[a-z0-9_]+\\.u[0-9]{2}$"},
+    "icerik_turu": {
+      "enum": [
+        "video",
+        "ozet",
+        "soru",
+        "kolay_soru",
+        "kavram_haritasi",
+        "flashcard",
+        "lab"
+      ]
+    },
+    "konu_id": {
+      "type": "string",
+      "pattern": "^s(0[1-9]|1[0-2])\\.[a-z0-9_]+\\.u[0-9]{2}\\.k[0-9]{2}$"
+    },
+    "unite_id": {
+      "type": "string",
+      "pattern": "^s(0[1-9]|1[0-2])\\.[a-z0-9_]+\\.u[0-9]{2}$"
+    },
     "onkosul": {
       "type": "object",
-      "required": ["from", "to", "weight"],
+      "required": [
+        "from",
+        "to",
+        "weight"
+      ],
       "properties": {
-        "from": {"$ref": "#/$defs/konu_id"},
-        "to": {"$ref": "#/$defs/konu_id"},
-        "weight": {"type": "number", "minimum": 0, "maximum": 1}
+        "from": {
+          "$ref": "#/$defs/konu_id"
+        },
+        "to": {
+          "$ref": "#/$defs/konu_id"
+        },
+        "weight": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 1
+        }
       }
     },
     "katalog": {
       "type": "object",
-      "required": ["schema_version", "siniflar"],
+      "required": [
+        "schema_version",
+        "siniflar"
+      ],
       "properties": {
-        "schema_version": {"const": "1.0.0"},
-        "kaynak": {"type": "string", "description": "Ders listesinin alındığı MEB haftalık ders çizelgesi bağlantısı"},
+        "schema_version": {
+          "const": "1.0.0"
+        },
+        "kaynak": {
+          "type": "string",
+          "description": "Ders listesinin alındığı MEB haftalık ders çizelgesi bağlantısı"
+        },
         "siniflar": {
           "type": "array",
           "items": {
             "type": "object",
-            "required": ["sinif", "dersler"],
+            "required": [
+              "sinif",
+              "dersler"
+            ],
             "properties": {
-              "sinif": {"type": "integer", "minimum": 1, "maximum": 12},
-              "kademe": {"enum": ["ilkokul", "ortaokul", "lise"]},
+              "sinif": {
+                "type": "integer",
+                "minimum": 1,
+                "maximum": 12
+              },
+              "kademe": {
+                "enum": [
+                  "ilkokul",
+                  "ortaokul",
+                  "lise"
+                ]
+              },
               "dersler": {
                 "type": "array",
                 "items": {
                   "type": "object",
-                  "required": ["ders_id", "ders_adi", "dosya", "durum"],
+                  "required": [
+                    "ders_id",
+                    "ders_adi",
+                    "dosya",
+                    "durum"
+                  ],
                   "properties": {
-                    "ders_id": {"type": "string", "pattern": "^[a-z0-9_]+$", "examples": ["turkce", "matematik", "fen", "hayat_bilgisi", "sosyal", "ingilizce", "fizik", "kimya", "biyoloji", "tarih", "cografya"]},
-                    "ders_adi": {"type": "string"},
-                    "dosya": {"type": "string", "examples": ["s08/fen.json"]},
-                    "durum": {"$ref": "#/$defs/durum"},
-                    "zorunlu": {"type": "boolean"}
+                    "ders_id": {
+                      "type": "string",
+                      "pattern": "^[a-z0-9_]+$",
+                      "examples": [
+                        "turkce",
+                        "matematik",
+                        "fen",
+                        "hayat_bilgisi",
+                        "sosyal",
+                        "ingilizce",
+                        "fizik",
+                        "kimya",
+                        "biyoloji",
+                        "tarih",
+                        "cografya"
+                      ]
+                    },
+                    "ders_adi": {
+                      "type": "string"
+                    },
+                    "dosya": {
+                      "type": "string",
+                      "examples": [
+                        "s08/fen.json"
+                      ]
+                    },
+                    "durum": {
+                      "$ref": "#/$defs/durum"
+                    },
+                    "zorunlu": {
+                      "type": "boolean"
+                    }
                   }
                 }
               }
@@ -56,89 +141,278 @@
     },
     "ders": {
       "type": "object",
-      "required": ["schema_version", "sinif", "ders_id", "ders_adi", "durum", "uniteler"],
+      "required": [
+        "schema_version",
+        "sinif",
+        "ders_id",
+        "ders_adi",
+        "durum",
+        "uniteler"
+      ],
       "properties": {
-        "schema_version": {"const": "1.0.0"},
-        "sinif": {"type": "integer", "minimum": 1, "maximum": 12},
-        "ders_id": {"type": "string"},
-        "ders_adi": {"type": "string"},
-        "durum": {"$ref": "#/$defs/durum"},
+        "schema_version": {
+          "const": "1.0.0"
+        },
+        "sinif": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 12
+        },
+        "ders_id": {
+          "type": "string"
+        },
+        "ders_adi": {
+          "type": "string"
+        },
+        "durum": {
+          "$ref": "#/$defs/durum"
+        },
         "program": {
           "type": "object",
           "properties": {
-            "ad": {"type": "string", "examples": ["Fen Bilimleri Dersi Öğretim Programı"]},
-            "yil": {"type": ["integer", "null"]},
-            "kaynak_url": {"type": ["string", "null"], "description": "Kazanımların alındığı MEB PDF bağlantısı"}
+            "ad": {
+              "type": "string",
+              "examples": [
+                "Fen Bilimleri Dersi Öğretim Programı"
+              ]
+            },
+            "yil": {
+              "type": [
+                "integer",
+                "null"
+              ]
+            },
+            "kaynak_url": {
+              "type": [
+                "string",
+                "null"
+              ],
+              "description": "Kazanımların alındığı MEB PDF bağlantısı"
+            }
           }
         },
         "uniteler": {
           "type": "array",
           "items": {
             "type": "object",
-            "required": ["id", "sira", "ad", "konular", "onkosullar"],
+            "required": [
+              "id",
+              "sira",
+              "ad",
+              "konular",
+              "onkosullar"
+            ],
             "properties": {
-              "id": {"$ref": "#/$defs/unite_id"},
-              "sira": {"type": "integer"},
-              "ad": {"type": "string"},
+              "id": {
+                "$ref": "#/$defs/unite_id"
+              },
+              "sira": {
+                "type": "integer"
+              },
+              "ad": {
+                "type": "string"
+              },
               "kazanimlar": {
                 "type": "array",
                 "description": "MEB metnindeki gibi, kelimesi kelimesine. Kod uydurulmaz: bilinmiyorsa null.",
-                "items": {"type": "object", "required": ["metin"], "properties": {"kod": {"type": ["string", "null"]}, "metin": {"type": "string"}}}
+                "items": {
+                  "type": "object",
+                  "required": [
+                    "metin"
+                  ],
+                  "properties": {
+                    "kod": {
+                      "type": [
+                        "string",
+                        "null"
+                      ]
+                    },
+                    "metin": {
+                      "type": "string"
+                    }
+                  }
+                }
               },
               "konular": {
                 "type": "array",
                 "items": {
                   "type": "object",
-                  "required": ["id", "ad", "zorluk", "icerik_turleri"],
+                  "required": [
+                    "id",
+                    "ad",
+                    "zorluk",
+                    "icerik_turleri"
+                  ],
                   "properties": {
-                    "id": {"$ref": "#/$defs/konu_id"},
-                    "ad": {"type": "string"},
-                    "zorluk": {"type": "number", "minimum": 0, "maximum": 1},
-                    "icerik_turleri": {"type": "array", "items": {"$ref": "#/$defs/icerik_turu"}},
-                    "kazanim_kodlari": {"type": "array", "items": {"type": "string"}},
-                    "lab_id": {"type": ["string", "null"], "description": "Varsa frontend'deki laboratuvar bileşeninin kimliği; 'lab' içerik türü varsa zorunlu"}
+                    "id": {
+                      "$ref": "#/$defs/konu_id"
+                    },
+                    "ad": {
+                      "type": "string"
+                    },
+                    "zorluk": {
+                      "type": "number",
+                      "minimum": 0,
+                      "maximum": 1
+                    },
+                    "icerik_turleri": {
+                      "type": "array",
+                      "items": {
+                        "$ref": "#/$defs/icerik_turu"
+                      }
+                    },
+                    "kazanim_kodlari": {
+                      "type": "array",
+                      "items": {
+                        "type": "string"
+                      }
+                    },
+                    "lab_id": {
+                      "type": [
+                        "string",
+                        "null"
+                      ],
+                      "description": "Varsa frontend'deki laboratuvar bileşeninin kimliği; 'lab' içerik türü varsa zorunlu"
+                    },
+                    "baslik": {
+                      "type": "string",
+                      "minLength": 2,
+                      "maxLength": 48,
+                      "description": "Öğrenciye gösterilen kısa konu başlığı (örn. 'DNA'nın eşlenmesi'). 'ad' alanı MEB kazanım cümlesidir ve açıklama olarak gösterilir."
+                    }
                   }
                 }
               },
-              "onkosullar": {"type": "array", "items": {"$ref": "#/$defs/onkosul"}, "description": "Ünite içi kenarlar"}
+              "onkosullar": {
+                "type": "array",
+                "items": {
+                  "$ref": "#/$defs/onkosul"
+                },
+                "description": "Ünite içi kenarlar"
+              }
             }
           }
         },
         "dis_onkosullar": {
           "type": "array",
-          "items": {"$ref": "#/$defs/onkosul"},
+          "items": {
+            "$ref": "#/$defs/onkosul"
+          },
           "description": "Başka ünite/ders/sınıftan gelen önkoşullar (örn. s07.fen.u02.k03 -> s08.fen.u03.k01). Geri adım önceki sınıfa inebilir."
         }
       }
     },
     "icerik": {
       "type": "object",
-      "required": ["node_id", "ozet", "sorular", "kolay_sorular", "uretim", "dogrulandi"],
+      "required": [
+        "node_id",
+        "ozet",
+        "sorular",
+        "kolay_sorular",
+        "uretim",
+        "dogrulandi"
+      ],
       "properties": {
-        "node_id": {"$ref": "#/$defs/konu_id"},
-        "ozet": {"type": "string"},
-        "ozet_kaynak": {"type": "string"},
-        "video": {"type": ["string", "null"]},
-        "sorular": {"type": "array", "items": {"$ref": "#/$defs/soru"}, "minItems": 2},
-        "kolay_sorular": {"type": "array", "items": {"$ref": "#/$defs/soru"}, "minItems": 2},
-        "uretim": {"enum": ["elle", "llm"]},
-        "model": {"type": ["string", "null"]},
-        "dogrulandi": {"type": "boolean", "description": "Bir öğretmen/insan kontrol etti mi? LLM çıktısı varsayılan false."},
-        "olusturma": {"type": "string", "format": "date-time"}
+        "node_id": {
+          "$ref": "#/$defs/konu_id"
+        },
+        "ozet": {
+          "type": "string"
+        },
+        "ozet_kaynak": {
+          "type": "string"
+        },
+        "video": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "sorular": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/soru"
+          },
+          "minItems": 2
+        },
+        "kolay_sorular": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/soru"
+          },
+          "minItems": 2
+        },
+        "uretim": {
+          "enum": [
+            "elle",
+            "llm"
+          ]
+        },
+        "model": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "dogrulandi": {
+          "type": "boolean",
+          "description": "Bir öğretmen/insan kontrol etti mi? LLM çıktısı varsayılan false."
+        },
+        "olusturma": {
+          "type": "string",
+          "format": "date-time"
+        }
       }
     },
     "soru": {
       "type": "object",
-      "required": ["id", "soru", "secenekler", "dogru", "median_time_s", "kaynak"],
+      "required": [
+        "id",
+        "soru",
+        "secenekler",
+        "dogru",
+        "median_time_s",
+        "kaynak"
+      ],
       "properties": {
-        "id": {"type": "string"},
-        "soru": {"type": "string"},
-        "secenekler": {"type": "object", "minProperties": 2, "additionalProperties": {"type": "string"}},
-        "dogru": {"type": "string", "description": "secenekler anahtarlarından biri"},
-        "ipucu": {"type": "string"},
-        "zorluk": {"enum": ["kolay", "orta", "zor"]},
-        "median_time_s": {"type": "number", "exclusiveMinimum": 0},
-        "kaynak": {"type": "string"}
+        "id": {
+          "type": "string"
+        },
+        "soru": {
+          "type": "string"
+        },
+        "secenekler": {
+          "type": "object",
+          "minProperties": 2,
+          "additionalProperties": {
+            "type": "string"
+          }
+        },
+        "dogru": {
+          "type": "string",
+          "description": "secenekler anahtarlarından biri"
+        },
+        "ipucu": {
+          "type": "string"
+        },
+        "zorluk": {
+          "enum": [
+            "kolay",
+            "orta",
+            "zor"
+          ]
+        },
+        "median_time_s": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        },
+        "kaynak": {
+          "type": "string"
+        },
+        "aciklama": {
+          "type": "string",
+          "description": "Doğru cevabın neden doğru olduğu (yanlış cevaptan sonra gösterilir)."
+        }
       }
     }
   }

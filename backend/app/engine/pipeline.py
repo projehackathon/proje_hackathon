@@ -13,6 +13,7 @@ from collections.abc import Callable
 from ..content import get_content
 from ..curriculum import Curriculum
 from . import emotion, profile, recommender, risk
+from .graph import display_name
 from .state import Answer, StudentState, new_state
 
 MASTERY_UP, MASTERY_DOWN, LAB_UP = 0.2, 0.85, 0.25
@@ -38,10 +39,10 @@ def make_event(event_type: str, student_id: str, producer: str, payload: dict, s
 
 
 class Engine:
-    def __init__(self, curriculum: Curriculum, pretest_loader: Callable[[int], list[dict]]):
+    def __init__(self, curriculum: Curriculum, pretest_loader: Callable[[int, str | None], list[dict]]):
         self.cur = curriculum
         self.g = curriculum.graph
-        self.pretest_loader = pretest_loader  # sınıf -> ön-test maddeleri (bant dosyası)
+        self.pretest_loader = pretest_loader  # (sınıf, ders_id) -> puanlanacak ön-test maddeleri
         self.students: dict[str, StudentState] = {}
         self.alerts: list[dict] = []
 
@@ -92,7 +93,7 @@ class Engine:
             return out
 
         if et == "DIAGNOSTIC_COMPLETED":
-            items = self.pretest_loader(int(p.get("sinif") or st.sinif or 8))
+            items = self.pretest_loader(int(p.get("sinif") or st.sinif or 8), p.get("ders_id") or st.ders_id)
             prof = profile.score_pretest(items, p.get("responses", {}))
             profile.apply_profile(st, prof)
             emit("PROFILE_ASSIGNED", "diagnostic", prof)
@@ -184,7 +185,7 @@ class Engine:
                 "level": risk.level(st.risk),
                 "emotion": st.emotion_label if st.emotion_conf >= 0.6 else "nötr",
                 "current_node": st.current_node,
-                "current_node_name": self.g.nodes[st.current_node]["ad"] if st.current_node else None,
+                "current_node_name": display_name(self.g.nodes[st.current_node]) if st.current_node else None,
                 # Öğrenci yeşile döndüyse eski uyarıyı gösterme
                 "explanation": last["payload"]["explanation"] if last and st.risk >= risk.YELLOW else None,
             })

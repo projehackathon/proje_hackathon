@@ -28,7 +28,8 @@
           "kazanim_kodlari": [
             "F.8.1.1.1"
           ],
-          "kazanim_indeksi": 0
+          "kazanim_indeksi": 0,
+          "baslik": "Mevsimlerin Oluşumu"
         },
         {
           "id": "s08.fen.u01.k02",
@@ -43,7 +44,8 @@
           "kazanim_kodlari": [
             "F.8.1.2.1"
           ],
-          "kazanim_indeksi": 1
+          "kazanim_indeksi": 1,
+          "baslik": "İklim ve Hava Olayları"
         },
         {
           "id": "s08.fen.u01.k03",
@@ -58,7 +60,8 @@
           "kazanim_kodlari": [
             "F.8.1.2.2"
           ],
-          "kazanim_indeksi": 2
+          "kazanim_indeksi": 2,
+          "baslik": "İklim Bilimi ve Klimatolog"
         }
       ],
       "onkosullar": [
@@ -106,7 +109,8 @@
           "kazanim_kodlari": [
             "F.8.2.1.1"
           ],
-          "kazanim_indeksi": 0
+          "kazanim_indeksi": 0,
+          "baslik": "DNA ve Genetik Kod"
         },
         {
           "id": "s08.fen.u02.k02",
@@ -121,7 +125,8 @@
           "kazanim_kodlari": [
             "F.8.2.1.2"
           ],
-          "kazanim_indeksi": 1
+          "kazanim_indeksi": 1,
+          "baslik": "DNA'nın Yapısı"
         },
         {
           "id": "s08.fen.u02.k03",
@@ -136,7 +141,8 @@
           "kazanim_kodlari": [
             "F.8.2.1.3"
           ],
-          "kazanim_indeksi": 2
+          "kazanim_indeksi": 2,
+          "baslik": "DNA'nın Eşlenmesi"
         },
         {
           "id": "s08.fen.u02.k04",
@@ -151,7 +157,8 @@
           "kazanim_kodlari": [
             "F.8.2.2.1"
           ],
-          "kazanim_indeksi": 3
+          "kazanim_indeksi": 3,
+          "baslik": "Kalıtım Kavramları"
         },
         {
           "id": "s08.fen.u02.k05",
@@ -166,7 +173,8 @@
           "kazanim_kodlari": [
             "F.8.2.2.2"
           ],
-          "kazanim_indeksi": 4
+          "kazanim_indeksi": 4,
+          "baslik": "Karakter Çaprazlamaları"
         },
         {
           "id": "s08.fen.u02.k06",
@@ -181,7 +189,8 @@
           "kazanim_kodlari": [
             "F.8.2.2.3"
           ],
-          "kazanim_indeksi": 5
+          "kazanim_indeksi": 5,
+          "baslik": "Akraba Evlilikleri"
         },
         {
           "id": "s08.fen.u02.k07",
@@ -196,7 +205,8 @@
           "kazanim_kodlari": [
             "F.8.2.3.1"
           ],
-          "kazanim_indeksi": 6
+          "kazanim_indeksi": 6,
+          "baslik": "Mutasyon Örnekleri"
         },
         {
           "id": "s08.fen.u02.k08",
@@ -211,7 +221,8 @@
           "kazanim_kodlari": [
             "F.8.2.3.2"
           ],
-          "kazanim_indeksi": 7
+          "kazanim_indeksi": 7,
+          "baslik": "Modifikasyon Örnekleri"
         },
         {
           "id": "s08.fen.u02.k09",
@@ -226,7 +237,8 @@
           "kazanim_kodlari": [
             "F.8.2.3.3"
           ],
-          "kazanim_indeksi": 8
+          "kazanim_indeksi": 8,
+          "baslik": "Mutasyon ve Modifikasyon"
         },
         {
           "id": "s08.fen.u02.k10",
@@ -241,7 +253,8 @@
           "kazanim_kodlari": [
             "F.8.2.4.1"
           ],
-          "kazanim_indeksi": 9
+          "kazanim_indeksi": 9,
+          "baslik": "Canlılarda Adaptasyon"
         },
         {
           "id": "s08.fen.u02.k11",
@@ -256,7 +269,8 @@
           "kazanim_kodlari": [
             "F.8.2.5.1"
           ],
-          "kazanim_indeksi": 10
+          "kazanim_indeksi": 10,
+          "baslik": "Biyoteknoloji ve Genetik Mühendisliği"
         },
         {
           "id": "s08.fen.u02.k12",
@@ -271,7 +285,8 @@
           "kazanim_kodlari": [
             "F.8.2.5.2"
           ],
-          "kazanim_indeksi": 11
+          "kazanim_indeksi": 11,
+          "baslik": "Biyoteknolojik Uygulamalar"
         },
         {
           "id": "s08.fen.u02.k13",
@@ -286,7 +301,8 @@
           "kazanim_kodlari": [
             "F.8.2.5.3"
           ],
-          "kazanim_indeksi": 12
+          "kazanim_indeksi": 12,
+          "baslik": "Geleceğin Genetik Teknolojileri"
         }
       ],
       "onkosullar": [
@@ -437,7 +453,8 @@
           "kazanim_kodlari": [
             "F.8.3.1.1"
           ],
-          "lab_id": null
+          "lab_id": null,
+          "baslik": "Kuvvet ve Ağırlık"
         },
         {
           "id": "s08.fen.u03.k02",
@@ -451,7 +468,8 @@
           "kazanim_kodlari": [
             "F.8.3.1.1"
           ],
-          "lab_id": null
+          "lab_id": null,
+          "baslik": "Yüzey Alanı"
         },
         {
           "id": "s08.fen.u03.k03",
@@ -467,7 +485,8 @@
           "kazanim_kodlari": [
             "F.8.3.1.1"
           ],
-          "lab_id": "lab_kum"
+          "lab_id": "lab_kum",
+          "baslik": "Katı Basıncı"
         },
         {
           "id": "s08.fen.u03.k04",
@@ -482,7 +501,8 @@
           "kazanim_kodlari": [
             "F.8.3.1.1"
           ],
-          "lab_id": "lab_kum"
+          "lab_id": "lab_kum",
+          "baslik": "Katı Basıncını Etkileyen Faktörler"
         },
         {
           "id": "s08.fen.u03.k05",
@@ -496,7 +516,8 @@
           "kazanim_kodlari": [
             "F.8.3.1.3"
           ],
-          "lab_id": null
+          "lab_id": null,
+          "baslik": "Günlük Hayatta Katı Basıncı"
         },
         {
           "id": "s08.fen.u03.k06",
@@ -512,7 +533,8 @@
           "kazanim_kodlari": [
             "F.8.3.1.2"
           ],
-          "lab_id": "lab_tank"
+          "lab_id": "lab_tank",
+          "baslik": "Sıvı Basıncı ve Derinlik"
         },
         {
           "id": "s08.fen.u03.k07",
@@ -527,7 +549,8 @@
           "kazanim_kodlari": [
             "F.8.3.1.2"
           ],
-          "lab_id": "lab_tank"
+          "lab_id": "lab_tank",
+          "baslik": "Sıvı Basıncı ve Yoğunluk"
         },
         {
           "id": "s08.fen.u03.k08",
@@ -541,7 +564,8 @@
           "kazanim_kodlari": [
             "F.8.3.1.2"
           ],
-          "lab_id": "lab_tank"
+          "lab_id": "lab_tank",
+          "baslik": "Bileşik Kaplar"
         },
         {
           "id": "s08.fen.u03.k09",
@@ -556,7 +580,8 @@
           "kazanim_kodlari": [
             "F.8.3.1.3"
           ],
-          "lab_id": null
+          "lab_id": null,
+          "baslik": "Açık Hava Basıncı"
         },
         {
           "id": "s08.fen.u03.k10",
@@ -570,7 +595,8 @@
           "kazanim_kodlari": [
             "F.8.3.1.3"
           ],
-          "lab_id": null
+          "lab_id": null,
+          "baslik": "Yükseklik ve Açık Hava Basıncı"
         },
         {
           "id": "s08.fen.u03.k11",
@@ -584,7 +610,8 @@
           "kazanim_kodlari": [
             "F.8.3.1.3"
           ],
-          "lab_id": null
+          "lab_id": null,
+          "baslik": "Gaz Basıncı Uygulamaları"
         },
         {
           "id": "s08.fen.u03.k12",
@@ -597,7 +624,8 @@
           ],
           "kazanim_kodlari": [],
           "lab_id": null,
-          "ek_etkinlik": true
+          "ek_etkinlik": true,
+          "baslik": "Kaldırma Kuvveti"
         }
       ],
       "onkosullar": [
@@ -681,7 +709,8 @@
           "kazanim_kodlari": [
             "F.8.4.1.1"
           ],
-          "kazanim_indeksi": 0
+          "kazanim_indeksi": 0,
+          "baslik": "Periyodik Sistem"
         },
         {
           "id": "s08.fen.u04.k02",
@@ -696,7 +725,8 @@
           "kazanim_kodlari": [
             "F.8.4.1.2"
           ],
-          "kazanim_indeksi": 1
+          "kazanim_indeksi": 1,
+          "baslik": "Elementlerin Sınıflandırılması"
         },
         {
           "id": "s08.fen.u04.k03",
@@ -711,7 +741,8 @@
           "kazanim_kodlari": [
             "F.8.4.2.1"
           ],
-          "kazanim_indeksi": 2
+          "kazanim_indeksi": 2,
+          "baslik": "Fiziksel ve Kimyasal Değişim"
         },
         {
           "id": "s08.fen.u04.k04",
@@ -726,7 +757,8 @@
           "kazanim_kodlari": [
             "F.8.4.3.1"
           ],
-          "kazanim_indeksi": 3
+          "kazanim_indeksi": 3,
+          "baslik": "Kimyasal Tepkimeler"
         },
         {
           "id": "s08.fen.u04.k05",
@@ -741,7 +773,8 @@
           "kazanim_kodlari": [
             "F.8.4.4.1"
           ],
-          "kazanim_indeksi": 4
+          "kazanim_indeksi": 4,
+          "baslik": "Asit ve Bazların Özellikleri"
         },
         {
           "id": "s08.fen.u04.k06",
@@ -756,7 +789,8 @@
           "kazanim_kodlari": [
             "F.8.4.4.2"
           ],
-          "kazanim_indeksi": 5
+          "kazanim_indeksi": 5,
+          "baslik": "Asit ve Baz Örnekleri"
         },
         {
           "id": "s08.fen.u04.k07",
@@ -771,7 +805,8 @@
           "kazanim_kodlari": [
             "F.8.4.4.3"
           ],
-          "kazanim_indeksi": 6
+          "kazanim_indeksi": 6,
+          "baslik": "Doğal Ayraçlar"
         },
         {
           "id": "s08.fen.u04.k08",
@@ -786,7 +821,8 @@
           "kazanim_kodlari": [
             "F.8.4.4.4"
           ],
-          "kazanim_indeksi": 7
+          "kazanim_indeksi": 7,
+          "baslik": "PH Skalası"
         },
         {
           "id": "s08.fen.u04.k09",
@@ -801,7 +837,8 @@
           "kazanim_kodlari": [
             "F.8.4.4.5"
           ],
-          "kazanim_indeksi": 8
+          "kazanim_indeksi": 8,
+          "baslik": "Asit ve Bazların Etkileri"
         },
         {
           "id": "s08.fen.u04.k10",
@@ -816,7 +853,8 @@
           "kazanim_kodlari": [
             "F.8.4.4.6"
           ],
-          "kazanim_indeksi": 9
+          "kazanim_indeksi": 9,
+          "baslik": "Temizlikte Güvenlik Önlemleri"
         },
         {
           "id": "s08.fen.u04.k11",
@@ -831,7 +869,8 @@
           "kazanim_kodlari": [
             "F.8.4.4.7"
           ],
-          "kazanim_indeksi": 10
+          "kazanim_indeksi": 10,
+          "baslik": "Asit Yağmurları Çözümleri"
         },
         {
           "id": "s08.fen.u04.k12",
@@ -846,7 +885,8 @@
           "kazanim_kodlari": [
             "F.8.4.5.1"
           ],
-          "kazanim_indeksi": 11
+          "kazanim_indeksi": 11,
+          "baslik": "Isınma ve Madde İlişkisi"
         },
         {
           "id": "s08.fen.u04.k13",
@@ -861,7 +901,8 @@
           "kazanim_kodlari": [
             "F.8.4.5.2"
           ],
-          "kazanim_indeksi": 12
+          "kazanim_indeksi": 12,
+          "baslik": "Hâl Değişimi ve Isı"
         },
         {
           "id": "s08.fen.u04.k14",
@@ -876,7 +917,8 @@
           "kazanim_kodlari": [
             "F.8.4.5.3"
           ],
-          "kazanim_indeksi": 13
+          "kazanim_indeksi": 13,
+          "baslik": "Hâl Değişimi Grafikleri"
         },
         {
           "id": "s08.fen.u04.k15",
@@ -891,7 +933,8 @@
           "kazanim_kodlari": [
             "F.8.4.5.4"
           ],
-          "kazanim_indeksi": 14
+          "kazanim_indeksi": 14,
+          "baslik": "Hâl Değişimi ve Isı Alışverişi"
         },
         {
           "id": "s08.fen.u04.k16",
@@ -906,7 +949,8 @@
           "kazanim_kodlari": [
             "F.8.4.6.1"
           ],
-          "kazanim_indeksi": 15
+          "kazanim_indeksi": 15,
+          "baslik": "Kimya Endüstrisinin Gelişimi"
         },
         {
           "id": "s08.fen.u04.k17",
@@ -921,7 +965,8 @@
           "kazanim_kodlari": [
             "F.8.4.6.2"
           ],
-          "kazanim_indeksi": 16
+          "kazanim_indeksi": 16,
+          "baslik": "Kimya Meslek Dalları"
         }
       ],
       "onkosullar": [
@@ -1095,7 +1140,8 @@
           "kazanim_kodlari": [
             "F.8.5.1.1"
           ],
-          "kazanim_indeksi": 0
+          "kazanim_indeksi": 0,
+          "baslik": "Basit Makinelerin Avantajları"
         },
         {
           "id": "s08.fen.u05.k02",
@@ -1110,7 +1156,8 @@
           "kazanim_kodlari": [
             "F.8.5.1.2"
           ],
-          "kazanim_indeksi": 1
+          "kazanim_indeksi": 1,
+          "baslik": "Basit Makine Tasarımı"
         }
       ],
       "onkosullar": [
@@ -1149,7 +1196,8 @@
           "kazanim_kodlari": [
             "F.8.6.1.1"
           ],
-          "kazanim_indeksi": 0
+          "kazanim_indeksi": 0,
+          "baslik": "Besin Zinciri"
         },
         {
           "id": "s08.fen.u06.k02",
@@ -1164,7 +1212,8 @@
           "kazanim_kodlari": [
             "F.8.6.2.1"
           ],
-          "kazanim_indeksi": 1
+          "kazanim_indeksi": 1,
+          "baslik": "Fotosentez Olayı"
         },
         {
           "id": "s08.fen.u06.k03",
@@ -1179,7 +1228,8 @@
           "kazanim_kodlari": [
             "F.8.6.2.2"
           ],
-          "kazanim_indeksi": 2
+          "kazanim_indeksi": 2,
+          "baslik": "Fotosentez Hızını Etkileyenler"
         },
         {
           "id": "s08.fen.u06.k04",
@@ -1194,7 +1244,8 @@
           "kazanim_kodlari": [
             "F.8.6.2.3"
           ],
-          "kazanim_indeksi": 3
+          "kazanim_indeksi": 3,
+          "baslik": "Solunumun Önemi"
         },
         {
           "id": "s08.fen.u06.k05",
@@ -1209,7 +1260,8 @@
           "kazanim_kodlari": [
             "F.8.6.3.1"
           ],
-          "kazanim_indeksi": 4
+          "kazanim_indeksi": 4,
+          "baslik": "Madde Döngüleri"
         },
         {
           "id": "s08.fen.u06.k06",
@@ -1224,7 +1276,8 @@
           "kazanim_kodlari": [
             "F.8.6.3.2"
           ],
-          "kazanim_indeksi": 5
+          "kazanim_indeksi": 5,
+          "baslik": "Madde Döngülerinin Önemi"
         },
         {
           "id": "s08.fen.u06.k07",
@@ -1239,7 +1292,8 @@
           "kazanim_kodlari": [
             "F.8.6.3.3"
           ],
-          "kazanim_indeksi": 6
+          "kazanim_indeksi": 6,
+          "baslik": "Küresel İklim Değişikliği"
         },
         {
           "id": "s08.fen.u06.k08",
@@ -1254,7 +1308,8 @@
           "kazanim_kodlari": [
             "F.8.6.4.1"
           ],
-          "kazanim_indeksi": 7
+          "kazanim_indeksi": 7,
+          "baslik": "Kaynak Tasarrufu"
         },
         {
           "id": "s08.fen.u06.k09",
@@ -1269,7 +1324,8 @@
           "kazanim_kodlari": [
             "F.8.6.4.2"
           ],
-          "kazanim_indeksi": 8
+          "kazanim_indeksi": 8,
+          "baslik": "Tasarruf Projeleri"
         },
         {
           "id": "s08.fen.u06.k10",
@@ -1284,7 +1340,8 @@
           "kazanim_kodlari": [
             "F.8.6.4.3"
           ],
-          "kazanim_indeksi": 9
+          "kazanim_indeksi": 9,
+          "baslik": "Katı Atık Ayrıştırma"
         },
         {
           "id": "s08.fen.u06.k11",
@@ -1299,7 +1356,8 @@
           "kazanim_kodlari": [
             "F.8.6.4.4"
           ],
-          "kazanim_indeksi": 10
+          "kazanim_indeksi": 10,
+          "baslik": "Geri Dönüşümün Ekonomiye Katkısı"
         },
         {
           "id": "s08.fen.u06.k12",
@@ -1314,7 +1372,8 @@
           "kazanim_kodlari": [
             "F.8.6.4.5"
           ],
-          "kazanim_indeksi": 11
+          "kazanim_indeksi": 11,
+          "baslik": "Kaynak Tükenmesi Sorunları"
         }
       ],
       "onkosullar": [
@@ -1443,7 +1502,8 @@
           "kazanim_kodlari": [
             "F.8.7.1.1"
           ],
-          "kazanim_indeksi": 0
+          "kazanim_indeksi": 0,
+          "baslik": "Elektriklenme Olayları"
         },
         {
           "id": "s08.fen.u07.k02",
@@ -1458,7 +1518,8 @@
           "kazanim_kodlari": [
             "F.8.7.1.2"
           ],
-          "kazanim_indeksi": 1
+          "kazanim_indeksi": 1,
+          "baslik": "Elektrik Yükleri"
         },
         {
           "id": "s08.fen.u07.k03",
@@ -1473,7 +1534,8 @@
           "kazanim_kodlari": [
             "F.8.7.1.3"
           ],
-          "kazanim_indeksi": 2
+          "kazanim_indeksi": 2,
+          "baslik": "Elektriklenme Çeşitleri"
         },
         {
           "id": "s08.fen.u07.k04",
@@ -1488,7 +1550,8 @@
           "kazanim_kodlari": [
             "F.8.7.2.1"
           ],
-          "kazanim_indeksi": 3
+          "kazanim_indeksi": 3,
+          "baslik": "Cisimlerin Yük Sınıflandırması"
         },
         {
           "id": "s08.fen.u07.k05",
@@ -1503,7 +1566,8 @@
           "kazanim_kodlari": [
             "F.8.7.2.2"
           ],
-          "kazanim_indeksi": 4
+          "kazanim_indeksi": 4,
+          "baslik": "Topraklama Olayı"
         },
         {
           "id": "s08.fen.u07.k06",
@@ -1518,7 +1582,8 @@
           "kazanim_kodlari": [
             "F.8.7.3.1"
           ],
-          "kazanim_indeksi": 5
+          "kazanim_indeksi": 5,
+          "baslik": "Elektrik Enerjisi Dönüşümleri"
         },
         {
           "id": "s08.fen.u07.k07",
@@ -1533,7 +1598,8 @@
           "kazanim_kodlari": [
             "F.8.7.3.2"
           ],
-          "kazanim_indeksi": 6
+          "kazanim_indeksi": 6,
+          "baslik": "Enerji Dönüşüm Modeli"
         },
         {
           "id": "s08.fen.u07.k08",
@@ -1548,7 +1614,8 @@
           "kazanim_kodlari": [
             "F.8.7.3.3"
           ],
-          "kazanim_indeksi": 7
+          "kazanim_indeksi": 7,
+          "baslik": "Güç Santralleri"
         },
         {
           "id": "s08.fen.u07.k09",
@@ -1563,7 +1630,8 @@
           "kazanim_kodlari": [
             "F.8.7.3.4"
           ],
-          "kazanim_indeksi": 8
+          "kazanim_indeksi": 8,
+          "baslik": "Santrallerin Avantaj ve Dezavantajları"
         },
         {
           "id": "s08.fen.u07.k10",
@@ -1578,7 +1646,8 @@
           "kazanim_kodlari": [
             "F.8.7.3.5"
           ],
-          "kazanim_indeksi": 9
+          "kazanim_indeksi": 9,
+          "baslik": "Elektrik Tasarrufunun Önemi"
         },
         {
           "id": "s08.fen.u07.k11",
@@ -1593,7 +1662,8 @@
           "kazanim_kodlari": [
             "F.8.7.3.6"
           ],
-          "kazanim_indeksi": 10
+          "kazanim_indeksi": 10,
+          "baslik": "Evde Elektrik Tasarrufu"
         }
       ],
       "onkosullar": [

@@ -27,7 +27,8 @@
           "kazanim_kodlari": [
             "BEO.1.1.1"
           ],
-          "kazanim_indeksi": 0
+          "kazanim_indeksi": 0,
+          "baslik": "Oyun içi hareket"
         },
         {
           "id": "s01.beden_oyun.u01.k02",
@@ -42,7 +43,8 @@
           "kazanim_kodlari": [
             "BEO.1.1.2"
           ],
-          "kazanim_indeksi": 1
+          "kazanim_indeksi": 1,
+          "baslik": "Güvenli oyun ortamı"
         },
         {
           "id": "s01.beden_oyun.u01.k03",
@@ -57,7 +59,8 @@
           "kazanim_kodlari": [
             "BEO.1.1.3"
           ],
-          "kazanim_indeksi": 2
+          "kazanim_indeksi": 2,
+          "baslik": "Temel hareket bilgisi"
         },
         {
           "id": "s01.beden_oyun.u01.k04",
@@ -72,7 +75,8 @@
           "kazanim_kodlari": [
             "BEO.1.1.4"
           ],
-          "kazanim_indeksi": 3
+          "kazanim_indeksi": 3,
+          "baslik": "Temel hareket becerileri"
         }
       ],
       "onkosullar": [
@@ -129,7 +133,8 @@
           "kazanim_kodlari": [
             "BEO.1.2.1"
           ],
-          "kazanim_indeksi": 0
+          "kazanim_indeksi": 0,
+          "baslik": "Oyun becerileri"
         },
         {
           "id": "s01.beden_oyun.u02.k02",
@@ -144,7 +149,8 @@
           "kazanim_kodlari": [
             "BEO.1.2.2"
           ],
-          "kazanim_indeksi": 1
+          "kazanim_indeksi": 1,
+          "baslik": "Oyun kuralları"
         },
         {
           "id": "s01.beden_oyun.u02.k03",
@@ -159,7 +165,8 @@
           "kazanim_kodlari": [
             "BEO.1.2.3"
           ],
-          "kazanim_indeksi": 2
+          "kazanim_indeksi": 2,
+          "baslik": "Oyun taktikleri"
         },
         {
           "id": "s01.beden_oyun.u02.k04",
@@ -174,7 +181,8 @@
           "kazanim_kodlari": [
             "BEO.1.2.4"
           ],
-          "kazanim_indeksi": 3
+          "kazanim_indeksi": 3,
+          "baslik": "Adil oyun anlayışı"
         }
       ],
       "onkosullar": [
@@ -231,7 +239,8 @@
           "kazanim_kodlari": [
             "BEO.1.3.1"
           ],
-          "kazanim_indeksi": 0
+          "kazanim_indeksi": 0,
+          "baslik": "Ritmik hareketler"
         },
         {
           "id": "s01.beden_oyun.u03.k02",
@@ -246,7 +255,8 @@
           "kazanim_kodlari": [
             "BEO.1.3.2"
           ],
-          "kazanim_indeksi": 1
+          "kazanim_indeksi": 1,
+          "baslik": "Grup halinde hareket"
         },
         {
           "id": "s01.beden_oyun.u03.k03",
@@ -261,7 +271,8 @@
           "kazanim_kodlari": [
             "BEO.1.3.3"
           ],
-          "kazanim_indeksi": 2
+          "kazanim_indeksi": 2,
+          "baslik": "Grup liderliği"
         }
       ],
       "onkosullar": [
@@ -309,7 +320,8 @@
           "kazanim_kodlari": [
             "BEO.1.4.1"
           ],
-          "kazanim_indeksi": 0
+          "kazanim_indeksi": 0,
+          "baslik": "Aktivite ve sağlık"
         },
         {
           "id": "s01.beden_oyun.u04.k02",
@@ -324,7 +336,8 @@
           "kazanim_kodlari": [
             "BEO.1.4.2"
           ],
-          "kazanim_indeksi": 1
+          "kazanim_indeksi": 1,
+          "baslik": "Okul içi aktiviteler"
         }
       ],
       "onkosullar": [

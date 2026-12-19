@@ -27,7 +27,8 @@
           "kazanim_kodlari": [
             "TDE1.1"
           ],
-          "kazanim_indeksi": 0
+          "kazanim_indeksi": 0,
+          "baslik": "Tema Dinleme Yönetimi"
         },
         {
           "id": "s11.edebiyat.u01.k02",
@@ -42,7 +43,8 @@
           "kazanim_kodlari": [
             "TDE1.2"
           ],
-          "kazanim_indeksi": 1
+          "kazanim_indeksi": 1,
+          "baslik": "Tema Anlam Oluşturma"
         },
         {
           "id": "s11.edebiyat.u01.k03",
@@ -57,7 +59,8 @@
           "kazanim_kodlari": [
             "TDE1.3"
           ],
-          "kazanim_indeksi": 2
+          "kazanim_indeksi": 2,
+          "baslik": "Tema Metin Çözümleme"
         },
         {
           "id": "s11.edebiyat.u01.k04",
@@ -72,7 +75,8 @@
           "kazanim_kodlari": [
             "TDE1.4"
           ],
-          "kazanim_indeksi": 3
+          "kazanim_indeksi": 3,
+          "baslik": "Dinleme Süreci Değerlendirmesi"
         },
         {
           "id": "s11.edebiyat.u01.k05",
@@ -87,7 +91,8 @@
           "kazanim_kodlari": [
             "TDE2.1"
           ],
-          "kazanim_indeksi": 4
+          "kazanim_indeksi": 4,
+          "baslik": "Tema Okuma Yönetimi"
         },
         {
           "id": "s11.edebiyat.u01.k06",
@@ -102,7 +107,8 @@
           "kazanim_kodlari": [
             "TDE2.2"
           ],
-          "kazanim_indeksi": 5
+          "kazanim_indeksi": 5,
+          "baslik": "Okuma Anlam Oluşturma"
         },
         {
           "id": "s11.edebiyat.u01.k07",
@@ -117,7 +123,8 @@
           "kazanim_kodlari": [
             "TDE2.3"
           ],
-          "kazanim_indeksi": 6
+          "kazanim_indeksi": 6,
+          "baslik": "Okuma Metin Çözümleme"
         },
         {
           "id": "s11.edebiyat.u01.k08",
@@ -132,7 +139,8 @@
           "kazanim_kodlari": [
             "TDE2.4"
           ],
-          "kazanim_indeksi": 7
+          "kazanim_indeksi": 7,
+          "baslik": "Okuma Süreci Değerlendirmesi"
         },
         {
           "id": "s11.edebiyat.u01.k09",
@@ -147,7 +155,8 @@
           "kazanim_kodlari": [
             "TDE3.1"
           ],
-          "kazanim_indeksi": 8
+          "kazanim_indeksi": 8,
+          "baslik": "İletişim Engelleri Konuşması"
         },
         {
           "id": "s11.edebiyat.u01.k10",
@@ -162,7 +171,8 @@
           "kazanim_kodlari": [
             "TDE3.2"
           ],
-          "kazanim_indeksi": 9
+          "kazanim_indeksi": 9,
+          "baslik": "İletişim Konuşma İçeriği"
         },
         {
           "id": "s11.edebiyat.u01.k11",
@@ -177,7 +187,8 @@
           "kazanim_kodlari": [
             "TDE3.3"
           ],
-          "kazanim_indeksi": 10
+          "kazanim_indeksi": 10,
+          "baslik": "Sözlü İletişim Kuralları"
         },
         {
           "id": "s11.edebiyat.u01.k12",
@@ -192,7 +203,8 @@
           "kazanim_kodlari": [
             "TDE3.4"
           ],
-          "kazanim_indeksi": 11
+          "kazanim_indeksi": 11,
+          "baslik": "Konuşma Süreci Değerlendirmesi"
         },
         {
           "id": "s11.edebiyat.u01.k13",
@@ -207,7 +219,8 @@
           "kazanim_kodlari": [
             "TDE4.1"
           ],
-          "kazanim_indeksi": 12
+          "kazanim_indeksi": 12,
+          "baslik": "İfade Yazısı Yönetimi"
         },
         {
           "id": "s11.edebiyat.u01.k14",
@@ -222,7 +235,8 @@
           "kazanim_kodlari": [
             "TDE4.2"
           ],
-          "kazanim_indeksi": 13
+          "kazanim_indeksi": 13,
+          "baslik": "Duygu Yazısı İçeriği"
         },
         {
           "id": "s11.edebiyat.u01.k15",
@@ -237,7 +251,8 @@
           "kazanim_kodlari": [
             "TDE4.3"
           ],
-          "kazanim_indeksi": 14
+          "kazanim_indeksi": 14,
+          "baslik": "Duygu Yazısı Kuralları"
         },
         {
           "id": "s11.edebiyat.u01.k16",
@@ -252,7 +267,8 @@
           "kazanim_kodlari": [
             "TDE4.4"
           ],
-          "kazanim_indeksi": 15
+          "kazanim_indeksi": 15,
+          "baslik": "Yazma Süreci Değerlendirmesi"
         }
       ],
       "onkosullar": [
@@ -417,7 +433,8 @@
           "kazanim_kodlari": [
             "TDE1.1"
           ],
-          "kazanim_indeksi": 0
+          "kazanim_indeksi": 0,
+          "baslik": "Kültür Teması Dinleme"
         },
         {
           "id": "s11.edebiyat.u02.k02",
@@ -432,7 +449,8 @@
           "kazanim_kodlari": [
             "TDE1.2"
           ],
-          "kazanim_indeksi": 1
+          "kazanim_indeksi": 1,
+          "baslik": "Kültür Metni Anlamı"
         },
         {
           "id": "s11.edebiyat.u02.k03",
@@ -447,7 +465,8 @@
           "kazanim_kodlari": [
             "TDE1.3"
           ],
-          "kazanim_indeksi": 2
+          "kazanim_indeksi": 2,
+          "baslik": "Kültür Metni Çözümlemesi"
         },
         {
           "id": "s11.edebiyat.u02.k04",
@@ -462,7 +481,8 @@
           "kazanim_kodlari": [
             "TDE1.4"
           ],
-          "kazanim_indeksi": 3
+          "kazanim_indeksi": 3,
+          "baslik": "Kültür Dinleme Değerlendirmesi"
         },
         {
           "id": "s11.edebiyat.u02.k05",
@@ -477,7 +497,8 @@
           "kazanim_kodlari": [
             "TDE2.1"
           ],
-          "kazanim_indeksi": 4
+          "kazanim_indeksi": 4,
+          "baslik": "Kültür Okuma Yönetimi"
         },
         {
           "id": "s11.edebiyat.u02.k06",
@@ -492,7 +513,8 @@
           "kazanim_kodlari": [
             "TDE2.2"
           ],
-          "kazanim_indeksi": 5
+          "kazanim_indeksi": 5,
+          "baslik": "Kültür Okuma Anlamı"
         },
         {
           "id": "s11.edebiyat.u02.k07",
@@ -507,7 +529,8 @@
           "kazanim_kodlari": [
             "TDE2.3"
           ],
-          "kazanim_indeksi": 6
+          "kazanim_indeksi": 6,
+          "baslik": "Kültür Okuma Çözümlemesi"
         },
         {
           "id": "s11.edebiyat.u02.k08",
@@ -522,7 +545,8 @@
           "kazanim_kodlari": [
             "TDE2.4"
           ],
-          "kazanim_indeksi": 7
+          "kazanim_indeksi": 7,
+          "baslik": "Kültür Okuma Değerlendirmesi"
         },
         {
           "id": "s11.edebiyat.u02.k09",
@@ -537,7 +561,8 @@
           "kazanim_kodlari": [
             "TDE3.1"
           ],
-          "kazanim_indeksi": 8
+          "kazanim_indeksi": 8,
+          "baslik": "Ortak Kültür Konuşması"
         },
         {
           "id": "s11.edebiyat.u02.k10",
@@ -552,7 +577,8 @@
           "kazanim_kodlari": [
             "TDE3.2"
           ],
-          "kazanim_indeksi": 9
+          "kazanim_indeksi": 9,
+          "baslik": "Kültürel Çeşitlilik İçeriği"
         },
         {
           "id": "s11.edebiyat.u02.k11",
@@ -567,7 +593,8 @@
           "kazanim_kodlari": [
             "TDE3.3"
           ],
-          "kazanim_indeksi": 10
+          "kazanim_indeksi": 10,
+          "baslik": "Kültürel Çeşitlilik Kuralları"
         },
         {
           "id": "s11.edebiyat.u02.k12",
@@ -582,7 +609,8 @@
           "kazanim_kodlari": [
             "TDE3.4"
           ],
-          "kazanim_indeksi": 11
+          "kazanim_indeksi": 11,
+          "baslik": "Ortak Kültür Değerlendirmesi"
         },
         {
           "id": "s11.edebiyat.u02.k13",
@@ -597,7 +625,8 @@
           "kazanim_kodlari": [
             "TDE4.1"
           ],
-          "kazanim_indeksi": 12
+          "kazanim_indeksi": 12,
+          "baslik": "Kültürel Miras Yazısı"
         },
         {
           "id": "s11.edebiyat.u02.k14",
@@ -612,7 +641,8 @@
           "kazanim_kodlari": [
             "TDE4.2"
           ],
-          "kazanim_indeksi": 13
+          "kazanim_indeksi": 13,
+          "baslik": "Kültürel Unsur İçeriği"
         },
         {
           "id": "s11.edebiyat.u02.k15",
@@ -627,7 +657,8 @@
           "kazanim_kodlari": [
             "TDE4.3"
           ],
-          "kazanim_indeksi": 14
+          "kazanim_indeksi": 14,
+          "baslik": "Kültürel Unsur Kuralları"
         },
         {
           "id": "s11.edebiyat.u02.k16",
@@ -642,7 +673,8 @@
           "kazanim_kodlari": [
             "TDE4.4"
           ],
-          "kazanim_indeksi": 15
+          "kazanim_indeksi": 15,
+          "baslik": "Kültürel Miras Değerlendirmesi"
         }
       ],
       "onkosullar": [
@@ -807,7 +839,8 @@
           "kazanim_kodlari": [
             "TDE1.1"
           ],
-          "kazanim_indeksi": 0
+          "kazanim_indeksi": 0,
+          "baslik": "Yaşam Teması Dinleme"
         },
         {
           "id": "s11.edebiyat.u03.k02",
@@ -822,7 +855,8 @@
           "kazanim_kodlari": [
             "TDE1.2"
           ],
-          "kazanim_indeksi": 1
+          "kazanim_indeksi": 1,
+          "baslik": "Yaşam Metni Anlamı"
         },
         {
           "id": "s11.edebiyat.u03.k03",
@@ -837,7 +871,8 @@
           "kazanim_kodlari": [
             "TDE1.3"
           ],
-          "kazanim_indeksi": 2
+          "kazanim_indeksi": 2,
+          "baslik": "Yaşam Metni Çözümlemesi"
         },
         {
           "id": "s11.edebiyat.u03.k04",
@@ -852,7 +887,8 @@
           "kazanim_kodlari": [
             "TDE1.4"
           ],
-          "kazanim_indeksi": 3
+          "kazanim_indeksi": 3,
+          "baslik": "Yaşam Dinleme Değerlendirmesi"
         },
         {
           "id": "s11.edebiyat.u03.k05",
@@ -867,7 +903,8 @@
           "kazanim_kodlari": [
             "TDE2.1"
           ],
-          "kazanim_indeksi": 4
+          "kazanim_indeksi": 4,
+          "baslik": "Yaşam Okuma Yönetimi"
         },
         {
           "id": "s11.edebiyat.u03.k06",
@@ -882,7 +919,8 @@
           "kazanim_kodlari": [
             "TDE2.2"
           ],
-          "kazanim_indeksi": 5
+          "kazanim_indeksi": 5,
+          "baslik": "Yaşam Okuma Anlamı"
         },
         {
           "id": "s11.edebiyat.u03.k07",
@@ -897,7 +935,8 @@
           "kazanim_kodlari": [
             "TDE2.3"
           ],
-          "kazanim_indeksi": 6
+          "kazanim_indeksi": 6,
+          "baslik": "Yaşam Okuma Çözümlemesi"
         },
         {
           "id": "s11.edebiyat.u03.k08",
@@ -912,7 +951,8 @@
           "kazanim_kodlari": [
             "TDE2.4"
           ],
-          "kazanim_indeksi": 7
+          "kazanim_indeksi": 7,
+          "baslik": "Edebiyat ve Yaşam Değerlendirmesi"
         },
         {
           "id": "s11.edebiyat.u03.k09",
@@ -927,7 +967,8 @@
           "kazanim_kodlari": [
             "TDE3.1"
           ],
-          "kazanim_indeksi": 8
+          "kazanim_indeksi": 8,
+          "baslik": "Sanat ve Yaşam Konuşması"
         },
         {
           "id": "s11.edebiyat.u03.k10",
@@ -942,7 +983,8 @@
           "kazanim_kodlari": [
             "TDE3.2"
           ],
-          "kazanim_indeksi": 9
+          "kazanim_indeksi": 9,
+          "baslik": "Karakter ve Yaşam İçeriği"
         },
         {
           "id": "s11.edebiyat.u03.k11",
@@ -957,7 +999,8 @@
           "kazanim_kodlari": [
             "TDE3.3"
           ],
-          "kazanim_indeksi": 10
+          "kazanim_indeksi": 10,
+          "baslik": "Yaratıcı Konuşma Kuralları"
         },
         {
           "id": "s11.edebiyat.u03.k12",
@@ -972,7 +1015,8 @@
           "kazanim_kodlari": [
             "TDE3.4"
           ],
-          "kazanim_indeksi": 11
+          "kazanim_indeksi": 11,
+          "baslik": "Karakter Etkileşim Değerlendirmesi"
         },
         {
           "id": "s11.edebiyat.u03.k13",
@@ -987,7 +1031,8 @@
           "kazanim_kodlari": [
             "TDE4.1"
           ],
-          "kazanim_indeksi": 12
+          "kazanim_indeksi": 12,
+          "baslik": "Sanat Yazısı Yönetimi"
         },
         {
           "id": "s11.edebiyat.u03.k14",
@@ -1002,7 +1047,8 @@
           "kazanim_kodlari": [
             "TDE4.2"
           ],
-          "kazanim_indeksi": 13
+          "kazanim_indeksi": 13,
+          "baslik": "Kurgusal Yaşam İçeriği"
         },
         {
           "id": "s11.edebiyat.u03.k15",
@@ -1017,7 +1063,8 @@
           "kazanim_kodlari": [
             "TDE4.3"
           ],
-          "kazanim_indeksi": 14
+          "kazanim_indeksi": 14,
+          "baslik": "Kurgusal Yaşam Kuralları"
         },
         {
           "id": "s11.edebiyat.u03.k16",
@@ -1032,7 +1079,8 @@
           "kazanim_kodlari": [
             "TDE4.4"
           ],
-          "kazanim_indeksi": 15
+          "kazanim_indeksi": 15,
+          "baslik": "Sanat ve Yaşam Yazma Süreci"
         }
       ],
       "onkosullar": [
@@ -1197,7 +1245,8 @@
           "kazanim_kodlari": [
             "TDE1.1"
           ],
-          "kazanim_indeksi": 0
+          "kazanim_indeksi": 0,
+          "baslik": "Hayat Teması Dinleme"
         },
         {
           "id": "s11.edebiyat.u04.k02",
@@ -1212,7 +1261,8 @@
           "kazanim_kodlari": [
             "TDE1.2"
           ],
-          "kazanim_indeksi": 1
+          "kazanim_indeksi": 1,
+          "baslik": "Hayat Metni Anlamı"
         },
         {
           "id": "s11.edebiyat.u04.k03",
@@ -1227,7 +1277,8 @@
           "kazanim_kodlari": [
             "TDE1.3"
           ],
-          "kazanim_indeksi": 2
+          "kazanim_indeksi": 2,
+          "baslik": "Hayat Metni Çözümlemesi"
         },
         {
           "id": "s11.edebiyat.u04.k04",
@@ -1242,7 +1293,8 @@
           "kazanim_kodlari": [
             "TDE1.4"
           ],
-          "kazanim_indeksi": 3
+          "kazanim_indeksi": 3,
+          "baslik": "Görüş Paylaşım Değerlendirmesi"
         },
         {
           "id": "s11.edebiyat.u04.k05",
@@ -1257,7 +1309,8 @@
           "kazanim_kodlari": [
             "TDE2.1"
           ],
-          "kazanim_indeksi": 4
+          "kazanim_indeksi": 4,
+          "baslik": "Hayat Okuma Yönetimi"
         },
         {
           "id": "s11.edebiyat.u04.k06",
@@ -1272,7 +1325,8 @@
           "kazanim_kodlari": [
             "TDE2.2"
           ],
-          "kazanim_indeksi": 5
+          "kazanim_indeksi": 5,
+          "baslik": "Hayat Okuma Anlamı"
         },
         {
           "id": "s11.edebiyat.u04.k07",
@@ -1287,7 +1341,8 @@
           "kazanim_kodlari": [
             "TDE2.3"
           ],
-          "kazanim_indeksi": 6
+          "kazanim_indeksi": 6,
+          "baslik": "Hayat Okuma Çözümlemesi"
         },
         {
           "id": "s11.edebiyat.u04.k08",
@@ -1302,7 +1357,8 @@
           "kazanim_kodlari": [
             "TDE2.4"
           ],
-          "kazanim_indeksi": 7
+          "kazanim_indeksi": 7,
+          "baslik": "Hayat Okuma Değerlendirmesi"
         },
         {
           "id": "s11.edebiyat.u04.k09",
@@ -1317,7 +1373,8 @@
           "kazanim_kodlari": [
             "TDE3.1"
           ],
-          "kazanim_indeksi": 8
+          "kazanim_indeksi": 8,
+          "baslik": "Sosyal Hayat Konuşması"
         },
         {
           "id": "s11.edebiyat.u04.k10",
@@ -1332,7 +1389,8 @@
           "kazanim_kodlari": [
             "TDE3.2"
           ],
-          "kazanim_indeksi": 9
+          "kazanim_indeksi": 9,
+          "baslik": "Canlandırma Konuşma İçeriği"
         },
         {
           "id": "s11.edebiyat.u04.k11",
@@ -1347,7 +1405,8 @@
           "kazanim_kodlari": [
             "TDE3.3"
           ],
-          "kazanim_indeksi": 10
+          "kazanim_indeksi": 10,
+          "baslik": "Canlandırma Konuşma Kuralları"
         },
         {
           "id": "s11.edebiyat.u04.k12",
@@ -1362,7 +1421,8 @@
           "kazanim_kodlari": [
             "TDE3.4"
           ],
-          "kazanim_indeksi": 11
+          "kazanim_indeksi": 11,
+          "baslik": "Sahneleme Konuşma Değerlendirmesi"
         },
         {
           "id": "s11.edebiyat.u04.k13",
@@ -1377,7 +1437,8 @@
           "kazanim_kodlari": [
             "TDE4.1"
           ],
-          "kazanim_indeksi": 12
+          "kazanim_indeksi": 12,
+          "baslik": "Sosyal Yaşam Yazısı"
         },
         {
           "id": "s11.edebiyat.u04.k14",
@@ -1392,7 +1453,8 @@
           "kazanim_kodlari": [
             "TDE4.2"
           ],
-          "kazanim_indeksi": 13
+          "kazanim_indeksi": 13,
+          "baslik": "Sosyal Yaşam Yazı İçeriği"
         },
         {
           "id": "s11.edebiyat.u04.k15",
@@ -1407,7 +1469,8 @@
           "kazanim_kodlari": [
             "TDE4.3"
           ],
-          "kazanim_indeksi": 14
+          "kazanim_indeksi": 14,
+          "baslik": "Sosyal Yaşam Yazı Kuralları"
         },
         {
           "id": "s11.edebiyat.u04.k16",
@@ -1422,7 +1485,8 @@
           "kazanim_kodlari": [
             "TDE4.4"
           ],
-          "kazanim_indeksi": 15
+          "kazanim_indeksi": 15,
+          "baslik": "Yazılı Anlatım Değerlendirmesi"
         }
       ],
       "onkosullar": [

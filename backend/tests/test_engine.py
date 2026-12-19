@@ -16,7 +16,7 @@ def load(name):
 
 @pytest.fixture
 def engine():
-    return Engine(Curriculum(ROOT / "data" / "mufredat"), lambda sinif: load("ontest.json")["items"])
+    return Engine(Curriculum(ROOT / "data" / "mufredat"), lambda sinif, ders_id=None: load("ontest.json")["items"])
 
 
 def ev(t, payload=None, sid="ayse"):
@@ -167,7 +167,7 @@ def test_backstep_can_drop_to_previous_grade(tmp_path):
     from test_curriculum import ders, write_curriculum
     s08 = ders(8, "fen", ["k01", "k02"], ic_kenar=[("k01", "k02")])
     s09 = ders(9, "fizik", ["k01"], dis=[("s08.fen.u01.k02", "s09.fizik.u01.k01")])
-    eng = Engine(Curriculum(write_curriculum(tmp_path, [s08, s09])), lambda s: load("ontest.json")["items"])
+    eng = Engine(Curriculum(write_curriculum(tmp_path, [s08, s09])), lambda s, d=None: load("ontest.json")["items"])
     eng.process(ev("SESSION_STARTED", {"sinif": 9, "ders_id": "fizik"}))
     for i in range(3):
         eng.process(ev("ANSWER_SUBMITTED", {"node_id": "s09.fizik.u01.k01", "question_id": f"x{i}", "correct": False, "time_s": 3}))
@@ -188,7 +188,7 @@ def test_same_grade_backstep_reason_has_no_grade_prefix(engine):
 
 def test_diagnostic_uses_students_grade_band():
     seen = []
-    eng = Engine(Curriculum(ROOT / "data" / "mufredat"), lambda sinif: seen.append(sinif) or load("ontest.json")["items"])
+    eng = Engine(Curriculum(ROOT / "data" / "mufredat"), lambda sinif, ders_id=None: seen.append(sinif) or load("ontest.json")["items"])
     eng.process(ev("SESSION_STARTED", {"sinif": 8, "ders_id": "fen"}))
     eng.process(ev("DIAGNOSTIC_COMPLETED", {"responses": {}}))
     eng.process(ev("DIAGNOSTIC_COMPLETED", {"sinif": 3, "responses": {}}, sid="kucuk"))
@@ -203,3 +203,11 @@ def test_diagnostic_uses_students_grade_band():
 def test_turkish_genitive_in_teacher_alert(name, expected):
     from app.engine.risk import genitive
     assert genitive(name) == expected
+
+
+def test_recommendation_uses_short_title(engine):
+    out = engine.process(ev("SESSION_STARTED", {"sinif": 8, "ders_id": "fen"}))
+    rec = of(out, "CONTENT_RECOMMENDED")[0]["payload"]
+    node = engine.g.nodes[rec["node_id"]]
+    assert rec["node_name"] == (node.get("baslik") or node["ad"])
+    assert len(rec["node_name"]) <= 48
