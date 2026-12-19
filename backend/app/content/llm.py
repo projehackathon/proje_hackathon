@@ -26,7 +26,7 @@ class InvalidResponse(LLMError):
 
 
 def model():
-    return os.getenv("LLM_MODEL", "gemini-2.5-flash")
+    return os.getenv("LLM_MODEL", "gemini-3.5-flash-lite")
 
 
 def configured():
