@@ -124,16 +124,18 @@ export default function Pretest({ sinif: initialSinif = 8, onRec }) {
 
   if (profile)
     return (
-      <div className="card stack">
-        <h2>🧭 Başlangıç profilin</h2>
+      <div className="pretest-wrap">
+        <div className="card stack">
+        <h2>Başlangıç profilin</h2>
         <p className="banner info">Bu bir etiket değil, başlangıç hipotezi. Ders ilerledikçe senin cevaplarına göre güncellenir.</p>
-        <Bar label="👀 Görsel anlatım" value={profile.w_visual} />
-        <Bar label="📝 Sözel anlatım" value={profile.w_verbal} />
-        <Bar label="💙 Duyuşsal destek ihtiyacı" value={profile.w_affective} />
+        <Bar label="Görsel anlatım" value={profile.w_visual} />
+        <Bar label="Sözel anlatım" value={profile.w_verbal} />
+        <Bar label="Duyuşsal destek ihtiyacı" value={profile.w_affective} />
         {profile.mixed && <p className="muted">Dengeli bir profilin var: iki anlatım türü de sana uygun görünüyor.</p>}
         <div className="toolbar">
           {rec && onRec && <button className="primary" onClick={() => onRec(rec)}>Derse başla: {rec.node_name} →</button>}
           <button onClick={() => { setProfile(null); setI(0); setAnswers({}) }}>Testi tekrar çöz</button>
+        </div>
         </div>
       </div>
     )
@@ -141,9 +143,10 @@ export default function Pretest({ sinif: initialSinif = 8, onRec }) {
   const item = items?.[i]
   const answered = (it) => it.type === 'sira' || (answers[it.id] !== undefined && answers[it.id] !== '')
   return (
-    <div className="card stack">
+    <div className="pretest-wrap">
+      <div className="card stack">
       <div className="toolbar">
-        <h2 style={{ margin: 0 }}>📝 Ön-Test</h2>
+        <h2 style={{ margin: 0 }}>Ön-Test</h2>
         <span className="spacer" />
         <label>
           Sınıf:{' '}
@@ -173,6 +176,7 @@ export default function Pretest({ sinif: initialSinif = 8, onRec }) {
           </div>
         </>
       )}
+      </div>
     </div>
   )
 }

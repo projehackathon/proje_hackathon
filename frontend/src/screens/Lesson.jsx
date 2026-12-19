@@ -11,8 +11,8 @@ import { getLab } from '../labs/index.js'
 import Chat from './Chat.jsx'
 
 const TYPE_LABEL = {
-  ozet: '📄 Özet', video: '🎬 Video', kavram_haritasi: '🗺️ Kavram haritası', flashcard: '🃏 Kartlar',
-  soru: '❓ Soru', kolay_soru: '🙂 Kolay soru', lab: '🧪 Sanal deney',
+  ozet: 'Özet', video: 'Video', kavram_haritasi: 'Kavram haritası', flashcard: 'Kartlar',
+  soru: 'Soru', kolay_soru: 'Kolay soru', lab: 'Sanal deney',
 }
 const elapsedSeconds = (startMs) => Math.round((performance.now() - startMs) / 100) / 10
 
@@ -121,12 +121,12 @@ function QuestionCard({ q, nodeId, onDerived, onNext }) {
           </button>
         ))}
       </div>
-      {!chosen && q.ipucu && !hint && <button className="link" onClick={askHint}>💡 İpucu ister misin?</button>}
-      {hint && q.ipucu && <p className="banner info">💡 {q.ipucu}</p>}
+      {!chosen && q.ipucu && !hint && <button className="link" onClick={askHint}>İpucu ister misin?</button>}
+      {hint && q.ipucu && <p className="banner info">İpucu: {q.ipucu}</p>}
       {chosen && (
         <>
           <p className={`banner ${correct ? 'ok' : 'warn'}`}>
-            {correct ? '✅ Doğru, aferin!' : `Bu sefer olmadı. Doğru cevap: ${q.secenekler[q.dogru]}`}
+            {correct ? 'Doğru, aferin!' : `Bu sefer olmadı. Doğru cevap: ${q.secenekler[q.dogru]}`}
           </p>
           <button className="primary" onClick={onNext}>Devam →</button>
         </>
@@ -180,7 +180,11 @@ function RecPlayer({ rec, onDerived, onFinished, onLoaded }) {
       <LlmBadge content={content} />
       <div className="toolbar">
         <span className="pill">{TYPE_LABEL[item.type] ?? item.type}</span>
+        <span className="spacer" />
         <span className="muted small">Adım {step + 1} / {items.length}</span>
+      </div>
+      <div className="step-bar" aria-hidden="true">
+        <span style={{ width: `${Math.round(((step + 1) / items.length) * 100)}%` }} />
       </div>
       {item.type === 'soru' || item.type === 'kolay_soru' ? (
         <QuestionCard key={item.q.id} q={item.q} nodeId={rec.node_id} onDerived={onDerived} onNext={next} />
@@ -252,11 +256,11 @@ export default function Lesson({ session, start, onBack }) {
         <div className="toolbar">
           <button onClick={onBack}>← Konu haritası</button>
           <h2 style={{ margin: 0 }}>{title}</h2>
-          {rec.backstep && <span className="pill durum-ornek">🔙 Önkoşul tekrarı</span>}
+          {rec.backstep && <span className="pill durum-ornek">Önkoşul tekrarı</span>}
           <span className="spacer" />
           <RiskBadge risk={risk} />
         </div>
-        {rec.reason && <p className="muted small">🧭 Neden bu içerik? {rec.reason}</p>}
+        {rec.reason && <p className="muted small">Neden bu içerik? {rec.reason}</p>}
 
         {transition ? (
           <div className="card transition">
@@ -270,7 +274,7 @@ export default function Lesson({ session, start, onBack }) {
           </div>
         ) : finished ? (
           <div className="card">
-            <h3>🎯 Bu bölümü bitirdin!</h3>
+            <h3>Bu bölümü bitirdin</h3>
             {nextRec ? (
               <>
                 <p>

@@ -109,20 +109,20 @@ export default function TopicMap({ session, rec, onOpen, onBack }) {
         {ders && <DurumBadge durum={ders.durum} />}
         <span className="spacer" />
         <div className="seg">
-          <button className={view === 'liste' ? 'active' : ''} onClick={() => setView('liste')}>📋 Liste</button>
-          <button className={view === 'cizge' ? 'active' : ''} onClick={() => setView('cizge')}>🕸️ Çizge</button>
+          <button className={view === 'liste' ? 'active' : ''} onClick={() => setView('liste')}>Liste</button>
+          <button className={view === 'cizge' ? 'active' : ''} onClick={() => setView('cizge')}>Çizge</button>
         </div>
       </div>
       <ErrorBox error={error} onRetry={load} />
       {rec && (
         <div className="banner info toolbar">
-          <span>⭐ Önerilen başlangıç: <b>{rec.node_name}</b></span>
+          <span>Önerilen başlangıç: <b>{rec.node_name}</b></span>
           <span className="spacer" />
           <button className="primary" onClick={() => onOpen(rec.node_id, rec)}>Başla →</button>
         </div>
       )}
       {!ders && !error && <p className="muted">Konular yükleniyor…</p>}
-      {ders?.not && <p className="muted small">ℹ️ {ders.not}</p>}
+      {ders?.not && <p className="muted small">{ders.not}</p>}
       {ders && view === 'cizge' && (
         <section className="card">
           <GraphView ders={ders} mastery={mastery} current={student?.current_node} onOpen={onOpen} />
@@ -134,12 +134,13 @@ export default function TopicMap({ session, rec, onOpen, onBack }) {
           <section className="card" key={u.id}>
             <h3>{u.sira}. {u.ad}</h3>
             <ol className="topics">
-              {u.konular.map((k) => (
+              {u.konular.map((k, idx) => (
                 <li key={k.id}>
                   <button className={`topic ${k.id === student?.current_node ? 'current' : ''}`} onClick={() => onOpen(k.id, { node_id: k.id, node_name: k.ad })}>
                     <span className="topic-name">
-                      {k.lab_id && <span title="Sanal laboratuvar var">🧪 </span>}
-                      {k.ad}
+                      <span className="topic-index">{idx + 1}</span>
+                      <span>{k.ad}</span>
+                      {k.lab_id && <span className="lab-tag">Deney</span>}
                     </span>
                     <MasteryBar value={mastery[k.id]} />
                   </button>

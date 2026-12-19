@@ -101,7 +101,7 @@ export default function LabShell({ labId, nodeId, title, intro, predictions, exp
   return (
     <div className="card lab">
       <div className="lab-head">
-        <h2>🧪 {title}</h2>
+        <h2>{title}</h2>
         <ol className="lab-steps">
           {STEPS.map(([k, label]) => (
             <li key={k} className={k === phase ? 'active' : ''}>{label}</li>
@@ -135,7 +135,7 @@ export default function LabShell({ labId, nodeId, title, intro, predictions, exp
             <span className="spacer" />
             <button disabled={trials.length < minTrials} onClick={() => setPhase('explain')}>Gözlemlerim tamam →</button>
           </div>
-          <p className="muted small">💡 İpucu: Bilim insanları her denemede yalnızca <b>bir</b> şeyi değiştirir.</p>
+          <p className="muted small">İpucu: Bilim insanları her denemede yalnızca <b>bir</b> şeyi değiştirir.</p>
         </div>
       )}
 

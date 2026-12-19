@@ -1,22 +1,22 @@
 // Sınıf ve ders seçimi: GET /catalog → 1–12 sınıf kartları → ders kartları. Seçimde SESSION_STARTED gönderilir.
 import { useEffect, useState } from 'react'
-import { getCatalog, pick, postEvent } from '../api.js'
+import { STUDENT_ID, getCatalog, pick, postEvent } from '../api.js'
 import { DurumBadge, ErrorBox } from '../components.jsx'
 
 const KADEME_AD = { ilkokul: 'İlkokul', ortaokul: 'Ortaokul', lise: 'Lise' }
 const DERS_EMOJI = {
-  turkce: '📖', matematik: '➗', fen: '🔬', hayat_bilgisi: '🌱', sosyal: '🌍', ingilizce: '🇬🇧',
-  fizik: '⚛️', kimya: '⚗️', biyoloji: '🧬', tarih: '🏛️', cografya: '🗺️',
+  turkce: '📖', matematik: '📐', fen: '🔬', hayat_bilgisi: '🌿', sosyal: '🧭', ingilizce: '🌐',
+  fizik: '⚛️', kimya: '🧪', biyoloji: '🧬', tarih: '🏛️', cografya: '🗺️',
 }
 const kademeOf = (s) => (s <= 4 ? 'ilkokul' : s <= 8 ? 'ortaokul' : 'lise')
 
-export default function Select({ onStart, onKademe, initialSinif }) {
+export default function Select({ onStart, onKademe, onPretest, initialSinif }) {
   const [catalog, setCatalog] = useState(null)
   const [error, setError] = useState(null)
   const [sinif, setSinif] = useState(initialSinif ?? null)
   const [starting, setStarting] = useState(null)
-
   const [tries, setTries] = useState(0)
+
   useEffect(() => {
     let alive = true
     getCatalog()
@@ -58,9 +58,28 @@ export default function Select({ onStart, onKademe, initialSinif }) {
 
   return (
     <div className="stack">
+      <section className="hero">
+        <div>
+          <h1>Merhaba, {STUDENT_ID}</h1>
+          <p>
+            Sınıfını ve dersini seç, konu haritasından kendi hızında ilerle. Takıldığında kısa özetler ve etkileşimli
+            deneylerle hemen yanında olacağız.
+          </p>
+        </div>
+        {onPretest && (
+          <div className="hero-actions">
+            <button className="hero-btn" onClick={onPretest}>Önce Ön-Testi Çöz →</button>
+          </div>
+        )}
+      </section>
+
       <ErrorBox error={error} onRetry={catalog ? null : load} />
+
       <section className="card">
-        <h2>👋 Kaçıncı sınıftasın?</h2>
+        <div className="section-head">
+          <h2>Kaçıncı sınıftasın?</h2>
+          <span className="muted small">1–4 İlkokul · 5–8 Ortaokul · 9–12 Lise</span>
+        </div>
         {!catalog && !error && <p className="muted">Yükleniyor…</p>}
         <div className="grid-cards sinif-grid">
           {siniflar.map((s) => (
@@ -80,23 +99,28 @@ export default function Select({ onStart, onKademe, initialSinif }) {
       </section>
 
       {secili && (
-        <section className="card">
-          <h2>📚 {secili.sinif}. sınıf dersleri</h2>
+        <section className="card" key={secili.sinif}>
+          <div className="section-head">
+            <h2>{secili.sinif}. sınıf dersleri</h2>
+            <span className="pill">{KADEME_AD[secili.kademe]}</span>
+          </div>
           {secili.dersler.length === 0 ? (
-            <p className="soon-big">⏳ Bu sınıfın dersleri yakında eklenecek.</p>
+            <p className="soon-big">Bu sınıfın dersleri yakında eklenecek.</p>
           ) : (
             <div className="grid-cards">
               {secili.dersler.map((d) => (
                 <button key={d.ders_id} className="ders-card" onClick={() => chooseDers(d)} disabled={!!starting}>
                   <span className="emoji">{DERS_EMOJI[d.ders_id] ?? '📘'}</span>
                   <strong>{d.ders_adi}</strong>
-                  <DurumBadge durum={d.durum} />
-                  {(d.unite_sayisi != null || d.konu_sayisi != null) && (
-                    <small className="muted">
-                      {d.unite_sayisi ?? '?'} ünite · {d.konu_sayisi ?? '?'} konu
-                    </small>
-                  )}
-                  {starting === d.ders_id && <small>Başlatılıyor…</small>}
+                  <div className="ders-meta">
+                    <DurumBadge durum={d.durum} />
+                    {(d.unite_sayisi != null || d.konu_sayisi != null) && (
+                      <small className="muted">
+                        {d.unite_sayisi ?? '?'} ünite · {d.konu_sayisi ?? '?'} konu
+                      </small>
+                    )}
+                  </div>
+                  {starting === d.ders_id && <small className="muted">Başlatılıyor…</small>}
                 </button>
               ))}
             </div>

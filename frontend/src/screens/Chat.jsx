@@ -42,7 +42,7 @@ export default function Chat({ onDerived, askSelf, onSelfDone, mismatch, kademe 
 
   return (
     <div className="card chat">
-      <h3>💬 {kademe === 'ilkokul' ? 'Bana yaz' : 'Sohbet'}</h3>
+      <h3>{kademe === 'ilkokul' ? 'Bana yaz' : 'Sohbet'}</h3>
       <div className="chat-log" aria-live="polite">
         {msgs.length === 0 && <p className="muted small">Takıldığın ya da hissettiğin bir şey olursa buraya yazabilirsin.</p>}
         {msgs.map((m, i) => (

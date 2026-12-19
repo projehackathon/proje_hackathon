@@ -45,61 +45,77 @@ export default function App() {
   }
 
   const navItems = [
-    ['student', kademe === 'ilkokul' ? '🎒 Dersim' : '📚 Ders'],
-    ['pretest', kademe === 'ilkokul' ? '📝 Tanıma Testi' : '📝 Ön-Test'],
-    ['labTank', '🧪 Su Tankı'],
-    ['labKum', '🧪 Kumda Batma'],
-    ['teacher', '👩‍🏫 Öğretmen Paneli'],
-    ...(SHOW_DEV ? [['dev', '🛠️ Geliştirici']] : []),
+    ['student', kademe === 'ilkokul' ? 'Dersim' : 'Ders'],
+    ['pretest', kademe === 'ilkokul' ? 'Tanıma Testi' : 'Ön-Test'],
+    ['labTank', 'Su Tankı'],
+    ['labKum', 'Kumda Batma'],
+    ['teacher', 'Öğretmen Paneli'],
+    ...(SHOW_DEV ? [['dev', 'Geliştirici']] : []),
   ]
+
+  const viewKey = `${tab}-${session?.sinif ?? 'none'}-${session?.ders_id ?? 'none'}-${lessonStart?.node_id ?? 'map'}`
+  const initial = (STUDENT_ID || 'Ö').trim().charAt(0).toLocaleUpperCase('tr')
 
   return (
     <div className={`app theme-${kademe}`}>
       <header className="topbar">
-        <button className="brand" onClick={() => { setLessonStart(null); setSession(null); setTab('student') }}>
-          <strong>MindGraph</strong>
-          {MOCK && <span className="pill mock-pill">MOCK</span>}
-        </button>
-        <nav aria-label="Ana menü">
-          {navItems.map(([k, label]) => (
-            <button key={k} className={k === tab ? 'active' : ''} onClick={() => setTab(k)}>
-              {label}
-            </button>
-          ))}
-        </nav>
-        <div className="who">
-          <span className="kademe-tag" title="Yaş grubu teması">
-            {kademe === 'ilkokul' ? '🌈 İlkokul' : kademe === 'lise' ? '🎓 Lise' : '📘 Ortaokul'}
-          </span>
-          <span>👤 {STUDENT_ID}</span>
+        <div className="topbar-inner">
+          <button className="brand" onClick={() => { setLessonStart(null); setSession(null); setTab('student') }}>
+            <span className="brand-mark" aria-hidden="true">K</span>
+            <strong>Kitabım</strong>
+            {MOCK && <span className="pill mock-pill">MOCK</span>}
+          </button>
+          <nav aria-label="Ana menü">
+            {navItems.map(([k, label]) => (
+              <button key={k} className={k === tab ? 'active' : ''} onClick={() => setTab(k)}>
+                {label}
+              </button>
+            ))}
+          </nav>
+          <div className="who">
+            <span className="kademe-tag" title="Yaş grubu teması">
+              {kademe === 'ilkokul' ? 'İlkokul' : kademe === 'lise' ? 'Lise' : 'Ortaokul'}
+            </span>
+            <span className="user-chip">
+              <span className="avatar" aria-hidden="true">{initial}</span>
+              <span>{STUDENT_ID}</span>
+            </span>
+          </div>
         </div>
       </header>
 
       <main className="container">
-        {tab === 'student' && !session && (
-          <Select onStart={handleStartSession} onKademe={setKademe} initialSinif={session?.sinif} />
-        )}
-        {tab === 'student' && session && !lessonStart && (
-          <TopicMap
-            session={session}
-            rec={startRec}
-            onOpen={openLesson}
-            onBack={() => { setSession(null); setStartRec(null) }}
-          />
-        )}
-        {tab === 'student' && session && lessonStart && (
-          <Lesson
-            key={lessonStart.node_id}
-            session={session}
-            start={lessonStart}
-            onBack={() => setLessonStart(null)}
-          />
-        )}
-        {tab === 'pretest' && <Pretest sinif={session?.sinif ?? 8} onRec={openFromPretest} />}
-        {tab === 'labTank' && <LabTank onDone={() => setTab('student')} />}
-        {tab === 'labKum' && <LabKum onDone={() => setTab('student')} />}
-        {tab === 'teacher' && <Teacher />}
-        {tab === 'dev' && SHOW_DEV && <DevPanel />}
+        <div key={viewKey} className="page-enter">
+          {tab === 'student' && !session && (
+            <Select
+              onStart={handleStartSession}
+              onKademe={setKademe}
+              onPretest={() => setTab('pretest')}
+              initialSinif={session?.sinif}
+            />
+          )}
+          {tab === 'student' && session && !lessonStart && (
+            <TopicMap
+              session={session}
+              rec={startRec}
+              onOpen={openLesson}
+              onBack={() => { setSession(null); setStartRec(null) }}
+            />
+          )}
+          {tab === 'student' && session && lessonStart && (
+            <Lesson
+              key={lessonStart.node_id}
+              session={session}
+              start={lessonStart}
+              onBack={() => setLessonStart(null)}
+            />
+          )}
+          {tab === 'pretest' && <Pretest sinif={session?.sinif ?? 8} onRec={openFromPretest} />}
+          {tab === 'labTank' && <LabTank onDone={() => setTab('student')} />}
+          {tab === 'labKum' && <LabKum onDone={() => setTab('student')} />}
+          {tab === 'teacher' && <Teacher />}
+          {tab === 'dev' && SHOW_DEV && <DevPanel />}
+        </div>
       </main>
     </div>
   )
