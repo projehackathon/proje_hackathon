@@ -296,7 +296,7 @@ function overview(q) {
     .filter((s) => (!sinif || String(s.sinif) === sinif) && (!ders || s.ders_id === ders))
     .map((s) => ({
       student_id: s.student_id, risk: s.risk, level: level(s.risk), emotion: s.conf >= 0.6 ? s.emotion : 'nötr',
-      sinif: s.sinif, ders_id: s.ders_id, current_node: s.current_node, current_node_name: nodeInfo(s.current_node)?.ad ?? s.current_node,
+      sinif: s.sinif, ders_id: s.ders_id, ders_adi: findCatalogDers(s.sinif, s.ders_id)?.ders_adi ?? s.ders_id, current_node: s.current_node, current_node_name: nodeInfo(s.current_node)?.ad ?? s.current_node,
       explanation: level(s.risk) === 'green' ? null : s.explanation,
     }))
     .sort((a, b) => b.risk - a.risk)
