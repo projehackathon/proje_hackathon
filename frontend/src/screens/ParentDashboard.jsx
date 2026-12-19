@@ -18,7 +18,7 @@ function Kpi({ icon: Icon, label, value, sub, tone = '' }) {
   )
 }
 
-export default function ParentDashboard({ student, onMessage }) {
+export default function ParentDashboard({ student, onMessage, viewer = 'Ebeveyn' }) {
   const id = student.id
   const [period, setPeriod] = useState(28)
   const [tick, setTick] = useState(0)
@@ -51,7 +51,7 @@ export default function ParentDashboard({ student, onMessage }) {
   return (
     <div className="stack">
       <div className="toolbar">
-        <div><h2 style={{ margin: 0 }}>{student.fullName}</h2><small className="muted">{student.sinif}. sınıf · Ebeveyn görünümü</small></div>
+        <div><h2 style={{ margin: 0 }}>{student.fullName}</h2><small className="muted">{student.sinif}. sınıf · {viewer} görünümü</small></div>
         <span className="spacer" />
         <div className="seg" role="tablist" aria-label="Dönem filtresi">
           {PERIODS.map(([v, l]) => <button key={v} role="tab" aria-selected={period === v} className={period === v ? 'active' : ''} onClick={() => setPeriod(v)}>{l}</button>)}
@@ -90,7 +90,7 @@ export default function ParentDashboard({ student, onMessage }) {
             <div>
               <strong>Dikkat / Destek Önerisi</strong>
               <p>{d.alert.text} (son 5 gün ort. stres {d.alert.stress}/5, motivasyon {d.alert.motivation}/5)</p>
-              <button className="primary" onClick={onMessage}><MessageSquare size={15} /> Öğretmene Mesaj Gönder</button>
+              <button className="primary" onClick={onMessage}><MessageSquare size={15} /> {viewer === 'Ebeveyn' ? 'Öğretmene Mesaj Gönder' : 'Veliye Mesaj Gönder'}</button>
             </div>
           </div>
         )}

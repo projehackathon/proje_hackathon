@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'react'
 import ChatPanel from '../components/chat/ChatPanel.jsx'
 import { messageService } from '../services/messageService.js'
-import ProfileSummary from '../components/ProfileSummary.jsx'
+import ParentDashboard from '../screens/ParentDashboard.jsx'
 import Teacher from '../screens/Teacher.jsx'
 import { useAuth } from '../auth/useAuth.js'
 import { authService } from '../services/authService.js'
@@ -18,7 +18,7 @@ export default function TeacherLayout() {
     <RoleLayout nav={[{ id: 'panel', label: 'Sınıf paneli' }, { id: 'veli', label: 'Veli Mesajları', badge: unread }]} active={tab} onNav={setTab}>
       {tab === 'veli' ? <ChatPanel account={account} /> : <>
       <p className="muted small">Sınıflarım: {classes.map((c) => `${c.label} (${c.students.length} demo öğrenci)`).join(', ')}</p>
-      {classes.flatMap((c) => c.students).map((st) => <ProfileSummary key={st.id} studentId={st.id} name={st.name} />)}
+      {classes.flatMap((c) => c.students).map((st) => <ParentDashboard key={st.id} student={st} viewer="Öğretmen" onMessage={() => setTab('veli')} />)}
       <Teacher />
       </>}
     </RoleLayout>

@@ -17,7 +17,6 @@ import {
   PanelLeftClose,
   PanelLeftOpen,
   Sparkles,
-  Stethoscope,
   Terminal,
   Users,
 } from 'lucide-react'
@@ -33,7 +32,6 @@ import LabSurtunme from '../labs/LabSurtunme.jsx'
 import DevPanel from '../screens/DevPanel.jsx'
 import LabHub from '../screens/LabHub.jsx'
 import Lesson from '../screens/Lesson.jsx'
-import Pretest from '../screens/Pretest.jsx'
 import Select from '../screens/Select.jsx'
 import Teacher from '../screens/Teacher.jsx'
 import TopicMap from '../screens/TopicMap.jsx'
@@ -112,20 +110,10 @@ export default function StudentApp() {
     setTab('labs')
   }
 
-  function openFromPretest(rec) {
-    if (!session) {
-      setSession({ sinif: 8, kademe: 'ortaokul', ders_id: 'fen', ders_adi: 'Fen Bilimleri', durum: 'ornek' })
-      setKademe('ortaokul')
-    }
-    setLessonStart({ node_id: rec.node_id, rec })
-    setTab('student')
-  }
-
   const navItems = [
     { id: 'student', label: kademe === 'ilkokul' ? 'Derslerim' : 'Keşfet & Dersler', icon: BookOpen },
     { id: 'labs', label: 'Sanal Laboratuvar', icon: FlaskConical },
     { id: 'pretest', label: 'Öğrenme Profili', icon: ClipboardCheck },
-    { id: 'diagnostic', label: 'Ders Tanısı', icon: Stethoscope },
     { id: 'teacher', label: 'Öğretmen Paneli', icon: Users },
     ...(SHOW_DEV ? [{ id: 'dev', label: 'Geliştirici', icon: Terminal }] : []),
   ]
@@ -326,9 +314,6 @@ export default function StudentApp() {
             )}
             {tab === 'pretest' && grade && (
               <PretestRunner key={`${account.id}-${grade}`} grade={grade} studentId={account.id} onLearn={() => setTab('student')} />
-            )}
-            {tab === 'diagnostic' && (
-              <Pretest key={grade} sinif={grade ?? 8} onRec={openFromPretest} onReward={handleReward} />
             )}
             {tab === 'teacher' && <Teacher />}
             {tab === 'dev' && SHOW_DEV && <DevPanel />}
