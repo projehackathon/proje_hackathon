@@ -62,6 +62,32 @@ def structure(text, grade, name):
     return [Unit(ad=k, kazanimlar=v) for k, v in units.items()]
 
 
+def clean(text):
+    # PDF satır sonunda hecelere ayrılan sözcükleri birleştir.
+    text = re.sub(r"(?<=\w)-[ \t]*\n\s*(?=[a-zçğıöşü])", "", text)
+    return " ".join(text.replace("\u00ad", "").split())
+
+
+def normalized(text):
+    return clean(text).replace("İ", "i").replace("I", "ı").lower()
+
+
+def verified(units, text):
+    source = normalized(text)
+    codes = set(re.findall(r"(?<![\w.])(?:[\w]+\.)+[0-9]+(?!\w|\.\w)", text))
+    for unit in units:
+        kept = []
+        for row in unit.kazanimlar:
+            if not normalized(row.metin) or normalized(row.metin) not in source:
+                print(f"Kaynakta yok, atlandı: {row.metin}", file=sys.stderr)
+                continue
+            if row.kod and row.kod not in codes:
+                print(f"Kod bulunamadı: {row.kod}", file=sys.stderr)
+                row.kod = None
+            kept.append(row)
+        yield Unit(ad=unit.ad, kazanimlar=kept)
+
+
 def build(grade, slug, name, url, units):
     if not re.fullmatch("[a-z0-9_]+", slug):
         raise ValueError("Geçersiz ders kimliği")
@@ -118,7 +144,7 @@ def transfer(grade, slug, name, url, local=None, folder=BASE, replace=False):
     if path.exists() and not replace:
         raise FileExistsError(f"{path} mevcut. Değiştirmek için --yenile kullanın.")
     text = extract(url, local)
-    units = structure(text, grade, name)
+    units = verified(structure(text, grade, name), text)
     lesson = build(grade, slug, name, url, units)
     write(path, lesson)
     rebuild(folder)

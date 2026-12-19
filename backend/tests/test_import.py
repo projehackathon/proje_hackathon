@@ -33,3 +33,18 @@ def test_local_pdf(tmp_path, monkeypatch):
     assert read(path)["uniteler"][0]["onkosullar"] == [
         {"from": "s01.matematik.u01.k01", "to": "s01.matematik.u01.k02", "weight": 0.6}
     ]
+
+
+def test_reject_fabrications(capsys):
+    rows = [
+        m.Outcome(kod=code, metin=text, konu="Örnek")
+        for code, text in [
+            ("F.8.1.1", "İklimi açıklar."),
+            ("F.8.1.2", "Kuşları sayar."),
+            ("F.8.1.3", "Ayı inceler."),
+        ]
+    ]
+    source = "F.8.1.1. İKLİMİ   açıklar. F.8.1.30. Ayı in-\nceler."
+    (unit,) = m.verified([m.Unit(ad="Test", kazanimlar=rows)], source)
+    assert [r.kod for r in unit.kazanimlar] == ["F.8.1.1", None]
+    assert "Kuşları" in capsys.readouterr().err
