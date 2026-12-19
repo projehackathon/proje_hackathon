@@ -1,5 +1,7 @@
-// Sohbet ve öz-rapor. CHAT_MESSAGE_SENT gönderir; EMOTION_DETECTED.ask_self_report true ise tek tık duygu sorusu.
+// Sohbet ve öz-rapor: CHAT_MESSAGE_SENT ve EMOTION_DETECTED.ask_self_report için tek tık duygu seçimi.
 import { useState } from 'react'
+import { AnimatePresence, motion } from 'framer-motion'
+import { MessageCircle, Send } from 'lucide-react'
 import { postEvent } from '../api.js'
 
 const SELF = [
@@ -32,7 +34,7 @@ export default function Chat({ onDerived, askSelf, onSelfDone, mismatch, kademe 
 
   async function report(label, emoji) {
     onSelfDone()
-    setMsgs((m) => [...m, { from: 'me', text: emoji }, { from: 'sys', text: 'Paylaştığın için teşekkürler 💙' }])
+    setMsgs((m) => [...m, { from: 'me', text: emoji }, { from: 'sys', text: 'Paylaştığın için teşekkürler.' }])
     try {
       onDerived(await postEvent('SELF_REPORT_SUBMITTED', { label }))
     } catch (err) {
@@ -42,30 +44,57 @@ export default function Chat({ onDerived, askSelf, onSelfDone, mismatch, kademe 
 
   return (
     <div className="card chat">
-      <h3>💬 {kademe === 'ilkokul' ? 'Bana yaz' : 'Sohbet'}</h3>
+      <h3 style={{ margin: 0, display: 'inline-flex', alignItems: 'center', gap: 8 }}>
+        <MessageCircle size={18} color="var(--primary)" />
+        {kademe === 'ilkokul' ? 'Bana Yaz' : 'Öğrenme Koçu'}
+      </h3>
       <div className="chat-log" aria-live="polite">
-        {msgs.length === 0 && <p className="muted small">Takıldığın ya da hissettiğin bir şey olursa buraya yazabilirsin.</p>}
+        {msgs.length === 0 && (
+          <p className="muted small" style={{ margin: 0 }}>
+            Takıldığın bir nokta ya da nasıl hissettiğin olursa buraya yazabilirsin.
+          </p>
+        )}
         {msgs.map((m, i) => (
-          <div key={i} className={`msg ${m.from}`}>{m.text}</div>
+          <motion.div
+            key={i}
+            className={`msg ${m.from}`}
+            initial={{ opacity: 0, y: 6 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.18 }}
+          >
+            {m.text}
+          </motion.div>
         ))}
       </div>
-      {askSelf && (
-        <div className="self-report">
-          <p><b>Şu an nasıl hissediyorsun?</b></p>
-          <div className="emoji-row">
-            {SELF.map(([emoji, label, ad]) => (
-              <button key={label} onClick={() => report(label, emoji)} title={ad} aria-label={ad}>
-                <span className="emoji">{emoji}</span>
-                <small>{ad}</small>
-              </button>
-            ))}
-          </div>
-        </div>
-      )}
-      {mismatch && <p className="muted small">Not: senin söylediğin dikkate alındı ({mismatch.reported}).</p>}
+
+      <AnimatePresence>
+        {askSelf && (
+          <motion.div
+            className="self-report"
+            initial={{ opacity: 0, scale: 0.96 }}
+            animate={{ opacity: 1, scale: 1 }}
+            exit={{ opacity: 0, scale: 0.96 }}
+          >
+            <p><b>Şu an nasıl hissediyorsun?</b></p>
+            <div className="emoji-row">
+              {SELF.map(([emoji, label, ad]) => (
+                <button key={label} onClick={() => report(label, emoji)} title={ad} aria-label={ad}>
+                  <span className="emoji">{emoji}</span>
+                  <small>{ad}</small>
+                </button>
+              ))}
+            </div>
+          </motion.div>
+        )}
+      </AnimatePresence>
+
+      {mismatch && <p className="muted small" style={{ margin: 0 }}>Not: senin belirttiğin duygu dikkate alındı ({mismatch.reported}).</p>}
+
       <form onSubmit={send} className="chat-form">
         <input value={text} onChange={(e) => setText(e.target.value)} placeholder="Mesajını yaz…" aria-label="Mesaj" />
-        <button className="primary" disabled={busy || !text.trim()}>Gönder</button>
+        <button className="primary" disabled={busy || !text.trim()} aria-label="Gönder">
+          <Send size={15} />
+        </button>
       </form>
     </div>
   )
