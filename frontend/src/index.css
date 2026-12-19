@@ -1962,3 +1962,17 @@ pre {
 .link-form { display: flex; align-items: center; gap: 8px; } .link-form input { flex: 1; }
 .link-code { display: block; padding: 6px 10px; }
 @media (max-width: 640px) { .role-tabs { grid-template-columns: 1fr; } }
+
+/* ---- FAZ 2: sınıf seçici, onboarding, yakında kartı ---- */
+.onboarding { position: fixed; inset: 0; z-index: 50; display: grid; place-items: center; padding: 20px; background: rgba(2,6,23,.82); backdrop-filter: blur(6px); }
+.onboarding-card { width: min(560px, 100%); background: #0f172a; border: 1px solid rgba(255,255,255,.12); border-radius: 20px; padding: 26px; }
+.grade-picker { display: grid; gap: 12px; margin-top: 16px; }
+.gp-tier small { display: block; margin-bottom: 6px; opacity: .65; font-weight: 600; }
+.gp-row { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; }
+.gp-btn { padding: 14px 0; font-size: 18px; font-weight: 800; border-radius: 12px; border: 2px solid rgba(255,255,255,.12); background: transparent; color: inherit; cursor: pointer; }
+.gp-btn:hover { border-color: #6366f1; } .gp-btn.selected { background: #6366f1; border-color: #6366f1; color: #fff; }
+.grade-banner { padding: 14px 18px; }
+.coming-soon { text-align: center; padding: 32px 18px; border: 2px dashed rgba(255,255,255,.18); border-radius: 18px; display: grid; gap: 6px; justify-items: center; }
+.coming-soon h3 { margin: 6px 0 0; }
+.cs-preview { list-style: none; padding: 0; margin: 10px 0 0; display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; opacity: .7; }
+.cs-preview li { padding: 6px 12px; border-radius: 999px; background: rgba(255,255,255,.06); font-size: 13px; }

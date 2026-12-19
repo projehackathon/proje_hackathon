@@ -19,6 +19,8 @@ export const LABS = {
 export const LAB_CATALOG = [
   {
     id: 'lab_kimya',
+    minGrade: 8,
+    maxGrade: 12,
     title: 'Alkali Metaller & Su Reaksiyonu',
     category: 'Kimya',
     grades: '8–12. Sınıf · Kimya / Fen',
@@ -28,6 +30,8 @@ export const LAB_CATALOG = [
   },
   {
     id: 'lab_tank',
+    minGrade: 8,
+    maxGrade: 10,
     title: 'Delikli Su Tankı (Sıvı Basıncı)',
     category: 'Fizik / Fen',
     grades: '8–10. Sınıf · Fen / Fizik',
@@ -37,6 +41,8 @@ export const LAB_CATALOG = [
   },
   {
     id: 'lab_kum',
+    minGrade: 8,
+    maxGrade: 10,
     title: 'Kumda Batma (Katı Basıncı)',
     category: 'Fizik / Fen',
     grades: '8–10. Sınıf · Fen / Fizik',
@@ -46,6 +52,8 @@ export const LAB_CATALOG = [
   },
   {
     id: 'lab_elektrik',
+    minGrade: 7,
+    maxGrade: 11,
     title: 'Elektrik Devresi & Ohm Kanunu',
     category: 'Fizik / Fen',
     grades: '7–11. Sınıf · Fizik / Fen',
@@ -55,6 +63,8 @@ export const LAB_CATALOG = [
   },
   {
     id: 'lab_matematik',
+    minGrade: 8,
+    maxGrade: 12,
     title: 'Fonksiyon & Grafik Stüdyosu',
     category: 'Matematik',
     grades: '8–12. Sınıf · Matematik',
@@ -64,6 +74,8 @@ export const LAB_CATALOG = [
   },
   {
     id: 'lab_biyoloji',
+    minGrade: 5,
+    maxGrade: 12,
     title: 'Hücre & Sanal Mikroskop',
     category: 'Biyoloji',
     grades: '5–12. Sınıf · Biyoloji / Fen',

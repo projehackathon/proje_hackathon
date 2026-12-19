@@ -2,7 +2,9 @@
 import { useState } from 'react'
 import { motion } from 'framer-motion'
 import { ArrowRight, Atom, Droplets, FlaskConical, Microscope, Mountain, Sigma, Zap } from 'lucide-react'
+import ComingSoon from '../components/ComingSoon.jsx'
 import { LAB_CATALOG } from '../labs/index.js'
+import { inGradeRange } from '../utils/grade.js'
 
 const ICONS = {
   lab_kimya: FlaskConical,
@@ -15,9 +17,11 @@ const ICONS = {
 
 const FILTERS = ['Tümü', 'Kimya', 'Fizik / Fen', 'Matematik', 'Biyoloji']
 
-export default function LabHub({ onOpenLab, completedLabs = [] }) {
+export default function LabHub({ onOpenLab, completedLabs = [], grade = null }) {
   const [filter, setFilter] = useState('Tümü')
-  const list = filter === 'Tümü' ? LAB_CATALOG : LAB_CATALOG.filter((l) => l.category === filter)
+  const [showAll, setShowAll] = useState(false)
+  const forGrade = grade && !showAll ? LAB_CATALOG.filter((l) => inGradeRange(grade, l.minGrade, l.maxGrade)) : LAB_CATALOG
+  const list = filter === 'Tümü' ? forGrade : forGrade.filter((l) => l.category === filter)
 
   return (
     <div className="stack">
@@ -53,9 +57,13 @@ export default function LabHub({ onOpenLab, completedLabs = [] }) {
           ))}
         </div>
         <span className="spacer" />
-        <span className="muted small">{list.length} etkileşimli deney hazır</span>
+        <span className="muted small">{grade && !showAll ? `${grade}. sınıf için ` : ""}{list.length} etkileşimli deney</span>
+        {grade && <button className="ghost" onClick={() => setShowAll((v) => !v)}>{showAll ? `Yalnızca ${grade}. sınıf` : "Tüm sınıfların deneyleri"}</button>}
       </div>
 
+      {list.length === 0 && (
+        <ComingSoon grade={grade} title="Sanal laboratuvar" preview={LAB_CATALOG.slice(0, 3).map((l) => `${l.title} (${l.grades})`)} />
+      )}
       <div className="lab-hub-grid">
         {list.map((lab, idx) => {
           const Icon = ICONS[lab.id] ?? FlaskConical

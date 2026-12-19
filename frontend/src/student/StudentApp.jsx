@@ -1,6 +1,9 @@
 // Kitabım — Tam ekran karanlık stüdyo kabuğu (sol daraltılabilir menü + geniş çalışma alanı + Framer Motion).
 // DevPanel sunumda gizlidir; yalnızca adres çubuğunda ?dev=1 varken görünür.
 import { useCallback, useState } from 'react'
+import GradePicker from '../components/GradePicker.jsx'
+import { profileService } from '../services/profileService.js'
+import { gradeToTier } from '../utils/grade.js'
 import { AnimatePresence, motion } from 'framer-motion'
 import {
   BookOpen,
@@ -55,9 +58,10 @@ function StudioLab({ labId, onBack, onDone, onReward }) {
 
 export default function StudentApp() {
   const { logout, account } = useAuth()
+  const [grade, setGradeState] = useState(() => profileService.getGrade(account.id)) // null → onboarding
   const [tab, setTab] = useState('student') // student | labs | pretest | teacher | dev
   const [collapsed, setCollapsed] = useState(false)
-  const [kademe, setKademe] = useState('ortaokul')
+  const [kademe, setKademe] = useState(() => (grade ? gradeToTier(grade) : 'ortaokul'))
   const [session, setSession] = useState(null)
   const [startRec, setStartRec] = useState(null)
   const [lessonStart, setLessonStart] = useState(null)
@@ -72,6 +76,17 @@ export default function StudentApp() {
     else if (streakDelta) setStreak((s) => Math.max(0, s + streakDelta))
     if (labId) setCompletedLabs((prev) => (prev.includes(labId) ? prev : [...prev, labId]))
   }, [])
+
+  function changeGrade(g) {
+    profileService.setGrade(account.id, g)
+    setGradeState(g)
+    setKademe(gradeToTier(g))
+    // sınıf değişince eski sınıfın oturumu/dersi geçersiz
+    setSession(null)
+    setStartRec(null)
+    setLessonStart(null)
+    setActiveLabId(null)
+  }
 
   function handleStartSession(sess, rec) {
     setSession(sess)
@@ -114,6 +129,15 @@ export default function StudentApp() {
   return (
     <div className={`shell theme-${kademe} ${collapsed ? 'collapsed' : ''}`}>
       {/* Masaüstü Sol Menü */}
+      {!grade && (
+        <div className="onboarding" role="dialog" aria-modal="true" aria-label="Sınıf seçimi">
+          <div className="onboarding-card">
+            <h2>Hoş geldin, {account.name}! 👋</h2>
+            <p className="muted">Sana uygun testi, dersleri ve deneyleri göstermek için kaçıncı sınıfta olduğunu seç. Sonra profilinden değiştirebilirsin.</p>
+            <GradePicker value={null} onChange={changeGrade} />
+          </div>
+        </div>
+      )}
       <aside className="sidebar" aria-label="Yan menü">
         <div className="sidebar-top">
           <button
@@ -184,7 +208,7 @@ export default function StudentApp() {
             {!collapsed && (
               <div className="profile-meta">
                 <strong>{STUDENT_ID}</strong>
-                <small>{KADEME_AD[kademe]}</small>
+                <small>{grade ? `${grade}. sınıf · ` : ''}{KADEME_AD[kademe]}</small>
               </div>
             )}
           </div>
@@ -247,7 +271,8 @@ export default function StudentApp() {
                   setActiveLabId(null)
                   setTab('labs')
                 }}
-                initialSinif={session?.sinif}
+                initialSinif={grade ?? 8}
+                onGradeChange={changeGrade}
               />
             )}
             {tab === 'student' && session && !lessonStart && (
@@ -274,7 +299,7 @@ export default function StudentApp() {
               />
             )}
             {tab === 'labs' && !activeLabId && (
-              <LabHub onOpenLab={(id) => setActiveLabId(id)} completedLabs={completedLabs} />
+              <LabHub onOpenLab={(id) => setActiveLabId(id)} completedLabs={completedLabs} grade={grade} />
             )}
             {tab === 'labs' && activeLabId && (
               <StudioLab
@@ -285,7 +310,7 @@ export default function StudentApp() {
               />
             )}
             {tab === 'pretest' && (
-              <Pretest sinif={session?.sinif ?? 8} onRec={openFromPretest} onReward={handleReward} />
+              <Pretest key={grade} sinif={grade ?? 8} onRec={openFromPretest} onReward={handleReward} />
             )}
             {tab === 'teacher' && <Teacher />}
             {tab === 'dev' && SHOW_DEV && <DevPanel />}

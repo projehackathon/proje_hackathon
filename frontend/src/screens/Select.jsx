@@ -10,24 +10,18 @@ import {
   Cpu,
   FlaskConical,
   Globe,
-  GraduationCap,
   HeartHandshake,
   Landmark,
   Microscope,
   Music,
   Palette,
-  School,
-  Sparkles,
 } from 'lucide-react'
 import { STUDENT_ID, getCatalog, pick, postEvent } from '../api.js'
 import { DurumBadge, ErrorBox } from '../components.jsx'
+import GradePicker from '../components/GradePicker.jsx'
+import ComingSoon from '../components/ComingSoon.jsx'
 import { labsForSubject } from '../labs/index.js'
-
-const BANDS = [
-  { key: 'ilkokul', title: 'İlkokul', range: '1 – 4. Sınıf', grades: [1, 2, 3, 4], icon: Sparkles },
-  { key: 'ortaokul', title: 'Ortaokul', range: '5 – 8. Sınıf', grades: [5, 6, 7, 8], icon: School },
-  { key: 'lise', title: 'Lise', range: '9 – 12. Sınıf', grades: [9, 10, 11, 12], icon: GraduationCap },
-]
+import { tierLabel } from '../utils/grade.js'
 
 const SUBJECT_ICON = {
   turkce: BookOpen,
@@ -53,10 +47,11 @@ const SUBJECT_ICON = {
 
 const kademeOf = (s) => (s <= 4 ? 'ilkokul' : s <= 8 ? 'ortaokul' : 'lise')
 
-export default function Select({ onStart, onKademe, onPretest, onOpenLabHub, initialSinif }) {
+export default function Select({ onStart, onKademe, onPretest, onOpenLabHub, initialSinif, onGradeChange }) {
+  const [changing, setChanging] = useState(false)
   const [catalog, setCatalog] = useState(null)
   const [error, setError] = useState(null)
-  const [sinif, setSinif] = useState(initialSinif ?? 8)
+  const sinif = initialSinif ?? 8 // sınıf öğrencinin profilinden gelir; değişiklik onGradeChange ile üstte yapılır
   const [starting, setStarting] = useState(null)
   const [tries, setTries] = useState(0)
 
@@ -85,8 +80,8 @@ export default function Select({ onStart, onKademe, onPretest, onOpenLabHub, ini
   const secili = sinif ? byGrade[sinif] : null
 
   function chooseSinif(s) {
-    setSinif(s.sinif)
     onKademe?.(s.kademe)
+    onGradeChange?.(s.sinif)
   }
 
   async function chooseDers(d) {
@@ -132,48 +127,19 @@ export default function Select({ onStart, onKademe, onPretest, onOpenLabHub, ini
 
       <ErrorBox error={error} onRetry={catalog ? null : load} />
 
-      {/* İlkokul / Ortaokul / Lise — 3 Ayrı Geniş Kademe Bandı */}
-      <div className="kademe-bands">
-        {BANDS.map((band) => {
-          const Icon = band.icon
-          return (
-            <section key={band.key} className={`kademe-band band-${band.key}`}>
-              <div className="band-head">
-                <div className="band-title">
-                  <span className="band-icon">
-                    <Icon size={20} />
-                  </span>
-                  <div>
-                    <h2>{band.title}</h2>
-                    <small>{band.range}</small>
-                  </div>
-                </div>
-                <span className="pill">{band.grades.reduce((acc, g) => acc + byGrade[g].dersler.length, 0)} ders</span>
-              </div>
-
-              <div className="grade-row">
-                {band.grades.map((g) => {
-                  const s = byGrade[g]
-                  const selected = sinif === g
-                  return (
-                    <motion.button
-                      key={g}
-                      className={`grade-tile ${selected ? 'selected' : ''}`}
-                      onClick={() => chooseSinif(s)}
-                      aria-pressed={selected}
-                      whileHover={{ y: -2 }}
-                      whileTap={{ scale: 0.98 }}
-                    >
-                      <span className="grade-num">{g}. Sınıf</span>
-                      <small>{s.dersler.length > 0 ? `${s.dersler.length} ders hazır` : 'yakında'}</small>
-                    </motion.button>
-                  )
-                })}
-              </div>
-            </section>
-          )
-        })}
-      </div>
+      {/* Öğrencinin sınıfı profilinden gelir; yalnızca o sınıfın dersleri gösterilir */}
+      <section className="card grade-banner">
+        <div className="toolbar">
+          <div>
+            <strong>{sinif}. sınıf</strong> <span className="muted">· {tierLabel(sinif)}</span>
+          </div>
+          <span className="spacer" />
+          <button className="ghost" onClick={() => setChanging((v) => !v)}>{changing ? 'Kapat' : 'Sınıfımı değiştir'}</button>
+        </div>
+        {changing && (
+          <GradePicker value={sinif} onChange={(g) => { chooseSinif(byGrade[g]); setChanging(false) }} />
+        )}
+      </section>
 
       {/* Seçili Sınıfın Dersleri */}
       <AnimatePresence mode="wait">
@@ -195,7 +161,7 @@ export default function Select({ onStart, onKademe, onPretest, onOpenLabHub, ini
             </div>
 
             {secili.dersler.length === 0 ? (
-              <p className="muted">Bu sınıfın dersleri yakında eklenecek.</p>
+              <ComingSoon grade={secili.sinif} title="Dersler" preview={['Türkçe', 'Matematik', 'Fen / Hayat Bilgisi']} />
             ) : (
               <div className="subjects-grid">
                 {secili.dersler.map((d, idx) => {

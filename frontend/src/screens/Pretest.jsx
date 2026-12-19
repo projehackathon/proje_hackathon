@@ -87,7 +87,7 @@ function Bar({ label, value }) {
 }
 
 export default function Pretest({ sinif: initialSinif = 8, onRec, onReward }) {
-  const [sinif, setSinif] = useState(initialSinif)
+  const sinif = initialSinif // sınıf öğrencinin profilinden gelir (FAZ 2)
   const [items, setItems] = useState(null)
   const [answers, setAnswers] = useState({})
   const [i, setI] = useState(0)
@@ -187,22 +187,7 @@ export default function Pretest({ sinif: initialSinif = 8, onRec, onReward }) {
             <small className="muted">Sınıf bandı: {band(sinif)}. sınıf</small>
           </div>
           <span className="spacer" />
-          <label className="toolbar" style={{ gap: 8 }}>
-            <span className="muted small">Sınıf</span>
-            <select
-              value={sinif}
-              onChange={(e) => {
-                setItems(null)
-                setSinif(Number(e.target.value))
-              }}
-            >
-              {Array.from({ length: 12 }, (_, k) => (
-                <option key={k + 1} value={k + 1}>
-                  {k + 1}. Sınıf
-                </option>
-              ))}
-            </select>
-          </label>
+          <span className="pill">{sinif}. sınıf · {band(sinif)}</span>
           {items && <ProgressRing value={i + 1} total={items.length} />}
         </div>
 
