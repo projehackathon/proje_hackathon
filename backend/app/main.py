@@ -1,28 +1,28 @@
-"""MindGraph API. Çalıştırma: backend klasöründe `uvicorn app.main:app --reload`."""
+"""MindGraph API. Sözleşme: contracts/api.md. Çalıştırma: backend klasöründe `uvicorn app.main:app --reload`."""
 from __future__ import annotations
 
 import json
+import re
 from pathlib import Path
-from typing import Any
 
 from fastapi import FastAPI, HTTPException
 from fastapi.middleware.cors import CORSMiddleware
+from fastapi.responses import JSONResponse
 from pydantic import BaseModel, Field
 
 from .content import get_content
 from .curriculum import Curriculum
 from .engine.pipeline import Engine
 
-DATA = Path(__file__).resolve().parents[2] / "data"
-CONTRACT = Path(__file__).resolve().parents[2] / "contracts" / "events.schema.json"
+ROOT = Path(__file__).resolve().parents[2]
+DATA = ROOT / "data"
+CONTRACT = ROOT / "contracts" / "events.schema.json"
 UI_EVENTS = {
-    "DIAGNOSTIC_STARTED", "DIAGNOSTIC_COMPLETED", "ANSWER_SUBMITTED", "CONTENT_VIEWED", "HINT_REQUESTED",
-    "CHAT_MESSAGE_SENT", "SELF_REPORT_SUBMITTED", "LAB_STARTED", "LAB_COMPLETED",
+    "SESSION_STARTED", "DIAGNOSTIC_STARTED", "DIAGNOSTIC_COMPLETED", "ANSWER_SUBMITTED", "CONTENT_VIEWED",
+    "HINT_REQUESTED", "CHAT_MESSAGE_SENT", "SELF_REPORT_SUBMITTED", "LAB_STARTED", "LAB_COMPLETED",
 }
-
-
-def _load(name: str) -> Any:
-    return json.loads((DATA / name).read_text(encoding="utf-8"))
+NODE_EVENTS = {"ANSWER_SUBMITTED", "CONTENT_VIEWED", "LAB_COMPLETED", "HINT_REQUESTED", "LAB_STARTED"}
+PRETEST_HIDDEN = {"dogru", "rubrik", "puan", "puanlama"}
 
 
 def load_pretest(sinif: int) -> list[dict]:
@@ -47,6 +47,16 @@ app.add_middleware(
     allow_headers=["*"],
 )
 
+# GEÇİCİ uyumluluk: frontend'in DevPanel'i hâlâ eski 'n06' kimliklerini gönderiyor.
+# Kişi 3'ün 12. görevi (yeni kimliklere geçiş) main'e girince bu eşleme silinecek.
+_LEGACY = re.compile(r"^n(\d\d)$")
+
+
+def resolve_node_id(node_id: str | None) -> str | None:
+    if node_id and (m := _LEGACY.match(node_id)):
+        return f"s08.fen.u03.k{m.group(1)}"
+    return node_id
+
 
 class EventIn(BaseModel):
     event_type: str
@@ -59,6 +69,7 @@ class EventIn(BaseModel):
     schema_version: str = "1.0.0"
 
 
+# ----------------------------------------------------------------------- genel
 @app.get("/health")
 def health() -> dict:
     return {"ok": True}
@@ -69,39 +80,72 @@ def contract() -> dict:
     return json.loads(CONTRACT.read_text(encoding="utf-8"))
 
 
-@app.get("/pretest")
-def pretest() -> dict:
-    """Doğru cevaplar istemciye gönderilmez."""
-    hidden = {"dogru", "rubrik", "puan", "puanlama"}
-    return {"items": [{k: v for k, v in it.items() if k not in hidden} for it in load_pretest(8)]}
+# ----------------------------------------------------------------------- müfredat
+@app.get("/catalog")
+def catalog() -> dict:
+    return engine.cur.catalog_summary()
+
+
+@app.get("/curriculum/{sinif}/{ders_id}")
+def curriculum(sinif: int, ders_id: str) -> dict:
+    ders = engine.cur.ders(sinif, ders_id)
+    if ders is None:
+        raise HTTPException(404, f"Ders yok: {sinif}. sınıf / {ders_id}")
+    return ders
 
 
 @app.get("/content/{node_id}")
-def content(node_id: str) -> dict:
-    info = engine.cur.info.get(node_id)
+def content(node_id: str):
+    info = engine.cur.info.get(resolve_node_id(node_id))
     if info is None:
         raise HTTPException(404, "Bilinmeyen düğüm")
-    return {"node": info.node, **get_content(info.node, info.ders, info.unite)}
+    body = {"node": info.node, **get_content(info.node, info.ders, info.unite)}
+    if body.get("durum") == "uretiliyor":
+        return JSONResponse(status_code=202, content={"tekrar_dene_ms": 1500, **body})
+    return body
 
 
+@app.get("/pretest")
+def pretest(sinif: int = 8) -> dict:
+    """Sınıf bandına göre 9 madde. Doğru cevaplar istemciye gönderilmez."""
+    if not 1 <= sinif <= 12:
+        raise HTTPException(422, "sinif 1-12 arası olmalı")
+    return {"sinif": sinif, "items": [{k: v for k, v in it.items() if k not in PRETEST_HIDDEN}
+                                      for it in load_pretest(sinif)]}
+
+
+# ----------------------------------------------------------------------- olaylar
 @app.post("/events")
 def post_event(ev: EventIn) -> dict:
     """Arayüz olayını işler; türetilmiş olayları ('derived') döner."""
     if ev.event_type not in UI_EVENTS:
         raise HTTPException(422, f"Arayüz bu olayı gönderemez: {ev.event_type}")
-    if ev.event_type in ("ANSWER_SUBMITTED", "CONTENT_VIEWED", "LAB_COMPLETED", "HINT_REQUESTED", "LAB_STARTED"):
-        node = ev.payload.get("node_id")
-        if node not in engine.g.nodes:
-            raise HTTPException(422, f"Geçersiz node_id: {node}")
+    p = ev.payload
+    if "node_id" in p:
+        p["node_id"] = resolve_node_id(p["node_id"])
+    if ev.event_type in NODE_EVENTS and p.get("node_id") not in engine.g.nodes:
+        raise HTTPException(422, f"Geçersiz node_id: {p.get('node_id')}")
+    if ev.event_type == "SESSION_STARTED":
+        try:
+            sinif = int(p.get("sinif"))
+        except (TypeError, ValueError):
+            raise HTTPException(422, "SESSION_STARTED: sinif gerekli (1-12)") from None
+        if engine.cur.ders(sinif, p.get("ders_id", "")) is None:
+            raise HTTPException(422, f"Ders yok: {sinif}. sınıf / {p.get('ders_id')}")
+        if p.get("node_id") and p["node_id"] not in engine.g.nodes:
+            raise HTTPException(422, f"Geçersiz node_id: {p['node_id']}")
     return {"derived": engine.process(ev.model_dump())}
 
 
+# ----------------------------------------------------------------------- öğrenci / öğretmen
 @app.get("/students/{student_id}")
 def student(student_id: str) -> dict:
     st = engine.state(student_id)
     return {
-        "student_id": st.student_id, "risk": st.risk, "current_node": st.current_node,
-        "mastery": st.mastery, "emotion": {"label": st.emotion_label, "confidence": st.emotion_conf},
+        "student_id": st.student_id, "sinif": st.sinif, "ders_id": st.ders_id,
+        "risk": st.risk, "current_node": st.current_node,
+        "mastery": dict(st.mastery),  # yalnızca dokunulan konular; diğerleri 0.5 sayılır
+        "emotion": {"label": st.emotion_label, "confidence": st.emotion_conf},
         "profile": {"w_visual": st.w_visual, "w_verbal": st.w_verbal, "w_affective": st.w_affective,
                     "mixed": st.profile_mixed},
     }
@@ -114,5 +158,5 @@ def reset(student_id: str) -> dict:
 
 
 @app.get("/teacher/overview")
-def teacher_overview() -> dict:
-    return {"students": engine.overview()}
+def teacher_overview(sinif: int | None = None, ders_id: str | None = None) -> dict:
+    return {"students": engine.overview(sinif, ders_id)}

@@ -81,6 +81,16 @@ class Engine:
         def emit(t: str, producer: str, payload: dict) -> None:
             out.append(make_event(t, sid, producer, payload, sess))
 
+        if et == "SESSION_STARTED":
+            sinif, ders_id = int(p["sinif"]), p["ders_id"]
+            node = p.get("node_id") or self.cur.first_node(sinif, ders_id)
+            if node is None:
+                return out
+            st.sinif, st.ders_id = sinif, ders_id
+            st.current_node, st.returning_to = node, None
+            emit("CONTENT_RECOMMENDED", "recommender", recommender.recommend(self.g, st))
+            return out
+
         if et == "DIAGNOSTIC_COMPLETED":
             items = self.pretest_loader(int(p.get("sinif") or st.sinif or 8))
             prof = profile.score_pretest(items, p.get("responses", {}))
@@ -159,12 +169,16 @@ class Engine:
         return out
 
     # ------------------------------------------------------------------ öğretmen paneli
-    def overview(self) -> list[dict]:
+    def overview(self, sinif: int | None = None, ders_id: str | None = None) -> list[dict]:
         rows = []
         for sid, st in self.students.items():
+            if (sinif is not None and st.sinif != sinif) or (ders_id is not None and st.ders_id != ders_id):
+                continue
             last = next((a for a in reversed(self.alerts) if a["student_id"] == sid), None)
             rows.append({
                 "student_id": sid,
+                "sinif": st.sinif,
+                "ders_id": st.ders_id,
                 "risk": st.risk,
                 "level": risk.level(st.risk),
                 "emotion": st.emotion_label if st.emotion_conf >= 0.6 else "nötr",
