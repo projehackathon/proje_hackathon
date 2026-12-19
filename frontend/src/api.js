@@ -36,7 +36,17 @@ const qs = (params) => {
 
 export const getCatalog = () => req('/catalog')
 export const getCurriculum = (sinif, dersId) => req(`/curriculum/${sinif}/${encodeURIComponent(dersId)}`)
-export const getPretest = (sinif) => req(`/pretest${qs({ sinif })}`)
+/** Ön-test: dersId verilirse o derse özel (yoksa üretilir: 202 → bekleyip tekrar dener), verilmezse sınıf bandı. */
+export async function getPretest(sinif, dersId, { onWaiting, maxTries = 30 } = {}) {
+  for (let i = 1; i <= maxTries; i++) {
+    const { status, body } = await raw(`/pretest${qs({ sinif, ders_id: dersId })}`)
+    if (status === 200) return body
+    if (status !== 202) throw new Error(`${status} ${body?.detail ?? ''}`)
+    onWaiting?.(i)
+    await new Promise((r) => setTimeout(r, body?.tekrar_dene_ms ?? 1500))
+  }
+  throw new Error('Test zamanında hazırlanamadı. Lütfen biraz sonra tekrar deneyin.')
+}
 export const getTeacherOverview = (filters = {}) => req(`/teacher/overview${qs(filters)}`)
 export const getStudent = (sid = STUDENT_ID) => req(`/students/${encodeURIComponent(sid)}`)
 export const resetStudent = (sid = STUDENT_ID) => req(`/students/${encodeURIComponent(sid)}/reset`, { method: 'POST' })

@@ -1,153 +1,118 @@
-// Konu haritası: GET /curriculum/{sinif}/{ders_id} → üniteler ve konular; GET /students/{id} → mastery.
-// Liste görünümü (MVP) + önkoşul oklarıyla basit SVG çizge.
-import { useEffect, useMemo, useState } from 'react'
+// Öğrenme yolu: GET /curriculum/{sinif}/{ders_id} → üniteler ve konular; GET /students/{id} → hâkimiyet.
+// Her ünite bir bölüm, her konu bir durak (hâkimiyet halkası). Başlık = kısa 'baslik'; altında MEB kazanımı.
+import { ArrowLeft, ClipboardCheck, FlaskConical, MapPin, Play, Sparkles } from 'lucide-react'
+import { useEffect, useState } from 'react'
 import { getCurriculum, getStudent } from '../api.js'
-import { DurumBadge, ErrorBox } from '../components.jsx'
+import { Badge, Button, Card, DurumBadge, ErrorBox, Progress, Ring, Spinner, SubjectIcon } from '../components.jsx'
+import { cx, konuAdi } from '../utils.js'
 
-function MasteryBar({ value }) {
-  const pct = Math.round((value ?? 0) * 100)
-  return (
-    <span className="mastery" title={`Hâkimiyet %${pct}`}>
-      <span className="mastery-fill" style={{ width: `${pct}%` }} />
-      <span className="mastery-text">%{pct}</span>
-    </span>
-  )
-}
-
-/** Önkoşul derinliğine göre sütunlara dizilmiş basit çizge. */
-function GraphView({ ders, mastery, current, onOpen }) {
-  const { nodes, edges, w, h } = useMemo(() => {
-    const konular = ders.uniteler.flatMap((u) => u.konular)
-    const edges = ders.uniteler.flatMap((u) => u.onkosullar).filter((e) => konular.some((k) => k.id === e.from))
-    const depth = {}
-    const d = (id, seen = new Set()) => {
-      if (depth[id] != null) return depth[id]
-      if (seen.has(id)) return 0
-      seen.add(id)
-      const pres = edges.filter((e) => e.to === id).map((e) => e.from)
-      depth[id] = pres.length ? 1 + Math.max(...pres.map((p) => d(p, seen))) : 0
-      return depth[id]
-    }
-    konular.forEach((k) => d(k.id))
-    const cols = {}
-    const nodes = konular.map((k) => {
-      const c = depth[k.id]
-      const r = (cols[c] = (cols[c] ?? -1) + 1)
-      return { ...k, x: 20 + c * 200, y: 20 + r * 74 }
-    })
-    const w = 20 + (Math.max(0, ...Object.keys(cols).map(Number)) + 1) * 200
-    const h = 20 + (Math.max(0, ...Object.values(cols)) + 1) * 74
-    return { nodes, edges, w, h }
-  }, [ders])
-  const pos = Object.fromEntries(nodes.map((n) => [n.id, n]))
-  const NW = 170, NH = 54
-
-  return (
-    <div className="graph-wrap">
-      <svg width={w} height={h} role="img" aria-label="Konu önkoşul çizgesi">
-        <defs>
-          <marker id="arrow" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="7" markerHeight="7" orient="auto">
-            <path d="M0,0 L10,5 L0,10 z" fill="currentColor" />
-          </marker>
-        </defs>
-        {edges.map((e) => {
-          const a = pos[e.from], b = pos[e.to]
-          if (!a || !b) return null
-          return (
-            <line key={`${e.from}-${e.to}`} x1={a.x + NW} y1={a.y + NH / 2} x2={b.x} y2={b.y + NH / 2}
-              className="edge" strokeWidth={1 + 2 * e.weight} markerEnd="url(#arrow)" />
-          )
-        })}
-        {nodes.map((n) => {
-          const m = mastery[n.id] ?? 0
-          return (
-            <g key={n.id} className={`gnode ${n.id === current ? 'current' : ''}`} onClick={() => onOpen(n.id, { node_id: n.id, node_name: n.ad })} tabIndex={0}
-              onKeyDown={(e) => e.key === 'Enter' && onOpen(n.id, { node_id: n.id, node_name: n.ad })}>
-              <rect x={n.x} y={n.y} width={NW} height={NH} rx="8" />
-              <rect x={n.x} y={n.y + NH - 6} width={NW * m} height="6" className="gfill" />
-              <foreignObject x={n.x + 6} y={n.y + 4} width={NW - 12} height={NH - 12}>
-                <div className="glabel">{n.lab_id ? '🧪 ' : ''}{n.ad}</div>
-              </foreignObject>
-            </g>
-          )
-        })}
-      </svg>
-    </div>
-  )
-}
-
-export default function TopicMap({ session, rec, onOpen, onBack }) {
+export default function TopicMap({ session, rec, onOpen, onPretest, onBack }) {
   const [ders, setDers] = useState(null)
   const [student, setStudent] = useState(null)
   const [error, setError] = useState(null)
-  const [view, setView] = useState('liste')
-
   const [tries, setTries] = useState(0)
+
   useEffect(() => {
     let alive = true
-    getCurriculum(session.sinif, session.ders_id)
-      .then((d) => alive && setDers(d))
-      .catch((e) => alive && setError(e))
+    getCurriculum(session.sinif, session.ders_id).then((d) => alive && setDers(d)).catch((e) => alive && setError(e))
     getStudent().then((s) => alive && setStudent(s)).catch(() => {})
     return () => { alive = false }
   }, [session.sinif, session.ders_id, tries])
 
-  const load = () => {
-    setError(null)
-    setTries((t) => t + 1)
-  }
-
   const mastery = student?.mastery ?? {}
+  const units = ders ? [...ders.uniteler].sort((a, b) => a.sira - b.sira) : []
+  const all = units.flatMap((u) => u.konular)
+  const overall = all.length ? all.reduce((a, k) => a + (mastery[k.id] ?? 0), 0) / all.length : 0
+  const current = student?.current_node
+  const open = (k) => onOpen(k.id, { node_id: k.id, node_name: konuAdi(k) })
 
   return (
-    <div className="stack">
-      <div className="toolbar">
-        <button onClick={onBack}>← Sınıf / ders seç</button>
-        <h2 style={{ margin: 0 }}>
-          {session.sinif}. sınıf · {session.ders_adi}
-        </h2>
-        {ders && <DurumBadge durum={ders.durum} />}
-        <span className="spacer" />
-        <div className="seg">
-          <button className={view === 'liste' ? 'active' : ''} onClick={() => setView('liste')}>📋 Liste</button>
-          <button className={view === 'cizge' ? 'active' : ''} onClick={() => setView('cizge')}>🕸️ Çizge</button>
+    <div className="space-y-6">
+      <button onClick={onBack} className="inline-flex items-center gap-1 text-sm font-semibold text-slate-500 hover:text-slate-800">
+        <ArrowLeft className="size-4" /> Sınıf ve ders seç
+      </button>
+
+      <Card className="p-6">
+        <div className="flex flex-wrap items-center gap-5">
+          <SubjectIcon dersId={session.ders_id} size="lg" />
+          <div className="min-w-0 flex-1">
+            <p className="text-sm font-semibold text-slate-500">{session.sinif}. sınıf</p>
+            <h1 className="text-2xl font-extrabold tracking-tight text-slate-900">{session.ders_adi}</h1>
+            <div className="mt-2 flex flex-wrap items-center gap-2">
+              {ders && <DurumBadge durum={ders.durum} />}
+              {ders && <Badge>{units.length} ünite · {all.length} konu</Badge>}
+            </div>
+          </div>
+          <div className="w-full sm:w-56">
+            <div className="mb-1 flex justify-between text-xs font-semibold text-slate-500"><span>Ders ilerlemesi</span><span>%{Math.round(overall * 100)}</span></div>
+            <Progress value={overall} />
+          </div>
         </div>
-      </div>
-      <ErrorBox error={error} onRetry={load} />
-      {rec && (
-        <div className="banner info toolbar">
-          <span>⭐ Önerilen başlangıç: <b>{rec.node_name}</b></span>
-          <span className="spacer" />
-          <button className="primary" onClick={() => onOpen(rec.node_id, rec)}>Başla →</button>
+        <div className="mt-5 grid gap-3 sm:grid-cols-2">
+          <button onClick={onPretest} className="flex items-center gap-3 rounded-xl border border-slate-200 p-4 text-left transition hover:border-accent hover:bg-accent-soft">
+            <span className="grid size-10 place-items-center rounded-lg bg-accent-soft text-accent"><ClipboardCheck className="size-5" /></span>
+            <span><span className="block font-bold text-slate-900">Seviyeni ölç</span><span className="text-sm text-slate-500">Bu derse özel 9 soruluk kısa tanı</span></span>
+          </button>
+          {rec && (
+            <button onClick={() => onOpen(rec.node_id, rec)} className="flex items-center gap-3 rounded-xl bg-accent p-4 text-left text-white shadow-sm transition hover:brightness-110">
+              <span className="grid size-10 place-items-center rounded-lg bg-white/20"><Play className="size-5" /></span>
+              <span className="min-w-0"><span className="block text-sm text-white/80">{rec.backstep ? 'Önce şunu tekrar edelim' : 'Önerilen başlangıç'}</span><span className="block truncate font-bold">{rec.node_name}</span></span>
+            </button>
+          )}
         </div>
-      )}
-      {!ders && !error && <p className="muted">Konular yükleniyor…</p>}
-      {ders?.not && <p className="muted small">ℹ️ {ders.not}</p>}
-      {ders && view === 'cizge' && (
-        <section className="card">
-          <GraphView ders={ders} mastery={mastery} current={student?.current_node} onOpen={onOpen} />
-          <p className="muted small">Oklar önkoşulları gösterir. Kalın ok = güçlü önkoşul. Alt çubuk = hâkimiyet.</p>
-        </section>
-      )}
-      {ders && view === 'liste' &&
-        [...ders.uniteler].sort((a, b) => a.sira - b.sira).map((u) => (
-          <section className="card" key={u.id}>
-            <h3>{u.sira}. {u.ad}</h3>
-            <ol className="topics">
-              {u.konular.map((k) => (
-                <li key={k.id}>
-                  <button className={`topic ${k.id === student?.current_node ? 'current' : ''}`} onClick={() => onOpen(k.id, { node_id: k.id, node_name: k.ad })}>
-                    <span className="topic-name">
-                      {k.lab_id && <span title="Sanal laboratuvar var">🧪 </span>}
-                      {k.ad}
-                    </span>
-                    <MasteryBar value={mastery[k.id]} />
-                  </button>
-                </li>
-              ))}
-            </ol>
+        {ders?.not && <p className="mt-4 flex gap-2 text-xs text-slate-500"><Sparkles className="size-4 shrink-0" />{ders.not}</p>}
+      </Card>
+
+      <ErrorBox error={error} onRetry={() => { setError(null); setTries((t) => t + 1) }} />
+      {!ders && !error && <Spinner label="Konular yükleniyor…" />}
+
+      {units.map((u) => {
+        const um = u.konular.length ? u.konular.reduce((a, k) => a + (mastery[k.id] ?? 0), 0) / u.konular.length : 0
+        return (
+          <section key={u.id} className="animate-rise">
+            <div className="mb-3 flex items-end justify-between gap-4">
+              <div>
+                <p className="text-xs font-bold uppercase tracking-wider text-accent">Ünite {u.sira}</p>
+                <h2 className="text-xl font-bold text-slate-900">{u.ad}</h2>
+              </div>
+              <span className="text-sm font-semibold text-slate-500">%{Math.round(um * 100)}</span>
+            </div>
+            <Card className="p-2 sm:p-3">
+              <ol className="relative">
+                {u.konular.map((k, i) => {
+                  const m = mastery[k.id] ?? 0
+                  const here = k.id === current
+                  return (
+                    <li key={k.id} className="relative">
+                      {i < u.konular.length - 1 && <span className="absolute left-[34px] top-[52px] h-[calc(100%-36px)] w-0.5 bg-slate-200" aria-hidden />}
+                      <button onClick={() => open(k)}
+                        className={cx('group flex w-full items-start gap-4 rounded-xl p-3 text-left transition hover:bg-slate-50', here && 'bg-accent-soft hover:bg-accent-soft')}>
+                        <Ring value={m} size={44}>
+                          <span className={cx('text-sm font-extrabold', m >= 0.7 ? 'text-accent' : 'text-slate-500')}>{i + 1}</span>
+                        </Ring>
+                        <span className="min-w-0 flex-1 pt-0.5">
+                          <span className="flex flex-wrap items-center gap-2">
+                            <span className="font-bold text-slate-900 group-hover:text-accent-ink">{konuAdi(k)}</span>
+                            {k.lab_id && <Badge tone="green"><FlaskConical className="size-3" />Deney</Badge>}
+                            {here && <Badge tone="accent"><MapPin className="size-3" />Buradasın</Badge>}
+                          </span>
+                          {k.baslik && <span className="mt-0.5 line-clamp-2 block text-sm text-slate-500">{k.ad}</span>}
+                        </span>
+                        <span className="hidden pt-2 text-xs font-semibold text-slate-400 sm:block">%{Math.round(m * 100)}</span>
+                      </button>
+                    </li>
+                  )
+                })}
+              </ol>
+            </Card>
           </section>
-        ))}
+        )
+      })}
+      {ders && (
+        <div className="flex justify-center pb-4">
+          <Button variant="secondary" onClick={onBack}><ArrowLeft className="size-4" />Başka ders seç</Button>
+        </div>
+      )}
     </div>
   )
 }

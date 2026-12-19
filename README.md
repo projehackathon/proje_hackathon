@@ -39,4 +39,4 @@ Tarayıcıda **Geliştirici paneli → ▶ Demo senaryosunu oynat** düğmesi t�
 ## API
 Hedef API ve örnek yanıtlar: **[contracts/api.md](contracts/api.md)** (tek doğru kaynak). Kişi 1'in PR-1'i girene kadar backend eski uçları (`/graph`, `/content/n03` …) sunar.
 
-Ayrıntılı tasarım: [docs/TASARIM.md](docs/TASARIM.md) · Kaynaklar: [docs/KAYNAKLAR.md](docs/KAYNAKLAR.md)
+Kalite ve arayüz iyileştirmeleri: [docs/IYILESTIRMELER.md](docs/IYILESTIRMELER.md) · Ayrıntılı tasarım: [docs/TASARIM.md](docs/TASARIM.md) · Kaynaklar: [docs/KAYNAKLAR.md](docs/KAYNAKLAR.md)
