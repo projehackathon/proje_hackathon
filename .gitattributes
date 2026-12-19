@@ -1,0 +1,9 @@
+# Tüm metin dosyaları depoda LF satır sonuyla tutulur (Windows/Mac karışık ekipte sahte çakışmayı önler)
+* text=auto eol=lf
+
+# İkili dosyalar
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.pdf binary
+*.ico binary
