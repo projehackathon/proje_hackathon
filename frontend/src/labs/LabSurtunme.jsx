@@ -29,12 +29,12 @@ function Graph({ points, marker, xLabel }) {
   const X = (x) => L + ((x - x0) / (x1 - x0)) * (W - L - R), Y = (y) => T + (1 - y / y1) * (H - T - B)
   return (
     <svg viewBox={`0 0 ${W} ${H}`} role="img" aria-label="Sürtünme kuvveti grafiği" style={{ width: '100%', height: 'auto' }}>
-      <line x1={L} x2={W - R} y1={Y(0)} y2={Y(0)} stroke="rgba(255,255,255,.25)" />
-      <polyline fill="none" stroke="#f59e0b" strokeWidth="2.5" points={points.map((p) => `${X(p.x)},${Y(p.y)}`).join(' ')} />
-      <line x1={X(marker.x)} x2={X(marker.x)} y1={T} y2={H - B} stroke="#818cf8" strokeDasharray="3 3" />
-      <circle cx={X(marker.x)} cy={Y(marker.y)} r="5" fill="#818cf8" />
-      <text x={W / 2} y={H - 5} textAnchor="middle" fontSize="10" fill="rgba(255,255,255,.7)">{xLabel}</text>
-      <text x="4" y="12" fontSize="10" fill="rgba(255,255,255,.7)">f (N)</text>
+      <line x1={L} x2={W - R} y1={Y(0)} y2={Y(0)} stroke="#D6D3D1" />
+      <polyline fill="none" stroke="#B45309" strokeWidth="2.5" points={points.map((p) => `${X(p.x)},${Y(p.y)}`).join(' ')} />
+      <line x1={X(marker.x)} x2={X(marker.x)} y1={T} y2={H - B} stroke="#1C1917" strokeDasharray="3 3" />
+      <circle cx={X(marker.x)} cy={Y(marker.y)} r="5" fill="#1C1917" />
+      <text x={W / 2} y={H - 5} textAnchor="middle" fontSize="10" fill="#57534E">{xLabel}</text>
+      <text x="4" y="12" fontSize="10" fill="#57534E">f (N)</text>
     </svg>
   )
 }
@@ -145,7 +145,7 @@ export default function LabSurtunme({ onBack, onDone, onReward }) {
         ? <label>Eğim açısı: <b>{angle}°</b><input type="range" min="0" max="60" step="0.5" value={angle} onChange={(e) => update({ angle: +e.target.value })} /></label>
         : <label>Uygulanan kuvvet: <b>{F} N</b><input type="range" min="0" max="80" step="1" value={F} onChange={(e) => update({ F: +e.target.value })} /></label>}
       <div className="ls-kv">
-        <div><span>Durum</span><b style={{ color: res.state === 'durgun' ? '#4ade80' : '#fb923c' }}>{res.state === 'durgun' ? 'Durgun' : 'Kayıyor'}</b></div>
+        <div><span>Durum</span><b style={{ color: res.state === 'durgun' ? '#15803D' : '#C2410C' }}>{res.state === 'durgun' ? 'Durgun' : 'Kayıyor'}</b></div>
         <div><span>Normal kuvvet N</span><b>{f1(res.N)} N</b></div>
         <div><span>Sürtünme f</span><b>{f1(res.friction)} N</b></div>
         <div><span>Azami statik</span><b>{f1(res.fsMax)} N</b></div>

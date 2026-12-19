@@ -212,7 +212,7 @@ export default function LabKaldirma({ nodeId = null, reportEvents, onDerived, on
               </div>
               <div className="telemetry-box">
                 <small>Batan Hacim</small>
-                <strong style={{ color: '#fbbf24' }}>%{Math.round(subRatio * 100)}</strong>
+                <strong style={{ color: '#B45309' }}>%{Math.round(subRatio * 100)}</strong>
               </div>
             </div>
 

@@ -1,5 +1,5 @@
 // Bağımlılıksız inline SVG grafikler (çizgi, radar, çubuk). Responsive: viewBox + width:100%.
-const GRID = 'rgba(255,255,255,.12)', TEXT = 'rgba(255,255,255,.65)'
+const GRID = '#E7E5E4', TEXT = '#57534E'
 
 /** series: [{ name, color, values:number[] }], labels: x etiketleri (aynı uzunlukta). */
 export function LineChart({ series, labels, min = 0, max = 100, unit = '', height = 220, label }) {
@@ -31,7 +31,7 @@ export function Legend({ items }) {
 }
 
 /** axes: [{ label, value (0-100) }] */
-export function RadarChart({ axes, color = '#6366f1', size = 260, label }) {
+export function RadarChart({ axes, color = '#1F5F5B', size = 260, label }) {
   const c = size / 2, R = size / 2 - 38, n = axes.length
   const pt = (i, r) => [c + r * Math.sin((2 * Math.PI * i) / n), c - r * Math.cos((2 * Math.PI * i) / n)]
   const poly = (r) => axes.map((_, i) => pt(i, r).join(',')).join(' ')
@@ -49,13 +49,13 @@ export function RadarChart({ axes, color = '#6366f1', size = 260, label }) {
 }
 
 /** items: [{ name, pct }] yatay çubuklar */
-export function BarChart({ items, color = '#22c55e', label }) {
+export function BarChart({ items, color = '#1F6B48', label }) {
   return (
     <div role="img" aria-label={label} className="bar-chart">
       {items.map((it) => (
         <div key={it.name} className="bar-row">
           <span className="bar-name">{it.name}</span>
-          <span className="bar-track"><span className="bar-fill" style={{ width: `${it.pct}%`, background: it.pct < 50 ? '#f59e0b' : color }} /></span>
+          <span className="bar-track"><span className="bar-fill" style={{ width: `${it.pct}%`, background: it.pct < 50 ? '#B45309' : color }} /></span>
           <b>%{it.pct}</b>
         </div>
       ))}

@@ -197,7 +197,7 @@ export default function LabOptik({ nodeId = null, onDerived, onDone, onBack, onR
             <div className="telemetry-strip">
               <div className="telemetry-box">
                 <small>Geliş (θ₁)</small>
-                <strong style={{ color: '#fda4af' }}>{vars.aci}°</strong>
+                <strong style={{ color: '#9A3F52' }}>{vars.aci}°</strong>
               </div>
               <div className="telemetry-box">
                 <small>Kırılma (θ₂)</small>
@@ -205,7 +205,7 @@ export default function LabOptik({ nodeId = null, onDerived, onDone, onBack, onR
               </div>
               <div className="telemetry-box">
                 <small>İndis (n)</small>
-                <strong style={{ color: '#c4b5fd' }}>{med.n}</strong>
+                <strong style={{ color: '#25567B' }}>{med.n}</strong>
               </div>
             </div>
 

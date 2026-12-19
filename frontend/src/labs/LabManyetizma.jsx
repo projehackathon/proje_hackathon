@@ -203,7 +203,7 @@ export default function LabManyetizma({ nodeId = null, reportEvents, onDerived, 
             <div className="telemetry-strip">
               <div className="telemetry-box">
                 <small>Etkileşim</small>
-                <strong style={{ color: attract ? '#34d399' : '#fb7185' }}>
+                <strong style={{ color: attract ? '#15803D' : '#991B1B' }}>
                   {attract ? 'Çekme' : 'İtme'}
                 </strong>
               </div>

@@ -3,6 +3,7 @@ import { motion } from 'framer-motion'
 import { GraduationCap, Heart, Presentation } from 'lucide-react'
 import { useState } from 'react'
 import { useAuth } from '../auth/useAuth.js'
+import KitabimLogo from '../components/KitabimLogo.jsx'
 import { ROLES } from '../data/demoAccounts.js'
 import { authService } from '../services/authService.js'
 
@@ -21,7 +22,13 @@ export default function Login({ go }) {
   return (
     <div className="login-wrap">
       <motion.div className="login-card" initial={{ opacity: 0, y: 14 }} animate={{ opacity: 1, y: 0 }}>
-        <div className="login-brand"><span className="brand-mark" aria-hidden="true">K</span><h1>Kitabım</h1></div>
+        <div className="login-brand">
+          <span className="brand-mark lg" aria-hidden="true"><KitabimLogo size={42} /></span>
+          <div className="login-brand-text">
+            <h1>Kitabım</h1>
+            <small>AKILLI ÖĞRENME &amp; SANAL LABORATUVAR</small>
+          </div>
+        </div>
         <p className="muted">Kim olarak devam edeceksin?</p>
 
         <div className="role-tabs" role="tablist" aria-label="Rol seçimi">

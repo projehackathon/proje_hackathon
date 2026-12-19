@@ -159,7 +159,7 @@ export default function LabBasitMakineler({ nodeId = null, onDerived, onDone, on
             <div className="telemetry-strip">
               <div className="telemetry-box">
                 <small>Kuvvet Kazancı</small>
-                <strong style={{ color: '#34d399' }}>{ma.toFixed(2)}×</strong>
+                <strong style={{ color: '#15803D' }}>{ma.toFixed(2)}×</strong>
               </div>
               <div className="telemetry-box">
                 <small>Gerekli Kuvvet</small>

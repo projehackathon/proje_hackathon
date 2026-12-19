@@ -191,7 +191,7 @@ export default function LabMatematik({ nodeId = null, onDerived, onDone, onBack,
               </div>
               <div className="telemetry-box">
                 <small>Eğim f&apos;(x)</small>
-                <strong style={{ color: '#f472b6' }}>{slope.toFixed(2)}</strong>
+                <strong style={{ color: '#9A3F52' }}>{slope.toFixed(2)}</strong>
               </div>
             </div>
 

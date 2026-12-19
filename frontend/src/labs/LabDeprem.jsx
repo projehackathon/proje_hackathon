@@ -208,11 +208,11 @@ export default function LabDeprem({ nodeId = null, reportEvents, onDerived, onDo
             <div className="telemetry-strip">
               <div className="telemetry-box">
                 <small>Büyüklük</small>
-                <strong style={{ color: '#fb7185' }}>Mw {vars.buyukluk.toFixed(1)}</strong>
+                <strong style={{ color: '#991B1B' }}>Mw {vars.buyukluk.toFixed(1)}</strong>
               </div>
               <div className="telemetry-box">
                 <small>Yapı Riski</small>
-                <strong style={{ fontSize: '0.96em', color: vars.bina === 'izolator' ? '#34d399' : '#fbbf24' }}>{risk}</strong>
+                <strong style={{ fontSize: '0.96em', color: vars.bina === 'izolator' ? '#15803D' : '#B45309' }}>{risk}</strong>
               </div>
             </div>
 

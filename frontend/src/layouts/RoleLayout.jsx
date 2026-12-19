@@ -1,6 +1,7 @@
 // Veli ve öğretmen için ortak kabuk: üst çubuk, rol rozeti, menü, çıkış.
 import { LogOut, Repeat } from 'lucide-react'
 import { useAuth } from '../auth/useAuth.js'
+import KitabimLogo from '../components/KitabimLogo.jsx'
 import { ROLES } from '../data/demoAccounts.js'
 
 export default function RoleLayout({ nav = [], active, onNav, children }) {
@@ -8,7 +9,7 @@ export default function RoleLayout({ nav = [], active, onNav, children }) {
   return (
     <div className="role-shell">
       <header className="role-bar">
-        <span className="brand-mark" aria-hidden="true">K</span>
+        <span className="brand-mark" aria-hidden="true"><KitabimLogo size={38} /></span>
         <strong>Kitabım</strong>
         <span className="pill lab-pill">{ROLES[role].label} paneli</span>
         <nav className="role-nav" aria-label="Panel menüsü">

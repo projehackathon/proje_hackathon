@@ -3,16 +3,16 @@ import { AnimatePresence, motion } from 'framer-motion'
 import { Flame, Lightbulb, Sparkles } from 'lucide-react'
 
 const SPARKS = [
-  { x: -90, y: -70, c: '#38bdf8' },
-  { x: -45, y: -95, c: '#34d399' },
-  { x: 0, y: -105, c: '#fde047' },
-  { x: 50, y: -90, c: '#a78bfa' },
-  { x: 95, y: -65, c: '#38bdf8' },
-  { x: -80, y: 20, c: '#fb923c' },
-  { x: 85, y: 25, c: '#34d399' },
-  { x: -35, y: -45, c: '#f472b6' },
-  { x: 40, y: -50, c: '#fde047' },
-  { x: 15, y: -75, c: '#38bdf8' },
+  { x: -90, y: -70, c: '#25567B' },
+  { x: -45, y: -95, c: '#1F6B48' },
+  { x: 0, y: -105, c: '#B45309' },
+  { x: 50, y: -90, c: '#7C4F2B' },
+  { x: 95, y: -65, c: '#1F5F5B' },
+  { x: -80, y: 20, c: '#C2410C' },
+  { x: 85, y: 25, c: '#1F6B48' },
+  { x: -35, y: -45, c: '#A63A2B' },
+  { x: 40, y: -50, c: '#B45309' },
+  { x: 15, y: -75, c: '#25567B' },
 ]
 
 /** SVG animasyonlu ilerleme halkası (Ders ve Ön-Test için). */
@@ -24,7 +24,7 @@ export function ProgressRing({ value, total, size = 48 }) {
   return (
     <div className="progress-ring" style={{ width: size, height: size }} aria-label={`Adım ${value} / ${total}`}>
       <svg width={size} height={size} viewBox={`0 0 ${size} ${size}`}>
-        <circle cx={size / 2} cy={size / 2} r={r} fill="none" stroke="rgba(148,163,184,0.18)" strokeWidth="4" />
+        <circle cx={size / 2} cy={size / 2} r={r} fill="none" stroke="#E7E5E4" strokeWidth="4" />
         <motion.circle
           cx={size / 2}
           cy={size / 2}
@@ -41,8 +41,8 @@ export function ProgressRing({ value, total, size = 48 }) {
         />
         <defs>
           <linearGradient id="mgRingGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-            <stop offset="0%" stopColor="#38bdf8" />
-            <stop offset="100%" stopColor="#34d399" />
+            <stop offset="0%" stopColor="var(--subject-accent, #1F5F5B)" />
+            <stop offset="100%" stopColor="#1F6B48" />
           </linearGradient>
         </defs>
       </svg>
@@ -76,16 +76,30 @@ export function SparkleBurst({ trigger }) {
 }
 
 /** Canlı XP ve art arda doğru (seri) çipi. */
-export function StreakBar({ xp, streak }) {
+export function StreakBar({ xp, streak, compact = false }) {
+  if (compact) {
+    return (
+      <div className="toolbar" style={{ gap: 10 }}>
+        <span className="small muted tabular-nums" style={{ display: 'inline-flex', alignItems: 'center', gap: 4 }}>
+          <Sparkles size={13} color="#92400E" />
+          {xp} XP
+        </span>
+        <span className="small tabular-nums" style={{ display: 'inline-flex', alignItems: 'center', gap: 4, color: streak > 0 ? 'var(--accent-streak)' : 'var(--text-muted)' }}>
+          <Flame size={13} color={streak > 0 ? 'var(--accent-streak)' : 'var(--text-muted)'} />
+          {streak} seri
+        </span>
+      </div>
+    )
+  }
   return (
     <div className="toolbar" style={{ gap: 8 }}>
       <motion.span key={`xp-${xp}`} className="pill" initial={{ scale: 0.92 }} animate={{ scale: 1 }}>
-        <Sparkles size={14} color="#fde68a" />
-        <span className="mono" style={{ color: '#fde68a' }}>{xp} XP</span>
+        <Sparkles size={14} color="#92400E" />
+        <span className="tabular-nums" style={{ color: 'var(--text-primary)' }}>{xp} XP</span>
       </motion.span>
       <motion.span key={`st-${streak}`} className="pill" initial={{ scale: 0.92 }} animate={{ scale: 1 }}>
-        <Flame size={14} color={streak > 0 ? '#fb923c' : '#64748b'} />
-        <span className="mono" style={{ color: streak > 0 ? '#fb923c' : 'var(--muted)' }}>{streak} seri</span>
+        <Flame size={14} color={streak > 0 ? 'var(--accent-streak)' : 'var(--text-muted)'} />
+        <span className="tabular-nums" style={{ color: streak > 0 ? 'var(--accent-streak)' : 'var(--text-muted)' }}>{streak} seri</span>
       </motion.span>
     </div>
   )

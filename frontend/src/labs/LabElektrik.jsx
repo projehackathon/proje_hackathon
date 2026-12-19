@@ -223,11 +223,11 @@ export default function LabElektrik({ nodeId = null, onDerived, onDone, onBack, 
               </div>
               <div className="telemetry-box">
                 <small>Eşdeğer R</small>
-                <strong style={{ color: '#c4b5fd' }}>{rEq.toFixed(1)} Ω</strong>
+                <strong style={{ color: '#25567B' }}>{rEq.toFixed(1)} Ω</strong>
               </div>
               <div className="telemetry-box">
                 <small>Güç (P)</small>
-                <strong style={{ color: '#fde68a' }}>{P.toFixed(1)} W</strong>
+                <strong style={{ color: '#B45309' }}>{P.toFixed(1)} W</strong>
               </div>
             </div>
 

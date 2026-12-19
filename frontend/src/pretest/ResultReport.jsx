@@ -6,7 +6,7 @@ import { CHANNELS } from './bank/index.js'
 import { optionAlt } from './svg/optionAlt.js'
 
 const ICON = { visual: Eye, audio: Ear, verbal: MessageSquareText }
-const COLOR = { visual: '#6366f1', audio: '#f59e0b', verbal: '#22c55e' }
+const COLOR = { visual: '#25567B', audio: '#B45309', verbal: '#1F6B48' }
 const FLU = { Akıcı: 'hızlı ve rahat', Dengeli: 'dengeli', Temkinli: 'düşünerek ve temkinli' }
 
 export default function ResultReport({ result, questions, grade, onRetry, onLearn }) {

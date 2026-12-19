@@ -172,7 +172,7 @@ export default function LabOlasilik({ nodeId = null, onDerived, onDone, onBack, 
               </div>
               <div className="telemetry-box">
                 <small>Sağ Olasılık p</small>
-                <strong style={{ color: '#fde68a' }}>{Math.round(vars.pSag * 100)}%</strong>
+                <strong style={{ color: '#25567B' }}>{Math.round(vars.pSag * 100)}%</strong>
               </div>
             </div>
 

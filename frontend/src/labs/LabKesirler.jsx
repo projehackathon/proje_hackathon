@@ -238,7 +238,7 @@ export default function LabKesirler({ nodeId = null, reportEvents, onDerived, on
             <div className="telemetry-strip">
               <div className="telemetry-box">
                 <small>Denk Kesir</small>
-                <strong style={{ color: '#34d399' }}>
+                <strong style={{ color: '#15803D' }}>
                   {vars.pay * vars.carpan}/{vars.payda * vars.carpan}
                 </strong>
               </div>
@@ -248,7 +248,7 @@ export default function LabKesirler({ nodeId = null, reportEvents, onDerived, on
               </div>
               <div className="telemetry-box">
                 <small>Yüzde</small>
-                <strong style={{ color: '#fbbf24' }}>%{Math.round(val * 100)}</strong>
+                <strong style={{ color: '#B45309' }}>%{Math.round(val * 100)}</strong>
               </div>
             </div>
 

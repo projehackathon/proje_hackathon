@@ -1,49 +1,15 @@
-// Ana Sayfa: İlkokul (1–4), Ortaokul (5–8) ve Lise (9–12) üç ayrı geniş bölümde; seçilen sınıfın dersleri ferah kartlarda.
-import { useEffect, useState } from 'react'
+// Öğrenci Ana Sayfası: sade Hero (sınıf seçimi dahil), kompakt ders filtreleme ve SubjectArtwork'lü ders kartları.
+import { useEffect, useMemo, useState } from 'react'
 import { AnimatePresence, motion } from 'framer-motion'
-import {
-  ArrowRight,
-  Atom,
-  BookOpen,
-  Calculator,
-  Compass,
-  Cpu,
-  FlaskConical,
-  Globe,
-  HeartHandshake,
-  Landmark,
-  Microscope,
-  Music,
-  Palette,
-} from 'lucide-react'
+import { ArrowRight, FlaskConical, Search, X } from 'lucide-react'
 import { STUDENT_ID, getCatalog, pick, postEvent } from '../api.js'
-import { DurumBadge, ErrorBox } from '../components.jsx'
-import GradePicker from '../components/GradePicker.jsx'
+import { ErrorBox } from '../components.jsx'
 import ComingSoon from '../components/ComingSoon.jsx'
+import GradePicker from '../components/GradePicker.jsx'
+import SubjectArtwork from '../components/subjects/SubjectArtwork.jsx'
 import { labsForSubject } from '../labs/index.js'
+import { subjectVars } from '../theme/subjects.js'
 import { tierLabel } from '../utils/grade.js'
-
-const SUBJECT_ICON = {
-  turkce: BookOpen,
-  edebiyat: BookOpen,
-  matematik: Calculator,
-  fen: Microscope,
-  fizik: Atom,
-  kimya: FlaskConical,
-  biyoloji: Microscope,
-  bilisim: Cpu,
-  teknoloji: Cpu,
-  ingilizce: Globe,
-  sosyal: Compass,
-  cografya: Compass,
-  tarih: Landmark,
-  inkilap: Landmark,
-  felsefe: Compass,
-  muzik: Music,
-  gorsel_sanatlar: Palette,
-  hayat_bilgisi: HeartHandshake,
-  rehberlik: HeartHandshake,
-}
 
 const kademeOf = (s) => (s <= 4 ? 'ilkokul' : s <= 8 ? 'ortaokul' : 'lise')
 
@@ -54,6 +20,8 @@ export default function Select({ onStart, onKademe, onPretest, onOpenLabHub, ini
   const sinif = initialSinif ?? 8 // sınıf öğrencinin profilinden gelir; değişiklik onGradeChange ile üstte yapılır
   const [starting, setStarting] = useState(null)
   const [tries, setTries] = useState(0)
+  const [query, setQuery] = useState('')
+  const [labFilter, setLabFilter] = useState('all') // all | lab
 
   useEffect(() => {
     let alive = true
@@ -79,6 +47,18 @@ export default function Select({ onStart, onKademe, onPretest, onOpenLabHub, ini
 
   const secili = sinif ? byGrade[sinif] : null
 
+  const filteredDersler = useMemo(() => {
+    const list = secili?.dersler ?? []
+    const q = query.trim().toLocaleLowerCase('tr')
+    return list.filter((d) => {
+      if (labFilter === 'lab' && labsForSubject(d.ders_id).length === 0) return false
+      if (q && !d.ders_adi.toLocaleLowerCase('tr').includes(q)) return false
+      return true
+    })
+  }, [secili, query, labFilter])
+
+  const hasDraft = (secili?.dersler ?? []).some((d) => d.durum === 'taslak_llm')
+
   function chooseSinif(s) {
     onKademe?.(s.kademe)
     onGradeChange?.(s.sinif)
@@ -103,105 +83,187 @@ export default function Select({ onStart, onKademe, onPretest, onOpenLabHub, ini
 
   return (
     <div className="stack">
-      <section className="hero-banner">
-        <div>
-          <h1>Hoş geldin, {STUDENT_ID}</h1>
-          <p>
-            Kademeni ve sınıfını seç, müfredat haritasında kendi hızında ilerle. Fen, Kimya, Fizik, Matematik ve Biyoloji
-            konularını etkileşimli 60 FPS sanal laboratuvarlarla deneyimle.
-          </p>
+      {/* Kompakt Hero + Entegre Sınıf Rozeti */}
+      <section className="hero-banner home-hero">
+        <div className="home-hero-main">
+          <div className="home-hero-copy">
+            <div className="home-grade-row">
+              <span className="pill home-grade-pill">
+                <strong>{sinif}. sınıf</strong> · {tierLabel(sinif)}
+              </span>
+              <button
+                type="button"
+                className="home-grade-btn"
+                onClick={() => setChanging((v) => !v)}
+              >
+                {changing ? 'Kapat' : 'Sınıfımı değiştir'}
+              </button>
+            </div>
+            <h1>Hoş geldin, {STUDENT_ID}</h1>
+            <p>
+              Derslerini ve konularını kendi hızında keşfet; etkileşimli sanal laboratuvarlarla
+              kavramları deneyerek pekiştir.
+            </p>
+          </div>
+          <div className="hero-actions">
+            {onOpenLabHub && (
+              <button className="primary" onClick={onOpenLabHub}>
+                <FlaskConical size={16} /> Sanal Laboratuvar
+              </button>
+            )}
+            {onPretest && (
+              <button className="ghost" onClick={onPretest}>
+                Ön-Testi Çöz <ArrowRight size={15} />
+              </button>
+            )}
+          </div>
         </div>
-        <div className="hero-actions">
-          {onOpenLabHub && (
-            <button className="primary" onClick={onOpenLabHub}>
-              <FlaskConical size={17} /> Sanal Laboratuvar
-            </button>
-          )}
-          {onPretest && (
-            <button className="ghost" onClick={onPretest}>
-              Ön-Testi Çöz <ArrowRight size={16} />
-            </button>
-          )}
-        </div>
+        {changing && (
+          <div className="home-grade-drawer">
+            <GradePicker
+              value={sinif}
+              onChange={(g) => {
+                chooseSinif(byGrade[g])
+                setChanging(false)
+              }}
+            />
+          </div>
+        )}
       </section>
 
       <ErrorBox error={error} onRetry={catalog ? null : load} />
-
-      {/* Öğrencinin sınıfı profilinden gelir; yalnızca o sınıfın dersleri gösterilir */}
-      <section className="card grade-banner">
-        <div className="toolbar">
-          <div>
-            <strong>{sinif}. sınıf</strong> <span className="muted">· {tierLabel(sinif)}</span>
-          </div>
-          <span className="spacer" />
-          <button className="ghost" onClick={() => setChanging((v) => !v)}>{changing ? 'Kapat' : 'Sınıfımı değiştir'}</button>
-        </div>
-        {changing && (
-          <GradePicker value={sinif} onChange={(g) => { chooseSinif(byGrade[g]); setChanging(false) }} />
-        )}
-      </section>
 
       {/* Seçili Sınıfın Dersleri */}
       <AnimatePresence mode="wait">
         {secili && (
           <motion.section
             key={secili.sinif}
-            className="card"
-            initial={{ opacity: 0, y: 12 }}
+            className="home-courses-section"
+            initial={{ opacity: 0, y: 10 }}
             animate={{ opacity: 1, y: 0 }}
-            exit={{ opacity: 0, y: -8 }}
-            transition={{ duration: 0.22 }}
+            exit={{ opacity: 0, y: -6 }}
+            transition={{ duration: 0.2 }}
           >
-            <div className="section-head">
-              <h2>{secili.sinif}. Sınıf Dersleri</h2>
-              <div className="toolbar">
-                <span className="pill">{secili.dersler.length} ders</span>
-                {!catalog && !error && <span className="muted small">Katalog yükleniyor…</span>}
+            <div className="home-courses-head">
+              <div className="home-courses-title">
+                <h2>{secili.sinif}. Sınıf Dersleri</h2>
+                <span className="pill tabular-nums">{secili.dersler.length} ders</span>
+                {!catalog && !error && <span className="muted small">Yükleniyor…</span>}
               </div>
+
+              {secili.dersler.length > 0 && (
+                <div className="home-courses-controls">
+                  <div className="home-search-wrap">
+                    <Search size={14} className="home-search-icon" aria-hidden="true" />
+                    <input
+                      type="search"
+                      className="home-search-input"
+                      placeholder="Ders ara…"
+                      aria-label="Ders ara"
+                      value={query}
+                      onChange={(e) => setQuery(e.target.value)}
+                    />
+                    {query && (
+                      <button
+                        type="button"
+                        className="home-search-clear"
+                        aria-label="Aramayı temizle"
+                        onClick={() => setQuery('')}
+                      >
+                        <X size={12} />
+                      </button>
+                    )}
+                  </div>
+                  <div className="seg home-seg" role="tablist" aria-label="Ders filtresi">
+                    <button
+                      type="button"
+                      className={labFilter === 'all' ? 'active' : ''}
+                      onClick={() => setLabFilter('all')}
+                    >
+                      Tümü
+                    </button>
+                    <button
+                      type="button"
+                      className={labFilter === 'lab' ? 'active' : ''}
+                      onClick={() => setLabFilter('lab')}
+                    >
+                      Sanal Lablı
+                    </button>
+                  </div>
+                </div>
+              )}
             </div>
+
+            {hasDraft && (
+              <p className="home-draft-note">
+                İçeriklerin bir kısmı YZ taslağı olarak hazırlanmıştır.
+              </p>
+            )}
 
             {secili.dersler.length === 0 ? (
               <ComingSoon grade={secili.sinif} title="Dersler" preview={['Türkçe', 'Matematik', 'Fen / Hayat Bilgisi']} />
+            ) : filteredDersler.length === 0 ? (
+              <div className="card center stack-sm" style={{ padding: '32px 20px' }}>
+                <p className="muted" style={{ margin: 0 }}>
+                  Arama veya filtreyle eşleşen ders bulunamadı.
+                </p>
+                <button
+                  className="ghost"
+                  onClick={() => {
+                    setQuery('')
+                    setLabFilter('all')
+                  }}
+                >
+                  Filtreyi Temizle
+                </button>
+              </div>
             ) : (
               <div className="subjects-grid">
-                {secili.dersler.map((d, idx) => {
-                  const Icon = SUBJECT_ICON[d.ders_id] ?? BookOpen
+                {filteredDersler.map((d, idx) => {
                   const matchingLabs = labsForSubject(d.ders_id)
+                  const progressPct = typeof d.ilerleme === 'number' && d.ilerleme > 0 ? Math.min(100, d.ilerleme) : 0
                   return (
                     <motion.button
                       key={d.ders_id}
-                      className="subject-card"
+                      className="subject-card group"
+                      style={subjectVars(d.ders_id)}
                       onClick={() => chooseDers(d)}
                       disabled={!!starting}
-                      initial={{ opacity: 0, y: 10 }}
+                      initial={{ opacity: 0, y: 8 }}
                       animate={{ opacity: 1, y: 0 }}
-                      transition={{ delay: Math.min(idx * 0.03, 0.28) }}
-                      whileHover={{ y: -3 }}
-                      whileTap={{ scale: 0.99 }}
+                      transition={{ delay: Math.min(idx * 0.02, 0.2) }}
                     >
-                      <div className="subject-top">
-                        <span className="subject-icon">
-                          <Icon size={21} />
-                        </span>
-                        <div className="toolbar" style={{ gap: 6 }}>
-                          {matchingLabs.length > 0 && (
-                            <span className="pill lab-pill">
-                              <FlaskConical size={12} /> {matchingLabs.length} Lab
+                      <SubjectArtwork
+                        dersId={d.ders_id}
+                        dersName={d.ders_adi}
+                        coverImage={d.coverImage}
+                        badges={
+                          matchingLabs.length > 0 ? (
+                            <span className="subject-lab-badge">
+                              <FlaskConical size={11} /> {matchingLabs.length} Lab
                             </span>
-                          )}
-                          <DurumBadge durum={d.durum} />
-                        </div>
+                          ) : null
+                        }
+                      />
+                      <div className="subject-body">
+                        <strong>{d.ders_adi}</strong>
                       </div>
-                      <strong>{d.ders_adi}</strong>
                       <div className="subject-foot">
-                        <span>
+                        <span className="tabular-nums">
                           {d.unite_sayisi ?? '?'} ünite · {d.konu_sayisi ?? '?'} konu
                         </span>
-                        <span style={{ color: 'var(--primary)', display: 'inline-flex', alignItems: 'center', gap: 4 }}>
+                        <span className="subject-go-link">
                           {starting === d.ders_id ? 'Açılıyor…' : 'İlerle'}
-                          <ArrowRight size={14} />
+                          <ArrowRight size={13} />
                         </span>
                       </div>
+                      {progressPct > 0 && (
+                        <span
+                          className="subject-progress-bar"
+                          style={{ width: `${progressPct}%` }}
+                          aria-hidden="true"
+                        />
+                      )}
                     </motion.button>
                   )
                 })}

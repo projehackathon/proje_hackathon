@@ -130,7 +130,7 @@ export default function LabDalgalar({ nodeId = null, onDerived, onDone, onBack, 
             <div className="telemetry-strip">
               <div className="telemetry-box">
                 <small>Dalga Boyu λ</small>
-                <strong style={{ color: '#6ee7b7' }}>{lambda.toFixed(2)} m</strong>
+                <strong style={{ color: '#1F5F5B' }}>{lambda.toFixed(2)} m</strong>
               </div>
               <div className="telemetry-box">
                 <small>Periyot T</small>

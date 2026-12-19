@@ -7,6 +7,7 @@ import { ErrorBox, LlmBadge, RiskBadge } from '../components.jsx'
 import { HintDrawer, ProgressRing, SparkleBurst, StreakBar } from '../components/Gamification.jsx'
 import LabRunner from '../labs/LabRunner.jsx'
 import { getLab, getLabMeta, labForTopic } from '../labs/index.js'
+import { subjectVars } from '../theme/subjects.js'
 import Chat from './Chat.jsx'
 
 const TYPE_LABEL = {
@@ -78,7 +79,7 @@ function SummaryCard({ type, content, nodeId, onDerived, onNext, onReward }) {
   return (
     <div className="stack">
       {type === 'video' && content.video && (
-        <a href={content.video} target="_blank" rel="noreferrer" style={{ color: 'var(--primary)' }}>
+        <a href={content.video} target="_blank" rel="noreferrer" style={{ color: 'var(--subject-accent, var(--primary))' }}>
           Videoyu yeni sekmede aç
         </a>
       )}
@@ -142,25 +143,28 @@ function QuestionCard({ q, nodeId, onDerived, onNext, onReward, onSparkle }) {
 
   const correct = chosen && chosen === q.dogru
   return (
-    <div className="stack">
+    <div className="stack-sm">
       <p className="soru">{q.soru}</p>
       <div className="options">
         {Object.entries(q.secenekler).map(([k, v]) => {
           const isPicked = chosen === k
-          const stateCls = chosen ? (k === q.dogru ? 'ok' : isPicked ? 'bad' : '') : ''
+          const isRightOpt = chosen && k === q.dogru
+          const isWrongPicked = chosen && isPicked && !correct
+          const stateCls = chosen ? (isRightOpt ? 'ok' : isWrongPicked ? 'bad' : 'answered-muted') : ''
           return (
             <motion.button
               key={k}
               disabled={!!chosen}
               onClick={() => answer(k)}
               className={`option ${stateCls}`}
-              whileHover={!chosen ? { x: 4 } : undefined}
-              whileTap={!chosen ? { scale: 0.99 } : undefined}
-              animate={isPicked && !correct ? { x: [0, -6, 6, -4, 0] } : undefined}
-              transition={{ duration: 0.28 }}
+              whileHover={!chosen ? { x: 2 } : undefined}
+              whileTap={!chosen ? { scale: 0.995 } : undefined}
+              animate={isWrongPicked ? { x: [0, -6, 6, -4, 0] } : undefined}
+              transition={{ duration: 0.25 }}
             >
               <span className="opt-key">{k.toUpperCase()}</span>
-              <span>{v}</span>
+              <span className="opt-text">{v}</span>
+              {isRightOpt && <CheckCircle2 size={16} className="opt-state-icon" aria-label="Doğru şık" />}
             </motion.button>
           )
         })}
@@ -239,23 +243,24 @@ function RecPlayer({ rec, dersId, onDerived, onFinished, onLoaded, onReward }) {
   if (!item) return <EndOfItems onFinished={onFinished} />
 
   return (
-    <div className="card lesson-stage stack">
+    <div className="card lesson-stage stack-sm">
       <SparkleBurst trigger={burst} />
+      <span className="card-accent-stripe" aria-hidden="true" />
       <LlmBadge content={content} />
       <div className="toolbar">
-        <span className="pill lab-pill">{TYPE_LABEL[item.type] ?? item.type}</span>
+        <span className="pill subject-pill">{TYPE_LABEL[item.type] ?? item.type}</span>
         {labStepIdx >= 0 && step !== labStepIdx && (
           <button
-            className="ghost"
-            style={{ borderColor: labStepMeta?.color ?? 'var(--primary)', padding: '6px 12px', fontSize: '0.84em' }}
+            className="ghost compact-btn"
+            style={{ borderColor: labStepMeta?.color ?? 'var(--subject-accent)' }}
             onClick={() => setStep(labStepIdx)}
           >
-            <FlaskConical size={14} color={labStepMeta?.color ?? 'var(--primary)'} />
+            <FlaskConical size={14} color={labStepMeta?.color ?? 'var(--subject-accent)'} />
             Sanal Deney: {labStepMeta?.shortTitle ?? 'Aç'}
           </button>
         )}
         <span className="spacer" />
-        <ProgressRing value={step + 1} total={items.length} />
+        <ProgressRing value={step + 1} total={items.length} size={42} />
       </div>
 
       {item.type === 'soru' || item.type === 'kolay_soru' ? (
@@ -348,19 +353,23 @@ export default function Lesson({ session, start, xp = 0, streak = 0, onReward, o
   const title = rec.node_name ?? loadedName ?? 'Ders'
 
   return (
-    <div className="lesson-grid">
-      <div className="stack">
-        <div className="card toolbar">
-          <button className="ghost" onClick={onBack}>
-            <ArrowLeft size={16} /> Harita
+    <div className="lesson-grid" style={subjectVars(session?.ders_id)}>
+      <div className="stack-sm">
+        <div className="card toolbar subject-header-card compact-card">
+          <span className="card-accent-stripe" aria-hidden="true" />
+          <button className="ghost compact-btn" onClick={onBack}>
+            <ArrowLeft size={15} /> Harita
           </button>
-          <div>
+          <div className="lesson-head-text">
+            {session?.ders_adi && <span className="subject-mini-badge">{session.ders_adi}</span>}
             <h2 style={{ margin: 0 }}>{title}</h2>
-            {rec.reason && <small className="muted">Öneri: {rec.reason}</small>}
+            {rec.reason && <small className="muted">{rec.reason}</small>}
           </div>
           {rec.backstep && <span className="pill durum-ornek">Önkoşul Tekrarı</span>}
           <span className="spacer" />
-          <StreakBar xp={xp} streak={streak} />
+          <span className="lesson-meta-compact tabular-nums" title="Oturum XP ve seri">
+            <StreakBar xp={xp} streak={streak} compact />
+          </span>
           <RiskBadge risk={risk} />
         </div>
 

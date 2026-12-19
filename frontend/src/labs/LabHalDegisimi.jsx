@@ -39,11 +39,11 @@ const EXPLAINS = [
 
 /** Verilen ısı birimine (0..100) göre suyun sıcaklığı (°C) ve hâli. */
 function stateAtHeat(q) {
-  if (q < 15) return { temp: -20 + (q / 15) * 20, phase: 'Katı (Buz)', color: '#38bdf8' }
-  if (q < 35) return { temp: 0, phase: 'Katı + Sıvı (Erime)', color: '#7dd3fc' }
-  if (q < 65) return { temp: ((q - 35) / 30) * 100, phase: 'Sıvı (Su)', color: '#34d399' }
-  if (q < 85) return { temp: 100, phase: 'Sıvı + Gaz (Kaynama)', color: '#fbbf24' }
-  return { temp: 100 + ((q - 85) / 15) * 30, phase: 'Gaz (Su Buharı)', color: '#fb7185' }
+  if (q < 15) return { temp: -20 + (q / 15) * 20, phase: 'Katı (Buz)', color: '#38bdf8', textColor: '#25567B' }
+  if (q < 35) return { temp: 0, phase: 'Katı + Sıvı (Erime)', color: '#7dd3fc', textColor: '#1F5F5B' }
+  if (q < 65) return { temp: ((q - 35) / 30) * 100, phase: 'Sıvı (Su)', color: '#34d399', textColor: '#15803D' }
+  if (q < 85) return { temp: 100, phase: 'Sıvı + Gaz (Kaynama)', color: '#fbbf24', textColor: '#B45309' }
+  return { temp: 100 + ((q - 85) / 15) * 30, phase: 'Gaz (Su Buharı)', color: '#fb7185', textColor: '#991B1B' }
 }
 
 function PhaseCanvas({ vars }) {
@@ -186,7 +186,7 @@ export default function LabHalDegisimi({ nodeId = null, onDerived, onDone, onBac
             <div className="telemetry-strip">
               <div className="telemetry-box">
                 <small>Sıcaklık</small>
-                <strong style={{ color: st.color }}>{st.temp.toFixed(0)} °C</strong>
+                <strong style={{ color: st.textColor }}>{st.temp.toFixed(0)} °C</strong>
               </div>
               <div className="telemetry-box">
                 <small>Fiziksel Hâl</small>

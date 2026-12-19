@@ -12,9 +12,9 @@ export function RiskBadge({ risk }) {
   if (!risk) return <span className="pill muted">Risk: veri bekleniyor</span>
   const r = RISK[risk.level] ?? RISK.green
   return (
-    <span className={`pill risk-${risk.level}`} title={`Risk ${risk.risk}`} aria-live="polite">
+    <span className={`pill risk-${risk.level}`} title={`Risk ${Number(risk.risk).toFixed(2)}`} aria-live="polite">
       <span className={`dot ${r.dot}`} aria-hidden="true" />
-      {r.label} <small className="mono">({Number(risk.risk).toFixed(2)})</small>
+      {r.label}
     </span>
   )
 }
@@ -35,8 +35,8 @@ export function LlmBadge({ content }) {
   if (!content) return null
   if (content.durum === 'yedek')
     return (
-      <div className="banner warn">
-        <AlertTriangle size={17} />
+      <div className="banner warn compact-banner">
+        <AlertTriangle size={15} />
         Basit özet: içerik şu an üretilemedi, kazanım metninden hazırlandı.
       </div>
     )

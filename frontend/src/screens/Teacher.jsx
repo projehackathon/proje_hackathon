@@ -114,9 +114,9 @@ export default function Teacher() {
 
         {counts.total > 0 && (
           <div className="dist-bar" aria-label="Risk dağılımı">
-            <span style={{ width: `${(counts.red / counts.total) * 100}%`, background: '#ef4444' }} />
-            <span style={{ width: `${(counts.yellow / counts.total) * 100}%`, background: '#f59e0b' }} />
-            <span style={{ width: `${(counts.green / counts.total) * 100}%`, background: '#10b981' }} />
+            <span style={{ width: `${(counts.red / counts.total) * 100}%`, background: '#B91C1C' }} />
+            <span style={{ width: `${(counts.yellow / counts.total) * 100}%`, background: '#B45309' }} />
+            <span style={{ width: `${(counts.green / counts.total) * 100}%`, background: '#15803D' }} />
           </div>
         )}
 

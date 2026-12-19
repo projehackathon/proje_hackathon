@@ -230,11 +230,11 @@ export default function LabFotosentez({ nodeId = null, reportEvents, onDerived, 
             <div className="telemetry-strip">
               <div className="telemetry-box">
                 <small>O₂ Hızı</small>
-                <strong style={{ color: '#34d399' }}>{rate}/dk</strong>
+                <strong style={{ color: '#15803D' }}>{rate}/dk</strong>
               </div>
               <div className="telemetry-box">
                 <small>Sıcaklık</small>
-                <strong style={{ color: vars.sicaklik > 42 ? '#fb7185' : '#fbbf24' }}>{vars.sicaklik} °C</strong>
+                <strong style={{ color: vars.sicaklik > 42 ? '#991B1B' : '#B45309' }}>{vars.sicaklik} °C</strong>
               </div>
             </div>
 

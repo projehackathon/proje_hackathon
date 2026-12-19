@@ -241,7 +241,7 @@ export default function LabTutulma({ nodeId = null, reportEvents, onDerived, onD
               </div>
               <div className="telemetry-box">
                 <small>Eğim</small>
-                <strong style={{ color: vars.egim === 0 ? '#fbbf24' : '#38bdf8' }}>{vars.egim}°</strong>
+                <strong style={{ color: vars.egim === 0 ? '#B45309' : '#25567B' }}>{vars.egim}°</strong>
               </div>
             </div>
 

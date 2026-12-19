@@ -328,11 +328,11 @@ export default function LabAtom({ nodeId = null, reportEvents, onDerived, onDone
                 <div className="telemetry-strip">
                   <div className="telemetry-box">
                     <small>Element</small>
-                    <strong style={{ color: '#f472b6' }}>{sym} ({name})</strong>
+                    <strong style={{ color: '#9A3F52' }}>{sym} ({name})</strong>
                   </div>
                   <div className="telemetry-box">
                     <small>Net Yük</small>
-                    <strong style={{ color: charge === 0 ? '#34d399' : '#fbbf24' }}>
+                    <strong style={{ color: charge === 0 ? '#15803D' : '#B45309' }}>
                       {charge === 0 ? '0' : charge > 0 ? `+${charge}` : charge}
                     </strong>
                   </div>

@@ -259,15 +259,15 @@ export default function LabTrigonometri({ nodeId = null, reportEvents, onDerived
             <div className="telemetry-strip">
               <div className="telemetry-box">
                 <small>sin θ</small>
-                <strong style={{ color: '#38bdf8' }}>{s.toFixed(2)}</strong>
+                <strong style={{ color: '#25567B' }}>{s.toFixed(2)}</strong>
               </div>
               <div className="telemetry-box">
                 <small>cos θ</small>
-                <strong style={{ color: '#fb923c' }}>{c.toFixed(2)}</strong>
+                <strong style={{ color: '#C2410C' }}>{c.toFixed(2)}</strong>
               </div>
               <div className="telemetry-box">
                 <small>tan θ</small>
-                <strong style={{ color: '#facc15' }}>{tanText}</strong>
+                <strong style={{ color: '#7C4F2B' }}>{tanText}</strong>
               </div>
             </div>
 

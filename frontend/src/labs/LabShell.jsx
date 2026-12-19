@@ -256,14 +256,14 @@ export default function LabShell({
             </div>
             <div className="telemetry-box">
               <small>İlk Tahmin</small>
-              <strong style={{ color: result.prediction_correct ? '#34d399' : '#38bdf8' }}>
+              <strong style={{ color: result.prediction_correct ? '#15803D' : '#1F5F5B' }}>
                 {result.prediction_correct ? 'Doğruydu' : 'Keşfedildi'}
               </strong>
             </div>
             {result.misconception_resolved === true && (
               <div className="telemetry-box">
                 <small>Kavram Yanılgısı</small>
-                <strong style={{ color: '#34d399' }}>Giderildi</strong>
+                <strong style={{ color: '#15803D' }}>Giderildi</strong>
               </div>
             )}
           </div>

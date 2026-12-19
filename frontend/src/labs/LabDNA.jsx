@@ -163,11 +163,11 @@ export default function LabDNA({ nodeId = null, onDerived, onDone, onBack, onRew
             <div className="telemetry-strip">
               <div className="telemetry-box">
                 <small>Mor (Baskın)</small>
-                <strong style={{ color: '#c4b5fd' }}>%{res.domPct}</strong>
+                <strong style={{ color: '#4C6B35' }}>%{res.domPct}</strong>
               </div>
               <div className="telemetry-box">
                 <small>Beyaz (Çekinik)</small>
-                <strong style={{ color: '#f4f4f5' }}>%{res.recPct}</strong>
+                <strong style={{ color: '#57534E' }}>%{res.recPct}</strong>
               </div>
             </div>
 

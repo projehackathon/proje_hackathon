@@ -208,7 +208,7 @@ export default function LabMantik({ nodeId = null, reportEvents, onDerived, onDo
               </div>
               <div className="telemetry-box">
                 <small>Çıkış LED</small>
-                <strong style={{ color: out ? '#34d399' : '#a1a1aa' }}>{out ? '1 (AÇIK)' : '0 (KAPALI)'}</strong>
+                <strong style={{ color: out ? '#15803D' : '#78716C' }}>{out ? '1 (AÇIK)' : '0 (KAPALI)'}</strong>
               </div>
             </div>
 

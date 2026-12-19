@@ -2,6 +2,7 @@
 // DevPanel sunumda gizlidir; yalnızca adres çubuğunda ?dev=1 varken görünür.
 import { useCallback, useState } from 'react'
 import GradePicker from '../components/GradePicker.jsx'
+import KitabimLogo from '../components/KitabimLogo.jsx'
 import MoodCheckIn from '../components/MoodCheckIn.jsx'
 import { wellbeingService } from '../services/wellbeingService.js'
 import PretestRunner from '../pretest/PretestRunner.jsx'
@@ -12,6 +13,7 @@ import {
   BookOpen,
   ClipboardCheck,
   Flame,
+  Heart,
   LogOut,
   FlaskConical,
   PanelLeftClose,
@@ -145,7 +147,7 @@ export default function StudentApp() {
               setTab('student')
             }}
           >
-            <span className="brand-mark" aria-hidden="true">K</span>
+            <span className="brand-mark" aria-hidden="true"><KitabimLogo size={42} /></span>
             {!collapsed && <span>Kitabım</span>}
             {!collapsed && MOCK && <span className="pill mock-pill">MOCK</span>}
           </button>
@@ -227,7 +229,7 @@ export default function StudentApp() {
             setTab('student')
           }}
         >
-          <span className="brand-mark" aria-hidden="true">K</span>
+          <span className="brand-mark" aria-hidden="true"><KitabimLogo size={28} /></span>
           <span>Kitabım</span>
         </button>
         <span className="spacer" />
@@ -252,9 +254,14 @@ export default function StudentApp() {
       <main className="workspace">
         {grade && !moodDismissed && !mood && !wellbeingService.checkedInToday(account.id) && (
           <div className="mood-nudge">
-            <span>💙 Bugün nasılsın? 10 saniyelik isteğe bağlı bir check-in.</span>
-            <button className="primary" onClick={() => setMood(true)}>Check-in yap</button>
-            <button className="ghost" onClick={() => setMoodDismissed(true)}>Şimdi değil</button>
+            <span className="mood-nudge-text">
+              <Heart size={16} color="#B44B27" strokeWidth={2} aria-hidden="true" />
+              Bugün nasılsın? 10 saniyelik isteğe bağlı bir check-in.
+            </span>
+            <div className="mood-nudge-actions">
+              <button className="primary mood-btn-sm" onClick={() => setMood(true)}>Check-in yap</button>
+              <button className="ghost mood-btn-sm" onClick={() => setMoodDismissed(true)}>Şimdi değil</button>
+            </div>
           </div>
         )}
         <AnimatePresence mode="wait">

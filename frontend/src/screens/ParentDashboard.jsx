@@ -67,7 +67,7 @@ export default function ParentDashboard({ student, onMessage, viewer = 'Ebeveyn'
 
       <section className="card stack">
         <h3>Akademik gelişim</h3>
-        <LineChart label="Genel akademik ilerleme yüzdesi" labels={labels} series={[{ name: 'İlerleme %', color: '#6366f1', values: d.series.map((x) => x.progress) }]} />
+        <LineChart label="Genel akademik ilerleme yüzdesi" labels={labels} series={[{ name: 'İlerleme %', color: '#25567B', values: d.series.map((x) => x.progress) }]} />
         <div className="two-col">
           <div>
             <h4>Bilişsel profil {d.profile.live && <span className="pill risk-green">canlı</span>}</h4>
@@ -95,8 +95,8 @@ export default function ParentDashboard({ student, onMessage, viewer = 'Ebeveyn'
           </div>
         )}
         <LineChart label="Haftalık duygu durumu, stres ve motivasyon eğilimi" labels={labels} min={1} max={5} height={200}
-          series={[{ name: 'Enerji', color: '#22c55e', values: d.series.map((x) => x.energy) }, { name: 'Stres / kaygı', color: '#ef4444', values: d.series.map((x) => x.stress) }, { name: 'Motivasyon', color: '#f59e0b', values: d.series.map((x) => x.motivation) }]} />
-        <Legend items={[{ name: 'Enerji', color: '#22c55e' }, { name: 'Stres / kaygı', color: '#ef4444' }, { name: 'Motivasyon', color: '#f59e0b' }]} />
+          series={[{ name: 'Enerji', color: '#1F6B48', values: d.series.map((x) => x.energy) }, { name: 'Stres / kaygı', color: '#B91C1C', values: d.series.map((x) => x.stress) }, { name: 'Motivasyon', color: '#B45309', values: d.series.map((x) => x.motivation) }]} />
+        <Legend items={[{ name: 'Enerji', color: '#1F6B48' }, { name: 'Stres / kaygı', color: '#B91C1C' }, { name: 'Motivasyon', color: '#B45309' }]} />
         <div className={`focus-card ${d.focus.level}`}>
           <LifeBuoy size={18} />
           <div><strong>Odaklanma ve yorgunluk: {d.focus.label}</strong><p className="muted small">{d.focus.note} {d.focus.fromTest ? '(son testin yanıt süreleri ve hata dizilerinden, gözlemsel)' : ''}</p></div>

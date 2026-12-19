@@ -11,6 +11,8 @@ const SELF = [
   ['😴', 'bıkkınlık', 'Sıkıldım'],
 ]
 
+const QUICK_PROMPTS = ['Günlük hayat örneği ver', 'Daha basit anlat']
+
 export default function Chat({ onDerived, askSelf, onSelfDone, mismatch, kademe, context = {} }) {
   const [text, setText] = useState('')
   const [msgs, setMsgs] = useState([])
@@ -48,17 +50,28 @@ export default function Chat({ onDerived, askSelf, onSelfDone, mismatch, kademe,
     }
   }
 
+  const hasText = text.trim().length > 0
+
   return (
     <div className="card chat">
-      <h3 style={{ margin: 0, display: 'inline-flex', alignItems: 'center', gap: 8 }}>
-        <MessageCircle size={18} color="var(--primary)" />
-        {kademe === 'ilkokul' ? 'Bana Yaz' : 'Öğrenme Koçu'}
-      </h3>
-      <div className="chat-log" aria-live="polite">
+      <div className="chat-head">
+        <MessageCircle size={17} color="var(--subject-accent, #1C1917)" />
+        <h3>{kademe === 'ilkokul' ? 'Bana Yaz' : 'Öğrenme Koçu'}</h3>
+      </div>
+      <div className={`chat-log ${msgs.length === 0 ? 'empty' : ''}`} aria-live="polite">
         {msgs.length === 0 && (
-          <p className="muted small" style={{ margin: 0 }}>
-            Takıldığın bir nokta ya da nasıl hissettiğin olursa buraya yazabilirsin.
-          </p>
+          <div className="chat-empty">
+            <p className="chat-empty-text">
+              Takıldığın bir yer veya merak ettiğin bir soru varsa hemen yazabilirsin.
+            </p>
+            <div className="chat-quick-chips">
+              {QUICK_PROMPTS.map((q) => (
+                <button key={q} type="button" className="chat-chip" onClick={() => setText(q)}>
+                  {q}
+                </button>
+              ))}
+            </div>
+          </div>
         )}
         {msgs.map((m, i) => (
           <motion.div
@@ -98,7 +111,12 @@ export default function Chat({ onDerived, askSelf, onSelfDone, mismatch, kademe,
 
       <form onSubmit={send} className="chat-form">
         <input value={text} onChange={(e) => setText(e.target.value)} placeholder="Mesajını yaz…" aria-label="Mesaj" />
-        <button className="primary" disabled={busy || !text.trim()} aria-label="Gönder">
+        <button
+          type="submit"
+          className={`chat-send-btn ${hasText ? 'ready' : ''}`}
+          disabled={busy || !hasText}
+          aria-label="Gönder"
+        >
           <Send size={15} />
         </button>
       </form>

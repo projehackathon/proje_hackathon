@@ -193,7 +193,7 @@ export default function LabMevsimler({ nodeId = null, onDerived, onDone, onBack,
             <div className="telemetry-strip">
               <div className="telemetry-box">
                 <small>Kuzey YK</small>
-                <strong style={{ color: '#fbbf24' }}>{vars.egiklik === 0 ? 'Sabit' : d.ky}</strong>
+                <strong style={{ color: '#B45309' }}>{vars.egiklik === 0 ? 'Sabit' : d.ky}</strong>
               </div>
               <div className="telemetry-box">
                 <small>Gündüz (KYK)</small>
@@ -201,7 +201,7 @@ export default function LabMevsimler({ nodeId = null, onDerived, onDone, onBack,
               </div>
               <div className="telemetry-box">
                 <small>Işın Açısı</small>
-                <strong style={{ color: '#34d399' }}>{beamAngle}°</strong>
+                <strong style={{ color: '#15803D' }}>{beamAngle}°</strong>
               </div>
             </div>
 

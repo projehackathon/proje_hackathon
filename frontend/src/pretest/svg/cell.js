@@ -1,5 +1,5 @@
 // Hücre (şekil) tanımı yardımcıları. Tüm görseller veri ile tanımlanır; harici resim yok.
-export const COLORS = { blue: '#3b82f6', red: '#ef4444', green: '#22c55e', amber: '#f59e0b', slate: '#94a3b8' }
+export const COLORS = { blue: '#25567B', red: '#B91C1C', green: '#1F6B48', amber: '#B45309', slate: '#57534E' }
 export const SHAPE_TR = { circle: 'daire', square: 'kare', triangle: 'üçgen', diamond: 'eşkenar dörtgen', arrow: 'ok' }
 export const FILL_TR = { empty: 'boş', half: 'yarım dolu', full: 'dolu' }
 export const COLOR_TR = { blue: 'mavi', red: 'kırmızı', green: 'yeşil', amber: 'sarı', slate: 'gri' }

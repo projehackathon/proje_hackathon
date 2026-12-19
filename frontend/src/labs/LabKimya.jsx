@@ -229,15 +229,15 @@ export default function LabKimya({ nodeId = null, onDerived, onDone, onBack, onR
             <div className="telemetry-strip">
               <div className="telemetry-box">
                 <small>Çözelti pH</small>
-                <strong style={{ color: trialsCount ? '#f472b6' : '#38bdf8' }}>{trialsCount ? metal.ph : '7.0'}</strong>
+                <strong style={{ color: trialsCount ? '#9A3F52' : '#25567B' }}>{trialsCount ? metal.ph : '7.0'}</strong>
               </div>
               <div className="telemetry-box">
                 <small>Sıcaklık</small>
-                <strong style={{ color: '#fb923c' }}>{trialsCount ? `${metal.temp} °C` : '22 °C'}</strong>
+                <strong style={{ color: '#C2410C' }}>{trialsCount ? `${metal.temp} °C` : '22 °C'}</strong>
               </div>
               <div className="telemetry-box">
                 <small>Şiddet</small>
-                <strong style={{ color: metal.flame }}>{Math.round(metal.power * 100)}%</strong>
+                <strong style={{ color: '#1C1917' }}>{Math.round(metal.power * 100)}%</strong>
               </div>
             </div>
 

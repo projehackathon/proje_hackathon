@@ -5,7 +5,7 @@ export function RhythmBars({ pattern, active = -1 }) {
     <svg viewBox={`0 0 ${w} 40`} style={{ width: '100%', maxWidth: pattern.length * 26, height: 'auto' }} aria-hidden="true">
       {pattern.map((hit, i) => (
         <rect key={i} x={i * 22 + 2} y={hit ? 4 : 28} width="18" height={hit ? 32 : 8} rx="3"
-          fill={hit ? (i === active ? '#a5b4fc' : '#6366f1') : 'rgba(255,255,255,.2)'} />
+          fill={hit ? (i === active ? '#C2410C' : '#1C1917') : '#D6D3D1'} />
       ))}
     </svg>
   )
@@ -17,8 +17,8 @@ export function ContourCard({ levels }) {
   const pts = levels.map((l, i) => [step * (i + 1), 84 - l * 22])
   return (
     <svg viewBox="0 0 100 100" style={{ width: '100%', maxWidth: 110, height: 'auto' }} aria-hidden="true">
-      <polyline points={pts.map((p) => p.join(',')).join(' ')} fill="none" stroke="#6366f1" strokeWidth="4" strokeLinejoin="round" strokeLinecap="round" />
-      {pts.map(([x, y], i) => <circle key={i} cx={x} cy={y} r="6" fill="#a5b4fc" />)}
+      <polyline points={pts.map((p) => p.join(',')).join(' ')} fill="none" stroke="#1C1917" strokeWidth="4" strokeLinejoin="round" strokeLinecap="round" />
+      {pts.map(([x, y], i) => <circle key={i} cx={x} cy={y} r="6" fill="#25567B" />)}
     </svg>
   )
 }
@@ -31,7 +31,7 @@ export function ToneBars({ tones, active = -1 }) {
     <svg viewBox="0 0 200 60" style={{ width: '100%', maxWidth: 360, height: 'auto' }} aria-hidden="true">
       {tones.map((t, i) => {
         const w = Math.max(4, (t.d / total) * 196), y = 54 - Math.min(48, ((t.f - 200) / 400) * 48 + 6)
-        return <rect key={i} x={starts[i] + 2} y={y} width={w} height={54 - y} rx="2" fill={i === active ? '#a5b4fc' : '#6366f1'} />
+        return <rect key={i} x={starts[i] + 2} y={y} width={w} height={54 - y} rx="2" fill={i === active ? '#C2410C' : '#1C1917'} />
       })}
     </svg>
   )

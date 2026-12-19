@@ -1,70 +1,11 @@
 // Sanal Laboratuvar Stüdyosu (26 React.lazy 60 FPS simülasyon): kademe + branş filtresi + canlı konu araması.
 import { useMemo, useState } from 'react'
 import { motion } from 'framer-motion'
-import {
-  Activity,
-  Anchor,
-  ArrowRight,
-  Atom,
-  Compass,
-  Cpu,
-  Dice5,
-  Dna,
-  Droplet,
-  Droplets,
-  FlaskConical,
-  Leaf,
-  Magnet,
-  Moon,
-  Mountain,
-  Palette,
-  PieChart,
-  Scale,
-  Search,
-  Sigma,
-  Sparkles,
-  Sun,
-  TestTube2,
-  Thermometer,
-  Waves,
-  X,
-  Zap,
-} from 'lucide-react'
+import { ArrowRight, Atom, Check, Search, X } from 'lucide-react'
+import LabPreview from '../components/labs/LabPreview.jsx'
 import { LAB_CATALOG } from '../labs/index.js'
+import { getLabCategoryTheme } from '../theme/subjects.js'
 import { inGradeRange } from '../utils/grade.js'
-
-const ICONS = {
-  lab_kimya: FlaskConical,
-  lab_asitbaz: TestTube2,
-  lab_hal: Thermometer,
-  lab_atom: Atom,
-  lab_tank: Droplets,
-  lab_kum: Mountain,
-  lab_kaldirma: Anchor,
-  lab_makineler: Scale,
-  lab_enerji: Activity,
-  lab_elektrik: Zap,
-  lab_surtunme: Scale,
-  lab_devre: Zap,
-  lab_kimya_serbest: FlaskConical,
-  lab_makara: Anchor,
-  lab_serbest_dusme: Activity,
-  lab_manyetizma: Magnet,
-  lab_optik: Sparkles,
-  lab_dalgalar: Waves,
-  lab_mevsimler: Sun,
-  lab_tutulma: Moon,
-  lab_deprem: Activity,
-  lab_osmoz: Droplet,
-  lab_fotosentez: Leaf,
-  lab_dna: Dna,
-  lab_kesirler: PieChart,
-  lab_matematik: Sigma,
-  lab_trigonometri: Compass,
-  lab_olasilik: Dice5,
-  lab_mantik: Cpu,
-  lab_renk: Palette,
-}
 
 const KADEME_FILTERS = [
   ['tumu', 'Tümü'],
@@ -85,7 +26,7 @@ const FILTERS = [
 ]
 
 export default function LabHub({ onOpenLab, completedLabs = [], grade = null }) {
-  const [showAll, setShowAll] = useState(false)
+  const [gradeOnly, setGradeOnly] = useState(false)
   const [kademeFilter, setKademeFilter] = useState('tumu')
   const [filter, setFilter] = useState('Tümü')
   const [query, setQuery] = useState('')
@@ -94,7 +35,7 @@ export default function LabHub({ onOpenLab, completedLabs = [], grade = null }) 
 
   const list = useMemo(() => {
     return LAB_CATALOG.filter((lab) => {
-      if (grade && !showAll && !inGradeRange(grade, lab.minGrade, lab.maxGrade)) return false
+      if (grade && gradeOnly && !inGradeRange(grade, lab.minGrade, lab.maxGrade)) return false
       if (kademeFilter !== 'tumu' && !lab.kademeler.includes(kademeFilter)) return false
       if (filter !== 'Tümü' && lab.category !== filter) return false
       if (!qNorm) return true
@@ -110,9 +51,10 @@ export default function LabHub({ onOpenLab, completedLabs = [], grade = null }) 
         .toLocaleLowerCase('tr')
       return haystack.includes(qNorm)
     })
-  }, [kademeFilter, filter, qNorm, grade, showAll])
+  }, [kademeFilter, filter, qNorm, grade, gradeOnly])
 
   const resetFilters = () => {
+    setGradeOnly(false)
     setKademeFilter('tumu')
     setFilter('Tümü')
     setQuery('')
@@ -139,19 +81,44 @@ export default function LabHub({ onOpenLab, completedLabs = [], grade = null }) 
           </div>
           <div className="telemetry-box">
             <small>Tamamlanan</small>
-            <strong style={{ color: '#34d399' }}>{completedLabs.length}</strong>
+            <strong style={{ color: '#15803D' }}>{completedLabs.length}</strong>
           </div>
         </div>
       </section>
 
       <div className="lab-filter-stack">
         <div className="toolbar" style={{ justifyContent: 'space-between', gap: 12 }}>
-          <div className="seg" role="tablist" aria-label="Kademe filtreleri">
-            {KADEME_FILTERS.map(([id, label]) => (
-              <button key={id} className={kademeFilter === id ? 'active' : ''} onClick={() => setKademeFilter(id)}>
-                {label}
+          <div className="toolbar" style={{ gap: 8 }}>
+            <div className="seg" role="tablist" aria-label="Kademe filtreleri">
+              {KADEME_FILTERS.map(([id, label]) => (
+                <button
+                  key={id}
+                  className={!gradeOnly && kademeFilter === id ? 'active' : ''}
+                  onClick={() => {
+                    setGradeOnly(false)
+                    setKademeFilter(id)
+                  }}
+                >
+                  {label}
+                </button>
+              ))}
+            </div>
+            {grade && (
+              <button
+                type="button"
+                className={gradeOnly ? 'primary' : 'ghost'}
+                aria-pressed={gradeOnly}
+                onClick={() => {
+                  setGradeOnly((v) => {
+                    const next = !v
+                    if (next) setKademeFilter('tumu')
+                    return next
+                  })
+                }}
+              >
+                Yalnızca {grade}. sınıf
               </button>
-            ))}
+            )}
           </div>
 
           <div className="lab-search-wrap">
@@ -186,7 +153,9 @@ export default function LabHub({ onOpenLab, completedLabs = [], grade = null }) 
             ))}
           </div>
           <span className="spacer" />
-          <span className="muted small">{list.length} etkileşimli deney hazır</span>
+          <span className="muted small">
+            {list.length} / {LAB_CATALOG.length} etkileşimli deney hazır
+          </span>
         </div>
       </div>
 
@@ -201,39 +170,44 @@ export default function LabHub({ onOpenLab, completedLabs = [], grade = null }) 
         </div>
       ) : (
         <div className="lab-hub-grid">
-          {grade && <button className="ghost" style={{ gridColumn: '1 / -1', justifySelf: 'start' }} onClick={() => setShowAll((v) => !v)}>{showAll ? `Yalnızca ${grade}. sınıf` : `${grade}. sınıf gösteriliyor · tüm sınıflar`}</button>}
           {list.map((lab, idx) => {
-            const Icon = ICONS[lab.id] ?? FlaskConical
             const done = completedLabs.includes(lab.id)
+            const cat = getLabCategoryTheme(lab.category)
+            const badges = (
+              <>
+                <span className="pill lab-img-pill" style={{ color: cat.accent }}>
+                  {lab.category}
+                </span>
+                {done && (
+                  <span className="pill risk-green lab-img-pill">
+                    <Check size={12} /> Tamamlandı
+                  </span>
+                )}
+              </>
+            )
             return (
               <motion.button
                 key={lab.id}
-                className="lab-hub-card"
-                style={{ '--lab-color': lab.color }}
+                className="lab-hub-card group"
+                style={{ '--lab-color': cat.accent }}
                 onClick={() => onOpenLab(lab.id)}
-                initial={{ opacity: 0, y: 12 }}
+                initial={{ opacity: 0, y: 10 }}
                 animate={{ opacity: 1, y: 0 }}
-                transition={{ delay: Math.min(idx * 0.025, 0.22), type: 'spring', stiffness: 220, damping: 24 }}
-                whileHover={{ y: -3 }}
-                whileTap={{ scale: 0.99 }}
+                transition={{ delay: Math.min(idx * 0.02, 0.2), type: 'spring', stiffness: 240, damping: 26 }}
               >
-                <div className="subject-top">
-                  <span className="lab-hub-icon">
-                    <Icon size={24} />
-                  </span>
-                  <div className="toolbar" style={{ gap: 6 }}>
-                    <span className="pill">{lab.category}</span>
+                <LabPreview lab={lab} variant="card" badges={badges} />
+                <div className="lab-hub-body">
+                  <div className="lab-hub-title-row">
+                    <h3>{lab.title}</h3>
                     {lab.mode === 'free' && <span className="pill lab-pill">Serbest</span>}
-                    {done && <span className="pill risk-green">Tamamlandı</span>}
                   </div>
-                </div>
-                <h3>{lab.title}</h3>
-                <p>{lab.summary}</p>
-                <div className="subject-foot">
-                  <span>{lab.grades}</span>
-                  <span style={{ color: lab.color, display: 'inline-flex', alignItems: 'center', gap: 5, fontWeight: 700 }}>
-                    Deneyi Başlat <ArrowRight size={15} />
-                  </span>
+                  <p>{lab.summary}</p>
+                  <div className="subject-foot">
+                    <span>{lab.grades}</span>
+                    <span className="lab-start-link">
+                      Deneyi Başlat <ArrowRight size={14} />
+                    </span>
+                  </div>
                 </div>
               </motion.button>
             )

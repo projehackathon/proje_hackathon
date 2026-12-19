@@ -3,7 +3,9 @@ import { useEffect, useMemo, useState } from 'react'
 import { ArrowLeft, ArrowRight, FlaskConical, List, Network } from 'lucide-react'
 import { getCurriculum, getStudent } from '../api.js'
 import { DurumBadge, ErrorBox } from '../components.jsx'
-import { labForTopic } from '../labs/index.js'
+import LabPreview from '../components/labs/LabPreview.jsx'
+import { labForTopic, labsForUnit } from '../labs/index.js'
+import { subjectVars } from '../theme/subjects.js'
 
 function MasteryBar({ value }) {
   const pct = Math.round((value ?? 0) * 100)
@@ -118,8 +120,9 @@ export default function TopicMap({ session, rec, onOpen, onOpenLab, onBack }) {
   const mastery = student?.mastery ?? {}
 
   return (
-    <div className="stack">
-      <div className="card toolbar">
+    <div className="stack" style={subjectVars(session.ders_id)}>
+      <div className="card toolbar subject-header-card compact-card">
+        <span className="card-accent-stripe" aria-hidden="true" />
         <button className="ghost" onClick={onBack}>
           <ArrowLeft size={16} /> Derslere Dön
         </button>
@@ -170,6 +173,7 @@ export default function TopicMap({ session, rec, onOpen, onOpenLab, onBack }) {
         [...ders.uniteler]
           .sort((a, b) => a.sira - b.sira)
           .map((u) => {
+            const unitLabs = onOpenLab ? labsForUnit(u.ad, session.ders_id) : []
             return (
               <section className="card" key={u.id}>
                 <div className="section-head">
@@ -180,6 +184,24 @@ export default function TopicMap({ session, rec, onOpen, onOpenLab, onBack }) {
                     <span className="pill">{u.konular.length} konu</span>
                   </div>
                 </div>
+                {unitLabs.length > 0 && (
+                  <div className="unit-labs-strip">
+                    {unitLabs.map((lab) => (
+                      <button
+                        key={lab.id}
+                        className="unit-lab-card group"
+                        onClick={() => onOpenLab(lab.id)}
+                      >
+                        <LabPreview lab={lab} variant="thumb" />
+                        <div className="unit-lab-meta">
+                          <strong>{lab.shortTitle}</strong>
+                          <small>{lab.category}</small>
+                          <span className="unit-lab-cta">Deneyi Başlat →</span>
+                        </div>
+                      </button>
+                    ))}
+                  </div>
+                )}
                 <ol className="topics">
                   {u.konular.map((k, idx) => {
                     const matchedLab = labForTopic({

@@ -165,7 +165,7 @@ export default function LabRenk({ nodeId = null, reportEvents, onDerived, onDone
             <div className="telemetry-strip">
               <div className="telemetry-box">
                 <small>HEX Kodu</small>
-                <strong style={{ color: hex === '#000000' ? '#a1a1aa' : hex }}>{hex}</strong>
+                <strong style={{ color: hex === '#ffffff' ? '#1C1917' : hex === '#000000' ? '#57534E' : hex }}>{hex}</strong>
               </div>
               <div className="telemetry-box">
                 <small>Mod</small>
