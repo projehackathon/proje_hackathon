@@ -46,6 +46,21 @@ def update_risk(st: StudentState) -> dict:
     return {"risk": st.risk, "raw": round(raw, 3), "level": level(st.risk), "features": f, "modality_missing": missing}
 
 
+_VOWELS = "aıoueiöüâîû"
+_GENITIVE = {"a": "ın", "ı": "ın", "â": "ın", "o": "un", "u": "un", "û": "un",
+             "e": "in", "i": "in", "î": "in", "ö": "ün", "ü": "ün"}
+
+
+def genitive(name: str) -> str:
+    """Türkçe ilgi hâli eki, ünlü uyumuyla: Ayşe'nin, Elif'in, Can'ın, Mehmet'in, Umut'un, Gönül'ün."""
+    low = name.replace("İ", "i").replace("I", "ı").lower()
+    last_vowel = next((ch for ch in reversed(low) if ch in _VOWELS), "e")
+    suffix = _GENITIVE[last_vowel]
+    if low and low[-1] in _VOWELS:
+        suffix = "n" + suffix  # ünlüyle biten isimde kaynaştırma n'si
+    return f"{name}'{suffix}"
+
+
 def teacher_alert(st: StudentState, f: dict) -> dict | None:
     """Kırmızı 2 güncelleme sürünce bir kez açıklanabilir uyarı (her güncellemede tekrar etmez)."""
     if st.red_streak != 2:
@@ -55,7 +70,7 @@ def teacher_alert(st: StudentState, f: dict) -> dict | None:
         cause = "affect"
         why = {"kaygı": "kaygısı yüksek", "bıkkınlık": "sıkılmış görünüyor",
                "kafa_karışıklığı": "kafası karışmış"}.get(st.emotion_label, "duygusal zorlanıyor")
-        text = f"{sid}'nin sorunu bilgi eksiği değil, {why}"
+        text = f"{genitive(sid)} sorunu bilgi eksiği değil, {why}"
     elif f["fast_wrong"] >= 0.4 or f["abandon"] >= 0.5:
         cause, text = "engagement", f"{sid} içerikten kopuyor"
     else:

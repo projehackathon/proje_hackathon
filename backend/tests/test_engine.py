@@ -193,3 +193,13 @@ def test_diagnostic_uses_students_grade_band():
     eng.process(ev("DIAGNOSTIC_COMPLETED", {"responses": {}}))
     eng.process(ev("DIAGNOSTIC_COMPLETED", {"sinif": 3, "responses": {}}, sid="kucuk"))
     assert seen == [8, 3]
+
+
+@pytest.mark.parametrize("name,expected", [
+    ("Ayşe", "Ayşe'nin"), ("Elif", "Elif'in"), ("Can", "Can'ın"), ("Mehmet", "Mehmet'in"),
+    ("Umut", "Umut'un"), ("Gönül", "Gönül'ün"), ("Deniz", "Deniz'in"), ("Kerem", "Kerem'in"),
+    ("Bora", "Bora'nın"), ("Duygu", "Duygu'nun"), ("Ali", "Ali'nin"), ("İLKAY", "İLKAY'ın"),
+])
+def test_turkish_genitive_in_teacher_alert(name, expected):
+    from app.engine.risk import genitive
+    assert genitive(name) == expected
