@@ -184,3 +184,12 @@ def test_same_grade_backstep_reason_has_no_grade_prefix(engine):
         engine.process(ev("ANSWER_SUBMITTED", {"node_id": "s08.fen.u03.k06", "question_id": q, "correct": False, "time_s": 4}))
     out = engine.process(ev("CHAT_MESSAGE_SENT", {"text": "Bunu zaten yapamıyorum"}))
     assert "sınıf konusu" not in of(out, "CONTENT_RECOMMENDED")[0]["payload"]["reason"]
+
+
+def test_diagnostic_uses_students_grade_band():
+    seen = []
+    eng = Engine(Curriculum(ROOT / "data" / "mufredat"), lambda sinif: seen.append(sinif) or load("ontest.json")["items"])
+    eng.process(ev("SESSION_STARTED", {"sinif": 8, "ders_id": "fen"}))
+    eng.process(ev("DIAGNOSTIC_COMPLETED", {"responses": {}}))
+    eng.process(ev("DIAGNOSTIC_COMPLETED", {"sinif": 3, "responses": {}}, sid="kucuk"))
+    assert seen == [8, 3]

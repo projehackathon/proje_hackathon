@@ -10,6 +10,7 @@ from fastapi.middleware.cors import CORSMiddleware
 from fastapi.responses import JSONResponse
 from pydantic import BaseModel, Field
 
+from . import demo
 from .content import get_content
 from .curriculum import Curriculum
 from .engine.pipeline import Engine
@@ -160,3 +161,10 @@ def reset(student_id: str) -> dict:
 @app.get("/teacher/overview")
 def teacher_overview(sinif: int | None = None, ders_id: str | None = None) -> dict:
     return {"students": engine.overview(sinif, ders_id)}
+
+
+@app.post("/demo/seed")
+def demo_seed() -> dict:
+    """Öğretmen paneli için 4-5 hazır öğrenci (gerçek olaylarla üretilir). Canlı demo öğrencisi etkilenmez."""
+    names = set(demo.seed(engine))
+    return {"students": [r for r in engine.overview() if r["student_id"] in names]}

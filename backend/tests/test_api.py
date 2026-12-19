@@ -102,3 +102,28 @@ def test_teacher_overview_filters():
     assert {r["student_id"] for r in rows} == {"a", "b"}
     rows = client.get("/teacher/overview?sinif=8&ders_id=fen").json()["students"]
     assert [r["student_id"] for r in rows] == ["a"] and rows[0]["sinif"] == 8
+
+
+def test_demo_seed_fills_teacher_panel_with_real_engine_values():
+    post("SESSION_STARTED", {"sinif": 8, "ders_id": "fen"}, sid="Ayşe")  # canlı demo öğrencisi
+    rows = client.post("/demo/seed").json()["students"]
+    by = {r["student_id"]: r for r in rows}
+    assert set(by) == {"Elif", "Mehmet", "Zeynep", "Can", "Deniz"}
+    assert by["Elif"]["level"] == "red" and "bilgi eksiği değil" in by["Elif"]["explanation"]
+    assert by["Mehmet"]["level"] == "yellow"
+    assert by["Zeynep"]["level"] == "green" and by["Can"]["level"] == "green"
+    assert rows[0]["student_id"] == "Elif"  # riske göre sıralı
+    assert "Ayşe" in {r["student_id"] for r in client.get("/teacher/overview").json()["students"]}
+    again = client.post("/demo/seed").json()["students"]  # tekrar çağrılabilir, çoğalmaz
+    assert len(again) == 5 and len(client.get("/teacher/overview").json()["students"]) == 6
+
+
+def test_pretest_band_file_preferred(tmp_path, monkeypatch):
+    import json
+    (tmp_path / "ontest").mkdir()
+    item = {"id": "b1", "channel": "visual", "type": "secim", "soru": "?", "secenekler": {"a": "x"}, "dogru": "a"}
+    (tmp_path / "ontest" / "1-4.json").write_text(json.dumps({"items": [item]}), encoding="utf-8")
+    (tmp_path / "ontest.json").write_text(json.dumps({"items": []}), encoding="utf-8")
+    monkeypatch.setattr(main, "DATA", tmp_path)
+    assert [i["id"] for i in main.load_pretest(3)] == ["b1"]   # bant dosyası var
+    assert main.load_pretest(10) == []                          # bant yok → eski dosya
