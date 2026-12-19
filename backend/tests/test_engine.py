@@ -160,3 +160,27 @@ def test_median_time_comes_from_content_service(engine):
 def test_mastery_only_stores_touched_nodes(engine):
     engine.process(ev("ANSWER_SUBMITTED", {"node_id": "s08.fen.u03.k06", "question_id": "q_k06_1", "correct": True, "time_s": 28}))
     assert set(engine.state("ayse").mastery) == {"s08.fen.u03.k06"}
+
+
+def test_backstep_can_drop_to_previous_grade(tmp_path):
+    """9. sınıf Fizik konusu, 8. sınıf Fen konusuna dayanıyor; zorlanan öğrenci 8. sınıfa iner."""
+    from test_curriculum import ders, write_curriculum
+    s08 = ders(8, "fen", ["k01", "k02"], ic_kenar=[("k01", "k02")])
+    s09 = ders(9, "fizik", ["k01"], dis=[("s08.fen.u01.k02", "s09.fizik.u01.k01")])
+    eng = Engine(Curriculum(write_curriculum(tmp_path, [s08, s09])), lambda s: load("ontest.json")["items"])
+    eng.process(ev("SESSION_STARTED", {"sinif": 9, "ders_id": "fizik"}))
+    for i in range(3):
+        eng.process(ev("ANSWER_SUBMITTED", {"node_id": "s09.fizik.u01.k01", "question_id": f"x{i}", "correct": False, "time_s": 3}))
+    out = eng.process(ev("CHAT_MESSAGE_SENT", {"text": "Bunu zaten yapamıyorum"}))
+    rec = of(out, "CONTENT_RECOMMENDED")[0]["payload"]
+    assert rec["backstep"] and rec["node_id"] == "s08.fen.u01.k02"
+    assert "8. sınıf konusu" in rec["reason"]
+    st = eng.state("ayse")
+    assert (st.sinif, st.ders_id, st.returning_to) == (9, "fizik", "s09.fizik.u01.k01")  # oturum 9. sınıfta kalır
+
+
+def test_same_grade_backstep_reason_has_no_grade_prefix(engine):
+    for q in ("q_k06_1", "q_k06_2", "q_k06_3"):
+        engine.process(ev("ANSWER_SUBMITTED", {"node_id": "s08.fen.u03.k06", "question_id": q, "correct": False, "time_s": 4}))
+    out = engine.process(ev("CHAT_MESSAGE_SENT", {"text": "Bunu zaten yapamıyorum"}))
+    assert "sınıf konusu" not in of(out, "CONTENT_RECOMMENDED")[0]["payload"]["reason"]

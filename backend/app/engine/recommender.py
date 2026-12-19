@@ -1,7 +1,7 @@
 """K4 Öneri motoru (S4, S8). Bkz. docs/TASARIM.md §4.3."""
 from __future__ import annotations
 
-from .graph import ConceptGraph
+from .graph import ConceptGraph, sinif_of
 from .risk import NEGATIVE, RED
 from .state import StudentState
 
@@ -74,8 +74,10 @@ def recommend(g: ConceptGraph, st: StudentState) -> dict:
     if backstep:
         st.returning_to = cur if node_id != cur else None
         package = [c for c in BACKSTEP_PACKAGE if c in g.nodes[node_id]["icerik_turleri"]] or [content]
+        # Önkoşul başka bir sınıftaysa (dis_onkosullar) bunu açıkça söyle: "7. sınıf konusu: ..."
+        where = f"{sinif_of(node_id)}. sınıf konusu " if sinif_of(node_id) != sinif_of(cur) else ""
         reason = (f"Risk {st.risk:.2f} / duygu '{st.emotion_label}': önce önkoşul "
-                  f"'{g.nodes[node_id]['ad']}' ile özgüven toparlanıyor.")
+                  f"{where}'{g.nodes[node_id]['ad']}' ile özgüven toparlanıyor.")
     else:
         package = [content]
         reason = ("Geri adımdan dönüş: düşük baskılı deneyle konuya giriş." if returning and content == "lab"
