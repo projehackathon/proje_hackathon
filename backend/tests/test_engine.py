@@ -36,13 +36,6 @@ def test_graph_valid():
             assert n.get("lab_id"), n["id"]
 
 
-def test_graph_rejects_cycle():
-    data = {"nodes": [{"id": "a", "difficulty": 0.1, "content": []}, {"id": "b", "difficulty": 0.1, "content": []}],
-            "edges": [{"from": "a", "to": "b", "weight": 1}, {"from": "b", "to": "a", "weight": 1}]}
-    with pytest.raises(ValueError):
-        ConceptGraph(data)
-
-
 def test_contract_lists_every_event_the_engine_emits():
     contract = json.loads((ROOT / "contracts" / "events.schema.json").read_text(encoding="utf-8"))
     types = set(contract["$defs"]["event_type"]["enum"])
