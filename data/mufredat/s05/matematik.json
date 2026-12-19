@@ -12,10 +12,64 @@
     {
       "id": "s05.matematik.u01",
       "sira": 1,
-      "ad": "SAYILAR VE NİCELİKLER (2)",
+      "ad": "SAYILAR VE NİCELİKLER (1)",
       "konular": [
         {
           "id": "s05.matematik.u01.k01",
+          "ad": "Altı basamaklı sayıları okuma ve yazmayı çok basamaklı sayılara genelleyebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "MAT.5.1.1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s05.matematik.u01.k02",
+          "ad": "Doğal sayılar ve işlemler içeren gerçek yaşam problemlerini çözebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "MAT.5.1.2"
+          ],
+          "kazanim_indeksi": 1
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s05.matematik.u01.k01",
+          "to": "s05.matematik.u01.k02",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "MAT.5.1.1",
+          "metin": "Altı basamaklı sayıları okuma ve yazmayı çok basamaklı sayılara genelleyebilme"
+        },
+        {
+          "kod": "MAT.5.1.2",
+          "metin": "Doğal sayılar ve işlemler içeren gerçek yaşam problemlerini çözebilme"
+        }
+      ]
+    },
+    {
+      "id": "s05.matematik.u02",
+      "sira": 2,
+      "ad": "SAYILAR VE NİCELİKLER (2)",
+      "konular": [
+        {
+          "id": "s05.matematik.u02.k01",
           "ad": "Gerçek yaşam durumlarına karşılık gelen kesirleri farklı biçimlerde temsil edebilme",
           "zorluk": 0.5,
           "icerik_turleri": [
@@ -30,7 +84,7 @@
           "kazanim_indeksi": 0
         },
         {
-          "id": "s05.matematik.u01.k02",
+          "id": "s05.matematik.u02.k02",
           "ad": "Farklı gösterimlerle ifade edilen kesirlerin karşılaştırılmasına yönelik çıkarım yapabilme",
           "zorluk": 0.5,
           "icerik_turleri": [
@@ -47,8 +101,8 @@
       ],
       "onkosullar": [
         {
-          "from": "s05.matematik.u01.k01",
-          "to": "s05.matematik.u01.k02",
+          "from": "s05.matematik.u02.k01",
+          "to": "s05.matematik.u02.k02",
           "weight": 0.6
         }
       ],
@@ -64,12 +118,12 @@
       ]
     },
     {
-      "id": "s05.matematik.u02",
-      "sira": 2,
+      "id": "s05.matematik.u03",
+      "sira": 3,
       "ad": "İŞLEMLERLE CEBİRSEL DÜŞÜNME",
       "konular": [
         {
-          "id": "s05.matematik.u02.k01",
+          "id": "s05.matematik.u03.k01",
           "ad": "Eşitliğin korunumuna ve işlem özelliklerine yönelik çıkarım yapabilme",
           "zorluk": 0.5,
           "icerik_turleri": [
@@ -84,7 +138,7 @@
           "kazanim_indeksi": 0
         },
         {
-          "id": "s05.matematik.u02.k02",
+          "id": "s05.matematik.u03.k02",
           "ad": "Karşılaştığı günlük hayat ya da matematiksel durumlarda işlem önceliğini yorumlayabilme",
           "zorluk": 0.5,
           "icerik_turleri": [
@@ -99,7 +153,7 @@
           "kazanim_indeksi": 1
         },
         {
-          "id": "s05.matematik.u02.k03",
+          "id": "s05.matematik.u03.k03",
           "ad": "Sayı ve şekil örüntülerinin kuralına ilişkin muhakeme yapabilme",
           "zorluk": 0.5,
           "icerik_turleri": [
@@ -114,7 +168,7 @@
           "kazanim_indeksi": 2
         },
         {
-          "id": "s05.matematik.u02.k04",
+          "id": "s05.matematik.u03.k04",
           "ad": "Temel aritmetik işlem içeren durumlardaki algoritmaları yorumlayabilme",
           "zorluk": 0.5,
           "icerik_turleri": [
@@ -131,18 +185,18 @@
       ],
       "onkosullar": [
         {
-          "from": "s05.matematik.u02.k01",
-          "to": "s05.matematik.u02.k02",
+          "from": "s05.matematik.u03.k01",
+          "to": "s05.matematik.u03.k02",
           "weight": 0.6
         },
         {
-          "from": "s05.matematik.u02.k02",
-          "to": "s05.matematik.u02.k03",
+          "from": "s05.matematik.u03.k02",
+          "to": "s05.matematik.u03.k03",
           "weight": 0.6
         },
         {
-          "from": "s05.matematik.u02.k03",
-          "to": "s05.matematik.u02.k04",
+          "from": "s05.matematik.u03.k03",
+          "to": "s05.matematik.u03.k04",
           "weight": 0.6
         }
       ],
@@ -166,12 +220,12 @@
       ]
     },
     {
-      "id": "s05.matematik.u03",
-      "sira": 3,
+      "id": "s05.matematik.u04",
+      "sira": 4,
       "ad": "GEOMETRİK ŞEKİLLER",
       "konular": [
         {
-          "id": "s05.matematik.u03.k01",
+          "id": "s05.matematik.u04.k01",
           "ad": "Temel geometrik çizimler için matematiksel araç ve teknolojiden yararlanabilme",
           "zorluk": 0.5,
           "icerik_turleri": [
@@ -186,7 +240,7 @@
           "kazanim_indeksi": 0
         },
         {
-          "id": "s05.matematik.u03.k02",
+          "id": "s05.matematik.u04.k02",
           "ad": "Temel geometrik çizimlere dayalı deneyimlerini yansıtabilme",
           "zorluk": 0.5,
           "icerik_turleri": [
@@ -201,7 +255,7 @@
           "kazanim_indeksi": 1
         },
         {
-          "id": "s05.matematik.u03.k03",
+          "id": "s05.matematik.u04.k03",
           "ad": "Açıları ölçmek için matematiksel araç ve teknolojiden yararlanabilme",
           "zorluk": 0.5,
           "icerik_turleri": [
@@ -216,7 +270,7 @@
           "kazanim_indeksi": 2
         },
         {
-          "id": "s05.matematik.u03.k04",
+          "id": "s05.matematik.u04.k04",
           "ad": "Düzlemde iki veya üç doğrunun birbirine göre durumuna bağlı olarak oluşabilecek açılara dair çıkarım yapabilme",
           "zorluk": 0.5,
           "icerik_turleri": [
@@ -231,7 +285,7 @@
           "kazanim_indeksi": 3
         },
         {
-          "id": "s05.matematik.u03.k05",
+          "id": "s05.matematik.u04.k05",
           "ad": "Çokgenleri düzlemde ardışık olarak kesişen doğruların oluşturduğu kapalı şekiller olarak yorumlayabilme",
           "zorluk": 0.5,
           "icerik_turleri": [
@@ -246,7 +300,7 @@
           "kazanim_indeksi": 4
         },
         {
-          "id": "s05.matematik.u03.k06",
+          "id": "s05.matematik.u04.k06",
           "ad": "Çokgenlerin özellikleri ile ilgili edindiği deneyimleri yansıtabilme",
           "zorluk": 0.5,
           "icerik_turleri": [
@@ -261,7 +315,7 @@
           "kazanim_indeksi": 5
         },
         {
-          "id": "s05.matematik.u03.k07",
+          "id": "s05.matematik.u04.k07",
           "ad": "Matematiksel araç ve teknoloji yardımıyla düzlemde iki noktada kesişen çember çiftinin merkezleri ve kesişim noktalarından biri ile inşa edilen üçgenlerin kenar özelliklerine yönelik çıkarım yapabilme",
           "zorluk": 0.5,
           "icerik_turleri": [
@@ -278,33 +332,33 @@
       ],
       "onkosullar": [
         {
-          "from": "s05.matematik.u03.k01",
-          "to": "s05.matematik.u03.k02",
+          "from": "s05.matematik.u04.k01",
+          "to": "s05.matematik.u04.k02",
           "weight": 0.6
         },
         {
-          "from": "s05.matematik.u03.k02",
-          "to": "s05.matematik.u03.k03",
+          "from": "s05.matematik.u04.k02",
+          "to": "s05.matematik.u04.k03",
           "weight": 0.6
         },
         {
-          "from": "s05.matematik.u03.k03",
-          "to": "s05.matematik.u03.k04",
+          "from": "s05.matematik.u04.k03",
+          "to": "s05.matematik.u04.k04",
           "weight": 0.6
         },
         {
-          "from": "s05.matematik.u03.k04",
-          "to": "s05.matematik.u03.k05",
+          "from": "s05.matematik.u04.k04",
+          "to": "s05.matematik.u04.k05",
           "weight": 0.6
         },
         {
-          "from": "s05.matematik.u03.k05",
-          "to": "s05.matematik.u03.k06",
+          "from": "s05.matematik.u04.k05",
+          "to": "s05.matematik.u04.k06",
           "weight": 0.6
         },
         {
-          "from": "s05.matematik.u03.k06",
-          "to": "s05.matematik.u03.k07",
+          "from": "s05.matematik.u04.k06",
+          "to": "s05.matematik.u04.k07",
           "weight": 0.6
         }
       ],
@@ -340,12 +394,12 @@
       ]
     },
     {
-      "id": "s05.matematik.u04",
-      "sira": 4,
+      "id": "s05.matematik.u05",
+      "sira": 5,
       "ad": "GEOMETRİK NİCELİKLER",
       "konular": [
         {
-          "id": "s05.matematik.u04.k01",
+          "id": "s05.matematik.u05.k01",
           "ad": "Kenar uzunlukları doğal sayı olan bir dikdörtgenin çevre uzunluğu verildiğinde kenar uzunluklarını yorumlayabilme",
           "zorluk": 0.5,
           "icerik_turleri": [
@@ -360,7 +414,7 @@
           "kazanim_indeksi": 0
         },
         {
-          "id": "s05.matematik.u04.k02",
+          "id": "s05.matematik.u05.k02",
           "ad": "Birim karelerden yola çıkarak dikdörtgenin alanını değerlendirebilme",
           "zorluk": 0.5,
           "icerik_turleri": [
@@ -375,7 +429,7 @@
           "kazanim_indeksi": 1
         },
         {
-          "id": "s05.matematik.u04.k03",
+          "id": "s05.matematik.u05.k03",
           "ad": "Kenar uzunlukları doğal sayı olan bir dikdörtgenin alanının ölçüsü verildiğinde çevre uzunluğunu, çevre uzunluğu verildiğinde alanını yorumlayabilme",
           "zorluk": 0.5,
           "icerik_turleri": [
@@ -390,7 +444,7 @@
           "kazanim_indeksi": 2
         },
         {
-          "id": "s05.matematik.u04.k04",
+          "id": "s05.matematik.u05.k04",
           "ad": "Dikdörtgenin çevre uzunluğu ve alanı ile ilgili problemleri çözebilme",
           "zorluk": 0.5,
           "icerik_turleri": [
@@ -407,18 +461,18 @@
       ],
       "onkosullar": [
         {
-          "from": "s05.matematik.u04.k01",
-          "to": "s05.matematik.u04.k02",
+          "from": "s05.matematik.u05.k01",
+          "to": "s05.matematik.u05.k02",
           "weight": 0.6
         },
         {
-          "from": "s05.matematik.u04.k02",
-          "to": "s05.matematik.u04.k03",
+          "from": "s05.matematik.u05.k02",
+          "to": "s05.matematik.u05.k03",
           "weight": 0.6
         },
         {
-          "from": "s05.matematik.u04.k03",
-          "to": "s05.matematik.u04.k04",
+          "from": "s05.matematik.u05.k03",
+          "to": "s05.matematik.u05.k04",
           "weight": 0.6
         }
       ],
@@ -442,12 +496,12 @@
       ]
     },
     {
-      "id": "s05.matematik.u05",
-      "sira": 5,
+      "id": "s05.matematik.u06",
+      "sira": 6,
       "ad": "İSTATİSTİKSEL ARAŞTIRMA SÜRECİ",
       "konular": [
         {
-          "id": "s05.matematik.u05.k01",
+          "id": "s05.matematik.u06.k01",
           "ad": "Kategorik veri ile çalışabilme",
           "zorluk": 0.5,
           "icerik_turleri": [
@@ -462,7 +516,7 @@
           "kazanim_indeksi": 0
         },
         {
-          "id": "s05.matematik.u05.k02",
+          "id": "s05.matematik.u06.k02",
           "ad": "Başkaları tarafından oluşturulan kategorik veriye dayalı istatistiksel sonuç veya yorumları tartışabilme",
           "zorluk": 0.5,
           "icerik_turleri": [
@@ -479,8 +533,8 @@
       ],
       "onkosullar": [
         {
-          "from": "s05.matematik.u05.k01",
-          "to": "s05.matematik.u05.k02",
+          "from": "s05.matematik.u06.k01",
+          "to": "s05.matematik.u06.k02",
           "weight": 0.6
         }
       ],
@@ -496,12 +550,12 @@
       ]
     },
     {
-      "id": "s05.matematik.u06",
-      "sira": 6,
+      "id": "s05.matematik.u07",
+      "sira": 7,
       "ad": "VERİDEN OLASILIĞA",
       "konular": [
         {
-          "id": "s05.matematik.u06.k01",
+          "id": "s05.matematik.u07.k01",
           "ad": "Herhangi bir olayın olasılığının 0 (imkânsız) ile 1 (kesin) arasında (0 ve 1 dâhil) olduğunu (olasılık spektrumu) yorumlayabilme",
           "zorluk": 0.5,
           "icerik_turleri": [
@@ -516,7 +570,7 @@
           "kazanim_indeksi": 0
         },
         {
-          "id": "s05.matematik.u06.k02",
+          "id": "s05.matematik.u07.k02",
           "ad": "Olayları az ya da çok olasılıklı şeklinde yapılandırabilme",
           "zorluk": 0.5,
           "icerik_turleri": [
@@ -533,8 +587,8 @@
       ],
       "onkosullar": [
         {
-          "from": "s05.matematik.u06.k01",
-          "to": "s05.matematik.u06.k02",
+          "from": "s05.matematik.u07.k01",
+          "to": "s05.matematik.u07.k02",
           "weight": 0.6
         }
       ],
