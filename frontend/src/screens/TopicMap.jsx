@@ -3,7 +3,7 @@ import { useEffect, useMemo, useState } from 'react'
 import { ArrowLeft, ArrowRight, FlaskConical, List, Network } from 'lucide-react'
 import { getCurriculum, getStudent } from '../api.js'
 import { DurumBadge, ErrorBox } from '../components.jsx'
-import { labForTopic, labsForSubject, labsForUnit } from '../labs/index.js'
+import { labForTopic } from '../labs/index.js'
 
 function MasteryBar({ value }) {
   const pct = Math.round((value ?? 0) * 100)
@@ -116,7 +116,6 @@ export default function TopicMap({ session, rec, onOpen, onOpenLab, onBack }) {
   }
 
   const mastery = student?.mastery ?? {}
-  const relatedLabs = labsForSubject(session.ders_id, session.sinif)
 
   return (
     <div className="stack">
@@ -155,25 +154,6 @@ export default function TopicMap({ session, rec, onOpen, onOpenLab, onBack }) {
         </div>
       )}
 
-      {/* Derse Özel Sanal Laboratuvar Kısayolları */}
-      {relatedLabs.length > 0 && onOpenLab && (
-        <section className="card">
-          <div className="section-head" style={{ marginBottom: 12 }}>
-            <h3>
-              <FlaskConical size={19} color="var(--primary)" /> Bu Dersin Sanal Laboratuvarları
-            </h3>
-            <span className="muted small">Konuyu deneyerek pekiştir</span>
-          </div>
-          <div className="toolbar">
-            {relatedLabs.map((l) => (
-              <button key={l.id} className="ghost" style={{ borderColor: l.color }} onClick={() => onOpenLab(l.id)}>
-                <FlaskConical size={15} color={l.color} /> {l.title} <ArrowRight size={14} />
-              </button>
-            ))}
-          </div>
-        </section>
-      )}
-
       {!ders && !error && <p className="muted">Konular yükleniyor…</p>}
 
       {ders && view === 'cizge' && (
@@ -190,7 +170,6 @@ export default function TopicMap({ session, rec, onOpen, onOpenLab, onBack }) {
         [...ders.uniteler]
           .sort((a, b) => a.sira - b.sira)
           .map((u) => {
-            const unitLabs = labsForUnit(u.ad, session.ders_id)
             return (
               <section className="card" key={u.id}>
                 <div className="section-head">
@@ -198,17 +177,6 @@ export default function TopicMap({ session, rec, onOpen, onOpenLab, onBack }) {
                     {u.sira}. {u.ad}
                   </h3>
                   <div className="toolbar" style={{ gap: 8 }}>
-                    {onOpenLab &&
-                      unitLabs.map((l) => (
-                        <button
-                          key={l.id}
-                          className="ghost"
-                          style={{ borderColor: l.color, padding: '6px 12px', fontSize: '0.84em' }}
-                          onClick={() => onOpenLab(l.id)}
-                        >
-                          <FlaskConical size={14} color={l.color} /> Deneyi Aç: {l.title}
-                        </button>
-                      ))}
                     <span className="pill">{u.konular.length} konu</span>
                   </div>
                 </div>
@@ -229,9 +197,6 @@ export default function TopicMap({ session, rec, onOpen, onOpenLab, onBack }) {
                           <span className="topic-name">
                             <span className="topic-index">{idx + 1}</span>
                             <span>{k.ad}</span>
-                            {matchedLab && (
-                              <span className="pill lab-pill">Deney · {matchedLab.shortTitle}</span>
-                            )}
                           </span>
                           <MasteryBar value={mastery[k.id]} />
                         </button>
@@ -239,12 +204,11 @@ export default function TopicMap({ session, rec, onOpen, onOpenLab, onBack }) {
                           <button
                             className="ghost topic-lab-btn"
                             style={{ borderColor: matchedLab.color }}
-                            title={`Doğrudan stüdyoda aç: ${matchedLab.title}`}
+                            title={`Deney: ${matchedLab.title}`}
                             aria-label={`${matchedLab.title} deneyini aç`}
                             onClick={() => onOpenLab(matchedLab.id)}
                           >
-                            <FlaskConical size={15} color={matchedLab.color} />
-                            <span>Deney</span>
+                            <FlaskConical size={16} color={matchedLab.color} />
                           </button>
                         )}
                       </li>

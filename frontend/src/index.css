@@ -2089,6 +2089,8 @@ pre {
 @media (max-width: 960px) {
   .lab-stage { grid-template-columns: minmax(0, 1fr); grid-template-rows: auto auto auto auto; height: auto; }
   .ls-scene { height: 54vh; min-height: 300px; } .ls-panel { grid-row: auto; grid-column: 1; max-height: none; } .ls-panel-body { overflow: visible; } .ls-bar { grid-column: 1; }
+}
+
 /* LabHub filtreler + arama + TopicMap konu satırı deney kısayolu */
 .lab-filter-stack {
   display: flex;
@@ -2161,9 +2163,12 @@ pre {
 
 .topic-lab-btn {
   flex: 0 0 auto;
-  padding: 8px 13px;
-  font-size: 0.85em;
-  white-space: nowrap;
+  align-self: center;
+  width: 40px;
+  height: 40px;
+  padding: 0;
+  display: inline-grid;
+  place-items: center;
 }
 
 @media (max-width: 680px) {
@@ -2171,11 +2176,4 @@ pre {
     min-width: 100%;
   }
 
-  .topic-item-row {
-    flex-direction: column;
-  }
-
-  .topic-lab-btn {
-    justify-content: center;
-  }
 }

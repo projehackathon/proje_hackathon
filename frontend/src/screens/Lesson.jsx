@@ -428,6 +428,7 @@ export default function Lesson({ session, start, xp = 0, streak = 0, onReward, o
       <aside className="lesson-side">
         <Chat
           kademe={session?.kademe}
+          context={{ sinif: session?.sinif, ders: session?.ders_adi, konu: loadedName ?? rec.node_name }}
           onDerived={onDerived}
           askSelf={askSelf}
           onSelfDone={() => setAskSelf(false)}
