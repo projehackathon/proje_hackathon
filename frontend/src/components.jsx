@@ -1,5 +1,5 @@
 // Ekranlar arası paylaşılan küçük görsel bileşenler (dark-first).
-import { AlertTriangle, RefreshCw, Sparkles } from 'lucide-react'
+import { AlertTriangle, RefreshCw } from 'lucide-react'
 
 const RISK = {
   green: { label: 'İyi gidiyor', dot: 'dot-green' },
