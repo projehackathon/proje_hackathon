@@ -1,0 +1,130 @@
+{
+  "version": "1.0.0",
+  "note": "ÖRNEK içerik. Kişi C her düğüm için özet + en az 2 soru + 1 kolay soru yazar. Zorunlu soru alanları: id, soru, secenekler, dogru, median_time_s, kaynak. median_time_s: ortalama çözme süresi (hızlı-yanlış tespiti için). kaynak: nereden uyarlandı.",
+  "nodes": {
+    "n03": {
+      "ozet": "Basınç, bir yüzeye dik etki eden kuvvetin o yüzeyin birim alanına düşen kısmıdır. Kuvvet aynı kalırsa yüzey büyüdükçe basınç azalır; yüzey küçüldükçe basınç artar. Örnek: Kar ayakkabısı yüzeyi büyütür, kişi kara batmaz.",
+      "video": null,
+      "sorular": [
+        {
+          "id": "q_n03_1",
+          "zorluk": "orta",
+          "median_time_s": 25,
+          "soru": "Aynı kişi önce topuklu ayakkabıyla, sonra spor ayakkabıyla yumuşak toprağa basıyor. Hangisinde daha çok batar?",
+          "secenekler": {
+            "a": "Topuklu",
+            "b": "Spor",
+            "c": "İkisi aynı"
+          },
+          "dogru": "a",
+          "ipucu": "Hangisinin yere değen yüzeyi daha küçük?",
+          "kaynak": "Ekip tarafından yazıldı (örnek)"
+        },
+        {
+          "id": "q_n03_2",
+          "zorluk": "orta",
+          "median_time_s": 25,
+          "soru": "Bıçağın keskin tarafı neden kolay keser?",
+          "secenekler": {
+            "a": "Yüzeyi küçük olduğu için basınç büyüktür",
+            "b": "Ağırlığı fazla olduğu için",
+            "c": "Yüzeyi büyük olduğu için"
+          },
+          "dogru": "a",
+          "ipucu": "Kuvvet aynı, yüzey küçülürse basınca ne olur?",
+          "kaynak": "Ekip tarafından yazıldı (örnek)"
+        }
+      ],
+      "kolay_sorular": [
+        {
+          "id": "e_n03_1",
+          "zorluk": "kolay",
+          "median_time_s": 15,
+          "soru": "Yüzey alanı büyürse (kuvvet aynıyken) basınç ne olur?",
+          "secenekler": {
+            "a": "Azalır",
+            "b": "Artar"
+          },
+          "dogru": "a",
+          "kaynak": "Ekip tarafından yazıldı (örnek)"
+        },
+        {
+          "id": "e_n03_2",
+          "zorluk": "kolay",
+          "median_time_s": 15,
+          "soru": "Kar ayakkabısı neden geniştir?",
+          "secenekler": {
+            "a": "Basıncı azaltıp batmamak için",
+            "b": "Daha hızlı koşmak için"
+          },
+          "dogru": "a",
+          "kaynak": "Ekip tarafından yazıldı (örnek)"
+        }
+      ],
+      "ozet_kaynak": "Ekip tarafından yazıldı (örnek)"
+    },
+    "n06": {
+      "ozet": "Sıvılar bulundukları kabın her yerine basınç uygular. Derinlik arttıkça üstteki sıvı miktarı artar, bu yüzden sıvı basıncı da artar. Barajların alt kısmı bu nedenle daha kalın yapılır.",
+      "video": null,
+      "sorular": [
+        {
+          "id": "q_n06_1",
+          "zorluk": "orta",
+          "median_time_s": 30,
+          "soru": "Bir su tankının yan yüzünde üç delik var: üstte, ortada, altta. Su en uzağa hangisinden fışkırır?",
+          "secenekler": {
+            "a": "Üstteki",
+            "b": "Ortadaki",
+            "c": "Alttaki"
+          },
+          "dogru": "c",
+          "ipucu": "Hangi deliğin üstünde daha çok su var?",
+          "kaynak": "Ekip tarafından yazıldı (örnek)"
+        },
+        {
+          "id": "q_n06_2",
+          "zorluk": "orta",
+          "median_time_s": 30,
+          "soru": "Dalgıç daha derine indikçe kulaklarında neden daha fazla baskı hisseder?",
+          "secenekler": {
+            "a": "Derinlik arttıkça sıvı basıncı artar",
+            "b": "Su soğuduğu için",
+            "c": "Derinlik arttıkça basınç azalır"
+          },
+          "dogru": "a",
+          "ipucu": "Derinlik ile basınç arasındaki ilişkiyi düşün.",
+          "kaynak": "Ekip tarafından yazıldı (örnek)"
+        },
+        {
+          "id": "q_n06_3",
+          "zorluk": "orta",
+          "median_time_s": 30,
+          "soru": "Barajların alt kısmı neden üst kısmından kalındır?",
+          "secenekler": {
+            "a": "Altta su basıncı daha büyük olduğu için",
+            "b": "Daha güzel göründüğü için",
+            "c": "Üstte basınç daha büyük olduğu için"
+          },
+          "dogru": "a",
+          "ipucu": "Barajın altında, üstünde kaç metre su var?",
+          "kaynak": "Ekip tarafından yazıldı (örnek)"
+        }
+      ],
+      "kolay_sorular": [
+        {
+          "id": "e_n06_1",
+          "zorluk": "kolay",
+          "median_time_s": 15,
+          "soru": "Derinlik artarsa sıvı basıncı ne olur?",
+          "secenekler": {
+            "a": "Artar",
+            "b": "Azalır"
+          },
+          "dogru": "a",
+          "kaynak": "Ekip tarafından yazıldı (örnek)"
+        }
+      ],
+      "ozet_kaynak": "Ekip tarafından yazıldı (örnek)"
+    }
+  }
+}

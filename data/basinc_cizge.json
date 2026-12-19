@@ -1,0 +1,43 @@
+{
+  "unit_id": "fen8_basinc",
+  "unit_name": "8. Sınıf Fen Bilimleri - Basınç",
+  "version": "1.0.0",
+  "sources": ["S4", "S8"],
+  "content_types": {
+    "video": "Kısa anlatım videosu (görsel + sözel birlikte)",
+    "ozet": "3 dakikalık yapılandırılmış özet (metin + şema)",
+    "soru": "Alıştırma sorusu",
+    "kolay_soru": "Özgüven için düşük zorluklu soru",
+    "kavram_haritasi": "Görsel kavram haritası / karşılaştırma tablosu",
+    "flashcard": "Kendi cümlesiyle açıklama kartı",
+    "lab": "Sanal laboratuvar deneyi"
+  },
+  "nodes": [
+    {"id": "n01", "name": "Kuvvet ve ağırlık (ön bilgi)", "difficulty": 0.15, "content": ["ozet", "kolay_soru", "flashcard"]},
+    {"id": "n02", "name": "Yüzey alanı (ön bilgi)", "difficulty": 0.15, "content": ["ozet", "kolay_soru", "kavram_haritasi"]},
+    {"id": "n03", "name": "Katı basıncı kavramı", "difficulty": 0.35, "content": ["video", "ozet", "soru", "kolay_soru", "lab"], "lab_id": "lab_kum"},
+    {"id": "n04", "name": "Katı basıncını etkileyen faktörler (kuvvet ve yüzey ilişkisi)", "difficulty": 0.45, "content": ["video", "kavram_haritasi", "soru", "lab"], "lab_id": "lab_kum"},
+    {"id": "n05", "name": "Günlük hayatta katı basıncı (kar ayakkabısı, bıçak, çivi)", "difficulty": 0.4, "content": ["ozet", "soru", "flashcard"]},
+    {"id": "n06", "name": "Sıvı basıncı ve derinlik", "difficulty": 0.5, "content": ["video", "ozet", "soru", "kolay_soru", "lab"], "lab_id": "lab_tank"},
+    {"id": "n07", "name": "Sıvı basıncı ve sıvının yoğunluğu", "difficulty": 0.55, "content": ["video", "kavram_haritasi", "soru", "lab"], "lab_id": "lab_tank"},
+    {"id": "n08", "name": "Sıvı basıncı kabın şekline bağlı değildir (bileşik kaplar)", "difficulty": 0.6, "content": ["video", "soru", "lab"], "lab_id": "lab_tank"},
+    {"id": "n09", "name": "Açık hava basıncının varlığı", "difficulty": 0.45, "content": ["video", "ozet", "soru", "kolay_soru"]},
+    {"id": "n10", "name": "Yükseklik ve açık hava basıncı", "difficulty": 0.55, "content": ["video", "kavram_haritasi", "soru"]},
+    {"id": "n11", "name": "Gaz basıncı uygulamaları (pipet, vantuz, enjektör)", "difficulty": 0.5, "content": ["ozet", "soru", "flashcard"]},
+    {"id": "n12", "name": "Kaldırma kuvvetine giriş", "difficulty": 0.65, "content": ["video", "ozet", "soru"]}
+  ],
+  "edges": [
+    {"from": "n01", "to": "n03", "weight": 0.8},
+    {"from": "n02", "to": "n03", "weight": 0.8},
+    {"from": "n03", "to": "n04", "weight": 0.9},
+    {"from": "n04", "to": "n05", "weight": 0.7},
+    {"from": "n03", "to": "n06", "weight": 0.6},
+    {"from": "n06", "to": "n07", "weight": 0.8},
+    {"from": "n06", "to": "n08", "weight": 0.8},
+    {"from": "n03", "to": "n09", "weight": 0.4},
+    {"from": "n09", "to": "n10", "weight": 0.9},
+    {"from": "n09", "to": "n11", "weight": 0.8},
+    {"from": "n06", "to": "n12", "weight": 0.7},
+    {"from": "n07", "to": "n12", "weight": 0.6}
+  ]
+}

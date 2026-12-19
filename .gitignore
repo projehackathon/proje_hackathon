@@ -1,0 +1,23 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Node
+node_modules/
+dist/
+
+# Gizli anahtarlar: API anahtarını ASLA commit'leme
+.env
+.env.*
+!.env.example
+
+# Editör / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# LLM ile talep anında üretilen içerik önbelleği (commit edilmez)
+data/.cache/

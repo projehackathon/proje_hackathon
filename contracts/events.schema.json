@@ -1,0 +1,256 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "mindgraph/events.schema.json",
+  "title": "MindGraph olay sözleşmesi",
+  "version": "1.0.0",
+  "description": "Arayüz yalnızca 'ui' üreticili olayları gönderir (POST /events). Backend türetilmiş olayları aynı istekte 'derived' listesi olarak döner. Alan eklemek serbest, alan silmek/yeniden adlandırmak ekip kararıyla. node_id alanları küresel konu kimliğidir (örn. 's08.fen.u03.k01'), bkz. contracts/curriculum.schema.json.",
+  "type": "object",
+  "required": [
+    "event_type",
+    "student_id",
+    "payload"
+  ],
+  "properties": {
+    "event_id": {
+      "type": "string",
+      "description": "uuid; boşsa backend üretir"
+    },
+    "event_type": {
+      "$ref": "#/$defs/event_type"
+    },
+    "schema_version": {
+      "const": "1.0.0"
+    },
+    "student_id": {
+      "type": "string"
+    },
+    "session_id": {
+      "type": "string"
+    },
+    "timestamp": {
+      "type": "string",
+      "format": "date-time",
+      "description": "ISO-8601; boşsa backend sunucu saatini yazar"
+    },
+    "producer": {
+      "enum": [
+        "ui",
+        "diagnostic",
+        "behavior_engine",
+        "emotion_engine",
+        "recommender",
+        "lab"
+      ]
+    },
+    "payload": {
+      "type": "object"
+    }
+  },
+  "$defs": {
+    "event_type": {
+      "enum": [
+        "SESSION_STARTED",
+        "DIAGNOSTIC_STARTED",
+        "DIAGNOSTIC_COMPLETED",
+        "PROFILE_ASSIGNED",
+        "METHOD_ADAPTED",
+        "SELF_REPORT_MISMATCH",
+        "ANSWER_SUBMITTED",
+        "CONTENT_VIEWED",
+        "HINT_REQUESTED",
+        "CHAT_MESSAGE_SENT",
+        "SELF_REPORT_SUBMITTED",
+        "DROPOUT_RISK_UPDATED",
+        "EMOTION_DETECTED",
+        "CONTENT_RECOMMENDED",
+        "LAB_STARTED",
+        "LAB_COMPLETED",
+        "TEACHER_ALERT_RAISED"
+      ]
+    },
+    "emotion_label": {
+      "enum": [
+        "kaygı",
+        "bıkkınlık",
+        "kafa_karışıklığı",
+        "motivasyonlu",
+        "nötr"
+      ]
+    },
+    "content_type": {
+      "enum": [
+        "video",
+        "ozet",
+        "soru",
+        "kolay_soru",
+        "kavram_haritasi",
+        "flashcard",
+        "lab"
+      ]
+    }
+  },
+  "x-events": {
+    "SESSION_STARTED": {
+      "producer": "ui",
+      "consumer": "recommender",
+      "payload": {
+        "sinif": "int 1-12",
+        "ders_id": "string",
+        "node_id": "konu_id | null: null ise dersin ilk konusu"
+      }
+    },
+    "DIAGNOSTIC_STARTED": {
+      "producer": "ui",
+      "consumer": "diagnostic",
+      "payload": {}
+    },
+    "DIAGNOSTIC_COMPLETED": {
+      "producer": "ui",
+      "consumer": "diagnostic",
+      "payload": {
+        "responses": "object: {madde_id: cevap}; likert 1-5, secim 'a'-'d', sira ['x','y',...], acik_uclu metin"
+      }
+    },
+    "PROFILE_ASSIGNED": {
+      "producer": "diagnostic",
+      "consumer": "recommender, ui",
+      "payload": {
+        "w_visual": "number 0.3-0.7",
+        "w_verbal": "number 0.3-0.7",
+        "w_affective": "number 0-1",
+        "mixed": "boolean",
+        "confidence": "number: kanal güven aralığı yarıçapı",
+        "raw": "object: {visual, verbal, affective}"
+      }
+    },
+    "METHOD_ADAPTED": {
+      "producer": "recommender",
+      "consumer": "ui",
+      "payload": {
+        "w_visual": "number",
+        "w_verbal": "number",
+        "reason": "'performance_override' | 'calibration'"
+      }
+    },
+    "SELF_REPORT_MISMATCH": {
+      "producer": "emotion_engine",
+      "consumer": "ui, teacher",
+      "payload": {
+        "detected": "emotion_label",
+        "reported": "emotion_label",
+        "confidence": "number"
+      }
+    },
+    "ANSWER_SUBMITTED": {
+      "producer": "ui",
+      "consumer": "behavior_engine",
+      "payload": {
+        "node_id": "string",
+        "question_id": "string",
+        "correct": "boolean",
+        "time_s": "number",
+        "presentation": "'visual' | 'verbal' (opsiyonel; kalibrasyon için)"
+      }
+    },
+    "CONTENT_VIEWED": {
+      "producer": "ui",
+      "consumer": "behavior_engine",
+      "payload": {
+        "node_id": "string",
+        "content_type": "content_type",
+        "progress": "number 0-1: kapatıldığında ne kadarı izlendi/okundu"
+      }
+    },
+    "HINT_REQUESTED": {
+      "producer": "ui",
+      "consumer": "behavior_engine",
+      "payload": {
+        "node_id": "string",
+        "question_id": "string"
+      }
+    },
+    "CHAT_MESSAGE_SENT": {
+      "producer": "ui",
+      "consumer": "emotion_engine",
+      "payload": {
+        "text": "string",
+        "message_id": "string"
+      }
+    },
+    "SELF_REPORT_SUBMITTED": {
+      "producer": "ui",
+      "consumer": "emotion_engine",
+      "payload": {
+        "label": "emotion_label"
+      }
+    },
+    "DROPOUT_RISK_UPDATED": {
+      "producer": "behavior_engine",
+      "consumer": "recommender, teacher",
+      "payload": {
+        "risk": "number 0-1",
+        "raw": "number",
+        "level": "'green' | 'yellow' | 'red'",
+        "features": "object",
+        "modality_missing": "string[]"
+      }
+    },
+    "EMOTION_DETECTED": {
+      "producer": "emotion_engine",
+      "consumer": "behavior_engine, recommender, ui",
+      "payload": {
+        "label": "emotion_label",
+        "confidence": "number",
+        "evidence": "string",
+        "message_id": "string",
+        "ask_self_report": "boolean"
+      }
+    },
+    "CONTENT_RECOMMENDED": {
+      "producer": "recommender",
+      "consumer": "ui",
+      "payload": {
+        "node_id": "string",
+        "node_name": "string",
+        "content_type": "content_type",
+        "package": "content_type[]: geri adımda ['ozet','kolay_soru','kolay_soru']",
+        "score": "number",
+        "backstep": "boolean",
+        "lab_id": "string | null",
+        "reason": "string"
+      }
+    },
+    "LAB_STARTED": {
+      "producer": "ui",
+      "consumer": "behavior_engine",
+      "payload": {
+        "lab_id": "string",
+        "node_id": "string",
+        "prediction": "string"
+      }
+    },
+    "LAB_COMPLETED": {
+      "producer": "ui",
+      "consumer": "behavior_engine, recommender",
+      "payload": {
+        "lab_id": "string",
+        "node_id": "string",
+        "trials": "int",
+        "controlled_ratio": "number 0-1",
+        "prediction_correct": "boolean",
+        "time_to_correct_s": "number",
+        "misconception_resolved": "boolean | null",
+        "success": "boolean"
+      }
+    },
+    "TEACHER_ALERT_RAISED": {
+      "producer": "behavior_engine",
+      "consumer": "teacher",
+      "payload": {
+        "risk": "number",
+        "primary_cause": "'knowledge' | 'affect' | 'engagement'",
+        "explanation": "string"
+      }
+    }
+  }
+}

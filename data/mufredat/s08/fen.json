@@ -1,0 +1,237 @@
+{
+  "schema_version": "1.0.0",
+  "sinif": 8,
+  "ders_id": "fen",
+  "ders_adi": "Fen Bilimleri",
+  "durum": "ornek",
+  "program": {
+    "ad": "Fen Bilimleri Dersi Öğretim Programı",
+    "yil": null,
+    "kaynak_url": null
+  },
+  "not": "ÖRNEK: Konu çizgesi elle kuruldu; kazanımlar ve ünite sırası MEB programından henüz doğrulanmadı (Kişi 2).",
+  "uniteler": [
+    {
+      "id": "s08.fen.u03",
+      "sira": 3,
+      "ad": "Basınç",
+      "kazanimlar": [],
+      "konular": [
+        {
+          "id": "s08.fen.u03.k01",
+          "ad": "Kuvvet ve ağırlık (ön bilgi)",
+          "zorluk": 0.15,
+          "icerik_turleri": [
+            "ozet",
+            "kolay_soru",
+            "flashcard"
+          ],
+          "kazanim_kodlari": [],
+          "lab_id": null
+        },
+        {
+          "id": "s08.fen.u03.k02",
+          "ad": "Yüzey alanı (ön bilgi)",
+          "zorluk": 0.15,
+          "icerik_turleri": [
+            "ozet",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [],
+          "lab_id": null
+        },
+        {
+          "id": "s08.fen.u03.k03",
+          "ad": "Katı basıncı kavramı",
+          "zorluk": 0.35,
+          "icerik_turleri": [
+            "video",
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "lab"
+          ],
+          "kazanim_kodlari": [],
+          "lab_id": "lab_kum"
+        },
+        {
+          "id": "s08.fen.u03.k04",
+          "ad": "Katı basıncını etkileyen faktörler (kuvvet ve yüzey ilişkisi)",
+          "zorluk": 0.45,
+          "icerik_turleri": [
+            "video",
+            "kavram_haritasi",
+            "soru",
+            "lab"
+          ],
+          "kazanim_kodlari": [],
+          "lab_id": "lab_kum"
+        },
+        {
+          "id": "s08.fen.u03.k05",
+          "ad": "Günlük hayatta katı basıncı (kar ayakkabısı, bıçak, çivi)",
+          "zorluk": 0.4,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "flashcard"
+          ],
+          "kazanim_kodlari": [],
+          "lab_id": null
+        },
+        {
+          "id": "s08.fen.u03.k06",
+          "ad": "Sıvı basıncı ve derinlik",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "video",
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "lab"
+          ],
+          "kazanim_kodlari": [],
+          "lab_id": "lab_tank"
+        },
+        {
+          "id": "s08.fen.u03.k07",
+          "ad": "Sıvı basıncı ve sıvının yoğunluğu",
+          "zorluk": 0.55,
+          "icerik_turleri": [
+            "video",
+            "kavram_haritasi",
+            "soru",
+            "lab"
+          ],
+          "kazanim_kodlari": [],
+          "lab_id": "lab_tank"
+        },
+        {
+          "id": "s08.fen.u03.k08",
+          "ad": "Sıvı basıncı kabın şekline bağlı değildir (bileşik kaplar)",
+          "zorluk": 0.6,
+          "icerik_turleri": [
+            "video",
+            "soru",
+            "lab"
+          ],
+          "kazanim_kodlari": [],
+          "lab_id": "lab_tank"
+        },
+        {
+          "id": "s08.fen.u03.k09",
+          "ad": "Açık hava basıncının varlığı",
+          "zorluk": 0.45,
+          "icerik_turleri": [
+            "video",
+            "ozet",
+            "soru",
+            "kolay_soru"
+          ],
+          "kazanim_kodlari": [],
+          "lab_id": null
+        },
+        {
+          "id": "s08.fen.u03.k10",
+          "ad": "Yükseklik ve açık hava basıncı",
+          "zorluk": 0.55,
+          "icerik_turleri": [
+            "video",
+            "kavram_haritasi",
+            "soru"
+          ],
+          "kazanim_kodlari": [],
+          "lab_id": null
+        },
+        {
+          "id": "s08.fen.u03.k11",
+          "ad": "Gaz basıncı uygulamaları (pipet, vantuz, enjektör)",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "flashcard"
+          ],
+          "kazanim_kodlari": [],
+          "lab_id": null
+        },
+        {
+          "id": "s08.fen.u03.k12",
+          "ad": "Kaldırma kuvvetine giriş",
+          "zorluk": 0.65,
+          "icerik_turleri": [
+            "video",
+            "ozet",
+            "soru"
+          ],
+          "kazanim_kodlari": [],
+          "lab_id": null
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s08.fen.u03.k01",
+          "to": "s08.fen.u03.k03",
+          "weight": 0.8
+        },
+        {
+          "from": "s08.fen.u03.k02",
+          "to": "s08.fen.u03.k03",
+          "weight": 0.8
+        },
+        {
+          "from": "s08.fen.u03.k03",
+          "to": "s08.fen.u03.k04",
+          "weight": 0.9
+        },
+        {
+          "from": "s08.fen.u03.k04",
+          "to": "s08.fen.u03.k05",
+          "weight": 0.7
+        },
+        {
+          "from": "s08.fen.u03.k03",
+          "to": "s08.fen.u03.k06",
+          "weight": 0.6
+        },
+        {
+          "from": "s08.fen.u03.k06",
+          "to": "s08.fen.u03.k07",
+          "weight": 0.8
+        },
+        {
+          "from": "s08.fen.u03.k06",
+          "to": "s08.fen.u03.k08",
+          "weight": 0.8
+        },
+        {
+          "from": "s08.fen.u03.k03",
+          "to": "s08.fen.u03.k09",
+          "weight": 0.4
+        },
+        {
+          "from": "s08.fen.u03.k09",
+          "to": "s08.fen.u03.k10",
+          "weight": 0.9
+        },
+        {
+          "from": "s08.fen.u03.k09",
+          "to": "s08.fen.u03.k11",
+          "weight": 0.8
+        },
+        {
+          "from": "s08.fen.u03.k06",
+          "to": "s08.fen.u03.k12",
+          "weight": 0.7
+        },
+        {
+          "from": "s08.fen.u03.k07",
+          "to": "s08.fen.u03.k12",
+          "weight": 0.6
+        }
+      ]
+    }
+  ],
+  "dis_onkosullar": []
+}

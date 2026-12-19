@@ -1,0 +1,74 @@
+{
+  "schema_version": "1.0.0",
+  "kaynak": "TODO(Kişi 2): MEB haftalık ders çizelgesi bağlantısı",
+  "siniflar": [
+    {
+      "sinif": 1,
+      "kademe": "ilkokul",
+      "dersler": []
+    },
+    {
+      "sinif": 2,
+      "kademe": "ilkokul",
+      "dersler": []
+    },
+    {
+      "sinif": 3,
+      "kademe": "ilkokul",
+      "dersler": []
+    },
+    {
+      "sinif": 4,
+      "kademe": "ilkokul",
+      "dersler": []
+    },
+    {
+      "sinif": 5,
+      "kademe": "ortaokul",
+      "dersler": []
+    },
+    {
+      "sinif": 6,
+      "kademe": "ortaokul",
+      "dersler": []
+    },
+    {
+      "sinif": 7,
+      "kademe": "ortaokul",
+      "dersler": []
+    },
+    {
+      "sinif": 8,
+      "kademe": "ortaokul",
+      "dersler": [
+        {
+          "ders_id": "fen",
+          "ders_adi": "Fen Bilimleri",
+          "dosya": "s08/fen.json",
+          "durum": "ornek",
+          "zorunlu": true
+        }
+      ]
+    },
+    {
+      "sinif": 9,
+      "kademe": "lise",
+      "dersler": []
+    },
+    {
+      "sinif": 10,
+      "kademe": "lise",
+      "dersler": []
+    },
+    {
+      "sinif": 11,
+      "kademe": "lise",
+      "dersler": []
+    },
+    {
+      "sinif": 12,
+      "kademe": "lise",
+      "dersler": []
+    }
+  ]
+}
