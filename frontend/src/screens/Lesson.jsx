@@ -14,7 +14,6 @@ const TYPE_LABEL = {
   ozet: '📄 Özet', video: '🎬 Video', kavram_haritasi: '🗺️ Kavram haritası', flashcard: '🃏 Kartlar',
   soru: '❓ Soru', kolay_soru: '🙂 Kolay soru', lab: '🧪 Sanal deney',
 }
-const nodeName = (rec, content) => rec.node_name ?? content?.node?.ad ?? content?.node?.name ?? rec.node_id
 const elapsedSeconds = (startMs) => Math.round((performance.now() - startMs) / 100) / 10
 
 /** Öneri paketini somut gösterim öğelerine çevirir. Bilinmeyen lab ve biten sorular atlanır. */
@@ -137,7 +136,7 @@ function QuestionCard({ q, nodeId, onDerived, onNext }) {
 }
 
 /** Tek bir önerinin (rec) içeriğini yükler ve paketini adım adım oynatır. */
-function RecPlayer({ rec, onDerived, onFinished }) {
+function RecPlayer({ rec, onDerived, onFinished, onLoaded }) {
   const [content, setContent] = useState(null)
   const [waiting, setWaiting] = useState(0)
   const [error, setError] = useState(null)
@@ -147,10 +146,14 @@ function RecPlayer({ rec, onDerived, onFinished }) {
   useEffect(() => {
     const ctrl = new AbortController()
     getContent(rec.node_id, { signal: ctrl.signal, onWaiting: (i) => !ctrl.signal.aborted && setWaiting(i) })
-      .then((c) => !ctrl.signal.aborted && c && setContent(c))
+      .then((c) => {
+        if (ctrl.signal.aborted || !c) return
+        setContent(c)
+        onLoaded?.(c)
+      })
       .catch((e) => !ctrl.signal.aborted && setError(e))
     return () => ctrl.abort()
-  }, [rec.node_id, tries])
+  }, [rec.node_id, tries, onLoaded])
 
   const retry = () => {
     setError(null)
@@ -199,6 +202,7 @@ function EndOfItems({ onFinished }) {
 
 export default function Lesson({ session, start, onBack }) {
   const [rec, setRec] = useState(() => start.rec ?? { node_id: start.node_id, package: null, backstep: false })
+  const [loadedName, setLoadedName] = useState(null)
   const [playKey, setPlayKey] = useState(0)
   const [finished, setFinished] = useState(false)
   const [risk, setRisk] = useState(null)
@@ -228,19 +232,26 @@ export default function Lesson({ session, start, onBack }) {
 
   const openRec = (c) => {
     setRec(c)
+    setLoadedName(null)
     setNextRec(null)
     setTransition(null)
     setFinished(false)
     setPlayKey((k) => k + 1)
   }
   const onFinished = useCallback(() => setFinished(true), [])
+  const onLoaded = useCallback((c) => {
+    const name = c?.node?.ad ?? c?.node?.name
+    if (name) setLoadedName(name)
+  }, [])
+
+  const title = rec.node_name ?? loadedName ?? 'Ders'
 
   return (
     <div className="lesson">
       <div className="lesson-main stack">
         <div className="toolbar">
           <button onClick={onBack}>← Konu haritası</button>
-          <h2 style={{ margin: 0 }}>{nodeName(rec)}</h2>
+          <h2 style={{ margin: 0 }}>{title}</h2>
           {rec.backstep && <span className="pill durum-ornek">🔙 Önkoşul tekrarı</span>}
           <span className="spacer" />
           <RiskBadge risk={risk} />
@@ -275,7 +286,7 @@ export default function Lesson({ session, start, onBack }) {
             <button onClick={onBack}>Konu haritasına dön</button>
           </div>
         ) : (
-          <RecPlayer key={playKey} rec={rec} onDerived={onDerived} onFinished={onFinished} />
+          <RecPlayer key={playKey} rec={rec} onDerived={onDerived} onFinished={onFinished} onLoaded={onLoaded} />
         )}
       </div>
 

@@ -106,7 +106,7 @@ function FragmentRow({ r }) {
         <td><b>{r.student_id}</b></td>
         <td>{LEVEL[r.level] ?? r.level} <small>({Number(r.risk).toFixed(2)})</small></td>
         <td>{EMO[r.emotion] ?? r.emotion}</td>
-        <td>{r.sinif ? `${r.sinif}. sınıf` : '—'} {r.ders_id ?? ''}</td>
+        <td>{r.sinif ? `${r.sinif}. sınıf` : '—'}{r.ders_adi || r.ders_id ? ` · ${r.ders_adi ?? r.ders_id}` : ''}</td>
         <td>{r.current_node_name ?? r.current_node ?? '—'}</td>
       </tr>
       {r.explanation && (

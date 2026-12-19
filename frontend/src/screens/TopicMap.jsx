@@ -61,8 +61,8 @@ function GraphView({ ders, mastery, current, onOpen }) {
         {nodes.map((n) => {
           const m = mastery[n.id] ?? 0
           return (
-            <g key={n.id} className={`gnode ${n.id === current ? 'current' : ''}`} onClick={() => onOpen(n.id)} tabIndex={0}
-              onKeyDown={(e) => e.key === 'Enter' && onOpen(n.id)}>
+            <g key={n.id} className={`gnode ${n.id === current ? 'current' : ''}`} onClick={() => onOpen(n.id, { node_id: n.id, node_name: n.ad })} tabIndex={0}
+              onKeyDown={(e) => e.key === 'Enter' && onOpen(n.id, { node_id: n.id, node_name: n.ad })}>
               <rect x={n.x} y={n.y} width={NW} height={NH} rx="8" />
               <rect x={n.x} y={n.y + NH - 6} width={NW * m} height="6" className="gfill" />
               <foreignObject x={n.x + 6} y={n.y + 4} width={NW - 12} height={NH - 12}>
@@ -136,7 +136,7 @@ export default function TopicMap({ session, rec, onOpen, onBack }) {
             <ol className="topics">
               {u.konular.map((k) => (
                 <li key={k.id}>
-                  <button className={`topic ${k.id === student?.current_node ? 'current' : ''}`} onClick={() => onOpen(k.id)}>
+                  <button className={`topic ${k.id === student?.current_node ? 'current' : ''}`} onClick={() => onOpen(k.id, { node_id: k.id, node_name: k.ad })}>
                     <span className="topic-name">
                       {k.lab_id && <span title="Sanal laboratuvar var">🧪 </span>}
                       {k.ad}
