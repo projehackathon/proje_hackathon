@@ -1,0 +1,132 @@
+{
+  "sinif": 8,
+  "ders_id": "fen",
+  "ders_adi": "Fen Bilimleri",
+  "uretim": "llm",
+  "model": "gemini-3.5-flash-lite",
+  "dogrulandi": false,
+  "items": [
+    {
+      "id": "s08.fen.t1",
+      "channel": "verbal",
+      "type": "secim",
+      "soru": "Geniş bir alanda uzun yıllar boyunca gözlenen hava olaylarının ortalamasına iklim denir. Buna göre aşağıdakilerden hangisi iklim kapsamına girer?",
+      "secenekler": {
+        "a": "Ankara'da yarın öğleden sonra sağanak yağmur beklenmesi",
+        "b": "İç Anadolu Bölgesi'nde kışların soğuk ve kar yağışlı geçmesi",
+        "c": "Antalya'da dün deniz suyunun sıcak ölçülmesi",
+        "d": "İstanbul'da sabah saatlerinde sis nedeniyle feribot seferlerinin iptal edilmesi"
+      },
+      "dogru": "b",
+      "zorluk": "kolay",
+      "aciklama": "İç Anadolu'da kışların kar yağışlı geçmesi uzun yıllar süren ortalamayı gösterdiği için iklimdir."
+    },
+    {
+      "id": "s08.fen.t2",
+      "channel": "visual",
+      "type": "secim",
+      "soru": "K şehri | 21 Haziran | Güneş ışınları dik açıyla düşer\nL şehri | 21 Aralık | Güneş ışınları dik açıyla düşer\nM şehri | 21 Mart | Güneş ışınları dik açıyla düşer\n\nVerilen tablodaki bilgilere dayanarak bu şehirlerin konumları için hangisi söylenebilir?",
+      "secenekler": {
+        "a": "K şehri Kuzey Yarım Küre'dedir.",
+        "b": "L şehri Kuzey Yarım Küre'dedir.",
+        "c": "M şehri Kutup Dairesi üzerindedir.",
+        "d": "K ve L aynı yarım kürededir."
+      },
+      "dogru": "a",
+      "zorluk": "kolay",
+      "aciklama": "21 Haziran'da Güneş ışınlarını dik alan K şehri Kuzey Yarım Küre'dedir."
+    },
+    {
+      "id": "s08.fen.t3",
+      "channel": "verbal",
+      "type": "secim",
+      "soru": "Günlük yaşamda gerçekleşen değişimlerin bazıları sadece dış görünüşü değiştirirken bazıları maddenin iç yapısını da değiştirir. Buna göre aşağıdakilerden hangisi diğerlerinden farklı bir değişim türüdür?",
+      "secenekler": {
+        "a": "Yumurtanın haşlanması",
+        "b": "Demir parçasının paslanması",
+        "c": "Sütün yoğurda dönüşmesi",
+        "d": "Mumun erimesi"
+      },
+      "dogru": "d",
+      "zorluk": "orta",
+      "aciklama": "Mumun erimesi fiziksel bir değişimdir, diğer seçenekler ise kimyasal değişimdir."
+    },
+    {
+      "id": "s08.fen.t4",
+      "channel": "visual",
+      "type": "secim",
+      "soru": "X elementi | 1. Periyot | 1A Grubu\nY elementi | 2. Periyot | 8A Grubu\nZ elementi | 3. Periyot | 2A Grubu\n\nTablodaki özelliklere sahip X, Y ve Z elementlerinin periyodik sistemdeki sınıfları sırasıyla hangi seçenekte doğru verilmiştir?",
+      "secenekler": {
+        "a": "Ametal - Ametal - Metal",
+        "b": "Ametal - Soygaz - Metal",
+        "c": "Metal - Soygaz - Ametal",
+        "d": "Metal - Ametal - Soygaz"
+      },
+      "dogru": "b",
+      "zorluk": "orta",
+      "aciklama": "Hidrojen (1A) ametaldir, Helyum (8A) soygazdır ve 2A grubundakiler metaldir."
+    },
+    {
+      "id": "s08.fen.t5",
+      "channel": "verbal",
+      "type": "secim",
+      "soru": "Nötr iki cisim birbirine sürtüldüğünde aralarında elektron alışverişi olur ve cisimler elektriklenir. Öğretmen bu bilgiyi test etmek için yüksüz iki ebonit çubuktan birini yün kumaşa sürtmüştür. Sürtünme sonrasında kumaşın pozitif, çubuğun ise negatif yüklendiği gözlenmiştir. Bu olayla ilgili olarak öğrencilerinden yorum yapmalarını istemiştir. Hangi öğrencinin yorumu bilimsel olarak doğrudur?",
+      "secenekler": {
+        "a": "Ali: Çubuk kumaştan elektron almıştır.",
+        "b": "Ayşe: Kumaş çubuğa proton vermiştir.",
+        "c": "Mehmet: Çubuk kumaşa elektron vermiştir.",
+        "d": "Zeynep: Sürtünme sırasında yeni protonlar oluşmuştur."
+      },
+      "dogru": "a",
+      "zorluk": "zor",
+      "aciklama": "Negatif yük (elektron) alan ebonit çubuk negatif yüklenirken, elektron veren yün kumaş pozitif yüklenmiştir."
+    },
+    {
+      "id": "s08.fen.t6",
+      "channel": "visual",
+      "type": "secim",
+      "soru": "Durum 1 | Nötr K cismi ile Nötr L cismi birbirine sürtülüyor\nSonuç 1 | K cismi pozitif yükle yükleniyor\nDurum 2 | Yüklü K cismi nötr M cismine dokunduruluyor\nSonuç 2 | M cismi K ile aynı cins yükle yükleniyor\n\nVerilen deney basamakları ve sonuçlarına göre hangi çıkarım kesinlikle doğrudur?",
+      "secenekler": {
+        "a": "Sürtünme sonucunda cisimler zıt cins elektrik yüküyle yüklenir.",
+        "b": "Dokunma sonucunda cisimler zıt cins elektrik yüküyle yüklenir.",
+        "c": "Nötr iki cisim sürtündüğünde toplam yük sıfırdan farklı olur.",
+        "d": "Dokunma ile elektriklenmede toplam yük korunmaz."
+      },
+      "dogru": "a",
+      "zorluk": "zor",
+      "aciklama": "K ve L nötr iken sürtünme sonucu K pozitif yüklendiyse L de negatif yüklenmiştir, yani zıt cins yükle yüklenmişlerdir."
+    },
+    {
+      "id": "a1",
+      "channel": "affective",
+      "type": "likert",
+      "ters": false,
+      "soru": "Yeni bir konuyu çalışarak öğrenebileceğime inanırım."
+    },
+    {
+      "id": "a2",
+      "channel": "affective",
+      "type": "likert",
+      "ters": true,
+      "soru": "Zor bir soruyla karşılaşınca gerilirim."
+    },
+    {
+      "id": "a3",
+      "channel": "affective",
+      "type": "senaryo",
+      "soru": "İlk çözümün işe yaramadı. Ne yaparsın?",
+      "secenekler": {
+        "a": "Başka bir yol denerim",
+        "b": "Takıldığım adımı sorarım",
+        "c": "Daha sonra bakarım",
+        "d": "Konuyu bırakırım"
+      },
+      "puan": {
+        "a": 1,
+        "b": 1,
+        "c": 0.5,
+        "d": 0
+      }
+    }
+  ]
+}

@@ -12,6 +12,7 @@ from pydantic import BaseModel, Field
 
 from . import demo
 from .content import get_content
+from .content import pretest as pretest_service
 from .curriculum import Curriculum
 from .engine.pipeline import Engine
 
@@ -26,8 +27,13 @@ NODE_EVENTS = {"ANSWER_SUBMITTED", "CONTENT_VIEWED", "LAB_COMPLETED", "HINT_REQU
 PRETEST_HIDDEN = {"dogru", "rubrik", "puan", "puanlama"}
 
 
-def load_pretest(sinif: int) -> list[dict]:
-    """Sınıf bandının ön-testi (Kişi 2: data/ontest/<bant>.json); yoksa eski data/ontest.json."""
+def load_pretest(sinif: int, ders_id: str | None = None) -> list[dict]:
+    """Puanlanacak ön-test maddeleri: derse özel (önbellekte varsa), yoksa sınıf bandı.
+    Bant: data/ontest/<1-4|5-8|9-12>.json; o da yoksa eski data/ontest.json."""
+    if ders_id:
+        ders = engine.cur.ders(sinif, ders_id) if "engine" in globals() else None
+        if ders:
+            return pretest_service.items_for_scoring(sinif, ders)
     band = "1-4" if sinif <= 4 else "5-8" if sinif <= 8 else "9-12"
     path = DATA / "ontest" / f"{band}.json"
     if not path.exists():
@@ -107,12 +113,20 @@ def content(node_id: str):
 
 
 @app.get("/pretest")
-def pretest(sinif: int = 8) -> dict:
-    """Sınıf bandına göre 9 madde. Doğru cevaplar istemciye gönderilmez."""
+def pretest(sinif: int = 8, ders_id: str | None = None):
+    """Ön-test. ders_id verilirse o derse ve sınıfa özel 9 madde (yoksa üretilir: 202), verilmezse
+    sınıf bandının genel testi. Doğru cevaplar istemciye gönderilmez."""
     if not 1 <= sinif <= 12:
         raise HTTPException(422, "sinif 1-12 arası olmalı")
-    return {"sinif": sinif, "items": [{k: v for k, v in it.items() if k not in PRETEST_HIDDEN}
-                                      for it in load_pretest(sinif)]}
+    ders = engine.cur.ders(sinif, ders_id) if ders_id else None
+    if ders_id and ders is None:
+        raise HTTPException(404, f"Ders yok: {sinif}. sınıf / {ders_id}")
+    doc = pretest_service.get_pretest(sinif, ders)
+    if doc["durum"] == "uretiliyor":
+        return JSONResponse(status_code=202, content={"sinif": sinif, "ders_id": ders_id, **doc})
+    hidden = PRETEST_HIDDEN | {"aciklama"}
+    return {"sinif": sinif, "ders_id": ders_id, "durum": doc["durum"], "kapsam": doc.get("kapsam"),
+            "items": [{k: v for k, v in it.items() if k not in hidden} for it in doc["items"]]}
 
 
 # ----------------------------------------------------------------------- olaylar
