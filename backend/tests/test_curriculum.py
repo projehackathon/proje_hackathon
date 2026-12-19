@@ -38,15 +38,21 @@ def write_curriculum(tmp: Path, dersler: list[dict], extra_katalog: list[tuple[i
 
 
 def test_real_data_loads():
+    """Gerçek veriyle: sayılar sabit yazılmaz (Kişi 2 ders ekledikçe değişir); demo konuları sabittir."""
     c = Curriculum(ROOT / "data" / "mufredat")
-    assert c.ders(8, "fen")["ders_adi"] == "Fen Bilimleri"
-    assert len(c.graph.nodes) == 12
-    assert c.first_node(8, "fen") == "s08.fen.u03.k01"
+    fen = c.ders(8, "fen")
+    assert fen["ders_adi"] == "Fen Bilimleri"
+    assert len(c.graph.nodes) >= 12
+    first_unit = min(fen["uniteler"], key=lambda u: u["sira"])
+    assert c.first_node(8, "fen") == first_unit["konular"][0]["id"]
+    # Demo senaryosunun dayandığı konular ve laboratuvarlar (docs/TASARIM.md §7) yerinde olmalı
     assert c.info["s08.fen.u03.k06"].unite["ad"] == "Basınç"
+    assert c.info["s08.fen.u03.k06"].node["lab_id"] == "lab_tank"
+    assert ("s08.fen.u03.k03", 0.6) in c.graph.prerequisites("s08.fen.u03.k06")
     summary = c.catalog_summary()
     assert [s["sinif"] for s in summary["siniflar"]] == list(range(1, 13))
-    fen = summary["siniflar"][7]["dersler"][0]
-    assert (fen["unite_sayisi"], fen["konu_sayisi"]) == (1, 12)
+    row = next(d for d in summary["siniflar"][7]["dersler"] if d["ders_id"] == "fen")
+    assert row["konu_sayisi"] == sum(len(u["konular"]) for u in fen["uniteler"])
 
 
 def test_cross_grade_edges(tmp_path):
