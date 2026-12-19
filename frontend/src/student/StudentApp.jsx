@@ -31,6 +31,9 @@ import LabMatematik from '../labs/LabMatematik.jsx'
 import { LAB_CATALOG } from '../labs/index.js'
 import LabTank from '../labs/LabTank.jsx'
 import LabDevre from '../labs/LabDevre.jsx'
+import LabKimyaSerbest from '../labs/LabKimyaSerbest.jsx'
+import LabMakara from '../labs/LabMakara.jsx'
+import LabSerbestDusme from '../labs/LabSerbestDusme.jsx'
 import LabSurtunme from '../labs/LabSurtunme.jsx'
 import DevPanel from '../screens/DevPanel.jsx'
 import LabHub from '../screens/LabHub.jsx'
@@ -58,6 +61,12 @@ function StudioLab({ labId, onBack, onDone, onReward }) {
       return <LabMatematik onBack={onBack} onDone={onDone} onReward={onReward} />
     case 'lab_surtunme':
       return <LabSurtunme onBack={onBack} onDone={onDone} onReward={onReward} />
+    case 'lab_kimya_serbest':
+      return <LabKimyaSerbest onBack={onBack} onDone={onDone} onReward={onReward} />
+    case 'lab_makara':
+      return <LabMakara onBack={onBack} onDone={onDone} onReward={onReward} />
+    case 'lab_serbest_dusme':
+      return <LabSerbestDusme onBack={onBack} onDone={onDone} onReward={onReward} />
     case 'lab_devre':
       return <LabDevre onBack={onBack} onDone={onDone} onReward={onReward} />
     case 'lab_biyoloji':

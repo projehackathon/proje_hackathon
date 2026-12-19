@@ -1,44 +1,60 @@
-// lab_surtunme (SERBEST MOD): Sürtünme kuvveti. Eğik düzlem ve yatay yüzey; yüzey cinsi, kütle, açı / dış kuvvet.
-// Rehbersiz keşif: canlı F_s–değişken grafiği, blok animasyonu ve görev (kaymanın başladığı açıyı bul).
-import { ArrowLeft, RotateCcw, Target } from 'lucide-react'
+// lab_surtunme (SERBEST MOD, LabStage): eğik düzlem ve yatay yüzeyde sürtünme. Kuvvet vektörleri sahnede, "Ne oldu" günlüğünde olaylar.
+import { RotateCcw, Eye, EyeOff } from 'lucide-react'
 import { useEffect, useMemo, useRef, useState } from 'react'
+import LabStage from './LabStage.jsx'
+import { useLabLog } from './useLabLog.js'
 import { G, SURFACES, criticalAngle, horizontal, incline } from './physics.js'
 
 const f1 = (x) => x.toFixed(1)
+const SIM = (mode, p) => (mode === 'egik' ? incline({ angleDeg: p.angle, m: p.m, mu_s: p.s.mu_s, mu_k: p.s.mu_k }) : horizontal({ F: p.F, m: p.m, mu_s: p.s.mu_s, mu_k: p.s.mu_k }))
 
-function FrictionGraph({ points, marker, xLabel, label }) {
-  const W = 420, H = 190, L = 40, R = 10, T = 10, B = 30
-  const xs = points.map((p) => p.x), ys = points.map((p) => p.y)
-  const x0 = Math.min(...xs), x1 = Math.max(...xs), y1 = Math.max(...ys, 1) * 1.1
-  const X = (x) => L + ((x - x0) / (x1 - x0)) * (W - L - R)
-  const Y = (y) => T + (1 - y / y1) * (H - T - B)
+function Arrow({ x, y, dx, dy, color, label }) {
+  const len = Math.hypot(dx, dy)
+  if (len < 3) return null
+  const ux = dx / len, uy = dy / len
+  const ex = x + dx, ey = y + dy
   return (
-    <svg viewBox={`0 0 ${W} ${H}`} role="img" aria-label={label} style={{ width: '100%', height: 'auto' }}>
-      {[0, 0.5, 1].map((f) => <g key={f}><line x1={L} x2={W - R} y1={Y(y1 * f)} y2={Y(y1 * f)} stroke="rgba(255,255,255,.12)" /><text x={L - 5} y={Y(y1 * f) + 4} textAnchor="end" fontSize="10" fill="rgba(255,255,255,.6)">{Math.round(y1 * f)}</text></g>)}
-      <polyline fill="none" stroke="#f59e0b" strokeWidth="3" strokeLinejoin="round" points={points.map((p) => `${X(p.x)},${Y(p.y)}`).join(' ')} />
-      <line x1={X(marker.x)} x2={X(marker.x)} y1={T} y2={H - B} stroke="#6366f1" strokeDasharray="4 4" />
-      <circle cx={X(marker.x)} cy={Y(marker.y)} r="6" fill="#6366f1" />
-      <text x={W / 2} y={H - 6} textAnchor="middle" fontSize="11" fill="rgba(255,255,255,.7)">{xLabel}</text>
-      <text x="6" y="12" fontSize="11" fill="rgba(255,255,255,.7)">Sürtünme (N)</text>
+    <g stroke={color} fill={color} strokeWidth="3.5" strokeLinecap="round">
+      <line x1={x} y1={y} x2={ex - ux * 7} y2={ey - uy * 7} />
+      <polygon points={`${ex},${ey} ${ex - ux * 12 - uy * 6},${ey - uy * 12 + ux * 6} ${ex - ux * 12 + uy * 6},${ey - uy * 12 - ux * 6}`} stroke="none" />
+      <text x={ex + ux * 8 + (dx < 0 ? -22 : 4)} y={ey + uy * 8 + 4} fontSize="13" fontWeight="700" stroke="none">{label}</text>
+    </g>
+  )
+}
+
+function Graph({ points, marker, xLabel }) {
+  const W = 300, H = 150, L = 30, R = 8, T = 8, B = 24
+  const xs = points.map((p) => p.x), y1 = Math.max(...points.map((p) => p.y), 1) * 1.1
+  const x0 = Math.min(...xs), x1 = Math.max(...xs)
+  const X = (x) => L + ((x - x0) / (x1 - x0)) * (W - L - R), Y = (y) => T + (1 - y / y1) * (H - T - B)
+  return (
+    <svg viewBox={`0 0 ${W} ${H}`} role="img" aria-label="Sürtünme kuvveti grafiği" style={{ width: '100%', height: 'auto' }}>
+      <line x1={L} x2={W - R} y1={Y(0)} y2={Y(0)} stroke="rgba(255,255,255,.25)" />
+      <polyline fill="none" stroke="#f59e0b" strokeWidth="2.5" points={points.map((p) => `${X(p.x)},${Y(p.y)}`).join(' ')} />
+      <line x1={X(marker.x)} x2={X(marker.x)} y1={T} y2={H - B} stroke="#818cf8" strokeDasharray="3 3" />
+      <circle cx={X(marker.x)} cy={Y(marker.y)} r="5" fill="#818cf8" />
+      <text x={W / 2} y={H - 5} textAnchor="middle" fontSize="10" fill="rgba(255,255,255,.7)">{xLabel}</text>
+      <text x="4" y="12" fontSize="10" fill="rgba(255,255,255,.7)">f (N)</text>
     </svg>
   )
 }
 
 export default function LabSurtunme({ onBack, onDone, onReward }) {
+  const [log, push, clear] = useLabLog()
   const [mode, setMode] = useState('egik')
   const [surface, setSurface] = useState('ahsap')
   const [m, setM] = useState(2)
   const [angle, setAngle] = useState(10)
   const [F, setF] = useState(0)
+  const [vectors, setVectors] = useState(true)
   const [t, setT] = useState({ pos: 0, v: 0 })
-  const [slideAt, setSlideAt] = useState(null) // bu yüzeyde kaymanın görüldüğü en küçük açı
+  const [slideAt, setSlideAt] = useState(null)
   const [won, setWon] = useState(false)
   const raf = useRef(0)
   const s = SURFACES[surface]
-  const res = useMemo(() => (mode === 'egik' ? incline({ angleDeg: angle, m, mu_s: s.mu_s, mu_k: s.mu_k }) : horizontal({ F, m, mu_s: s.mu_s, mu_k: s.mu_k })), [mode, angle, F, m, s])
+  const res = useMemo(() => SIM(mode, { angle, m, F, s }), [mode, angle, m, F, s])
   const crit = criticalAngle(s.mu_s)
 
-  // Kayma animasyonu: ivme a ile (görsel hız ölçeklenmiş)
   useEffect(() => {
     cancelAnimationFrame(raf.current)
     if (res.state !== 'kayiyor') return undefined
@@ -53,80 +69,106 @@ export default function LabSurtunme({ onBack, onDone, onReward }) {
     return () => cancelAnimationFrame(raf.current)
   }, [res.state, res.a])
 
-  // Görev: kayma ilk kez kritik açıya ±1,2° yakınken görülürse → ödül (olay işleyicisinde, efekt değil)
-  function changeAngle(a) {
-    setAngle(a)
-    if (mode !== 'egik' || incline({ angleDeg: a, m, mu_s: s.mu_s, mu_k: s.mu_k }).state !== 'kayiyor') return
-    const best = slideAt === null || a < slideAt ? a : slideAt
-    setSlideAt(best)
-    if (!won && Math.abs(best - crit) <= 1.2) { setWon(true); onReward?.({ xp: 30, streakDelta: 1, labId: 'lab_surtunme' }) }
+  // Her kullanıcı değişikliği: durum değiştiyse günlüğe yaz (efekt değil, olay işleyicisi)
+  function update(patch) {
+    const next = { mode, surface, m, angle, F, ...patch }
+    const ns = SURFACES[next.surface]
+    const before = res.state
+    const after = SIM(next.mode, { angle: next.angle, m: next.m, F: next.F, s: ns })
+    if (patch.mode !== undefined) setMode(next.mode)
+    if (patch.surface !== undefined) { setSurface(next.surface); setSlideAt(null); setWon(false); push('Yüzey', `${ns.label} seçildi (μₛ=${ns.mu_s}, μₖ=${ns.mu_k})`) }
+    if (patch.m !== undefined) setM(next.m)
+    if (patch.angle !== undefined) setAngle(next.angle)
+    if (patch.F !== undefined) setF(next.F)
+    if (before !== after.state) {
+      if (after.state === 'kayiyor') push('Kayma', next.mode === 'egik' ? `Blok kaymaya başladı (θ = ${next.angle}°). İvme ${f1(after.a)} m/s².` : `Çekme kuvveti statik sınırı (${f1(after.fsMax)} N) aştı; blok kayıyor.`, 'warn')
+      else push('Denge', 'Blok durdu: statik sürtünme yükü dengeliyor.', 'ok')
+    }
+    if (next.mode === 'egik' && after.state === 'kayiyor') {
+      const best = slideAt === null || next.angle < slideAt ? next.angle : slideAt
+      setSlideAt(best)
+      if (!won && Math.abs(best - criticalAngle(ns.mu_s)) <= 1.2) {
+        setWon(true)
+        push('Görev', `Doğru! Kayma θ≈${f1(criticalAngle(ns.mu_s))}° (tan θ = μₛ) civarında başlar. Kütleye bağlı değil.`, 'ok')
+        onReward?.({ xp: 30, streakDelta: 1, labId: 'lab_surtunme' })
+      }
+    }
   }
+  const reset = () => { setAngle(10); setF(0); setSlideAt(null); setWon(false); setT({ pos: 0, v: 0 }); push('Sıfırla', 'Deney başa alındı.') }
 
   const graph = useMemo(() => {
-    if (mode === 'egik') {
-      const pts = Array.from({ length: 61 }, (_, a) => ({ x: a, y: incline({ angleDeg: a, m, mu_s: s.mu_s, mu_k: s.mu_k }).friction }))
-      return { pts, marker: { x: angle, y: res.friction }, x: 'Eğim açısı (°)' }
-    }
+    if (mode === 'egik') return { pts: Array.from({ length: 61 }, (_, a) => ({ x: a, y: incline({ angleDeg: a, m, mu_s: s.mu_s, mu_k: s.mu_k }).friction })), marker: { x: angle, y: res.friction }, x: 'eğim açısı (°)' }
     const max = Math.max(60, s.mu_s * m * G * 1.6)
-    const pts = Array.from({ length: 61 }, (_, i) => { const f = (i / 60) * max; return { x: f, y: horizontal({ F: f, m, mu_s: s.mu_s, mu_k: s.mu_k }).friction } })
-    return { pts, marker: { x: Math.min(F, max), y: res.friction }, x: 'Uygulanan kuvvet (N)' }
+    return { pts: Array.from({ length: 61 }, (_, i) => { const f = (i / 60) * max; return { x: f, y: horizontal({ F: f, m, mu_s: s.mu_s, mu_k: s.mu_k }).friction } }), marker: { x: Math.min(F, max), y: res.friction }, x: 'uygulanan kuvvet (N)' }
   }, [mode, m, s, angle, F, res.friction])
 
-  const reset = () => { setAngle(10); setF(0); setSlideAt(null); setT({ pos: 0, v: 0 }) }
+  // ---- sahne geometrisi
   const th = (mode === 'egik' ? angle : 0) * Math.PI / 180
   const pos = res.state === 'kayiyor' ? t.pos : 0
-  const bx = 70 + pos * 250, by = 150 - (bx - 70) * Math.tan(th)
+  const hyp = 520, P0 = { x: 90, y: 370 }
+  const sAlong = hyp * 0.86 - pos * hyp * 0.72
+  const C = mode === 'egik'
+    ? { x: P0.x + sAlong * Math.cos(th) - 22 * Math.sin(th), y: P0.y - sAlong * Math.sin(th) - 22 * Math.cos(th) }
+    : { x: 160 + pos * 520, y: 348 }
+  const k = 80 / (m * G)
+  const dirs = mode === 'egik'
+    ? { N: [-Math.sin(th), -Math.cos(th)], up: [Math.cos(th), -Math.sin(th)] }
+    : { N: [0, -1], up: [1, 0] }
+  const frDir = mode === 'egik' ? dirs.up : [-1, 0]
 
-  return (
+  const scene = (
+    <svg viewBox="0 0 800 430" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Sürtünme sahnesi">
+      <rect x="0" y="380" width="800" height="50" fill="#334155" />
+      {mode === 'egik'
+        ? <polygon points={`${P0.x},${P0.y + 10} ${P0.x + hyp * Math.cos(th) + 20},${P0.y + 10} ${P0.x + hyp * Math.cos(th) + 20},${P0.y - hyp * Math.sin(th)} `} fill={s.color} opacity=".9" />
+        : <rect x="60" y="370" width="700" height="14" fill={s.color} />}
+      {mode === 'egik' && <text x={P0.x + 60} y={P0.y - 8} fontSize="15" fontWeight="700" fill="#e2e8f0">θ = {angle}°</text>}
+      <g transform={`translate(${C.x} ${C.y}) rotate(${-th * 180 / Math.PI})`}>
+        <rect x="-26" y="-22" width="52" height="44" rx="4" fill="#6366f1" stroke="#c7d2fe" strokeWidth="2" /><text y="5" textAnchor="middle" fontSize="13" fontWeight="800" fill="#fff">{m} kg</text>
+      </g>
+      {vectors && (
+        <g>
+          <Arrow x={C.x} y={C.y} dx={0} dy={80} color="#ef4444" label="mg" />
+          <Arrow x={C.x} y={C.y} dx={dirs.N[0] * 80 * (mode === 'egik' ? Math.cos(th) : 1)} dy={dirs.N[1] * 80 * (mode === 'egik' ? Math.cos(th) : 1)} color="#22c55e" label="N" />
+          <Arrow x={C.x} y={C.y} dx={frDir[0] * res.friction * k} dy={frDir[1] * res.friction * k} color="#f59e0b" label="f" />
+          {mode === 'yatay' && F > 0 && <Arrow x={C.x} y={C.y} dx={F * k} dy={0} color="#38bdf8" label="F" />}
+        </g>
+      )}
+    </svg>
+  )
+
+  const controls = (
+    <>
+      <div className="seg">{Object.entries(SURFACES).map(([key, v]) => <button key={key} className={surface === key ? 'active' : ''} onClick={() => update({ surface: key })}>{v.label}</button>)}</div>
+      <label>Kütle: <b>{m} kg</b><input type="range" min="1" max="10" step="0.5" value={m} onChange={(e) => update({ m: +e.target.value })} /></label>
+      {mode === 'egik'
+        ? <label>Eğim açısı: <b>{angle}°</b><input type="range" min="0" max="60" step="0.5" value={angle} onChange={(e) => update({ angle: +e.target.value })} /></label>
+        : <label>Uygulanan kuvvet: <b>{F} N</b><input type="range" min="0" max="80" step="1" value={F} onChange={(e) => update({ F: +e.target.value })} /></label>}
+      <div className="ls-kv">
+        <div><span>Durum</span><b style={{ color: res.state === 'durgun' ? '#4ade80' : '#fb923c' }}>{res.state === 'durgun' ? 'Durgun' : 'Kayıyor'}</b></div>
+        <div><span>Normal kuvvet N</span><b>{f1(res.N)} N</b></div>
+        <div><span>Sürtünme f</span><b>{f1(res.friction)} N</b></div>
+        <div><span>Azami statik</span><b>{f1(res.fsMax)} N</b></div>
+        <div><span>İvme a</span><b>{f1(res.a)} m/s²</b></div>
+      </div>
+      <Graph points={graph.pts} marker={graph.marker} xLabel={graph.x} />
+    </>
+  )
+  const about = (
     <div className="stack">
-      <div className="toolbar">
-        <button className="ghost" onClick={onBack}><ArrowLeft size={15} /> Laboratuvarlar</button>
-        <h2 style={{ margin: 0 }}>Sürtünme Kuvveti Laboratuvarı <span className="pill lab-pill">Serbest mod</span></h2>
-        <span className="spacer" />
-        <button className="ghost" onClick={reset}><RotateCcw size={15} /> Sıfırla</button>
-      </div>
-      <p className="muted">İstediğin gibi dene: yüzeyi, kütleyi ve eğimi değiştir. Sürtünme ne zaman ağırlığı dengeler, blok ne zaman kayar?</p>
-
-      <div className="card stack">
-        <div className="toolbar">
-          <div className="seg">{[['egik', 'Eğik düzlem'], ['yatay', 'Yatay yüzey']].map(([k, l]) => <button key={k} className={mode === k ? 'active' : ''} onClick={() => setMode(k)}>{l}</button>)}</div>
-          <div className="seg">{Object.entries(SURFACES).map(([k, v]) => <button key={k} className={surface === k ? 'active' : ''} onClick={() => { setSurface(k); setSlideAt(null); setWon(false) }}>{v.label}</button>)}</div>
-        </div>
-        <div className="controls" style={{ display: 'grid', gap: 10 }}>
-          <label>Kütle: <b>{m} kg</b> <input type="range" min="1" max="10" step="0.5" value={m} onChange={(e) => setM(+e.target.value)} /></label>
-          {mode === 'egik'
-            ? <label>Eğim açısı: <b>{angle}°</b> <input type="range" min="0" max="60" step="0.5" value={angle} onChange={(e) => changeAngle(+e.target.value)} /></label>
-            : <label>Uygulanan kuvvet: <b>{F} N</b> <input type="range" min="0" max="80" step="1" value={F} onChange={(e) => setF(+e.target.value)} /></label>}
-        </div>
-
-        <svg viewBox="0 0 400 200" role="img" aria-label="Sürtünme sahnesi" style={{ width: '100%', height: 'auto', background: 'rgba(56,189,248,.06)', borderRadius: 12 }}>
-          <polygon points={`40,170 360,170 360,${170 - 280 * Math.tan(th) > 10 ? 170 - 280 * Math.tan(th) : 10}`} fill={s.color} opacity=".8" />
-          {mode === 'yatay' && <rect x="40" y="168" width="320" height="6" fill={s.color} />}
-          <g transform={mode === 'egik' ? `translate(${bx} ${by}) rotate(${-angle})` : `translate(${70 + pos * 250} 158)`}>
-            <rect x="-18" y="-30" width="36" height="30" rx="3" fill="#6366f1" /><text y="-10" textAnchor="middle" fontSize="11" fill="#fff" fontWeight="700">{m} kg</text>
-          </g>
-          {mode === 'yatay' && F > 0 && <g><line x1="30" y1="140" x2={30 + F * 1.2} y2="140" stroke="#22c55e" strokeWidth="4" /><text x="30" y="132" fontSize="11" fill="#22c55e">F = {F} N</text></g>}
-        </svg>
-
-        <div className="kpi-grid">
-          <div className="kpi"><div><small>Durum</small><strong style={{ color: res.state === 'durgun' ? '#22c55e' : '#f59e0b' }}>{res.state === 'durgun' ? 'Durgun (statik sürtünme)' : 'Kayıyor (kinetik)'}</strong></div></div>
-          <div className="kpi"><div><small>Normal kuvvet N</small><strong>{f1(res.N)} N</strong></div></div>
-          <div className="kpi"><div><small>Sürtünme kuvveti</small><strong>{f1(res.friction)} N</strong><em>azami statik {f1(res.fsMax)} N</em></div></div>
-          <div className="kpi"><div><small>İvme a</small><strong>{f1(res.a)} m/s²</strong></div></div>
-        </div>
-        <FrictionGraph points={graph.pts} marker={graph.marker} xLabel={graph.x} label="Sürtünme kuvveti grafiği" />
-        <p className="muted small">Statik sürtünme, kayma başlayana dek uygulanan kuvveti (ya da ağırlığın eğim bileşenini) dengeler; kayınca sabit kinetik değere düşer (f = μ·N).</p>
-      </div>
-
-      <div className={`card ${won ? 'focus-card' : ''}`}>
-        <h3><Target size={17} /> Görev</h3>
-        {mode !== 'egik' && <p className="muted">Görev eğik düzlemde: moda geç.</p>}
-        <p>Bu yüzeyde blok <b>en küçük hangi açıda</b> kaymaya başlıyor? Açıyı küçükten büyüğe yavaşça artır (±1°).</p>
-        {slideAt !== null && <p className="small muted">Kayma gözlenen en küçük açı: <b>{slideAt}°</b></p>}
-        {won
-          ? <p className="banner info">✅ Doğru! Kayma tan θ = μₛ olduğunda başlar. {s.label} için θ ≈ {f1(crit)}°. Bu açı kütleye bağlı değildir. <button className="primary" onClick={onDone}>Laboratuvarlara dön</button></p>
-          : <p className="muted small">İpucu: tan θ ile statik sürtünme katsayısı (μₛ = {s.mu_s}) arasındaki ilişkiyi düşün.</p>}
-      </div>
+      <p>Blok durgunken <b>statik sürtünme</b> yükü dengeler: f = mg·sinθ (eğik düzlem) ya da f = F. En fazla μₛ·N olabilir.</p>
+      <p>Bu sınır aşılınca blok kayar ve <b>kinetik sürtünme</b> sabit kalır: f = μₖ·N; a = g(sinθ − μₖcosθ).</p>
+      <p><b>Görev:</b> blok en küçük hangi açıda kayıyor? (tan θ = μₛ.) Açıyı küçükten büyüğe yavaşça artır.</p>
+      <p className="muted small">Bu yüzeyde kritik açı ≈ {f1(crit)}° {won && '· ✅ görev tamam'}</p>
+      {won && <button className="primary" onClick={onDone}>Laboratuvarlara dön</button>}
     </div>
   )
+  const toolbar = (
+    <>
+      <div className="seg">{[['egik', 'Eğik düzlem'], ['yatay', 'Yatay yüzey']].map(([key, l]) => <button key={key} className={mode === key ? 'active' : ''} onClick={() => update({ mode: key })}>{l}</button>)}</div>
+      <button className="ghost" onClick={() => setVectors((v) => !v)}>{vectors ? <EyeOff size={15} /> : <Eye size={15} />} Vektörler</button>
+      <button className="ghost" onClick={reset}><RotateCcw size={15} /> Sıfırla</button>
+    </>
+  )
+  return <LabStage title="Sürtünme Kuvveti" category="FİZİK" onBack={onBack} hint="Yüzeyi ve eğimi değiştir. Kırmızı mg, yeşil N, turuncu sürtünme f." equation={`f ≤ μₛ·N = ${s.mu_s}·${f1(res.N)} = ${f1(res.fsMax)} N`} controls={controls} about={about} log={log} onClearLog={clear} toolbar={toolbar} mission={won ? 'Görev tamam ✅' : 'Görev: kaymanın başladığı açıyı bul'}>{scene}</LabStage>
 }

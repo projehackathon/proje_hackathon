@@ -51,3 +51,50 @@ export function circuit({ V, R, mode, ammeter = 'seri', voltmeter = 'paralel' })
     effectiveI: voltmeter === 'seri' ? 0 : I,
   }
 }
+
+// ------------------------------------------------------------------ Makara (palanga) ve Atwood
+/** Palanga: n taşıyıcı ip, verim eff (0-1). F = W·g/(n·eff); ip n kat çekilir, yük 1 kat kalkar. */
+export function blockTackle({ W, n, eff = 1, g = G }) {
+  return { F: (W * g) / (n * eff), loadWeight: W * g, ropePerLift: n, advantage: (n * eff) }
+}
+
+/** Atwood makinesi: sürtünmesiz makara, m1 > m2 ise m1 iner. a = (m1−m2)g/(m1+m2), T = 2 m1 m2 g/(m1+m2). */
+export function atwood({ m1, m2, g = G }) {
+  return { a: ((m1 - m2) * g) / (m1 + m2), T: (2 * m1 * m2 * g) / (m1 + m2) }
+}
+
+// ------------------------------------------------------------------ Serbest düşme
+export const PLANETS = {
+  dunya: { label: 'Dünya', g: 9.8 }, ay: { label: 'Ay', g: 1.62 }, mars: { label: 'Mars', g: 3.71 }, jupiter: { label: 'Jüpiter', g: 24.8 },
+}
+
+/** h: başlangıç yüksekliği (m), k: hava direnci katsayısı (F = k v²; 0 = boşluk), m: kütle. dt ile sayısal integral. */
+export function freeFall({ h, g, m = 1, k = 0, dt = 0.002 }) {
+  const out = [{ t: 0, y: h, v: 0 }]
+  let t = 0, y = h, v = 0
+  while (y > 0 && t < 120) {
+    const a = g - (k * v * v) / m
+    v += a * dt
+    y -= v * dt
+    t += dt
+    if (out.length === 0 || Math.round(t / dt) % 25 === 0) out.push({ t, y: Math.max(0, y), v })
+  }
+  out.push({ t, y: 0, v })
+  return { samples: out, tFall: t, vImpact: v, vTerminal: k > 0 ? Math.sqrt((m * g) / k) : Infinity }
+}
+
+// ------------------------------------------------------------------ Kimya: 1A grubu + su
+export const ALKALI = {
+  Li: { name: 'Lityum', M: 6.94, density: 0.53, reactivity: 1, flame: 'Kırmızı', flameColor: '#ef4444', product: 'LiOH' },
+  Na: { name: 'Sodyum', M: 22.99, density: 0.97, reactivity: 2, flame: 'Sarı', flameColor: '#facc15', product: 'NaOH' },
+  K: { name: 'Potasyum', M: 39.1, density: 0.86, reactivity: 3, flame: 'Mor (eflatun)', flameColor: '#c084fc', product: 'KOH' },
+  Rb: { name: 'Rubidyum', M: 85.47, density: 1.53, reactivity: 4, flame: 'Kırmızı-mor', flameColor: '#e879f9', product: 'RbOH' },
+  Cs: { name: 'Sezyum', M: 132.9, density: 1.93, reactivity: 5, flame: 'Mavi-mor', flameColor: '#818cf8', product: 'CsOH' },
+}
+export const WATER_DENSITY = 1.0
+export const MOLAR_VOLUME_ML = 24000 // oda koşullarında 1 mol gaz ≈ 24 L
+
+/** 2M + 2H2O → 2MOH + H2: m gramlık parçadan çıkan H2 hacmi (mL). */
+export const h2Volume = (symbol, grams = 0.02) => (grams / ALKALI[symbol].M / 2) * MOLAR_VOLUME_ML
+export const floats = (symbol) => ALKALI[symbol].density < WATER_DENSITY
+export const equation = (s) => `2${s} + 2H₂O → 2${ALKALI[s].product} + H₂`

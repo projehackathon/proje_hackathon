@@ -6,6 +6,9 @@ import LabKimya from './LabKimya.jsx'
 import LabKum from './LabKum.jsx'
 import LabMatematik from './LabMatematik.jsx'
 import LabDevre from './LabDevre.jsx'
+import LabKimyaSerbest from './LabKimyaSerbest.jsx'
+import LabMakara from './LabMakara.jsx'
+import LabSerbestDusme from './LabSerbestDusme.jsx'
 import LabSurtunme from './LabSurtunme.jsx'
 import LabTank from './LabTank.jsx'
 
@@ -18,6 +21,9 @@ export const LABS = {
   lab_biyoloji: LabBiyoloji,
   lab_surtunme: LabSurtunme,
   lab_devre: LabDevre,
+  lab_kimya_serbest: LabKimyaSerbest,
+  lab_makara: LabMakara,
+  lab_serbest_dusme: LabSerbestDusme,
 }
 
 export const LAB_CATALOG = [
@@ -110,6 +116,21 @@ export const LAB_CATALOG = [
     color: '#22d3ee',
     subjects: ['fizik', 'fen', 'teknoloji'],
     summary: 'Pil ve dirençlerle seri/paralel devre kur; ampermetre ve voltmetreyi bağla, yanlış bağlantının sonucunu gör.',
+  },
+  {
+    id: 'lab_kimya_serbest', mode: 'free', minGrade: 8, maxGrade: 12, title: 'Alkali Metaller & Su (Serbest Mod)', category: 'Kimya',
+    grades: '8–12. Sınıf · Kimya / Fen', color: '#f472b6', subjects: ['kimya', 'fen'],
+    summary: 'Li, Na, K, Rb, Cs metallerini suya bırak; yüzme/batma, H₂ hacmi, sıcaklık, alev testi ve fenolftalein.',
+  },
+  {
+    id: 'lab_makara', mode: 'free', minGrade: 7, maxGrade: 12, title: 'Makaralar: Palanga & Atwood (Serbest Mod)', category: 'Fizik / Fen',
+    grades: '7–12. Sınıf · Fizik / Fen', color: '#a78bfa', subjects: ['fizik', 'fen'],
+    summary: 'İp sayısı ve verimle kuvvet kazancını, Atwood makinesinde ivmeyi incele.',
+  },
+  {
+    id: 'lab_serbest_dusme', mode: 'free', minGrade: 7, maxGrade: 12, title: 'Serbest Düşme (Serbest Mod)', category: 'Fizik / Fen',
+    grades: '7–12. Sınıf · Fizik / Fen', color: '#f59e0b', subjects: ['fizik', 'fen'],
+    summary: 'Dünya, Ay, Mars ve Jüpiter\'de düşme; hava direnci ve v–t grafiği.',
   },
 ]
 

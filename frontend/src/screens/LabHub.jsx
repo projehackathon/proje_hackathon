@@ -15,6 +15,9 @@ const ICONS = {
   lab_biyoloji: Microscope,
   lab_surtunme: Gauge,
   lab_devre: Zap,
+  lab_kimya_serbest: FlaskConical,
+  lab_makara: Zap,
+  lab_serbest_dusme: Zap,
 }
 
 const FILTERS = ['Tümü', 'Kimya', 'Fizik / Fen', 'Matematik', 'Biyoloji']
