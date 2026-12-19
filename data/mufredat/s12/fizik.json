@@ -1,0 +1,694 @@
+{
+  "schema_version": "1.0.0",
+  "sinif": 12,
+  "ders_id": "fizik",
+  "ders_adi": "Fizik",
+  "durum": "taslak_llm",
+  "program": {
+    "ad": "Fizik Dersi Öğretim Programı",
+    "kaynak_url": "https://tymm.meb.gov.tr/assets/pdf/fizik-dersi_20260819_142915_270.pdf"
+  },
+  "uniteler": [
+    {
+      "id": "s12.fizik.u01",
+      "sira": 1,
+      "ad": "KUVVET VE HAREKET",
+      "konular": [
+        {
+          "id": "s12.fizik.u01.k01",
+          "ad": "Torkun matematiksel modeline yönelik tümevarımsal akıl yürütebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "FİZ.12.1.1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s12.fizik.u01.k02",
+          "ad": "Denge, kütle merkezi ve ağırlık merkezi ile ilgili kanıt kullanabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "FİZ.12.1.2"
+          ],
+          "kazanim_indeksi": 1
+        },
+        {
+          "id": "s12.fizik.u01.k03",
+          "ad": "İtme (İmpuls) ve momentum değişimi arasındaki ilişkiye yönelik bilimsel çıkarım yapabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "FİZ.12.1.3"
+          ],
+          "kazanim_indeksi": 2
+        },
+        {
+          "id": "s12.fizik.u01.k04",
+          "ad": "Momentumun korunumunu veriye dayalı tahmin edebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "FİZ.12.1.4"
+          ],
+          "kazanim_indeksi": 3
+        },
+        {
+          "id": "s12.fizik.u01.k05",
+          "ad": "Eylemsizlik momentine yönelik tümevarımsal akıl yürütebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "FİZ.12.1.5"
+          ],
+          "kazanim_indeksi": 4
+        },
+        {
+          "id": "s12.fizik.u01.k06",
+          "ad": "Açısal momentumun korunumuna yönelik tümevarımsal akıl yürütebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "FİZ.12.1.6"
+          ],
+          "kazanim_indeksi": 5
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s12.fizik.u01.k01",
+          "to": "s12.fizik.u01.k02",
+          "weight": 0.6
+        },
+        {
+          "from": "s12.fizik.u01.k02",
+          "to": "s12.fizik.u01.k03",
+          "weight": 0.6
+        },
+        {
+          "from": "s12.fizik.u01.k03",
+          "to": "s12.fizik.u01.k04",
+          "weight": 0.6
+        },
+        {
+          "from": "s12.fizik.u01.k04",
+          "to": "s12.fizik.u01.k05",
+          "weight": 0.6
+        },
+        {
+          "from": "s12.fizik.u01.k05",
+          "to": "s12.fizik.u01.k06",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "FİZ.12.1.1",
+          "metin": "Torkun matematiksel modeline yönelik tümevarımsal akıl yürütebilme"
+        },
+        {
+          "kod": "FİZ.12.1.2",
+          "metin": "Denge, kütle merkezi ve ağırlık merkezi ile ilgili kanıt kullanabilme"
+        },
+        {
+          "kod": "FİZ.12.1.3",
+          "metin": "İtme (İmpuls) ve momentum değişimi arasındaki ilişkiye yönelik bilimsel çıkarım yapabilme"
+        },
+        {
+          "kod": "FİZ.12.1.4",
+          "metin": "Momentumun korunumunu veriye dayalı tahmin edebilme"
+        },
+        {
+          "kod": "FİZ.12.1.5",
+          "metin": "Eylemsizlik momentine yönelik tümevarımsal akıl yürütebilme"
+        },
+        {
+          "kod": "FİZ.12.1.6",
+          "metin": "Açısal momentumun korunumuna yönelik tümevarımsal akıl yürütebilme"
+        }
+      ]
+    },
+    {
+      "id": "s12.fizik.u02",
+      "sira": 2,
+      "ad": "ENERJİ",
+      "konular": [
+        {
+          "id": "s12.fizik.u02.k01",
+          "ad": "Yay sabitini tanımlamak için deney yapabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "FİZ.12.2.1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s12.fizik.u02.k02",
+          "ad": "Yay sabitinin matematiksel modeline ilişkin tümevarımsal akıl yürütebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "FİZ.12.2.2"
+          ],
+          "kazanim_indeksi": 1
+        },
+        {
+          "id": "s12.fizik.u02.k03",
+          "ad": "Yayın esneklik potansiyel enerjisinin matematiksel modeline ilişkin tümevarımsal akıl yürütebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "FİZ.12.2.3"
+          ],
+          "kazanim_indeksi": 2
+        },
+        {
+          "id": "s12.fizik.u02.k04",
+          "ad": "Sürtünme kuvvetinin yaptığı işe yönelik tümevarımsal akıl yürütebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "FİZ.12.2.4"
+          ],
+          "kazanim_indeksi": 3
+        },
+        {
+          "id": "s12.fizik.u02.k05",
+          "ad": "Enerjinin dönüşümü ve korunumuna ilişkin bilimsel çıkarım yapabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "FİZ.12.2.5"
+          ],
+          "kazanim_indeksi": 4
+        },
+        {
+          "id": "s12.fizik.u02.k06",
+          "ad": "Mekanik sistemlerin verimi ile ilgili tümevarımsal akıl yürütebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "FİZ.12.2.6"
+          ],
+          "kazanim_indeksi": 5
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s12.fizik.u02.k01",
+          "to": "s12.fizik.u02.k02",
+          "weight": 0.6
+        },
+        {
+          "from": "s12.fizik.u02.k02",
+          "to": "s12.fizik.u02.k03",
+          "weight": 0.6
+        },
+        {
+          "from": "s12.fizik.u02.k03",
+          "to": "s12.fizik.u02.k04",
+          "weight": 0.6
+        },
+        {
+          "from": "s12.fizik.u02.k04",
+          "to": "s12.fizik.u02.k05",
+          "weight": 0.6
+        },
+        {
+          "from": "s12.fizik.u02.k05",
+          "to": "s12.fizik.u02.k06",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "FİZ.12.2.1",
+          "metin": "Yay sabitini tanımlamak için deney yapabilme"
+        },
+        {
+          "kod": "FİZ.12.2.2",
+          "metin": "Yay sabitinin matematiksel modeline ilişkin tümevarımsal akıl yürütebilme"
+        },
+        {
+          "kod": "FİZ.12.2.3",
+          "metin": "Yayın esneklik potansiyel enerjisinin matematiksel modeline ilişkin tümevarımsal akıl yürütebilme"
+        },
+        {
+          "kod": "FİZ.12.2.4",
+          "metin": "Sürtünme kuvvetinin yaptığı işe yönelik tümevarımsal akıl yürütebilme"
+        },
+        {
+          "kod": "FİZ.12.2.5",
+          "metin": "Enerjinin dönüşümü ve korunumuna ilişkin bilimsel çıkarım yapabilme"
+        },
+        {
+          "kod": "FİZ.12.2.6",
+          "metin": "Mekanik sistemlerin verimi ile ilgili tümevarımsal akıl yürütebilme"
+        }
+      ]
+    },
+    {
+      "id": "s12.fizik.u03",
+      "sira": 3,
+      "ad": "DALGALAR",
+      "konular": [
+        {
+          "id": "s12.fizik.u03.k01",
+          "ad": "Doğrusal su dalgalarında kırınım olayına ilişkin tümevarımsal akıl yürütebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "FİZ.12.3.1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s12.fizik.u03.k02",
+          "ad": "Dairesel su dalgalarında girişim olayına ilişkin tümevarımsal akıl yürütebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "FİZ.12.3.2"
+          ],
+          "kazanim_indeksi": 1
+        },
+        {
+          "id": "s12.fizik.u03.k03",
+          "ad": "Işıkta girişim ile ilgili deney yapabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "FİZ.12.3.3"
+          ],
+          "kazanim_indeksi": 2
+        },
+        {
+          "id": "s12.fizik.u03.k04",
+          "ad": "Işıkta kırınım ile ilgili deney yapabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "FİZ.12.3.4"
+          ],
+          "kazanim_indeksi": 3
+        },
+        {
+          "id": "s12.fizik.u03.k05",
+          "ad": "Elektromanyetik dalgaları sınıflandırabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "FİZ.12.3.5"
+          ],
+          "kazanim_indeksi": 4
+        },
+        {
+          "id": "s12.fizik.u03.k06",
+          "ad": "Işık renklerinin dalga boyları hakkında tümevarımsal akıl yürütebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "FİZ.12.3.6"
+          ],
+          "kazanim_indeksi": 5
+        },
+        {
+          "id": "s12.fizik.u03.k07",
+          "ad": "Mekanik veya elektromanyetik dalgaların kullanıldığı cihazlardaki dalga türlerini sorgulayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "FİZ.12.3.7"
+          ],
+          "kazanim_indeksi": 6
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s12.fizik.u03.k01",
+          "to": "s12.fizik.u03.k02",
+          "weight": 0.6
+        },
+        {
+          "from": "s12.fizik.u03.k02",
+          "to": "s12.fizik.u03.k03",
+          "weight": 0.6
+        },
+        {
+          "from": "s12.fizik.u03.k03",
+          "to": "s12.fizik.u03.k04",
+          "weight": 0.6
+        },
+        {
+          "from": "s12.fizik.u03.k04",
+          "to": "s12.fizik.u03.k05",
+          "weight": 0.6
+        },
+        {
+          "from": "s12.fizik.u03.k05",
+          "to": "s12.fizik.u03.k06",
+          "weight": 0.6
+        },
+        {
+          "from": "s12.fizik.u03.k06",
+          "to": "s12.fizik.u03.k07",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "FİZ.12.3.1",
+          "metin": "Doğrusal su dalgalarında kırınım olayına ilişkin tümevarımsal akıl yürütebilme"
+        },
+        {
+          "kod": "FİZ.12.3.2",
+          "metin": "Dairesel su dalgalarında girişim olayına ilişkin tümevarımsal akıl yürütebilme"
+        },
+        {
+          "kod": "FİZ.12.3.3",
+          "metin": "Işıkta girişim ile ilgili deney yapabilme"
+        },
+        {
+          "kod": "FİZ.12.3.4",
+          "metin": "Işıkta kırınım ile ilgili deney yapabilme"
+        },
+        {
+          "kod": "FİZ.12.3.5",
+          "metin": "Elektromanyetik dalgaları sınıflandırabilme"
+        },
+        {
+          "kod": "FİZ.12.3.6",
+          "metin": "Işık renklerinin dalga boyları hakkında tümevarımsal akıl yürütebilme"
+        },
+        {
+          "kod": "FİZ.12.3.7",
+          "metin": "Mekanik veya elektromanyetik dalgaların kullanıldığı cihazlardaki dalga türlerini sorgulayabilme"
+        }
+      ]
+    },
+    {
+      "id": "s12.fizik.u04",
+      "sira": 4,
+      "ad": "MADDE VE DOĞASI",
+      "konular": [
+        {
+          "id": "s12.fizik.u04.k01",
+          "ad": "Planck sabitinin modern fiziğin doğuşundaki etkisini çözümleyebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "FİZ.12.4.1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s12.fizik.u04.k02",
+          "ad": "Fotoelektrik etkinin bağlı olduğu koşullar ve foton kavramına ilişkin tümevarımsal akıl yürütebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "FİZ.12.4.2"
+          ],
+          "kazanim_indeksi": 1
+        },
+        {
+          "id": "s12.fizik.u04.k03",
+          "ad": "Fotoelektrik etkinin uygulamaları ile ilgili sorgulama yapabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "FİZ.12.4.3"
+          ],
+          "kazanim_indeksi": 2
+        },
+        {
+          "id": "s12.fizik.u04.k04",
+          "ad": "Yarı iletkenlerin kullanım alanlarını ve önemini sorgulayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "FİZ.12.4.4"
+          ],
+          "kazanim_indeksi": 3
+        },
+        {
+          "id": "s12.fizik.u04.k05",
+          "ad": "Süper iletkenlerin kullanım alanlarını ve önemini sorgulayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "FİZ.12.4.5"
+          ],
+          "kazanim_indeksi": 4
+        },
+        {
+          "id": "s12.fizik.u04.k06",
+          "ad": "Standart modelin bileşenlerini çözümleyebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "FİZ.12.4.6"
+          ],
+          "kazanim_indeksi": 5
+        },
+        {
+          "id": "s12.fizik.u04.k07",
+          "ad": "Modern Atom Teorisi ile ilgili bilgileri yapılandırabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "FİZ.12.4.7"
+          ],
+          "kazanim_indeksi": 6
+        },
+        {
+          "id": "s12.fizik.u04.k08",
+          "ad": "Nükleer enerjiyi sorgulayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "FİZ.12.4.8"
+          ],
+          "kazanim_indeksi": 7
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s12.fizik.u04.k01",
+          "to": "s12.fizik.u04.k02",
+          "weight": 0.6
+        },
+        {
+          "from": "s12.fizik.u04.k02",
+          "to": "s12.fizik.u04.k03",
+          "weight": 0.6
+        },
+        {
+          "from": "s12.fizik.u04.k03",
+          "to": "s12.fizik.u04.k04",
+          "weight": 0.6
+        },
+        {
+          "from": "s12.fizik.u04.k04",
+          "to": "s12.fizik.u04.k05",
+          "weight": 0.6
+        },
+        {
+          "from": "s12.fizik.u04.k05",
+          "to": "s12.fizik.u04.k06",
+          "weight": 0.6
+        },
+        {
+          "from": "s12.fizik.u04.k06",
+          "to": "s12.fizik.u04.k07",
+          "weight": 0.6
+        },
+        {
+          "from": "s12.fizik.u04.k07",
+          "to": "s12.fizik.u04.k08",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "FİZ.12.4.1",
+          "metin": "Planck sabitinin modern fiziğin doğuşundaki etkisini çözümleyebilme"
+        },
+        {
+          "kod": "FİZ.12.4.2",
+          "metin": "Fotoelektrik etkinin bağlı olduğu koşullar ve foton kavramına ilişkin tümevarımsal akıl yürütebilme"
+        },
+        {
+          "kod": "FİZ.12.4.3",
+          "metin": "Fotoelektrik etkinin uygulamaları ile ilgili sorgulama yapabilme"
+        },
+        {
+          "kod": "FİZ.12.4.4",
+          "metin": "Yarı iletkenlerin kullanım alanlarını ve önemini sorgulayabilme"
+        },
+        {
+          "kod": "FİZ.12.4.5",
+          "metin": "Süper iletkenlerin kullanım alanlarını ve önemini sorgulayabilme"
+        },
+        {
+          "kod": "FİZ.12.4.6",
+          "metin": "Standart modelin bileşenlerini çözümleyebilme"
+        },
+        {
+          "kod": "FİZ.12.4.7",
+          "metin": "Modern Atom Teorisi ile ilgili bilgileri yapılandırabilme"
+        },
+        {
+          "kod": "FİZ.12.4.8",
+          "metin": "Nükleer enerjiyi sorgulayabilme"
+        }
+      ]
+    }
+  ],
+  "dis_onkosullar": [
+    {
+      "from": "s11.fizik.u01.k01",
+      "to": "s12.fizik.u01.k01",
+      "weight": 0.65
+    }
+  ],
+  "zorunlu": false,
+  "not": "PDF metniyle eşleştirilen taslak. Konu sırası ve kapsamı öğretmen incelemesi bekliyor."
+}

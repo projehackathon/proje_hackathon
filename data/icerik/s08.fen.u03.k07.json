@@ -1,0 +1,84 @@
+{
+  "ozet": "Aynı derinlikte sıvının yoğunluğu arttıkça sıvı basıncı artar. Aynı yerde, aynı derinlikte tuzlu su tatlı sudan daha yoğundur. Sıvı basıncı tuzlu suda daha büyüktür.",
+  "sorular": [
+    {
+      "soru": "Boşluğu hangi ifade tamamlar? Aynı yerde, aynı derinlikte tuzlu su tatlı sudan daha yoğundur. Sıvı basıncı ….",
+      "secenekler": {
+        "a": "ikisinde eşittir",
+        "b": "tuzlu suda daha büyüktür",
+        "c": "tatlı suda daha büyüktür"
+      },
+      "dogru": "b",
+      "median_time_s": 35,
+      "ipucu": "Önce verilen durumu incele. Konu: Yoğunluğun etkisi.",
+      "id": "s08.fen.u03.k07.orta.1",
+      "kaynak": "YZ taslağı (kazanım: F.8.3.1.2)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Hangi ifade doğrudur?",
+      "secenekler": {
+        "a": "Aynı derinlikte sıvının yoğunluğu arttıkça sıvı basıncı sabit kalır.",
+        "b": "Aynı derinlikte sıvının yoğunluğu arttıkça sıvı basıncı azalır.",
+        "c": "Aynı derinlikte sıvının yoğunluğu arttıkça sıvı basıncı artar."
+      },
+      "dogru": "c",
+      "median_time_s": 30,
+      "ipucu": "Seçeneklerde değişen sözcüğe dikkat et.",
+      "id": "s08.fen.u03.k07.orta.2",
+      "kaynak": "YZ taslağı (kazanım: F.8.3.1.2)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bu örnek en çok hangi başlıkla ilgilidir? Aynı yerde, aynı derinlikte tuzlu su tatlı sudan daha yoğundur. Sıvı basıncı tuzlu suda daha büyüktür.",
+      "secenekler": {
+        "a": "Kaldırma kuvveti",
+        "b": "Yoğunluğun etkisi",
+        "c": "Kap şekli ve basınç"
+      },
+      "dogru": "b",
+      "median_time_s": 30,
+      "ipucu": "Örneğin hangi kavramı açıkladığını düşün.",
+      "id": "s08.fen.u03.k07.orta.3",
+      "kaynak": "YZ taslağı (kazanım: F.8.3.1.2)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Eksik sözü seç. Aynı derinlikte sıvının yoğunluğu arttıkça sıvı basıncı ….",
+      "secenekler": {
+        "a": "artar",
+        "b": "sabit kalır",
+        "c": "azalır"
+      },
+      "dogru": "a",
+      "median_time_s": 20,
+      "ipucu": "Özetteki ilk bilgiye bak.",
+      "id": "s08.fen.u03.k07.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: F.8.3.1.2)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Hangi örnek özetteki bilgiye uygundur?",
+      "secenekler": {
+        "a": "Aynı yerde, aynı derinlikte tuzlu su tatlı sudan daha yoğundur. Sıvı basıncı ikisinde eşittir.",
+        "b": "Aynı yerde, aynı derinlikte tuzlu su tatlı sudan daha yoğundur. Sıvı basıncı tuzlu suda daha büyüktür.",
+        "c": "Aynı yerde, aynı derinlikte tuzlu su tatlı sudan daha yoğundur. Sıvı basıncı tatlı suda daha büyüktür."
+      },
+      "dogru": "b",
+      "median_time_s": 20,
+      "ipucu": "Örnekteki sonucu hatırla.",
+      "id": "s08.fen.u03.k07.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: F.8.3.1.2)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.fen.u03.k07",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "GPT-6",
+  "olusturma": "2026-12-19T16:45:38.731117+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: F.8.3.1.2)",
+  "video": null
+}

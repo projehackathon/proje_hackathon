@@ -1,0 +1,84 @@
+{
+  "ozet": "Bir hak afişi için güvenilir bir kaynaktan bilgi alırız. Okula giden çocukların resmi eğitim hakkını anlatabilir.",
+  "sorular": [
+    {
+      "soru": "Boşluğu hangi ifade tamamlar? Okula giden çocukların resmi … anlatabilir.",
+      "secenekler": {
+        "a": "oy kullanmayı",
+        "b": "eğitim hakkını",
+        "c": "seyahat hakkını"
+      },
+      "dogru": "b",
+      "median_time_s": 35,
+      "ipucu": "Önce verilen durumu incele. Konu: Çocuk hakları afişi.",
+      "id": "s04.insan_haklari.u01.k02.orta.1",
+      "kaynak": "YZ taslağı (kazanım: İHVD.4.1.2)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Hangi ifade doğrudur?",
+      "secenekler": {
+        "a": "Bir hak afişi için rastgele bir tahminden bilgi alırız.",
+        "b": "Bir hak afişi için güvenilir bir kaynaktan bilgi alırız.",
+        "c": "Bir hak afişi için bir söylentiden bilgi alırız."
+      },
+      "dogru": "b",
+      "median_time_s": 30,
+      "ipucu": "Seçeneklerde değişen sözcüğe dikkat et.",
+      "id": "s04.insan_haklari.u01.k02.orta.2",
+      "kaynak": "YZ taslağı (kazanım: İHVD.4.1.2)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bu örnek en çok hangi başlıkla ilgilidir? Okula giden çocukların resmi eğitim hakkını anlatabilir.",
+      "secenekler": {
+        "a": "Acil yardım",
+        "b": "Temel haklar",
+        "c": "Çocuk hakları afişi"
+      },
+      "dogru": "c",
+      "median_time_s": 30,
+      "ipucu": "Örneğin hangi kavramı açıkladığını düşün.",
+      "id": "s04.insan_haklari.u01.k02.orta.3",
+      "kaynak": "YZ taslağı (kazanım: İHVD.4.1.2)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Eksik sözü seç. Bir hak afişi için … bilgi alırız.",
+      "secenekler": {
+        "a": "bir söylentiden",
+        "b": "rastgele bir tahminden",
+        "c": "güvenilir bir kaynaktan"
+      },
+      "dogru": "c",
+      "median_time_s": 20,
+      "ipucu": "Özetteki ilk bilgiye bak.",
+      "id": "s04.insan_haklari.u01.k02.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: İHVD.4.1.2)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Hangi örnek özetteki bilgiye uygundur?",
+      "secenekler": {
+        "a": "Okula giden çocukların resmi oy kullanmayı anlatabilir.",
+        "b": "Okula giden çocukların resmi seyahat hakkını anlatabilir.",
+        "c": "Okula giden çocukların resmi eğitim hakkını anlatabilir."
+      },
+      "dogru": "c",
+      "median_time_s": 20,
+      "ipucu": "Örnekteki sonucu hatırla.",
+      "id": "s04.insan_haklari.u01.k02.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: İHVD.4.1.2)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s04.insan_haklari.u01.k02",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "GPT-6",
+  "olusturma": "2026-12-19T16:45:38.821586+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: İHVD.4.1.2)",
+  "video": null
+}

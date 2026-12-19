@@ -1,0 +1,785 @@
+{
+  "schema_version": "1.0.0",
+  "sinif": 6,
+  "ders_id": "rehberlik",
+  "ders_adi": "Rehberlik ve Yönlendirme",
+  "durum": "taslak_llm",
+  "program": {
+    "ad": "Rehberlik ve Yönlendirme Dersi Öğretim Programı",
+    "kaynak_url": "https://mufredat.meb.gov.tr/Dosyalar/20209159337507-17143025_SINIF_REHBERLYK_PROGRAMI_2020.pdf"
+  },
+  "uniteler": [
+    {
+      "id": "s06.rehberlik.u01",
+      "sira": 1,
+      "ad": "Sosyal Duygusal Gelişim",
+      "konular": [
+        {
+          "id": "s06.rehberlik.u01.k01",
+          "ad": "İyilik hâlini destekleyen davranışları, yaşamında uygular",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s06.rehberlik.u01.k02",
+          "ad": "Karakter güçleriyle kendi yaşamı arasında bağ kurar",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [],
+          "kazanim_indeksi": 1
+        },
+        {
+          "id": "s06.rehberlik.u01.k03",
+          "ad": "Takım çalışmalarının kişisel gelişimine etkilerini fark eder",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [],
+          "kazanim_indeksi": 2
+        },
+        {
+          "id": "s06.rehberlik.u01.k04",
+          "ad": "Duyguların insan yaşamı için önemini kabul eder",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [],
+          "kazanim_indeksi": 3
+        },
+        {
+          "id": "s06.rehberlik.u01.k05",
+          "ad": "Duygularını uygun biçimde ifade etme alışkanlığı kazanır",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [],
+          "kazanim_indeksi": 4
+        },
+        {
+          "id": "s06.rehberlik.u01.k06",
+          "ad": "Çatışma çözme becerilerini kullanır",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [],
+          "kazanim_indeksi": 5
+        },
+        {
+          "id": "s06.rehberlik.u01.k07",
+          "ad": "Durum ve olayların bireylerin duygusuna etkisini fark eder",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [],
+          "kazanim_indeksi": 6
+        },
+        {
+          "id": "s06.rehberlik.u01.k08",
+          "ad": "Sınıf tartışmalarında dinleyici ve katılımcı rolü üstlenir",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [],
+          "kazanim_indeksi": 7
+        },
+        {
+          "id": "s06.rehberlik.u01.k09",
+          "ad": "Yaşam amaçlarına ulaşmak için bir eylem planı hazırlar",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [],
+          "kazanim_indeksi": 8
+        },
+        {
+          "id": "s06.rehberlik.u01.k10",
+          "ad": "Yaşadığı yoğun duyguları yönetir",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [],
+          "kazanim_indeksi": 9
+        },
+        {
+          "id": "s06.rehberlik.u01.k11",
+          "ad": "İyi oluşunu destekleyen duyguların yaşamındaki önemini fark eder",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [],
+          "kazanim_indeksi": 10
+        },
+        {
+          "id": "s06.rehberlik.u01.k12",
+          "ad": "Kişisel hakların korunması ve kişisel güvenliğin sağlanması için yönergeleri izler",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [],
+          "kazanim_indeksi": 11
+        },
+        {
+          "id": "s06.rehberlik.u01.k13",
+          "ad": "Kişisel güvenliği için “Hayır!” demenin önemine inanır",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [],
+          "kazanim_indeksi": 12
+        },
+        {
+          "id": "s06.rehberlik.u01.k14",
+          "ad": "Fiziksel ve duygusal değişimini fark eder",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [],
+          "kazanim_indeksi": 13
+        },
+        {
+          "id": "s06.rehberlik.u01.k15",
+          "ad": "Karar verme sürecinde alternatif düşünceler geliştirmenin önemini açıklar",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [],
+          "kazanim_indeksi": 14
+        },
+        {
+          "id": "s06.rehberlik.u01.k16",
+          "ad": "Başarılı olduğu durumlar için kendini takdir eder",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [],
+          "kazanim_indeksi": 15
+        },
+        {
+          "id": "s06.rehberlik.u01.k17",
+          "ad": "Davranışlarının kendisine ve çevresine etkilerini fark eder",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [],
+          "kazanim_indeksi": 16
+        },
+        {
+          "id": "s06.rehberlik.u01.k18",
+          "ad": "Kendini tanımlayan özelliklerin değişebilir olduğunu fark eder",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [],
+          "kazanim_indeksi": 17
+        },
+        {
+          "id": "s06.rehberlik.u01.k19",
+          "ad": "İnsanların farklı karakter güçlerine sahip olmasının kişiler arası ilişkilere zenginlik katacağını bilir",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [],
+          "kazanim_indeksi": 18
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s06.rehberlik.u01.k01",
+          "to": "s06.rehberlik.u01.k02",
+          "weight": 0.6
+        },
+        {
+          "from": "s06.rehberlik.u01.k02",
+          "to": "s06.rehberlik.u01.k03",
+          "weight": 0.6
+        },
+        {
+          "from": "s06.rehberlik.u01.k03",
+          "to": "s06.rehberlik.u01.k04",
+          "weight": 0.6
+        },
+        {
+          "from": "s06.rehberlik.u01.k04",
+          "to": "s06.rehberlik.u01.k05",
+          "weight": 0.6
+        },
+        {
+          "from": "s06.rehberlik.u01.k05",
+          "to": "s06.rehberlik.u01.k06",
+          "weight": 0.6
+        },
+        {
+          "from": "s06.rehberlik.u01.k06",
+          "to": "s06.rehberlik.u01.k07",
+          "weight": 0.6
+        },
+        {
+          "from": "s06.rehberlik.u01.k07",
+          "to": "s06.rehberlik.u01.k08",
+          "weight": 0.6
+        },
+        {
+          "from": "s06.rehberlik.u01.k08",
+          "to": "s06.rehberlik.u01.k09",
+          "weight": 0.6
+        },
+        {
+          "from": "s06.rehberlik.u01.k09",
+          "to": "s06.rehberlik.u01.k10",
+          "weight": 0.6
+        },
+        {
+          "from": "s06.rehberlik.u01.k10",
+          "to": "s06.rehberlik.u01.k11",
+          "weight": 0.6
+        },
+        {
+          "from": "s06.rehberlik.u01.k11",
+          "to": "s06.rehberlik.u01.k12",
+          "weight": 0.6
+        },
+        {
+          "from": "s06.rehberlik.u01.k12",
+          "to": "s06.rehberlik.u01.k13",
+          "weight": 0.6
+        },
+        {
+          "from": "s06.rehberlik.u01.k13",
+          "to": "s06.rehberlik.u01.k14",
+          "weight": 0.6
+        },
+        {
+          "from": "s06.rehberlik.u01.k14",
+          "to": "s06.rehberlik.u01.k15",
+          "weight": 0.6
+        },
+        {
+          "from": "s06.rehberlik.u01.k15",
+          "to": "s06.rehberlik.u01.k16",
+          "weight": 0.6
+        },
+        {
+          "from": "s06.rehberlik.u01.k16",
+          "to": "s06.rehberlik.u01.k17",
+          "weight": 0.6
+        },
+        {
+          "from": "s06.rehberlik.u01.k17",
+          "to": "s06.rehberlik.u01.k18",
+          "weight": 0.6
+        },
+        {
+          "from": "s06.rehberlik.u01.k18",
+          "to": "s06.rehberlik.u01.k19",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": null,
+          "metin": "İyilik hâlini destekleyen davranışları, yaşamında uygular."
+        },
+        {
+          "kod": null,
+          "metin": "Karakter güçleriyle kendi yaşamı arasında bağ kurar."
+        },
+        {
+          "kod": null,
+          "metin": "Takım çalışmalarının kişisel gelişimine etkilerini fark eder."
+        },
+        {
+          "kod": null,
+          "metin": "Duyguların insan yaşamı için önemini kabul eder."
+        },
+        {
+          "kod": null,
+          "metin": "Duygularını uygun biçimde ifade etme alışkanlığı kazanır."
+        },
+        {
+          "kod": null,
+          "metin": "Çatışma çözme becerilerini kullanır."
+        },
+        {
+          "kod": null,
+          "metin": "Durum ve olayların bireylerin duygusuna etkisini fark eder."
+        },
+        {
+          "kod": null,
+          "metin": "Sınıf tartışmalarında dinleyici ve katılımcı rolü üstlenir."
+        },
+        {
+          "kod": null,
+          "metin": "Yaşam amaçlarına ulaşmak için bir eylem planı hazırlar."
+        },
+        {
+          "kod": null,
+          "metin": "Yaşadığı yoğun duyguları yönetir."
+        },
+        {
+          "kod": null,
+          "metin": "İyi oluşunu destekleyen duyguların yaşamındaki önemini fark eder."
+        },
+        {
+          "kod": null,
+          "metin": "Kişisel hakların korunması ve kişisel güvenliğin sağlanması için yönergeleri izler."
+        },
+        {
+          "kod": null,
+          "metin": "Kişisel güvenliği için “Hayır!” demenin önemine inanır."
+        },
+        {
+          "kod": null,
+          "metin": "Fiziksel ve duygusal değişimini fark eder."
+        },
+        {
+          "kod": null,
+          "metin": "Karar verme sürecinde alternatif düşünceler geliştirmenin önemini açıklar."
+        },
+        {
+          "kod": null,
+          "metin": "Başarılı olduğu durumlar için kendini takdir eder."
+        },
+        {
+          "kod": null,
+          "metin": "Davranışlarının kendisine ve çevresine etkilerini fark eder."
+        },
+        {
+          "kod": null,
+          "metin": "Kendini tanımlayan özelliklerin değişebilir olduğunu fark eder."
+        },
+        {
+          "kod": null,
+          "metin": "İnsanların farklı karakter güçlerine sahip olmasının kişiler arası ilişkilere zenginlik katacağını bilir."
+        }
+      ]
+    },
+    {
+      "id": "s06.rehberlik.u02",
+      "sira": 2,
+      "ad": "Akademik Gelişim",
+      "konular": [
+        {
+          "id": "s06.rehberlik.u02.k01",
+          "ad": "Zamanını ihtiyaçları ve sorumlulukları çerçevesinde planlar",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s06.rehberlik.u02.k02",
+          "ad": "Okula hazırlıklı gelme ile akademik gelişimi arasında bağ kurar",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [],
+          "kazanim_indeksi": 1
+        },
+        {
+          "id": "s06.rehberlik.u02.k03",
+          "ad": "Başarmak için çalışmanın gerekliliğini fark eder",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [],
+          "kazanim_indeksi": 2
+        },
+        {
+          "id": "s06.rehberlik.u02.k04",
+          "ad": "Öğrenme etkinliklerine katılmasını engelleyen düşünce ve davranışlarını fark eder",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [],
+          "kazanim_indeksi": 3
+        },
+        {
+          "id": "s06.rehberlik.u02.k05",
+          "ad": "Okul içindeki ve dışındaki eğitsel ve sosyal etkinliklere katılmanın gelişimine katkılarını değerlendirir",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [],
+          "kazanim_indeksi": 4
+        },
+        {
+          "id": "s06.rehberlik.u02.k06",
+          "ad": "Eğitsel etkinliklerdeki başarısızlıkların öğrenme sürecinin bir parçası olduğunu kabul eder",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [],
+          "kazanim_indeksi": 5
+        },
+        {
+          "id": "s06.rehberlik.u02.k07",
+          "ad": "Öğrenme sürecinde deneyimlediği başarısızlıkların üstesinden gelmek için farklı çözüm yolları dener",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [],
+          "kazanim_indeksi": 6
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s06.rehberlik.u02.k01",
+          "to": "s06.rehberlik.u02.k02",
+          "weight": 0.6
+        },
+        {
+          "from": "s06.rehberlik.u02.k02",
+          "to": "s06.rehberlik.u02.k03",
+          "weight": 0.6
+        },
+        {
+          "from": "s06.rehberlik.u02.k03",
+          "to": "s06.rehberlik.u02.k04",
+          "weight": 0.6
+        },
+        {
+          "from": "s06.rehberlik.u02.k04",
+          "to": "s06.rehberlik.u02.k05",
+          "weight": 0.6
+        },
+        {
+          "from": "s06.rehberlik.u02.k05",
+          "to": "s06.rehberlik.u02.k06",
+          "weight": 0.6
+        },
+        {
+          "from": "s06.rehberlik.u02.k06",
+          "to": "s06.rehberlik.u02.k07",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": null,
+          "metin": "Zamanını ihtiyaçları ve sorumlulukları çerçevesinde planlar."
+        },
+        {
+          "kod": null,
+          "metin": "Okula hazırlıklı gelme ile akademik gelişimi arasında bağ kurar."
+        },
+        {
+          "kod": null,
+          "metin": "Başarmak için çalışmanın gerekliliğini fark eder."
+        },
+        {
+          "kod": null,
+          "metin": "Öğrenme etkinliklerine katılmasını engelleyen düşünce ve davranışlarını fark eder."
+        },
+        {
+          "kod": null,
+          "metin": "Okul içindeki ve dışındaki eğitsel ve sosyal etkinliklere katılmanın gelişimine katkılarını değerlendirir."
+        },
+        {
+          "kod": null,
+          "metin": "Eğitsel etkinliklerdeki başarısızlıkların öğrenme sürecinin bir parçası olduğunu kabul eder."
+        },
+        {
+          "kod": null,
+          "metin": "Öğrenme sürecinde deneyimlediği başarısızlıkların üstesinden gelmek için farklı çözüm yolları dener."
+        }
+      ]
+    },
+    {
+      "id": "s06.rehberlik.u03",
+      "sira": 3,
+      "ad": "Kariyer Gelişim",
+      "konular": [
+        {
+          "id": "s06.rehberlik.u03.k01",
+          "ad": "Hoşlandığı etkinliklerin ilgilerinin bir göstergesi olabileceğini fark eder",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s06.rehberlik.u03.k02",
+          "ad": "İlgileri ile dersleri ilişkilendirir",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [],
+          "kazanim_indeksi": 1
+        },
+        {
+          "id": "s06.rehberlik.u03.k03",
+          "ad": "Yapabildiği etkinliklerin, yeteneklerinin bir göstergesi olabileceğini fark eder",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [],
+          "kazanim_indeksi": 2
+        },
+        {
+          "id": "s06.rehberlik.u03.k04",
+          "ad": "Derslerin etkinliklerini yetenekleriyle ilişkilendirir",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [],
+          "kazanim_indeksi": 3
+        },
+        {
+          "id": "s06.rehberlik.u03.k05",
+          "ad": "Çalışarak bir şey üretmenin sorumluluğunu alır",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [],
+          "kazanim_indeksi": 4
+        },
+        {
+          "id": "s06.rehberlik.u03.k06",
+          "ad": "Kendi ilgileri ile mesleklerin özelliklerini ilişkilendirir",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [],
+          "kazanim_indeksi": 5
+        },
+        {
+          "id": "s06.rehberlik.u03.k07",
+          "ad": "Derslerin mesleklerle ilişkisini açıklar",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [],
+          "kazanim_indeksi": 6
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s06.rehberlik.u03.k01",
+          "to": "s06.rehberlik.u03.k02",
+          "weight": 0.6
+        },
+        {
+          "from": "s06.rehberlik.u03.k02",
+          "to": "s06.rehberlik.u03.k03",
+          "weight": 0.6
+        },
+        {
+          "from": "s06.rehberlik.u03.k03",
+          "to": "s06.rehberlik.u03.k04",
+          "weight": 0.6
+        },
+        {
+          "from": "s06.rehberlik.u03.k04",
+          "to": "s06.rehberlik.u03.k05",
+          "weight": 0.6
+        },
+        {
+          "from": "s06.rehberlik.u03.k05",
+          "to": "s06.rehberlik.u03.k06",
+          "weight": 0.6
+        },
+        {
+          "from": "s06.rehberlik.u03.k06",
+          "to": "s06.rehberlik.u03.k07",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": null,
+          "metin": "Hoşlandığı etkinliklerin ilgilerinin bir göstergesi olabileceğini fark eder."
+        },
+        {
+          "kod": null,
+          "metin": "İlgileri ile dersleri ilişkilendirir."
+        },
+        {
+          "kod": null,
+          "metin": "Yapabildiği etkinliklerin, yeteneklerinin bir göstergesi olabileceğini fark eder."
+        },
+        {
+          "kod": null,
+          "metin": "Derslerin etkinliklerini yetenekleriyle ilişkilendirir."
+        },
+        {
+          "kod": null,
+          "metin": "Çalışarak bir şey üretmenin sorumluluğunu alır."
+        },
+        {
+          "kod": null,
+          "metin": "Kendi ilgileri ile mesleklerin özelliklerini ilişkilendirir."
+        },
+        {
+          "kod": null,
+          "metin": "Derslerin mesleklerle ilişkisini açıklar."
+        }
+      ]
+    },
+    {
+      "id": "s06.rehberlik.u04",
+      "sira": 4,
+      "ad": "Tüm Alanlar",
+      "konular": [
+        {
+          "id": "s06.rehberlik.u04.k01",
+          "ad": "Sınıf rehberlik programı etkinliklerine/yaşantılarına ilişkin duygu ve düşüncelerini yansıtır",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [],
+          "kazanim_indeksi": 0
+        }
+      ],
+      "onkosullar": [],
+      "kazanimlar": [
+        {
+          "kod": null,
+          "metin": "Sınıf rehberlik programı etkinliklerine/yaşantılarına ilişkin duygu ve düşüncelerini yansıtır."
+        }
+      ]
+    }
+  ],
+  "dis_onkosullar": []
+}

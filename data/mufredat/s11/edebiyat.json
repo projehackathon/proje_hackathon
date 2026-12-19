@@ -1,0 +1,1581 @@
+{
+  "schema_version": "1.0.0",
+  "sinif": 11,
+  "ders_id": "edebiyat",
+  "ders_adi": "Türk Dili ve Edebiyatı",
+  "durum": "taslak_llm",
+  "program": {
+    "ad": "Türk Dili ve Edebiyatı Dersi Öğretim Programı",
+    "kaynak_url": "https://tymm.meb.gov.tr/assets/pdf/turk-dili-ve-edebiyati-dersi_20260819_143230_512.pdf"
+  },
+  "uniteler": [
+    {
+      "id": "s11.edebiyat.u01",
+      "sira": 1,
+      "ad": "BİR DİYECEĞİM VAR!",
+      "konular": [
+        {
+          "id": "s11.edebiyat.u01.k01",
+          "ad": "“Bir Diyeceğim Var!” temasında ele alınan metinlerde dinlemeyi/izlemeyi yönetebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TDE1.1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s11.edebiyat.u01.k02",
+          "ad": "“Bir Diyeceğim Var!” temasında ele alınan metinlerde anlam oluşturabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TDE1.2"
+          ],
+          "kazanim_indeksi": 1
+        },
+        {
+          "id": "s11.edebiyat.u01.k03",
+          "ad": "“Bir Diyeceğim Var!” temasında ele alınan metinleri çözümleyebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TDE1.3"
+          ],
+          "kazanim_indeksi": 2
+        },
+        {
+          "id": "s11.edebiyat.u01.k04",
+          "ad": "“Bir Diyeceğim Var!” temasında ele alınan metinlerde dinleme/izleme sürecini değerlendirebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TDE1.4"
+          ],
+          "kazanim_indeksi": 3
+        },
+        {
+          "id": "s11.edebiyat.u01.k05",
+          "ad": "“Bir Diyeceğim Var!” temasında ele alınan metinlerde okumayı yönetebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TDE2.1"
+          ],
+          "kazanim_indeksi": 4
+        },
+        {
+          "id": "s11.edebiyat.u01.k06",
+          "ad": "“Bir Diyeceğim Var!” temasında ele alınan metinlerde anlam oluşturabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TDE2.2"
+          ],
+          "kazanim_indeksi": 5
+        },
+        {
+          "id": "s11.edebiyat.u01.k07",
+          "ad": "“Bir Diyeceğim Var!” temasında ele alınan metinleri çözümleyebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TDE2.3"
+          ],
+          "kazanim_indeksi": 6
+        },
+        {
+          "id": "s11.edebiyat.u01.k08",
+          "ad": "“Bir Diyeceğim Var!” temasında ele alınan metinlerden hareketle okuma sürecini değerlendirebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TDE2.4"
+          ],
+          "kazanim_indeksi": 7
+        },
+        {
+          "id": "s11.edebiyat.u01.k09",
+          "ad": "Günlük yaşamda karşılaşabileceği iletişim engellerini konu alan konuşmasını yönetebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TDE3.1"
+          ],
+          "kazanim_indeksi": 8
+        },
+        {
+          "id": "s11.edebiyat.u01.k10",
+          "ad": "İletişim engellerinin nedenlerini, sonuçlarını ve çözümlerini yansıtacağı konuşması için içerik oluşturabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TDE3.2"
+          ],
+          "kazanim_indeksi": 9
+        },
+        {
+          "id": "s11.edebiyat.u01.k11",
+          "ad": "Sözlü iletişim engellerine ilişkin farklı bakış açılarını deneyimlediği konuşmasında kural uygulayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TDE3.3"
+          ],
+          "kazanim_indeksi": 10
+        },
+        {
+          "id": "s11.edebiyat.u01.k12",
+          "ad": "Günlük hayatta karşılaşılan sözlü iletişim engellerine yönelik gerçekleştirdiği konuşmasında süreci değerlendirebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TDE3.4"
+          ],
+          "kazanim_indeksi": 11
+        },
+        {
+          "id": "s11.edebiyat.u01.k13",
+          "ad": "Duygu, düşünce ve isteklerini etkili bir şekilde ileteceği yazısını yönetebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TDE4.1"
+          ],
+          "kazanim_indeksi": 12
+        },
+        {
+          "id": "s11.edebiyat.u01.k14",
+          "ad": "Günlük hayatta karşılaşılan durumlara ilişkin duygu ve düşüncelerini etkili kullanacağı yazısı için içerik oluşturabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TDE4.2"
+          ],
+          "kazanim_indeksi": 13
+        },
+        {
+          "id": "s11.edebiyat.u01.k15",
+          "ad": "Günlük hayatta karşılaşılan durumlara ilişkin duygu ve düşüncelerini etkili kullanacağı yazısı için kural uygulayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TDE4.3"
+          ],
+          "kazanim_indeksi": 14
+        },
+        {
+          "id": "s11.edebiyat.u01.k16",
+          "ad": "Günlük hayatta duygu, düşünce ve isteklerini ifade ettiği yazısında yazma sürecini değerlendirebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TDE4.4"
+          ],
+          "kazanim_indeksi": 15
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s11.edebiyat.u01.k01",
+          "to": "s11.edebiyat.u01.k02",
+          "weight": 0.6
+        },
+        {
+          "from": "s11.edebiyat.u01.k02",
+          "to": "s11.edebiyat.u01.k03",
+          "weight": 0.6
+        },
+        {
+          "from": "s11.edebiyat.u01.k03",
+          "to": "s11.edebiyat.u01.k04",
+          "weight": 0.6
+        },
+        {
+          "from": "s11.edebiyat.u01.k04",
+          "to": "s11.edebiyat.u01.k05",
+          "weight": 0.6
+        },
+        {
+          "from": "s11.edebiyat.u01.k05",
+          "to": "s11.edebiyat.u01.k06",
+          "weight": 0.6
+        },
+        {
+          "from": "s11.edebiyat.u01.k06",
+          "to": "s11.edebiyat.u01.k07",
+          "weight": 0.6
+        },
+        {
+          "from": "s11.edebiyat.u01.k07",
+          "to": "s11.edebiyat.u01.k08",
+          "weight": 0.6
+        },
+        {
+          "from": "s11.edebiyat.u01.k08",
+          "to": "s11.edebiyat.u01.k09",
+          "weight": 0.6
+        },
+        {
+          "from": "s11.edebiyat.u01.k09",
+          "to": "s11.edebiyat.u01.k10",
+          "weight": 0.6
+        },
+        {
+          "from": "s11.edebiyat.u01.k10",
+          "to": "s11.edebiyat.u01.k11",
+          "weight": 0.6
+        },
+        {
+          "from": "s11.edebiyat.u01.k11",
+          "to": "s11.edebiyat.u01.k12",
+          "weight": 0.6
+        },
+        {
+          "from": "s11.edebiyat.u01.k12",
+          "to": "s11.edebiyat.u01.k13",
+          "weight": 0.6
+        },
+        {
+          "from": "s11.edebiyat.u01.k13",
+          "to": "s11.edebiyat.u01.k14",
+          "weight": 0.6
+        },
+        {
+          "from": "s11.edebiyat.u01.k14",
+          "to": "s11.edebiyat.u01.k15",
+          "weight": 0.6
+        },
+        {
+          "from": "s11.edebiyat.u01.k15",
+          "to": "s11.edebiyat.u01.k16",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "TDE1.1",
+          "metin": "“Bir Diyeceğim Var!” temasında ele alınan metinlerde dinlemeyi/izlemeyi yönetebilme"
+        },
+        {
+          "kod": "TDE1.2",
+          "metin": "“Bir Diyeceğim Var!” temasında ele alınan metinlerde anlam oluşturabilme"
+        },
+        {
+          "kod": "TDE1.3",
+          "metin": "“Bir Diyeceğim Var!” temasında ele alınan metinleri çözümleyebilme"
+        },
+        {
+          "kod": "TDE1.4",
+          "metin": "“Bir Diyeceğim Var!” temasında ele alınan metinlerde dinleme/izleme sürecini değerlendirebilme"
+        },
+        {
+          "kod": "TDE2.1",
+          "metin": "“Bir Diyeceğim Var!” temasında ele alınan metinlerde okumayı yönetebilme"
+        },
+        {
+          "kod": "TDE2.2",
+          "metin": "“Bir Diyeceğim Var!” temasında ele alınan metinlerde anlam oluşturabilme"
+        },
+        {
+          "kod": "TDE2.3",
+          "metin": "“Bir Diyeceğim Var!” temasında ele alınan metinleri çözümleyebilme"
+        },
+        {
+          "kod": "TDE2.4",
+          "metin": "“Bir Diyeceğim Var!” temasında ele alınan metinlerden hareketle okuma sürecini değerlendirebilme"
+        },
+        {
+          "kod": "TDE3.1",
+          "metin": "Günlük yaşamda karşılaşabileceği iletişim engellerini konu alan konuşmasını yönetebilme"
+        },
+        {
+          "kod": "TDE3.2",
+          "metin": "İletişim engellerinin nedenlerini, sonuçlarını ve çözümlerini yansıtacağı konuşması için içerik oluşturabilme"
+        },
+        {
+          "kod": "TDE3.3",
+          "metin": "Sözlü iletişim engellerine ilişkin farklı bakış açılarını deneyimlediği konuşmasında kural uygulayabilme"
+        },
+        {
+          "kod": "TDE3.4",
+          "metin": "Günlük hayatta karşılaşılan sözlü iletişim engellerine yönelik gerçekleştirdiği konuşmasında süreci değerlendirebilme"
+        },
+        {
+          "kod": "TDE4.1",
+          "metin": "Duygu, düşünce ve isteklerini etkili bir şekilde ileteceği yazısını yönetebilme"
+        },
+        {
+          "kod": "TDE4.2",
+          "metin": "Günlük hayatta karşılaşılan durumlara ilişkin duygu ve düşüncelerini etkili kullanacağı yazısı için içerik oluşturabilme"
+        },
+        {
+          "kod": "TDE4.3",
+          "metin": "Günlük hayatta karşılaşılan durumlara ilişkin duygu ve düşüncelerini etkili kullanacağı yazısı için kural uygulayabilme"
+        },
+        {
+          "kod": "TDE4.4",
+          "metin": "Günlük hayatta duygu, düşünce ve isteklerini ifade ettiği yazısında yazma sürecini değerlendirebilme"
+        }
+      ]
+    },
+    {
+      "id": "s11.edebiyat.u02",
+      "sira": 2,
+      "ad": "KÜLTÜR YOLCULUĞU",
+      "konular": [
+        {
+          "id": "s11.edebiyat.u02.k01",
+          "ad": "“Kültür Yolculuğu” temasında ele alınan metinlerde dinlemeyi/izlemeyi yönetebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TDE1.1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s11.edebiyat.u02.k02",
+          "ad": "“Kültür Yolculuğu” temasında ele alınan metinlerde anlam oluşturabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TDE1.2"
+          ],
+          "kazanim_indeksi": 1
+        },
+        {
+          "id": "s11.edebiyat.u02.k03",
+          "ad": "“Kültür Yolculuğu” temasında ele alınan metinleri çözümleyebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TDE1.3"
+          ],
+          "kazanim_indeksi": 2
+        },
+        {
+          "id": "s11.edebiyat.u02.k04",
+          "ad": "“Kültür Yolculuğu” temasında ele alınan metinlere yönelik dinleme/izleme sürecini değerlendirebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TDE1.4"
+          ],
+          "kazanim_indeksi": 3
+        },
+        {
+          "id": "s11.edebiyat.u02.k05",
+          "ad": "“Kültür Yolculuğu” temasında ele alınan metinlerde okumayı yönetebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TDE2.1"
+          ],
+          "kazanim_indeksi": 4
+        },
+        {
+          "id": "s11.edebiyat.u02.k06",
+          "ad": "“Kültür Yolculuğu” temasında ele alınan metinlerde anlam oluşturabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TDE2.2"
+          ],
+          "kazanim_indeksi": 5
+        },
+        {
+          "id": "s11.edebiyat.u02.k07",
+          "ad": "“Kültür Yolculuğu” temasında ele alınan metinleri çözümleyebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TDE2.3"
+          ],
+          "kazanim_indeksi": 6
+        },
+        {
+          "id": "s11.edebiyat.u02.k08",
+          "ad": "“Kültür Yolculuğu” temasında ele alınan metinlerde okuma sürecini değerlendirebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TDE2.4"
+          ],
+          "kazanim_indeksi": 7
+        },
+        {
+          "id": "s11.edebiyat.u02.k09",
+          "ad": "Türk dünyasının ortak kültürünü (dil, din, coğrafya, sanat) yansıtan konuşmasını yönetebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TDE3.1"
+          ],
+          "kazanim_indeksi": 8
+        },
+        {
+          "id": "s11.edebiyat.u02.k10",
+          "ad": "Kültürel çeşitliliği konu edeceği konuşması için içerik oluşturabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TDE3.2"
+          ],
+          "kazanim_indeksi": 9
+        },
+        {
+          "id": "s11.edebiyat.u02.k11",
+          "ad": "Kültürel çeşitliliği konu edeceği konuşması için kural uygulayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TDE3.3"
+          ],
+          "kazanim_indeksi": 10
+        },
+        {
+          "id": "s11.edebiyat.u02.k12",
+          "ad": "Türk dünyasının ortak kültürüne (dil, din, coğrafya, sanat) yönelik konuşmasıyla ilgili süreci değerlendirebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TDE3.4"
+          ],
+          "kazanim_indeksi": 11
+        },
+        {
+          "id": "s11.edebiyat.u02.k13",
+          "ad": "Kültürel miraslara yönelik gözlemlerini ve incelemelerini yansıtacağı yazısını yönetebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TDE4.1"
+          ],
+          "kazanim_indeksi": 12
+        },
+        {
+          "id": "s11.edebiyat.u02.k14",
+          "ad": "Kültürel unsurlara ilişkin gözlemlerini benzerlik ve farklılıklarıyla ortaya koyacağı yazısı için içerik oluşturabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TDE4.2"
+          ],
+          "kazanim_indeksi": 13
+        },
+        {
+          "id": "s11.edebiyat.u02.k15",
+          "ad": "Kültürel unsurlara ilişkin gözlemlerini benzerlik ve farklılıklarıyla ortaya koyacağı yazısı için kural uygulayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TDE4.3"
+          ],
+          "kazanim_indeksi": 14
+        },
+        {
+          "id": "s11.edebiyat.u02.k16",
+          "ad": "Kültürel miraslara yönelik gözlemlerini ve incelemelerini anlattığı yazısıyla ilgili yazma sürecini değerlendirebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TDE4.4"
+          ],
+          "kazanim_indeksi": 15
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s11.edebiyat.u02.k01",
+          "to": "s11.edebiyat.u02.k02",
+          "weight": 0.6
+        },
+        {
+          "from": "s11.edebiyat.u02.k02",
+          "to": "s11.edebiyat.u02.k03",
+          "weight": 0.6
+        },
+        {
+          "from": "s11.edebiyat.u02.k03",
+          "to": "s11.edebiyat.u02.k04",
+          "weight": 0.6
+        },
+        {
+          "from": "s11.edebiyat.u02.k04",
+          "to": "s11.edebiyat.u02.k05",
+          "weight": 0.6
+        },
+        {
+          "from": "s11.edebiyat.u02.k05",
+          "to": "s11.edebiyat.u02.k06",
+          "weight": 0.6
+        },
+        {
+          "from": "s11.edebiyat.u02.k06",
+          "to": "s11.edebiyat.u02.k07",
+          "weight": 0.6
+        },
+        {
+          "from": "s11.edebiyat.u02.k07",
+          "to": "s11.edebiyat.u02.k08",
+          "weight": 0.6
+        },
+        {
+          "from": "s11.edebiyat.u02.k08",
+          "to": "s11.edebiyat.u02.k09",
+          "weight": 0.6
+        },
+        {
+          "from": "s11.edebiyat.u02.k09",
+          "to": "s11.edebiyat.u02.k10",
+          "weight": 0.6
+        },
+        {
+          "from": "s11.edebiyat.u02.k10",
+          "to": "s11.edebiyat.u02.k11",
+          "weight": 0.6
+        },
+        {
+          "from": "s11.edebiyat.u02.k11",
+          "to": "s11.edebiyat.u02.k12",
+          "weight": 0.6
+        },
+        {
+          "from": "s11.edebiyat.u02.k12",
+          "to": "s11.edebiyat.u02.k13",
+          "weight": 0.6
+        },
+        {
+          "from": "s11.edebiyat.u02.k13",
+          "to": "s11.edebiyat.u02.k14",
+          "weight": 0.6
+        },
+        {
+          "from": "s11.edebiyat.u02.k14",
+          "to": "s11.edebiyat.u02.k15",
+          "weight": 0.6
+        },
+        {
+          "from": "s11.edebiyat.u02.k15",
+          "to": "s11.edebiyat.u02.k16",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "TDE1.1",
+          "metin": "“Kültür Yolculuğu” temasında ele alınan metinlerde dinlemeyi/izlemeyi yönetebilme"
+        },
+        {
+          "kod": "TDE1.2",
+          "metin": "“Kültür Yolculuğu” temasında ele alınan metinlerde anlam oluşturabilme"
+        },
+        {
+          "kod": "TDE1.3",
+          "metin": "“Kültür Yolculuğu” temasında ele alınan metinleri çözümleyebilme"
+        },
+        {
+          "kod": "TDE1.4",
+          "metin": "“Kültür Yolculuğu” temasında ele alınan metinlere yönelik dinleme/izleme sürecini değerlendirebilme"
+        },
+        {
+          "kod": "TDE2.1",
+          "metin": "“Kültür Yolculuğu” temasında ele alınan metinlerde okumayı yönetebilme"
+        },
+        {
+          "kod": "TDE2.2",
+          "metin": "“Kültür Yolculuğu” temasında ele alınan metinlerde anlam oluşturabilme"
+        },
+        {
+          "kod": "TDE2.3",
+          "metin": "“Kültür Yolculuğu” temasında ele alınan metinleri çözümleyebilme"
+        },
+        {
+          "kod": "TDE2.4",
+          "metin": "“Kültür Yolculuğu” temasında ele alınan metinlerde okuma sürecini değerlendirebilme"
+        },
+        {
+          "kod": "TDE3.1",
+          "metin": "Türk dünyasının ortak kültürünü (dil, din, coğrafya, sanat) yansıtan konuşmasını yönetebilme"
+        },
+        {
+          "kod": "TDE3.2",
+          "metin": "Kültürel çeşitliliği konu edeceği konuşması için içerik oluşturabilme"
+        },
+        {
+          "kod": "TDE3.3",
+          "metin": "Kültürel çeşitliliği konu edeceği konuşması için kural uygulayabilme"
+        },
+        {
+          "kod": "TDE3.4",
+          "metin": "Türk dünyasının ortak kültürüne (dil, din, coğrafya, sanat) yönelik konuşmasıyla ilgili süreci değerlendirebilme"
+        },
+        {
+          "kod": "TDE4.1",
+          "metin": "Kültürel miraslara yönelik gözlemlerini ve incelemelerini yansıtacağı yazısını yönetebilme"
+        },
+        {
+          "kod": "TDE4.2",
+          "metin": "Kültürel unsurlara ilişkin gözlemlerini benzerlik ve farklılıklarıyla ortaya koyacağı yazısı için içerik oluşturabilme"
+        },
+        {
+          "kod": "TDE4.3",
+          "metin": "Kültürel unsurlara ilişkin gözlemlerini benzerlik ve farklılıklarıyla ortaya koyacağı yazısı için kural uygulayabilme"
+        },
+        {
+          "kod": "TDE4.4",
+          "metin": "Kültürel miraslara yönelik gözlemlerini ve incelemelerini anlattığı yazısıyla ilgili yazma sürecini değerlendirebilme"
+        }
+      ]
+    },
+    {
+      "id": "s11.edebiyat.u03",
+      "sira": 3,
+      "ad": "YAŞAMIN İZİNDE",
+      "konular": [
+        {
+          "id": "s11.edebiyat.u03.k01",
+          "ad": "“Yaşamın İzinde” temasında ele alınan metinlerde dinlemeyi/izlemeyi yönetebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TDE1.1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s11.edebiyat.u03.k02",
+          "ad": "“Yaşamın İzinde” temasında ele alınan metinlerde anlam oluşturabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TDE1.2"
+          ],
+          "kazanim_indeksi": 1
+        },
+        {
+          "id": "s11.edebiyat.u03.k03",
+          "ad": "“Yaşamın İzinde” temasında ele alınan metinleri çözümleyebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TDE1.3"
+          ],
+          "kazanim_indeksi": 2
+        },
+        {
+          "id": "s11.edebiyat.u03.k04",
+          "ad": "“Yaşamın İzinde” temasında ele alınan metinlere ilişkin dinleme/izleme sürecini değerlendirebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TDE1.4"
+          ],
+          "kazanim_indeksi": 3
+        },
+        {
+          "id": "s11.edebiyat.u03.k05",
+          "ad": "“Yaşamın İzinde” temasında ele alınan metinlerde okumayı yönetebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TDE2.1"
+          ],
+          "kazanim_indeksi": 4
+        },
+        {
+          "id": "s11.edebiyat.u03.k06",
+          "ad": "“Yaşamın İzinde” temasında ele alınan metinlerde anlam oluşturabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TDE2.2"
+          ],
+          "kazanim_indeksi": 5
+        },
+        {
+          "id": "s11.edebiyat.u03.k07",
+          "ad": "“Yaşamın İzinde” temasında ele alınan metinleri çözümleyebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TDE2.3"
+          ],
+          "kazanim_indeksi": 6
+        },
+        {
+          "id": "s11.edebiyat.u03.k08",
+          "ad": "“Yaşamın İzinde” temasında ele alınan metinlerden hareketle günlük yaşamın ve sanatçının hayatının edebiyata yansımasına yönelik süreci değerlendirebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TDE2.4"
+          ],
+          "kazanim_indeksi": 7
+        },
+        {
+          "id": "s11.edebiyat.u03.k09",
+          "ad": "Edebiyat ve sanatın yaşamdaki yansımalarını etkileşimli bir biçimde ele aldığı konuşmasını yönetebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TDE3.1"
+          ],
+          "kazanim_indeksi": 8
+        },
+        {
+          "id": "s11.edebiyat.u03.k10",
+          "ad": "Sanatçının ve eserden seçtiği karakterin yaşamındaki izlenimlerini yaratıcılığı ile bütünleştirdiği bir konuşma içeriği oluşturabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TDE3.2"
+          ],
+          "kazanim_indeksi": 9
+        },
+        {
+          "id": "s11.edebiyat.u03.k11",
+          "ad": "Sanatçının ve eserden seçtiği karakterin yaşamındaki izlenimlerini yaratıcılığı ile bütünleştirdiği konuşmasında kural uygulayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TDE3.3"
+          ],
+          "kazanim_indeksi": 10
+        },
+        {
+          "id": "s11.edebiyat.u03.k12",
+          "ad": "Yaşamdan izler taşıyan karakterlerle kurduğu etkileşimi yansıtan konuşmasına yönelik süreci değerlendirebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TDE3.4"
+          ],
+          "kazanim_indeksi": 11
+        },
+        {
+          "id": "s11.edebiyat.u03.k13",
+          "ad": "Edebiyat ve sanatın yaşamdaki yansımalarını kendi kurgusuyla oluşturacağı yazısını yönetebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TDE4.1"
+          ],
+          "kazanim_indeksi": 12
+        },
+        {
+          "id": "s11.edebiyat.u03.k14",
+          "ad": "Kendi yaşamını, ilgi alanını veya beğenilerini bağlama uygun bir şekilde kurguladığı yazısı için içerik oluşturabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TDE4.2"
+          ],
+          "kazanim_indeksi": 13
+        },
+        {
+          "id": "s11.edebiyat.u03.k15",
+          "ad": "Kendi yaşamını, ilgi alanı veya beğenilerini bağlama uygun bir şekilde kurguladığı yazısı için kural uygulayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TDE4.3"
+          ],
+          "kazanim_indeksi": 14
+        },
+        {
+          "id": "s11.edebiyat.u03.k16",
+          "ad": "Edebiyat ve sanatın yaşamdaki izlerine yönelik görüşlerini anlattığı yazısında yazma sürecini değerlendirebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TDE4.4"
+          ],
+          "kazanim_indeksi": 15
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s11.edebiyat.u03.k01",
+          "to": "s11.edebiyat.u03.k02",
+          "weight": 0.6
+        },
+        {
+          "from": "s11.edebiyat.u03.k02",
+          "to": "s11.edebiyat.u03.k03",
+          "weight": 0.6
+        },
+        {
+          "from": "s11.edebiyat.u03.k03",
+          "to": "s11.edebiyat.u03.k04",
+          "weight": 0.6
+        },
+        {
+          "from": "s11.edebiyat.u03.k04",
+          "to": "s11.edebiyat.u03.k05",
+          "weight": 0.6
+        },
+        {
+          "from": "s11.edebiyat.u03.k05",
+          "to": "s11.edebiyat.u03.k06",
+          "weight": 0.6
+        },
+        {
+          "from": "s11.edebiyat.u03.k06",
+          "to": "s11.edebiyat.u03.k07",
+          "weight": 0.6
+        },
+        {
+          "from": "s11.edebiyat.u03.k07",
+          "to": "s11.edebiyat.u03.k08",
+          "weight": 0.6
+        },
+        {
+          "from": "s11.edebiyat.u03.k08",
+          "to": "s11.edebiyat.u03.k09",
+          "weight": 0.6
+        },
+        {
+          "from": "s11.edebiyat.u03.k09",
+          "to": "s11.edebiyat.u03.k10",
+          "weight": 0.6
+        },
+        {
+          "from": "s11.edebiyat.u03.k10",
+          "to": "s11.edebiyat.u03.k11",
+          "weight": 0.6
+        },
+        {
+          "from": "s11.edebiyat.u03.k11",
+          "to": "s11.edebiyat.u03.k12",
+          "weight": 0.6
+        },
+        {
+          "from": "s11.edebiyat.u03.k12",
+          "to": "s11.edebiyat.u03.k13",
+          "weight": 0.6
+        },
+        {
+          "from": "s11.edebiyat.u03.k13",
+          "to": "s11.edebiyat.u03.k14",
+          "weight": 0.6
+        },
+        {
+          "from": "s11.edebiyat.u03.k14",
+          "to": "s11.edebiyat.u03.k15",
+          "weight": 0.6
+        },
+        {
+          "from": "s11.edebiyat.u03.k15",
+          "to": "s11.edebiyat.u03.k16",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "TDE1.1",
+          "metin": "“Yaşamın İzinde” temasında ele alınan metinlerde dinlemeyi/izlemeyi yönetebilme"
+        },
+        {
+          "kod": "TDE1.2",
+          "metin": "“Yaşamın İzinde” temasında ele alınan metinlerde anlam oluşturabilme"
+        },
+        {
+          "kod": "TDE1.3",
+          "metin": "“Yaşamın İzinde” temasında ele alınan metinleri çözümleyebilme"
+        },
+        {
+          "kod": "TDE1.4",
+          "metin": "“Yaşamın İzinde” temasında ele alınan metinlere ilişkin dinleme/izleme sürecini değerlendirebilme"
+        },
+        {
+          "kod": "TDE2.1",
+          "metin": "“Yaşamın İzinde” temasında ele alınan metinlerde okumayı yönetebilme"
+        },
+        {
+          "kod": "TDE2.2",
+          "metin": "“Yaşamın İzinde” temasında ele alınan metinlerde anlam oluşturabilme"
+        },
+        {
+          "kod": "TDE2.3",
+          "metin": "“Yaşamın İzinde” temasında ele alınan metinleri çözümleyebilme"
+        },
+        {
+          "kod": "TDE2.4",
+          "metin": "“Yaşamın İzinde” temasında ele alınan metinlerden hareketle günlük yaşamın ve sanatçının hayatının edebiyata yansımasına yönelik süreci değerlendirebilme"
+        },
+        {
+          "kod": "TDE3.1",
+          "metin": "Edebiyat ve sanatın yaşamdaki yansımalarını etkileşimli bir biçimde ele aldığı konuşmasını yönetebilme"
+        },
+        {
+          "kod": "TDE3.2",
+          "metin": "Sanatçının ve eserden seçtiği karakterin yaşamındaki izlenimlerini yaratıcılığı ile bütünleştirdiği bir konuşma içeriği oluşturabilme"
+        },
+        {
+          "kod": "TDE3.3",
+          "metin": "Sanatçının ve eserden seçtiği karakterin yaşamındaki izlenimlerini yaratıcılığı ile bütünleştirdiği konuşmasında kural uygulayabilme"
+        },
+        {
+          "kod": "TDE3.4",
+          "metin": "Yaşamdan izler taşıyan karakterlerle kurduğu etkileşimi yansıtan konuşmasına yönelik süreci değerlendirebilme"
+        },
+        {
+          "kod": "TDE4.1",
+          "metin": "Edebiyat ve sanatın yaşamdaki yansımalarını kendi kurgusuyla oluşturacağı yazısını yönetebilme"
+        },
+        {
+          "kod": "TDE4.2",
+          "metin": "Kendi yaşamını, ilgi alanını veya beğenilerini bağlama uygun bir şekilde kurguladığı yazısı için içerik oluşturabilme"
+        },
+        {
+          "kod": "TDE4.3",
+          "metin": "Kendi yaşamını, ilgi alanı veya beğenilerini bağlama uygun bir şekilde kurguladığı yazısı için kural uygulayabilme"
+        },
+        {
+          "kod": "TDE4.4",
+          "metin": "Edebiyat ve sanatın yaşamdaki izlerine yönelik görüşlerini anlattığı yazısında yazma sürecini değerlendirebilme"
+        }
+      ]
+    },
+    {
+      "id": "s11.edebiyat.u04",
+      "sira": 4,
+      "ad": "HAYATIN AYNASI",
+      "konular": [
+        {
+          "id": "s11.edebiyat.u04.k01",
+          "ad": "“Hayatın Aynası” temasında ele alınan metinlerde dinlemeyi/izlemeyi yönetebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TDE1.1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s11.edebiyat.u04.k02",
+          "ad": "“Hayatın Aynası” temasında ele alınan metinlerde anlam oluşturabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TDE1.2"
+          ],
+          "kazanim_indeksi": 1
+        },
+        {
+          "id": "s11.edebiyat.u04.k03",
+          "ad": "“Hayatın Aynası” temasında ele alınan metinleri çözümleyebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TDE1.3"
+          ],
+          "kazanim_indeksi": 2
+        },
+        {
+          "id": "s11.edebiyat.u04.k04",
+          "ad": "“Hayatın Aynası” temasında ele alınan metinlerden hareketle günlük hayatta karşılaşabileceği olay ve durumlarla ilgili görüşlerini paylaştığı süreci değerlendirebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TDE1.4"
+          ],
+          "kazanim_indeksi": 3
+        },
+        {
+          "id": "s11.edebiyat.u04.k05",
+          "ad": "“Hayatın Aynası” temasında ele alınan metinlerde okumayı yönetebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TDE2.1"
+          ],
+          "kazanim_indeksi": 4
+        },
+        {
+          "id": "s11.edebiyat.u04.k06",
+          "ad": "“Hayatın Aynası” temasında ele alınan metinlerde anlam oluşturabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TDE2.2"
+          ],
+          "kazanim_indeksi": 5
+        },
+        {
+          "id": "s11.edebiyat.u04.k07",
+          "ad": "“Hayatın Aynası” temasında ele alınan metinleri çözümleyebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TDE2.3"
+          ],
+          "kazanim_indeksi": 6
+        },
+        {
+          "id": "s11.edebiyat.u04.k08",
+          "ad": "“Hayatın Aynası” temasında ele alınan metinlerde okuma sürecini değerlendirebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TDE2.4"
+          ],
+          "kazanim_indeksi": 7
+        },
+        {
+          "id": "s11.edebiyat.u04.k09",
+          "ad": "Sosyal hayata dair gözlemleri yansıtan metinlerden hareketle sergileyeceği konuşmayı yönetebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TDE3.1"
+          ],
+          "kazanim_indeksi": 8
+        },
+        {
+          "id": "s11.edebiyat.u04.k10",
+          "ad": "Günlük hayatta karşılaşılabilecek olay ya da durumu etkileyici ve inandırıcı biçimde canlandırmak için konuşmasının içeriğini oluşturabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TDE3.2"
+          ],
+          "kazanim_indeksi": 9
+        },
+        {
+          "id": "s11.edebiyat.u04.k11",
+          "ad": "Günlük hayatta karşılaşılabilecek olay ya da durumu etkileyici ve inandırıcı biçimde canlandırmak için konuşmasında kural uygulayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TDE3.3"
+          ],
+          "kazanim_indeksi": 10
+        },
+        {
+          "id": "s11.edebiyat.u04.k12",
+          "ad": "Hayata ayna tutan içeriği sahnelediği konuşması için konuşma sürecini değerlendirebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TDE3.4"
+          ],
+          "kazanim_indeksi": 11
+        },
+        {
+          "id": "s11.edebiyat.u04.k13",
+          "ad": "Günlük hayatta karşılaşılabilecek olay ve durumları etkili bir şekilde aktaracağı yazısını yönetebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TDE4.1"
+          ],
+          "kazanim_indeksi": 12
+        },
+        {
+          "id": "s11.edebiyat.u04.k14",
+          "ad": "Farklı bakış açılarını, günlük deneyimleri ve sosyal yaşamı yansıttığı yazısı için içerik oluşturabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TDE4.2"
+          ],
+          "kazanim_indeksi": 13
+        },
+        {
+          "id": "s11.edebiyat.u04.k15",
+          "ad": "Farklı bakış açılarını, günlük deneyimleri ve sosyal yaşamı yansıttığı yazısı için kural uygulayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TDE4.3"
+          ],
+          "kazanim_indeksi": 14
+        },
+        {
+          "id": "s11.edebiyat.u04.k16",
+          "ad": "Günlük hayatta karşılaşılabilecek olay ve durumları etkili bir şekilde aktardığı yazılı anlatımına yönelik yazma sürecini değerlendirebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TDE4.4"
+          ],
+          "kazanim_indeksi": 15
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s11.edebiyat.u04.k01",
+          "to": "s11.edebiyat.u04.k02",
+          "weight": 0.6
+        },
+        {
+          "from": "s11.edebiyat.u04.k02",
+          "to": "s11.edebiyat.u04.k03",
+          "weight": 0.6
+        },
+        {
+          "from": "s11.edebiyat.u04.k03",
+          "to": "s11.edebiyat.u04.k04",
+          "weight": 0.6
+        },
+        {
+          "from": "s11.edebiyat.u04.k04",
+          "to": "s11.edebiyat.u04.k05",
+          "weight": 0.6
+        },
+        {
+          "from": "s11.edebiyat.u04.k05",
+          "to": "s11.edebiyat.u04.k06",
+          "weight": 0.6
+        },
+        {
+          "from": "s11.edebiyat.u04.k06",
+          "to": "s11.edebiyat.u04.k07",
+          "weight": 0.6
+        },
+        {
+          "from": "s11.edebiyat.u04.k07",
+          "to": "s11.edebiyat.u04.k08",
+          "weight": 0.6
+        },
+        {
+          "from": "s11.edebiyat.u04.k08",
+          "to": "s11.edebiyat.u04.k09",
+          "weight": 0.6
+        },
+        {
+          "from": "s11.edebiyat.u04.k09",
+          "to": "s11.edebiyat.u04.k10",
+          "weight": 0.6
+        },
+        {
+          "from": "s11.edebiyat.u04.k10",
+          "to": "s11.edebiyat.u04.k11",
+          "weight": 0.6
+        },
+        {
+          "from": "s11.edebiyat.u04.k11",
+          "to": "s11.edebiyat.u04.k12",
+          "weight": 0.6
+        },
+        {
+          "from": "s11.edebiyat.u04.k12",
+          "to": "s11.edebiyat.u04.k13",
+          "weight": 0.6
+        },
+        {
+          "from": "s11.edebiyat.u04.k13",
+          "to": "s11.edebiyat.u04.k14",
+          "weight": 0.6
+        },
+        {
+          "from": "s11.edebiyat.u04.k14",
+          "to": "s11.edebiyat.u04.k15",
+          "weight": 0.6
+        },
+        {
+          "from": "s11.edebiyat.u04.k15",
+          "to": "s11.edebiyat.u04.k16",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "TDE1.1",
+          "metin": "“Hayatın Aynası” temasında ele alınan metinlerde dinlemeyi/izlemeyi yönetebilme"
+        },
+        {
+          "kod": "TDE1.2",
+          "metin": "“Hayatın Aynası” temasında ele alınan metinlerde anlam oluşturabilme"
+        },
+        {
+          "kod": "TDE1.3",
+          "metin": "“Hayatın Aynası” temasında ele alınan metinleri çözümleyebilme"
+        },
+        {
+          "kod": "TDE1.4",
+          "metin": "“Hayatın Aynası” temasında ele alınan metinlerden hareketle günlük hayatta karşılaşabileceği olay ve durumlarla ilgili görüşlerini paylaştığı süreci değerlendirebilme"
+        },
+        {
+          "kod": "TDE2.1",
+          "metin": "“Hayatın Aynası” temasında ele alınan metinlerde okumayı yönetebilme"
+        },
+        {
+          "kod": "TDE2.2",
+          "metin": "“Hayatın Aynası” temasında ele alınan metinlerde anlam oluşturabilme"
+        },
+        {
+          "kod": "TDE2.3",
+          "metin": "“Hayatın Aynası” temasında ele alınan metinleri çözümleyebilme"
+        },
+        {
+          "kod": "TDE2.4",
+          "metin": "“Hayatın Aynası” temasında ele alınan metinlerde okuma sürecini değerlendirebilme"
+        },
+        {
+          "kod": "TDE3.1",
+          "metin": "Sosyal hayata dair gözlemleri yansıtan metinlerden hareketle sergileyeceği konuşmayı yönetebilme"
+        },
+        {
+          "kod": "TDE3.2",
+          "metin": "Günlük hayatta karşılaşılabilecek olay ya da durumu etkileyici ve inandırıcı biçimde canlandırmak için konuşmasının içeriğini oluşturabilme"
+        },
+        {
+          "kod": "TDE3.3",
+          "metin": "Günlük hayatta karşılaşılabilecek olay ya da durumu etkileyici ve inandırıcı biçimde canlandırmak için konuşmasında kural uygulayabilme"
+        },
+        {
+          "kod": "TDE3.4",
+          "metin": "Hayata ayna tutan içeriği sahnelediği konuşması için konuşma sürecini değerlendirebilme"
+        },
+        {
+          "kod": "TDE4.1",
+          "metin": "Günlük hayatta karşılaşılabilecek olay ve durumları etkili bir şekilde aktaracağı yazısını yönetebilme"
+        },
+        {
+          "kod": "TDE4.2",
+          "metin": "Farklı bakış açılarını, günlük deneyimleri ve sosyal yaşamı yansıttığı yazısı için içerik oluşturabilme"
+        },
+        {
+          "kod": "TDE4.3",
+          "metin": "Farklı bakış açılarını, günlük deneyimleri ve sosyal yaşamı yansıttığı yazısı için kural uygulayabilme"
+        },
+        {
+          "kod": "TDE4.4",
+          "metin": "Günlük hayatta karşılaşılabilecek olay ve durumları etkili bir şekilde aktardığı yazılı anlatımına yönelik yazma sürecini değerlendirebilme"
+        }
+      ]
+    }
+  ],
+  "dis_onkosullar": [
+    {
+      "from": "s10.edebiyat.u01.k01",
+      "to": "s11.edebiyat.u01.k01",
+      "weight": 0.65
+    }
+  ],
+  "not": "PDF metniyle eşleştirilen taslak. Konu sırası ve kapsamı öğretmen incelemesi bekliyor."
+}

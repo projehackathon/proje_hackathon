@@ -1,0 +1,603 @@
+{
+  "schema_version": "1.0.0",
+  "sinif": 1,
+  "ders_id": "hayat_bilgisi",
+  "ders_adi": "Hayat Bilgisi",
+  "durum": "taslak_llm",
+  "program": {
+    "ad": "Hayat Bilgisi Dersi Öğretim Programı",
+    "kaynak_url": "https://tymm.meb.gov.tr/assets/pdf/hayat-bilgisi-dersi_20260902_111246_099.pdf"
+  },
+  "uniteler": [
+    {
+      "id": "s01.hayat_bilgisi.u01",
+      "sira": 1,
+      "ad": "BEN VE OKULUM",
+      "konular": [
+        {
+          "id": "s01.hayat_bilgisi.u01.k01",
+          "ad": "Öğretmeni ve arkadaşlarıyla tanışabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "HB.1.1.1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s01.hayat_bilgisi.u01.k02",
+          "ad": "Sınıf ve okul ortamını tanıyabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "HB.1.1.2"
+          ],
+          "kazanim_indeksi": 1
+        },
+        {
+          "id": "s01.hayat_bilgisi.u01.k03",
+          "ad": "Sınıf ve okul ortamında kurallara uygun davranabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "HB.1.1.3"
+          ],
+          "kazanim_indeksi": 2
+        },
+        {
+          "id": "s01.hayat_bilgisi.u01.k04",
+          "ad": "Bireysel özelliklerini açıklayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "HB.1.1.4"
+          ],
+          "kazanim_indeksi": 3
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s01.hayat_bilgisi.u01.k01",
+          "to": "s01.hayat_bilgisi.u01.k02",
+          "weight": 0.6
+        },
+        {
+          "from": "s01.hayat_bilgisi.u01.k02",
+          "to": "s01.hayat_bilgisi.u01.k03",
+          "weight": 0.6
+        },
+        {
+          "from": "s01.hayat_bilgisi.u01.k03",
+          "to": "s01.hayat_bilgisi.u01.k04",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "HB.1.1.1",
+          "metin": "Öğretmeni ve arkadaşlarıyla tanışabilme"
+        },
+        {
+          "kod": "HB.1.1.2",
+          "metin": "Sınıf ve okul ortamını tanıyabilme"
+        },
+        {
+          "kod": "HB.1.1.3",
+          "metin": "Sınıf ve okul ortamında kurallara uygun davranabilme"
+        },
+        {
+          "kod": "HB.1.1.4",
+          "metin": "Bireysel özelliklerini açıklayabilme"
+        }
+      ]
+    },
+    {
+      "id": "s01.hayat_bilgisi.u02",
+      "sira": 2,
+      "ad": "SAĞLIĞIM VE GÜVENLİĞİM",
+      "konular": [
+        {
+          "id": "s01.hayat_bilgisi.u02.k01",
+          "ad": "Sağlıklı büyüme ve gelişme için yapılması gerekenleri belirleyebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "HB.1.2.1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s01.hayat_bilgisi.u02.k02",
+          "ad": "Kişisel alan sınırlarını koruyabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "HB.1.2.2"
+          ],
+          "kazanim_indeksi": 1
+        },
+        {
+          "id": "s01.hayat_bilgisi.u02.k03",
+          "ad": "Temel trafik kurallarına uygun davranabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "HB.1.2.3"
+          ],
+          "kazanim_indeksi": 2
+        },
+        {
+          "id": "s01.hayat_bilgisi.u02.k04",
+          "ad": "Acil durumlarda yapılması gerekenleri belirleyebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "HB.1.2.4"
+          ],
+          "kazanim_indeksi": 3
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s01.hayat_bilgisi.u02.k01",
+          "to": "s01.hayat_bilgisi.u02.k02",
+          "weight": 0.6
+        },
+        {
+          "from": "s01.hayat_bilgisi.u02.k02",
+          "to": "s01.hayat_bilgisi.u02.k03",
+          "weight": 0.6
+        },
+        {
+          "from": "s01.hayat_bilgisi.u02.k03",
+          "to": "s01.hayat_bilgisi.u02.k04",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "HB.1.2.1",
+          "metin": "Sağlıklı büyüme ve gelişme için yapılması gerekenleri belirleyebilme"
+        },
+        {
+          "kod": "HB.1.2.2",
+          "metin": "Kişisel alan sınırlarını koruyabilme"
+        },
+        {
+          "kod": "HB.1.2.3",
+          "metin": "Temel trafik kurallarına uygun davranabilme"
+        },
+        {
+          "kod": "HB.1.2.4",
+          "metin": "Acil durumlarda yapılması gerekenleri belirleyebilme"
+        }
+      ]
+    },
+    {
+      "id": "s01.hayat_bilgisi.u03",
+      "sira": 3,
+      "ad": "AİLEM VE TOPLUM",
+      "konular": [
+        {
+          "id": "s01.hayat_bilgisi.u03.k01",
+          "ad": "Ailenin özelliklerini ifade edebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "HB.1.3.1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s01.hayat_bilgisi.u03.k02",
+          "ad": "Aile yaşamında nezaket ve görgü kurallarına uygun davranabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "HB.1.3.2"
+          ],
+          "kazanim_indeksi": 1
+        },
+        {
+          "id": "s01.hayat_bilgisi.u03.k03",
+          "ad": "Aile bireylerinin görev ve sorumluluklarını çözümleyebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "HB.1.3.3"
+          ],
+          "kazanim_indeksi": 2
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s01.hayat_bilgisi.u03.k01",
+          "to": "s01.hayat_bilgisi.u03.k02",
+          "weight": 0.6
+        },
+        {
+          "from": "s01.hayat_bilgisi.u03.k02",
+          "to": "s01.hayat_bilgisi.u03.k03",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "HB.1.3.1",
+          "metin": "Ailenin özelliklerini ifade edebilme"
+        },
+        {
+          "kod": "HB.1.3.2",
+          "metin": "Aile yaşamında nezaket ve görgü kurallarına uygun davranabilme"
+        },
+        {
+          "kod": "HB.1.3.3",
+          "metin": "Aile bireylerinin görev ve sorumluluklarını çözümleyebilme"
+        }
+      ]
+    },
+    {
+      "id": "s01.hayat_bilgisi.u04",
+      "sira": 4,
+      "ad": "YAŞADIĞIM YER VE ÜLKEM",
+      "konular": [
+        {
+          "id": "s01.hayat_bilgisi.u04.k01",
+          "ad": "Yaşadığı yerin ve ülkemizin genel özelliklerini açıklayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "HB.1.4.1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s01.hayat_bilgisi.u04.k02",
+          "ad": "Türk bayrağı ve İstiklâl Marşı’nın önemini ifade edebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "HB.1.4.2"
+          ],
+          "kazanim_indeksi": 1
+        },
+        {
+          "id": "s01.hayat_bilgisi.u04.k03",
+          "ad": "Mustafa Kemal Atatürk’ün hayatıyla ilgili bilgileri ifade edebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "HB.1.4.3"
+          ],
+          "kazanim_indeksi": 2
+        },
+        {
+          "id": "s01.hayat_bilgisi.u04.k04",
+          "ad": "Millî gün ve bayramlarda yaşadığı duyguları ifade edebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "HB.1.4.4"
+          ],
+          "kazanim_indeksi": 3
+        },
+        {
+          "id": "s01.hayat_bilgisi.u04.k05",
+          "ad": "Dinî gün ve bayramlarda yaşadığı duyguları ifade edebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "HB.1.4.5"
+          ],
+          "kazanim_indeksi": 4
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s01.hayat_bilgisi.u04.k01",
+          "to": "s01.hayat_bilgisi.u04.k02",
+          "weight": 0.6
+        },
+        {
+          "from": "s01.hayat_bilgisi.u04.k02",
+          "to": "s01.hayat_bilgisi.u04.k03",
+          "weight": 0.6
+        },
+        {
+          "from": "s01.hayat_bilgisi.u04.k03",
+          "to": "s01.hayat_bilgisi.u04.k04",
+          "weight": 0.6
+        },
+        {
+          "from": "s01.hayat_bilgisi.u04.k04",
+          "to": "s01.hayat_bilgisi.u04.k05",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "HB.1.4.1",
+          "metin": "Yaşadığı yerin ve ülkemizin genel özelliklerini açıklayabilme"
+        },
+        {
+          "kod": "HB.1.4.2",
+          "metin": "Türk bayrağı ve İstiklâl Marşı’nın önemini ifade edebilme"
+        },
+        {
+          "kod": "HB.1.4.3",
+          "metin": "Mustafa Kemal Atatürk’ün hayatıyla ilgili bilgileri ifade edebilme"
+        },
+        {
+          "kod": "HB.1.4.4",
+          "metin": "Millî gün ve bayramlarda yaşadığı duyguları ifade edebilme"
+        },
+        {
+          "kod": "HB.1.4.5",
+          "metin": "Dinî gün ve bayramlarda yaşadığı duyguları ifade edebilme"
+        }
+      ]
+    },
+    {
+      "id": "s01.hayat_bilgisi.u05",
+      "sira": 5,
+      "ad": "DOĞA VE ÇEVRE",
+      "konular": [
+        {
+          "id": "s01.hayat_bilgisi.u05.k01",
+          "ad": "Yakın çevresinde bulunan doğadaki varlıkları gözlemleyebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "HB.1.5.1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s01.hayat_bilgisi.u05.k02",
+          "ad": "Modeller üzerinden gök cisimlerini karşılaştırabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "HB.1.5.2"
+          ],
+          "kazanim_indeksi": 1
+        },
+        {
+          "id": "s01.hayat_bilgisi.u05.k03",
+          "ad": "Afet türlerini tanıyabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "HB.1.5.3"
+          ],
+          "kazanim_indeksi": 2
+        },
+        {
+          "id": "s01.hayat_bilgisi.u05.k04",
+          "ad": "Geri dönüştürülebilen atıkları sınıflandırabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "HB.1.5.4"
+          ],
+          "kazanim_indeksi": 3
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s01.hayat_bilgisi.u05.k01",
+          "to": "s01.hayat_bilgisi.u05.k02",
+          "weight": 0.6
+        },
+        {
+          "from": "s01.hayat_bilgisi.u05.k02",
+          "to": "s01.hayat_bilgisi.u05.k03",
+          "weight": 0.6
+        },
+        {
+          "from": "s01.hayat_bilgisi.u05.k03",
+          "to": "s01.hayat_bilgisi.u05.k04",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "HB.1.5.1",
+          "metin": "Yakın çevresinde bulunan doğadaki varlıkları gözlemleyebilme"
+        },
+        {
+          "kod": "HB.1.5.2",
+          "metin": "Modeller üzerinden gök cisimlerini karşılaştırabilme"
+        },
+        {
+          "kod": "HB.1.5.3",
+          "metin": "Afet türlerini tanıyabilme"
+        },
+        {
+          "kod": "HB.1.5.4",
+          "metin": "Geri dönüştürülebilen atıkları sınıflandırabilme"
+        }
+      ]
+    },
+    {
+      "id": "s01.hayat_bilgisi.u06",
+      "sira": 6,
+      "ad": "BİLİM, TEKNOLOJİ VE SANAT",
+      "konular": [
+        {
+          "id": "s01.hayat_bilgisi.u06.k01",
+          "ad": "Bilimle ilgili merak ettiklerini sorabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "HB.1.6.1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s01.hayat_bilgisi.u06.k02",
+          "ad": "Teknoloji ile ilgili merak ettiklerini sorabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "HB.1.6.2"
+          ],
+          "kazanim_indeksi": 1
+        },
+        {
+          "id": "s01.hayat_bilgisi.u06.k03",
+          "ad": "Sanatla ilgili merak ettiklerini sorabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "HB.1.6.3"
+          ],
+          "kazanim_indeksi": 2
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s01.hayat_bilgisi.u06.k01",
+          "to": "s01.hayat_bilgisi.u06.k02",
+          "weight": 0.6
+        },
+        {
+          "from": "s01.hayat_bilgisi.u06.k02",
+          "to": "s01.hayat_bilgisi.u06.k03",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "HB.1.6.1",
+          "metin": "Bilimle ilgili merak ettiklerini sorabilme"
+        },
+        {
+          "kod": "HB.1.6.2",
+          "metin": "Teknoloji ile ilgili merak ettiklerini sorabilme"
+        },
+        {
+          "kod": "HB.1.6.3",
+          "metin": "Sanatla ilgili merak ettiklerini sorabilme"
+        }
+      ]
+    }
+  ],
+  "dis_onkosullar": [],
+  "not": "PDF metniyle eşleştirilen taslak. Konu sırası ve kapsamı öğretmen incelemesi bekliyor."
+}

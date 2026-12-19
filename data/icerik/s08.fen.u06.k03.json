@@ -1,0 +1,84 @@
+{
+  "ozet": "Işığın etkisini araştırırken yalnızca ışık şiddeti değiştirilir. Diğer koşullar aynıysa bir su bitkisinin fotosentez hızını karşılaştırmak için bir dakikada çıkan oksijen miktarı ölçülebilir.",
+  "sorular": [
+    {
+      "soru": "Boşluğu hangi ifade tamamlar? Diğer koşullar aynıysa bir su bitkisinin fotosentez hızını karşılaştırmak için … ölçülebilir.",
+      "secenekler": {
+        "a": "masanın boyu",
+        "b": "bir dakikada çıkan oksijen miktarı",
+        "c": "kabın rengi"
+      },
+      "dogru": "b",
+      "median_time_s": 35,
+      "ipucu": "Önce verilen durumu incele. Konu: Fotosentez hızının ölçülmesi.",
+      "id": "s08.fen.u06.k03.orta.1",
+      "kaynak": "YZ taslağı (kazanım: F.8.6.2.2)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Hangi ifade doğrudur?",
+      "secenekler": {
+        "a": "Işığın etkisini araştırırken yalnızca ışık şiddeti değiştirilir.",
+        "b": "Işığın etkisini araştırırken yalnızca su miktarı değiştirilir.",
+        "c": "Işığın etkisini araştırırken yalnızca toprak türü değiştirilir."
+      },
+      "dogru": "a",
+      "median_time_s": 30,
+      "ipucu": "Seçeneklerde değişen sözcüğe dikkat et.",
+      "id": "s08.fen.u06.k03.orta.2",
+      "kaynak": "YZ taslağı (kazanım: F.8.6.2.2)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bu örnek en çok hangi başlıkla ilgilidir? Diğer koşullar aynıysa bir su bitkisinin fotosentez hızını karşılaştırmak için bir dakikada çıkan oksijen miktarı ölçülebilir.",
+      "secenekler": {
+        "a": "İklim değişikliği",
+        "b": "Fotosentez hızının ölçülmesi",
+        "c": "Madde döngülerinin önemi"
+      },
+      "dogru": "b",
+      "median_time_s": 30,
+      "ipucu": "Örneğin hangi kavramı açıkladığını düşün.",
+      "id": "s08.fen.u06.k03.orta.3",
+      "kaynak": "YZ taslağı (kazanım: F.8.6.2.2)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Eksik sözü seç. Işığın etkisini araştırırken yalnızca … değiştirilir.",
+      "secenekler": {
+        "a": "toprak türü",
+        "b": "ışık şiddeti",
+        "c": "su miktarı"
+      },
+      "dogru": "b",
+      "median_time_s": 20,
+      "ipucu": "Özetteki ilk bilgiye bak.",
+      "id": "s08.fen.u06.k03.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: F.8.6.2.2)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Hangi örnek özetteki bilgiye uygundur?",
+      "secenekler": {
+        "a": "Diğer koşullar aynıysa bir su bitkisinin fotosentez hızını karşılaştırmak için kabın rengi ölçülebilir.",
+        "b": "Diğer koşullar aynıysa bir su bitkisinin fotosentez hızını karşılaştırmak için masanın boyu ölçülebilir.",
+        "c": "Diğer koşullar aynıysa bir su bitkisinin fotosentez hızını karşılaştırmak için bir dakikada çıkan oksijen miktarı ölçülebilir."
+      },
+      "dogru": "c",
+      "median_time_s": 20,
+      "ipucu": "Örnekteki sonucu hatırla.",
+      "id": "s08.fen.u06.k03.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: F.8.6.2.2)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.fen.u06.k03",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "GPT-6",
+  "olusturma": "2026-12-19T16:45:38.769180+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: F.8.6.2.2)",
+  "video": null
+}

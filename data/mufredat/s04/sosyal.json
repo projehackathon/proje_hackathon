@@ -1,0 +1,459 @@
+{
+  "schema_version": "1.0.0",
+  "sinif": 4,
+  "ders_id": "sosyal",
+  "ders_adi": "Sosyal Bilgiler",
+  "durum": "taslak_llm",
+  "program": {
+    "ad": "Sosyal Bilgiler Dersi Öğretim Programı",
+    "kaynak_url": "https://tymm.meb.gov.tr/assets/pdf/sosyal-bilgiler-dersi_20260902_111029_619.pdf"
+  },
+  "uniteler": [
+    {
+      "id": "s04.sosyal.u01",
+      "sira": 1,
+      "ad": "BİRLİKTE YAŞAMAK",
+      "konular": [
+        {
+          "id": "s04.sosyal.u01.k01",
+          "ad": "Sosyal bilgiler dersinin hayatına sunacağı katkıları yorumlayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "SB.4.1.1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s04.sosyal.u01.k02",
+          "ad": "Bireysel özelliklere saygı duymayı hayatına yansıtabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "SB.4.1.2"
+          ],
+          "kazanim_indeksi": 1
+        },
+        {
+          "id": "s04.sosyal.u01.k03",
+          "ad": "Toplumsal birliği sürdürmeye yönelik fikir üretebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "SB.4.1.3"
+          ],
+          "kazanim_indeksi": 2
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s04.sosyal.u01.k01",
+          "to": "s04.sosyal.u01.k02",
+          "weight": 0.6
+        },
+        {
+          "from": "s04.sosyal.u01.k02",
+          "to": "s04.sosyal.u01.k03",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "SB.4.1.1",
+          "metin": "Sosyal bilgiler dersinin hayatına sunacağı katkıları yorumlayabilme"
+        },
+        {
+          "kod": "SB.4.1.2",
+          "metin": "Bireysel özelliklere saygı duymayı hayatına yansıtabilme"
+        },
+        {
+          "kod": "SB.4.1.3",
+          "metin": "Toplumsal birliği sürdürmeye yönelik fikir üretebilme"
+        }
+      ]
+    },
+    {
+      "id": "s04.sosyal.u02",
+      "sira": 2,
+      "ad": "EVİMİZ DÜNYA",
+      "konular": [
+        {
+          "id": "s04.sosyal.u02.k01",
+          "ad": "Konum ve yön bulmada haritaları okuyabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "SB.4.2.1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s04.sosyal.u02.k02",
+          "ad": "Yakın çevresinden hareketle doğa ve insan ilişkisini çözümleyebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "SB.4.2.2"
+          ],
+          "kazanim_indeksi": 1
+        },
+        {
+          "id": "s04.sosyal.u02.k03",
+          "ad": "Afetlerin etkilerini azaltma konusunda yapılabileceklere ilişkin oluşturduğu ürünü paylaşabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "SB.4.2.3"
+          ],
+          "kazanim_indeksi": 2
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s04.sosyal.u02.k01",
+          "to": "s04.sosyal.u02.k02",
+          "weight": 0.6
+        },
+        {
+          "from": "s04.sosyal.u02.k02",
+          "to": "s04.sosyal.u02.k03",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "SB.4.2.1",
+          "metin": "Konum ve yön bulmada haritaları okuyabilme"
+        },
+        {
+          "kod": "SB.4.2.2",
+          "metin": "Yakın çevresinden hareketle doğa ve insan ilişkisini çözümleyebilme"
+        },
+        {
+          "kod": "SB.4.2.3",
+          "metin": "Afetlerin etkilerini azaltma konusunda yapılabileceklere ilişkin oluşturduğu ürünü paylaşabilme"
+        }
+      ]
+    },
+    {
+      "id": "s04.sosyal.u03",
+      "sira": 3,
+      "ad": "ORTAK MİRASIMIZ",
+      "konular": [
+        {
+          "id": "s04.sosyal.u03.k01",
+          "ad": "Geçmişten günümüze çocuk oyun ve oyuncaklarının değişimini karşılaştırabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "SB.4.3.1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s04.sosyal.u03.k02",
+          "ad": "Aile tarihine ilişkin oluşturduğu ürünü paylaşabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "SB.4.3.2"
+          ],
+          "kazanim_indeksi": 1
+        },
+        {
+          "id": "s04.sosyal.u03.k03",
+          "ad": "Yakın çevresindeki ortak miras ögelerini tanımanın önemini yorumlayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "SB.4.3.3"
+          ],
+          "kazanim_indeksi": 2
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s04.sosyal.u03.k01",
+          "to": "s04.sosyal.u03.k02",
+          "weight": 0.6
+        },
+        {
+          "from": "s04.sosyal.u03.k02",
+          "to": "s04.sosyal.u03.k03",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "SB.4.3.1",
+          "metin": "Geçmişten günümüze çocuk oyun ve oyuncaklarının değişimini karşılaştırabilme"
+        },
+        {
+          "kod": "SB.4.3.2",
+          "metin": "Aile tarihine ilişkin oluşturduğu ürünü paylaşabilme"
+        },
+        {
+          "kod": "SB.4.3.3",
+          "metin": "Yakın çevresindeki ortak miras ögelerini tanımanın önemini yorumlayabilme"
+        }
+      ]
+    },
+    {
+      "id": "s04.sosyal.u04",
+      "sira": 4,
+      "ad": "YAŞAYAN DEMOKRASİMİZ",
+      "konular": [
+        {
+          "id": "s04.sosyal.u04.k01",
+          "ad": "Millî Mücadele Dönemi’nde Mustafa Kemal Atatürk’ün ve Türk milletinin yaptığı fedakârlıkları yorumlayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "SB.4.4.1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s04.sosyal.u04.k02",
+          "ad": "Cumhuriyetin getirdiği değişimlerin hayatımıza katkılarını yorumlayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "SB.4.4.2"
+          ],
+          "kazanim_indeksi": 1
+        },
+        {
+          "id": "s04.sosyal.u04.k03",
+          "ad": "Okulda karar alma ve demokratik katılım süreçlerine ilişkin fikir üretebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "SB.4.4.3"
+          ],
+          "kazanim_indeksi": 2
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s04.sosyal.u04.k01",
+          "to": "s04.sosyal.u04.k02",
+          "weight": 0.6
+        },
+        {
+          "from": "s04.sosyal.u04.k02",
+          "to": "s04.sosyal.u04.k03",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "SB.4.4.1",
+          "metin": "Millî Mücadele Dönemi’nde Mustafa Kemal Atatürk’ün ve Türk milletinin yaptığı fedakârlıkları yorumlayabilme"
+        },
+        {
+          "kod": "SB.4.4.2",
+          "metin": "Cumhuriyetin getirdiği değişimlerin hayatımıza katkılarını yorumlayabilme"
+        },
+        {
+          "kod": "SB.4.4.3",
+          "metin": "Okulda karar alma ve demokratik katılım süreçlerine ilişkin fikir üretebilme"
+        }
+      ]
+    },
+    {
+      "id": "s04.sosyal.u05",
+      "sira": 5,
+      "ad": "HAYATIMIZDAKİ EKONOMİ",
+      "konular": [
+        {
+          "id": "s04.sosyal.u05.k01",
+          "ad": "Doğal kaynakların tüketimi ile ilgili grafik yorumlayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "SB.4.5.1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s04.sosyal.u05.k02",
+          "ad": "İstek ve ihtiyaçları arasındaki bilinçli seçimleri hayatına yansıtabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "SB.4.5.2"
+          ],
+          "kazanim_indeksi": 1
+        },
+        {
+          "id": "s04.sosyal.u05.k03",
+          "ad": "Bir ürünün üretim, dağıtım ve tüketim süreçlerini çözümleyebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "SB.4.5.3"
+          ],
+          "kazanim_indeksi": 2
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s04.sosyal.u05.k01",
+          "to": "s04.sosyal.u05.k02",
+          "weight": 0.6
+        },
+        {
+          "from": "s04.sosyal.u05.k02",
+          "to": "s04.sosyal.u05.k03",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "SB.4.5.1",
+          "metin": "Doğal kaynakların tüketimi ile ilgili grafik yorumlayabilme"
+        },
+        {
+          "kod": "SB.4.5.2",
+          "metin": "İstek ve ihtiyaçları arasındaki bilinçli seçimleri hayatına yansıtabilme"
+        },
+        {
+          "kod": "SB.4.5.3",
+          "metin": "Bir ürünün üretim, dağıtım ve tüketim süreçlerini çözümleyebilme"
+        }
+      ]
+    },
+    {
+      "id": "s04.sosyal.u06",
+      "sira": 6,
+      "ad": "TEKNOLOJİ VE SOSYAL BİLİMLER",
+      "konular": [
+        {
+          "id": "s04.sosyal.u06.k01",
+          "ad": "Çevrim içi ortamda uyulması gereken güvenlik kurallarını eylemlerine yansıtabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "SB.4.6.1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s04.sosyal.u06.k02",
+          "ad": "Bilim insanlarının çocukluk hayatlarına ilişkin tarihsel bağlam oluşturabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "SB.4.6.2"
+          ],
+          "kazanim_indeksi": 1
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s04.sosyal.u06.k01",
+          "to": "s04.sosyal.u06.k02",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "SB.4.6.1",
+          "metin": "Çevrim içi ortamda uyulması gereken güvenlik kurallarını eylemlerine yansıtabilme"
+        },
+        {
+          "kod": "SB.4.6.2",
+          "metin": "Bilim insanlarının çocukluk hayatlarına ilişkin tarihsel bağlam oluşturabilme"
+        }
+      ]
+    }
+  ],
+  "dis_onkosullar": [],
+  "not": "PDF metniyle eşleştirilen taslak. Konu sırası ve kapsamı öğretmen incelemesi bekliyor."
+}

@@ -1,0 +1,4713 @@
+{
+  "schema_version": "1.0.0",
+  "sinif": 7,
+  "ders_id": "turkce",
+  "ders_adi": "Türkçe",
+  "durum": "taslak_llm",
+  "program": {
+    "ad": "Türkçe Dersi Öğretim Programı",
+    "kaynak_url": "https://tymm.meb.gov.tr/assets/pdf/ortaokul-turkce-dersi_20260902_111157_977.pdf"
+  },
+  "uniteler": [
+    {
+      "id": "s07.turkce.u01",
+      "sira": 1,
+      "ad": "HAYAT BOYU GELİŞİM",
+      "konular": [
+        {
+          "id": "s07.turkce.u01.k01",
+          "ad": "Dinlemede/izlemede strateji, yöntem ve teknik seçimlerini yönetebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "T.D.7.2"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s07.turkce.u01.k02",
+          "ad": "Dinleyeceğinin/izleyeceğinin içeriğine yönelik tahminde bulunabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "T.D.7.3"
+          ],
+          "kazanim_indeksi": 1
+        },
+        {
+          "id": "s07.turkce.u01.k03",
+          "ad": "Dinlediğinde/izlediğinde geçen anlamını bilmediği söz varlığı unsurlarının anlamını tahmin edebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "T.D.7.4"
+          ],
+          "kazanim_indeksi": 2
+        },
+        {
+          "id": "s07.turkce.u01.k04",
+          "ad": "Dinlediğinin/izlediğinin yüzey anlamını belirleyebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "T.D.7.5"
+          ],
+          "kazanim_indeksi": 3
+        },
+        {
+          "id": "s07.turkce.u01.k05",
+          "ad": "Basit çıkarımlar yoluyla dinlediğinin/izlediğinin derin anlamını belirleyebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "T.D.7.6"
+          ],
+          "kazanim_indeksi": 4
+        },
+        {
+          "id": "s07.turkce.u01.k06",
+          "ad": "Üst düzey çıkarımlar yoluyla dinlediğinin/izlediğinin derin anlamını belirleyebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "T.D.7.7"
+          ],
+          "kazanim_indeksi": 5
+        },
+        {
+          "id": "s07.turkce.u01.k07",
+          "ad": "Dinlediğinin/izlediğinin anahtar kelimelerini belirlemeye yönelik çözümleme yapabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "T.D.7.13"
+          ],
+          "kazanim_indeksi": 6
+        },
+        {
+          "id": "s07.turkce.u01.k08",
+          "ad": "Dinlediğinden/izlediğinden hareketle söz varlığını geliştirmeye yönelik çözümleme yapabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "T.D.7.18"
+          ],
+          "kazanim_indeksi": 7
+        },
+        {
+          "id": "s07.turkce.u01.k09",
+          "ad": "Okumada strateji, yöntem ve teknik seçimlerini yönetebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "T.O.7.2"
+          ],
+          "kazanim_indeksi": 8
+        },
+        {
+          "id": "s07.turkce.u01.k10",
+          "ad": "Okuyacağı metnin içeriğine yönelik tahminde bulunabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "T.O.7.3"
+          ],
+          "kazanim_indeksi": 9
+        },
+        {
+          "id": "s07.turkce.u01.k11",
+          "ad": "Metinde geçen anlamını bilmediği söz varlığı unsurlarının anlamını tahmin edebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "T.O.7.4"
+          ],
+          "kazanim_indeksi": 10
+        },
+        {
+          "id": "s07.turkce.u01.k12",
+          "ad": "Metnin yüzey anlamını belirleyebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "T.O.7.5"
+          ],
+          "kazanim_indeksi": 11
+        },
+        {
+          "id": "s07.turkce.u01.k13",
+          "ad": "Görselle iletilen anlamı belirleyebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "T.O.7.6"
+          ],
+          "kazanim_indeksi": 12
+        },
+        {
+          "id": "s07.turkce.u01.k14",
+          "ad": "Basit çıkarımlar yoluyla metnin derin anlamını belirleyebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "T.O.7.7"
+          ],
+          "kazanim_indeksi": 13
+        },
+        {
+          "id": "s07.turkce.u01.k15",
+          "ad": "Üst düzey çıkarımlar yoluyla metnin derin anlamını belirleyebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "T.O.7.8"
+          ],
+          "kazanim_indeksi": 14
+        },
+        {
+          "id": "s07.turkce.u01.k16",
+          "ad": "Metnin anahtar kelimelerini belirlemeye yönelik çözümleme yapabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "T.O.7.14"
+          ],
+          "kazanim_indeksi": 15
+        },
+        {
+          "id": "s07.turkce.u01.k17",
+          "ad": "Metindeki söz sanatlarını belirlemeye yönelik çözümleme yapabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "T.O.7.18"
+          ],
+          "kazanim_indeksi": 16
+        },
+        {
+          "id": "s07.turkce.u01.k18",
+          "ad": "Metinde kullanılan ikna tekniklerini belirlemeye yönelik çözümleme yapabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "T.O.7.19"
+          ],
+          "kazanim_indeksi": 17
+        },
+        {
+          "id": "s07.turkce.u01.k19",
+          "ad": "Metinden hareketle söz varlığını geliştirmeye yönelik çözümleme yapabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "T.O.7.20"
+          ],
+          "kazanim_indeksi": 18
+        },
+        {
+          "id": "s07.turkce.u01.k20",
+          "ad": "Konuşma sürecini yönetebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "T.K.7.1"
+          ],
+          "kazanim_indeksi": 19
+        },
+        {
+          "id": "s07.turkce.u01.k21",
+          "ad": "Hazırlıksız konuşma yapabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "T.K.7.7"
+          ],
+          "kazanim_indeksi": 20
+        },
+        {
+          "id": "s07.turkce.u01.k22",
+          "ad": "Konuşmasında sesini uygun şekilde kullanabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "T.K.7.8"
+          ],
+          "kazanim_indeksi": 21
+        },
+        {
+          "id": "s07.turkce.u01.k23",
+          "ad": "Konuşmasını zenginleştirecek biçimde söz varlığını kullanabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "T.K.7.21"
+          ],
+          "kazanim_indeksi": 22
+        },
+        {
+          "id": "s07.turkce.u01.k24",
+          "ad": "Konuşmasında beden dilini kullanabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "T.K.7.24"
+          ],
+          "kazanim_indeksi": 23
+        },
+        {
+          "id": "s07.turkce.u01.k25",
+          "ad": "Yazma sürecini yönetebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "T.Y.7.1"
+          ],
+          "kazanim_indeksi": 24
+        },
+        {
+          "id": "s07.turkce.u01.k26",
+          "ad": "Yazısında içerik ve yapıya yönelik seçimlerini yönetebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "T.Y.7.3"
+          ],
+          "kazanim_indeksi": 25
+        },
+        {
+          "id": "s07.turkce.u01.k27",
+          "ad": "Yazılı üretim ve yazılı etkileşiminde tahminlerinden yararlanabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "T.Y.7.6"
+          ],
+          "kazanim_indeksi": 26
+        },
+        {
+          "id": "s07.turkce.u01.k28",
+          "ad": "Yazısını zenginleştirecek biçimde söz varlığını kullanabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "T.Y.7.16"
+          ],
+          "kazanim_indeksi": 27
+        },
+        {
+          "id": "s07.turkce.u01.k29",
+          "ad": "Uygun bağlantı ifadelerini kullanabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "T.Y.7.18"
+          ],
+          "kazanim_indeksi": 28
+        },
+        {
+          "id": "s07.turkce.u01.k30",
+          "ad": "Yazım ve noktalama işaretleriyle ilgili kuralları uygulayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "T.Y.7.19"
+          ],
+          "kazanim_indeksi": 29
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s07.turkce.u01.k01",
+          "to": "s07.turkce.u01.k02",
+          "weight": 0.6
+        },
+        {
+          "from": "s07.turkce.u01.k02",
+          "to": "s07.turkce.u01.k03",
+          "weight": 0.6
+        },
+        {
+          "from": "s07.turkce.u01.k03",
+          "to": "s07.turkce.u01.k04",
+          "weight": 0.6
+        },
+        {
+          "from": "s07.turkce.u01.k04",
+          "to": "s07.turkce.u01.k05",
+          "weight": 0.6
+        },
+        {
+          "from": "s07.turkce.u01.k05",
+          "to": "s07.turkce.u01.k06",
+          "weight": 0.6
+        },
+        {
+          "from": "s07.turkce.u01.k06",
+          "to": "s07.turkce.u01.k07",
+          "weight": 0.6
+        },
+        {
+          "from": "s07.turkce.u01.k07",
+          "to": "s07.turkce.u01.k08",
+          "weight": 0.6
+        },
+        {
+          "from": "s07.turkce.u01.k08",
+          "to": "s07.turkce.u01.k09",
+          "weight": 0.6
+        },
+        {
+          "from": "s07.turkce.u01.k09",
+          "to": "s07.turkce.u01.k10",
+          "weight": 0.6
+        },
+        {
+          "from": "s07.turkce.u01.k10",
+          "to": "s07.turkce.u01.k11",
+          "weight": 0.6
+        },
+        {
+          "from": "s07.turkce.u01.k11",
+          "to": "s07.turkce.u01.k12",
+          "weight": 0.6
+        },
+        {
+          "from": "s07.turkce.u01.k12",
+          "to": "s07.turkce.u01.k13",
+          "weight": 0.6
+        },
+        {
+          "from": "s07.turkce.u01.k13",
+          "to": "s07.turkce.u01.k14",
+          "weight": 0.6
+        },
+        {
+          "from": "s07.turkce.u01.k14",
+          "to": "s07.turkce.u01.k15",
+          "weight": 0.6
+        },
+        {
+          "from": "s07.turkce.u01.k15",
+          "to": "s07.turkce.u01.k16",
+          "weight": 0.6
+        },
+        {
+          "from": "s07.turkce.u01.k16",
+          "to": "s07.turkce.u01.k17",
+          "weight": 0.6
+        },
+        {
+          "from": "s07.turkce.u01.k17",
+          "to": "s07.turkce.u01.k18",
+          "weight": 0.6
+        },
+        {
+          "from": "s07.turkce.u01.k18",
+          "to": "s07.turkce.u01.k19",
+          "weight": 0.6
+        },
+        {
+          "from": "s07.turkce.u01.k19",
+          "to": "s07.turkce.u01.k20",
+          "weight": 0.6
+        },
+        {
+          "from": "s07.turkce.u01.k20",
+          "to": "s07.turkce.u01.k21",
+          "weight": 0.6
+        },
+        {
+          "from": "s07.turkce.u01.k21",
+          "to": "s07.turkce.u01.k22",
+          "weight": 0.6
+        },
+        {
+          "from": "s07.turkce.u01.k22",
+          "to": "s07.turkce.u01.k23",
+          "weight": 0.6
+        },
+        {
+          "from": "s07.turkce.u01.k23",
+          "to": "s07.turkce.u01.k24",
+          "weight": 0.6
+        },
+        {
+          "from": "s07.turkce.u01.k24",
+          "to": "s07.turkce.u01.k25",
+          "weight": 0.6
+        },
+        {
+          "from": "s07.turkce.u01.k25",
+          "to": "s07.turkce.u01.k26",
+          "weight": 0.6
+        },
+        {
+          "from": "s07.turkce.u01.k26",
+          "to": "s07.turkce.u01.k27",
+          "weight": 0.6
+        },
+        {
+          "from": "s07.turkce.u01.k27",
+          "to": "s07.turkce.u01.k28",
+          "weight": 0.6
+        },
+        {
+          "from": "s07.turkce.u01.k28",
+          "to": "s07.turkce.u01.k29",
+          "weight": 0.6
+        },
+        {
+          "from": "s07.turkce.u01.k29",
+          "to": "s07.turkce.u01.k30",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "T.D.7.2",
+          "metin": "Dinlemede/izlemede strateji, yöntem ve teknik seçimlerini yönetebilme"
+        },
+        {
+          "kod": "T.D.7.3",
+          "metin": "Dinleyeceğinin/izleyeceğinin içeriğine yönelik tahminde bulunabilme"
+        },
+        {
+          "kod": "T.D.7.4",
+          "metin": "Dinlediğinde/izlediğinde geçen anlamını bilmediği söz varlığı unsurlarının anlamını tahmin edebilme"
+        },
+        {
+          "kod": "T.D.7.5",
+          "metin": "Dinlediğinin/izlediğinin yüzey anlamını belirleyebilme"
+        },
+        {
+          "kod": "T.D.7.6",
+          "metin": "Basit çıkarımlar yoluyla dinlediğinin/izlediğinin derin anlamını belirleyebilme"
+        },
+        {
+          "kod": "T.D.7.7",
+          "metin": "Üst düzey çıkarımlar yoluyla dinlediğinin/izlediğinin derin anlamını belirleyebilme"
+        },
+        {
+          "kod": "T.D.7.13",
+          "metin": "Dinlediğinin/izlediğinin anahtar kelimelerini belirlemeye yönelik çözümleme yapabilme"
+        },
+        {
+          "kod": "T.D.7.18",
+          "metin": "Dinlediğinden/izlediğinden hareketle söz varlığını geliştirmeye yönelik çözümleme yapabilme"
+        },
+        {
+          "kod": "T.O.7.2",
+          "metin": "Okumada strateji, yöntem ve teknik seçimlerini yönetebilme"
+        },
+        {
+          "kod": "T.O.7.3",
+          "metin": "Okuyacağı metnin içeriğine yönelik tahminde bulunabilme"
+        },
+        {
+          "kod": "T.O.7.4",
+          "metin": "Metinde geçen anlamını bilmediği söz varlığı unsurlarının anlamını tahmin edebilme"
+        },
+        {
+          "kod": "T.O.7.5",
+          "metin": "Metnin yüzey anlamını belirleyebilme"
+        },
+        {
+          "kod": "T.O.7.6",
+          "metin": "Görselle iletilen anlamı belirleyebilme"
+        },
+        {
+          "kod": "T.O.7.7",
+          "metin": "Basit çıkarımlar yoluyla metnin derin anlamını belirleyebilme"
+        },
+        {
+          "kod": "T.O.7.8",
+          "metin": "Üst düzey çıkarımlar yoluyla metnin derin anlamını belirleyebilme"
+        },
+        {
+          "kod": "T.O.7.14",
+          "metin": "Metnin anahtar kelimelerini belirlemeye yönelik çözümleme yapabilme"
+        },
+        {
+          "kod": "T.O.7.18",
+          "metin": "Metindeki söz sanatlarını belirlemeye yönelik çözümleme yapabilme"
+        },
+        {
+          "kod": "T.O.7.19",
+          "metin": "Metinde kullanılan ikna tekniklerini belirlemeye yönelik çözümleme yapabilme"
+        },
+        {
+          "kod": "T.O.7.20",
+          "metin": "Metinden hareketle söz varlığını geliştirmeye yönelik çözümleme yapabilme"
+        },
+        {
+          "kod": "T.K.7.1",
+          "metin": "Konuşma sürecini yönetebilme"
+        },
+        {
+          "kod": "T.K.7.7",
+          "metin": "Hazırlıksız konuşma yapabilme"
+        },
+        {
+          "kod": "T.K.7.8",
+          "metin": "Konuşmasında sesini uygun şekilde kullanabilme"
+        },
+        {
+          "kod": "T.K.7.21",
+          "metin": "Konuşmasını zenginleştirecek biçimde söz varlığını kullanabilme"
+        },
+        {
+          "kod": "T.K.7.24",
+          "metin": "Konuşmasında beden dilini kullanabilme"
+        },
+        {
+          "kod": "T.Y.7.1",
+          "metin": "Yazma sürecini yönetebilme"
+        },
+        {
+          "kod": "T.Y.7.3",
+          "metin": "Yazısında içerik ve yapıya yönelik seçimlerini yönetebilme"
+        },
+        {
+          "kod": "T.Y.7.6",
+          "metin": "Yazılı üretim ve yazılı etkileşiminde tahminlerinden yararlanabilme"
+        },
+        {
+          "kod": "T.Y.7.16",
+          "metin": "Yazısını zenginleştirecek biçimde söz varlığını kullanabilme"
+        },
+        {
+          "kod": "T.Y.7.18",
+          "metin": "Uygun bağlantı ifadelerini kullanabilme"
+        },
+        {
+          "kod": "T.Y.7.19",
+          "metin": "Yazım ve noktalama işaretleriyle ilgili kuralları uygulayabilme"
+        }
+      ]
+    },
+    {
+      "id": "s07.turkce.u02",
+      "sira": 2,
+      "ad": "BİR HİLAL UĞRUNA",
+      "konular": [
+        {
+          "id": "s07.turkce.u02.k01",
+          "ad": "Dinlemede/izlemede materyal seçimini yönetebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "T.D.7.1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s07.turkce.u02.k02",
+          "ad": "Dinlediğinde/izlediğinde geçen anlamını bilmediği söz varlığı unsurlarının anlamını tahmin edebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "T.D.7.4"
+          ],
+          "kazanim_indeksi": 1
+        },
+        {
+          "id": "s07.turkce.u02.k03",
+          "ad": "Dinlediğinin/izlediğinin yüzey anlamını belirleyebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "T.D.7.5"
+          ],
+          "kazanim_indeksi": 2
+        },
+        {
+          "id": "s07.turkce.u02.k04",
+          "ad": "Basit çıkarımlar yoluyla dinlediğinin/izlediğinin derin anlamını belirleyebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "T.D.7.6"
+          ],
+          "kazanim_indeksi": 3
+        },
+        {
+          "id": "s07.turkce.u02.k05",
+          "ad": "Üst düzey çıkarımlar yoluyla dinlediğinin/izlediğinin derin anlamını belirleyebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "T.D.7.7"
+          ],
+          "kazanim_indeksi": 4
+        },
+        {
+          "id": "s07.turkce.u02.k06",
+          "ad": "Öyküleyici metinde hikâye unsurlarını belirlemeye yönelik çözümleme yapabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "T.D.7.11"
+          ],
+          "kazanim_indeksi": 5
+        },
+        {
+          "id": "s07.turkce.u02.k07",
+          "ad": "Dinlediğinin/izlediğinin bölümlerini belirlemeye yönelik çözümleme yapabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "T.D.7.14"
+          ],
+          "kazanim_indeksi": 6
+        },
+        {
+          "id": "s07.turkce.u02.k08",
+          "ad": "Dinlediğindeki/izlediğindeki söz sanatlarını belirlemeye yönelik çözümleme yapabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "T.D.7.16"
+          ],
+          "kazanim_indeksi": 7
+        },
+        {
+          "id": "s07.turkce.u02.k09",
+          "ad": "Dinlediğinden/izlediğinden hareketle söz varlığını geliştirmeye yönelik çözümleme yapabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "T.D.7.18"
+          ],
+          "kazanim_indeksi": 8
+        },
+        {
+          "id": "s07.turkce.u02.k10",
+          "ad": "Okumada materyal seçimini yönetebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "T.O.7.1"
+          ],
+          "kazanim_indeksi": 9
+        },
+        {
+          "id": "s07.turkce.u02.k11",
+          "ad": "Okumada strateji, yöntem ve teknik seçimlerini yönetebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "T.O.7.2"
+          ],
+          "kazanim_indeksi": 10
+        },
+        {
+          "id": "s07.turkce.u02.k12",
+          "ad": "Metinde geçen anlamını bilmediği söz varlığı unsurlarının anlamını tahmin edebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "T.O.7.4"
+          ],
+          "kazanim_indeksi": 11
+        },
+        {
+          "id": "s07.turkce.u02.k13",
+          "ad": "Metnin yüzey anlamını belirleyebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "T.O.7.5"
+          ],
+          "kazanim_indeksi": 12
+        },
+        {
+          "id": "s07.turkce.u02.k14",
+          "ad": "Basit çıkarımlar yoluyla metnin derin anlamını belirleyebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "T.O.7.7"
+          ],
+          "kazanim_indeksi": 13
+        },
+        {
+          "id": "s07.turkce.u02.k15",
+          "ad": "Üst düzey çıkarımlar yoluyla metnin derin anlamını belirleyebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "T.O.7.8"
+          ],
+          "kazanim_indeksi": 14
+        },
+        {
+          "id": "s07.turkce.u02.k16",
+          "ad": "Şiirin biçim özelliklerini belirlemeye yönelik çözümleme yapabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "T.O.7.16"
+          ],
+          "kazanim_indeksi": 15
+        },
+        {
+          "id": "s07.turkce.u02.k17",
+          "ad": "Metinden hareketle söz varlığını geliştirmeye yönelik çözümleme yapabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "T.O.7.20"
+          ],
+          "kazanim_indeksi": 16
+        },
+        {
+          "id": "s07.turkce.u02.k18",
+          "ad": "Okuduğunu değerlendirebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "T.O.7.22"
+          ],
+          "kazanim_indeksi": 17
+        },
+        {
+          "id": "s07.turkce.u02.k19",
+          "ad": "Okuma sürecini değerlendirebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "T.O.7.26"
+          ],
+          "kazanim_indeksi": 18
+        },
+        {
+          "id": "s07.turkce.u02.k20",
+          "ad": "Konuşma sürecini yönetebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "T.K.7.1"
+          ],
+          "kazanim_indeksi": 19
+        },
+        {
+          "id": "s07.turkce.u02.k21",
+          "ad": "Konuşmada yöntem ve teknik seçimlerini yönetebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "T.K.7.2"
+          ],
+          "kazanim_indeksi": 20
+        },
+        {
+          "id": "s07.turkce.u02.k22",
+          "ad": "Konuşmasında amaç ve içeriğe yönelik seçimlerini yönetebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "T.K.7.3"
+          ],
+          "kazanim_indeksi": 21
+        },
+        {
+          "id": "s07.turkce.u02.k23",
+          "ad": "Sözlü sunum yapabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "T.K.7.9"
+          ],
+          "kazanim_indeksi": 22
+        },
+        {
+          "id": "s07.turkce.u02.k24",
+          "ad": "Konuşmasında tahminlerinden yararlanabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "T.K.7.10"
+          ],
+          "kazanim_indeksi": 23
+        },
+        {
+          "id": "s07.turkce.u02.k25",
+          "ad": "Konuşmasını zenginleştirecek biçimde söz varlığını kullanabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "T.K.7.21"
+          ],
+          "kazanim_indeksi": 24
+        },
+        {
+          "id": "s07.turkce.u02.k26",
+          "ad": "Uygun bağlantı ifadelerini kullanabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "T.K.7.23"
+          ],
+          "kazanim_indeksi": 25
+        },
+        {
+          "id": "s07.turkce.u02.k27",
+          "ad": "Yazmada strateji, yöntem ve teknik seçimlerini yönetebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "T.Y.7.2"
+          ],
+          "kazanim_indeksi": 26
+        },
+        {
+          "id": "s07.turkce.u02.k28",
+          "ad": "Yazısında içerik ve yapıya yönelik seçimlerini yönetebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "T.Y.7.3"
+          ],
+          "kazanim_indeksi": 27
+        },
+        {
+          "id": "s07.turkce.u02.k29",
+          "ad": "Değerlendirmesini yazılı olarak ifade edebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "T.Y.7.11"
+          ],
+          "kazanim_indeksi": 28
+        },
+        {
+          "id": "s07.turkce.u02.k30",
+          "ad": "Yazısını zenginleştirecek biçimde söz varlığını kullanabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "T.Y.7.16"
+          ],
+          "kazanim_indeksi": 29
+        },
+        {
+          "id": "s07.turkce.u02.k31",
+          "ad": "Uygun bağlantı ifadelerini kullanabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "T.Y.7.18"
+          ],
+          "kazanim_indeksi": 30
+        },
+        {
+          "id": "s07.turkce.u02.k32",
+          "ad": "Yazım ve noktalama işaretleriyle ilgili kuralları uygulayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "T.Y.7.19"
+          ],
+          "kazanim_indeksi": 31
+        },
+        {
+          "id": "s07.turkce.u02.k33",
+          "ad": "Yazma sürecini değerlendirebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "T.Y.7.20"
+          ],
+          "kazanim_indeksi": 32
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s07.turkce.u02.k01",
+          "to": "s07.turkce.u02.k02",
+          "weight": 0.6
+        },
+        {
+          "from": "s07.turkce.u02.k02",
+          "to": "s07.turkce.u02.k03",
+          "weight": 0.6
+        },
+        {
+          "from": "s07.turkce.u02.k03",
+          "to": "s07.turkce.u02.k04",
+          "weight": 0.6
+        },
+        {
+          "from": "s07.turkce.u02.k04",
+          "to": "s07.turkce.u02.k05",
+          "weight": 0.6
+        },
+        {
+          "from": "s07.turkce.u02.k05",
+          "to": "s07.turkce.u02.k06",
+          "weight": 0.6
+        },
+        {
+          "from": "s07.turkce.u02.k06",
+          "to": "s07.turkce.u02.k07",
+          "weight": 0.6
+        },
+        {
+          "from": "s07.turkce.u02.k07",
+          "to": "s07.turkce.u02.k08",
+          "weight": 0.6
+        },
+        {
+          "from": "s07.turkce.u02.k08",
+          "to": "s07.turkce.u02.k09",
+          "weight": 0.6
+        },
+        {
+          "from": "s07.turkce.u02.k09",
+          "to": "s07.turkce.u02.k10",
+          "weight": 0.6
+        },
+        {
+          "from": "s07.turkce.u02.k10",
+          "to": "s07.turkce.u02.k11",
+          "weight": 0.6
+        },
+        {
+          "from": "s07.turkce.u02.k11",
+          "to": "s07.turkce.u02.k12",
+          "weight": 0.6
+        },
+        {
+          "from": "s07.turkce.u02.k12",
+          "to": "s07.turkce.u02.k13",
+          "weight": 0.6
+        },
+        {
+          "from": "s07.turkce.u02.k13",
+          "to": "s07.turkce.u02.k14",
+          "weight": 0.6
+        },
+        {
+          "from": "s07.turkce.u02.k14",
+          "to": "s07.turkce.u02.k15",
+          "weight": 0.6
+        },
+        {
+          "from": "s07.turkce.u02.k15",
+          "to": "s07.turkce.u02.k16",
+          "weight": 0.6
+        },
+        {
+          "from": "s07.turkce.u02.k16",
+          "to": "s07.turkce.u02.k17",
+          "weight": 0.6
+        },
+        {
+          "from": "s07.turkce.u02.k17",
+          "to": "s07.turkce.u02.k18",
+          "weight": 0.6
+        },
+        {
+          "from": "s07.turkce.u02.k18",
+          "to": "s07.turkce.u02.k19",
+          "weight": 0.6
+        },
+        {
+          "from": "s07.turkce.u02.k19",
+          "to": "s07.turkce.u02.k20",
+          "weight": 0.6
+        },
+        {
+          "from": "s07.turkce.u02.k20",
+          "to": "s07.turkce.u02.k21",
+          "weight": 0.6
+        },
+        {
+          "from": "s07.turkce.u02.k21",
+          "to": "s07.turkce.u02.k22",
+          "weight": 0.6
+        },
+        {
+          "from": "s07.turkce.u02.k22",
+          "to": "s07.turkce.u02.k23",
+          "weight": 0.6
+        },
+        {
+          "from": "s07.turkce.u02.k23",
+          "to": "s07.turkce.u02.k24",
+          "weight": 0.6
+        },
+        {
+          "from": "s07.turkce.u02.k24",
+          "to": "s07.turkce.u02.k25",
+          "weight": 0.6
+        },
+        {
+          "from": "s07.turkce.u02.k25",
+          "to": "s07.turkce.u02.k26",
+          "weight": 0.6
+        },
+        {
+          "from": "s07.turkce.u02.k26",
+          "to": "s07.turkce.u02.k27",
+          "weight": 0.6
+        },
+        {
+          "from": "s07.turkce.u02.k27",
+          "to": "s07.turkce.u02.k28",
+          "weight": 0.6
+        },
+        {
+          "from": "s07.turkce.u02.k28",
+          "to": "s07.turkce.u02.k29",
+          "weight": 0.6
+        },
+        {
+          "from": "s07.turkce.u02.k29",
+          "to": "s07.turkce.u02.k30",
+          "weight": 0.6
+        },
+        {
+          "from": "s07.turkce.u02.k30",
+          "to": "s07.turkce.u02.k31",
+          "weight": 0.6
+        },
+        {
+          "from": "s07.turkce.u02.k31",
+          "to": "s07.turkce.u02.k32",
+          "weight": 0.6
+        },
+        {
+          "from": "s07.turkce.u02.k32",
+          "to": "s07.turkce.u02.k33",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "T.D.7.1",
+          "metin": "Dinlemede/izlemede materyal seçimini yönetebilme"
+        },
+        {
+          "kod": "T.D.7.4",
+          "metin": "Dinlediğinde/izlediğinde geçen anlamını bilmediği söz varlığı unsurlarının anlamını tahmin edebilme"
+        },
+        {
+          "kod": "T.D.7.5",
+          "metin": "Dinlediğinin/izlediğinin yüzey anlamını belirleyebilme"
+        },
+        {
+          "kod": "T.D.7.6",
+          "metin": "Basit çıkarımlar yoluyla dinlediğinin/izlediğinin derin anlamını belirleyebilme"
+        },
+        {
+          "kod": "T.D.7.7",
+          "metin": "Üst düzey çıkarımlar yoluyla dinlediğinin/izlediğinin derin anlamını belirleyebilme"
+        },
+        {
+          "kod": "T.D.7.11",
+          "metin": "Öyküleyici metinde hikâye unsurlarını belirlemeye yönelik çözümleme yapabilme"
+        },
+        {
+          "kod": "T.D.7.14",
+          "metin": "Dinlediğinin/izlediğinin bölümlerini belirlemeye yönelik çözümleme yapabilme"
+        },
+        {
+          "kod": "T.D.7.16",
+          "metin": "Dinlediğindeki/izlediğindeki söz sanatlarını belirlemeye yönelik çözümleme yapabilme"
+        },
+        {
+          "kod": "T.D.7.18",
+          "metin": "Dinlediğinden/izlediğinden hareketle söz varlığını geliştirmeye yönelik çözümleme yapabilme"
+        },
+        {
+          "kod": "T.O.7.1",
+          "metin": "Okumada materyal seçimini yönetebilme"
+        },
+        {
+          "kod": "T.O.7.2",
+          "metin": "Okumada strateji, yöntem ve teknik seçimlerini yönetebilme"
+        },
+        {
+          "kod": "T.O.7.4",
+          "metin": "Metinde geçen anlamını bilmediği söz varlığı unsurlarının anlamını tahmin edebilme"
+        },
+        {
+          "kod": "T.O.7.5",
+          "metin": "Metnin yüzey anlamını belirleyebilme"
+        },
+        {
+          "kod": "T.O.7.7",
+          "metin": "Basit çıkarımlar yoluyla metnin derin anlamını belirleyebilme"
+        },
+        {
+          "kod": "T.O.7.8",
+          "metin": "Üst düzey çıkarımlar yoluyla metnin derin anlamını belirleyebilme"
+        },
+        {
+          "kod": "T.O.7.16",
+          "metin": "Şiirin biçim özelliklerini belirlemeye yönelik çözümleme yapabilme"
+        },
+        {
+          "kod": "T.O.7.20",
+          "metin": "Metinden hareketle söz varlığını geliştirmeye yönelik çözümleme yapabilme"
+        },
+        {
+          "kod": "T.O.7.22",
+          "metin": "Okuduğunu değerlendirebilme"
+        },
+        {
+          "kod": "T.O.7.26",
+          "metin": "Okuma sürecini değerlendirebilme"
+        },
+        {
+          "kod": "T.K.7.1",
+          "metin": "Konuşma sürecini yönetebilme"
+        },
+        {
+          "kod": "T.K.7.2",
+          "metin": "Konuşmada yöntem ve teknik seçimlerini yönetebilme"
+        },
+        {
+          "kod": "T.K.7.3",
+          "metin": "Konuşmasında amaç ve içeriğe yönelik seçimlerini yönetebilme"
+        },
+        {
+          "kod": "T.K.7.9",
+          "metin": "Sözlü sunum yapabilme"
+        },
+        {
+          "kod": "T.K.7.10",
+          "metin": "Konuşmasında tahminlerinden yararlanabilme"
+        },
+        {
+          "kod": "T.K.7.21",
+          "metin": "Konuşmasını zenginleştirecek biçimde söz varlığını kullanabilme"
+        },
+        {
+          "kod": "T.K.7.23",
+          "metin": "Uygun bağlantı ifadelerini kullanabilme"
+        },
+        {
+          "kod": "T.Y.7.2",
+          "metin": "Yazmada strateji, yöntem ve teknik seçimlerini yönetebilme"
+        },
+        {
+          "kod": "T.Y.7.3",
+          "metin": "Yazısında içerik ve yapıya yönelik seçimlerini yönetebilme"
+        },
+        {
+          "kod": "T.Y.7.11",
+          "metin": "Değerlendirmesini yazılı olarak ifade edebilme"
+        },
+        {
+          "kod": "T.Y.7.16",
+          "metin": "Yazısını zenginleştirecek biçimde söz varlığını kullanabilme"
+        },
+        {
+          "kod": "T.Y.7.18",
+          "metin": "Uygun bağlantı ifadelerini kullanabilme"
+        },
+        {
+          "kod": "T.Y.7.19",
+          "metin": "Yazım ve noktalama işaretleriyle ilgili kuralları uygulayabilme"
+        },
+        {
+          "kod": "T.Y.7.20",
+          "metin": "Yazma sürecini değerlendirebilme"
+        }
+      ]
+    },
+    {
+      "id": "s07.turkce.u03",
+      "sira": 3,
+      "ad": "İLETİŞİM VE SOSYAL İLİŞKİLER",
+      "konular": [
+        {
+          "id": "s07.turkce.u03.k01",
+          "ad": "Dinlediğinde/izlediğinde geçen anlamını bilmediği söz varlığı unsurlarının anlamını tahmin edebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "T.D.7.4"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s07.turkce.u03.k02",
+          "ad": "Dinlediğinin/izlediğinin yüzey anlamını belirleyebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "T.D.7.5"
+          ],
+          "kazanim_indeksi": 1
+        },
+        {
+          "id": "s07.turkce.u03.k03",
+          "ad": "Basit çıkarımlar yoluyla dinlediğinin/izlediğinin derin anlamını belirleyebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "T.D.7.6"
+          ],
+          "kazanim_indeksi": 2
+        },
+        {
+          "id": "s07.turkce.u03.k04",
+          "ad": "Üst düzey çıkarımlar yoluyla dinlediğinin/izlediğinin derin anlamını belirleyebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "T.D.7.7"
+          ],
+          "kazanim_indeksi": 3
+        },
+        {
+          "id": "s07.turkce.u03.k05",
+          "ad": "Dinlediğinden/izlediğinden hareketle söz varlığını geliştirmeye yönelik çözümleme yapabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "T.D.7.18"
+          ],
+          "kazanim_indeksi": 4
+        },
+        {
+          "id": "s07.turkce.u03.k06",
+          "ad": "Çoklu ortam ögelerine yönelik çözümleme yapabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "T.D.7.19"
+          ],
+          "kazanim_indeksi": 5
+        },
+        {
+          "id": "s07.turkce.u03.k07",
+          "ad": "Dinlediğini/izlediğini değerlendirebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "T.D.7.21"
+          ],
+          "kazanim_indeksi": 6
+        },
+        {
+          "id": "s07.turkce.u03.k08",
+          "ad": "Dinleme/izleme sürecini değerlendirebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "T.D.7.25"
+          ],
+          "kazanim_indeksi": 7
+        },
+        {
+          "id": "s07.turkce.u03.k09",
+          "ad": "Okumada materyal seçimini yönetebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "T.O.7.1"
+          ],
+          "kazanim_indeksi": 8
+        },
+        {
+          "id": "s07.turkce.u03.k10",
+          "ad": "Metinde geçen anlamını bilmediği söz varlığı unsurlarının anlamını tahmin edebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "T.O.7.4"
+          ],
+          "kazanim_indeksi": 9
+        },
+        {
+          "id": "s07.turkce.u03.k11",
+          "ad": "Metnin yüzey anlamını belirleyebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "T.O.7.5"
+          ],
+          "kazanim_indeksi": 10
+        },
+        {
+          "id": "s07.turkce.u03.k12",
+          "ad": "Basit çıkarımlar yoluyla metnin derin anlamını belirleyebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "T.O.7.7"
+          ],
+          "kazanim_indeksi": 11
+        },
+        {
+          "id": "s07.turkce.u03.k13",
+          "ad": "Üst düzey çıkarımlar yoluyla metnin derin anlamını belirleyebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "T.O.7.8"
+          ],
+          "kazanim_indeksi": 12
+        },
+        {
+          "id": "s07.turkce.u03.k14",
+          "ad": "Metindeki unsurları sınıflandırabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "T.O.7.10"
+          ],
+          "kazanim_indeksi": 13
+        },
+        {
+          "id": "s07.turkce.u03.k15",
+          "ad": "Öyküleyici metinde hikâye unsurlarını belirlemeye yönelik çözümleme yapabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "T.O.7.12"
+          ],
+          "kazanim_indeksi": 14
+        },
+        {
+          "id": "s07.turkce.u03.k16",
+          "ad": "Metnin bölümlerini belirlemeye yönelik çözümleme yapabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "T.O.7.15"
+          ],
+          "kazanim_indeksi": 15
+        },
+        {
+          "id": "s07.turkce.u03.k17",
+          "ad": "Bilgilendirici metinde düşünceyi geliştirme yollarını belirlemeye yönelik çözümleme yapabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "T.O.7.17"
+          ],
+          "kazanim_indeksi": 16
+        },
+        {
+          "id": "s07.turkce.u03.k18",
+          "ad": "Metinden hareketle söz varlığını geliştirmeye yönelik çözümleme yapabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "T.O.7.20"
+          ],
+          "kazanim_indeksi": 17
+        },
+        {
+          "id": "s07.turkce.u03.k19",
+          "ad": "Konuşmada yöntem ve teknik seçimlerini yönetebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "T.K.7.2"
+          ],
+          "kazanim_indeksi": 18
+        },
+        {
+          "id": "s07.turkce.u03.k20",
+          "ad": "İletişimi sürdürmek amacıyla soru sorabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "T.K.7.4"
+          ],
+          "kazanim_indeksi": 19
+        },
+        {
+          "id": "s07.turkce.u03.k21",
+          "ad": "Yaratıcı konuşma yapabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "T.K.7.6"
+          ],
+          "kazanim_indeksi": 20
+        },
+        {
+          "id": "s07.turkce.u03.k22",
+          "ad": "Değerlendirmesini sözlü olarak ifade edebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "T.K.7.15"
+          ],
+          "kazanim_indeksi": 21
+        },
+        {
+          "id": "s07.turkce.u03.k23",
+          "ad": "Düşünceyi geliştirme yollarını kullanarak konuşmasını yapılandırabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "T.K.7.20"
+          ],
+          "kazanim_indeksi": 22
+        },
+        {
+          "id": "s07.turkce.u03.k24",
+          "ad": "Uygun bağlantı ifadelerini kullanabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "T.K.7.23"
+          ],
+          "kazanim_indeksi": 23
+        },
+        {
+          "id": "s07.turkce.u03.k25",
+          "ad": "Konuşma sürecini değerlendirebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "T.K.7.25"
+          ],
+          "kazanim_indeksi": 24
+        },
+        {
+          "id": "s07.turkce.u03.k26",
+          "ad": "Yazmada strateji, yöntem ve teknik seçimlerini yönetebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "T.Y.7.2"
+          ],
+          "kazanim_indeksi": 25
+        },
+        {
+          "id": "s07.turkce.u03.k27",
+          "ad": "Yazısında içerik ve yapıya yönelik seçimlerini yönetebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "T.Y.7.3"
+          ],
+          "kazanim_indeksi": 26
+        },
+        {
+          "id": "s07.turkce.u03.k28",
+          "ad": "Yazısında çoklu ortam ögeleriyle içerik oluşturabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "T.Y.7.4"
+          ],
+          "kazanim_indeksi": 27
+        },
+        {
+          "id": "s07.turkce.u03.k29",
+          "ad": "Yaratıcı yazı yazabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "T.Y.7.5"
+          ],
+          "kazanim_indeksi": 28
+        },
+        {
+          "id": "s07.turkce.u03.k30",
+          "ad": "Yazısında sınıflandırma yapabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "T.Y.7.8"
+          ],
+          "kazanim_indeksi": 29
+        },
+        {
+          "id": "s07.turkce.u03.k31",
+          "ad": "Yazısını zenginleştirecek biçimde söz varlığını kullanabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "T.Y.7.16"
+          ],
+          "kazanim_indeksi": 30
+        },
+        {
+          "id": "s07.turkce.u03.k32",
+          "ad": "Uygun bağlantı ifadelerini kullanabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "T.Y.7.18"
+          ],
+          "kazanim_indeksi": 31
+        },
+        {
+          "id": "s07.turkce.u03.k33",
+          "ad": "Yazım ve noktalama işaretleriyle ilgili kuralları uygulayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "T.Y.7.19"
+          ],
+          "kazanim_indeksi": 32
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s07.turkce.u03.k01",
+          "to": "s07.turkce.u03.k02",
+          "weight": 0.6
+        },
+        {
+          "from": "s07.turkce.u03.k02",
+          "to": "s07.turkce.u03.k03",
+          "weight": 0.6
+        },
+        {
+          "from": "s07.turkce.u03.k03",
+          "to": "s07.turkce.u03.k04",
+          "weight": 0.6
+        },
+        {
+          "from": "s07.turkce.u03.k04",
+          "to": "s07.turkce.u03.k05",
+          "weight": 0.6
+        },
+        {
+          "from": "s07.turkce.u03.k05",
+          "to": "s07.turkce.u03.k06",
+          "weight": 0.6
+        },
+        {
+          "from": "s07.turkce.u03.k06",
+          "to": "s07.turkce.u03.k07",
+          "weight": 0.6
+        },
+        {
+          "from": "s07.turkce.u03.k07",
+          "to": "s07.turkce.u03.k08",
+          "weight": 0.6
+        },
+        {
+          "from": "s07.turkce.u03.k08",
+          "to": "s07.turkce.u03.k09",
+          "weight": 0.6
+        },
+        {
+          "from": "s07.turkce.u03.k09",
+          "to": "s07.turkce.u03.k10",
+          "weight": 0.6
+        },
+        {
+          "from": "s07.turkce.u03.k10",
+          "to": "s07.turkce.u03.k11",
+          "weight": 0.6
+        },
+        {
+          "from": "s07.turkce.u03.k11",
+          "to": "s07.turkce.u03.k12",
+          "weight": 0.6
+        },
+        {
+          "from": "s07.turkce.u03.k12",
+          "to": "s07.turkce.u03.k13",
+          "weight": 0.6
+        },
+        {
+          "from": "s07.turkce.u03.k13",
+          "to": "s07.turkce.u03.k14",
+          "weight": 0.6
+        },
+        {
+          "from": "s07.turkce.u03.k14",
+          "to": "s07.turkce.u03.k15",
+          "weight": 0.6
+        },
+        {
+          "from": "s07.turkce.u03.k15",
+          "to": "s07.turkce.u03.k16",
+          "weight": 0.6
+        },
+        {
+          "from": "s07.turkce.u03.k16",
+          "to": "s07.turkce.u03.k17",
+          "weight": 0.6
+        },
+        {
+          "from": "s07.turkce.u03.k17",
+          "to": "s07.turkce.u03.k18",
+          "weight": 0.6
+        },
+        {
+          "from": "s07.turkce.u03.k18",
+          "to": "s07.turkce.u03.k19",
+          "weight": 0.6
+        },
+        {
+          "from": "s07.turkce.u03.k19",
+          "to": "s07.turkce.u03.k20",
+          "weight": 0.6
+        },
+        {
+          "from": "s07.turkce.u03.k20",
+          "to": "s07.turkce.u03.k21",
+          "weight": 0.6
+        },
+        {
+          "from": "s07.turkce.u03.k21",
+          "to": "s07.turkce.u03.k22",
+          "weight": 0.6
+        },
+        {
+          "from": "s07.turkce.u03.k22",
+          "to": "s07.turkce.u03.k23",
+          "weight": 0.6
+        },
+        {
+          "from": "s07.turkce.u03.k23",
+          "to": "s07.turkce.u03.k24",
+          "weight": 0.6
+        },
+        {
+          "from": "s07.turkce.u03.k24",
+          "to": "s07.turkce.u03.k25",
+          "weight": 0.6
+        },
+        {
+          "from": "s07.turkce.u03.k25",
+          "to": "s07.turkce.u03.k26",
+          "weight": 0.6
+        },
+        {
+          "from": "s07.turkce.u03.k26",
+          "to": "s07.turkce.u03.k27",
+          "weight": 0.6
+        },
+        {
+          "from": "s07.turkce.u03.k27",
+          "to": "s07.turkce.u03.k28",
+          "weight": 0.6
+        },
+        {
+          "from": "s07.turkce.u03.k28",
+          "to": "s07.turkce.u03.k29",
+          "weight": 0.6
+        },
+        {
+          "from": "s07.turkce.u03.k29",
+          "to": "s07.turkce.u03.k30",
+          "weight": 0.6
+        },
+        {
+          "from": "s07.turkce.u03.k30",
+          "to": "s07.turkce.u03.k31",
+          "weight": 0.6
+        },
+        {
+          "from": "s07.turkce.u03.k31",
+          "to": "s07.turkce.u03.k32",
+          "weight": 0.6
+        },
+        {
+          "from": "s07.turkce.u03.k32",
+          "to": "s07.turkce.u03.k33",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "T.D.7.4",
+          "metin": "Dinlediğinde/izlediğinde geçen anlamını bilmediği söz varlığı unsurlarının anlamını tahmin edebilme"
+        },
+        {
+          "kod": "T.D.7.5",
+          "metin": "Dinlediğinin/izlediğinin yüzey anlamını belirleyebilme"
+        },
+        {
+          "kod": "T.D.7.6",
+          "metin": "Basit çıkarımlar yoluyla dinlediğinin/izlediğinin derin anlamını belirleyebilme"
+        },
+        {
+          "kod": "T.D.7.7",
+          "metin": "Üst düzey çıkarımlar yoluyla dinlediğinin/izlediğinin derin anlamını belirleyebilme"
+        },
+        {
+          "kod": "T.D.7.18",
+          "metin": "Dinlediğinden/izlediğinden hareketle söz varlığını geliştirmeye yönelik çözümleme yapabilme"
+        },
+        {
+          "kod": "T.D.7.19",
+          "metin": "Çoklu ortam ögelerine yönelik çözümleme yapabilme"
+        },
+        {
+          "kod": "T.D.7.21",
+          "metin": "Dinlediğini/izlediğini değerlendirebilme"
+        },
+        {
+          "kod": "T.D.7.25",
+          "metin": "Dinleme/izleme sürecini değerlendirebilme"
+        },
+        {
+          "kod": "T.O.7.1",
+          "metin": "Okumada materyal seçimini yönetebilme"
+        },
+        {
+          "kod": "T.O.7.4",
+          "metin": "Metinde geçen anlamını bilmediği söz varlığı unsurlarının anlamını tahmin edebilme"
+        },
+        {
+          "kod": "T.O.7.5",
+          "metin": "Metnin yüzey anlamını belirleyebilme"
+        },
+        {
+          "kod": "T.O.7.7",
+          "metin": "Basit çıkarımlar yoluyla metnin derin anlamını belirleyebilme"
+        },
+        {
+          "kod": "T.O.7.8",
+          "metin": "Üst düzey çıkarımlar yoluyla metnin derin anlamını belirleyebilme"
+        },
+        {
+          "kod": "T.O.7.10",
+          "metin": "Metindeki unsurları sınıflandırabilme"
+        },
+        {
+          "kod": "T.O.7.12",
+          "metin": "Öyküleyici metinde hikâye unsurlarını belirlemeye yönelik çözümleme yapabilme"
+        },
+        {
+          "kod": "T.O.7.15",
+          "metin": "Metnin bölümlerini belirlemeye yönelik çözümleme yapabilme"
+        },
+        {
+          "kod": "T.O.7.17",
+          "metin": "Bilgilendirici metinde düşünceyi geliştirme yollarını belirlemeye yönelik çözümleme yapabilme"
+        },
+        {
+          "kod": "T.O.7.20",
+          "metin": "Metinden hareketle söz varlığını geliştirmeye yönelik çözümleme yapabilme"
+        },
+        {
+          "kod": "T.K.7.2",
+          "metin": "Konuşmada yöntem ve teknik seçimlerini yönetebilme"
+        },
+        {
+          "kod": "T.K.7.4",
+          "metin": "İletişimi sürdürmek amacıyla soru sorabilme"
+        },
+        {
+          "kod": "T.K.7.6",
+          "metin": "Yaratıcı konuşma yapabilme"
+        },
+        {
+          "kod": "T.K.7.15",
+          "metin": "Değerlendirmesini sözlü olarak ifade edebilme"
+        },
+        {
+          "kod": "T.K.7.20",
+          "metin": "Düşünceyi geliştirme yollarını kullanarak konuşmasını yapılandırabilme"
+        },
+        {
+          "kod": "T.K.7.23",
+          "metin": "Uygun bağlantı ifadelerini kullanabilme"
+        },
+        {
+          "kod": "T.K.7.25",
+          "metin": "Konuşma sürecini değerlendirebilme"
+        },
+        {
+          "kod": "T.Y.7.2",
+          "metin": "Yazmada strateji, yöntem ve teknik seçimlerini yönetebilme"
+        },
+        {
+          "kod": "T.Y.7.3",
+          "metin": "Yazısında içerik ve yapıya yönelik seçimlerini yönetebilme"
+        },
+        {
+          "kod": "T.Y.7.4",
+          "metin": "Yazısında çoklu ortam ögeleriyle içerik oluşturabilme"
+        },
+        {
+          "kod": "T.Y.7.5",
+          "metin": "Yaratıcı yazı yazabilme"
+        },
+        {
+          "kod": "T.Y.7.8",
+          "metin": "Yazısında sınıflandırma yapabilme"
+        },
+        {
+          "kod": "T.Y.7.16",
+          "metin": "Yazısını zenginleştirecek biçimde söz varlığını kullanabilme"
+        },
+        {
+          "kod": "T.Y.7.18",
+          "metin": "Uygun bağlantı ifadelerini kullanabilme"
+        },
+        {
+          "kod": "T.Y.7.19",
+          "metin": "Yazım ve noktalama işaretleriyle ilgili kuralları uygulayabilme"
+        }
+      ]
+    },
+    {
+      "id": "s07.turkce.u04",
+      "sira": 4,
+      "ad": "TÜRK SANATI",
+      "konular": [
+        {
+          "id": "s07.turkce.u04.k01",
+          "ad": "Dinlemede/izlemede materyal seçimini yönetebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "T.D.7.1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s07.turkce.u04.k02",
+          "ad": "Dinlemede/izlemede strateji, yöntem ve teknik seçimlerini yönetebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "T.D.7.2"
+          ],
+          "kazanim_indeksi": 1
+        },
+        {
+          "id": "s07.turkce.u04.k03",
+          "ad": "Dinlediğinde/izlediğinde geçen anlamını bilmediği söz varlığı unsurlarının anlamını tahmin edebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "T.D.7.4"
+          ],
+          "kazanim_indeksi": 2
+        },
+        {
+          "id": "s07.turkce.u04.k04",
+          "ad": "Dinlediğinin/izlediğinin yüzey anlamını belirleyebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "T.D.7.5"
+          ],
+          "kazanim_indeksi": 3
+        },
+        {
+          "id": "s07.turkce.u04.k05",
+          "ad": "Basit çıkarımlar yoluyla dinlediğinin/izlediğinin derin anlamını belirleyebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "T.D.7.6"
+          ],
+          "kazanim_indeksi": 4
+        },
+        {
+          "id": "s07.turkce.u04.k06",
+          "ad": "Üst düzey çıkarımlar yoluyla dinlediğinin/izlediğinin derin anlamını belirleyebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "T.D.7.7"
+          ],
+          "kazanim_indeksi": 5
+        },
+        {
+          "id": "s07.turkce.u04.k07",
+          "ad": "Dinlediğindeki/izlediğindeki unsurları sınıflandırabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "T.D.7.9"
+          ],
+          "kazanim_indeksi": 6
+        },
+        {
+          "id": "s07.turkce.u04.k08",
+          "ad": "Dinlediğini/izlediğini yorumlayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "T.D.7.10"
+          ],
+          "kazanim_indeksi": 7
+        },
+        {
+          "id": "s07.turkce.u04.k09",
+          "ad": "Bilgilendirici metinde düşünceyi geliştirme yollarını belirlemeye yönelik çözümleme yapabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "T.D.7.15"
+          ],
+          "kazanim_indeksi": 8
+        },
+        {
+          "id": "s07.turkce.u04.k10",
+          "ad": "Dinlediğinden/izlediğinden hareketle söz varlığını geliştirmeye yönelik çözümleme yapabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "T.D.7.18"
+          ],
+          "kazanim_indeksi": 9
+        },
+        {
+          "id": "s07.turkce.u04.k11",
+          "ad": "Okumada strateji, yöntem ve teknik seçimlerini yönetebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "T.O.7.2"
+          ],
+          "kazanim_indeksi": 10
+        },
+        {
+          "id": "s07.turkce.u04.k12",
+          "ad": "Metinde geçen anlamını bilmediği söz varlığı unsurlarının anlamını tahmin edebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "T.O.7.4"
+          ],
+          "kazanim_indeksi": 11
+        },
+        {
+          "id": "s07.turkce.u04.k13",
+          "ad": "Metnin yüzey anlamını belirleyebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "T.O.7.5"
+          ],
+          "kazanim_indeksi": 12
+        },
+        {
+          "id": "s07.turkce.u04.k14",
+          "ad": "Basit çıkarımlar yoluyla metnin derin anlamını belirleyebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "T.O.7.7"
+          ],
+          "kazanim_indeksi": 13
+        },
+        {
+          "id": "s07.turkce.u04.k15",
+          "ad": "Üst düzey çıkarımlar yoluyla metnin derin anlamını belirleyebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "T.O.7.8"
+          ],
+          "kazanim_indeksi": 14
+        },
+        {
+          "id": "s07.turkce.u04.k16",
+          "ad": "Okuduklarını karşılaştırabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "T.O.7.9"
+          ],
+          "kazanim_indeksi": 15
+        },
+        {
+          "id": "s07.turkce.u04.k17",
+          "ad": "Metinden hareketle söz varlığını geliştirmeye yönelik çözümleme yapabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "T.O.7.20"
+          ],
+          "kazanim_indeksi": 16
+        },
+        {
+          "id": "s07.turkce.u04.k18",
+          "ad": "Okuduğunu özetleyebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "T.O.7.21"
+          ],
+          "kazanim_indeksi": 17
+        },
+        {
+          "id": "s07.turkce.u04.k19",
+          "ad": "Metni eleştirebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "T.O.7.24"
+          ],
+          "kazanim_indeksi": 18
+        },
+        {
+          "id": "s07.turkce.u04.k20",
+          "ad": "Okuma sürecini değerlendirebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "T.O.7.26"
+          ],
+          "kazanim_indeksi": 19
+        },
+        {
+          "id": "s07.turkce.u04.k21",
+          "ad": "Konuşmada yöntem ve teknik seçimlerini yönetebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "T.K.7.2"
+          ],
+          "kazanim_indeksi": 20
+        },
+        {
+          "id": "s07.turkce.u04.k22",
+          "ad": "Konuşmasında çoklu ortam ögeleriyle içerik oluşturabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "T.K.7.5"
+          ],
+          "kazanim_indeksi": 21
+        },
+        {
+          "id": "s07.turkce.u04.k23",
+          "ad": "Konuşmasında sınıflandırma yapabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "T.K.7.12"
+          ],
+          "kazanim_indeksi": 22
+        },
+        {
+          "id": "s07.turkce.u04.k24",
+          "ad": "Yorumunu sözlü olarak ifade edebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "T.K.7.13"
+          ],
+          "kazanim_indeksi": 23
+        },
+        {
+          "id": "s07.turkce.u04.k25",
+          "ad": "Konuşmasını zenginleştirecek biçimde söz varlığını kullanabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "T.K.7.21"
+          ],
+          "kazanim_indeksi": 24
+        },
+        {
+          "id": "s07.turkce.u04.k26",
+          "ad": "Yazısında içerik ve yapıya yönelik seçimlerini yönetebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "T.Y.7.3"
+          ],
+          "kazanim_indeksi": 25
+        },
+        {
+          "id": "s07.turkce.u04.k27",
+          "ad": "Yazısında karşılaştırma yapabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "T.Y.7.7"
+          ],
+          "kazanim_indeksi": 26
+        },
+        {
+          "id": "s07.turkce.u04.k28",
+          "ad": "Yazılı olarak özetleyebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "T.Y.7.10"
+          ],
+          "kazanim_indeksi": 27
+        },
+        {
+          "id": "s07.turkce.u04.k29",
+          "ad": "Eleştirisini yazılı olarak ifade edebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "T.Y.7.13"
+          ],
+          "kazanim_indeksi": 28
+        },
+        {
+          "id": "s07.turkce.u04.k30",
+          "ad": "Düşünceyi geliştirme yollarını kullanarak metni yapılandırabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "T.Y.7.15"
+          ],
+          "kazanim_indeksi": 29
+        },
+        {
+          "id": "s07.turkce.u04.k31",
+          "ad": "Yazısını zenginleştirecek biçimde söz varlığını kullanabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "T.Y.7.16"
+          ],
+          "kazanim_indeksi": 30
+        },
+        {
+          "id": "s07.turkce.u04.k32",
+          "ad": "Uygun bağlantı ifadelerini kullanabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "T.Y.7.18"
+          ],
+          "kazanim_indeksi": 31
+        },
+        {
+          "id": "s07.turkce.u04.k33",
+          "ad": "Yazım ve noktalama işaretleriyle ilgili kuralları uygulayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "T.Y.7.19"
+          ],
+          "kazanim_indeksi": 32
+        },
+        {
+          "id": "s07.turkce.u04.k34",
+          "ad": "Yazma sürecini değerlendirebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "T.Y.7.20"
+          ],
+          "kazanim_indeksi": 33
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s07.turkce.u04.k01",
+          "to": "s07.turkce.u04.k02",
+          "weight": 0.6
+        },
+        {
+          "from": "s07.turkce.u04.k02",
+          "to": "s07.turkce.u04.k03",
+          "weight": 0.6
+        },
+        {
+          "from": "s07.turkce.u04.k03",
+          "to": "s07.turkce.u04.k04",
+          "weight": 0.6
+        },
+        {
+          "from": "s07.turkce.u04.k04",
+          "to": "s07.turkce.u04.k05",
+          "weight": 0.6
+        },
+        {
+          "from": "s07.turkce.u04.k05",
+          "to": "s07.turkce.u04.k06",
+          "weight": 0.6
+        },
+        {
+          "from": "s07.turkce.u04.k06",
+          "to": "s07.turkce.u04.k07",
+          "weight": 0.6
+        },
+        {
+          "from": "s07.turkce.u04.k07",
+          "to": "s07.turkce.u04.k08",
+          "weight": 0.6
+        },
+        {
+          "from": "s07.turkce.u04.k08",
+          "to": "s07.turkce.u04.k09",
+          "weight": 0.6
+        },
+        {
+          "from": "s07.turkce.u04.k09",
+          "to": "s07.turkce.u04.k10",
+          "weight": 0.6
+        },
+        {
+          "from": "s07.turkce.u04.k10",
+          "to": "s07.turkce.u04.k11",
+          "weight": 0.6
+        },
+        {
+          "from": "s07.turkce.u04.k11",
+          "to": "s07.turkce.u04.k12",
+          "weight": 0.6
+        },
+        {
+          "from": "s07.turkce.u04.k12",
+          "to": "s07.turkce.u04.k13",
+          "weight": 0.6
+        },
+        {
+          "from": "s07.turkce.u04.k13",
+          "to": "s07.turkce.u04.k14",
+          "weight": 0.6
+        },
+        {
+          "from": "s07.turkce.u04.k14",
+          "to": "s07.turkce.u04.k15",
+          "weight": 0.6
+        },
+        {
+          "from": "s07.turkce.u04.k15",
+          "to": "s07.turkce.u04.k16",
+          "weight": 0.6
+        },
+        {
+          "from": "s07.turkce.u04.k16",
+          "to": "s07.turkce.u04.k17",
+          "weight": 0.6
+        },
+        {
+          "from": "s07.turkce.u04.k17",
+          "to": "s07.turkce.u04.k18",
+          "weight": 0.6
+        },
+        {
+          "from": "s07.turkce.u04.k18",
+          "to": "s07.turkce.u04.k19",
+          "weight": 0.6
+        },
+        {
+          "from": "s07.turkce.u04.k19",
+          "to": "s07.turkce.u04.k20",
+          "weight": 0.6
+        },
+        {
+          "from": "s07.turkce.u04.k20",
+          "to": "s07.turkce.u04.k21",
+          "weight": 0.6
+        },
+        {
+          "from": "s07.turkce.u04.k21",
+          "to": "s07.turkce.u04.k22",
+          "weight": 0.6
+        },
+        {
+          "from": "s07.turkce.u04.k22",
+          "to": "s07.turkce.u04.k23",
+          "weight": 0.6
+        },
+        {
+          "from": "s07.turkce.u04.k23",
+          "to": "s07.turkce.u04.k24",
+          "weight": 0.6
+        },
+        {
+          "from": "s07.turkce.u04.k24",
+          "to": "s07.turkce.u04.k25",
+          "weight": 0.6
+        },
+        {
+          "from": "s07.turkce.u04.k25",
+          "to": "s07.turkce.u04.k26",
+          "weight": 0.6
+        },
+        {
+          "from": "s07.turkce.u04.k26",
+          "to": "s07.turkce.u04.k27",
+          "weight": 0.6
+        },
+        {
+          "from": "s07.turkce.u04.k27",
+          "to": "s07.turkce.u04.k28",
+          "weight": 0.6
+        },
+        {
+          "from": "s07.turkce.u04.k28",
+          "to": "s07.turkce.u04.k29",
+          "weight": 0.6
+        },
+        {
+          "from": "s07.turkce.u04.k29",
+          "to": "s07.turkce.u04.k30",
+          "weight": 0.6
+        },
+        {
+          "from": "s07.turkce.u04.k30",
+          "to": "s07.turkce.u04.k31",
+          "weight": 0.6
+        },
+        {
+          "from": "s07.turkce.u04.k31",
+          "to": "s07.turkce.u04.k32",
+          "weight": 0.6
+        },
+        {
+          "from": "s07.turkce.u04.k32",
+          "to": "s07.turkce.u04.k33",
+          "weight": 0.6
+        },
+        {
+          "from": "s07.turkce.u04.k33",
+          "to": "s07.turkce.u04.k34",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "T.D.7.1",
+          "metin": "Dinlemede/izlemede materyal seçimini yönetebilme"
+        },
+        {
+          "kod": "T.D.7.2",
+          "metin": "Dinlemede/izlemede strateji, yöntem ve teknik seçimlerini yönetebilme"
+        },
+        {
+          "kod": "T.D.7.4",
+          "metin": "Dinlediğinde/izlediğinde geçen anlamını bilmediği söz varlığı unsurlarının anlamını tahmin edebilme"
+        },
+        {
+          "kod": "T.D.7.5",
+          "metin": "Dinlediğinin/izlediğinin yüzey anlamını belirleyebilme"
+        },
+        {
+          "kod": "T.D.7.6",
+          "metin": "Basit çıkarımlar yoluyla dinlediğinin/izlediğinin derin anlamını belirleyebilme"
+        },
+        {
+          "kod": "T.D.7.7",
+          "metin": "Üst düzey çıkarımlar yoluyla dinlediğinin/izlediğinin derin anlamını belirleyebilme"
+        },
+        {
+          "kod": "T.D.7.9",
+          "metin": "Dinlediğindeki/izlediğindeki unsurları sınıflandırabilme"
+        },
+        {
+          "kod": "T.D.7.10",
+          "metin": "Dinlediğini/izlediğini yorumlayabilme"
+        },
+        {
+          "kod": "T.D.7.15",
+          "metin": "Bilgilendirici metinde düşünceyi geliştirme yollarını belirlemeye yönelik çözümleme yapabilme"
+        },
+        {
+          "kod": "T.D.7.18",
+          "metin": "Dinlediğinden/izlediğinden hareketle söz varlığını geliştirmeye yönelik çözümleme yapabilme"
+        },
+        {
+          "kod": "T.O.7.2",
+          "metin": "Okumada strateji, yöntem ve teknik seçimlerini yönetebilme"
+        },
+        {
+          "kod": "T.O.7.4",
+          "metin": "Metinde geçen anlamını bilmediği söz varlığı unsurlarının anlamını tahmin edebilme"
+        },
+        {
+          "kod": "T.O.7.5",
+          "metin": "Metnin yüzey anlamını belirleyebilme"
+        },
+        {
+          "kod": "T.O.7.7",
+          "metin": "Basit çıkarımlar yoluyla metnin derin anlamını belirleyebilme"
+        },
+        {
+          "kod": "T.O.7.8",
+          "metin": "Üst düzey çıkarımlar yoluyla metnin derin anlamını belirleyebilme"
+        },
+        {
+          "kod": "T.O.7.9",
+          "metin": "Okuduklarını karşılaştırabilme"
+        },
+        {
+          "kod": "T.O.7.20",
+          "metin": "Metinden hareketle söz varlığını geliştirmeye yönelik çözümleme yapabilme"
+        },
+        {
+          "kod": "T.O.7.21",
+          "metin": "Okuduğunu özetleyebilme"
+        },
+        {
+          "kod": "T.O.7.24",
+          "metin": "Metni eleştirebilme"
+        },
+        {
+          "kod": "T.O.7.26",
+          "metin": "Okuma sürecini değerlendirebilme"
+        },
+        {
+          "kod": "T.K.7.2",
+          "metin": "Konuşmada yöntem ve teknik seçimlerini yönetebilme"
+        },
+        {
+          "kod": "T.K.7.5",
+          "metin": "Konuşmasında çoklu ortam ögeleriyle içerik oluşturabilme"
+        },
+        {
+          "kod": "T.K.7.12",
+          "metin": "Konuşmasında sınıflandırma yapabilme"
+        },
+        {
+          "kod": "T.K.7.13",
+          "metin": "Yorumunu sözlü olarak ifade edebilme"
+        },
+        {
+          "kod": "T.K.7.21",
+          "metin": "Konuşmasını zenginleştirecek biçimde söz varlığını kullanabilme"
+        },
+        {
+          "kod": "T.Y.7.3",
+          "metin": "Yazısında içerik ve yapıya yönelik seçimlerini yönetebilme"
+        },
+        {
+          "kod": "T.Y.7.7",
+          "metin": "Yazısında karşılaştırma yapabilme"
+        },
+        {
+          "kod": "T.Y.7.10",
+          "metin": "Yazılı olarak özetleyebilme"
+        },
+        {
+          "kod": "T.Y.7.13",
+          "metin": "Eleştirisini yazılı olarak ifade edebilme"
+        },
+        {
+          "kod": "T.Y.7.15",
+          "metin": "Düşünceyi geliştirme yollarını kullanarak metni yapılandırabilme"
+        },
+        {
+          "kod": "T.Y.7.16",
+          "metin": "Yazısını zenginleştirecek biçimde söz varlığını kullanabilme"
+        },
+        {
+          "kod": "T.Y.7.18",
+          "metin": "Uygun bağlantı ifadelerini kullanabilme"
+        },
+        {
+          "kod": "T.Y.7.19",
+          "metin": "Yazım ve noktalama işaretleriyle ilgili kuralları uygulayabilme"
+        },
+        {
+          "kod": "T.Y.7.20",
+          "metin": "Yazma sürecini değerlendirebilme"
+        }
+      ]
+    },
+    {
+      "id": "s07.turkce.u05",
+      "sira": 5,
+      "ad": "OKUMA KÜLTÜRÜ",
+      "konular": [
+        {
+          "id": "s07.turkce.u05.k01",
+          "ad": "Dinlemede/izlemede strateji, yöntem ve teknik seçimlerini yönetebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "T.D.7.2"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s07.turkce.u05.k02",
+          "ad": "Dinlediğinde/izlediğinde geçen anlamını bilmediği söz varlığı unsurlarının anlamını tahmin edebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "T.D.7.4"
+          ],
+          "kazanim_indeksi": 1
+        },
+        {
+          "id": "s07.turkce.u05.k03",
+          "ad": "Dinlediğinin/izlediğinin yüzey anlamını belirleyebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "T.D.7.5"
+          ],
+          "kazanim_indeksi": 2
+        },
+        {
+          "id": "s07.turkce.u05.k04",
+          "ad": "Basit çıkarımlar yoluyla dinlediğinin/izlediğinin derin anlamını belirleyebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "T.D.7.6"
+          ],
+          "kazanim_indeksi": 3
+        },
+        {
+          "id": "s07.turkce.u05.k05",
+          "ad": "Üst düzey çıkarımlar yoluyla dinlediğinin/izlediğinin derin anlamını belirleyebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "T.D.7.7"
+          ],
+          "kazanim_indeksi": 4
+        },
+        {
+          "id": "s07.turkce.u05.k06",
+          "ad": "Dinlediklerini/izlediklerini karşılaştırabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "T.D.7.8"
+          ],
+          "kazanim_indeksi": 5
+        },
+        {
+          "id": "s07.turkce.u05.k07",
+          "ad": "Dinlediğinde/izlediğinde kullanılan ikna tekniklerini belirlemeye yönelik çözümleme yapabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "T.D.7.17"
+          ],
+          "kazanim_indeksi": 6
+        },
+        {
+          "id": "s07.turkce.u05.k08",
+          "ad": "Dinlediğinden/izlediğinden hareketle söz varlığını geliştirmeye yönelik çözümleme yapabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "T.D.7.18"
+          ],
+          "kazanim_indeksi": 7
+        },
+        {
+          "id": "s07.turkce.u05.k09",
+          "ad": "Dinlediğini/izlediğini özetleyebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "T.D.7.20"
+          ],
+          "kazanim_indeksi": 8
+        },
+        {
+          "id": "s07.turkce.u05.k10",
+          "ad": "Dinlediğini/izlediğini eleştirebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "T.D.7.23"
+          ],
+          "kazanim_indeksi": 9
+        },
+        {
+          "id": "s07.turkce.u05.k11",
+          "ad": "Dinleme/izleme sürecini değerlendirebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "T.D.7.25"
+          ],
+          "kazanim_indeksi": 10
+        },
+        {
+          "id": "s07.turkce.u05.k12",
+          "ad": "Okumada materyal seçimini yönetebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "T.O.7.1"
+          ],
+          "kazanim_indeksi": 11
+        },
+        {
+          "id": "s07.turkce.u05.k13",
+          "ad": "Okumada strateji, yöntem ve teknik seçimlerini yönetebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "T.O.7.2"
+          ],
+          "kazanim_indeksi": 12
+        },
+        {
+          "id": "s07.turkce.u05.k14",
+          "ad": "Metinde geçen anlamını bilmediği söz varlığı unsurlarının anlamını tahmin edebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "T.O.7.4"
+          ],
+          "kazanim_indeksi": 13
+        },
+        {
+          "id": "s07.turkce.u05.k15",
+          "ad": "Metnin yüzey anlamını belirleyebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "T.O.7.5"
+          ],
+          "kazanim_indeksi": 14
+        },
+        {
+          "id": "s07.turkce.u05.k16",
+          "ad": "Basit çıkarımlar yoluyla metnin derin anlamını belirleyebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "T.O.7.7"
+          ],
+          "kazanim_indeksi": 15
+        },
+        {
+          "id": "s07.turkce.u05.k17",
+          "ad": "Üst düzey çıkarımlar yoluyla metnin derin anlamını belirleyebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "T.O.7.8"
+          ],
+          "kazanim_indeksi": 16
+        },
+        {
+          "id": "s07.turkce.u05.k18",
+          "ad": "Metni yorumlayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "T.O.7.11"
+          ],
+          "kazanim_indeksi": 17
+        },
+        {
+          "id": "s07.turkce.u05.k19",
+          "ad": "Metinden hareketle söz varlığını geliştirmeye yönelik çözümleme yapabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "T.O.7.20"
+          ],
+          "kazanim_indeksi": 18
+        },
+        {
+          "id": "s07.turkce.u05.k20",
+          "ad": "Metindeki probleme çözüm üretebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "T.O.7.25"
+          ],
+          "kazanim_indeksi": 19
+        },
+        {
+          "id": "s07.turkce.u05.k21",
+          "ad": "İletişimi sürdürmek amacıyla soru sorabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "T.K.7.4"
+          ],
+          "kazanim_indeksi": 20
+        },
+        {
+          "id": "s07.turkce.u05.k22",
+          "ad": "Konuşmasında karşılaştırma yapabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "T.K.7.11"
+          ],
+          "kazanim_indeksi": 21
+        },
+        {
+          "id": "s07.turkce.u05.k23",
+          "ad": "Sözlü olarak özetleyebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "T.K.7.14"
+          ],
+          "kazanim_indeksi": 22
+        },
+        {
+          "id": "s07.turkce.u05.k24",
+          "ad": "Eleştirisini sözlü olarak ifade edebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "T.K.7.17"
+          ],
+          "kazanim_indeksi": 23
+        },
+        {
+          "id": "s07.turkce.u05.k25",
+          "ad": "Konuşmasında açık ve örtük ifadeleri kullanabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "T.K.7.22"
+          ],
+          "kazanim_indeksi": 24
+        },
+        {
+          "id": "s07.turkce.u05.k26",
+          "ad": "Uygun bağlantı ifadelerini kullanabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "T.K.7.23"
+          ],
+          "kazanim_indeksi": 25
+        },
+        {
+          "id": "s07.turkce.u05.k27",
+          "ad": "Konuşma sürecini değerlendirebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "T.K.7.25"
+          ],
+          "kazanim_indeksi": 26
+        },
+        {
+          "id": "s07.turkce.u05.k28",
+          "ad": "Yazmada strateji, yöntem ve teknik seçimlerini yönetebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "T.Y.7.2"
+          ],
+          "kazanim_indeksi": 27
+        },
+        {
+          "id": "s07.turkce.u05.k29",
+          "ad": "Yazısında içerik ve yapıya yönelik seçimlerini yönetebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "T.Y.7.3"
+          ],
+          "kazanim_indeksi": 28
+        },
+        {
+          "id": "s07.turkce.u05.k30",
+          "ad": "Yorumunu yazılı olarak ifade edebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "T.Y.7.9"
+          ],
+          "kazanim_indeksi": 29
+        },
+        {
+          "id": "s07.turkce.u05.k31",
+          "ad": "Problem çözümüne yönelik yazabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "T.Y.7.14"
+          ],
+          "kazanim_indeksi": 30
+        },
+        {
+          "id": "s07.turkce.u05.k32",
+          "ad": "Yazısını zenginleştirecek biçimde söz varlığını kullanabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "T.Y.7.16"
+          ],
+          "kazanim_indeksi": 31
+        },
+        {
+          "id": "s07.turkce.u05.k33",
+          "ad": "Yazısında açık ve örtük ifadeleri kullanabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "T.Y.7.17"
+          ],
+          "kazanim_indeksi": 32
+        },
+        {
+          "id": "s07.turkce.u05.k34",
+          "ad": "Uygun bağlantı ifadelerini kullanabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "T.Y.7.18"
+          ],
+          "kazanim_indeksi": 33
+        },
+        {
+          "id": "s07.turkce.u05.k35",
+          "ad": "Yazım ve noktalama işaretleriyle ilgili kuralları uygulayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "T.Y.7.19"
+          ],
+          "kazanim_indeksi": 34
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s07.turkce.u05.k01",
+          "to": "s07.turkce.u05.k02",
+          "weight": 0.6
+        },
+        {
+          "from": "s07.turkce.u05.k02",
+          "to": "s07.turkce.u05.k03",
+          "weight": 0.6
+        },
+        {
+          "from": "s07.turkce.u05.k03",
+          "to": "s07.turkce.u05.k04",
+          "weight": 0.6
+        },
+        {
+          "from": "s07.turkce.u05.k04",
+          "to": "s07.turkce.u05.k05",
+          "weight": 0.6
+        },
+        {
+          "from": "s07.turkce.u05.k05",
+          "to": "s07.turkce.u05.k06",
+          "weight": 0.6
+        },
+        {
+          "from": "s07.turkce.u05.k06",
+          "to": "s07.turkce.u05.k07",
+          "weight": 0.6
+        },
+        {
+          "from": "s07.turkce.u05.k07",
+          "to": "s07.turkce.u05.k08",
+          "weight": 0.6
+        },
+        {
+          "from": "s07.turkce.u05.k08",
+          "to": "s07.turkce.u05.k09",
+          "weight": 0.6
+        },
+        {
+          "from": "s07.turkce.u05.k09",
+          "to": "s07.turkce.u05.k10",
+          "weight": 0.6
+        },
+        {
+          "from": "s07.turkce.u05.k10",
+          "to": "s07.turkce.u05.k11",
+          "weight": 0.6
+        },
+        {
+          "from": "s07.turkce.u05.k11",
+          "to": "s07.turkce.u05.k12",
+          "weight": 0.6
+        },
+        {
+          "from": "s07.turkce.u05.k12",
+          "to": "s07.turkce.u05.k13",
+          "weight": 0.6
+        },
+        {
+          "from": "s07.turkce.u05.k13",
+          "to": "s07.turkce.u05.k14",
+          "weight": 0.6
+        },
+        {
+          "from": "s07.turkce.u05.k14",
+          "to": "s07.turkce.u05.k15",
+          "weight": 0.6
+        },
+        {
+          "from": "s07.turkce.u05.k15",
+          "to": "s07.turkce.u05.k16",
+          "weight": 0.6
+        },
+        {
+          "from": "s07.turkce.u05.k16",
+          "to": "s07.turkce.u05.k17",
+          "weight": 0.6
+        },
+        {
+          "from": "s07.turkce.u05.k17",
+          "to": "s07.turkce.u05.k18",
+          "weight": 0.6
+        },
+        {
+          "from": "s07.turkce.u05.k18",
+          "to": "s07.turkce.u05.k19",
+          "weight": 0.6
+        },
+        {
+          "from": "s07.turkce.u05.k19",
+          "to": "s07.turkce.u05.k20",
+          "weight": 0.6
+        },
+        {
+          "from": "s07.turkce.u05.k20",
+          "to": "s07.turkce.u05.k21",
+          "weight": 0.6
+        },
+        {
+          "from": "s07.turkce.u05.k21",
+          "to": "s07.turkce.u05.k22",
+          "weight": 0.6
+        },
+        {
+          "from": "s07.turkce.u05.k22",
+          "to": "s07.turkce.u05.k23",
+          "weight": 0.6
+        },
+        {
+          "from": "s07.turkce.u05.k23",
+          "to": "s07.turkce.u05.k24",
+          "weight": 0.6
+        },
+        {
+          "from": "s07.turkce.u05.k24",
+          "to": "s07.turkce.u05.k25",
+          "weight": 0.6
+        },
+        {
+          "from": "s07.turkce.u05.k25",
+          "to": "s07.turkce.u05.k26",
+          "weight": 0.6
+        },
+        {
+          "from": "s07.turkce.u05.k26",
+          "to": "s07.turkce.u05.k27",
+          "weight": 0.6
+        },
+        {
+          "from": "s07.turkce.u05.k27",
+          "to": "s07.turkce.u05.k28",
+          "weight": 0.6
+        },
+        {
+          "from": "s07.turkce.u05.k28",
+          "to": "s07.turkce.u05.k29",
+          "weight": 0.6
+        },
+        {
+          "from": "s07.turkce.u05.k29",
+          "to": "s07.turkce.u05.k30",
+          "weight": 0.6
+        },
+        {
+          "from": "s07.turkce.u05.k30",
+          "to": "s07.turkce.u05.k31",
+          "weight": 0.6
+        },
+        {
+          "from": "s07.turkce.u05.k31",
+          "to": "s07.turkce.u05.k32",
+          "weight": 0.6
+        },
+        {
+          "from": "s07.turkce.u05.k32",
+          "to": "s07.turkce.u05.k33",
+          "weight": 0.6
+        },
+        {
+          "from": "s07.turkce.u05.k33",
+          "to": "s07.turkce.u05.k34",
+          "weight": 0.6
+        },
+        {
+          "from": "s07.turkce.u05.k34",
+          "to": "s07.turkce.u05.k35",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "T.D.7.2",
+          "metin": "Dinlemede/izlemede strateji, yöntem ve teknik seçimlerini yönetebilme"
+        },
+        {
+          "kod": "T.D.7.4",
+          "metin": "Dinlediğinde/izlediğinde geçen anlamını bilmediği söz varlığı unsurlarının anlamını tahmin edebilme"
+        },
+        {
+          "kod": "T.D.7.5",
+          "metin": "Dinlediğinin/izlediğinin yüzey anlamını belirleyebilme"
+        },
+        {
+          "kod": "T.D.7.6",
+          "metin": "Basit çıkarımlar yoluyla dinlediğinin/izlediğinin derin anlamını belirleyebilme"
+        },
+        {
+          "kod": "T.D.7.7",
+          "metin": "Üst düzey çıkarımlar yoluyla dinlediğinin/izlediğinin derin anlamını belirleyebilme"
+        },
+        {
+          "kod": "T.D.7.8",
+          "metin": "Dinlediklerini/izlediklerini karşılaştırabilme"
+        },
+        {
+          "kod": "T.D.7.17",
+          "metin": "Dinlediğinde/izlediğinde kullanılan ikna tekniklerini belirlemeye yönelik çözümleme yapabilme"
+        },
+        {
+          "kod": "T.D.7.18",
+          "metin": "Dinlediğinden/izlediğinden hareketle söz varlığını geliştirmeye yönelik çözümleme yapabilme"
+        },
+        {
+          "kod": "T.D.7.20",
+          "metin": "Dinlediğini/izlediğini özetleyebilme"
+        },
+        {
+          "kod": "T.D.7.23",
+          "metin": "Dinlediğini/izlediğini eleştirebilme"
+        },
+        {
+          "kod": "T.D.7.25",
+          "metin": "Dinleme/izleme sürecini değerlendirebilme"
+        },
+        {
+          "kod": "T.O.7.1",
+          "metin": "Okumada materyal seçimini yönetebilme"
+        },
+        {
+          "kod": "T.O.7.2",
+          "metin": "Okumada strateji, yöntem ve teknik seçimlerini yönetebilme"
+        },
+        {
+          "kod": "T.O.7.4",
+          "metin": "Metinde geçen anlamını bilmediği söz varlığı unsurlarının anlamını tahmin edebilme"
+        },
+        {
+          "kod": "T.O.7.5",
+          "metin": "Metnin yüzey anlamını belirleyebilme"
+        },
+        {
+          "kod": "T.O.7.7",
+          "metin": "Basit çıkarımlar yoluyla metnin derin anlamını belirleyebilme"
+        },
+        {
+          "kod": "T.O.7.8",
+          "metin": "Üst düzey çıkarımlar yoluyla metnin derin anlamını belirleyebilme"
+        },
+        {
+          "kod": "T.O.7.11",
+          "metin": "Metni yorumlayabilme"
+        },
+        {
+          "kod": "T.O.7.20",
+          "metin": "Metinden hareketle söz varlığını geliştirmeye yönelik çözümleme yapabilme"
+        },
+        {
+          "kod": "T.O.7.25",
+          "metin": "Metindeki probleme çözüm üretebilme"
+        },
+        {
+          "kod": "T.K.7.4",
+          "metin": "İletişimi sürdürmek amacıyla soru sorabilme"
+        },
+        {
+          "kod": "T.K.7.11",
+          "metin": "Konuşmasında karşılaştırma yapabilme"
+        },
+        {
+          "kod": "T.K.7.14",
+          "metin": "Sözlü olarak özetleyebilme"
+        },
+        {
+          "kod": "T.K.7.17",
+          "metin": "Eleştirisini sözlü olarak ifade edebilme"
+        },
+        {
+          "kod": "T.K.7.22",
+          "metin": "Konuşmasında açık ve örtük ifadeleri kullanabilme"
+        },
+        {
+          "kod": "T.K.7.23",
+          "metin": "Uygun bağlantı ifadelerini kullanabilme"
+        },
+        {
+          "kod": "T.K.7.25",
+          "metin": "Konuşma sürecini değerlendirebilme"
+        },
+        {
+          "kod": "T.Y.7.2",
+          "metin": "Yazmada strateji, yöntem ve teknik seçimlerini yönetebilme"
+        },
+        {
+          "kod": "T.Y.7.3",
+          "metin": "Yazısında içerik ve yapıya yönelik seçimlerini yönetebilme"
+        },
+        {
+          "kod": "T.Y.7.9",
+          "metin": "Yorumunu yazılı olarak ifade edebilme"
+        },
+        {
+          "kod": "T.Y.7.14",
+          "metin": "Problem çözümüne yönelik yazabilme"
+        },
+        {
+          "kod": "T.Y.7.16",
+          "metin": "Yazısını zenginleştirecek biçimde söz varlığını kullanabilme"
+        },
+        {
+          "kod": "T.Y.7.17",
+          "metin": "Yazısında açık ve örtük ifadeleri kullanabilme"
+        },
+        {
+          "kod": "T.Y.7.18",
+          "metin": "Uygun bağlantı ifadelerini kullanabilme"
+        },
+        {
+          "kod": "T.Y.7.19",
+          "metin": "Yazım ve noktalama işaretleriyle ilgili kuralları uygulayabilme"
+        }
+      ]
+    },
+    {
+      "id": "s07.turkce.u06",
+      "sira": 6,
+      "ad": "HAK VE SORUMLULUKLAR",
+      "konular": [
+        {
+          "id": "s07.turkce.u06.k01",
+          "ad": "Dinlemede/izlemede materyal seçimini yönetebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "T.D.7.1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s07.turkce.u06.k02",
+          "ad": "Dinlediğinde/izlediğinde geçen anlamını bilmediği söz varlığı unsurlarının anlamını tahmin edebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "T.D.7.4"
+          ],
+          "kazanim_indeksi": 1
+        },
+        {
+          "id": "s07.turkce.u06.k03",
+          "ad": "Dinlediğinin/izlediğinin yüzey anlamını belirleyebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "T.D.7.5"
+          ],
+          "kazanim_indeksi": 2
+        },
+        {
+          "id": "s07.turkce.u06.k04",
+          "ad": "Basit çıkarımlar yoluyla dinlediğinin/izlediğinin derin anlamını belirleyebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "T.D.7.6"
+          ],
+          "kazanim_indeksi": 3
+        },
+        {
+          "id": "s07.turkce.u06.k05",
+          "ad": "Üst düzey çıkarımlar yoluyla dinlediğinin/izlediğinin derin anlamını belirleyebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "T.D.7.7"
+          ],
+          "kazanim_indeksi": 4
+        },
+        {
+          "id": "s07.turkce.u06.k06",
+          "ad": "Bilgilendirici metinde metin yapılarından hareketle önemli bilgileri belirlemeye yönelik çözümleme yapabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "T.D.7.12"
+          ],
+          "kazanim_indeksi": 5
+        },
+        {
+          "id": "s07.turkce.u06.k07",
+          "ad": "Dinlediğinden/izlediğinden hareketle söz varlığını geliştirmeye yönelik çözümleme yapabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "T.D.7.18"
+          ],
+          "kazanim_indeksi": 6
+        },
+        {
+          "id": "s07.turkce.u06.k08",
+          "ad": "Medya içeriğini sorgulayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "T.D.7.22"
+          ],
+          "kazanim_indeksi": 7
+        },
+        {
+          "id": "s07.turkce.u06.k09",
+          "ad": "Dinlediğindeki/izlediğindeki probleme çözüm üretebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "T.D.7.24"
+          ],
+          "kazanim_indeksi": 8
+        },
+        {
+          "id": "s07.turkce.u06.k10",
+          "ad": "Dinleme/izleme sürecini değerlendirebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "T.D.7.25"
+          ],
+          "kazanim_indeksi": 9
+        },
+        {
+          "id": "s07.turkce.u06.k11",
+          "ad": "Metinde geçen anlamını bilmediği söz varlığı unsurlarının anlamını tahmin edebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "T.O.7.4"
+          ],
+          "kazanim_indeksi": 10
+        },
+        {
+          "id": "s07.turkce.u06.k12",
+          "ad": "Metnin yüzey anlamını belirleyebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "T.O.7.5"
+          ],
+          "kazanim_indeksi": 11
+        },
+        {
+          "id": "s07.turkce.u06.k13",
+          "ad": "Basit çıkarımlar yoluyla metnin derin anlamını belirleyebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "T.O.7.7"
+          ],
+          "kazanim_indeksi": 12
+        },
+        {
+          "id": "s07.turkce.u06.k14",
+          "ad": "Üst düzey çıkarımlar yoluyla metnin derin anlamını belirleyebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "T.O.7.8"
+          ],
+          "kazanim_indeksi": 13
+        },
+        {
+          "id": "s07.turkce.u06.k15",
+          "ad": "Bilgilendirici metinde metin yapılarından hareketle önemli bilgileri belirlemeye yönelik çözümleme yapabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "T.O.7.13"
+          ],
+          "kazanim_indeksi": 14
+        },
+        {
+          "id": "s07.turkce.u06.k16",
+          "ad": "Metinden hareketle söz varlığını geliştirmeye yönelik çözümleme yapabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "T.O.7.20"
+          ],
+          "kazanim_indeksi": 15
+        },
+        {
+          "id": "s07.turkce.u06.k17",
+          "ad": "Basılı ve dijital medya metnini sorgulayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "T.O.7.23"
+          ],
+          "kazanim_indeksi": 16
+        },
+        {
+          "id": "s07.turkce.u06.k18",
+          "ad": "Okuma sürecini değerlendirebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "T.O.7.26"
+          ],
+          "kazanim_indeksi": 17
+        },
+        {
+          "id": "s07.turkce.u06.k19",
+          "ad": "Sözlü olarak tartışabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "T.K.7.16"
+          ],
+          "kazanim_indeksi": 18
+        },
+        {
+          "id": "s07.turkce.u06.k20",
+          "ad": "Problem çözümüne yönelik konuşma yapabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "T.K.7.18"
+          ],
+          "kazanim_indeksi": 19
+        },
+        {
+          "id": "s07.turkce.u06.k21",
+          "ad": "Hazırlıklı konuşmasını yapılandırabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "T.K.7.19"
+          ],
+          "kazanim_indeksi": 20
+        },
+        {
+          "id": "s07.turkce.u06.k22",
+          "ad": "Konuşmasını zenginleştirecek biçimde söz varlığını kullanabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "T.K.7.21"
+          ],
+          "kazanim_indeksi": 21
+        },
+        {
+          "id": "s07.turkce.u06.k23",
+          "ad": "Konuşma sürecini değerlendirebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "T.K.7.25"
+          ],
+          "kazanim_indeksi": 22
+        },
+        {
+          "id": "s07.turkce.u06.k24",
+          "ad": "Yazma sürecini yönetebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "T.Y.7.1"
+          ],
+          "kazanim_indeksi": 23
+        },
+        {
+          "id": "s07.turkce.u06.k25",
+          "ad": "Yazılı üretiminde ve yazılı etkileşiminde tartışabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "T.Y.7.12"
+          ],
+          "kazanim_indeksi": 24
+        },
+        {
+          "id": "s07.turkce.u06.k26",
+          "ad": "Yazısını zenginleştirecek biçimde söz varlığını kullanabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "T.Y.7.16"
+          ],
+          "kazanim_indeksi": 25
+        },
+        {
+          "id": "s07.turkce.u06.k27",
+          "ad": "Uygun bağlantı ifadelerini kullanabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "T.Y.7.18"
+          ],
+          "kazanim_indeksi": 26
+        },
+        {
+          "id": "s07.turkce.u06.k28",
+          "ad": "Yazım ve noktalama işaretleriyle ilgili kuralları uygulayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "T.Y.7.19"
+          ],
+          "kazanim_indeksi": 27
+        },
+        {
+          "id": "s07.turkce.u06.k29",
+          "ad": "Yazma sürecini değerlendirebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "T.Y.7.20"
+          ],
+          "kazanim_indeksi": 28
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s07.turkce.u06.k01",
+          "to": "s07.turkce.u06.k02",
+          "weight": 0.6
+        },
+        {
+          "from": "s07.turkce.u06.k02",
+          "to": "s07.turkce.u06.k03",
+          "weight": 0.6
+        },
+        {
+          "from": "s07.turkce.u06.k03",
+          "to": "s07.turkce.u06.k04",
+          "weight": 0.6
+        },
+        {
+          "from": "s07.turkce.u06.k04",
+          "to": "s07.turkce.u06.k05",
+          "weight": 0.6
+        },
+        {
+          "from": "s07.turkce.u06.k05",
+          "to": "s07.turkce.u06.k06",
+          "weight": 0.6
+        },
+        {
+          "from": "s07.turkce.u06.k06",
+          "to": "s07.turkce.u06.k07",
+          "weight": 0.6
+        },
+        {
+          "from": "s07.turkce.u06.k07",
+          "to": "s07.turkce.u06.k08",
+          "weight": 0.6
+        },
+        {
+          "from": "s07.turkce.u06.k08",
+          "to": "s07.turkce.u06.k09",
+          "weight": 0.6
+        },
+        {
+          "from": "s07.turkce.u06.k09",
+          "to": "s07.turkce.u06.k10",
+          "weight": 0.6
+        },
+        {
+          "from": "s07.turkce.u06.k10",
+          "to": "s07.turkce.u06.k11",
+          "weight": 0.6
+        },
+        {
+          "from": "s07.turkce.u06.k11",
+          "to": "s07.turkce.u06.k12",
+          "weight": 0.6
+        },
+        {
+          "from": "s07.turkce.u06.k12",
+          "to": "s07.turkce.u06.k13",
+          "weight": 0.6
+        },
+        {
+          "from": "s07.turkce.u06.k13",
+          "to": "s07.turkce.u06.k14",
+          "weight": 0.6
+        },
+        {
+          "from": "s07.turkce.u06.k14",
+          "to": "s07.turkce.u06.k15",
+          "weight": 0.6
+        },
+        {
+          "from": "s07.turkce.u06.k15",
+          "to": "s07.turkce.u06.k16",
+          "weight": 0.6
+        },
+        {
+          "from": "s07.turkce.u06.k16",
+          "to": "s07.turkce.u06.k17",
+          "weight": 0.6
+        },
+        {
+          "from": "s07.turkce.u06.k17",
+          "to": "s07.turkce.u06.k18",
+          "weight": 0.6
+        },
+        {
+          "from": "s07.turkce.u06.k18",
+          "to": "s07.turkce.u06.k19",
+          "weight": 0.6
+        },
+        {
+          "from": "s07.turkce.u06.k19",
+          "to": "s07.turkce.u06.k20",
+          "weight": 0.6
+        },
+        {
+          "from": "s07.turkce.u06.k20",
+          "to": "s07.turkce.u06.k21",
+          "weight": 0.6
+        },
+        {
+          "from": "s07.turkce.u06.k21",
+          "to": "s07.turkce.u06.k22",
+          "weight": 0.6
+        },
+        {
+          "from": "s07.turkce.u06.k22",
+          "to": "s07.turkce.u06.k23",
+          "weight": 0.6
+        },
+        {
+          "from": "s07.turkce.u06.k23",
+          "to": "s07.turkce.u06.k24",
+          "weight": 0.6
+        },
+        {
+          "from": "s07.turkce.u06.k24",
+          "to": "s07.turkce.u06.k25",
+          "weight": 0.6
+        },
+        {
+          "from": "s07.turkce.u06.k25",
+          "to": "s07.turkce.u06.k26",
+          "weight": 0.6
+        },
+        {
+          "from": "s07.turkce.u06.k26",
+          "to": "s07.turkce.u06.k27",
+          "weight": 0.6
+        },
+        {
+          "from": "s07.turkce.u06.k27",
+          "to": "s07.turkce.u06.k28",
+          "weight": 0.6
+        },
+        {
+          "from": "s07.turkce.u06.k28",
+          "to": "s07.turkce.u06.k29",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "T.D.7.1",
+          "metin": "Dinlemede/izlemede materyal seçimini yönetebilme"
+        },
+        {
+          "kod": "T.D.7.4",
+          "metin": "Dinlediğinde/izlediğinde geçen anlamını bilmediği söz varlığı unsurlarının anlamını tahmin edebilme"
+        },
+        {
+          "kod": "T.D.7.5",
+          "metin": "Dinlediğinin/izlediğinin yüzey anlamını belirleyebilme"
+        },
+        {
+          "kod": "T.D.7.6",
+          "metin": "Basit çıkarımlar yoluyla dinlediğinin/izlediğinin derin anlamını belirleyebilme"
+        },
+        {
+          "kod": "T.D.7.7",
+          "metin": "Üst düzey çıkarımlar yoluyla dinlediğinin/izlediğinin derin anlamını belirleyebilme"
+        },
+        {
+          "kod": "T.D.7.12",
+          "metin": "Bilgilendirici metinde metin yapılarından hareketle önemli bilgileri belirlemeye yönelik çözümleme yapabilme"
+        },
+        {
+          "kod": "T.D.7.18",
+          "metin": "Dinlediğinden/izlediğinden hareketle söz varlığını geliştirmeye yönelik çözümleme yapabilme"
+        },
+        {
+          "kod": "T.D.7.22",
+          "metin": "Medya içeriğini sorgulayabilme"
+        },
+        {
+          "kod": "T.D.7.24",
+          "metin": "Dinlediğindeki/izlediğindeki probleme çözüm üretebilme"
+        },
+        {
+          "kod": "T.D.7.25",
+          "metin": "Dinleme/izleme sürecini değerlendirebilme"
+        },
+        {
+          "kod": "T.O.7.4",
+          "metin": "Metinde geçen anlamını bilmediği söz varlığı unsurlarının anlamını tahmin edebilme"
+        },
+        {
+          "kod": "T.O.7.5",
+          "metin": "Metnin yüzey anlamını belirleyebilme"
+        },
+        {
+          "kod": "T.O.7.7",
+          "metin": "Basit çıkarımlar yoluyla metnin derin anlamını belirleyebilme"
+        },
+        {
+          "kod": "T.O.7.8",
+          "metin": "Üst düzey çıkarımlar yoluyla metnin derin anlamını belirleyebilme"
+        },
+        {
+          "kod": "T.O.7.13",
+          "metin": "Bilgilendirici metinde metin yapılarından hareketle önemli bilgileri belirlemeye yönelik çözümleme yapabilme"
+        },
+        {
+          "kod": "T.O.7.20",
+          "metin": "Metinden hareketle söz varlığını geliştirmeye yönelik çözümleme yapabilme"
+        },
+        {
+          "kod": "T.O.7.23",
+          "metin": "Basılı ve dijital medya metnini sorgulayabilme"
+        },
+        {
+          "kod": "T.O.7.26",
+          "metin": "Okuma sürecini değerlendirebilme"
+        },
+        {
+          "kod": "T.K.7.16",
+          "metin": "Sözlü olarak tartışabilme"
+        },
+        {
+          "kod": "T.K.7.18",
+          "metin": "Problem çözümüne yönelik konuşma yapabilme"
+        },
+        {
+          "kod": "T.K.7.19",
+          "metin": "Hazırlıklı konuşmasını yapılandırabilme"
+        },
+        {
+          "kod": "T.K.7.21",
+          "metin": "Konuşmasını zenginleştirecek biçimde söz varlığını kullanabilme"
+        },
+        {
+          "kod": "T.K.7.25",
+          "metin": "Konuşma sürecini değerlendirebilme"
+        },
+        {
+          "kod": "T.Y.7.1",
+          "metin": "Yazma sürecini yönetebilme"
+        },
+        {
+          "kod": "T.Y.7.12",
+          "metin": "Yazılı üretiminde ve yazılı etkileşiminde tartışabilme"
+        },
+        {
+          "kod": "T.Y.7.16",
+          "metin": "Yazısını zenginleştirecek biçimde söz varlığını kullanabilme"
+        },
+        {
+          "kod": "T.Y.7.18",
+          "metin": "Uygun bağlantı ifadelerini kullanabilme"
+        },
+        {
+          "kod": "T.Y.7.19",
+          "metin": "Yazım ve noktalama işaretleriyle ilgili kuralları uygulayabilme"
+        },
+        {
+          "kod": "T.Y.7.20",
+          "metin": "Yazma sürecini değerlendirebilme"
+        }
+      ]
+    }
+  ],
+  "dis_onkosullar": [
+    {
+      "from": "s06.turkce.u01.k01",
+      "to": "s07.turkce.u01.k01",
+      "weight": 0.65
+    }
+  ],
+  "not": "PDF metniyle eşleştirilen taslak. Konu sırası ve kapsamı öğretmen incelemesi bekliyor."
+}

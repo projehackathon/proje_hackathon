@@ -1,0 +1,84 @@
+{
+  "ozet": "Farklı elementlerin atomları belirli oranlarda bağlanarak bileşik oluşturabilir. Su molekülündeki iki hidrojen ve bir oksijen atomunun sayıca oranı 2’ye 1 olur.",
+  "sorular": [
+    {
+      "soru": "Boşluğu hangi ifade tamamlar? Su molekülündeki iki hidrojen ve bir oksijen atomunun sayıca oranı … olur.",
+      "secenekler": {
+        "a": "1’e 1",
+        "b": "1’e 2",
+        "c": "2’ye 1"
+      },
+      "dogru": "c",
+      "median_time_s": 35,
+      "ipucu": "Önce verilen durumu incele. Konu: Bileşik oluşumu.",
+      "id": "s08.fen.u04.k04.orta.1",
+      "kaynak": "YZ taslağı (kazanım: F.8.4.3.1)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Hangi ifade doğrudur?",
+      "secenekler": {
+        "a": "Farklı elementlerin atomları belirli oranlarda bağlanarak bileşik oluşturabilir.",
+        "b": "Farklı elementlerin atomları belirli oranlarda bağlanarak tek bir element oluşturabilir.",
+        "c": "Farklı elementlerin atomları belirli oranlarda bağlanarak ışık oluşturabilir."
+      },
+      "dogru": "a",
+      "median_time_s": 30,
+      "ipucu": "Seçeneklerde değişen sözcüğe dikkat et.",
+      "id": "s08.fen.u04.k04.orta.2",
+      "kaynak": "YZ taslağı (kazanım: F.8.4.3.1)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bu örnek en çok hangi başlıkla ilgilidir? Su molekülündeki iki hidrojen ve bir oksijen atomunun sayıca oranı 2’ye 1 olur.",
+      "secenekler": {
+        "a": "Asit ve bazların özellikleri",
+        "b": "Kaldırma kuvveti",
+        "c": "Bileşik oluşumu"
+      },
+      "dogru": "c",
+      "median_time_s": 30,
+      "ipucu": "Örneğin hangi kavramı açıkladığını düşün.",
+      "id": "s08.fen.u04.k04.orta.3",
+      "kaynak": "YZ taslağı (kazanım: F.8.4.3.1)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Eksik sözü seç. Farklı elementlerin atomları belirli oranlarda bağlanarak … oluşturabilir.",
+      "secenekler": {
+        "a": "ışık",
+        "b": "tek bir element",
+        "c": "bileşik"
+      },
+      "dogru": "c",
+      "median_time_s": 20,
+      "ipucu": "Özetteki ilk bilgiye bak.",
+      "id": "s08.fen.u04.k04.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: F.8.4.3.1)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Hangi örnek özetteki bilgiye uygundur?",
+      "secenekler": {
+        "a": "Su molekülündeki iki hidrojen ve bir oksijen atomunun sayıca oranı 1’e 2 olur.",
+        "b": "Su molekülündeki iki hidrojen ve bir oksijen atomunun sayıca oranı 2’ye 1 olur.",
+        "c": "Su molekülündeki iki hidrojen ve bir oksijen atomunun sayıca oranı 1’e 1 olur."
+      },
+      "dogru": "b",
+      "median_time_s": 20,
+      "ipucu": "Örnekteki sonucu hatırla.",
+      "id": "s08.fen.u04.k04.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: F.8.4.3.1)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.fen.u04.k04",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "GPT-6",
+  "olusturma": "2026-12-19T16:45:38.742399+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: F.8.4.3.1)",
+  "video": null
+}

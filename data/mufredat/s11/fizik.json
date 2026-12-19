@@ -1,0 +1,832 @@
+{
+  "schema_version": "1.0.0",
+  "sinif": 11,
+  "ders_id": "fizik",
+  "ders_adi": "Fizik",
+  "durum": "taslak_llm",
+  "program": {
+    "ad": "Fizik Dersi Öğretim Programı",
+    "kaynak_url": "https://tymm.meb.gov.tr/assets/pdf/fizik-dersi_20260819_142915_270.pdf"
+  },
+  "uniteler": [
+    {
+      "id": "s11.fizik.u01",
+      "sira": 1,
+      "ad": "KUVVET VE HAREKET",
+      "konular": [
+        {
+          "id": "s11.fizik.u01.k01",
+          "ad": "Serbest düşme hareketi yapan cisimlerin ivmesine yönelik tümevarımsal akıl yürütebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "FİZ.11.1.1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s11.fizik.u01.k02",
+          "ad": "Serbest düşme hareketi ile ilgili kanıt kullanabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "FİZ.11.1.2"
+          ],
+          "kazanim_indeksi": 1
+        },
+        {
+          "id": "s11.fizik.u01.k03",
+          "ad": "İki boyutta sabit ivmeli hareket ile ilgili tümevarımsal akıl yürütebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "FİZ.11.1.3"
+          ],
+          "kazanim_indeksi": 2
+        },
+        {
+          "id": "s11.fizik.u01.k04",
+          "ad": "Newton'ın Hareket Yasaları ile ilgili tümevarımsal akıl yürütebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "FİZ.11.1.4"
+          ],
+          "kazanim_indeksi": 3
+        },
+        {
+          "id": "s11.fizik.u01.k05",
+          "ad": "Newton'ın Hareket Yasalarını serbest cisim diyagramını kullanarak yorumlayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "FİZ.11.1.5"
+          ],
+          "kazanim_indeksi": 4
+        },
+        {
+          "id": "s11.fizik.u01.k06",
+          "ad": "Statik ve kinetik sürtünme kuvvetlerini karşılaştırabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "FİZ.11.1.6"
+          ],
+          "kazanim_indeksi": 5
+        },
+        {
+          "id": "s11.fizik.u01.k07",
+          "ad": "Sürtünme kuvvetinin matematiksel modeline ilişkin tümevarımsal akıl yürütebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "FİZ.11.1.7"
+          ],
+          "kazanim_indeksi": 6
+        },
+        {
+          "id": "s11.fizik.u01.k08",
+          "ad": "Limit hızı etkileyen değişkenler ile ilgili bilimsel çıkarım yapabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "FİZ.11.1.8"
+          ],
+          "kazanim_indeksi": 7
+        },
+        {
+          "id": "s11.fizik.u01.k09",
+          "ad": "Düzgün çembersel hareket yapan cisimlerin yörüngeleri ve hız vektörleri hakkında analojik akıl yürütebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "FİZ.11.1.9"
+          ],
+          "kazanim_indeksi": 8
+        },
+        {
+          "id": "s11.fizik.u01.k10",
+          "ad": "Düzgün çembersel hareketin değişkenleri arasındaki ilişkilerin matematiksel olarak modellenmesine ilişkin tümevarımsal akıl yürütebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "FİZ.11.1.10"
+          ],
+          "kazanim_indeksi": 9
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s11.fizik.u01.k01",
+          "to": "s11.fizik.u01.k02",
+          "weight": 0.6
+        },
+        {
+          "from": "s11.fizik.u01.k02",
+          "to": "s11.fizik.u01.k03",
+          "weight": 0.6
+        },
+        {
+          "from": "s11.fizik.u01.k03",
+          "to": "s11.fizik.u01.k04",
+          "weight": 0.6
+        },
+        {
+          "from": "s11.fizik.u01.k04",
+          "to": "s11.fizik.u01.k05",
+          "weight": 0.6
+        },
+        {
+          "from": "s11.fizik.u01.k05",
+          "to": "s11.fizik.u01.k06",
+          "weight": 0.6
+        },
+        {
+          "from": "s11.fizik.u01.k06",
+          "to": "s11.fizik.u01.k07",
+          "weight": 0.6
+        },
+        {
+          "from": "s11.fizik.u01.k07",
+          "to": "s11.fizik.u01.k08",
+          "weight": 0.6
+        },
+        {
+          "from": "s11.fizik.u01.k08",
+          "to": "s11.fizik.u01.k09",
+          "weight": 0.6
+        },
+        {
+          "from": "s11.fizik.u01.k09",
+          "to": "s11.fizik.u01.k10",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "FİZ.11.1.1",
+          "metin": "Serbest düşme hareketi yapan cisimlerin ivmesine yönelik tümevarımsal akıl yürütebilme"
+        },
+        {
+          "kod": "FİZ.11.1.2",
+          "metin": "Serbest düşme hareketi ile ilgili kanıt kullanabilme"
+        },
+        {
+          "kod": "FİZ.11.1.3",
+          "metin": "İki boyutta sabit ivmeli hareket ile ilgili tümevarımsal akıl yürütebilme"
+        },
+        {
+          "kod": "FİZ.11.1.4",
+          "metin": "Newton'ın Hareket Yasaları ile ilgili tümevarımsal akıl yürütebilme"
+        },
+        {
+          "kod": "FİZ.11.1.5",
+          "metin": "Newton'ın Hareket Yasalarını serbest cisim diyagramını kullanarak yorumlayabilme"
+        },
+        {
+          "kod": "FİZ.11.1.6",
+          "metin": "Statik ve kinetik sürtünme kuvvetlerini karşılaştırabilme"
+        },
+        {
+          "kod": "FİZ.11.1.7",
+          "metin": "Sürtünme kuvvetinin matematiksel modeline ilişkin tümevarımsal akıl yürütebilme"
+        },
+        {
+          "kod": "FİZ.11.1.8",
+          "metin": "Limit hızı etkileyen değişkenler ile ilgili bilimsel çıkarım yapabilme"
+        },
+        {
+          "kod": "FİZ.11.1.9",
+          "metin": "Düzgün çembersel hareket yapan cisimlerin yörüngeleri ve hız vektörleri hakkında analojik akıl yürütebilme"
+        },
+        {
+          "kod": "FİZ.11.1.10",
+          "metin": "Düzgün çembersel hareketin değişkenleri arasındaki ilişkilerin matematiksel olarak modellenmesine ilişkin tümevarımsal akıl yürütebilme"
+        }
+      ]
+    },
+    {
+      "id": "s11.fizik.u02",
+      "sira": 2,
+      "ad": "ELEKTRİK VE MANYETİZMA",
+      "konular": [
+        {
+          "id": "s11.fizik.u02.k01",
+          "ad": "Elektrik yükleri arasındaki elektriksel kuvvetin matematiksel modeline yönelik tümevarımsal akıl yürütebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "FİZ.11.2.1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s11.fizik.u02.k02",
+          "ad": "Elektriksel alanın matematiksel modeline yönelik tümevarımsal akıl yürütebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "FİZ.11.2.2"
+          ],
+          "kazanim_indeksi": 1
+        },
+        {
+          "id": "s11.fizik.u02.k03",
+          "ad": "Faraday kafesi ve Faraday kafesinin kullanım alanları ile ilgili bilgi toplayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "FİZ.11.2.3"
+          ],
+          "kazanim_indeksi": 2
+        },
+        {
+          "id": "s11.fizik.u02.k04",
+          "ad": "Mıknatısların birbiriyle etkileşimine yönelik bilimsel gözlem yapabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "FİZ.11.2.4"
+          ],
+          "kazanim_indeksi": 3
+        },
+        {
+          "id": "s11.fizik.u02.k05",
+          "ad": "Üzerinden akım geçen düz bir iletken telin oluşturduğu manyetik alana ilişkin tümevarımsal akıl yürütebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "FİZ.11.2.5"
+          ],
+          "kazanim_indeksi": 4
+        },
+        {
+          "id": "s11.fizik.u02.k06",
+          "ad": "Akım makarasının merkez ekseninde oluşan manyetik alanın matematiksel modeline ilişkin tümevarımsal akıl yürütebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "FİZ.11.2.6"
+          ],
+          "kazanim_indeksi": 5
+        },
+        {
+          "id": "s11.fizik.u02.k07",
+          "ad": "Elektromıknatısların kullanım alanlarına ilişkin bilgi toplayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "FİZ.11.2.7"
+          ],
+          "kazanim_indeksi": 6
+        },
+        {
+          "id": "s11.fizik.u02.k08",
+          "ad": "Manyetik alanda akım geçen düz bir tele etki eden kuvvete ilişkin matematiksel modele yönelik tümevarımsal akıl yürütebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "FİZ.11.2.8"
+          ],
+          "kazanim_indeksi": 7
+        },
+        {
+          "id": "s11.fizik.u02.k09",
+          "ad": "Manyetik alanda akım geçen düz bir tele etki eden kuvvet ile ilgili deneyimini elektrik motorlarının çalışma prensibine yansıtabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "FİZ.11.2.9"
+          ],
+          "kazanim_indeksi": 8
+        },
+        {
+          "id": "s11.fizik.u02.k10",
+          "ad": "Manyetik akıya etki eden etmenleri çözümleyebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "FİZ.11.2.10"
+          ],
+          "kazanim_indeksi": 9
+        },
+        {
+          "id": "s11.fizik.u02.k11",
+          "ad": "İndüksiyon geriliminin matematiksel modeline ilişkin tümevarımsal akıl yürütebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "FİZ.11.2.11"
+          ],
+          "kazanim_indeksi": 10
+        },
+        {
+          "id": "s11.fizik.u02.k12",
+          "ad": "İndüklenme sonucu oluşan alternatif (değişken) akım hakkında bilimsel çıkarım yapabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "FİZ.11.2.12"
+          ],
+          "kazanim_indeksi": 11
+        },
+        {
+          "id": "s11.fizik.u02.k13",
+          "ad": "Transformatörün yapısı ve kullanım alanlarına yönelik bilimsel çıkarım yapabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "FİZ.11.2.13"
+          ],
+          "kazanim_indeksi": 12
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s11.fizik.u02.k01",
+          "to": "s11.fizik.u02.k02",
+          "weight": 0.6
+        },
+        {
+          "from": "s11.fizik.u02.k02",
+          "to": "s11.fizik.u02.k03",
+          "weight": 0.6
+        },
+        {
+          "from": "s11.fizik.u02.k03",
+          "to": "s11.fizik.u02.k04",
+          "weight": 0.6
+        },
+        {
+          "from": "s11.fizik.u02.k04",
+          "to": "s11.fizik.u02.k05",
+          "weight": 0.6
+        },
+        {
+          "from": "s11.fizik.u02.k05",
+          "to": "s11.fizik.u02.k06",
+          "weight": 0.6
+        },
+        {
+          "from": "s11.fizik.u02.k06",
+          "to": "s11.fizik.u02.k07",
+          "weight": 0.6
+        },
+        {
+          "from": "s11.fizik.u02.k07",
+          "to": "s11.fizik.u02.k08",
+          "weight": 0.6
+        },
+        {
+          "from": "s11.fizik.u02.k08",
+          "to": "s11.fizik.u02.k09",
+          "weight": 0.6
+        },
+        {
+          "from": "s11.fizik.u02.k09",
+          "to": "s11.fizik.u02.k10",
+          "weight": 0.6
+        },
+        {
+          "from": "s11.fizik.u02.k10",
+          "to": "s11.fizik.u02.k11",
+          "weight": 0.6
+        },
+        {
+          "from": "s11.fizik.u02.k11",
+          "to": "s11.fizik.u02.k12",
+          "weight": 0.6
+        },
+        {
+          "from": "s11.fizik.u02.k12",
+          "to": "s11.fizik.u02.k13",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "FİZ.11.2.1",
+          "metin": "Elektrik yükleri arasındaki elektriksel kuvvetin matematiksel modeline yönelik tümevarımsal akıl yürütebilme"
+        },
+        {
+          "kod": "FİZ.11.2.2",
+          "metin": "Elektriksel alanın matematiksel modeline yönelik tümevarımsal akıl yürütebilme"
+        },
+        {
+          "kod": "FİZ.11.2.3",
+          "metin": "Faraday kafesi ve Faraday kafesinin kullanım alanları ile ilgili bilgi toplayabilme"
+        },
+        {
+          "kod": "FİZ.11.2.4",
+          "metin": "Mıknatısların birbiriyle etkileşimine yönelik bilimsel gözlem yapabilme"
+        },
+        {
+          "kod": "FİZ.11.2.5",
+          "metin": "Üzerinden akım geçen düz bir iletken telin oluşturduğu manyetik alana ilişkin tümevarımsal akıl yürütebilme"
+        },
+        {
+          "kod": "FİZ.11.2.6",
+          "metin": "Akım makarasının merkez ekseninde oluşan manyetik alanın matematiksel modeline ilişkin tümevarımsal akıl yürütebilme"
+        },
+        {
+          "kod": "FİZ.11.2.7",
+          "metin": "Elektromıknatısların kullanım alanlarına ilişkin bilgi toplayabilme"
+        },
+        {
+          "kod": "FİZ.11.2.8",
+          "metin": "Manyetik alanda akım geçen düz bir tele etki eden kuvvete ilişkin matematiksel modele yönelik tümevarımsal akıl yürütebilme"
+        },
+        {
+          "kod": "FİZ.11.2.9",
+          "metin": "Manyetik alanda akım geçen düz bir tele etki eden kuvvet ile ilgili deneyimini elektrik motorlarının çalışma prensibine yansıtabilme"
+        },
+        {
+          "kod": "FİZ.11.2.10",
+          "metin": "Manyetik akıya etki eden etmenleri çözümleyebilme"
+        },
+        {
+          "kod": "FİZ.11.2.11",
+          "metin": "İndüksiyon geriliminin matematiksel modeline ilişkin tümevarımsal akıl yürütebilme"
+        },
+        {
+          "kod": "FİZ.11.2.12",
+          "metin": "İndüklenme sonucu oluşan alternatif (değişken) akım hakkında bilimsel çıkarım yapabilme"
+        },
+        {
+          "kod": "FİZ.11.2.13",
+          "metin": "Transformatörün yapısı ve kullanım alanlarına yönelik bilimsel çıkarım yapabilme"
+        }
+      ]
+    },
+    {
+      "id": "s11.fizik.u03",
+      "sira": 3,
+      "ad": "OPTİK",
+      "konular": [
+        {
+          "id": "s11.fizik.u03.k01",
+          "ad": "Işık şiddeti, ışık akısı ve aydınlanma kavramlarına ilişkin bilimsel çıkarım yapabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "FİZ.11.3.1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s11.fizik.u03.k02",
+          "ad": "Düzlem aynaları kullanarak bilimsel model oluşturabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "FİZ.11.3.2"
+          ],
+          "kazanim_indeksi": 1
+        },
+        {
+          "id": "s11.fizik.u03.k03",
+          "ad": "Küresel aynaların özelliklerine ilişkin karşılaştırma yapabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "FİZ.11.3.3"
+          ],
+          "kazanim_indeksi": 2
+        },
+        {
+          "id": "s11.fizik.u03.k04",
+          "ad": "Küresel aynalarda görüntü oluşumu ile ilgili deney yapabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "FİZ.11.3.4"
+          ],
+          "kazanim_indeksi": 3
+        },
+        {
+          "id": "s11.fizik.u03.k05",
+          "ad": "Işığın saydam ortamlardaki davranışını kullanarak deney yapabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "FİZ.11.3.5"
+          ],
+          "kazanim_indeksi": 4
+        },
+        {
+          "id": "s11.fizik.u03.k06",
+          "ad": "Saydam ortamlarda görünür derinliğin, gerçek derinlik ve ortamların ışığı kırma indislerine bağlı olarak değiştiğine ilişkin bilimsel gözlem yapabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "FİZ.11.3.6"
+          ],
+          "kazanim_indeksi": 5
+        },
+        {
+          "id": "s11.fizik.u03.k07",
+          "ad": "Fiber optik malzemelerin yapısı, çalışma prensibi ve kullanım alanlarına ilişkin bilgi toplayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "FİZ.11.3.7"
+          ],
+          "kazanim_indeksi": 6
+        },
+        {
+          "id": "s11.fizik.u03.k08",
+          "ad": "Prizmalar ve prizmalar ile kurulan birleşik sistemlerde ışığın izlediği yola ilişkin tümdengelimsel akıl yürütebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "FİZ.11.3.8"
+          ],
+          "kazanim_indeksi": 7
+        },
+        {
+          "id": "s11.fizik.u03.k09",
+          "ad": "Merceklerin özelliklerine ilişkin karşılaştırma yapabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "FİZ.11.3.9"
+          ],
+          "kazanim_indeksi": 8
+        },
+        {
+          "id": "s11.fizik.u03.k10",
+          "ad": "Merceklerde görüntü oluşumu ile ilgili deney yapabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "FİZ.11.3.10"
+          ],
+          "kazanim_indeksi": 9
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s11.fizik.u03.k01",
+          "to": "s11.fizik.u03.k02",
+          "weight": 0.6
+        },
+        {
+          "from": "s11.fizik.u03.k02",
+          "to": "s11.fizik.u03.k03",
+          "weight": 0.6
+        },
+        {
+          "from": "s11.fizik.u03.k03",
+          "to": "s11.fizik.u03.k04",
+          "weight": 0.6
+        },
+        {
+          "from": "s11.fizik.u03.k04",
+          "to": "s11.fizik.u03.k05",
+          "weight": 0.6
+        },
+        {
+          "from": "s11.fizik.u03.k05",
+          "to": "s11.fizik.u03.k06",
+          "weight": 0.6
+        },
+        {
+          "from": "s11.fizik.u03.k06",
+          "to": "s11.fizik.u03.k07",
+          "weight": 0.6
+        },
+        {
+          "from": "s11.fizik.u03.k07",
+          "to": "s11.fizik.u03.k08",
+          "weight": 0.6
+        },
+        {
+          "from": "s11.fizik.u03.k08",
+          "to": "s11.fizik.u03.k09",
+          "weight": 0.6
+        },
+        {
+          "from": "s11.fizik.u03.k09",
+          "to": "s11.fizik.u03.k10",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "FİZ.11.3.1",
+          "metin": "Işık şiddeti, ışık akısı ve aydınlanma kavramlarına ilişkin bilimsel çıkarım yapabilme"
+        },
+        {
+          "kod": "FİZ.11.3.2",
+          "metin": "Düzlem aynaları kullanarak bilimsel model oluşturabilme"
+        },
+        {
+          "kod": "FİZ.11.3.3",
+          "metin": "Küresel aynaların özelliklerine ilişkin karşılaştırma yapabilme"
+        },
+        {
+          "kod": "FİZ.11.3.4",
+          "metin": "Küresel aynalarda görüntü oluşumu ile ilgili deney yapabilme"
+        },
+        {
+          "kod": "FİZ.11.3.5",
+          "metin": "Işığın saydam ortamlardaki davranışını kullanarak deney yapabilme"
+        },
+        {
+          "kod": "FİZ.11.3.6",
+          "metin": "Saydam ortamlarda görünür derinliğin, gerçek derinlik ve ortamların ışığı kırma indislerine bağlı olarak değiştiğine ilişkin bilimsel gözlem yapabilme"
+        },
+        {
+          "kod": "FİZ.11.3.7",
+          "metin": "Fiber optik malzemelerin yapısı, çalışma prensibi ve kullanım alanlarına ilişkin bilgi toplayabilme"
+        },
+        {
+          "kod": "FİZ.11.3.8",
+          "metin": "Prizmalar ve prizmalar ile kurulan birleşik sistemlerde ışığın izlediği yola ilişkin tümdengelimsel akıl yürütebilme"
+        },
+        {
+          "kod": "FİZ.11.3.9",
+          "metin": "Merceklerin özelliklerine ilişkin karşılaştırma yapabilme"
+        },
+        {
+          "kod": "FİZ.11.3.10",
+          "metin": "Merceklerde görüntü oluşumu ile ilgili deney yapabilme"
+        }
+      ]
+    }
+  ],
+  "dis_onkosullar": [
+    {
+      "from": "s10.fizik.u01.k01",
+      "to": "s11.fizik.u01.k01",
+      "weight": 0.65
+    }
+  ],
+  "zorunlu": false,
+  "not": "PDF metniyle eşleştirilen taslak. Konu sırası ve kapsamı öğretmen incelemesi bekliyor."
+}

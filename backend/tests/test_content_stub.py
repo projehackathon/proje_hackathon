@@ -10,7 +10,7 @@ ROOT = Path(__file__).resolve().parents[2]
 SCHEMA = json.loads((ROOT / "contracts" / "curriculum.schema.json").read_text(encoding="utf-8"))
 ICERIK = Draft202012Validator({"$ref": "#/$defs/icerik", "$defs": SCHEMA["$defs"]})
 DERS = json.loads((ROOT / "data" / "mufredat" / "s08" / "fen.json").read_text(encoding="utf-8"))
-UNITE = DERS["uniteler"][0]
+UNITE = next(u for u in DERS["uniteler"] if u["id"] == "s08.fen.u03")
 
 
 def node(nid):
@@ -31,7 +31,11 @@ def test_existing_content_is_ready():
     check(out)
 
 
-def test_missing_content_never_empty():
+def test_missing_content_never_empty(monkeypatch, tmp_path):
+    # Demo büyüdükçe örnek konular da hazır olabilir. Boş bir dizinde yedeği sına.
+    monkeypatch.setattr("app.content.ICERIK_DIR", tmp_path / "demo")
+    monkeypatch.setattr("app.content.cache.CACHE_DIR", tmp_path / "cache")
+    monkeypatch.delenv("LLM_API_KEY", raising=False)
     out = get_content(node("s08.fen.u03.k12"), DERS, UNITE)
     assert out["durum"] in ("yedek", "uretiliyor")
     check(out)

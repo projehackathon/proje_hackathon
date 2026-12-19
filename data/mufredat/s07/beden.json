@@ -1,0 +1,381 @@
+{
+  "schema_version": "1.0.0",
+  "sinif": 7,
+  "ders_id": "beden",
+  "ders_adi": "Beden Eğitimi ve Spor",
+  "durum": "taslak_llm",
+  "program": {
+    "ad": "Beden Eğitimi ve Spor Dersi Öğretim Programı",
+    "kaynak_url": "https://tymm.meb.gov.tr/assets/pdf/beden-egitimi-ve-spor-tegm.pdf"
+  },
+  "uniteler": [
+    {
+      "id": "s07.beden.u01",
+      "sira": 1,
+      "ad": "PERFORMANSLA İLGILI FIZIKSEL UYGUNLUK",
+      "konular": [
+        {
+          "id": "s07.beden.u01.k01",
+          "ad": "Egzersiz ve beslenme ilişkisini yorumlayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "BES.7.1.1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s07.beden.u01.k02",
+          "ad": "Performansla ilgili fiziksel uygunluğu sağlayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "BES.7.1.2"
+          ],
+          "kazanim_indeksi": 1
+        },
+        {
+          "id": "s07.beden.u01.k03",
+          "ad": "Egzersiz ve beslenme konusunda medyada yer alan kaynakların güvenirliğini sorgulayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "BES.7.1.3"
+          ],
+          "kazanim_indeksi": 2
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s07.beden.u01.k01",
+          "to": "s07.beden.u01.k02",
+          "weight": 0.6
+        },
+        {
+          "from": "s07.beden.u01.k02",
+          "to": "s07.beden.u01.k03",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "BES.7.1.1",
+          "metin": "Egzersiz ve beslenme ilişkisini yorumlayabilme"
+        },
+        {
+          "kod": "BES.7.1.2",
+          "metin": "Performansla ilgili fiziksel uygunluğu sağlayabilme"
+        },
+        {
+          "kod": "BES.7.1.3",
+          "metin": "Egzersiz ve beslenme konusunda medyada yer alan kaynakların güvenirliğini sorgulayabilme"
+        }
+      ]
+    },
+    {
+      "id": "s07.beden.u02",
+      "sira": 2,
+      "ad": "FILE VE DUVAR OYUNLARI",
+      "konular": [
+        {
+          "id": "s07.beden.u02.k01",
+          "ad": "File ve duvar oyunlarına ilişkin hareket kavramlarını uygulayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "BES.7.2.1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s07.beden.u02.k02",
+          "ad": "File ve duvar oyunlarına ilişkin hareket becerilerini sergileyebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "BES.7.2.2"
+          ],
+          "kazanim_indeksi": 1
+        },
+        {
+          "id": "s07.beden.u02.k03",
+          "ad": "File ve duvar oyunlarına ilişkin taktik ve strateji geliştirebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "BES.7.2.3"
+          ],
+          "kazanim_indeksi": 2
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s07.beden.u02.k01",
+          "to": "s07.beden.u02.k02",
+          "weight": 0.6
+        },
+        {
+          "from": "s07.beden.u02.k02",
+          "to": "s07.beden.u02.k03",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "BES.7.2.1",
+          "metin": "File ve duvar oyunlarına ilişkin hareket kavramlarını uygulayabilme"
+        },
+        {
+          "kod": "BES.7.2.2",
+          "metin": "File ve duvar oyunlarına ilişkin hareket becerilerini sergileyebilme"
+        },
+        {
+          "kod": "BES.7.2.3",
+          "metin": "File ve duvar oyunlarına ilişkin taktik ve strateji geliştirebilme"
+        }
+      ]
+    },
+    {
+      "id": "s07.beden.u03",
+      "sira": 3,
+      "ad": "AÇIK ALAN VE MACERA ETKINLIKLERI",
+      "konular": [
+        {
+          "id": "s07.beden.u03.k01",
+          "ad": "Açık alan ve macera etkinliklerinde güvenli ortam oluşturabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "BES.7.3.1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s07.beden.u03.k02",
+          "ad": "Açık alan ve macera etkinliklerine ilişkin hareket becerilerini sergileyebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "BES.7.3.2"
+          ],
+          "kazanim_indeksi": 1
+        },
+        {
+          "id": "s07.beden.u03.k03",
+          "ad": "Açık alan ve macera etkinliklerinde grup liderliği sergileyebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "BES.7.3.3"
+          ],
+          "kazanim_indeksi": 2
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s07.beden.u03.k01",
+          "to": "s07.beden.u03.k02",
+          "weight": 0.6
+        },
+        {
+          "from": "s07.beden.u03.k02",
+          "to": "s07.beden.u03.k03",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "BES.7.3.1",
+          "metin": "Açık alan ve macera etkinliklerinde güvenli ortam oluşturabilme"
+        },
+        {
+          "kod": "BES.7.3.2",
+          "metin": "Açık alan ve macera etkinliklerine ilişkin hareket becerilerini sergileyebilme"
+        },
+        {
+          "kod": "BES.7.3.3",
+          "metin": "Açık alan ve macera etkinliklerinde grup liderliği sergileyebilme"
+        }
+      ]
+    },
+    {
+      "id": "s07.beden.u04",
+      "sira": 4,
+      "ad": "KÜLTÜREL BIRIKIMLERIMIZ VE OYUN",
+      "konular": [
+        {
+          "id": "s07.beden.u04.k01",
+          "ad": "Halk oyununa ilişkin hareket örüntülerini sergileyebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "BES.7.4.2"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s07.beden.u04.k02",
+          "ad": "Geleneksel oyunlara ilişkin hareket becerilerini sergileyebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "BES.7.4.3"
+          ],
+          "kazanim_indeksi": 1
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s07.beden.u04.k01",
+          "to": "s07.beden.u04.k02",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "BES.7.4.2",
+          "metin": "Halk oyununa ilişkin hareket örüntülerini sergileyebilme"
+        },
+        {
+          "kod": "BES.7.4.3",
+          "metin": "Geleneksel oyunlara ilişkin hareket becerilerini sergileyebilme"
+        }
+      ]
+    },
+    {
+      "id": "s07.beden.u05",
+      "sira": 5,
+      "ad": "HÜCUM OYUNLARI",
+      "konular": [
+        {
+          "id": "s07.beden.u05.k01",
+          "ad": "Hücum oyunlarına ilişkin hareket kavramlarını uygulayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "BES.7.5.1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s07.beden.u05.k02",
+          "ad": "Hücum oyunlarına ilişkin hareket becerilerini sergileyebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "BES.7.5.2"
+          ],
+          "kazanim_indeksi": 1
+        },
+        {
+          "id": "s07.beden.u05.k03",
+          "ad": "Hücum oyunlarına ilişkin farklı zorluk seviyelerinde taktik ve strateji geliştirebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "BES.7.5.3"
+          ],
+          "kazanim_indeksi": 2
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s07.beden.u05.k01",
+          "to": "s07.beden.u05.k02",
+          "weight": 0.6
+        },
+        {
+          "from": "s07.beden.u05.k02",
+          "to": "s07.beden.u05.k03",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "BES.7.5.1",
+          "metin": "Hücum oyunlarına ilişkin hareket kavramlarını uygulayabilme"
+        },
+        {
+          "kod": "BES.7.5.2",
+          "metin": "Hücum oyunlarına ilişkin hareket becerilerini sergileyebilme"
+        },
+        {
+          "kod": "BES.7.5.3",
+          "metin": "Hücum oyunlarına ilişkin farklı zorluk seviyelerinde taktik ve strateji geliştirebilme"
+        }
+      ]
+    }
+  ],
+  "dis_onkosullar": [],
+  "not": "PDF metniyle eşleştirilen taslak. Konu sırası ve kapsamı öğretmen incelemesi bekliyor."
+}

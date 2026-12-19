@@ -1,0 +1,322 @@
+{
+  "schema_version": "1.0.0",
+  "sinif": 9,
+  "ders_id": "muzik",
+  "ders_adi": "Müzik",
+  "durum": "taslak_llm",
+  "program": {
+    "ad": "Müzik Dersi Öğretim Programı",
+    "kaynak_url": "https://tymm.meb.gov.tr/assets/pdf/muzik-dersi-ogretim-programi.pdf"
+  },
+  "uniteler": [
+    {
+      "id": "s09.muzik.u01",
+      "sira": 1,
+      "ad": "MÜZİK DİLİ",
+      "konular": [
+        {
+          "id": "s09.muzik.u01.k01",
+          "ad": "İstiklal Marşı’nı müziksel söyleyebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "MÜZ.9.1.1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s09.muzik.u01.k02",
+          "ad": "Temel müzik yazı ve işaretlerini sınıflandırabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "MÜZ.9.1.2"
+          ],
+          "kazanim_indeksi": 1
+        },
+        {
+          "id": "s09.muzik.u01.k03",
+          "ad": "Müzikte iki vuruşlu ölçü türlerini karşılaştırabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "MÜZ.9.1.3"
+          ],
+          "kazanim_indeksi": 2
+        },
+        {
+          "id": "s09.muzik.u01.k04",
+          "ad": "Müzikte tonal yapıyı çözümleyebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "MÜZ.9.1.4"
+          ],
+          "kazanim_indeksi": 3
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s09.muzik.u01.k01",
+          "to": "s09.muzik.u01.k02",
+          "weight": 0.6
+        },
+        {
+          "from": "s09.muzik.u01.k02",
+          "to": "s09.muzik.u01.k03",
+          "weight": 0.6
+        },
+        {
+          "from": "s09.muzik.u01.k03",
+          "to": "s09.muzik.u01.k04",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "MÜZ.9.1.1",
+          "metin": "İstiklal Marşı’nı müziksel söyleyebilme"
+        },
+        {
+          "kod": "MÜZ.9.1.2",
+          "metin": "Temel müzik yazı ve işaretlerini sınıflandırabilme"
+        },
+        {
+          "kod": "MÜZ.9.1.3",
+          "metin": "Müzikte iki vuruşlu ölçü türlerini karşılaştırabilme"
+        },
+        {
+          "kod": "MÜZ.9.1.4",
+          "metin": "Müzikte tonal yapıyı çözümleyebilme"
+        }
+      ]
+    },
+    {
+      "id": "s09.muzik.u02",
+      "sira": 2,
+      "ad": "MÜZİK KÜLTÜRÜ",
+      "konular": [
+        {
+          "id": "s09.muzik.u02.k01",
+          "ad": "Müziğin tarihsel gelişimini çözümleyebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "MÜZ.9.2.1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s09.muzik.u02.k02",
+          "ad": "Türk müziğine ait eserleri müziksel dinleyebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "MÜZ.9.2.2"
+          ],
+          "kazanim_indeksi": 1
+        },
+        {
+          "id": "s09.muzik.u02.k03",
+          "ad": "Batı müziğine ait eserleri müziksel dinleyebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "MÜZ.9.2.3"
+          ],
+          "kazanim_indeksi": 2
+        },
+        {
+          "id": "s09.muzik.u02.k04",
+          "ad": "Atatürk’ün güzel sanatlar içinde müziğe verdiği yeri ve önemi özetleyebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "MÜZ.9.2.4"
+          ],
+          "kazanim_indeksi": 3
+        },
+        {
+          "id": "s09.muzik.u02.k05",
+          "ad": "Marşları, şarkıları ve türküleri müziksel söyleyebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "MÜZ.9.2.5"
+          ],
+          "kazanim_indeksi": 4
+        },
+        {
+          "id": "s09.muzik.u02.k06",
+          "ad": "Yaşanılan şehrin müzik etkinliklerini gözlemleyebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "MÜZ.9.2.6"
+          ],
+          "kazanim_indeksi": 5
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s09.muzik.u02.k01",
+          "to": "s09.muzik.u02.k02",
+          "weight": 0.6
+        },
+        {
+          "from": "s09.muzik.u02.k02",
+          "to": "s09.muzik.u02.k03",
+          "weight": 0.6
+        },
+        {
+          "from": "s09.muzik.u02.k03",
+          "to": "s09.muzik.u02.k04",
+          "weight": 0.6
+        },
+        {
+          "from": "s09.muzik.u02.k04",
+          "to": "s09.muzik.u02.k05",
+          "weight": 0.6
+        },
+        {
+          "from": "s09.muzik.u02.k05",
+          "to": "s09.muzik.u02.k06",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "MÜZ.9.2.1",
+          "metin": "Müziğin tarihsel gelişimini çözümleyebilme"
+        },
+        {
+          "kod": "MÜZ.9.2.2",
+          "metin": "Türk müziğine ait eserleri müziksel dinleyebilme"
+        },
+        {
+          "kod": "MÜZ.9.2.3",
+          "metin": "Batı müziğine ait eserleri müziksel dinleyebilme"
+        },
+        {
+          "kod": "MÜZ.9.2.4",
+          "metin": "Atatürk’ün güzel sanatlar içinde müziğe verdiği yeri ve önemi özetleyebilme"
+        },
+        {
+          "kod": "MÜZ.9.2.5",
+          "metin": "Marşları, şarkıları ve türküleri müziksel söyleyebilme"
+        },
+        {
+          "kod": "MÜZ.9.2.6",
+          "metin": "Yaşanılan şehrin müzik etkinliklerini gözlemleyebilme"
+        }
+      ]
+    },
+    {
+      "id": "s09.muzik.u03",
+      "sira": 3,
+      "ad": "MÜZİKSEL TASARIM",
+      "konular": [
+        {
+          "id": "s09.muzik.u03.k01",
+          "ad": "İki vuruşlu ölçü türlerinde ritim eşliği yaratabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "MÜZ.9.3.1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s09.muzik.u03.k02",
+          "ad": "Türkülere konu olan yaşanmış hikâyeleri yorumlayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "MÜZ.9.3.2"
+          ],
+          "kazanim_indeksi": 1
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s09.muzik.u03.k01",
+          "to": "s09.muzik.u03.k02",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "MÜZ.9.3.1",
+          "metin": "İki vuruşlu ölçü türlerinde ritim eşliği yaratabilme"
+        },
+        {
+          "kod": "MÜZ.9.3.2",
+          "metin": "Türkülere konu olan yaşanmış hikâyeleri yorumlayabilme"
+        }
+      ]
+    }
+  ],
+  "dis_onkosullar": [],
+  "zorunlu": false,
+  "not": "PDF metniyle eşleştirilen taslak. Konu sırası ve kapsamı öğretmen incelemesi bekliyor."
+}

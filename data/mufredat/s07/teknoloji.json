@@ -1,0 +1,637 @@
+{
+  "schema_version": "1.0.0",
+  "sinif": 7,
+  "ders_id": "teknoloji",
+  "ders_adi": "Teknoloji ve Tasarım",
+  "durum": "taslak_llm",
+  "program": {
+    "ad": "Teknoloji ve Tasarım Dersi Öğretim Programı",
+    "kaynak_url": "https://tymm.meb.gov.tr/assets/pdf/teknoloji-ve-tasarim-dersi_20260902_110033_392.pdf"
+  },
+  "uniteler": [
+    {
+      "id": "s07.teknoloji.u01",
+      "sira": 1,
+      "ad": "TEKNOLOJİ VE TASARIM ÖĞRENİYORUM",
+      "konular": [
+        {
+          "id": "s07.teknoloji.u01.k01",
+          "ad": "Teknoloji ve tasarım ile ilişkili kavramları sorgulayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TT.7.1.1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s07.teknoloji.u01.k02",
+          "ad": "Teknoloji ve tasarım arasındaki ilişkiyi çözümleyebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TT.7.1.2"
+          ],
+          "kazanim_indeksi": 1
+        },
+        {
+          "id": "s07.teknoloji.u01.k03",
+          "ad": "Teknoloji ve tasarım ürünlerini karşılaştırabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TT.7.1.3"
+          ],
+          "kazanim_indeksi": 2
+        },
+        {
+          "id": "s07.teknoloji.u01.k04",
+          "ad": "Çevresindeki teknoloji ve tasarım gelişmelerini değerlendirebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TT.7.1.4"
+          ],
+          "kazanim_indeksi": 3
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s07.teknoloji.u01.k01",
+          "to": "s07.teknoloji.u01.k02",
+          "weight": 0.6
+        },
+        {
+          "from": "s07.teknoloji.u01.k02",
+          "to": "s07.teknoloji.u01.k03",
+          "weight": 0.6
+        },
+        {
+          "from": "s07.teknoloji.u01.k03",
+          "to": "s07.teknoloji.u01.k04",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "TT.7.1.1",
+          "metin": "Teknoloji ve tasarım ile ilişkili kavramları sorgulayabilme"
+        },
+        {
+          "kod": "TT.7.1.2",
+          "metin": "Teknoloji ve tasarım arasındaki ilişkiyi çözümleyebilme"
+        },
+        {
+          "kod": "TT.7.1.3",
+          "metin": "Teknoloji ve tasarım ürünlerini karşılaştırabilme"
+        },
+        {
+          "kod": "TT.7.1.4",
+          "metin": "Çevresindeki teknoloji ve tasarım gelişmelerini değerlendirebilme"
+        }
+      ]
+    },
+    {
+      "id": "s07.teknoloji.u02",
+      "sira": 2,
+      "ad": "TEMEL TASARIM",
+      "konular": [
+        {
+          "id": "s07.teknoloji.u02.k01",
+          "ad": "Bir ürün veya eser üzerinde sanat-tasarım eleman ve ilkelerini algılayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TT.7.2.1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s07.teknoloji.u02.k02",
+          "ad": "Çevresindeki bir ürünü veya eseri yeniden yorumlayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TT.7.2.2"
+          ],
+          "kazanim_indeksi": 1
+        },
+        {
+          "id": "s07.teknoloji.u02.k03",
+          "ad": "Sanat-tasarım eleman ve ilkelerini kullanarak analoji yapabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TT.7.2.3"
+          ],
+          "kazanim_indeksi": 2
+        },
+        {
+          "id": "s07.teknoloji.u02.k04",
+          "ad": "Sanat-tasarım eleman ve ilkelerini kullanarak özgün bir tasarım oluşturabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TT.7.2.4"
+          ],
+          "kazanim_indeksi": 3
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s07.teknoloji.u02.k01",
+          "to": "s07.teknoloji.u02.k02",
+          "weight": 0.6
+        },
+        {
+          "from": "s07.teknoloji.u02.k02",
+          "to": "s07.teknoloji.u02.k03",
+          "weight": 0.6
+        },
+        {
+          "from": "s07.teknoloji.u02.k03",
+          "to": "s07.teknoloji.u02.k04",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "TT.7.2.1",
+          "metin": "Bir ürün veya eser üzerinde sanat-tasarım eleman ve ilkelerini algılayabilme"
+        },
+        {
+          "kod": "TT.7.2.2",
+          "metin": "Çevresindeki bir ürünü veya eseri yeniden yorumlayabilme"
+        },
+        {
+          "kod": "TT.7.2.3",
+          "metin": "Sanat-tasarım eleman ve ilkelerini kullanarak analoji yapabilme"
+        },
+        {
+          "kod": "TT.7.2.4",
+          "metin": "Sanat-tasarım eleman ve ilkelerini kullanarak özgün bir tasarım oluşturabilme"
+        }
+      ]
+    },
+    {
+      "id": "s07.teknoloji.u03",
+      "sira": 3,
+      "ad": "TASARIM ODAKLI SÜREÇ",
+      "konular": [
+        {
+          "id": "s07.teknoloji.u03.k01",
+          "ad": "Tasarım problemlerini çözümleyebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TT.7.3.1"
+          ],
+          "kazanim_indeksi": 0
+        }
+      ],
+      "onkosullar": [],
+      "kazanimlar": [
+        {
+          "kod": "TT.7.3.1",
+          "metin": "Tasarım problemlerini çözümleyebilme"
+        }
+      ]
+    },
+    {
+      "id": "s07.teknoloji.u04",
+      "sira": 4,
+      "ad": "BİLGİSAYAR DESTEKLİ TASARIM",
+      "konular": [
+        {
+          "id": "s07.teknoloji.u04.k01",
+          "ad": "Tasarım problemini çözmek için ürün oluşturabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TT.7.4.1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s07.teknoloji.u04.k02",
+          "ad": "Yapılan tasarımı paylaşmak için çoklu ortam sunusu hazırlayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TT.7.4.2"
+          ],
+          "kazanim_indeksi": 1
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s07.teknoloji.u04.k01",
+          "to": "s07.teknoloji.u04.k02",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "TT.7.4.1",
+          "metin": "Tasarım problemini çözmek için ürün oluşturabilme"
+        },
+        {
+          "kod": "TT.7.4.2",
+          "metin": "Yapılan tasarımı paylaşmak için çoklu ortam sunusu hazırlayabilme"
+        }
+      ]
+    },
+    {
+      "id": "s07.teknoloji.u05",
+      "sira": 5,
+      "ad": "MİMARİ TASARIM",
+      "konular": [
+        {
+          "id": "s07.teknoloji.u05.k01",
+          "ad": "İşlevsel özelliklerin mimari tasarımda yapısal farklılıklara yol açtığını algılayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TT.7.5.2"
+          ],
+          "kazanim_indeksi": 0
+        }
+      ],
+      "onkosullar": [],
+      "kazanimlar": [
+        {
+          "kod": "TT.7.5.2",
+          "metin": "İşlevsel özelliklerin mimari tasarımda yapısal farklılıklara yol açtığını algılayabilme"
+        }
+      ]
+    },
+    {
+      "id": "s07.teknoloji.u06",
+      "sira": 6,
+      "ad": "DOĞADAN TASARIMA",
+      "konular": [
+        {
+          "id": "s07.teknoloji.u06.k01",
+          "ad": "Canlılar ve doğal yapıların yapısal, biçimsel ve görsel özelliklerini sanatsal gözlemleyebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TT.7.6.1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s07.teknoloji.u06.k02",
+          "ad": "Gündelik hayatında var olan bir problemi çözebilmek",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TT.7.6.2"
+          ],
+          "kazanim_indeksi": 1
+        },
+        {
+          "id": "s07.teknoloji.u06.k03",
+          "ad": "Gündelik hayatında var olan bir problemin çözümünde biyotaklit yaklaşımını kullanarak ürün oluşturabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TT.7.6.3"
+          ],
+          "kazanim_indeksi": 2
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s07.teknoloji.u06.k01",
+          "to": "s07.teknoloji.u06.k02",
+          "weight": 0.6
+        },
+        {
+          "from": "s07.teknoloji.u06.k02",
+          "to": "s07.teknoloji.u06.k03",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "TT.7.6.1",
+          "metin": "Canlılar ve doğal yapıların yapısal, biçimsel ve görsel özelliklerini sanatsal gözlemleyebilme"
+        },
+        {
+          "kod": "TT.7.6.2",
+          "metin": "Gündelik hayatında var olan bir problemi çözebilmek"
+        },
+        {
+          "kod": "TT.7.6.3",
+          "metin": "Gündelik hayatında var olan bir problemin çözümünde biyotaklit yaklaşımını kullanarak ürün oluşturabilme"
+        }
+      ]
+    },
+    {
+      "id": "s07.teknoloji.u07",
+      "sira": 7,
+      "ad": "ENERJİNİN DÖNÜŞÜMÜ VE TASARIM",
+      "konular": [
+        {
+          "id": "s07.teknoloji.u07.k01",
+          "ad": "Enerji kavramı, enerji kaynakları, türleri ve dönüşümleri hakkında bilgi toplayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TT.7.7.1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s07.teknoloji.u07.k02",
+          "ad": "Enerjinin dönüşümünün ve korunumunun doğa ve insan hayatına etkisi üzerine tümevarımsal akıl yürütebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TT.7.7.2"
+          ],
+          "kazanim_indeksi": 1
+        },
+        {
+          "id": "s07.teknoloji.u07.k03",
+          "ad": "Yenilenebilir ve yenilenemez enerji kaynaklarını sınıflandırabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TT.7.7.3"
+          ],
+          "kazanim_indeksi": 2
+        },
+        {
+          "id": "s07.teknoloji.u07.k04",
+          "ad": "Yenilenemez enerji kaynakları kullanımının dünyaya etkisini gözleme dayalı tahmin edebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TT.7.7.4"
+          ],
+          "kazanim_indeksi": 3
+        },
+        {
+          "id": "s07.teknoloji.u07.k05",
+          "ad": "Yenilenebilir enerji kaynakları kullanılarak enerji elde edilebilen bir ürün taslağı oluşturabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TT.7.7.5"
+          ],
+          "kazanim_indeksi": 4
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s07.teknoloji.u07.k01",
+          "to": "s07.teknoloji.u07.k02",
+          "weight": 0.6
+        },
+        {
+          "from": "s07.teknoloji.u07.k02",
+          "to": "s07.teknoloji.u07.k03",
+          "weight": 0.6
+        },
+        {
+          "from": "s07.teknoloji.u07.k03",
+          "to": "s07.teknoloji.u07.k04",
+          "weight": 0.6
+        },
+        {
+          "from": "s07.teknoloji.u07.k04",
+          "to": "s07.teknoloji.u07.k05",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "TT.7.7.1",
+          "metin": "Enerji kavramı, enerji kaynakları, türleri ve dönüşümleri hakkında bilgi toplayabilme"
+        },
+        {
+          "kod": "TT.7.7.2",
+          "metin": "Enerjinin dönüşümünün ve korunumunun doğa ve insan hayatına etkisi üzerine tümevarımsal akıl yürütebilme"
+        },
+        {
+          "kod": "TT.7.7.3",
+          "metin": "Yenilenebilir ve yenilenemez enerji kaynaklarını sınıflandırabilme"
+        },
+        {
+          "kod": "TT.7.7.4",
+          "metin": "Yenilenemez enerji kaynakları kullanımının dünyaya etkisini gözleme dayalı tahmin edebilme"
+        },
+        {
+          "kod": "TT.7.7.5",
+          "metin": "Yenilenebilir enerji kaynakları kullanılarak enerji elde edilebilen bir ürün taslağı oluşturabilme"
+        }
+      ]
+    },
+    {
+      "id": "s07.teknoloji.u08",
+      "sira": 8,
+      "ad": "BÜTÜNLEŞİK ÖĞRENME: STEAM",
+      "konular": [
+        {
+          "id": "s07.teknoloji.u08.k01",
+          "ad": "STEAM’i oluşturan disiplinler ile alt bileşenlerinin ne olduğunu sorgulayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TT.7.8.1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s07.teknoloji.u08.k02",
+          "ad": "STEAM disiplinlerinin arasındaki ilişkiyi gözlemleyebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TT.7.8.2"
+          ],
+          "kazanim_indeksi": 1
+        },
+        {
+          "id": "s07.teknoloji.u08.k03",
+          "ad": "Proje türlerini karşılaştırabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TT.7.8.3"
+          ],
+          "kazanim_indeksi": 2
+        },
+        {
+          "id": "s07.teknoloji.u08.k04",
+          "ad": "STEAM yaklaşımına göre problem çözebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TT.7.8.4"
+          ],
+          "kazanim_indeksi": 3
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s07.teknoloji.u08.k01",
+          "to": "s07.teknoloji.u08.k02",
+          "weight": 0.6
+        },
+        {
+          "from": "s07.teknoloji.u08.k02",
+          "to": "s07.teknoloji.u08.k03",
+          "weight": 0.6
+        },
+        {
+          "from": "s07.teknoloji.u08.k03",
+          "to": "s07.teknoloji.u08.k04",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "TT.7.8.1",
+          "metin": "STEAM’i oluşturan disiplinler ile alt bileşenlerinin ne olduğunu sorgulayabilme"
+        },
+        {
+          "kod": "TT.7.8.2",
+          "metin": "STEAM disiplinlerinin arasındaki ilişkiyi gözlemleyebilme"
+        },
+        {
+          "kod": "TT.7.8.3",
+          "metin": "Proje türlerini karşılaştırabilme"
+        },
+        {
+          "kod": "TT.7.8.4",
+          "metin": "STEAM yaklaşımına göre problem çözebilme"
+        }
+      ]
+    }
+  ],
+  "dis_onkosullar": [],
+  "not": "PDF metniyle eşleştirilen taslak. Konu sırası ve kapsamı öğretmen incelemesi bekliyor."
+}

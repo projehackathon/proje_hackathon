@@ -1,0 +1,84 @@
+{
+  "ozet": "Kâğıt, metal ve camı türlerine göre ayırmak geri dönüşümü kolaylaştırır. Temiz bir cam kavanoz uygun toplama noktasında cam kutusuna bırakılır.",
+  "sorular": [
+    {
+      "soru": "Boşluğu hangi ifade tamamlar? Temiz bir cam kavanoz uygun toplama noktasında … kutusuna bırakılır.",
+      "secenekler": {
+        "a": "tekstil",
+        "b": "kâğıt",
+        "c": "cam"
+      },
+      "dogru": "c",
+      "median_time_s": 35,
+      "ipucu": "Önce verilen durumu incele. Konu: Atıkların ayrılması.",
+      "id": "s08.fen.u06.k10.orta.1",
+      "kaynak": "YZ taslağı (kazanım: F.8.6.4.3)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Hangi ifade doğrudur?",
+      "secenekler": {
+        "a": "Kâğıt, metal ve camı türlerine göre ayırmak geri dönüşümü imkânsız kılar.",
+        "b": "Kâğıt, metal ve camı türlerine göre ayırmak geri dönüşümü gereksiz kılar.",
+        "c": "Kâğıt, metal ve camı türlerine göre ayırmak geri dönüşümü kolaylaştırır."
+      },
+      "dogru": "c",
+      "median_time_s": 30,
+      "ipucu": "Seçeneklerde değişen sözcüğe dikkat et.",
+      "id": "s08.fen.u06.k10.orta.2",
+      "kaynak": "YZ taslağı (kazanım: F.8.6.4.3)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bu örnek en çok hangi başlıkla ilgilidir? Temiz bir cam kavanoz uygun toplama noktasında cam kutusuna bırakılır.",
+      "secenekler": {
+        "a": "Tasarruf projesi",
+        "b": "Elektriklenme çeşitleri",
+        "c": "Atıkların ayrılması"
+      },
+      "dogru": "c",
+      "median_time_s": 30,
+      "ipucu": "Örneğin hangi kavramı açıkladığını düşün.",
+      "id": "s08.fen.u06.k10.orta.3",
+      "kaynak": "YZ taslağı (kazanım: F.8.6.4.3)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Eksik sözü seç. Kâğıt, metal ve camı türlerine göre ayırmak geri dönüşümü ….",
+      "secenekler": {
+        "a": "kolaylaştırır",
+        "b": "imkânsız kılar",
+        "c": "gereksiz kılar"
+      },
+      "dogru": "a",
+      "median_time_s": 20,
+      "ipucu": "Özetteki ilk bilgiye bak.",
+      "id": "s08.fen.u06.k10.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: F.8.6.4.3)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Hangi örnek özetteki bilgiye uygundur?",
+      "secenekler": {
+        "a": "Temiz bir cam kavanoz uygun toplama noktasında tekstil kutusuna bırakılır.",
+        "b": "Temiz bir cam kavanoz uygun toplama noktasında cam kutusuna bırakılır.",
+        "c": "Temiz bir cam kavanoz uygun toplama noktasında kâğıt kutusuna bırakılır."
+      },
+      "dogru": "b",
+      "median_time_s": 20,
+      "ipucu": "Örnekteki sonucu hatırla.",
+      "id": "s08.fen.u06.k10.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: F.8.6.4.3)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.fen.u06.k10",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "GPT-6",
+  "olusturma": "2026-12-19T16:45:38.782103+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: F.8.6.4.3)",
+  "video": null
+}

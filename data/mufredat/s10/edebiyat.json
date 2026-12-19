@@ -1,0 +1,1557 @@
+{
+  "schema_version": "1.0.0",
+  "sinif": 10,
+  "ders_id": "edebiyat",
+  "ders_adi": "Türk Dili ve Edebiyatı",
+  "durum": "taslak_llm",
+  "program": {
+    "ad": "Türk Dili ve Edebiyatı Dersi Öğretim Programı",
+    "kaynak_url": "https://tymm.meb.gov.tr/assets/pdf/turk-dili-ve-edebiyati-dersi_20260819_143230_512.pdf"
+  },
+  "uniteler": [
+    {
+      "id": "s10.edebiyat.u01",
+      "sira": 1,
+      "ad": "SÖZÜN EZGİSİ",
+      "konular": [
+        {
+          "id": "s10.edebiyat.u01.k01",
+          "ad": "“Sözün Ezgisi” temasında ele alınan metinlerde dinleme/izlemeyi yönetebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TDE1.1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s10.edebiyat.u01.k02",
+          "ad": "“Sözün Ezgisi” temasında ele alınan metinlerde anlam oluşturabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TDE1.2"
+          ],
+          "kazanim_indeksi": 1
+        },
+        {
+          "id": "s10.edebiyat.u01.k03",
+          "ad": "“Sözün Ezgisi” temasında ele alınan metinleri çözümleyebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TDE1.3"
+          ],
+          "kazanim_indeksi": 2
+        },
+        {
+          "id": "s10.edebiyat.u01.k04",
+          "ad": "“Sözün Ezgisi” temasında ele alınan metinlere yönelik dinleme/izleme sürecini değerlendirebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TDE1.4"
+          ],
+          "kazanim_indeksi": 3
+        },
+        {
+          "id": "s10.edebiyat.u01.k05",
+          "ad": "“Sözün Ezgisi” temasında ele alınan metinlerde okumayı yönetebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TDE2.1"
+          ],
+          "kazanim_indeksi": 4
+        },
+        {
+          "id": "s10.edebiyat.u01.k06",
+          "ad": "“Sözün Ezgisi” temasında ele alınan metinlerde anlam oluşturabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TDE2.2"
+          ],
+          "kazanim_indeksi": 5
+        },
+        {
+          "id": "s10.edebiyat.u01.k07",
+          "ad": "“Sözün Ezgisi” temasında ele alınan metinleri çözümleyebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TDE2.3"
+          ],
+          "kazanim_indeksi": 6
+        },
+        {
+          "id": "s10.edebiyat.u01.k08",
+          "ad": "“Sözün Ezgisi” temasında ele alınan metinlere yönelik okuma sürecini değerlendirebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TDE2.4"
+          ],
+          "kazanim_indeksi": 7
+        },
+        {
+          "id": "s10.edebiyat.u01.k09",
+          "ad": "Belirlenen bir tema çerçevesinde seçtiği şiirlerden oluşan bir şiir dinletisi hazırlama ve sunma sürecini yönetebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TDE3.1"
+          ],
+          "kazanim_indeksi": 8
+        },
+        {
+          "id": "s10.edebiyat.u01.k10",
+          "ad": "Seçtiği şiirleri etkili ve güzel bir biçimde sunmak için şiir dinletisinin içeriğini oluşturabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TDE3.2"
+          ],
+          "kazanim_indeksi": 9
+        },
+        {
+          "id": "s10.edebiyat.u01.k11",
+          "ad": "Seçilen şiirleri etkili ve güzel bir biçimde sunabilmek",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TDE3.3"
+          ],
+          "kazanim_indeksi": 10
+        },
+        {
+          "id": "s10.edebiyat.u01.k12",
+          "ad": "Gerçekleştirilen şiir dinletisine yönelik süreci değerlendirebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TDE3.4"
+          ],
+          "kazanim_indeksi": 11
+        },
+        {
+          "id": "s10.edebiyat.u01.k13",
+          "ad": "Dinlediği/izlediği metni film şeridi hâline getireceği yazma sürecini yönetebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TDE4.1"
+          ],
+          "kazanim_indeksi": 12
+        },
+        {
+          "id": "s10.edebiyat.u01.k14",
+          "ad": "Dinlediği/izlediği metni film şeridi hâline getireceği yazısına içerik oluşturabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TDE4.2"
+          ],
+          "kazanim_indeksi": 13
+        },
+        {
+          "id": "s10.edebiyat.u01.k15",
+          "ad": "Film şeridi hâline getirdiği yazısını düzenlerken kural uygulayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TDE4.3"
+          ],
+          "kazanim_indeksi": 14
+        },
+        {
+          "id": "s10.edebiyat.u01.k16",
+          "ad": "Film şeridi hâline getirdiği yazısına yönelik yazma sürecini değerlendirebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TDE4.4"
+          ],
+          "kazanim_indeksi": 15
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s10.edebiyat.u01.k01",
+          "to": "s10.edebiyat.u01.k02",
+          "weight": 0.6
+        },
+        {
+          "from": "s10.edebiyat.u01.k02",
+          "to": "s10.edebiyat.u01.k03",
+          "weight": 0.6
+        },
+        {
+          "from": "s10.edebiyat.u01.k03",
+          "to": "s10.edebiyat.u01.k04",
+          "weight": 0.6
+        },
+        {
+          "from": "s10.edebiyat.u01.k04",
+          "to": "s10.edebiyat.u01.k05",
+          "weight": 0.6
+        },
+        {
+          "from": "s10.edebiyat.u01.k05",
+          "to": "s10.edebiyat.u01.k06",
+          "weight": 0.6
+        },
+        {
+          "from": "s10.edebiyat.u01.k06",
+          "to": "s10.edebiyat.u01.k07",
+          "weight": 0.6
+        },
+        {
+          "from": "s10.edebiyat.u01.k07",
+          "to": "s10.edebiyat.u01.k08",
+          "weight": 0.6
+        },
+        {
+          "from": "s10.edebiyat.u01.k08",
+          "to": "s10.edebiyat.u01.k09",
+          "weight": 0.6
+        },
+        {
+          "from": "s10.edebiyat.u01.k09",
+          "to": "s10.edebiyat.u01.k10",
+          "weight": 0.6
+        },
+        {
+          "from": "s10.edebiyat.u01.k10",
+          "to": "s10.edebiyat.u01.k11",
+          "weight": 0.6
+        },
+        {
+          "from": "s10.edebiyat.u01.k11",
+          "to": "s10.edebiyat.u01.k12",
+          "weight": 0.6
+        },
+        {
+          "from": "s10.edebiyat.u01.k12",
+          "to": "s10.edebiyat.u01.k13",
+          "weight": 0.6
+        },
+        {
+          "from": "s10.edebiyat.u01.k13",
+          "to": "s10.edebiyat.u01.k14",
+          "weight": 0.6
+        },
+        {
+          "from": "s10.edebiyat.u01.k14",
+          "to": "s10.edebiyat.u01.k15",
+          "weight": 0.6
+        },
+        {
+          "from": "s10.edebiyat.u01.k15",
+          "to": "s10.edebiyat.u01.k16",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "TDE1.1",
+          "metin": "“Sözün Ezgisi” temasında ele alınan metinlerde dinleme/izlemeyi yönetebilme"
+        },
+        {
+          "kod": "TDE1.2",
+          "metin": "“Sözün Ezgisi” temasında ele alınan metinlerde anlam oluşturabilme"
+        },
+        {
+          "kod": "TDE1.3",
+          "metin": "“Sözün Ezgisi” temasında ele alınan metinleri çözümleyebilme"
+        },
+        {
+          "kod": "TDE1.4",
+          "metin": "“Sözün Ezgisi” temasında ele alınan metinlere yönelik dinleme/izleme sürecini değerlendirebilme"
+        },
+        {
+          "kod": "TDE2.1",
+          "metin": "“Sözün Ezgisi” temasında ele alınan metinlerde okumayı yönetebilme"
+        },
+        {
+          "kod": "TDE2.2",
+          "metin": "“Sözün Ezgisi” temasında ele alınan metinlerde anlam oluşturabilme"
+        },
+        {
+          "kod": "TDE2.3",
+          "metin": "“Sözün Ezgisi” temasında ele alınan metinleri çözümleyebilme"
+        },
+        {
+          "kod": "TDE2.4",
+          "metin": "“Sözün Ezgisi” temasında ele alınan metinlere yönelik okuma sürecini değerlendirebilme"
+        },
+        {
+          "kod": "TDE3.1",
+          "metin": "Belirlenen bir tema çerçevesinde seçtiği şiirlerden oluşan bir şiir dinletisi hazırlama ve sunma sürecini yönetebilme"
+        },
+        {
+          "kod": "TDE3.2",
+          "metin": "Seçtiği şiirleri etkili ve güzel bir biçimde sunmak için şiir dinletisinin içeriğini oluşturabilme"
+        },
+        {
+          "kod": "TDE3.3",
+          "metin": "Seçilen şiirleri etkili ve güzel bir biçimde sunabilmek"
+        },
+        {
+          "kod": "TDE3.4",
+          "metin": "Gerçekleştirilen şiir dinletisine yönelik süreci değerlendirebilme"
+        },
+        {
+          "kod": "TDE4.1",
+          "metin": "Dinlediği/izlediği metni film şeridi hâline getireceği yazma sürecini yönetebilme"
+        },
+        {
+          "kod": "TDE4.2",
+          "metin": "Dinlediği/izlediği metni film şeridi hâline getireceği yazısına içerik oluşturabilme"
+        },
+        {
+          "kod": "TDE4.3",
+          "metin": "Film şeridi hâline getirdiği yazısını düzenlerken kural uygulayabilme"
+        },
+        {
+          "kod": "TDE4.4",
+          "metin": "Film şeridi hâline getirdiği yazısına yönelik yazma sürecini değerlendirebilme"
+        }
+      ]
+    },
+    {
+      "id": "s10.edebiyat.u02",
+      "sira": 2,
+      "ad": "KELİMELERİN RİTMİ",
+      "konular": [
+        {
+          "id": "s10.edebiyat.u02.k01",
+          "ad": "“Kelimelerin Ritmi” temasında ele alınan metinlerde dinleme/izlemeyi yönetebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TDE1.1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s10.edebiyat.u02.k02",
+          "ad": "“Kelimelerin Ritmi” temasında ele alınan metinlerde anlam oluşturabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TDE1.2"
+          ],
+          "kazanim_indeksi": 1
+        },
+        {
+          "id": "s10.edebiyat.u02.k03",
+          "ad": "“Kelimelerin Ritmi” temasında ele alınan metinleri çözümleyebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TDE1.3"
+          ],
+          "kazanim_indeksi": 2
+        },
+        {
+          "id": "s10.edebiyat.u02.k04",
+          "ad": "“Kelimelerin Ritmi” temasında ele alınan metinlere yönelik dinleme/izleme sürecini değerlendirebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TDE1.4"
+          ],
+          "kazanim_indeksi": 3
+        },
+        {
+          "id": "s10.edebiyat.u02.k05",
+          "ad": "“Kelimelerin Ritmi” temasında ele alınan metinlerde okumayı yönetebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TDE2.1"
+          ],
+          "kazanim_indeksi": 4
+        },
+        {
+          "id": "s10.edebiyat.u02.k06",
+          "ad": "“Kelimelerin Ritmi” temasında ele alınan metinlerde anlam oluşturabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TDE2.2"
+          ],
+          "kazanim_indeksi": 5
+        },
+        {
+          "id": "s10.edebiyat.u02.k07",
+          "ad": "“Kelimelerin Ritmi” temasında ele alınan metinleri çözümleyebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TDE2.3"
+          ],
+          "kazanim_indeksi": 6
+        },
+        {
+          "id": "s10.edebiyat.u02.k08",
+          "ad": "“Kelimelerin Ritmi” temasında ele alınan metinlere yönelik okuma sürecini değerlendirebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TDE2.4"
+          ],
+          "kazanim_indeksi": 7
+        },
+        {
+          "id": "s10.edebiyat.u02.k09",
+          "ad": "Dilin ritimle ilişkili estetik yönünü kullanarak edebiyat alanında iz bırakmış şahsiyetlerin edebî yönünü yansıtan bir podcast (sesli blog) hazırlama sürecini yönetebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TDE3.1"
+          ],
+          "kazanim_indeksi": 8
+        },
+        {
+          "id": "s10.edebiyat.u02.k10",
+          "ad": "Dilin ritimle ilişkili estetik yönünü kullanarak edebiyat alanında iz bırakmış şahsiyetlerin edebî yönünü yansıtan bir podcast hazırlamak için gerekli içeriği oluşturabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TDE3.2"
+          ],
+          "kazanim_indeksi": 9
+        },
+        {
+          "id": "s10.edebiyat.u02.k11",
+          "ad": "Hazırlanan podcastleri sunarken kural uygulayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TDE3.3"
+          ],
+          "kazanim_indeksi": 10
+        },
+        {
+          "id": "s10.edebiyat.u02.k12",
+          "ad": "Hazırlanan podcastlere yönelik süreci değerlendirebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TDE3.4"
+          ],
+          "kazanim_indeksi": 11
+        },
+        {
+          "id": "s10.edebiyat.u02.k13",
+          "ad": "Bilgilendirici bir metni edebî metne dönüştüreceği yazma sürecini yönetebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TDE4.1"
+          ],
+          "kazanim_indeksi": 12
+        },
+        {
+          "id": "s10.edebiyat.u02.k14",
+          "ad": "Bilgilendirici bir metni edebî metne dönüştüreceği yazısına içerik oluşturabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TDE4.2"
+          ],
+          "kazanim_indeksi": 13
+        },
+        {
+          "id": "s10.edebiyat.u02.k15",
+          "ad": "Edebî metne dönüştürdüğü yazısında kural uygulayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TDE4.3"
+          ],
+          "kazanim_indeksi": 14
+        },
+        {
+          "id": "s10.edebiyat.u02.k16",
+          "ad": "Edebî metne dönüştürdüğü yazısına yönelik yazma sürecini değerlendirebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TDE4.4"
+          ],
+          "kazanim_indeksi": 15
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s10.edebiyat.u02.k01",
+          "to": "s10.edebiyat.u02.k02",
+          "weight": 0.6
+        },
+        {
+          "from": "s10.edebiyat.u02.k02",
+          "to": "s10.edebiyat.u02.k03",
+          "weight": 0.6
+        },
+        {
+          "from": "s10.edebiyat.u02.k03",
+          "to": "s10.edebiyat.u02.k04",
+          "weight": 0.6
+        },
+        {
+          "from": "s10.edebiyat.u02.k04",
+          "to": "s10.edebiyat.u02.k05",
+          "weight": 0.6
+        },
+        {
+          "from": "s10.edebiyat.u02.k05",
+          "to": "s10.edebiyat.u02.k06",
+          "weight": 0.6
+        },
+        {
+          "from": "s10.edebiyat.u02.k06",
+          "to": "s10.edebiyat.u02.k07",
+          "weight": 0.6
+        },
+        {
+          "from": "s10.edebiyat.u02.k07",
+          "to": "s10.edebiyat.u02.k08",
+          "weight": 0.6
+        },
+        {
+          "from": "s10.edebiyat.u02.k08",
+          "to": "s10.edebiyat.u02.k09",
+          "weight": 0.6
+        },
+        {
+          "from": "s10.edebiyat.u02.k09",
+          "to": "s10.edebiyat.u02.k10",
+          "weight": 0.6
+        },
+        {
+          "from": "s10.edebiyat.u02.k10",
+          "to": "s10.edebiyat.u02.k11",
+          "weight": 0.6
+        },
+        {
+          "from": "s10.edebiyat.u02.k11",
+          "to": "s10.edebiyat.u02.k12",
+          "weight": 0.6
+        },
+        {
+          "from": "s10.edebiyat.u02.k12",
+          "to": "s10.edebiyat.u02.k13",
+          "weight": 0.6
+        },
+        {
+          "from": "s10.edebiyat.u02.k13",
+          "to": "s10.edebiyat.u02.k14",
+          "weight": 0.6
+        },
+        {
+          "from": "s10.edebiyat.u02.k14",
+          "to": "s10.edebiyat.u02.k15",
+          "weight": 0.6
+        },
+        {
+          "from": "s10.edebiyat.u02.k15",
+          "to": "s10.edebiyat.u02.k16",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "TDE1.1",
+          "metin": "“Kelimelerin Ritmi” temasında ele alınan metinlerde dinleme/izlemeyi yönetebilme"
+        },
+        {
+          "kod": "TDE1.2",
+          "metin": "“Kelimelerin Ritmi” temasında ele alınan metinlerde anlam oluşturabilme"
+        },
+        {
+          "kod": "TDE1.3",
+          "metin": "“Kelimelerin Ritmi” temasında ele alınan metinleri çözümleyebilme"
+        },
+        {
+          "kod": "TDE1.4",
+          "metin": "“Kelimelerin Ritmi” temasında ele alınan metinlere yönelik dinleme/izleme sürecini değerlendirebilme"
+        },
+        {
+          "kod": "TDE2.1",
+          "metin": "“Kelimelerin Ritmi” temasında ele alınan metinlerde okumayı yönetebilme"
+        },
+        {
+          "kod": "TDE2.2",
+          "metin": "“Kelimelerin Ritmi” temasında ele alınan metinlerde anlam oluşturabilme"
+        },
+        {
+          "kod": "TDE2.3",
+          "metin": "“Kelimelerin Ritmi” temasında ele alınan metinleri çözümleyebilme"
+        },
+        {
+          "kod": "TDE2.4",
+          "metin": "“Kelimelerin Ritmi” temasında ele alınan metinlere yönelik okuma sürecini değerlendirebilme"
+        },
+        {
+          "kod": "TDE3.1",
+          "metin": "Dilin ritimle ilişkili estetik yönünü kullanarak edebiyat alanında iz bırakmış şahsiyetlerin edebî yönünü yansıtan bir podcast (sesli blog) hazırlama sürecini yönetebilme"
+        },
+        {
+          "kod": "TDE3.2",
+          "metin": "Dilin ritimle ilişkili estetik yönünü kullanarak edebiyat alanında iz bırakmış şahsiyetlerin edebî yönünü yansıtan bir podcast hazırlamak için gerekli içeriği oluşturabilme"
+        },
+        {
+          "kod": "TDE3.3",
+          "metin": "Hazırlanan podcastleri sunarken kural uygulayabilme"
+        },
+        {
+          "kod": "TDE3.4",
+          "metin": "Hazırlanan podcastlere yönelik süreci değerlendirebilme"
+        },
+        {
+          "kod": "TDE4.1",
+          "metin": "Bilgilendirici bir metni edebî metne dönüştüreceği yazma sürecini yönetebilme"
+        },
+        {
+          "kod": "TDE4.2",
+          "metin": "Bilgilendirici bir metni edebî metne dönüştüreceği yazısına içerik oluşturabilme"
+        },
+        {
+          "kod": "TDE4.3",
+          "metin": "Edebî metne dönüştürdüğü yazısında kural uygulayabilme"
+        },
+        {
+          "kod": "TDE4.4",
+          "metin": "Edebî metne dönüştürdüğü yazısına yönelik yazma sürecini değerlendirebilme"
+        }
+      ]
+    },
+    {
+      "id": "s10.edebiyat.u03",
+      "sira": 3,
+      "ad": "DÜNDEN BUGÜNE",
+      "konular": [
+        {
+          "id": "s10.edebiyat.u03.k01",
+          "ad": "“Dünden Bugüne” temasında ele alınan metinlerde dinleme/izlemeyi yönetebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TDE1.1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s10.edebiyat.u03.k02",
+          "ad": "“Dünden Bugüne” temasında ele alınan metinlerde anlam oluşturabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TDE1.2"
+          ],
+          "kazanim_indeksi": 1
+        },
+        {
+          "id": "s10.edebiyat.u03.k03",
+          "ad": "“Dünden Bugüne” temasında ele alınan metinleri çözümleyebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TDE1.3"
+          ],
+          "kazanim_indeksi": 2
+        },
+        {
+          "id": "s10.edebiyat.u03.k04",
+          "ad": "“Dünden Bugüne” temasında ele alınan metinlere yönelik dinleme/izleme sürecini değerlendirebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TDE1.4"
+          ],
+          "kazanim_indeksi": 3
+        },
+        {
+          "id": "s10.edebiyat.u03.k05",
+          "ad": "“Dünden Bugüne” temasında ele alınan metinlerde okumayı yönetebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TDE2.1"
+          ],
+          "kazanim_indeksi": 4
+        },
+        {
+          "id": "s10.edebiyat.u03.k06",
+          "ad": "“Dünden Bugüne” temasında ele alınan metinlerde anlam oluşturabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TDE2.2"
+          ],
+          "kazanim_indeksi": 5
+        },
+        {
+          "id": "s10.edebiyat.u03.k07",
+          "ad": "“Dünden Bugüne” temasında ele alınan metinleri çözümleyebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TDE2.3"
+          ],
+          "kazanim_indeksi": 6
+        },
+        {
+          "id": "s10.edebiyat.u03.k08",
+          "ad": "“Dünden Bugüne” temasında ele alınan metinlere yönelik okuma sürecini değerlendirebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TDE2.4"
+          ],
+          "kazanim_indeksi": 7
+        },
+        {
+          "id": "s10.edebiyat.u03.k09",
+          "ad": "Türk destanlarıyla ilgili hazırladığı konuşmasında konuşmayı yönetebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TDE3.1"
+          ],
+          "kazanim_indeksi": 8
+        },
+        {
+          "id": "s10.edebiyat.u03.k10",
+          "ad": "Türk destanlarıyla ilgili hazırladığı konuşmasında türe özgü içerik oluşturabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TDE3.2"
+          ],
+          "kazanim_indeksi": 9
+        },
+        {
+          "id": "s10.edebiyat.u03.k11",
+          "ad": "Türk destanlarıyla ilgili hazırladığı konuşmasında kural uygulayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TDE3.3"
+          ],
+          "kazanim_indeksi": 10
+        },
+        {
+          "id": "s10.edebiyat.u03.k12",
+          "ad": "Türk destanlarıyla ilgili hazırladığı konuşmasına yönelik süreci değerlendirebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TDE3.4"
+          ],
+          "kazanim_indeksi": 11
+        },
+        {
+          "id": "s10.edebiyat.u03.k13",
+          "ad": "Fabl türünün özelliklerine uygun olarak oluşturduğu metinlerde yazmayı yönetebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TDE4.1"
+          ],
+          "kazanim_indeksi": 12
+        },
+        {
+          "id": "s10.edebiyat.u03.k14",
+          "ad": "Fabl türünün özelliklerine uygun olarak oluşturduğu metinlerde içerik oluşturabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TDE4.2"
+          ],
+          "kazanim_indeksi": 13
+        },
+        {
+          "id": "s10.edebiyat.u03.k15",
+          "ad": "Fabl türünün özelliklerine uygun olarak oluşturduğu metinlerde kural uygulayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TDE4.3"
+          ],
+          "kazanim_indeksi": 14
+        },
+        {
+          "id": "s10.edebiyat.u03.k16",
+          "ad": "Fabl türünün özelliklerine uygun olarak oluşturduğu metinlere yönelik yazma sürecini değerlendirebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TDE4.4"
+          ],
+          "kazanim_indeksi": 15
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s10.edebiyat.u03.k01",
+          "to": "s10.edebiyat.u03.k02",
+          "weight": 0.6
+        },
+        {
+          "from": "s10.edebiyat.u03.k02",
+          "to": "s10.edebiyat.u03.k03",
+          "weight": 0.6
+        },
+        {
+          "from": "s10.edebiyat.u03.k03",
+          "to": "s10.edebiyat.u03.k04",
+          "weight": 0.6
+        },
+        {
+          "from": "s10.edebiyat.u03.k04",
+          "to": "s10.edebiyat.u03.k05",
+          "weight": 0.6
+        },
+        {
+          "from": "s10.edebiyat.u03.k05",
+          "to": "s10.edebiyat.u03.k06",
+          "weight": 0.6
+        },
+        {
+          "from": "s10.edebiyat.u03.k06",
+          "to": "s10.edebiyat.u03.k07",
+          "weight": 0.6
+        },
+        {
+          "from": "s10.edebiyat.u03.k07",
+          "to": "s10.edebiyat.u03.k08",
+          "weight": 0.6
+        },
+        {
+          "from": "s10.edebiyat.u03.k08",
+          "to": "s10.edebiyat.u03.k09",
+          "weight": 0.6
+        },
+        {
+          "from": "s10.edebiyat.u03.k09",
+          "to": "s10.edebiyat.u03.k10",
+          "weight": 0.6
+        },
+        {
+          "from": "s10.edebiyat.u03.k10",
+          "to": "s10.edebiyat.u03.k11",
+          "weight": 0.6
+        },
+        {
+          "from": "s10.edebiyat.u03.k11",
+          "to": "s10.edebiyat.u03.k12",
+          "weight": 0.6
+        },
+        {
+          "from": "s10.edebiyat.u03.k12",
+          "to": "s10.edebiyat.u03.k13",
+          "weight": 0.6
+        },
+        {
+          "from": "s10.edebiyat.u03.k13",
+          "to": "s10.edebiyat.u03.k14",
+          "weight": 0.6
+        },
+        {
+          "from": "s10.edebiyat.u03.k14",
+          "to": "s10.edebiyat.u03.k15",
+          "weight": 0.6
+        },
+        {
+          "from": "s10.edebiyat.u03.k15",
+          "to": "s10.edebiyat.u03.k16",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "TDE1.1",
+          "metin": "“Dünden Bugüne” temasında ele alınan metinlerde dinleme/izlemeyi yönetebilme"
+        },
+        {
+          "kod": "TDE1.2",
+          "metin": "“Dünden Bugüne” temasında ele alınan metinlerde anlam oluşturabilme"
+        },
+        {
+          "kod": "TDE1.3",
+          "metin": "“Dünden Bugüne” temasında ele alınan metinleri çözümleyebilme"
+        },
+        {
+          "kod": "TDE1.4",
+          "metin": "“Dünden Bugüne” temasında ele alınan metinlere yönelik dinleme/izleme sürecini değerlendirebilme"
+        },
+        {
+          "kod": "TDE2.1",
+          "metin": "“Dünden Bugüne” temasında ele alınan metinlerde okumayı yönetebilme"
+        },
+        {
+          "kod": "TDE2.2",
+          "metin": "“Dünden Bugüne” temasında ele alınan metinlerde anlam oluşturabilme"
+        },
+        {
+          "kod": "TDE2.3",
+          "metin": "“Dünden Bugüne” temasında ele alınan metinleri çözümleyebilme"
+        },
+        {
+          "kod": "TDE2.4",
+          "metin": "“Dünden Bugüne” temasında ele alınan metinlere yönelik okuma sürecini değerlendirebilme"
+        },
+        {
+          "kod": "TDE3.1",
+          "metin": "Türk destanlarıyla ilgili hazırladığı konuşmasında konuşmayı yönetebilme"
+        },
+        {
+          "kod": "TDE3.2",
+          "metin": "Türk destanlarıyla ilgili hazırladığı konuşmasında türe özgü içerik oluşturabilme"
+        },
+        {
+          "kod": "TDE3.3",
+          "metin": "Türk destanlarıyla ilgili hazırladığı konuşmasında kural uygulayabilme"
+        },
+        {
+          "kod": "TDE3.4",
+          "metin": "Türk destanlarıyla ilgili hazırladığı konuşmasına yönelik süreci değerlendirebilme"
+        },
+        {
+          "kod": "TDE4.1",
+          "metin": "Fabl türünün özelliklerine uygun olarak oluşturduğu metinlerde yazmayı yönetebilme"
+        },
+        {
+          "kod": "TDE4.2",
+          "metin": "Fabl türünün özelliklerine uygun olarak oluşturduğu metinlerde içerik oluşturabilme"
+        },
+        {
+          "kod": "TDE4.3",
+          "metin": "Fabl türünün özelliklerine uygun olarak oluşturduğu metinlerde kural uygulayabilme"
+        },
+        {
+          "kod": "TDE4.4",
+          "metin": "Fabl türünün özelliklerine uygun olarak oluşturduğu metinlere yönelik yazma sürecini değerlendirebilme"
+        }
+      ]
+    },
+    {
+      "id": "s10.edebiyat.u04",
+      "sira": 4,
+      "ad": "NESİLLERİN MİRASI",
+      "konular": [
+        {
+          "id": "s10.edebiyat.u04.k01",
+          "ad": "“Nesillerin Mirası” temasında ele alınan metinlerde dinleme/izlemeyi yönetebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TDE1.1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s10.edebiyat.u04.k02",
+          "ad": "“Nesillerin Mirası” temasında ele alınan metinlerde anlam oluşturabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TDE1.2"
+          ],
+          "kazanim_indeksi": 1
+        },
+        {
+          "id": "s10.edebiyat.u04.k03",
+          "ad": "“Nesillerin Mirası” temasında ele alınan metinleri çözümleyebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TDE1.3"
+          ],
+          "kazanim_indeksi": 2
+        },
+        {
+          "id": "s10.edebiyat.u04.k04",
+          "ad": "“Nesillerin Mirası” temasında ele alınan metinlerde dinleme/izleme sürecini değerlendirebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TDE1.4"
+          ],
+          "kazanim_indeksi": 3
+        },
+        {
+          "id": "s10.edebiyat.u04.k05",
+          "ad": "“Nesillerin Mirası” temasında ele alınan metinlerde okumayı yönetebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TDE2.1"
+          ],
+          "kazanim_indeksi": 4
+        },
+        {
+          "id": "s10.edebiyat.u04.k06",
+          "ad": "“Nesillerin Mirası” temasında ele alınan metinlerde anlam oluşturabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TDE2.2"
+          ],
+          "kazanim_indeksi": 5
+        },
+        {
+          "id": "s10.edebiyat.u04.k07",
+          "ad": "“Nesillerin Mirası” temasında ele alınan metinleri çözümleyebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TDE2.3"
+          ],
+          "kazanim_indeksi": 6
+        },
+        {
+          "id": "s10.edebiyat.u04.k08",
+          "ad": "“Nesillerin Mirası” temasında ele alınan metinlere yönelik okuma sürecini değerlendirebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TDE2.4"
+          ],
+          "kazanim_indeksi": 7
+        },
+        {
+          "id": "s10.edebiyat.u04.k09",
+          "ad": "Dede Korkut hikâyelerinden birini canlandırdığı konuşma sürecini yönetebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TDE3.1"
+          ],
+          "kazanim_indeksi": 8
+        },
+        {
+          "id": "s10.edebiyat.u04.k10",
+          "ad": "Dede Korkut hikâyelerinden birini canlandırdığı konuşmasına uygun içerik oluşturabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TDE3.2"
+          ],
+          "kazanim_indeksi": 9
+        },
+        {
+          "id": "s10.edebiyat.u04.k11",
+          "ad": "Dede Korkut hikâyelerinden birini canlandırdığı konuşmasında kural uygulayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TDE3.3"
+          ],
+          "kazanim_indeksi": 10
+        },
+        {
+          "id": "s10.edebiyat.u04.k12",
+          "ad": "Dede Korkut hikâyelerinden birini canlandırdığı konuşmasına yönelik süreci değerlendirebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TDE3.4"
+          ],
+          "kazanim_indeksi": 11
+        },
+        {
+          "id": "s10.edebiyat.u04.k13",
+          "ad": "Dinleme/izlemede incelediği hikâyeyi şiire dönüştürerek oluşturduğu yazısında yazmayı yönetebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TDE4.1"
+          ],
+          "kazanim_indeksi": 12
+        },
+        {
+          "id": "s10.edebiyat.u04.k14",
+          "ad": "Dinleme/izlemede incelediği hikâyeyi şiire dönüştürerek oluşturduğu yazısında içerik oluşturabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TDE4.2"
+          ],
+          "kazanim_indeksi": 13
+        },
+        {
+          "id": "s10.edebiyat.u04.k15",
+          "ad": "Dinleme/izlemede incelediği hikâyeyi şiire dönüştürerek oluşturduğu yazısında kural uygulayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TDE4.3"
+          ],
+          "kazanim_indeksi": 14
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s10.edebiyat.u04.k01",
+          "to": "s10.edebiyat.u04.k02",
+          "weight": 0.6
+        },
+        {
+          "from": "s10.edebiyat.u04.k02",
+          "to": "s10.edebiyat.u04.k03",
+          "weight": 0.6
+        },
+        {
+          "from": "s10.edebiyat.u04.k03",
+          "to": "s10.edebiyat.u04.k04",
+          "weight": 0.6
+        },
+        {
+          "from": "s10.edebiyat.u04.k04",
+          "to": "s10.edebiyat.u04.k05",
+          "weight": 0.6
+        },
+        {
+          "from": "s10.edebiyat.u04.k05",
+          "to": "s10.edebiyat.u04.k06",
+          "weight": 0.6
+        },
+        {
+          "from": "s10.edebiyat.u04.k06",
+          "to": "s10.edebiyat.u04.k07",
+          "weight": 0.6
+        },
+        {
+          "from": "s10.edebiyat.u04.k07",
+          "to": "s10.edebiyat.u04.k08",
+          "weight": 0.6
+        },
+        {
+          "from": "s10.edebiyat.u04.k08",
+          "to": "s10.edebiyat.u04.k09",
+          "weight": 0.6
+        },
+        {
+          "from": "s10.edebiyat.u04.k09",
+          "to": "s10.edebiyat.u04.k10",
+          "weight": 0.6
+        },
+        {
+          "from": "s10.edebiyat.u04.k10",
+          "to": "s10.edebiyat.u04.k11",
+          "weight": 0.6
+        },
+        {
+          "from": "s10.edebiyat.u04.k11",
+          "to": "s10.edebiyat.u04.k12",
+          "weight": 0.6
+        },
+        {
+          "from": "s10.edebiyat.u04.k12",
+          "to": "s10.edebiyat.u04.k13",
+          "weight": 0.6
+        },
+        {
+          "from": "s10.edebiyat.u04.k13",
+          "to": "s10.edebiyat.u04.k14",
+          "weight": 0.6
+        },
+        {
+          "from": "s10.edebiyat.u04.k14",
+          "to": "s10.edebiyat.u04.k15",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "TDE1.1",
+          "metin": "“Nesillerin Mirası” temasında ele alınan metinlerde dinleme/izlemeyi yönetebilme"
+        },
+        {
+          "kod": "TDE1.2",
+          "metin": "“Nesillerin Mirası” temasında ele alınan metinlerde anlam oluşturabilme"
+        },
+        {
+          "kod": "TDE1.3",
+          "metin": "“Nesillerin Mirası” temasında ele alınan metinleri çözümleyebilme"
+        },
+        {
+          "kod": "TDE1.4",
+          "metin": "“Nesillerin Mirası” temasında ele alınan metinlerde dinleme/izleme sürecini değerlendirebilme"
+        },
+        {
+          "kod": "TDE2.1",
+          "metin": "“Nesillerin Mirası” temasında ele alınan metinlerde okumayı yönetebilme"
+        },
+        {
+          "kod": "TDE2.2",
+          "metin": "“Nesillerin Mirası” temasında ele alınan metinlerde anlam oluşturabilme"
+        },
+        {
+          "kod": "TDE2.3",
+          "metin": "“Nesillerin Mirası” temasında ele alınan metinleri çözümleyebilme"
+        },
+        {
+          "kod": "TDE2.4",
+          "metin": "“Nesillerin Mirası” temasında ele alınan metinlere yönelik okuma sürecini değerlendirebilme"
+        },
+        {
+          "kod": "TDE3.1",
+          "metin": "Dede Korkut hikâyelerinden birini canlandırdığı konuşma sürecini yönetebilme"
+        },
+        {
+          "kod": "TDE3.2",
+          "metin": "Dede Korkut hikâyelerinden birini canlandırdığı konuşmasına uygun içerik oluşturabilme"
+        },
+        {
+          "kod": "TDE3.3",
+          "metin": "Dede Korkut hikâyelerinden birini canlandırdığı konuşmasında kural uygulayabilme"
+        },
+        {
+          "kod": "TDE3.4",
+          "metin": "Dede Korkut hikâyelerinden birini canlandırdığı konuşmasına yönelik süreci değerlendirebilme"
+        },
+        {
+          "kod": "TDE4.1",
+          "metin": "Dinleme/izlemede incelediği hikâyeyi şiire dönüştürerek oluşturduğu yazısında yazmayı yönetebilme"
+        },
+        {
+          "kod": "TDE4.2",
+          "metin": "Dinleme/izlemede incelediği hikâyeyi şiire dönüştürerek oluşturduğu yazısında içerik oluşturabilme"
+        },
+        {
+          "kod": "TDE4.3",
+          "metin": "Dinleme/izlemede incelediği hikâyeyi şiire dönüştürerek oluşturduğu yazısında kural uygulayabilme"
+        }
+      ]
+    }
+  ],
+  "dis_onkosullar": [
+    {
+      "from": "s09.edebiyat.u01.k01",
+      "to": "s10.edebiyat.u01.k01",
+      "weight": 0.65
+    }
+  ],
+  "not": "PDF metniyle eşleştirilen taslak. Konu sırası ve kapsamı öğretmen incelemesi bekliyor."
+}

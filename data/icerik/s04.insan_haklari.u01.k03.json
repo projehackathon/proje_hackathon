@@ -1,0 +1,84 @@
+{
+  "ozet": "İnsan hakları herkese aittir. Arkadaşımızın günlüğünü izinsiz okumamak özel hayata saygıdır.",
+  "sorular": [
+    {
+      "soru": "Boşluğu hangi ifade tamamlar? Arkadaşımızın günlüğünü izinsiz okumamak … saygıdır.",
+      "secenekler": {
+        "a": "yol kurallarına",
+        "b": "özel hayata",
+        "c": "oyun saatine"
+      },
+      "dogru": "b",
+      "median_time_s": 35,
+      "ipucu": "Önce verilen durumu incele. Konu: Temel haklar.",
+      "id": "s04.insan_haklari.u01.k03.orta.1",
+      "kaynak": "YZ taslağı (kazanım: İHVD.4.1.3)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Hangi ifade doğrudur?",
+      "secenekler": {
+        "a": "İnsan hakları herkese aittir.",
+        "b": "İnsan hakları yalnız sporculara aittir.",
+        "c": "İnsan hakları yalnız yetişkinlere aittir."
+      },
+      "dogru": "a",
+      "median_time_s": 30,
+      "ipucu": "Seçeneklerde değişen sözcüğe dikkat et.",
+      "id": "s04.insan_haklari.u01.k03.orta.2",
+      "kaynak": "YZ taslağı (kazanım: İHVD.4.1.3)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bu örnek en çok hangi başlıkla ilgilidir? Arkadaşımızın günlüğünü izinsiz okumamak özel hayata saygıdır.",
+      "secenekler": {
+        "a": "Temel haklar",
+        "b": "Çocuk hakları afişi",
+        "c": "Çocukluk"
+      },
+      "dogru": "a",
+      "median_time_s": 30,
+      "ipucu": "Örneğin hangi kavramı açıkladığını düşün.",
+      "id": "s04.insan_haklari.u01.k03.orta.3",
+      "kaynak": "YZ taslağı (kazanım: İHVD.4.1.3)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Eksik sözü seç. İnsan hakları … aittir.",
+      "secenekler": {
+        "a": "herkese",
+        "b": "yalnız yetişkinlere",
+        "c": "yalnız sporculara"
+      },
+      "dogru": "a",
+      "median_time_s": 20,
+      "ipucu": "Özetteki ilk bilgiye bak.",
+      "id": "s04.insan_haklari.u01.k03.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: İHVD.4.1.3)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Hangi örnek özetteki bilgiye uygundur?",
+      "secenekler": {
+        "a": "Arkadaşımızın günlüğünü izinsiz okumamak oyun saatine saygıdır.",
+        "b": "Arkadaşımızın günlüğünü izinsiz okumamak yol kurallarına saygıdır.",
+        "c": "Arkadaşımızın günlüğünü izinsiz okumamak özel hayata saygıdır."
+      },
+      "dogru": "c",
+      "median_time_s": 20,
+      "ipucu": "Örnekteki sonucu hatırla.",
+      "id": "s04.insan_haklari.u01.k03.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: İHVD.4.1.3)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s04.insan_haklari.u01.k03",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "GPT-6",
+  "olusturma": "2026-12-19T16:45:38.823870+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: İHVD.4.1.3)",
+  "video": null
+}

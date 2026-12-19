@@ -1,0 +1,84 @@
+{
+  "ozet": "Bir cihazın tükettiği elektrik enerjisi güç ile çalışma süresinin çarpımıdır. 1 kW gücündeki bir cihaz 3 saat çalışırsa 3 kWh enerji kullanır.",
+  "sorular": [
+    {
+      "soru": "Boşluğu hangi ifade tamamlar? 1 kW gücündeki bir cihaz 3 saat çalışırsa … enerji kullanır.",
+      "secenekler": {
+        "a": "3 kWh",
+        "b": "4 kWh",
+        "c": "1 kWh"
+      },
+      "dogru": "a",
+      "median_time_s": 35,
+      "ipucu": "Önce verilen durumu incele. Konu: Elektrik faturası.",
+      "id": "s08.fen.u07.k10.orta.1",
+      "kaynak": "YZ taslağı (kazanım: F.8.7.3.5)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Hangi ifade doğrudur?",
+      "secenekler": {
+        "a": "Bir cihazın tükettiği elektrik enerjisi güç ile çalışma süresinin toplamıdır.",
+        "b": "Bir cihazın tükettiği elektrik enerjisi güç ile çalışma süresinin çarpımıdır.",
+        "c": "Bir cihazın tükettiği elektrik enerjisi güç ile çalışma süresinin farkıdır."
+      },
+      "dogru": "b",
+      "median_time_s": 30,
+      "ipucu": "Seçeneklerde değişen sözcüğe dikkat et.",
+      "id": "s08.fen.u07.k10.orta.2",
+      "kaynak": "YZ taslağı (kazanım: F.8.7.3.5)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bu örnek en çok hangi başlıkla ilgilidir? 1 kW gücündeki bir cihaz 3 saat çalışırsa 3 kWh enerji kullanır.",
+      "secenekler": {
+        "a": "Enerji kaynaklarını karşılaştırma",
+        "b": "Elektrik faturası",
+        "c": "Topraklama"
+      },
+      "dogru": "b",
+      "median_time_s": 30,
+      "ipucu": "Örneğin hangi kavramı açıkladığını düşün.",
+      "id": "s08.fen.u07.k10.orta.3",
+      "kaynak": "YZ taslağı (kazanım: F.8.7.3.5)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Eksik sözü seç. Bir cihazın tükettiği elektrik enerjisi güç ile çalışma süresinin ….",
+      "secenekler": {
+        "a": "toplamıdır",
+        "b": "çarpımıdır",
+        "c": "farkıdır"
+      },
+      "dogru": "b",
+      "median_time_s": 20,
+      "ipucu": "Özetteki ilk bilgiye bak.",
+      "id": "s08.fen.u07.k10.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: F.8.7.3.5)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Hangi örnek özetteki bilgiye uygundur?",
+      "secenekler": {
+        "a": "1 kW gücündeki bir cihaz 3 saat çalışırsa 1 kWh enerji kullanır.",
+        "b": "1 kW gücündeki bir cihaz 3 saat çalışırsa 3 kWh enerji kullanır.",
+        "c": "1 kW gücündeki bir cihaz 3 saat çalışırsa 4 kWh enerji kullanır."
+      },
+      "dogru": "b",
+      "median_time_s": 20,
+      "ipucu": "Örnekteki sonucu hatırla.",
+      "id": "s08.fen.u07.k10.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: F.8.7.3.5)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.fen.u07.k10",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "GPT-6",
+  "olusturma": "2026-12-19T16:45:38.798906+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: F.8.7.3.5)",
+  "video": null
+}

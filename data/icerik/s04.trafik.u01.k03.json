@@ -1,0 +1,84 @@
+{
+  "ozet": "Kurallara uymak yolculuğu daha güvenli yapar. Herkes ışıklara uyarsa kavşakta düzen sağlanır.",
+  "sorular": [
+    {
+      "soru": "Boşluğu hangi ifade tamamlar? Herkes ışıklara uyarsa kavşakta ….",
+      "secenekler": {
+        "a": "karmaşa artar",
+        "b": "ışıklar gereksiz olur",
+        "c": "düzen sağlanır"
+      },
+      "dogru": "c",
+      "median_time_s": 35,
+      "ipucu": "Önce verilen durumu incele. Konu: Trafik kurallarının amacı.",
+      "id": "s04.trafik.u01.k03.orta.1",
+      "kaynak": "YZ taslağı (kazanım: TG.4.1.3)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Hangi ifade doğrudur?",
+      "secenekler": {
+        "a": "Kurallara uymak yolculuğu daha tehlikeli yapar.",
+        "b": "Kurallara uymak yolculuğu daha karışık yapar.",
+        "c": "Kurallara uymak yolculuğu daha güvenli yapar."
+      },
+      "dogru": "c",
+      "median_time_s": 30,
+      "ipucu": "Seçeneklerde değişen sözcüğe dikkat et.",
+      "id": "s04.trafik.u01.k03.orta.2",
+      "kaynak": "YZ taslağı (kazanım: TG.4.1.3)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bu örnek en çok hangi başlıkla ilgilidir? Herkes ışıklara uyarsa kavşakta düzen sağlanır.",
+      "secenekler": {
+        "a": "Tehlikeyi fark etme",
+        "b": "Trafik kurallarının amacı",
+        "c": "Ulaşım türleri"
+      },
+      "dogru": "b",
+      "median_time_s": 30,
+      "ipucu": "Örneğin hangi kavramı açıkladığını düşün.",
+      "id": "s04.trafik.u01.k03.orta.3",
+      "kaynak": "YZ taslağı (kazanım: TG.4.1.3)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Eksik sözü seç. Kurallara uymak yolculuğu … yapar.",
+      "secenekler": {
+        "a": "daha tehlikeli",
+        "b": "daha güvenli",
+        "c": "daha karışık"
+      },
+      "dogru": "b",
+      "median_time_s": 20,
+      "ipucu": "Özetteki ilk bilgiye bak.",
+      "id": "s04.trafik.u01.k03.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: TG.4.1.3)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Hangi örnek özetteki bilgiye uygundur?",
+      "secenekler": {
+        "a": "Herkes ışıklara uyarsa kavşakta düzen sağlanır.",
+        "b": "Herkes ışıklara uyarsa kavşakta ışıklar gereksiz olur.",
+        "c": "Herkes ışıklara uyarsa kavşakta karmaşa artar."
+      },
+      "dogru": "a",
+      "median_time_s": 20,
+      "ipucu": "Örnekteki sonucu hatırla.",
+      "id": "s04.trafik.u01.k03.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: TG.4.1.3)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s04.trafik.u01.k03",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "GPT-6",
+  "olusturma": "2026-12-19T16:45:38.804513+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: TG.4.1.3)",
+  "video": null
+}

@@ -1,0 +1,84 @@
+{
+  "ozet": "Çevre etkisiyle DNA dizisi değişmeden görünüşün farklılaşması modifikasyondur. Güneşte tenin bronzlaşmasında etkili çevre etmeni ışıktır.",
+  "sorular": [
+    {
+      "soru": "Boşluğu hangi ifade tamamlar? Güneşte tenin bronzlaşmasında etkili çevre etmeni ….",
+      "secenekler": {
+        "a": "ışıktır",
+        "b": "yer çekimidir",
+        "c": "ses şiddetidir"
+      },
+      "dogru": "a",
+      "median_time_s": 35,
+      "ipucu": "Önce verilen durumu incele. Konu: Modifikasyon.",
+      "id": "s08.fen.u02.k08.orta.1",
+      "kaynak": "YZ taslağı (kazanım: F.8.2.3.2)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Hangi ifade doğrudur?",
+      "secenekler": {
+        "a": "Çevre etkisiyle DNA dizisi değişmeden görünüşün farklılaşması modifikasyondur.",
+        "b": "Çevre etkisiyle DNA dizisi değişmeden görünüşün farklılaşması mutasyondur.",
+        "c": "Çevre etkisiyle DNA dizisi değişmeden görünüşün farklılaşması eşlenmedir."
+      },
+      "dogru": "a",
+      "median_time_s": 30,
+      "ipucu": "Seçeneklerde değişen sözcüğe dikkat et.",
+      "id": "s08.fen.u02.k08.orta.2",
+      "kaynak": "YZ taslağı (kazanım: F.8.2.3.2)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bu örnek en çok hangi başlıkla ilgilidir? Güneşte tenin bronzlaşmasında etkili çevre etmeni ışıktır.",
+      "secenekler": {
+        "a": "Modifikasyon",
+        "b": "Genetik ve çevresel değişim",
+        "c": "DNA eşlenmesi"
+      },
+      "dogru": "a",
+      "median_time_s": 30,
+      "ipucu": "Örneğin hangi kavramı açıkladığını düşün.",
+      "id": "s08.fen.u02.k08.orta.3",
+      "kaynak": "YZ taslağı (kazanım: F.8.2.3.2)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Eksik sözü seç. Çevre etkisiyle DNA dizisi değişmeden görünüşün farklılaşması ….",
+      "secenekler": {
+        "a": "eşlenmedir",
+        "b": "modifikasyondur",
+        "c": "mutasyondur"
+      },
+      "dogru": "b",
+      "median_time_s": 20,
+      "ipucu": "Özetteki ilk bilgiye bak.",
+      "id": "s08.fen.u02.k08.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: F.8.2.3.2)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Hangi örnek özetteki bilgiye uygundur?",
+      "secenekler": {
+        "a": "Güneşte tenin bronzlaşmasında etkili çevre etmeni ses şiddetidir.",
+        "b": "Güneşte tenin bronzlaşmasında etkili çevre etmeni yer çekimidir.",
+        "c": "Güneşte tenin bronzlaşmasında etkili çevre etmeni ışıktır."
+      },
+      "dogru": "c",
+      "median_time_s": 20,
+      "ipucu": "Örnekteki sonucu hatırla.",
+      "id": "s08.fen.u02.k08.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: F.8.2.3.2)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.fen.u02.k08",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "GPT-6",
+  "olusturma": "2026-12-19T16:45:38.710835+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: F.8.2.3.2)",
+  "video": null
+}

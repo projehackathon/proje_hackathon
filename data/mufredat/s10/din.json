@@ -1,0 +1,333 @@
+{
+  "schema_version": "1.0.0",
+  "sinif": 10,
+  "ders_id": "din",
+  "ders_adi": "Din Kültürü ve Ahlak Bilgisi",
+  "durum": "taslak_llm",
+  "program": {
+    "ad": "Din Kültürü ve Ahlak Bilgisi Dersi Öğretim Programı",
+    "kaynak_url": "https://mufredat.meb.gov.tr/Dosyalar/2026313101155916-dkab912.pdf"
+  },
+  "uniteler": [
+    {
+      "id": "s10.din.u01",
+      "sira": 1,
+      "ad": "İSLAM’DA VARLIK VE BİLGİ",
+      "konular": [
+        {
+          "id": "s10.din.u01.k01",
+          "ad": "İslam’da bilginin yerini ve kaynaklarını çözümleyebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "DKAB.10.1.1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s10.din.u01.k02",
+          "ad": "Allah-âlem ilişkisini müşahede edebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "DKAB.10.1.2"
+          ],
+          "kazanim_indeksi": 1
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s10.din.u01.k01",
+          "to": "s10.din.u01.k02",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "DKAB.10.1.1",
+          "metin": "İslam’da bilginin yerini ve kaynaklarını çözümleyebilme"
+        },
+        {
+          "kod": "DKAB.10.1.2",
+          "metin": "Allah-âlem ilişkisini müşahede edebilme"
+        }
+      ]
+    },
+    {
+      "id": "s10.din.u02",
+      "sira": 2,
+      "ad": "ALLAH’I TANIMAK",
+      "konular": [
+        {
+          "id": "s10.din.u02.k01",
+          "ad": "Allah’ın (cc) varlığının delillerini müşahede edebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "DKAB.10.2.1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s10.din.u02.k02",
+          "ad": "Allah’ı (cc) gereği gibi tanıyabilmek",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "DKAB.10.2.2"
+          ],
+          "kazanim_indeksi": 1
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s10.din.u02.k01",
+          "to": "s10.din.u02.k02",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "DKAB.10.2.1",
+          "metin": "Allah’ın (cc) varlığının delillerini müşahede edebilme"
+        },
+        {
+          "kod": "DKAB.10.2.2",
+          "metin": "Allah’ı (cc) gereği gibi tanıyabilmek"
+        }
+      ]
+    },
+    {
+      "id": "s10.din.u03",
+      "sira": 3,
+      "ad": "İSLAM’IN EVRENSEL MESAJLARI",
+      "konular": [
+        {
+          "id": "s10.din.u03.k01",
+          "ad": "İslam’ın evrensel mesajlarından biri olan tevhit ilkesi hakkında bilgi toplayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "DKAB.10.3.1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s10.din.u03.k02",
+          "ad": "İslam’da adalet ve eşitlik kavramlarını bağlamına uygun kullanabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "DKAB.10.3.2"
+          ],
+          "kazanim_indeksi": 1
+        },
+        {
+          "id": "s10.din.u03.k03",
+          "ad": "İslam ve barış ilişkisini yorumlayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "DKAB.10.3.3"
+          ],
+          "kazanim_indeksi": 2
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s10.din.u03.k01",
+          "to": "s10.din.u03.k02",
+          "weight": 0.6
+        },
+        {
+          "from": "s10.din.u03.k02",
+          "to": "s10.din.u03.k03",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "DKAB.10.3.1",
+          "metin": "İslam’ın evrensel mesajlarından biri olan tevhit ilkesi hakkında bilgi toplayabilme"
+        },
+        {
+          "kod": "DKAB.10.3.2",
+          "metin": "İslam’da adalet ve eşitlik kavramlarını bağlamına uygun kullanabilme"
+        },
+        {
+          "kod": "DKAB.10.3.3",
+          "metin": "İslam ve barış ilişkisini yorumlayabilme"
+        }
+      ]
+    },
+    {
+      "id": "s10.din.u04",
+      "sira": 4,
+      "ad": "DİN, ÇEVRE VE TEKNOLOJİ",
+      "konular": [
+        {
+          "id": "s10.din.u04.k01",
+          "ad": "İnsan, çevre ve ahlak arasındaki ilişkiyi yorumlayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "DKAB.10.4.1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s10.din.u04.k02",
+          "ad": "Teknoloji ve ahlak ilişkisini çözümleyebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "DKAB.10.4.2"
+          ],
+          "kazanim_indeksi": 1
+        },
+        {
+          "id": "s10.din.u04.k03",
+          "ad": "Çevre ve teknoloji ilişkisini özetleyebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "DKAB.10.4.3"
+          ],
+          "kazanim_indeksi": 2
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s10.din.u04.k01",
+          "to": "s10.din.u04.k02",
+          "weight": 0.6
+        },
+        {
+          "from": "s10.din.u04.k02",
+          "to": "s10.din.u04.k03",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "DKAB.10.4.1",
+          "metin": "İnsan, çevre ve ahlak arasındaki ilişkiyi yorumlayabilme"
+        },
+        {
+          "kod": "DKAB.10.4.2",
+          "metin": "Teknoloji ve ahlak ilişkisini çözümleyebilme"
+        },
+        {
+          "kod": "DKAB.10.4.3",
+          "metin": "Çevre ve teknoloji ilişkisini özetleyebilme"
+        }
+      ]
+    },
+    {
+      "id": "s10.din.u05",
+      "sira": 5,
+      "ad": "İSLAM DÜŞÜNCESİNDE İTİKADİ-SİYASİ VE FIKHİ YORUMLAR",
+      "konular": [
+        {
+          "id": "s10.din.u05.k01",
+          "ad": "Dinî yorum farklılıklarının ortaya çıkış sebeplerini sentezleyebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "DKAB.10.5.1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s10.din.u05.k02",
+          "ad": "İslam düşüncesindeki itikadi-siyasi ve fıkhi yorumları irdeleyebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "DKAB.10.5.2"
+          ],
+          "kazanim_indeksi": 1
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s10.din.u05.k01",
+          "to": "s10.din.u05.k02",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "DKAB.10.5.1",
+          "metin": "Dinî yorum farklılıklarının ortaya çıkış sebeplerini sentezleyebilme"
+        },
+        {
+          "kod": "DKAB.10.5.2",
+          "metin": "İslam düşüncesindeki itikadi-siyasi ve fıkhi yorumları irdeleyebilme"
+        }
+      ]
+    }
+  ],
+  "dis_onkosullar": [],
+  "not": "PDF metniyle eşleştirilen taslak. Konu sırası ve kapsamı öğretmen incelemesi bekliyor."
+}

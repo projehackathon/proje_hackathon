@@ -1,0 +1,711 @@
+{
+  "schema_version": "1.0.0",
+  "sinif": 5,
+  "ders_id": "fen",
+  "ders_adi": "Fen Bilimleri",
+  "durum": "taslak_llm",
+  "program": {
+    "ad": "Fen Bilimleri Dersi Öğretim Programı",
+    "kaynak_url": "https://tymm.meb.gov.tr/assets/pdf/fen-bilimleri-dersi_20260902_111309_119.pdf"
+  },
+  "uniteler": [
+    {
+      "id": "s05.fen.u01",
+      "sira": 1,
+      "ad": "GÖKYÜZÜNDEKİ KOMŞULARIMIZ VE BİZ",
+      "konular": [
+        {
+          "id": "s05.fen.u01.k01",
+          "ad": "Güneş’in yapısı ve dönme hareketi ile ilgili bilgi toplayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "FB.5.1.1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s05.fen.u01.k02",
+          "ad": "Ay’ın özellikleri, dönme ve dolanma hareketleri ile ilgili bilimsel çıkarım yapabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "FB.5.1.2"
+          ],
+          "kazanim_indeksi": 1
+        },
+        {
+          "id": "s05.fen.u01.k03",
+          "ad": "Ay’ın evrelerini temsil eden bilimsel model oluşturabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "FB.5.1.3"
+          ],
+          "kazanim_indeksi": 2
+        },
+        {
+          "id": "s05.fen.u01.k04",
+          "ad": "Güneş, Dünya ve Ay’ın birbirlerine göre hareketlerini ve hacimsel büyüklüklerini temsil eden bilimsel model oluşturabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "FB.5.1.4"
+          ],
+          "kazanim_indeksi": 3
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s05.fen.u01.k01",
+          "to": "s05.fen.u01.k02",
+          "weight": 0.6
+        },
+        {
+          "from": "s05.fen.u01.k02",
+          "to": "s05.fen.u01.k03",
+          "weight": 0.6
+        },
+        {
+          "from": "s05.fen.u01.k03",
+          "to": "s05.fen.u01.k04",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "FB.5.1.1",
+          "metin": "Güneş’in yapısı ve dönme hareketi ile ilgili bilgi toplayabilme"
+        },
+        {
+          "kod": "FB.5.1.2",
+          "metin": "Ay’ın özellikleri, dönme ve dolanma hareketleri ile ilgili bilimsel çıkarım yapabilme"
+        },
+        {
+          "kod": "FB.5.1.3",
+          "metin": "Ay’ın evrelerini temsil eden bilimsel model oluşturabilme"
+        },
+        {
+          "kod": "FB.5.1.4",
+          "metin": "Güneş, Dünya ve Ay’ın birbirlerine göre hareketlerini ve hacimsel büyüklüklerini temsil eden bilimsel model oluşturabilme"
+        }
+      ]
+    },
+    {
+      "id": "s05.fen.u02",
+      "sira": 2,
+      "ad": "KUVVETİ TANIYALIM",
+      "konular": [
+        {
+          "id": "s05.fen.u02.k01",
+          "ad": "Kuvveti büyüklüğü ile operasyonel tanımlayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "FB.5.2.1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s05.fen.u02.k02",
+          "ad": "Basit araç gereçle bilimsel bir dinamometre modeli oluşturabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "FB.5.2.2"
+          ],
+          "kazanim_indeksi": 1
+        },
+        {
+          "id": "s05.fen.u02.k03",
+          "ad": "Kütle ve ağırlık kavramlarını karşılaştırabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "FB.5.2.3"
+          ],
+          "kazanim_indeksi": 2
+        },
+        {
+          "id": "s05.fen.u02.k04",
+          "ad": "Sürtünme kuvvetinin çeşitli ortamlardaki etkilerine yönelik tümevarımsal akıl yürütebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "FB.5.2.4"
+          ],
+          "kazanim_indeksi": 3
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s05.fen.u02.k01",
+          "to": "s05.fen.u02.k02",
+          "weight": 0.6
+        },
+        {
+          "from": "s05.fen.u02.k02",
+          "to": "s05.fen.u02.k03",
+          "weight": 0.6
+        },
+        {
+          "from": "s05.fen.u02.k03",
+          "to": "s05.fen.u02.k04",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "FB.5.2.1",
+          "metin": "Kuvveti büyüklüğü ile operasyonel tanımlayabilme"
+        },
+        {
+          "kod": "FB.5.2.2",
+          "metin": "Basit araç gereçle bilimsel bir dinamometre modeli oluşturabilme"
+        },
+        {
+          "kod": "FB.5.2.3",
+          "metin": "Kütle ve ağırlık kavramlarını karşılaştırabilme"
+        },
+        {
+          "kod": "FB.5.2.4",
+          "metin": "Sürtünme kuvvetinin çeşitli ortamlardaki etkilerine yönelik tümevarımsal akıl yürütebilme"
+        }
+      ]
+    },
+    {
+      "id": "s05.fen.u03",
+      "sira": 3,
+      "ad": "CANLILARIN YAPISINA YOLCULUK",
+      "konular": [
+        {
+          "id": "s05.fen.u03.k01",
+          "ad": "Bitki ve hayvan hücrelerini temel kısımları ve özellikleri açısından karşılaştırabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "FB.5.3.1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s05.fen.u03.k02",
+          "ad": "Hücre-doku-organ-sistem-organizma kavramlarını yapılandırabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "FB.5.3.2"
+          ],
+          "kazanim_indeksi": 1
+        },
+        {
+          "id": "s05.fen.u03.k03",
+          "ad": "Destek ve hareket sistemine ait yapıları sınıflandırabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "FB.5.3.3"
+          ],
+          "kazanim_indeksi": 2
+        },
+        {
+          "id": "s05.fen.u03.k04",
+          "ad": "Destek ve hareket sisteminin sağlığı için yapılması gerekenler konusunda bilgi toplayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "FB.5.3.4"
+          ],
+          "kazanim_indeksi": 3
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s05.fen.u03.k01",
+          "to": "s05.fen.u03.k02",
+          "weight": 0.6
+        },
+        {
+          "from": "s05.fen.u03.k02",
+          "to": "s05.fen.u03.k03",
+          "weight": 0.6
+        },
+        {
+          "from": "s05.fen.u03.k03",
+          "to": "s05.fen.u03.k04",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "FB.5.3.1",
+          "metin": "Bitki ve hayvan hücrelerini temel kısımları ve özellikleri açısından karşılaştırabilme"
+        },
+        {
+          "kod": "FB.5.3.2",
+          "metin": "Hücre-doku-organ-sistem-organizma kavramlarını yapılandırabilme"
+        },
+        {
+          "kod": "FB.5.3.3",
+          "metin": "Destek ve hareket sistemine ait yapıları sınıflandırabilme"
+        },
+        {
+          "kod": "FB.5.3.4",
+          "metin": "Destek ve hareket sisteminin sağlığı için yapılması gerekenler konusunda bilgi toplayabilme"
+        }
+      ]
+    },
+    {
+      "id": "s05.fen.u04",
+      "sira": 4,
+      "ad": "IŞIĞIN DÜNYASI",
+      "konular": [
+        {
+          "id": "s05.fen.u04.k01",
+          "ad": "Bir kaynaktan çıkan ışığın her yönde doğrusal bir yol izlediğini bilimsel olarak gözlemleyebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "FB.5.4.1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s05.fen.u04.k02",
+          "ad": "Maddeleri ışığı geçirme durumlarına göre sınıflandırabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "FB.5.4.2"
+          ],
+          "kazanim_indeksi": 1
+        },
+        {
+          "id": "s05.fen.u04.k03",
+          "ad": "Tam gölgeyi bilimsel olarak gözlemleyebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "FB.5.4.3"
+          ],
+          "kazanim_indeksi": 2
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s05.fen.u04.k01",
+          "to": "s05.fen.u04.k02",
+          "weight": 0.6
+        },
+        {
+          "from": "s05.fen.u04.k02",
+          "to": "s05.fen.u04.k03",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "FB.5.4.1",
+          "metin": "Bir kaynaktan çıkan ışığın her yönde doğrusal bir yol izlediğini bilimsel olarak gözlemleyebilme"
+        },
+        {
+          "kod": "FB.5.4.2",
+          "metin": "Maddeleri ışığı geçirme durumlarına göre sınıflandırabilme"
+        },
+        {
+          "kod": "FB.5.4.3",
+          "metin": "Tam gölgeyi bilimsel olarak gözlemleyebilme"
+        }
+      ]
+    },
+    {
+      "id": "s05.fen.u05",
+      "sira": 5,
+      "ad": "MADDENİN DOĞASI",
+      "konular": [
+        {
+          "id": "s05.fen.u05.k01",
+          "ad": "Maddeleri tanecikli, boşluklu ve hareketli yapısına göre sınıflandırabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "FB.5.5.1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s05.fen.u05.k02",
+          "ad": "Isı ve sıcaklık kavramlarını karşılaştırabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "FB.5.5.2"
+          ],
+          "kazanim_indeksi": 1
+        },
+        {
+          "id": "s05.fen.u05.k03",
+          "ad": "Sıcaklığı farklı olan sıvıların karıştırılması sonucu ısı alışverişi olduğuna yönelik bilimsel çıkarım yapabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "FB.5.5.3"
+          ],
+          "kazanim_indeksi": 2
+        },
+        {
+          "id": "s05.fen.u05.k04",
+          "ad": "Maddenin ısı etkisiyle hâl değiştirebileceğini bilimsel gözleme dayalı tahmin edebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "FB.5.5.4"
+          ],
+          "kazanim_indeksi": 3
+        },
+        {
+          "id": "s05.fen.u05.k05",
+          "ad": "Maddeleri ısı iletimi bakımından sınıflandırabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "FB.5.5.5"
+          ],
+          "kazanim_indeksi": 4
+        },
+        {
+          "id": "s05.fen.u05.k06",
+          "ad": "Isı yalıtımını gösteren bilimsel model oluşturabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "FB.5.5.6"
+          ],
+          "kazanim_indeksi": 5
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s05.fen.u05.k01",
+          "to": "s05.fen.u05.k02",
+          "weight": 0.6
+        },
+        {
+          "from": "s05.fen.u05.k02",
+          "to": "s05.fen.u05.k03",
+          "weight": 0.6
+        },
+        {
+          "from": "s05.fen.u05.k03",
+          "to": "s05.fen.u05.k04",
+          "weight": 0.6
+        },
+        {
+          "from": "s05.fen.u05.k04",
+          "to": "s05.fen.u05.k05",
+          "weight": 0.6
+        },
+        {
+          "from": "s05.fen.u05.k05",
+          "to": "s05.fen.u05.k06",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "FB.5.5.1",
+          "metin": "Maddeleri tanecikli, boşluklu ve hareketli yapısına göre sınıflandırabilme"
+        },
+        {
+          "kod": "FB.5.5.2",
+          "metin": "Isı ve sıcaklık kavramlarını karşılaştırabilme"
+        },
+        {
+          "kod": "FB.5.5.3",
+          "metin": "Sıcaklığı farklı olan sıvıların karıştırılması sonucu ısı alışverişi olduğuna yönelik bilimsel çıkarım yapabilme"
+        },
+        {
+          "kod": "FB.5.5.4",
+          "metin": "Maddenin ısı etkisiyle hâl değiştirebileceğini bilimsel gözleme dayalı tahmin edebilme"
+        },
+        {
+          "kod": "FB.5.5.5",
+          "metin": "Maddeleri ısı iletimi bakımından sınıflandırabilme"
+        },
+        {
+          "kod": "FB.5.5.6",
+          "metin": "Isı yalıtımını gösteren bilimsel model oluşturabilme"
+        }
+      ]
+    },
+    {
+      "id": "s05.fen.u06",
+      "sira": 6,
+      "ad": "YAŞAMIMIZDAKİ ELEKTRİK",
+      "konular": [
+        {
+          "id": "s05.fen.u06.k01",
+          "ad": "Bir elektrik devresindeki elemanları sembollerinin olup olmamasına göre sınıflandırabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "FB.5.6.1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s05.fen.u06.k02",
+          "ad": "Şemasını çizdiği elektrik devresine uygun deney yapabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "FB.5.6.2"
+          ],
+          "kazanim_indeksi": 1
+        },
+        {
+          "id": "s05.fen.u06.k03",
+          "ad": "Bir elektrik devresindeki ampul parlaklığını etkileyen değişkenlerin neler olduğuna ilişkin hipotez oluşturabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "FB.5.6.3"
+          ],
+          "kazanim_indeksi": 2
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s05.fen.u06.k01",
+          "to": "s05.fen.u06.k02",
+          "weight": 0.6
+        },
+        {
+          "from": "s05.fen.u06.k02",
+          "to": "s05.fen.u06.k03",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "FB.5.6.1",
+          "metin": "Bir elektrik devresindeki elemanları sembollerinin olup olmamasına göre sınıflandırabilme"
+        },
+        {
+          "kod": "FB.5.6.2",
+          "metin": "Şemasını çizdiği elektrik devresine uygun deney yapabilme"
+        },
+        {
+          "kod": "FB.5.6.3",
+          "metin": "Bir elektrik devresindeki ampul parlaklığını etkileyen değişkenlerin neler olduğuna ilişkin hipotez oluşturabilme"
+        }
+      ]
+    },
+    {
+      "id": "s05.fen.u07",
+      "sira": 7,
+      "ad": "SÜRDÜRÜLEBİLİR YAŞAM VE GERİ DÖNÜŞÜM",
+      "konular": [
+        {
+          "id": "s05.fen.u07.k01",
+          "ad": "Evsel atıklarda geri dönüştürülebilen ve dönüştürülemeyen maddeleri sınıflandırabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "FB.5.7.1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s05.fen.u07.k02",
+          "ad": "Kaynakların etkili kullanımı konusunda geri dönüşümün önemli olduğuna yönelik bilimsel çıkarım yapabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "FB.5.7.2"
+          ],
+          "kazanim_indeksi": 1
+        },
+        {
+          "id": "s05.fen.u07.k03",
+          "ad": "Yakın çevresinde atık yönetiminin uygulanabilirliğine ilişkin deneyimlerini yansıtabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "FB.5.7.3"
+          ],
+          "kazanim_indeksi": 2
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s05.fen.u07.k01",
+          "to": "s05.fen.u07.k02",
+          "weight": 0.6
+        },
+        {
+          "from": "s05.fen.u07.k02",
+          "to": "s05.fen.u07.k03",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "FB.5.7.1",
+          "metin": "Evsel atıklarda geri dönüştürülebilen ve dönüştürülemeyen maddeleri sınıflandırabilme"
+        },
+        {
+          "kod": "FB.5.7.2",
+          "metin": "Kaynakların etkili kullanımı konusunda geri dönüşümün önemli olduğuna yönelik bilimsel çıkarım yapabilme"
+        },
+        {
+          "kod": "FB.5.7.3",
+          "metin": "Yakın çevresinde atık yönetiminin uygulanabilirliğine ilişkin deneyimlerini yansıtabilme"
+        }
+      ]
+    }
+  ],
+  "dis_onkosullar": [
+    {
+      "from": "s04.fen.u07.k01",
+      "to": "s05.fen.u04.k01",
+      "weight": 0.65
+    }
+  ],
+  "not": "PDF metniyle eşleştirilen taslak. Konu sırası ve kapsamı öğretmen incelemesi bekliyor."
+}

@@ -1,0 +1,84 @@
+{
+  "ozet": "Farklı fikirler olduğunda ortak bir çözüm ararız. İki oyun arasında kaldık. İkisine de zaman varsa sırayla oynarız.",
+  "sorular": [
+    {
+      "soru": "Boşluğu hangi ifade tamamlar? İki oyun arasında kaldık. İkisine de zaman varsa ….",
+      "secenekler": {
+        "a": "sırayla oynarız",
+        "b": "oyunu yasaklarız",
+        "c": "bir grubu dışlarız"
+      },
+      "dogru": "a",
+      "median_time_s": 35,
+      "ipucu": "Önce verilen durumu incele. Konu: Uzlaşma.",
+      "id": "s04.insan_haklari.u04.k02.orta.1",
+      "kaynak": "YZ taslağı (kazanım: İHVD.4.4.2)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Hangi ifade doğrudur?",
+      "secenekler": {
+        "a": "Farklı fikirler olduğunda ortak bir çözüm engelleriz.",
+        "b": "Farklı fikirler olduğunda ortak bir çözüm ararız.",
+        "c": "Farklı fikirler olduğunda ortak bir çözüm saklarız."
+      },
+      "dogru": "b",
+      "median_time_s": 30,
+      "ipucu": "Seçeneklerde değişen sözcüğe dikkat et.",
+      "id": "s04.insan_haklari.u04.k02.orta.2",
+      "kaynak": "YZ taslağı (kazanım: İHVD.4.4.2)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bu örnek en çok hangi başlıkla ilgilidir? İki oyun arasında kaldık. İkisine de zaman varsa sırayla oynarız.",
+      "secenekler": {
+        "a": "Uzlaşma",
+        "b": "Dijital vatandaşlık",
+        "c": "Seçim"
+      },
+      "dogru": "a",
+      "median_time_s": 30,
+      "ipucu": "Örneğin hangi kavramı açıkladığını düşün.",
+      "id": "s04.insan_haklari.u04.k02.orta.3",
+      "kaynak": "YZ taslağı (kazanım: İHVD.4.4.2)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Eksik sözü seç. Farklı fikirler olduğunda ortak bir çözüm ….",
+      "secenekler": {
+        "a": "ararız",
+        "b": "engelleriz",
+        "c": "saklarız"
+      },
+      "dogru": "a",
+      "median_time_s": 20,
+      "ipucu": "Özetteki ilk bilgiye bak.",
+      "id": "s04.insan_haklari.u04.k02.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: İHVD.4.4.2)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Hangi örnek özetteki bilgiye uygundur?",
+      "secenekler": {
+        "a": "İki oyun arasında kaldık. İkisine de zaman varsa bir grubu dışlarız.",
+        "b": "İki oyun arasında kaldık. İkisine de zaman varsa oyunu yasaklarız.",
+        "c": "İki oyun arasında kaldık. İkisine de zaman varsa sırayla oynarız."
+      },
+      "dogru": "c",
+      "median_time_s": 20,
+      "ipucu": "Örnekteki sonucu hatırla.",
+      "id": "s04.insan_haklari.u04.k02.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: İHVD.4.4.2)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s04.insan_haklari.u04.k02",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "GPT-6",
+  "olusturma": "2026-12-19T16:45:38.838621+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: İHVD.4.4.2)",
+  "video": null
+}

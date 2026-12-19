@@ -1,0 +1,487 @@
+{
+  "schema_version": "1.0.0",
+  "sinif": 10,
+  "ders_id": "cografya",
+  "ders_adi": "Coğrafya",
+  "durum": "taslak_llm",
+  "program": {
+    "ad": "Coğrafya Dersi Öğretim Programı",
+    "kaynak_url": "https://tymm.meb.gov.tr/assets/pdf/cografya-dersi_20260819_142604_415.pdf"
+  },
+  "uniteler": [
+    {
+      "id": "s10.cografya.u01",
+      "sira": 1,
+      "ad": "COĞRAFYANIN DOĞASI",
+      "konular": [
+        {
+          "id": "s10.cografya.u01.k01",
+          "ad": "Örnek olay, olgu ve/veya mekânı coğrafyanın temel kavramları ile ilişkilendirebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "COĞ.10.1.1"
+          ],
+          "kazanim_indeksi": 0
+        }
+      ],
+      "onkosullar": [],
+      "kazanimlar": [
+        {
+          "kod": "COĞ.10.1.1",
+          "metin": "Örnek olay, olgu ve/veya mekânı coğrafyanın temel kavramları ile ilişkilendirebilme"
+        }
+      ]
+    },
+    {
+      "id": "s10.cografya.u02",
+      "sira": 2,
+      "ad": "MEKÂNSAL BİLGİ TEKNOLOJİLERİ",
+      "konular": [
+        {
+          "id": "s10.cografya.u02.k01",
+          "ad": "Örnek uygulamalar üzerinden CBS ve uzaktan algılamanın kullanım alanlarını özetleyebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "COĞ.10.2.1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s10.cografya.u02.k02",
+          "ad": "Mekânsal bilgi teknolojilerini kullanarak altlık haritalar üzerinde mekânsal veriler oluşturabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "COĞ.10.2.2"
+          ],
+          "kazanim_indeksi": 1
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s10.cografya.u02.k01",
+          "to": "s10.cografya.u02.k02",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "COĞ.10.2.1",
+          "metin": "Örnek uygulamalar üzerinden CBS ve uzaktan algılamanın kullanım alanlarını özetleyebilme"
+        },
+        {
+          "kod": "COĞ.10.2.2",
+          "metin": "Mekânsal bilgi teknolojilerini kullanarak altlık haritalar üzerinde mekânsal veriler oluşturabilme"
+        }
+      ]
+    },
+    {
+      "id": "s10.cografya.u03",
+      "sira": 3,
+      "ad": "DOĞAL SİSTEMLER VE SÜREÇLER",
+      "konular": [
+        {
+          "id": "s10.cografya.u03.k01",
+          "ad": "Yerkürenin tektonik yapısını çözümleyebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "COĞ.10.3.1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s10.cografya.u03.k02",
+          "ad": "Yeryüzü şekillerinin oluşumunda etkili olan aşınma ve çözünme süreçleri ile iklim ve kayaç özellikleri arasındaki ilişkileri yapılandırabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "COĞ.10.3.2"
+          ],
+          "kazanim_indeksi": 1
+        },
+        {
+          "id": "s10.cografya.u03.k03",
+          "ad": "Yeryüzü şekillerinin oluşumunu aşınım ve birikim süreçleri açısından çözümleyebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "COĞ.10.3.3"
+          ],
+          "kazanim_indeksi": 2
+        },
+        {
+          "id": "s10.cografya.u03.k04",
+          "ad": "Yeryüzü şekillerinin oluşumunda doğal süreçlerin etkilerini saha/sanal saha çalışmalarıyla araştırabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "COĞ.10.3.4"
+          ],
+          "kazanim_indeksi": 3
+        },
+        {
+          "id": "s10.cografya.u03.k05",
+          "ad": "Yakın çevresindeki yeryüzü şekilleri ile beşerî faaliyetler arasındaki etkileşimi sorgulayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "COĞ.10.3.5"
+          ],
+          "kazanim_indeksi": 4
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s10.cografya.u03.k01",
+          "to": "s10.cografya.u03.k02",
+          "weight": 0.6
+        },
+        {
+          "from": "s10.cografya.u03.k02",
+          "to": "s10.cografya.u03.k03",
+          "weight": 0.6
+        },
+        {
+          "from": "s10.cografya.u03.k03",
+          "to": "s10.cografya.u03.k04",
+          "weight": 0.6
+        },
+        {
+          "from": "s10.cografya.u03.k04",
+          "to": "s10.cografya.u03.k05",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "COĞ.10.3.1",
+          "metin": "Yerkürenin tektonik yapısını çözümleyebilme"
+        },
+        {
+          "kod": "COĞ.10.3.2",
+          "metin": "Yeryüzü şekillerinin oluşumunda etkili olan aşınma ve çözünme süreçleri ile iklim ve kayaç özellikleri arasındaki ilişkileri yapılandırabilme"
+        },
+        {
+          "kod": "COĞ.10.3.3",
+          "metin": "Yeryüzü şekillerinin oluşumunu aşınım ve birikim süreçleri açısından çözümleyebilme"
+        },
+        {
+          "kod": "COĞ.10.3.4",
+          "metin": "Yeryüzü şekillerinin oluşumunda doğal süreçlerin etkilerini saha/sanal saha çalışmalarıyla araştırabilme"
+        },
+        {
+          "kod": "COĞ.10.3.5",
+          "metin": "Yakın çevresindeki yeryüzü şekilleri ile beşerî faaliyetler arasındaki etkileşimi sorgulayabilme"
+        }
+      ]
+    },
+    {
+      "id": "s10.cografya.u04",
+      "sira": 4,
+      "ad": "BEŞERÎ SİSTEMLER VE SÜREÇLER",
+      "konular": [
+        {
+          "id": "s10.cografya.u04.k01",
+          "ad": "Yerleşme yeri seçiminde ve yerleşmelerin gelişiminde etkili olan coğrafi faktörleri sorgulayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "COĞ.10.4.1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s10.cografya.u04.k02",
+          "ad": "Türkiye ve dünyadaki yerleşmeleri fonksiyonlarına göre sınıflandırabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "COĞ.10.4.2"
+          ],
+          "kazanim_indeksi": 1
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s10.cografya.u04.k01",
+          "to": "s10.cografya.u04.k02",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "COĞ.10.4.1",
+          "metin": "Yerleşme yeri seçiminde ve yerleşmelerin gelişiminde etkili olan coğrafi faktörleri sorgulayabilme"
+        },
+        {
+          "kod": "COĞ.10.4.2",
+          "metin": "Türkiye ve dünyadaki yerleşmeleri fonksiyonlarına göre sınıflandırabilme"
+        }
+      ]
+    },
+    {
+      "id": "s10.cografya.u05",
+      "sira": 5,
+      "ad": "EKONOMİK FAALİYETLER VE ETKİLERİ",
+      "konular": [
+        {
+          "id": "s10.cografya.u05.k01",
+          "ad": "Ekonomik faaliyetleri sektörlere göre sınıflandırabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "COĞ.10.5.1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s10.cografya.u05.k02",
+          "ad": "Ekonomik sektörlerin dağılımını gösteren tablo, grafik, şekil ve/veya diyagramlar üzerinden farklı gelişmişlik seviyesine sahip ülkeleri karşılaştırabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "COĞ.10.5.2"
+          ],
+          "kazanim_indeksi": 1
+        },
+        {
+          "id": "s10.cografya.u05.k03",
+          "ad": "Ekonomik sektörlerin Türkiye ekonomisindeki yeri ve önemini gösteren tablo, grafik, şekil ve/veya diyagram hazırlayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "COĞ.10.5.3"
+          ],
+          "kazanim_indeksi": 2
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s10.cografya.u05.k01",
+          "to": "s10.cografya.u05.k02",
+          "weight": 0.6
+        },
+        {
+          "from": "s10.cografya.u05.k02",
+          "to": "s10.cografya.u05.k03",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "COĞ.10.5.1",
+          "metin": "Ekonomik faaliyetleri sektörlere göre sınıflandırabilme"
+        },
+        {
+          "kod": "COĞ.10.5.2",
+          "metin": "Ekonomik sektörlerin dağılımını gösteren tablo, grafik, şekil ve/veya diyagramlar üzerinden farklı gelişmişlik seviyesine sahip ülkeleri karşılaştırabilme"
+        },
+        {
+          "kod": "COĞ.10.5.3",
+          "metin": "Ekonomik sektörlerin Türkiye ekonomisindeki yeri ve önemini gösteren tablo, grafik, şekil ve/veya diyagram hazırlayabilme"
+        }
+      ]
+    },
+    {
+      "id": "s10.cografya.u06",
+      "sira": 6,
+      "ad": "AFETLER VE SÜRDÜRÜLEBİLİR ÇEVRE",
+      "konular": [
+        {
+          "id": "s10.cografya.u06.k01",
+          "ad": "Afetlerle mücadelede iyi uygulama örneklerini sorgulayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "COĞ.10.6.1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s10.cografya.u06.k02",
+          "ad": "Afete dirençli yaşam alanlarının coğrafi koşullarını çözümleyebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "COĞ.10.6.2"
+          ],
+          "kazanim_indeksi": 1
+        },
+        {
+          "id": "s10.cografya.u06.k03",
+          "ad": "Mekânın özelliklerine göre afetlerden korunma uygulamalarına karar verebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "COĞ.10.6.3"
+          ],
+          "kazanim_indeksi": 2
+        },
+        {
+          "id": "s10.cografya.u06.k04",
+          "ad": "Afetlerden korunma amacı ile afet bilinci oluşturmanın faydalarını yansıtabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "COĞ.10.6.4"
+          ],
+          "kazanim_indeksi": 3
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s10.cografya.u06.k01",
+          "to": "s10.cografya.u06.k02",
+          "weight": 0.6
+        },
+        {
+          "from": "s10.cografya.u06.k02",
+          "to": "s10.cografya.u06.k03",
+          "weight": 0.6
+        },
+        {
+          "from": "s10.cografya.u06.k03",
+          "to": "s10.cografya.u06.k04",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "COĞ.10.6.1",
+          "metin": "Afetlerle mücadelede iyi uygulama örneklerini sorgulayabilme"
+        },
+        {
+          "kod": "COĞ.10.6.2",
+          "metin": "Afete dirençli yaşam alanlarının coğrafi koşullarını çözümleyebilme"
+        },
+        {
+          "kod": "COĞ.10.6.3",
+          "metin": "Mekânın özelliklerine göre afetlerden korunma uygulamalarına karar verebilme"
+        },
+        {
+          "kod": "COĞ.10.6.4",
+          "metin": "Afetlerden korunma amacı ile afet bilinci oluşturmanın faydalarını yansıtabilme"
+        }
+      ]
+    },
+    {
+      "id": "s10.cografya.u07",
+      "sira": 7,
+      "ad": "BÖLGELER, ÜLKELER VE KÜRESEL BAĞLANTILAR",
+      "konular": [
+        {
+          "id": "s10.cografya.u07.k01",
+          "ad": "Türk dünyasının ortak kültürel özellikleri hakkında analojik çıkarım yapabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "COĞ.10.7.1"
+          ],
+          "kazanim_indeksi": 0
+        }
+      ],
+      "onkosullar": [],
+      "kazanimlar": [
+        {
+          "kod": "COĞ.10.7.1",
+          "metin": "Türk dünyasının ortak kültürel özellikleri hakkında analojik çıkarım yapabilme"
+        }
+      ]
+    }
+  ],
+  "dis_onkosullar": [],
+  "not": "PDF metniyle eşleştirilen taslak. Konu sırası ve kapsamı öğretmen incelemesi bekliyor."
+}

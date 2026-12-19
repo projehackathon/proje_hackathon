@@ -1,0 +1,536 @@
+{
+  "schema_version": "1.0.0",
+  "sinif": 12,
+  "ders_id": "cografya",
+  "ders_adi": "Coğrafya",
+  "durum": "taslak_llm",
+  "program": {
+    "ad": "Coğrafya Dersi Öğretim Programı",
+    "kaynak_url": "https://tymm.meb.gov.tr/assets/pdf/cografya-dersi_20260819_142604_415.pdf"
+  },
+  "uniteler": [
+    {
+      "id": "s12.cografya.u01",
+      "sira": 1,
+      "ad": "COĞRAFYANIN DOĞASI",
+      "konular": [
+        {
+          "id": "s12.cografya.u01.k01",
+          "ad": "Geleceğin dünyasında coğrafya biliminin etkilerine ilişkin öngörüde bulunabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "COĞ.12.1.1"
+          ],
+          "kazanim_indeksi": 0
+        }
+      ],
+      "onkosullar": [],
+      "kazanimlar": [
+        {
+          "kod": "COĞ.12.1.1",
+          "metin": "Geleceğin dünyasında coğrafya biliminin etkilerine ilişkin öngörüde bulunabilme"
+        }
+      ]
+    },
+    {
+      "id": "s12.cografya.u02",
+      "sira": 2,
+      "ad": "MEKÂNSAL BİLGİ TEKNOLOJİLERİ",
+      "konular": [
+        {
+          "id": "s12.cografya.u02.k01",
+          "ad": "Web tabanlı CBS ile oluşturulan tematik haritaları kullanarak uygulamalar yapabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "COĞ.12.2.1"
+          ],
+          "kazanim_indeksi": 0
+        }
+      ],
+      "onkosullar": [],
+      "kazanimlar": [
+        {
+          "kod": "COĞ.12.2.1",
+          "metin": "Web tabanlı CBS ile oluşturulan tematik haritaları kullanarak uygulamalar yapabilme"
+        }
+      ]
+    },
+    {
+      "id": "s12.cografya.u03",
+      "sira": 3,
+      "ad": "DOĞAL SİSTEMLER VE SÜREÇLER",
+      "konular": [
+        {
+          "id": "s12.cografya.u03.k01",
+          "ad": "Toprak oluşum sürecini toprak türleri açısından yapılandırabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "COĞ.12.3.1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s12.cografya.u03.k02",
+          "ad": "Türkiye’de toprak kullanımının etkilerini sorgulayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "COĞ.12.3.2"
+          ],
+          "kazanim_indeksi": 1
+        },
+        {
+          "id": "s12.cografya.u03.k03",
+          "ad": "Coğrafi faktörlerin dünya ve Türkiye’deki bitki örtüsünün çeşitliliği ve dağılışı üzerindeki etkisi hakkında haritalardan çıkarım yapabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "COĞ.12.3.3"
+          ],
+          "kazanim_indeksi": 2
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s12.cografya.u03.k01",
+          "to": "s12.cografya.u03.k02",
+          "weight": 0.6
+        },
+        {
+          "from": "s12.cografya.u03.k02",
+          "to": "s12.cografya.u03.k03",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "COĞ.12.3.1",
+          "metin": "Toprak oluşum sürecini toprak türleri açısından yapılandırabilme"
+        },
+        {
+          "kod": "COĞ.12.3.2",
+          "metin": "Türkiye’de toprak kullanımının etkilerini sorgulayabilme"
+        },
+        {
+          "kod": "COĞ.12.3.3",
+          "metin": "Coğrafi faktörlerin dünya ve Türkiye’deki bitki örtüsünün çeşitliliği ve dağılışı üzerindeki etkisi hakkında haritalardan çıkarım yapabilme"
+        }
+      ]
+    },
+    {
+      "id": "s12.cografya.u04",
+      "sira": 4,
+      "ad": "BEŞERÎ SİSTEMLER VE SÜREÇLER",
+      "konular": [
+        {
+          "id": "s12.cografya.u04.k01",
+          "ad": "Kültür-mekân etkileşimini coğrafi açıdan sorgulayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "COĞ.12.4.1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s12.cografya.u04.k02",
+          "ad": "Kültürel peyzajı sürdürülebilirlik açısından karşılaştırabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "COĞ.12.4.2"
+          ],
+          "kazanim_indeksi": 1
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s12.cografya.u04.k01",
+          "to": "s12.cografya.u04.k02",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "COĞ.12.4.1",
+          "metin": "Kültür-mekân etkileşimini coğrafi açıdan sorgulayabilme"
+        },
+        {
+          "kod": "COĞ.12.4.2",
+          "metin": "Kültürel peyzajı sürdürülebilirlik açısından karşılaştırabilme"
+        }
+      ]
+    },
+    {
+      "id": "s12.cografya.u05",
+      "sira": 5,
+      "ad": "EKONOMİK FAALİYETLER VE ETKİLERİ",
+      "konular": [
+        {
+          "id": "s12.cografya.u05.k01",
+          "ad": "Dünya ve Türkiye’deki ulaşım sistemlerinin gelişim sürecinde meydana gelen değişim ve sürekliliği algılayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "COĞ.12.5.1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s12.cografya.u05.k02",
+          "ad": "Küresel ticaretin mekânsal bağlantılarını çözümleyebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "COĞ.12.5.2"
+          ],
+          "kazanim_indeksi": 1
+        },
+        {
+          "id": "s12.cografya.u05.k03",
+          "ad": "Turizm faaliyetlerinin dünya ve Türkiye’deki sosyal, kültürel, ekonomik, politik ve çevresel etkilerini sorgulayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "COĞ.12.5.3"
+          ],
+          "kazanim_indeksi": 2
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s12.cografya.u05.k01",
+          "to": "s12.cografya.u05.k02",
+          "weight": 0.6
+        },
+        {
+          "from": "s12.cografya.u05.k02",
+          "to": "s12.cografya.u05.k03",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "COĞ.12.5.1",
+          "metin": "Dünya ve Türkiye’deki ulaşım sistemlerinin gelişim sürecinde meydana gelen değişim ve sürekliliği algılayabilme"
+        },
+        {
+          "kod": "COĞ.12.5.2",
+          "metin": "Küresel ticaretin mekânsal bağlantılarını çözümleyebilme"
+        },
+        {
+          "kod": "COĞ.12.5.3",
+          "metin": "Turizm faaliyetlerinin dünya ve Türkiye’deki sosyal, kültürel, ekonomik, politik ve çevresel etkilerini sorgulayabilme"
+        }
+      ]
+    },
+    {
+      "id": "s12.cografya.u06",
+      "sira": 6,
+      "ad": "AFETLER VE SÜRDÜRÜLEBİLİR ÇEVRE",
+      "konular": [
+        {
+          "id": "s12.cografya.u06.k01",
+          "ad": "Türkiye’de toprağın sürdürülebilir kullanımını sorgulayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "COĞ.12.6.1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s12.cografya.u06.k02",
+          "ad": "Türkiye’deki bitki topluluklarında görülen değişim ve sürekliliği algılayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "COĞ.12.6.2"
+          ],
+          "kazanim_indeksi": 1
+        },
+        {
+          "id": "s12.cografya.u06.k03",
+          "ad": "Türkiye ve farklı gelişmişlik seviyesine sahip ülkelerde çevre sorunlarının önlenmesi amacıyla hazırlanan politika ve uygulamaları karşılaştırabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "COĞ.12.6.3"
+          ],
+          "kazanim_indeksi": 2
+        },
+        {
+          "id": "s12.cografya.u06.k04",
+          "ad": "Doğal çevrenin korunması amacıyla yapılan organizasyon ve anlaşmaların etkisine ilişkin bilgi toplayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "COĞ.12.6.4"
+          ],
+          "kazanim_indeksi": 3
+        },
+        {
+          "id": "s12.cografya.u06.k05",
+          "ad": "Dünya veya Türkiye’den örnek bir çevre problemine yönelik çözüm önerisi geliştirebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "COĞ.12.6.5"
+          ],
+          "kazanim_indeksi": 4
+        },
+        {
+          "id": "s12.cografya.u06.k06",
+          "ad": "Doğal ve kültürel mirasa yönelik tehditleri ortadan kaldırmak için ihtiyaç duyulan uygulamalara karar verebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "COĞ.12.6.6"
+          ],
+          "kazanim_indeksi": 5
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s12.cografya.u06.k01",
+          "to": "s12.cografya.u06.k02",
+          "weight": 0.6
+        },
+        {
+          "from": "s12.cografya.u06.k02",
+          "to": "s12.cografya.u06.k03",
+          "weight": 0.6
+        },
+        {
+          "from": "s12.cografya.u06.k03",
+          "to": "s12.cografya.u06.k04",
+          "weight": 0.6
+        },
+        {
+          "from": "s12.cografya.u06.k04",
+          "to": "s12.cografya.u06.k05",
+          "weight": 0.6
+        },
+        {
+          "from": "s12.cografya.u06.k05",
+          "to": "s12.cografya.u06.k06",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "COĞ.12.6.1",
+          "metin": "Türkiye’de toprağın sürdürülebilir kullanımını sorgulayabilme"
+        },
+        {
+          "kod": "COĞ.12.6.2",
+          "metin": "Türkiye’deki bitki topluluklarında görülen değişim ve sürekliliği algılayabilme"
+        },
+        {
+          "kod": "COĞ.12.6.3",
+          "metin": "Türkiye ve farklı gelişmişlik seviyesine sahip ülkelerde çevre sorunlarının önlenmesi amacıyla hazırlanan politika ve uygulamaları karşılaştırabilme"
+        },
+        {
+          "kod": "COĞ.12.6.4",
+          "metin": "Doğal çevrenin korunması amacıyla yapılan organizasyon ve anlaşmaların etkisine ilişkin bilgi toplayabilme"
+        },
+        {
+          "kod": "COĞ.12.6.5",
+          "metin": "Dünya veya Türkiye’den örnek bir çevre problemine yönelik çözüm önerisi geliştirebilme"
+        },
+        {
+          "kod": "COĞ.12.6.6",
+          "metin": "Doğal ve kültürel mirasa yönelik tehditleri ortadan kaldırmak için ihtiyaç duyulan uygulamalara karar verebilme"
+        }
+      ]
+    },
+    {
+      "id": "s12.cografya.u07",
+      "sira": 7,
+      "ad": "BÖLGELER, ÜLKELER VE KÜRESEL BAĞLANTILAR",
+      "konular": [
+        {
+          "id": "s12.cografya.u07.k01",
+          "ad": "Uluslararası birlikteliklerin anlaşmazlıklara sunduğu çözümleri tartışabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "COĞ.12.7.1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s12.cografya.u07.k02",
+          "ad": "Örnek ülkelerin ulaşım sistemlerini karşılaştırabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "COĞ.12.7.2"
+          ],
+          "kazanim_indeksi": 1
+        },
+        {
+          "id": "s12.cografya.u07.k03",
+          "ad": "Örnek bir ülkeyi ticari faaliyetleri açısından sentezleyebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "COĞ.12.7.3"
+          ],
+          "kazanim_indeksi": 2
+        },
+        {
+          "id": "s12.cografya.u07.k04",
+          "ad": "Örnek ülkelerin turizm faaliyetlerini karşılaştırabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "COĞ.12.7.4"
+          ],
+          "kazanim_indeksi": 3
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s12.cografya.u07.k01",
+          "to": "s12.cografya.u07.k02",
+          "weight": 0.6
+        },
+        {
+          "from": "s12.cografya.u07.k02",
+          "to": "s12.cografya.u07.k03",
+          "weight": 0.6
+        },
+        {
+          "from": "s12.cografya.u07.k03",
+          "to": "s12.cografya.u07.k04",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "COĞ.12.7.1",
+          "metin": "Uluslararası birlikteliklerin anlaşmazlıklara sunduğu çözümleri tartışabilme"
+        },
+        {
+          "kod": "COĞ.12.7.2",
+          "metin": "Örnek ülkelerin ulaşım sistemlerini karşılaştırabilme"
+        },
+        {
+          "kod": "COĞ.12.7.3",
+          "metin": "Örnek bir ülkeyi ticari faaliyetleri açısından sentezleyebilme"
+        },
+        {
+          "kod": "COĞ.12.7.4",
+          "metin": "Örnek ülkelerin turizm faaliyetlerini karşılaştırabilme"
+        }
+      ]
+    }
+  ],
+  "dis_onkosullar": [],
+  "zorunlu": false,
+  "not": "PDF metniyle eşleştirilen taslak. Konu sırası ve kapsamı öğretmen incelemesi bekliyor."
+}

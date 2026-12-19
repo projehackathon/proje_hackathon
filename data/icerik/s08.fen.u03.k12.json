@@ -1,0 +1,84 @@
+{
+  "ozet": "Sıvının cisme uyguladığı basınç derinlikle artar. Bunun sonucunda net sıvı kuvveti yukarı yönlüdür. Suda durgun biçimde yüzen bir tekneye etkiyen kaldırma kuvveti teknenin ağırlığına eşittir.",
+  "sorular": [
+    {
+      "soru": "Boşluğu hangi ifade tamamlar? Suda durgun biçimde yüzen bir tekneye etkiyen kaldırma kuvveti teknenin ağırlığına ….",
+      "secenekler": {
+        "a": "eşittir",
+        "b": "göre daha küçüktür",
+        "c": "göre daha büyüktür"
+      },
+      "dogru": "a",
+      "median_time_s": 35,
+      "ipucu": "Önce verilen durumu incele. Konu: Kaldırma kuvveti.",
+      "id": "s08.fen.u03.k12.orta.1",
+      "kaynak": "YZ taslağı (kazanım: kod yok)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Hangi ifade doğrudur?",
+      "secenekler": {
+        "a": "Sıvının cisme uyguladığı basınç derinlikle artar. Bunun sonucunda net sıvı kuvveti yatay yönlüdür.",
+        "b": "Sıvının cisme uyguladığı basınç derinlikle artar. Bunun sonucunda net sıvı kuvveti yukarı yönlüdür.",
+        "c": "Sıvının cisme uyguladığı basınç derinlikle artar. Bunun sonucunda net sıvı kuvveti aşağı yönlüdür."
+      },
+      "dogru": "b",
+      "median_time_s": 30,
+      "ipucu": "Seçeneklerde değişen sözcüğe dikkat et.",
+      "id": "s08.fen.u03.k12.orta.2",
+      "kaynak": "YZ taslağı (kazanım: kod yok)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bu örnek en çok hangi başlıkla ilgilidir? Suda durgun biçimde yüzen bir tekneye etkiyen kaldırma kuvveti teknenin ağırlığına eşittir.",
+      "secenekler": {
+        "a": "Bileşik oluşumu",
+        "b": "Element sınıfları",
+        "c": "Kaldırma kuvveti"
+      },
+      "dogru": "c",
+      "median_time_s": 30,
+      "ipucu": "Örneğin hangi kavramı açıkladığını düşün.",
+      "id": "s08.fen.u03.k12.orta.3",
+      "kaynak": "YZ taslağı (kazanım: kod yok)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Eksik sözü seç. Sıvının cisme uyguladığı basınç derinlikle artar. Bunun sonucunda net sıvı kuvveti … yönlüdür.",
+      "secenekler": {
+        "a": "yatay",
+        "b": "aşağı",
+        "c": "yukarı"
+      },
+      "dogru": "c",
+      "median_time_s": 20,
+      "ipucu": "Özetteki ilk bilgiye bak.",
+      "id": "s08.fen.u03.k12.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: kod yok)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Hangi örnek özetteki bilgiye uygundur?",
+      "secenekler": {
+        "a": "Suda durgun biçimde yüzen bir tekneye etkiyen kaldırma kuvveti teknenin ağırlığına eşittir.",
+        "b": "Suda durgun biçimde yüzen bir tekneye etkiyen kaldırma kuvveti teknenin ağırlığına göre daha küçüktür.",
+        "c": "Suda durgun biçimde yüzen bir tekneye etkiyen kaldırma kuvveti teknenin ağırlığına göre daha büyüktür."
+      },
+      "dogru": "a",
+      "median_time_s": 20,
+      "ipucu": "Örnekteki sonucu hatırla.",
+      "id": "s08.fen.u03.k12.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: kod yok)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.fen.u03.k12",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "GPT-6",
+  "olusturma": "2026-12-19T16:45:38.737921+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: kod yok)",
+  "video": null
+}

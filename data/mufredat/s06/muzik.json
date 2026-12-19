@@ -1,0 +1,343 @@
+{
+  "schema_version": "1.0.0",
+  "sinif": 6,
+  "ders_id": "muzik",
+  "ders_adi": "Müzik",
+  "durum": "taslak_llm",
+  "program": {
+    "ad": "Müzik Dersi Öğretim Programı",
+    "kaynak_url": "https://tymm.meb.gov.tr/assets/pdf/muzik-dersi-programi-tegm.pdf"
+  },
+  "uniteler": [
+    {
+      "id": "s06.muzik.u01",
+      "sira": 1,
+      "ad": "MÜZİK DİLİ",
+      "konular": [
+        {
+          "id": "s06.muzik.u01.k01",
+          "ad": "İstiklâl Marşı’nı nefes yerlerine dikkat ederek söyleyebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "MÜZ.6.1.1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s06.muzik.u01.k02",
+          "ad": "Farklı türdeki eserleri söyleyebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "MÜZ.6.1.2"
+          ],
+          "kazanim_indeksi": 1
+        },
+        {
+          "id": "s06.muzik.u01.k03",
+          "ad": "Belirli gün ve haftalarla ilgili eserleri söyleyebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "MÜZ.6.1.3"
+          ],
+          "kazanim_indeksi": 2
+        },
+        {
+          "id": "s06.muzik.u01.k04",
+          "ad": "Ortak repertuvardaki eserleri söyleyebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "MÜZ.6.1.4"
+          ],
+          "kazanim_indeksi": 3
+        },
+        {
+          "id": "s06.muzik.u01.k05",
+          "ad": "Müzik eserlerine bedensel hareketlerle eşlik edebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "MÜZ.6.1.5"
+          ],
+          "kazanim_indeksi": 4
+        },
+        {
+          "id": "s06.muzik.u01.k06",
+          "ad": "Müzik yazısını çözümleyebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [],
+          "kazanim_indeksi": 5
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s06.muzik.u01.k01",
+          "to": "s06.muzik.u01.k02",
+          "weight": 0.6
+        },
+        {
+          "from": "s06.muzik.u01.k02",
+          "to": "s06.muzik.u01.k03",
+          "weight": 0.6
+        },
+        {
+          "from": "s06.muzik.u01.k03",
+          "to": "s06.muzik.u01.k04",
+          "weight": 0.6
+        },
+        {
+          "from": "s06.muzik.u01.k04",
+          "to": "s06.muzik.u01.k05",
+          "weight": 0.6
+        },
+        {
+          "from": "s06.muzik.u01.k05",
+          "to": "s06.muzik.u01.k06",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "MÜZ.6.1.1",
+          "metin": "İstiklâl Marşı’nı nefes yerlerine dikkat ederek söyleyebilme"
+        },
+        {
+          "kod": "MÜZ.6.1.2",
+          "metin": "Farklı türdeki eserleri söyleyebilme"
+        },
+        {
+          "kod": "MÜZ.6.1.3",
+          "metin": "Belirli gün ve haftalarla ilgili eserleri söyleyebilme"
+        },
+        {
+          "kod": "MÜZ.6.1.4",
+          "metin": "Ortak repertuvardaki eserleri söyleyebilme"
+        },
+        {
+          "kod": "MÜZ.6.1.5",
+          "metin": "Müzik eserlerine bedensel hareketlerle eşlik edebilme"
+        },
+        {
+          "kod": null,
+          "metin": "Müzik yazısını çözümleyebilme"
+        }
+      ]
+    },
+    {
+      "id": "s06.muzik.u02",
+      "sira": 2,
+      "ad": "MÜZİK KÜLTÜRÜ",
+      "konular": [
+        {
+          "id": "s06.muzik.u02.k01",
+          "ad": "Türk müziği türlerini karşılaştırabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "MÜZ.6.2.1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s06.muzik.u02.k02",
+          "ad": "Farklı türdeki eserleri söyleyebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "MÜZ.6.2.2"
+          ],
+          "kazanim_indeksi": 1
+        },
+        {
+          "id": "s06.muzik.u02.k03",
+          "ad": "Türk müziği çalgı topluluklarını karşılaştırabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "MÜZ.6.2.3"
+          ],
+          "kazanim_indeksi": 2
+        },
+        {
+          "id": "s06.muzik.u02.k04",
+          "ad": "Belirli gün ve haftalarla ilgili eserleri söyleyebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "MÜZ.6.2.4"
+          ],
+          "kazanim_indeksi": 3
+        },
+        {
+          "id": "s06.muzik.u02.k05",
+          "ad": "Atatürk’ün Türk müziğine verdiği önemi özetleyebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "MÜZ.6.2.5"
+          ],
+          "kazanim_indeksi": 4
+        },
+        {
+          "id": "s06.muzik.u02.k06",
+          "ad": "Ortak repertuvardaki eserleri söyleyebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "MÜZ.6.2.6"
+          ],
+          "kazanim_indeksi": 5
+        },
+        {
+          "id": "s06.muzik.u02.k07",
+          "ad": "Müzik eserlerine bedensel hareketlerle eşlik edebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "MÜZ.6.2.7"
+          ],
+          "kazanim_indeksi": 6
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s06.muzik.u02.k01",
+          "to": "s06.muzik.u02.k02",
+          "weight": 0.6
+        },
+        {
+          "from": "s06.muzik.u02.k02",
+          "to": "s06.muzik.u02.k03",
+          "weight": 0.6
+        },
+        {
+          "from": "s06.muzik.u02.k03",
+          "to": "s06.muzik.u02.k04",
+          "weight": 0.6
+        },
+        {
+          "from": "s06.muzik.u02.k04",
+          "to": "s06.muzik.u02.k05",
+          "weight": 0.6
+        },
+        {
+          "from": "s06.muzik.u02.k05",
+          "to": "s06.muzik.u02.k06",
+          "weight": 0.6
+        },
+        {
+          "from": "s06.muzik.u02.k06",
+          "to": "s06.muzik.u02.k07",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "MÜZ.6.2.1",
+          "metin": "Türk müziği türlerini karşılaştırabilme"
+        },
+        {
+          "kod": "MÜZ.6.2.2",
+          "metin": "Farklı türdeki eserleri söyleyebilme"
+        },
+        {
+          "kod": "MÜZ.6.2.3",
+          "metin": "Türk müziği çalgı topluluklarını karşılaştırabilme"
+        },
+        {
+          "kod": "MÜZ.6.2.4",
+          "metin": "Belirli gün ve haftalarla ilgili eserleri söyleyebilme"
+        },
+        {
+          "kod": "MÜZ.6.2.5",
+          "metin": "Atatürk’ün Türk müziğine verdiği önemi özetleyebilme"
+        },
+        {
+          "kod": "MÜZ.6.2.6",
+          "metin": "Ortak repertuvardaki eserleri söyleyebilme"
+        },
+        {
+          "kod": "MÜZ.6.2.7",
+          "metin": "Müzik eserlerine bedensel hareketlerle eşlik edebilme"
+        }
+      ]
+    }
+  ],
+  "dis_onkosullar": [
+    {
+      "from": "s05.muzik.u01.k02",
+      "to": "s06.muzik.u01.k02",
+      "weight": 0.65
+    }
+  ],
+  "not": "PDF metniyle eşleştirilen taslak. Konu sırası ve kapsamı öğretmen incelemesi bekliyor."
+}

@@ -1,0 +1,84 @@
+{
+  "ozet": "Bir özelliğe ait alel birleşimi genotiptir. Gözlenebilen özelliğe fenotip denir. Mor rengin baskın olduğu bezelyede Mm gösterimi genotipi bildirir.",
+  "sorular": [
+    {
+      "soru": "Boşluğu hangi ifade tamamlar? Mor rengin baskın olduğu bezelyede Mm gösterimi … bildirir.",
+      "secenekler": {
+        "a": "genotipi",
+        "b": "çiçeğin kokusunu",
+        "c": "bitkinin boyunu"
+      },
+      "dogru": "a",
+      "median_time_s": 35,
+      "ipucu": "Önce verilen durumu incele. Konu: Genotip ve fenotip.",
+      "id": "s08.fen.u02.k04.orta.1",
+      "kaynak": "YZ taslağı (kazanım: F.8.2.2.1)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Hangi ifade doğrudur?",
+      "secenekler": {
+        "a": "Bir özelliğe ait alel birleşimi genotiptir. Gözlenebilen özelliğe genotip denir.",
+        "b": "Bir özelliğe ait alel birleşimi genotiptir. Gözlenebilen özelliğe nükleotid denir.",
+        "c": "Bir özelliğe ait alel birleşimi genotiptir. Gözlenebilen özelliğe fenotip denir."
+      },
+      "dogru": "c",
+      "median_time_s": 30,
+      "ipucu": "Seçeneklerde değişen sözcüğe dikkat et.",
+      "id": "s08.fen.u02.k04.orta.2",
+      "kaynak": "YZ taslağı (kazanım: F.8.2.2.1)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bu örnek en çok hangi başlıkla ilgilidir? Mor rengin baskın olduğu bezelyede Mm gösterimi genotipi bildirir.",
+      "secenekler": {
+        "a": "Genetik ve çevresel değişim",
+        "b": "Genotip ve fenotip",
+        "c": "Klimatoloji"
+      },
+      "dogru": "b",
+      "median_time_s": 30,
+      "ipucu": "Örneğin hangi kavramı açıkladığını düşün.",
+      "id": "s08.fen.u02.k04.orta.3",
+      "kaynak": "YZ taslağı (kazanım: F.8.2.2.1)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Eksik sözü seç. Bir özelliğe ait alel birleşimi genotiptir. Gözlenebilen özelliğe … denir.",
+      "secenekler": {
+        "a": "fenotip",
+        "b": "genotip",
+        "c": "nükleotid"
+      },
+      "dogru": "a",
+      "median_time_s": 20,
+      "ipucu": "Özetteki ilk bilgiye bak.",
+      "id": "s08.fen.u02.k04.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: F.8.2.2.1)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Hangi örnek özetteki bilgiye uygundur?",
+      "secenekler": {
+        "a": "Mor rengin baskın olduğu bezelyede Mm gösterimi bitkinin boyunu bildirir.",
+        "b": "Mor rengin baskın olduğu bezelyede Mm gösterimi genotipi bildirir.",
+        "c": "Mor rengin baskın olduğu bezelyede Mm gösterimi çiçeğin kokusunu bildirir."
+      },
+      "dogru": "b",
+      "median_time_s": 20,
+      "ipucu": "Örnekteki sonucu hatırla.",
+      "id": "s08.fen.u02.k04.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: F.8.2.2.1)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.fen.u02.k04",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "GPT-6",
+  "olusturma": "2026-12-19T16:45:38.699552+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: F.8.2.2.1)",
+  "video": null
+}

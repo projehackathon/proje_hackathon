@@ -1,0 +1,477 @@
+{
+  "schema_version": "1.0.0",
+  "sinif": 5,
+  "ders_id": "din",
+  "ders_adi": "Din Kültürü ve Ahlak Bilgisi",
+  "durum": "taslak_llm",
+  "program": {
+    "ad": "Din Kültürü ve Ahlak Bilgisi Dersi Öğretim Programı",
+    "kaynak_url": "https://mufredat.meb.gov.tr/Dosyalar/202631310725635-dkab48.pdf"
+  },
+  "uniteler": [
+    {
+      "id": "s05.din.u01",
+      "sira": 1,
+      "ad": "ALLAH İNANCI",
+      "konular": [
+        {
+          "id": "s05.din.u01.k01",
+          "ad": "Evrendeki mükemmel düzene ilişkin akıl yürütebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "DKAB.5.1.1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s05.din.u01.k02",
+          "ad": "Evrendeki mükemmel düzenden hareketle Allah’ın (cc) varlığı ve birliğini müşahede edebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "DKAB.5.1.2"
+          ],
+          "kazanim_indeksi": 1
+        },
+        {
+          "id": "s05.din.u01.k03",
+          "ad": "Allah’ın (cc) güzel isimlerini bağlamına uygun kullanabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "DKAB.5.1.3"
+          ],
+          "kazanim_indeksi": 2
+        },
+        {
+          "id": "s05.din.u01.k04",
+          "ad": "İhlas suresini ve bu surenin anlamını okuyarak yorumlayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "DKAB.5.1.4"
+          ],
+          "kazanim_indeksi": 3
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s05.din.u01.k01",
+          "to": "s05.din.u01.k02",
+          "weight": 0.6
+        },
+        {
+          "from": "s05.din.u01.k02",
+          "to": "s05.din.u01.k03",
+          "weight": 0.6
+        },
+        {
+          "from": "s05.din.u01.k03",
+          "to": "s05.din.u01.k04",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "DKAB.5.1.1",
+          "metin": "Evrendeki mükemmel düzene ilişkin akıl yürütebilme"
+        },
+        {
+          "kod": "DKAB.5.1.2",
+          "metin": "Evrendeki mükemmel düzenden hareketle Allah’ın (cc) varlığı ve birliğini müşahede edebilme"
+        },
+        {
+          "kod": "DKAB.5.1.3",
+          "metin": "Allah’ın (cc) güzel isimlerini bağlamına uygun kullanabilme"
+        },
+        {
+          "kod": "DKAB.5.1.4",
+          "metin": "İhlas suresini ve bu surenin anlamını okuyarak yorumlayabilme"
+        }
+      ]
+    },
+    {
+      "id": "s05.din.u02",
+      "sira": 2,
+      "ad": "NAMAZ",
+      "konular": [
+        {
+          "id": "s05.din.u02.k01",
+          "ad": "Namaz ibadetini özetleyebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "DKAB.5.2.1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s05.din.u02.k02",
+          "ad": "Namazın kılınışını gözlemleyebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "DKAB.5.2.2"
+          ],
+          "kazanim_indeksi": 1
+        },
+        {
+          "id": "s05.din.u02.k03",
+          "ad": "Namazın insana kazandırdıkları konusunda analitik düşünebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "DKAB.5.2.3"
+          ],
+          "kazanim_indeksi": 2
+        },
+        {
+          "id": "s05.din.u02.k04",
+          "ad": "Tahiyyat duasını ve bu duanın anlamını okuyarak yorumlayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "DKAB.5.2.4"
+          ],
+          "kazanim_indeksi": 3
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s05.din.u02.k01",
+          "to": "s05.din.u02.k02",
+          "weight": 0.6
+        },
+        {
+          "from": "s05.din.u02.k02",
+          "to": "s05.din.u02.k03",
+          "weight": 0.6
+        },
+        {
+          "from": "s05.din.u02.k03",
+          "to": "s05.din.u02.k04",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "DKAB.5.2.1",
+          "metin": "Namaz ibadetini özetleyebilme"
+        },
+        {
+          "kod": "DKAB.5.2.2",
+          "metin": "Namazın kılınışını gözlemleyebilme"
+        },
+        {
+          "kod": "DKAB.5.2.3",
+          "metin": "Namazın insana kazandırdıkları konusunda analitik düşünebilme"
+        },
+        {
+          "kod": "DKAB.5.2.4",
+          "metin": "Tahiyyat duasını ve bu duanın anlamını okuyarak yorumlayabilme"
+        }
+      ]
+    },
+    {
+      "id": "s05.din.u03",
+      "sira": 3,
+      "ad": "KUR’AN-I KERİM",
+      "konular": [
+        {
+          "id": "s05.din.u03.k01",
+          "ad": "Kur’an-ı Kerim’in iç düzenini çözümleyebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "DKAB.5.3.1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s05.din.u03.k02",
+          "ad": "Kur’an-ı Kerim’in temel özellikleri hakkında bilgi toplayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "DKAB.5.3.2"
+          ],
+          "kazanim_indeksi": 1
+        },
+        {
+          "id": "s05.din.u03.k03",
+          "ad": "Kur’an-ı Kerim’in ana konuları hakkında ayet meallerine başvurabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "DKAB.5.3.3"
+          ],
+          "kazanim_indeksi": 2
+        },
+        {
+          "id": "s05.din.u03.k04",
+          "ad": "Kevser suresini ve bu surenin anlamını okuyarak yorumlayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "DKAB.5.3.4"
+          ],
+          "kazanim_indeksi": 3
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s05.din.u03.k01",
+          "to": "s05.din.u03.k02",
+          "weight": 0.6
+        },
+        {
+          "from": "s05.din.u03.k02",
+          "to": "s05.din.u03.k03",
+          "weight": 0.6
+        },
+        {
+          "from": "s05.din.u03.k03",
+          "to": "s05.din.u03.k04",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "DKAB.5.3.1",
+          "metin": "Kur’an-ı Kerim’in iç düzenini çözümleyebilme"
+        },
+        {
+          "kod": "DKAB.5.3.2",
+          "metin": "Kur’an-ı Kerim’in temel özellikleri hakkında bilgi toplayabilme"
+        },
+        {
+          "kod": "DKAB.5.3.3",
+          "metin": "Kur’an-ı Kerim’in ana konuları hakkında ayet meallerine başvurabilme"
+        },
+        {
+          "kod": "DKAB.5.3.4",
+          "metin": "Kevser suresini ve bu surenin anlamını okuyarak yorumlayabilme"
+        }
+      ]
+    },
+    {
+      "id": "s05.din.u04",
+      "sira": 4,
+      "ad": "PEYGAMBER KISSALARI",
+      "konular": [
+        {
+          "id": "s05.din.u04.k01",
+          "ad": "Peygamberlikle ilgili naklî delilleri kullanabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "DKAB.5.4.1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s05.din.u04.k02",
+          "ad": "Peygamber kıssalarında verilen öğütleri sentezleyebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "DKAB.5.4.2"
+          ],
+          "kazanim_indeksi": 1
+        },
+        {
+          "id": "s05.din.u04.k03",
+          "ad": "Kureyş suresini ve bu surenin anlamını okuyarak yorumlayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "DKAB.5.4.3"
+          ],
+          "kazanim_indeksi": 2
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s05.din.u04.k01",
+          "to": "s05.din.u04.k02",
+          "weight": 0.6
+        },
+        {
+          "from": "s05.din.u04.k02",
+          "to": "s05.din.u04.k03",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "DKAB.5.4.1",
+          "metin": "Peygamberlikle ilgili naklî delilleri kullanabilme"
+        },
+        {
+          "kod": "DKAB.5.4.2",
+          "metin": "Peygamber kıssalarında verilen öğütleri sentezleyebilme"
+        },
+        {
+          "kod": "DKAB.5.4.3",
+          "metin": "Kureyş suresini ve bu surenin anlamını okuyarak yorumlayabilme"
+        }
+      ]
+    },
+    {
+      "id": "s05.din.u05",
+      "sira": 5,
+      "ad": "MİMARİMİZDE DİNÎ MOTİFLER",
+      "konular": [
+        {
+          "id": "s05.din.u05.k01",
+          "ad": "Dinin mimarimize etkisini çözümleyebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "DKAB.5.5.1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s05.din.u05.k02",
+          "ad": "Camilerin bölümlerini sınıflandırabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "DKAB.5.5.2"
+          ],
+          "kazanim_indeksi": 1
+        },
+        {
+          "id": "s05.din.u05.k03",
+          "ad": "Kültürümüzde yer alan cami örneklerinin özellikleriyle ilgili mukayese yapabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "DKAB.5.5.3"
+          ],
+          "kazanim_indeksi": 2
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s05.din.u05.k01",
+          "to": "s05.din.u05.k02",
+          "weight": 0.6
+        },
+        {
+          "from": "s05.din.u05.k02",
+          "to": "s05.din.u05.k03",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "DKAB.5.5.1",
+          "metin": "Dinin mimarimize etkisini çözümleyebilme"
+        },
+        {
+          "kod": "DKAB.5.5.2",
+          "metin": "Camilerin bölümlerini sınıflandırabilme"
+        },
+        {
+          "kod": "DKAB.5.5.3",
+          "metin": "Kültürümüzde yer alan cami örneklerinin özellikleriyle ilgili mukayese yapabilme"
+        }
+      ]
+    }
+  ],
+  "dis_onkosullar": [],
+  "not": "PDF metniyle eşleştirilen taslak. Konu sırası ve kapsamı öğretmen incelemesi bekliyor."
+}

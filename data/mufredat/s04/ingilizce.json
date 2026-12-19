@@ -1,0 +1,3345 @@
+{
+  "schema_version": "1.0.0",
+  "sinif": 4,
+  "ders_id": "ingilizce",
+  "ders_adi": "İngilizce",
+  "durum": "taslak_llm",
+  "program": {
+    "ad": "İngilizce Dersi Öğretim Programı",
+    "kaynak_url": "https://tymm.meb.gov.tr/assets/pdf/ingilizce-dersi-2-8.pdf"
+  },
+  "uniteler": [
+    {
+      "id": "s04.ingilizce.u01",
+      "sira": 1,
+      "ad": "SCHOOL LIFE",
+      "konular": [
+        {
+          "id": "s04.ingilizce.u01.k01",
+          "ad": "SCHOOL LIFE · Dinleme 1",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "ENG.4.1.L1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s04.ingilizce.u01.k02",
+          "ad": "SCHOOL LIFE · Dinleme 2",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "ENG.4.1.L2"
+          ],
+          "kazanim_indeksi": 1
+        },
+        {
+          "id": "s04.ingilizce.u01.k03",
+          "ad": "SCHOOL LIFE · Dinleme 3",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "ENG.4.1.L3"
+          ],
+          "kazanim_indeksi": 2
+        },
+        {
+          "id": "s04.ingilizce.u01.k04",
+          "ad": "SCHOOL LIFE · Dinleme 4",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "ENG.4.1.L4"
+          ],
+          "kazanim_indeksi": 3
+        },
+        {
+          "id": "s04.ingilizce.u01.k05",
+          "ad": "SCHOOL LIFE · Sesletim 1",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "ENG.4.1.P1"
+          ],
+          "kazanim_indeksi": 4
+        },
+        {
+          "id": "s04.ingilizce.u01.k06",
+          "ad": "SCHOOL LIFE · Okuma 1",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "ENG.4.1.R1"
+          ],
+          "kazanim_indeksi": 5
+        },
+        {
+          "id": "s04.ingilizce.u01.k07",
+          "ad": "SCHOOL LIFE · Okuma 2",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "ENG.4.1.R2"
+          ],
+          "kazanim_indeksi": 6
+        },
+        {
+          "id": "s04.ingilizce.u01.k08",
+          "ad": "SCHOOL LIFE · Okuma 3",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "ENG.4.1.R3"
+          ],
+          "kazanim_indeksi": 7
+        },
+        {
+          "id": "s04.ingilizce.u01.k09",
+          "ad": "SCHOOL LIFE · Okuma 4",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "ENG.4.1.R4"
+          ],
+          "kazanim_indeksi": 8
+        },
+        {
+          "id": "s04.ingilizce.u01.k10",
+          "ad": "SCHOOL LIFE · Kelime bilgisi 1",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "ENG.4.1.V1"
+          ],
+          "kazanim_indeksi": 9
+        },
+        {
+          "id": "s04.ingilizce.u01.k11",
+          "ad": "SCHOOL LIFE · Dil bilgisi 1",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "ENG.4.1.G1"
+          ],
+          "kazanim_indeksi": 10
+        },
+        {
+          "id": "s04.ingilizce.u01.k12",
+          "ad": "SCHOOL LIFE · Yazma 1",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "ENG.4.1.W1"
+          ],
+          "kazanim_indeksi": 11
+        },
+        {
+          "id": "s04.ingilizce.u01.k13",
+          "ad": "SCHOOL LIFE · Yazma 2",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "ENG.4.1.W2"
+          ],
+          "kazanim_indeksi": 12
+        },
+        {
+          "id": "s04.ingilizce.u01.k14",
+          "ad": "SCHOOL LIFE · Yazma 3",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "ENG.4.1.W3"
+          ],
+          "kazanim_indeksi": 13
+        },
+        {
+          "id": "s04.ingilizce.u01.k15",
+          "ad": "SCHOOL LIFE · Yazma 4",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "ENG.4.1.W4"
+          ],
+          "kazanim_indeksi": 14
+        },
+        {
+          "id": "s04.ingilizce.u01.k16",
+          "ad": "SCHOOL LIFE · Yazma 5",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "ENG.4.1.W5"
+          ],
+          "kazanim_indeksi": 15
+        },
+        {
+          "id": "s04.ingilizce.u01.k17",
+          "ad": "SCHOOL LIFE · Yazma 6",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "ENG.4.1.W6"
+          ],
+          "kazanim_indeksi": 16
+        },
+        {
+          "id": "s04.ingilizce.u01.k18",
+          "ad": "SCHOOL LIFE · Konuşma 1",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "ENG.4.1.S1"
+          ],
+          "kazanim_indeksi": 17
+        },
+        {
+          "id": "s04.ingilizce.u01.k19",
+          "ad": "SCHOOL LIFE · Konuşma 2",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "ENG.4.1.S2"
+          ],
+          "kazanim_indeksi": 18
+        },
+        {
+          "id": "s04.ingilizce.u01.k20",
+          "ad": "SCHOOL LIFE · Konuşma 3",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "ENG.4.1.S3"
+          ],
+          "kazanim_indeksi": 19
+        },
+        {
+          "id": "s04.ingilizce.u01.k21",
+          "ad": "SCHOOL LIFE · Konuşma 4",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "ENG.4.1.S4"
+          ],
+          "kazanim_indeksi": 20
+        },
+        {
+          "id": "s04.ingilizce.u01.k22",
+          "ad": "SCHOOL LIFE · Konuşma 5",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "ENG.4.1.S5"
+          ],
+          "kazanim_indeksi": 21
+        },
+        {
+          "id": "s04.ingilizce.u01.k23",
+          "ad": "SCHOOL LIFE · Konuşma 6",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "ENG.4.1.S6"
+          ],
+          "kazanim_indeksi": 22
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s04.ingilizce.u01.k01",
+          "to": "s04.ingilizce.u01.k02",
+          "weight": 0.6
+        },
+        {
+          "from": "s04.ingilizce.u01.k02",
+          "to": "s04.ingilizce.u01.k03",
+          "weight": 0.6
+        },
+        {
+          "from": "s04.ingilizce.u01.k03",
+          "to": "s04.ingilizce.u01.k04",
+          "weight": 0.6
+        },
+        {
+          "from": "s04.ingilizce.u01.k04",
+          "to": "s04.ingilizce.u01.k05",
+          "weight": 0.6
+        },
+        {
+          "from": "s04.ingilizce.u01.k05",
+          "to": "s04.ingilizce.u01.k06",
+          "weight": 0.6
+        },
+        {
+          "from": "s04.ingilizce.u01.k06",
+          "to": "s04.ingilizce.u01.k07",
+          "weight": 0.6
+        },
+        {
+          "from": "s04.ingilizce.u01.k07",
+          "to": "s04.ingilizce.u01.k08",
+          "weight": 0.6
+        },
+        {
+          "from": "s04.ingilizce.u01.k08",
+          "to": "s04.ingilizce.u01.k09",
+          "weight": 0.6
+        },
+        {
+          "from": "s04.ingilizce.u01.k09",
+          "to": "s04.ingilizce.u01.k10",
+          "weight": 0.6
+        },
+        {
+          "from": "s04.ingilizce.u01.k10",
+          "to": "s04.ingilizce.u01.k11",
+          "weight": 0.6
+        },
+        {
+          "from": "s04.ingilizce.u01.k11",
+          "to": "s04.ingilizce.u01.k12",
+          "weight": 0.6
+        },
+        {
+          "from": "s04.ingilizce.u01.k12",
+          "to": "s04.ingilizce.u01.k13",
+          "weight": 0.6
+        },
+        {
+          "from": "s04.ingilizce.u01.k13",
+          "to": "s04.ingilizce.u01.k14",
+          "weight": 0.6
+        },
+        {
+          "from": "s04.ingilizce.u01.k14",
+          "to": "s04.ingilizce.u01.k15",
+          "weight": 0.6
+        },
+        {
+          "from": "s04.ingilizce.u01.k15",
+          "to": "s04.ingilizce.u01.k16",
+          "weight": 0.6
+        },
+        {
+          "from": "s04.ingilizce.u01.k16",
+          "to": "s04.ingilizce.u01.k17",
+          "weight": 0.6
+        },
+        {
+          "from": "s04.ingilizce.u01.k17",
+          "to": "s04.ingilizce.u01.k18",
+          "weight": 0.6
+        },
+        {
+          "from": "s04.ingilizce.u01.k18",
+          "to": "s04.ingilizce.u01.k19",
+          "weight": 0.6
+        },
+        {
+          "from": "s04.ingilizce.u01.k19",
+          "to": "s04.ingilizce.u01.k20",
+          "weight": 0.6
+        },
+        {
+          "from": "s04.ingilizce.u01.k20",
+          "to": "s04.ingilizce.u01.k21",
+          "weight": 0.6
+        },
+        {
+          "from": "s04.ingilizce.u01.k21",
+          "to": "s04.ingilizce.u01.k22",
+          "weight": 0.6
+        },
+        {
+          "from": "s04.ingilizce.u01.k22",
+          "to": "s04.ingilizce.u01.k23",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "ENG.4.1.L1",
+          "metin": "Pupils can get ready for the listening/watching-comprehension process for the current content on “school life with people at school; daily routines and activities at school; activities at present, favourite activities; favourite months; national days and celebrations”."
+        },
+        {
+          "kod": "ENG.4.1.L2",
+          "metin": "Pupils can bring information about the current content on “school life with people at school; daily routines and activities at school; activities at present, favourite activities; favourite months; national days and celebrations” together with key details and main components while listening/watching it."
+        },
+        {
+          "kod": "ENG.4.1.L3",
+          "metin": "Pupils can make meaning of/derive meaning from the current content on “school life with people at school; daily routines and activities at school; activities at present, favourite activities; favourite months; national days and celebrations” through details by listening/ watching it carefully."
+        },
+        {
+          "kod": "ENG.4.1.L4",
+          "metin": "Pupils can convey their knowledge, experience, thoughts, and feelings about the whole listening/watching-comprehension process in relation to the current content on “school life with people at school; daily routines and activities at school; activities at present, favourite activities; favourite months; national days and celebrations” in a very simple way."
+        },
+        {
+          "kod": "ENG.4.1.P1",
+          "metin": "Pupils can select and use the target phonological elements of the current content about “school life with people at school; daily routines and activities at school; activities at present, favourite activities; favourite months; national days and celebrations” accurately, authentically, and naturally through spontaneous selection and using it in an appropriate and effective way when communicating with others."
+        },
+        {
+          "kod": "ENG.4.1.R1",
+          "metin": "Pupils can get ready for the reading-comprehension process about the current content on “school life with people at school; daily routines and activities at school; activities at present, favourite activities; favourite months; national days and celebrations”."
+        },
+        {
+          "kod": "ENG.4.1.R2",
+          "metin": "Pupils can bring information about the current content on “school life with people at school; daily routines and activities at school; activities at present, favourite activities; favourite months; national days and celebrations” through skimming (looking quickly at) the audiovisual elements and reading the content very quickly."
+        },
+        {
+          "kod": "ENG.4.1.R3",
+          "metin": "Pupils can make meaning of/derive meaning from the current content about “school life with people at school; daily routines and activities at school; activities at present, favourite activities; favourite months; national days and celebrations” by reading it carefully."
+        },
+        {
+          "kod": "ENG.4.1.R4",
+          "metin": "Pupils can convey their knowledge, experiences, thoughts, and feelings related to the readingcomprehension process about the current content, “school life with people at school; daily routines and activities at school; activities at present, favourite activities; favourite months; national days and celebrations” for reflection in relation to themselves or others, both individually and/or with others."
+        },
+        {
+          "kod": "ENG.4.1.V1",
+          "metin": "Pupils can select and use the target vocabulary of the current content about “school life with people at school; daily routines and activities at school; activities at present, favourite activities; favourite months; national days and celebrations” accurately, authentically, spontaneously, and naturally and use it appropriately and effectively when communicating with others."
+        },
+        {
+          "kod": "ENG.4.1.G1",
+          "metin": "Pupils can select and use the language including target grammatical elements of the current content about “school life with people at school; daily routines and activities at school; activities at present, favourite activities; favourite months; national days and celebrations” accurately, authentically, spontaneously, and naturally and use it appropriately and effectively when communicating with others."
+        },
+        {
+          "kod": "ENG.4.1.W1",
+          "metin": "Pupils can get ready for the writing-expression process about the current content on “school life with people at school; daily routines and activities at school; activities at present, favourite activities; favourite months; national days and celebrations” in an age- and level-appropriate way."
+        },
+        {
+          "kod": "ENG.4.1.W2",
+          "metin": "Pupils can copy the model/example on the writing task about the current content on “school life with people at school; daily routines and activities at school; activities at present, favourite activities; favourite months; national days and celebrations” based on the model/example provided to practise for further writing activities."
+        },
+        {
+          "kod": "ENG.4.1.W3",
+          "metin": "Pupils can organise and form a content for the assigned writing task on the current content “school life with people at school; daily routines and activities at school; activities at present, favourite activities; favourite months; national days and celebrations” based on the model/ example provided."
+        },
+        {
+          "kod": "ENG.4.1.W4",
+          "metin": "Pupils can practise writing by constructing content for the assigned writing task on the current content “school life with people at school; daily routines and activities at school; activities at present, favourite activities; favourite months; national days and celebrations”."
+        },
+        {
+          "kod": "ENG.4.1.W5",
+          "metin": "Pupils can reorganise and use information by reconstructing it in the new written tasks about the “school life with people at school; daily routines and activities at school; activities at present, favourite activities; favourite months; national days and celebrations” to communicate with other people."
+        },
+        {
+          "kod": "ENG.4.1.W6",
+          "metin": "Pupils can convey their knowledge, experiences, thoughts, and feelings related to the writingexpression process about the current content, “school life with people at school; daily routines and activities at school; activities at present, favourite activities; favourite months; national days and celebrations” very simply for reflection in relation to themselves or others, both individually and/or with others."
+        },
+        {
+          "kod": "ENG.4.1.S1",
+          "metin": "Pupils can get ready for speaking-expression process about the current content on “school life with people at school; daily routines and activities at school; activities at present, favourite activities; favourite months; national days and celebrations” with the help of supplementary audio-visual materials."
+        },
+        {
+          "kod": "ENG.4.1.S2",
+          "metin": "Pupils can imitate the model/example for producing verbal content about the current theme on “school life with people at school; daily routines and activities at school; activities at present, favourite activities; favourite months; national days and celebrations”."
+        },
+        {
+          "kod": "ENG.4.1.S3",
+          "metin": "Pupils can organise simple new verbal content on “school life with people at school; daily routines and activities at school; activities at present, favourite activities; favourite months; national days and celebrations” by speaking accurately, efficiently, and authentically."
+        },
+        {
+          "kod": "ENG.4.1.S4",
+          "metin": "Pupils can form a simple new verbal content on “school life with people at school; daily routines and activities at school; activities at present, favourite activities; favourite months; national days and celebrations” through reconstruction by speaking accurately, efficiently, and authentically."
+        },
+        {
+          "kod": "ENG.4.1.S5",
+          "metin": "Pupils can reorganise and use information about the current theme on “school life with people at school; daily routines and activities at school; activities at present, favourite activities; favourite months; national days and celebrations” by reconstructing it to communicate with other people."
+        },
+        {
+          "kod": "ENG.4.1.S6",
+          "metin": "Pupils can convey their knowledge, experiences, thoughts, and feelings related to the writingexpression process about the current content, “school life with people at school; daily routines and activities at school; activities at present, favourite activities; favourite months; national days and celebrations” very simply for reflection in relation to themselves or others, both individually and/or with others."
+        }
+      ]
+    },
+    {
+      "id": "s04.ingilizce.u02",
+      "sira": 2,
+      "ad": "CLASSROOM LIFE",
+      "konular": [
+        {
+          "id": "s04.ingilizce.u02.k01",
+          "ad": "CLASSROOM LIFE · Dinleme 1",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "ENG.4.2.L1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s04.ingilizce.u02.k02",
+          "ad": "CLASSROOM LIFE · Dinleme 2",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "ENG.4.2.L2"
+          ],
+          "kazanim_indeksi": 1
+        },
+        {
+          "id": "s04.ingilizce.u02.k03",
+          "ad": "CLASSROOM LIFE · Dinleme 3",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "ENG.4.2.L3"
+          ],
+          "kazanim_indeksi": 2
+        },
+        {
+          "id": "s04.ingilizce.u02.k04",
+          "ad": "CLASSROOM LIFE · Dinleme 4",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "ENG.4.2.L4"
+          ],
+          "kazanim_indeksi": 3
+        },
+        {
+          "id": "s04.ingilizce.u02.k05",
+          "ad": "CLASSROOM LIFE · Sesletim 1",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "ENG.4.2.P1"
+          ],
+          "kazanim_indeksi": 4
+        },
+        {
+          "id": "s04.ingilizce.u02.k06",
+          "ad": "CLASSROOM LIFE · Okuma 1",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "ENG.4.2.R1"
+          ],
+          "kazanim_indeksi": 5
+        },
+        {
+          "id": "s04.ingilizce.u02.k07",
+          "ad": "CLASSROOM LIFE · Okuma 2",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "ENG.4.2.R2"
+          ],
+          "kazanim_indeksi": 6
+        },
+        {
+          "id": "s04.ingilizce.u02.k08",
+          "ad": "CLASSROOM LIFE · Okuma 3",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "ENG.4.2.R3"
+          ],
+          "kazanim_indeksi": 7
+        },
+        {
+          "id": "s04.ingilizce.u02.k09",
+          "ad": "CLASSROOM LIFE · Okuma 4",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "ENG.4.2.R4"
+          ],
+          "kazanim_indeksi": 8
+        },
+        {
+          "id": "s04.ingilizce.u02.k10",
+          "ad": "CLASSROOM LIFE · Kelime bilgisi 1",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "ENG.4.2.V1"
+          ],
+          "kazanim_indeksi": 9
+        },
+        {
+          "id": "s04.ingilizce.u02.k11",
+          "ad": "CLASSROOM LIFE · Dil bilgisi 1",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "ENG.4.2.G1"
+          ],
+          "kazanim_indeksi": 10
+        },
+        {
+          "id": "s04.ingilizce.u02.k12",
+          "ad": "CLASSROOM LIFE · Yazma 1",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "ENG.4.2.W1"
+          ],
+          "kazanim_indeksi": 11
+        },
+        {
+          "id": "s04.ingilizce.u02.k13",
+          "ad": "CLASSROOM LIFE · Yazma 2",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "ENG.4.2.W2"
+          ],
+          "kazanim_indeksi": 12
+        },
+        {
+          "id": "s04.ingilizce.u02.k14",
+          "ad": "CLASSROOM LIFE · Yazma 3",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "ENG.4.2.W3"
+          ],
+          "kazanim_indeksi": 13
+        },
+        {
+          "id": "s04.ingilizce.u02.k15",
+          "ad": "CLASSROOM LIFE · Yazma 4",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "ENG.4.2.W4"
+          ],
+          "kazanim_indeksi": 14
+        },
+        {
+          "id": "s04.ingilizce.u02.k16",
+          "ad": "CLASSROOM LIFE · Yazma 5",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "ENG.4.2.W5"
+          ],
+          "kazanim_indeksi": 15
+        },
+        {
+          "id": "s04.ingilizce.u02.k17",
+          "ad": "CLASSROOM LIFE · Yazma 6",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "ENG.4.2.W6"
+          ],
+          "kazanim_indeksi": 16
+        },
+        {
+          "id": "s04.ingilizce.u02.k18",
+          "ad": "CLASSROOM LIFE · Konuşma 1",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "ENG.4.2.S1"
+          ],
+          "kazanim_indeksi": 17
+        },
+        {
+          "id": "s04.ingilizce.u02.k19",
+          "ad": "CLASSROOM LIFE · Konuşma 2",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "ENG.4.2.S2"
+          ],
+          "kazanim_indeksi": 18
+        },
+        {
+          "id": "s04.ingilizce.u02.k20",
+          "ad": "CLASSROOM LIFE · Konuşma 3",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "ENG.4.2.S3"
+          ],
+          "kazanim_indeksi": 19
+        },
+        {
+          "id": "s04.ingilizce.u02.k21",
+          "ad": "CLASSROOM LIFE · Konuşma 4",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "ENG.4.2.S4"
+          ],
+          "kazanim_indeksi": 20
+        },
+        {
+          "id": "s04.ingilizce.u02.k22",
+          "ad": "CLASSROOM LIFE · Konuşma 5",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "ENG.4.2.S5"
+          ],
+          "kazanim_indeksi": 21
+        },
+        {
+          "id": "s04.ingilizce.u02.k23",
+          "ad": "CLASSROOM LIFE · Konuşma 6",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "ENG.4.2.S6"
+          ],
+          "kazanim_indeksi": 22
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s04.ingilizce.u02.k01",
+          "to": "s04.ingilizce.u02.k02",
+          "weight": 0.6
+        },
+        {
+          "from": "s04.ingilizce.u02.k02",
+          "to": "s04.ingilizce.u02.k03",
+          "weight": 0.6
+        },
+        {
+          "from": "s04.ingilizce.u02.k03",
+          "to": "s04.ingilizce.u02.k04",
+          "weight": 0.6
+        },
+        {
+          "from": "s04.ingilizce.u02.k04",
+          "to": "s04.ingilizce.u02.k05",
+          "weight": 0.6
+        },
+        {
+          "from": "s04.ingilizce.u02.k05",
+          "to": "s04.ingilizce.u02.k06",
+          "weight": 0.6
+        },
+        {
+          "from": "s04.ingilizce.u02.k06",
+          "to": "s04.ingilizce.u02.k07",
+          "weight": 0.6
+        },
+        {
+          "from": "s04.ingilizce.u02.k07",
+          "to": "s04.ingilizce.u02.k08",
+          "weight": 0.6
+        },
+        {
+          "from": "s04.ingilizce.u02.k08",
+          "to": "s04.ingilizce.u02.k09",
+          "weight": 0.6
+        },
+        {
+          "from": "s04.ingilizce.u02.k09",
+          "to": "s04.ingilizce.u02.k10",
+          "weight": 0.6
+        },
+        {
+          "from": "s04.ingilizce.u02.k10",
+          "to": "s04.ingilizce.u02.k11",
+          "weight": 0.6
+        },
+        {
+          "from": "s04.ingilizce.u02.k11",
+          "to": "s04.ingilizce.u02.k12",
+          "weight": 0.6
+        },
+        {
+          "from": "s04.ingilizce.u02.k12",
+          "to": "s04.ingilizce.u02.k13",
+          "weight": 0.6
+        },
+        {
+          "from": "s04.ingilizce.u02.k13",
+          "to": "s04.ingilizce.u02.k14",
+          "weight": 0.6
+        },
+        {
+          "from": "s04.ingilizce.u02.k14",
+          "to": "s04.ingilizce.u02.k15",
+          "weight": 0.6
+        },
+        {
+          "from": "s04.ingilizce.u02.k15",
+          "to": "s04.ingilizce.u02.k16",
+          "weight": 0.6
+        },
+        {
+          "from": "s04.ingilizce.u02.k16",
+          "to": "s04.ingilizce.u02.k17",
+          "weight": 0.6
+        },
+        {
+          "from": "s04.ingilizce.u02.k17",
+          "to": "s04.ingilizce.u02.k18",
+          "weight": 0.6
+        },
+        {
+          "from": "s04.ingilizce.u02.k18",
+          "to": "s04.ingilizce.u02.k19",
+          "weight": 0.6
+        },
+        {
+          "from": "s04.ingilizce.u02.k19",
+          "to": "s04.ingilizce.u02.k20",
+          "weight": 0.6
+        },
+        {
+          "from": "s04.ingilizce.u02.k20",
+          "to": "s04.ingilizce.u02.k21",
+          "weight": 0.6
+        },
+        {
+          "from": "s04.ingilizce.u02.k21",
+          "to": "s04.ingilizce.u02.k22",
+          "weight": 0.6
+        },
+        {
+          "from": "s04.ingilizce.u02.k22",
+          "to": "s04.ingilizce.u02.k23",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "ENG.4.2.L1",
+          "metin": "Pupils can get ready for the listening/watching-comprehension process for the current content on “classroom life with school subjects and classroom activities; favourite school subjects and classroom activities now and in the past; time, seasons of the year, favourite seasons”."
+        },
+        {
+          "kod": "ENG.4.2.L2",
+          "metin": "Pupils can bring information about the current content on “classroom life with school subjects and classroom activities; favourite school subjects and classroom activities now and in the past; time, seasons of the year, favourite seasons” together with key details and main components while listening/watching it."
+        },
+        {
+          "kod": "ENG.4.2.L3",
+          "metin": "Pupils can make meaning of/derive meaning from the current content on “classroom life with school subjects and classroom activities; favourite school subjects and classroom activities now and in the past; time, seasons of the year, favourite seasons” through details by listening/ watching it carefully."
+        },
+        {
+          "kod": "ENG.4.2.L4",
+          "metin": "Pupils can convey their knowledge, experience, thoughts, and feelings about the whole listening/watching-comprehension process in relation to the current content on “classroom life with school subjects and classroom activities; favourite school subjects and classroom activities now and in the past; time, seasons of the year, favourite seasons” in a very simple way."
+        },
+        {
+          "kod": "ENG.4.2.P1",
+          "metin": "Pupils can select and use the target phonological elements of the current content about “classroom life with school subjects and classroom activities; favourite school subjects and classroom activities now and in the past; time, seasons of the year, favourite seasons” accurately, authentically, and naturally through spontaneous selection and using it in an appropriate and effective way when communicating with others."
+        },
+        {
+          "kod": "ENG.4.2.R1",
+          "metin": "Pupils can get ready for the reading-comprehension process about the current content on “classroom life with school subjects and classroom activities; favourite school subjects and classroom activities now and in the past; time, seasons of the year, favourite seasons”."
+        },
+        {
+          "kod": "ENG.4.2.R2",
+          "metin": "Pupils can bring information about the current content on “classroom life with school subjects and classroom activities; favourite school subjects and classroom activities now and in the past; time, seasons of the year, favourite seasons” through skimming (looking quickly at) the audio-visual elements and reading the content very quickly."
+        },
+        {
+          "kod": "ENG.4.2.R3",
+          "metin": "Pupils can make meaning of/derive meaning from the current content about “classroom life with school subjects and classroom activities; favourite school subjects and classroom activities now and in the past; time, seasons of the year, favourite seasons” by reading it carefully."
+        },
+        {
+          "kod": "ENG.4.2.R4",
+          "metin": "Pupils can convey their knowledge, experiences, thoughts, and feelings related to the readingcomprehension process about the current content, “classroom life with school subjects and classroom activities; favourite school subjects and classroom activities now and in the past; time, seasons of the year, favourite seasons” for reflection in relation to themselves or others, both individually and/or with others."
+        },
+        {
+          "kod": "ENG.4.2.V1",
+          "metin": "Pupils can select and use the target vocabulary of the current content about “classroom life with school subjects and classroom activities; favourite school subjects and classroom activities now and in the past; time, seasons of the year, favourite seasons” accurately, authentically, spontaneously, and naturally and use it appropriately and effectively when communicating with others."
+        },
+        {
+          "kod": "ENG.4.2.G1",
+          "metin": "Pupils can select and use the language including target grammatical elements of the current content about “classroom life with school subjects and classroom activities; favourite school subjects and classroom activities now and in the past; time, seasons of the year, favourite seasons” accurately, authentically, spontaneously, and naturally and use it appropriately and effectively when communicating with others."
+        },
+        {
+          "kod": "ENG.4.2.W1",
+          "metin": "Pupils can get ready for the writing-expression process about the current content on “classroom life with school subjects and classroom activities; favourite school subjects and classroom activities now and in the past; time, seasons of the year, favourite seasons” in an age- and level-appropriate way."
+        },
+        {
+          "kod": "ENG.4.2.W2",
+          "metin": "Pupils can copy the model/example on the writing task about the current content on “classroom life with school subjects and classroom activities; favourite school subjects and classroom activities now and in the past; time, seasons of the year, favourite seasons” based on the model/example provided to practise for further writing activities."
+        },
+        {
+          "kod": "ENG.4.2.W3",
+          "metin": "Pupils can organise and form a content for the assigned writing task on the current content “classroom life with school subjects and classroom activities; favourite school subjects and classroom activities now and in the past; time, seasons of the year, favourite seasons” based on the model/example provided."
+        },
+        {
+          "kod": "ENG.4.2.W4",
+          "metin": "Pupils can practise writing by constructing content for the assigned writing task on the current content “classroom life with school subjects and classroom activities; favourite school subjects and classroom activities now and in the past; time, seasons of the year, favourite seasons”."
+        },
+        {
+          "kod": "ENG.4.2.W5",
+          "metin": "Pupils can reorganise and use information by reconstructing it in the new written tasks about the “classroom life with school subjects and classroom activities; favourite school subjects and classroom activities now and in the past; time, seasons of the year, favourite seasons” to communicate with other people."
+        },
+        {
+          "kod": "ENG.4.2.W6",
+          "metin": "Pupils can convey their knowledge, experiences, thoughts, and feelings related to the writing-expression process about the current content, “classroom life with school subjects and classroom activities; favourite school subjects and classroom activities now and in the past; time, seasons of the year, favourite seasons” very simply for reflection in relation to themselves or others, both individually and/or with others."
+        },
+        {
+          "kod": "ENG.4.2.S1",
+          "metin": "Pupils can get ready for speaking-expression process about the current content on “classroom life with school subjects and classroom activities; favourite school subjects and classroom activities now and in the past; time, seasons of the year, favourite seasons” with the help of supplementary audio-visual materials."
+        },
+        {
+          "kod": "ENG.4.2.S2",
+          "metin": "Pupils can imitate the model/example for producing verbal content about the current theme on “classroom life with school subjects and classroom activities; favourite school subjects and classroom activities now and in the past; time, seasons of the year, favourite seasons”."
+        },
+        {
+          "kod": "ENG.4.2.S3",
+          "metin": "Pupils can organise simple new verbal content on “classroom life with school subjects and classroom activities; favourite school subjects and classroom activities now and in the past; time, seasons of the year, favourite seasons” by speaking accurately, efficiently, and authentically."
+        },
+        {
+          "kod": "ENG.4.2.S4",
+          "metin": "Pupils can form a simple new verbal content on “classroom life with school subjects and classroom activities; favourite school subjects and classroom activities now and in the past; time, seasons of the year, favourite seasons” through reconstruction by speaking accurately, efficiently, and authentically."
+        },
+        {
+          "kod": "ENG.4.2.S5",
+          "metin": "Pupils can reorganise and use information about the current theme on “classroom life with school subjects and classroom activities; favourite school subjects and classroom activities now and in the past; time, seasons of the year, favourite seasons” by reconstructing it to communicate with other people."
+        },
+        {
+          "kod": "ENG.4.2.S6",
+          "metin": "Pupils can convey their knowledge, experiences, thoughts, and feelings related to the writing-expression process about the current content, “classroom life with school subjects and classroom activities; favourite school subjects and classroom activities now and in the past; time, seasons of the year, favourite seasons” very simply for reflection in relation to themselves or others, both individually and/or with others."
+        }
+      ]
+    },
+    {
+      "id": "s04.ingilizce.u03",
+      "sira": 3,
+      "ad": "PERSONAL LIFE",
+      "konular": [
+        {
+          "id": "s04.ingilizce.u03.k01",
+          "ad": "PERSONAL LIFE · Dinleme 1",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "ENG.4.3.L1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s04.ingilizce.u03.k02",
+          "ad": "PERSONAL LIFE · Dinleme 2",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "ENG.4.3.L2"
+          ],
+          "kazanim_indeksi": 1
+        },
+        {
+          "id": "s04.ingilizce.u03.k03",
+          "ad": "PERSONAL LIFE · Dinleme 3",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "ENG.4.3.L3"
+          ],
+          "kazanim_indeksi": 2
+        },
+        {
+          "id": "s04.ingilizce.u03.k04",
+          "ad": "PERSONAL LIFE · Dinleme 4",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "ENG.4.3.L4"
+          ],
+          "kazanim_indeksi": 3
+        },
+        {
+          "id": "s04.ingilizce.u03.k05",
+          "ad": "PERSONAL LIFE · Sesletim 1",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "ENG.4.3.P1"
+          ],
+          "kazanim_indeksi": 4
+        },
+        {
+          "id": "s04.ingilizce.u03.k06",
+          "ad": "PERSONAL LIFE · Okuma 1",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "ENG.4.3.R1"
+          ],
+          "kazanim_indeksi": 5
+        },
+        {
+          "id": "s04.ingilizce.u03.k07",
+          "ad": "PERSONAL LIFE · Okuma 2",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "ENG.4.3.R2"
+          ],
+          "kazanim_indeksi": 6
+        },
+        {
+          "id": "s04.ingilizce.u03.k08",
+          "ad": "PERSONAL LIFE · Okuma 3",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "ENG.4.3.R3"
+          ],
+          "kazanim_indeksi": 7
+        },
+        {
+          "id": "s04.ingilizce.u03.k09",
+          "ad": "PERSONAL LIFE · Okuma 4",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "ENG.4.3.R4"
+          ],
+          "kazanim_indeksi": 8
+        },
+        {
+          "id": "s04.ingilizce.u03.k10",
+          "ad": "PERSONAL LIFE · Kelime bilgisi 1",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "ENG.4.3.V1"
+          ],
+          "kazanim_indeksi": 9
+        },
+        {
+          "id": "s04.ingilizce.u03.k11",
+          "ad": "PERSONAL LIFE · Dil bilgisi 1",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "ENG.4.3.G1"
+          ],
+          "kazanim_indeksi": 10
+        },
+        {
+          "id": "s04.ingilizce.u03.k12",
+          "ad": "PERSONAL LIFE · Yazma 1",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "ENG.4.3.W1"
+          ],
+          "kazanim_indeksi": 11
+        },
+        {
+          "id": "s04.ingilizce.u03.k13",
+          "ad": "PERSONAL LIFE · Yazma 2",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "ENG.4.3.W2"
+          ],
+          "kazanim_indeksi": 12
+        },
+        {
+          "id": "s04.ingilizce.u03.k14",
+          "ad": "PERSONAL LIFE · Yazma 3",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "ENG.4.3.W3"
+          ],
+          "kazanim_indeksi": 13
+        },
+        {
+          "id": "s04.ingilizce.u03.k15",
+          "ad": "PERSONAL LIFE · Yazma 4",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "ENG.4.3.W4"
+          ],
+          "kazanim_indeksi": 14
+        },
+        {
+          "id": "s04.ingilizce.u03.k16",
+          "ad": "PERSONAL LIFE · Yazma 5",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "ENG.4.3.W5"
+          ],
+          "kazanim_indeksi": 15
+        },
+        {
+          "id": "s04.ingilizce.u03.k17",
+          "ad": "PERSONAL LIFE · Konuşma 1",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "ENG.4.3.S1"
+          ],
+          "kazanim_indeksi": 16
+        },
+        {
+          "id": "s04.ingilizce.u03.k18",
+          "ad": "PERSONAL LIFE · Konuşma 2",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "ENG.4.3.S2"
+          ],
+          "kazanim_indeksi": 17
+        },
+        {
+          "id": "s04.ingilizce.u03.k19",
+          "ad": "PERSONAL LIFE · Konuşma 3",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "ENG.4.3.S3"
+          ],
+          "kazanim_indeksi": 18
+        },
+        {
+          "id": "s04.ingilizce.u03.k20",
+          "ad": "PERSONAL LIFE · Konuşma 4",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "ENG.4.3.S4"
+          ],
+          "kazanim_indeksi": 19
+        },
+        {
+          "id": "s04.ingilizce.u03.k21",
+          "ad": "PERSONAL LIFE · Konuşma 5",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "ENG.4.3.S5"
+          ],
+          "kazanim_indeksi": 20
+        },
+        {
+          "id": "s04.ingilizce.u03.k22",
+          "ad": "PERSONAL LIFE · Konuşma 6",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "ENG.4.3.S6"
+          ],
+          "kazanim_indeksi": 21
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s04.ingilizce.u03.k01",
+          "to": "s04.ingilizce.u03.k02",
+          "weight": 0.6
+        },
+        {
+          "from": "s04.ingilizce.u03.k02",
+          "to": "s04.ingilizce.u03.k03",
+          "weight": 0.6
+        },
+        {
+          "from": "s04.ingilizce.u03.k03",
+          "to": "s04.ingilizce.u03.k04",
+          "weight": 0.6
+        },
+        {
+          "from": "s04.ingilizce.u03.k04",
+          "to": "s04.ingilizce.u03.k05",
+          "weight": 0.6
+        },
+        {
+          "from": "s04.ingilizce.u03.k05",
+          "to": "s04.ingilizce.u03.k06",
+          "weight": 0.6
+        },
+        {
+          "from": "s04.ingilizce.u03.k06",
+          "to": "s04.ingilizce.u03.k07",
+          "weight": 0.6
+        },
+        {
+          "from": "s04.ingilizce.u03.k07",
+          "to": "s04.ingilizce.u03.k08",
+          "weight": 0.6
+        },
+        {
+          "from": "s04.ingilizce.u03.k08",
+          "to": "s04.ingilizce.u03.k09",
+          "weight": 0.6
+        },
+        {
+          "from": "s04.ingilizce.u03.k09",
+          "to": "s04.ingilizce.u03.k10",
+          "weight": 0.6
+        },
+        {
+          "from": "s04.ingilizce.u03.k10",
+          "to": "s04.ingilizce.u03.k11",
+          "weight": 0.6
+        },
+        {
+          "from": "s04.ingilizce.u03.k11",
+          "to": "s04.ingilizce.u03.k12",
+          "weight": 0.6
+        },
+        {
+          "from": "s04.ingilizce.u03.k12",
+          "to": "s04.ingilizce.u03.k13",
+          "weight": 0.6
+        },
+        {
+          "from": "s04.ingilizce.u03.k13",
+          "to": "s04.ingilizce.u03.k14",
+          "weight": 0.6
+        },
+        {
+          "from": "s04.ingilizce.u03.k14",
+          "to": "s04.ingilizce.u03.k15",
+          "weight": 0.6
+        },
+        {
+          "from": "s04.ingilizce.u03.k15",
+          "to": "s04.ingilizce.u03.k16",
+          "weight": 0.6
+        },
+        {
+          "from": "s04.ingilizce.u03.k16",
+          "to": "s04.ingilizce.u03.k17",
+          "weight": 0.6
+        },
+        {
+          "from": "s04.ingilizce.u03.k17",
+          "to": "s04.ingilizce.u03.k18",
+          "weight": 0.6
+        },
+        {
+          "from": "s04.ingilizce.u03.k18",
+          "to": "s04.ingilizce.u03.k19",
+          "weight": 0.6
+        },
+        {
+          "from": "s04.ingilizce.u03.k19",
+          "to": "s04.ingilizce.u03.k20",
+          "weight": 0.6
+        },
+        {
+          "from": "s04.ingilizce.u03.k20",
+          "to": "s04.ingilizce.u03.k21",
+          "weight": 0.6
+        },
+        {
+          "from": "s04.ingilizce.u03.k21",
+          "to": "s04.ingilizce.u03.k22",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "ENG.4.3.L1",
+          "metin": "Pupils can get ready for the listening/watching-comprehension process for the current content on “personal life with physical appearances and personality; clothing and clothing preferences; hobbies and abilities now and in the past; weather; comparisons”."
+        },
+        {
+          "kod": "ENG.4.3.L2",
+          "metin": "Pupils can bring information about the current content on “personal life with physical appearances and personality; clothing and clothing preferences; hobbies and abilities now and in the past; weather; comparisons” together with key details and main components while listening/watching it."
+        },
+        {
+          "kod": "ENG.4.3.L3",
+          "metin": "Pupils can make meaning of/derive meaning from the current content on “personal life with physical appearances and personality; clothing and clothing preferences; hobbies and abilities now and in the past; weather; comparisons” through details by listening/watching it carefully."
+        },
+        {
+          "kod": "ENG.4.3.L4",
+          "metin": "Pupils can convey their knowledge, experience, thoughts, and feelings about the whole listening/watching-comprehension process in relation to the current content on “personal life with physical appearances and personality; clothing and clothing preferences; hobbies and abilities now and in the past; weather; comparisons” in a very simple way."
+        },
+        {
+          "kod": "ENG.4.3.P1",
+          "metin": "Pupils can select and use the target phonological elements of the current content about “personal life with physical appearances and personality; clothing and clothing preferences; hobbies and abilities now and in the past; weather; comparisons” accurately, authentically, and naturally through spontaneous selection and using it in an appropriate and effective way when communicating with others."
+        },
+        {
+          "kod": "ENG.4.3.R1",
+          "metin": "Pupils can get ready for the reading-comprehension process about the current content on “personal life with physical appearances and personality; clothing and clothing preferences; hobbies and abilities now and in the past; weather; comparisons”."
+        },
+        {
+          "kod": "ENG.4.3.R2",
+          "metin": "Pupils can bring information about the current content on “personal life with physical appearances and personality; clothing and clothing preferences; hobbies and abilities now and in the past; weather; comparisons” through skimming (looking quickly at) the audio-visual elements and reading the content very quickly."
+        },
+        {
+          "kod": "ENG.4.3.R3",
+          "metin": "Pupils can make meaning of/derive meaning from the current content about “personal life with physical appearances and personality; clothing and clothing preferences; hobbies and abilities now and in the past; weather; comparisons” by reading it carefully."
+        },
+        {
+          "kod": "ENG.4.3.R4",
+          "metin": "Pupils can convey their knowledge, experiences, thoughts, and feelings related to the readingcomprehension process about the current content, “personal life with physical appearances and personality; clothing and clothing preferences; hobbies and abilities now and in the past; weather; comparisons” for reflection in relation to themselves or others, both individually and/or with others."
+        },
+        {
+          "kod": "ENG.4.3.V1",
+          "metin": "Pupils can select and use the target vocabulary of the current content about “personal life with physical appearances and personality; clothing and clothing preferences; hobbies and abilities now and in the past; weather; comparisons” accurately, authentically, spontaneously, and naturally and use it appropriately and effectively when communicating with others."
+        },
+        {
+          "kod": "ENG.4.3.G1",
+          "metin": "Pupils can select and use the language including target grammatical elements of the current content about “personal life with physical appearances and personality; clothing and clothing preferences; hobbies and abilities now and in the past; weather; comparisons” accurately, authentically, spontaneously, and naturally and use it appropriately and effectively when communicating with others."
+        },
+        {
+          "kod": "ENG.4.3.W1",
+          "metin": "Pupils can get ready for the writing-expression process about the current content on “personal life with physical appearances and personality; clothing and clothing preferences; hobbies and abilities now and in the past; weather; comparisons” in an age and level-appropriate way."
+        },
+        {
+          "kod": "ENG.4.3.W2",
+          "metin": "Pupils can copy the model/example on the writing task about the current content on “personal life with physical appearances and personality; clothing and clothing preferences; hobbies and abilities now and in the past; weather; comparisons” based on the model/example provided to practise for further writing activities."
+        },
+        {
+          "kod": "ENG.4.3.W3",
+          "metin": "Pupils can organise and form a content for the assigned writing task on the current content “personal life with physical appearances and personality; clothing and clothing preferences; hobbies and abilities now and in the past; weather; comparisons” based on the model/ example provided."
+        },
+        {
+          "kod": "ENG.4.3.W4",
+          "metin": "Pupils can practise writing by constructing content for the assigned writing task on the current content “personal life with physical appearances and personality; clothing and clothing preferences; hobbies and abilities now and in the past; weather; comparisons”."
+        },
+        {
+          "kod": "ENG.4.3.W5",
+          "metin": "Pupils can reorganise and use information by reconstructing it in the new written tasks about the “personal life with physical appearances and personality; clothing and clothing preferences; hobbies and abilities now and in the past; weather; comparisons” to communicate with other people."
+        },
+        {
+          "kod": "ENG.4.3.S1",
+          "metin": "Pupils can get ready for the speaking-expression process about the current content on “personal life with physical appearances and personality; clothing and clothing preferences; hobbies and abilities now and in the past; weather; comparisons” with the help of supplementary audio-visual materials."
+        },
+        {
+          "kod": "ENG.4.3.S2",
+          "metin": "Pupils can imitate the model/example for producing verbal content about the current theme on “personal life with physical appearances and personality; clothing and clothing preferences; hobbies and abilities now and in the past; weather; comparisons”."
+        },
+        {
+          "kod": "ENG.4.3.S3",
+          "metin": "Pupils can organise simple new verbal content on “personal life with physical appearances and personality; clothing and clothing preferences; hobbies and abilities now and in the past; weather; comparisons” by speaking accurately, efficiently, and authentically."
+        },
+        {
+          "kod": "ENG.4.3.S4",
+          "metin": "Pupils can form a simple new verbal content on “personal life with physical appearances and personality; clothing and clothing preferences; hobbies and abilities now and in the past; weather; comparisons” through reconstruction by speaking accurately, efficiently, and authentically."
+        },
+        {
+          "kod": "ENG.4.3.S5",
+          "metin": "Pupils can reorganise and use information about the current theme on “personal life with physical appearances and personality; clothing and clothing preferences; hobbies and abilities now and in the past; weather; comparisons” by reconstructing it to communicate with other people."
+        },
+        {
+          "kod": "ENG.4.3.S6",
+          "metin": "Pupils can convey their knowledge, experiences, thoughts, and feelings related to the writingexpression process about the current content, “personal life with physical appearances and personality; clothing and clothing preferences; hobbies and abilities now and in the past; weather; comparisons” very simply for reflection in relation to themselves or others, both individually and/or with others."
+        }
+      ]
+    },
+    {
+      "id": "s04.ingilizce.u04",
+      "sira": 4,
+      "ad": "FAMILY LIFE",
+      "konular": [
+        {
+          "id": "s04.ingilizce.u04.k01",
+          "ad": "FAMILY LIFE · Dinleme 1",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "ENG.4.4.L1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s04.ingilizce.u04.k02",
+          "ad": "FAMILY LIFE · Dinleme 2",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "ENG.4.4.L2"
+          ],
+          "kazanim_indeksi": 1
+        },
+        {
+          "id": "s04.ingilizce.u04.k03",
+          "ad": "FAMILY LIFE · Dinleme 3",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "ENG.4.4.L3"
+          ],
+          "kazanim_indeksi": 2
+        },
+        {
+          "id": "s04.ingilizce.u04.k04",
+          "ad": "FAMILY LIFE · Dinleme 4",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "ENG.4.4.L4"
+          ],
+          "kazanim_indeksi": 3
+        },
+        {
+          "id": "s04.ingilizce.u04.k05",
+          "ad": "FAMILY LIFE · Sesletim 1",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "ENG.4.4.P1"
+          ],
+          "kazanim_indeksi": 4
+        },
+        {
+          "id": "s04.ingilizce.u04.k06",
+          "ad": "FAMILY LIFE · Okuma 1",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "ENG.4.4.R1"
+          ],
+          "kazanim_indeksi": 5
+        },
+        {
+          "id": "s04.ingilizce.u04.k07",
+          "ad": "FAMILY LIFE · Okuma 2",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "ENG.4.4.R2"
+          ],
+          "kazanim_indeksi": 6
+        },
+        {
+          "id": "s04.ingilizce.u04.k08",
+          "ad": "FAMILY LIFE · Okuma 3",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "ENG.4.4.R3"
+          ],
+          "kazanim_indeksi": 7
+        },
+        {
+          "id": "s04.ingilizce.u04.k09",
+          "ad": "FAMILY LIFE · Okuma 4",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "ENG.4.4.R4"
+          ],
+          "kazanim_indeksi": 8
+        },
+        {
+          "id": "s04.ingilizce.u04.k10",
+          "ad": "FAMILY LIFE · Kelime bilgisi 1",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "ENG.4.4.V1"
+          ],
+          "kazanim_indeksi": 9
+        },
+        {
+          "id": "s04.ingilizce.u04.k11",
+          "ad": "FAMILY LIFE · Dil bilgisi 1",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "ENG.4.4.G1"
+          ],
+          "kazanim_indeksi": 10
+        },
+        {
+          "id": "s04.ingilizce.u04.k12",
+          "ad": "FAMILY LIFE · Yazma 1",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "ENG.4.4.W1"
+          ],
+          "kazanim_indeksi": 11
+        },
+        {
+          "id": "s04.ingilizce.u04.k13",
+          "ad": "FAMILY LIFE · Yazma 2",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "ENG.4.4.W2"
+          ],
+          "kazanim_indeksi": 12
+        },
+        {
+          "id": "s04.ingilizce.u04.k14",
+          "ad": "FAMILY LIFE · Yazma 3",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "ENG.4.4.W3"
+          ],
+          "kazanim_indeksi": 13
+        },
+        {
+          "id": "s04.ingilizce.u04.k15",
+          "ad": "FAMILY LIFE · Yazma 4",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "ENG.4.4.W4"
+          ],
+          "kazanim_indeksi": 14
+        },
+        {
+          "id": "s04.ingilizce.u04.k16",
+          "ad": "FAMILY LIFE · Yazma 5",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "ENG.4.4.W5"
+          ],
+          "kazanim_indeksi": 15
+        },
+        {
+          "id": "s04.ingilizce.u04.k17",
+          "ad": "FAMILY LIFE · Yazma 6",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "ENG.4.4.W6"
+          ],
+          "kazanim_indeksi": 16
+        },
+        {
+          "id": "s04.ingilizce.u04.k18",
+          "ad": "FAMILY LIFE · Konuşma 1",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "ENG.4.4.S1"
+          ],
+          "kazanim_indeksi": 17
+        },
+        {
+          "id": "s04.ingilizce.u04.k19",
+          "ad": "FAMILY LIFE · Konuşma 2",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "ENG.4.4.S2"
+          ],
+          "kazanim_indeksi": 18
+        },
+        {
+          "id": "s04.ingilizce.u04.k20",
+          "ad": "FAMILY LIFE · Konuşma 3",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "ENG.4.4.S3"
+          ],
+          "kazanim_indeksi": 19
+        },
+        {
+          "id": "s04.ingilizce.u04.k21",
+          "ad": "FAMILY LIFE · Konuşma 4",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "ENG.4.4.S4"
+          ],
+          "kazanim_indeksi": 20
+        },
+        {
+          "id": "s04.ingilizce.u04.k22",
+          "ad": "FAMILY LIFE · Konuşma 5",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "ENG.4.4.S5"
+          ],
+          "kazanim_indeksi": 21
+        },
+        {
+          "id": "s04.ingilizce.u04.k23",
+          "ad": "FAMILY LIFE · Konuşma 6",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "ENG.4.4.S6"
+          ],
+          "kazanim_indeksi": 22
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s04.ingilizce.u04.k01",
+          "to": "s04.ingilizce.u04.k02",
+          "weight": 0.6
+        },
+        {
+          "from": "s04.ingilizce.u04.k02",
+          "to": "s04.ingilizce.u04.k03",
+          "weight": 0.6
+        },
+        {
+          "from": "s04.ingilizce.u04.k03",
+          "to": "s04.ingilizce.u04.k04",
+          "weight": 0.6
+        },
+        {
+          "from": "s04.ingilizce.u04.k04",
+          "to": "s04.ingilizce.u04.k05",
+          "weight": 0.6
+        },
+        {
+          "from": "s04.ingilizce.u04.k05",
+          "to": "s04.ingilizce.u04.k06",
+          "weight": 0.6
+        },
+        {
+          "from": "s04.ingilizce.u04.k06",
+          "to": "s04.ingilizce.u04.k07",
+          "weight": 0.6
+        },
+        {
+          "from": "s04.ingilizce.u04.k07",
+          "to": "s04.ingilizce.u04.k08",
+          "weight": 0.6
+        },
+        {
+          "from": "s04.ingilizce.u04.k08",
+          "to": "s04.ingilizce.u04.k09",
+          "weight": 0.6
+        },
+        {
+          "from": "s04.ingilizce.u04.k09",
+          "to": "s04.ingilizce.u04.k10",
+          "weight": 0.6
+        },
+        {
+          "from": "s04.ingilizce.u04.k10",
+          "to": "s04.ingilizce.u04.k11",
+          "weight": 0.6
+        },
+        {
+          "from": "s04.ingilizce.u04.k11",
+          "to": "s04.ingilizce.u04.k12",
+          "weight": 0.6
+        },
+        {
+          "from": "s04.ingilizce.u04.k12",
+          "to": "s04.ingilizce.u04.k13",
+          "weight": 0.6
+        },
+        {
+          "from": "s04.ingilizce.u04.k13",
+          "to": "s04.ingilizce.u04.k14",
+          "weight": 0.6
+        },
+        {
+          "from": "s04.ingilizce.u04.k14",
+          "to": "s04.ingilizce.u04.k15",
+          "weight": 0.6
+        },
+        {
+          "from": "s04.ingilizce.u04.k15",
+          "to": "s04.ingilizce.u04.k16",
+          "weight": 0.6
+        },
+        {
+          "from": "s04.ingilizce.u04.k16",
+          "to": "s04.ingilizce.u04.k17",
+          "weight": 0.6
+        },
+        {
+          "from": "s04.ingilizce.u04.k17",
+          "to": "s04.ingilizce.u04.k18",
+          "weight": 0.6
+        },
+        {
+          "from": "s04.ingilizce.u04.k18",
+          "to": "s04.ingilizce.u04.k19",
+          "weight": 0.6
+        },
+        {
+          "from": "s04.ingilizce.u04.k19",
+          "to": "s04.ingilizce.u04.k20",
+          "weight": 0.6
+        },
+        {
+          "from": "s04.ingilizce.u04.k20",
+          "to": "s04.ingilizce.u04.k21",
+          "weight": 0.6
+        },
+        {
+          "from": "s04.ingilizce.u04.k21",
+          "to": "s04.ingilizce.u04.k22",
+          "weight": 0.6
+        },
+        {
+          "from": "s04.ingilizce.u04.k22",
+          "to": "s04.ingilizce.u04.k23",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "ENG.4.4.L1",
+          "metin": "Pupils can get ready for the listening/watching-comprehension process for the current content on “family life with family members’ jobs; family members’ long-lasting habits; family members’ errands; places for services in the neighbourhood; comparisons”."
+        },
+        {
+          "kod": "ENG.4.4.L2",
+          "metin": "Pupils can bring information about the current content on “family life with family members’ jobs; family members’ long-lasting habits; family members’ errands; places for services in the neighbourhood; comparisons” together with key details and main components while listening/watching it."
+        },
+        {
+          "kod": "ENG.4.4.L3",
+          "metin": "Pupils can make meaning of/derive meaning from the current content on “family life with family members’ jobs; family members’ long-lasting habits; family members’ errands; places for services in the neighbourhood; comparisons” through details by listening/watching it carefully."
+        },
+        {
+          "kod": "ENG.4.4.L4",
+          "metin": "Pupils can convey their knowledge, experience, thoughts, and feelings about the whole listening/watching-comprehension process in relation to the current content on “family life with family members’ jobs; family members’ long-lasting habits; family members’ errands; places for services in the neighbourhood; comparisons” in a very simple way."
+        },
+        {
+          "kod": "ENG.4.4.P1",
+          "metin": "Pupils can select and use the target phonological elements of the current content about “family life with family members’ jobs; family members’ long-lasting habits; family members’ errands; places for services in the neighbourhood; comparisons” accurately, authentically, and naturally through spontaneous selection and using it in an appropriate and effective way when communicating with others."
+        },
+        {
+          "kod": "ENG.4.4.R1",
+          "metin": "Pupils can get ready for the reading-comprehension process about the current content on “family life with family members’ jobs; family members’ long-lasting habits; family members’ errands; places for services in the neighbourhood; comparisons”."
+        },
+        {
+          "kod": "ENG.4.4.R2",
+          "metin": "Pupils can bring information about the current content on “family life with family members’ jobs; family members’ long-lasting habits; family members’ errands; places for services in the neighbourhood; comparisons” through skimming (looking quickly at) the audio-visual elements and reading the content very quickly."
+        },
+        {
+          "kod": "ENG.4.4.R3",
+          "metin": "Pupils can make meaning of/derive meaning from the current content about “family life with family members’ jobs; family members’ long-lasting habits; family members’ errands; places for services in the neighbourhood; comparisons” by reading it carefully."
+        },
+        {
+          "kod": "ENG.4.4.R4",
+          "metin": "Pupils can convey their knowledge, experiences, thoughts, and feelings related to the reading-comprehension process about the current content, “family life with family members’ jobs; family members’ long-lasting habits; family members’ errands; places for services in the neighbourhood; comparisons” for reflection in relation to themselves or others, both individually and/or with others."
+        },
+        {
+          "kod": "ENG.4.4.V1",
+          "metin": "Pupils can select and use the target vocabulary of the current content about “family life with family members’ jobs; family members’ long-lasting habits; family members’ errands; places for services in the neighbourhood; comparisons” accurately, authentically, spontaneously, and naturally and use it appropriately and effectively when communicating with others."
+        },
+        {
+          "kod": "ENG.4.4.G1",
+          "metin": "Pupils can select and use the language including target grammatical elements of the current content about “family life with family members’ jobs; family members’ long-lasting habits; family members’ errands; places for services in the neighbourhood; comparisons” accurately, authentically, spontaneously, and naturally and use it appropriately and effectively when communicating with others."
+        },
+        {
+          "kod": "ENG.4.4.W1",
+          "metin": "Pupils can get ready for the writing-expression process about the current content on “family life with family members’ jobs; family members’ long-lasting habits; family members’ errands; places for services in the neighbourhood; comparisons” in an age- and level-appropriate way."
+        },
+        {
+          "kod": "ENG.4.4.W2",
+          "metin": "Pupils can copy the model/example on the writing task about the current content on “family life with family members’ jobs; family members’ long-lasting habits; family members’ errands; places for services in the neighbourhood; comparisons” based on the model/example provided to practise for further writing activities."
+        },
+        {
+          "kod": "ENG.4.4.W3",
+          "metin": "Pupils can organise and form a content for the assigned writing task on the current content “family life with family members’ jobs; family members’ long-lasting habits; family members’ errands; places for services in the neighbourhood; comparisons” based on the model/ example provided."
+        },
+        {
+          "kod": "ENG.4.4.W4",
+          "metin": "Pupils can practise writing by constructing content for the assigned writing task on the current content “family life with family members’ jobs; family members’ long-lasting habits; family members’ errands; places for services in the neighbourhood; comparisons”."
+        },
+        {
+          "kod": "ENG.4.4.W5",
+          "metin": "Pupils can reorganise and use information by reconstructing it in the new written tasks about the “family life with family members’ jobs; family members’ long-lasting habits; family members’ errands; places for services in the neighbourhood; comparisons” to communicate with other people."
+        },
+        {
+          "kod": "ENG.4.4.W6",
+          "metin": "Pupils can convey their knowledge, experiences, thoughts, and feelings related to the writing-expression process about the current content, “family life with family members’ jobs; family members’ long-lasting habits; family members’ errands; places for services in the neighbourhood; comparisons” very simply for reflection in relation to themselves or others, both individually and/or with others."
+        },
+        {
+          "kod": "ENG.4.4.S1",
+          "metin": "Pupils can get ready for speaking-expression process about the current content on “family life with family members’ jobs; family members’ long-lasting habits; family members’ errands; places for services in the neighbourhood; comparisons” with the help of supplementary audio-visual materials."
+        },
+        {
+          "kod": "ENG.4.4.S2",
+          "metin": "Pupils can imitate the model/example for producing verbal content about the current theme on “family life with family members’ jobs; family members’ long-lasting habits; family members’ errands; places for services in the neighbourhood; comparisons”."
+        },
+        {
+          "kod": "ENG.4.4.S3",
+          "metin": "Pupils can organise simple new verbal content on “family life with family members’ jobs; family members’ long-lasting habits; family members’ errands; places for services in the neighbourhood; comparisons” by speaking accurately, efficiently, and authentically."
+        },
+        {
+          "kod": "ENG.4.4.S4",
+          "metin": "Pupils can form a simple new verbal content on “family life with family members’ jobs; family members’ long-lasting habits; family members’ errands; places for services in the neighbourhood; comparisons” through reconstruction by speaking accurately, efficiently, and authentically."
+        },
+        {
+          "kod": "ENG.4.4.S5",
+          "metin": "Pupils can reorganise and use information about the current theme on “family life with family members’ jobs; family members’ long-lasting habits; family members’ errands; places for services in the neighbourhood; comparisons” by reconstructing it to communicate with other people."
+        },
+        {
+          "kod": "ENG.4.4.S6",
+          "metin": "Pupils can convey their knowledge, experiences, thoughts, and feelings related to the writing-expression process about the current content, “family life with family members’ jobs; family members’ long-lasting habits; family members’ errands; places for services in the neighbourhood; comparisons” very simply for reflection in relation to themselves or others, both individually and/or with others."
+        }
+      ]
+    },
+    {
+      "id": "s04.ingilizce.u05",
+      "sira": 5,
+      "ad": "HOMES & HOUSES & THE NEIGHBOURHOOD",
+      "konular": [
+        {
+          "id": "s04.ingilizce.u05.k01",
+          "ad": "HOMES & HOUSES & THE NEIGHBOURHOOD · Dinleme 1",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "ENG.4.5.L1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s04.ingilizce.u05.k02",
+          "ad": "HOMES & HOUSES & THE NEIGHBOURHOOD · Dinleme 2",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "ENG.4.5.L2"
+          ],
+          "kazanim_indeksi": 1
+        },
+        {
+          "id": "s04.ingilizce.u05.k03",
+          "ad": "HOMES & HOUSES & THE NEIGHBOURHOOD · Dinleme 3",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "ENG.4.5.L3"
+          ],
+          "kazanim_indeksi": 2
+        },
+        {
+          "id": "s04.ingilizce.u05.k04",
+          "ad": "HOMES & HOUSES & THE NEIGHBOURHOOD · Dinleme 4",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "ENG.4.5.L4"
+          ],
+          "kazanim_indeksi": 3
+        },
+        {
+          "id": "s04.ingilizce.u05.k05",
+          "ad": "HOMES & HOUSES & THE NEIGHBOURHOOD · Sesletim 1",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "ENG.4.5.P1"
+          ],
+          "kazanim_indeksi": 4
+        },
+        {
+          "id": "s04.ingilizce.u05.k06",
+          "ad": "HOMES & HOUSES & THE NEIGHBOURHOOD · Okuma 1",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "ENG.4.5.R1"
+          ],
+          "kazanim_indeksi": 5
+        },
+        {
+          "id": "s04.ingilizce.u05.k07",
+          "ad": "HOMES & HOUSES & THE NEIGHBOURHOOD · Okuma 2",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "ENG.4.5.R2"
+          ],
+          "kazanim_indeksi": 6
+        },
+        {
+          "id": "s04.ingilizce.u05.k08",
+          "ad": "HOMES & HOUSES & THE NEIGHBOURHOOD · Okuma 3",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "ENG.4.5.R3"
+          ],
+          "kazanim_indeksi": 7
+        },
+        {
+          "id": "s04.ingilizce.u05.k09",
+          "ad": "HOMES & HOUSES & THE NEIGHBOURHOOD · Okuma 4",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "ENG.4.5.R4"
+          ],
+          "kazanim_indeksi": 8
+        },
+        {
+          "id": "s04.ingilizce.u05.k10",
+          "ad": "HOMES & HOUSES & THE NEIGHBOURHOOD · Kelime bilgisi 1",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "ENG.4.5.V1"
+          ],
+          "kazanim_indeksi": 9
+        },
+        {
+          "id": "s04.ingilizce.u05.k11",
+          "ad": "HOMES & HOUSES & THE NEIGHBOURHOOD · Dil bilgisi 1",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "ENG.4.5.G1"
+          ],
+          "kazanim_indeksi": 10
+        },
+        {
+          "id": "s04.ingilizce.u05.k12",
+          "ad": "HOMES & HOUSES & THE NEIGHBOURHOOD · Yazma 1",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "ENG.4.5.W1"
+          ],
+          "kazanim_indeksi": 11
+        },
+        {
+          "id": "s04.ingilizce.u05.k13",
+          "ad": "HOMES & HOUSES & THE NEIGHBOURHOOD · Yazma 2",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "ENG.4.5.W2"
+          ],
+          "kazanim_indeksi": 12
+        },
+        {
+          "id": "s04.ingilizce.u05.k14",
+          "ad": "HOMES & HOUSES & THE NEIGHBOURHOOD · Yazma 3",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "ENG.4.5.W3"
+          ],
+          "kazanim_indeksi": 13
+        },
+        {
+          "id": "s04.ingilizce.u05.k15",
+          "ad": "HOMES & HOUSES & THE NEIGHBOURHOOD · Yazma 4",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "ENG.4.5.W4"
+          ],
+          "kazanim_indeksi": 14
+        },
+        {
+          "id": "s04.ingilizce.u05.k16",
+          "ad": "HOMES & HOUSES & THE NEIGHBOURHOOD · Yazma 5",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "ENG.4.5.W5"
+          ],
+          "kazanim_indeksi": 15
+        },
+        {
+          "id": "s04.ingilizce.u05.k17",
+          "ad": "HOMES & HOUSES & THE NEIGHBOURHOOD · Yazma 6",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "ENG.4.5.W6"
+          ],
+          "kazanim_indeksi": 16
+        },
+        {
+          "id": "s04.ingilizce.u05.k18",
+          "ad": "HOMES & HOUSES & THE NEIGHBOURHOOD · Konuşma 1",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "ENG.4.5.S1"
+          ],
+          "kazanim_indeksi": 17
+        },
+        {
+          "id": "s04.ingilizce.u05.k19",
+          "ad": "HOMES & HOUSES & THE NEIGHBOURHOOD · Konuşma 2",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "ENG.4.5.S2"
+          ],
+          "kazanim_indeksi": 18
+        },
+        {
+          "id": "s04.ingilizce.u05.k20",
+          "ad": "HOMES & HOUSES & THE NEIGHBOURHOOD · Konuşma 3",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "ENG.4.5.S3"
+          ],
+          "kazanim_indeksi": 19
+        },
+        {
+          "id": "s04.ingilizce.u05.k21",
+          "ad": "HOMES & HOUSES & THE NEIGHBOURHOOD · Konuşma 4",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "ENG.4.5.S4"
+          ],
+          "kazanim_indeksi": 20
+        },
+        {
+          "id": "s04.ingilizce.u05.k22",
+          "ad": "HOMES & HOUSES & THE NEIGHBOURHOOD · Konuşma 5",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "ENG.4.5.S5"
+          ],
+          "kazanim_indeksi": 21
+        },
+        {
+          "id": "s04.ingilizce.u05.k23",
+          "ad": "HOMES & HOUSES & THE NEIGHBOURHOOD · Konuşma 6",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "ENG.4.5.S6"
+          ],
+          "kazanim_indeksi": 22
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s04.ingilizce.u05.k01",
+          "to": "s04.ingilizce.u05.k02",
+          "weight": 0.6
+        },
+        {
+          "from": "s04.ingilizce.u05.k02",
+          "to": "s04.ingilizce.u05.k03",
+          "weight": 0.6
+        },
+        {
+          "from": "s04.ingilizce.u05.k03",
+          "to": "s04.ingilizce.u05.k04",
+          "weight": 0.6
+        },
+        {
+          "from": "s04.ingilizce.u05.k04",
+          "to": "s04.ingilizce.u05.k05",
+          "weight": 0.6
+        },
+        {
+          "from": "s04.ingilizce.u05.k05",
+          "to": "s04.ingilizce.u05.k06",
+          "weight": 0.6
+        },
+        {
+          "from": "s04.ingilizce.u05.k06",
+          "to": "s04.ingilizce.u05.k07",
+          "weight": 0.6
+        },
+        {
+          "from": "s04.ingilizce.u05.k07",
+          "to": "s04.ingilizce.u05.k08",
+          "weight": 0.6
+        },
+        {
+          "from": "s04.ingilizce.u05.k08",
+          "to": "s04.ingilizce.u05.k09",
+          "weight": 0.6
+        },
+        {
+          "from": "s04.ingilizce.u05.k09",
+          "to": "s04.ingilizce.u05.k10",
+          "weight": 0.6
+        },
+        {
+          "from": "s04.ingilizce.u05.k10",
+          "to": "s04.ingilizce.u05.k11",
+          "weight": 0.6
+        },
+        {
+          "from": "s04.ingilizce.u05.k11",
+          "to": "s04.ingilizce.u05.k12",
+          "weight": 0.6
+        },
+        {
+          "from": "s04.ingilizce.u05.k12",
+          "to": "s04.ingilizce.u05.k13",
+          "weight": 0.6
+        },
+        {
+          "from": "s04.ingilizce.u05.k13",
+          "to": "s04.ingilizce.u05.k14",
+          "weight": 0.6
+        },
+        {
+          "from": "s04.ingilizce.u05.k14",
+          "to": "s04.ingilizce.u05.k15",
+          "weight": 0.6
+        },
+        {
+          "from": "s04.ingilizce.u05.k15",
+          "to": "s04.ingilizce.u05.k16",
+          "weight": 0.6
+        },
+        {
+          "from": "s04.ingilizce.u05.k16",
+          "to": "s04.ingilizce.u05.k17",
+          "weight": 0.6
+        },
+        {
+          "from": "s04.ingilizce.u05.k17",
+          "to": "s04.ingilizce.u05.k18",
+          "weight": 0.6
+        },
+        {
+          "from": "s04.ingilizce.u05.k18",
+          "to": "s04.ingilizce.u05.k19",
+          "weight": 0.6
+        },
+        {
+          "from": "s04.ingilizce.u05.k19",
+          "to": "s04.ingilizce.u05.k20",
+          "weight": 0.6
+        },
+        {
+          "from": "s04.ingilizce.u05.k20",
+          "to": "s04.ingilizce.u05.k21",
+          "weight": 0.6
+        },
+        {
+          "from": "s04.ingilizce.u05.k21",
+          "to": "s04.ingilizce.u05.k22",
+          "weight": 0.6
+        },
+        {
+          "from": "s04.ingilizce.u05.k22",
+          "to": "s04.ingilizce.u05.k23",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "ENG.4.5.L1",
+          "metin": "Pupils can get ready for the listening/watching-comprehension process for the current content on “homes, houses and the neighbourhood with life on the seaside; sea/marine animals and their habitats: activities of sea/marine animals: dangers for sea/marine animals; types of houses by the water”."
+        },
+        {
+          "kod": "ENG.4.5.L2",
+          "metin": "Pupils can bring information about the current content on “homes, houses and the neighbourhood with life on the seaside; sea/marine animals and their habitats: activities of sea/marine animals: dangers for sea/marine animals; types of houses by the water” together with key details and main components while listening/watching it."
+        },
+        {
+          "kod": "ENG.4.5.L3",
+          "metin": "Pupils can make meaning of/derive meaning from the current content on “homes, houses and the neighbourhood with life on the seaside; sea/marine animals and their habitats: activities of sea/marine animals: dangers for sea/marine animals; types of houses by the water” through details by listening/watching it carefully."
+        },
+        {
+          "kod": "ENG.4.5.L4",
+          "metin": "Pupils can convey their knowledge, experience, thoughts, and feelings about the whole listening/watching-comprehension process in relation to the current content on “homes, houses and the neighbourhood with life on the seaside; sea/marine animals and their habitats: activities of sea/marine animals: dangers for sea/marine animals; types of houses by the water” in a very simple way."
+        },
+        {
+          "kod": "ENG.4.5.P1",
+          "metin": "Pupils can select and use the target phonological elements of the current content about “homes, houses and the neighbourhood with life on the seaside; sea/marine animals and their habitats: activities of sea/marine animals: dangers for sea/marine animals; types of houses by the water” accurately, authentically, and naturally through spontaneous selection and using it in an appropriate and effective way when communicating with others."
+        },
+        {
+          "kod": "ENG.4.5.R1",
+          "metin": "Pupils can get ready for the reading-comprehension process about the current content on “homes, houses and the neighbourhood with life on the seaside; sea/marine animals and their habitats: activities of sea/marine animals: dangers for sea/marine animals; types of houses by the water”."
+        },
+        {
+          "kod": "ENG.4.5.R2",
+          "metin": "Pupils can bring information about the current content on “homes, houses and the neighbourhood with life on the seaside; sea/marine animals and their habitats: activities of sea/marine animals: dangers for sea/marine animals; types of houses by the water” through skimming (looking quickly at) the audio-visual elements and reading the content very quickly."
+        },
+        {
+          "kod": "ENG.4.5.R3",
+          "metin": "Pupils can make meaning of/derive meaning from the current content about “homes, houses and the neighbourhood with life on the seaside; sea/marine animals and their habitats: activities of sea/marine animals: dangers for sea/marine animals; types of houses by the water” by reading it carefully."
+        },
+        {
+          "kod": "ENG.4.5.R4",
+          "metin": "Pupils can convey their knowledge, experiences, thoughts, and feelings related to the readingcomprehension process about the current content, “homes, houses and the neighbourhood with life on the seaside; sea/marine animals and their habitats: activities of sea/marine animals: dangers for sea/marine animals; types of houses by the water” for reflection in relation to themselves or others, both individually and/or with others."
+        },
+        {
+          "kod": "ENG.4.5.V1",
+          "metin": "Pupils can select and use the target vocabulary of the current content about “homes, houses and the neighbourhood with life on the seaside; sea/marine animals and their habitats: activities of sea/marine animals: dangers for sea/marine animals; types of houses by the water” accurately, authentically, spontaneously, and naturally and use it appropriately and effectively when communicating with others."
+        },
+        {
+          "kod": "ENG.4.5.G1",
+          "metin": "Pupils can select and use the language including target grammatical elements of the current content about “homes, houses and the neighbourhood with life on the seaside; sea/marine animals and their habitats: activities of sea/marine animals: dangers for sea/marine animals; types of houses by the water” accurately, authentically, spontaneously, and naturally and use it appropriately and effectively when communicating with others."
+        },
+        {
+          "kod": "ENG.4.5.W1",
+          "metin": "Pupils can get ready for the writing-expression process about the current content on “homes, houses and the neighbourhood with life on the seaside; sea/marine animals and their habitats: activities of sea/marine animals: dangers for sea/marine animals; types of houses by the water” in an age- and level-appropriate way."
+        },
+        {
+          "kod": "ENG.4.5.W2",
+          "metin": "Pupils can copy the model/example on the writing task about the current content on “homes, houses and the neighbourhood with life on the seaside; sea/marine animals and their habitats: activities of sea/marine animals: dangers for sea/marine animals; types of houses by the water” based on the model/example provided to practise for further writing activities."
+        },
+        {
+          "kod": "ENG.4.5.W3",
+          "metin": "Pupils can organise and form a content for the assigned writing task on the current content “homes, houses and the neighbourhood with life on the seaside; sea/marine animals and their habitats: activities of sea/marine animals: dangers for sea/marine animals; types of houses by the water” based on the model/example provided."
+        },
+        {
+          "kod": "ENG.4.5.W4",
+          "metin": "Pupils can practise writing by constructing content for the assigned writing task on the current content “homes, houses and the neighbourhood with life on the seaside; sea/marine animals and their habitats: activities of sea/marine animals: dangers for sea/marine animals; types of houses by the water”."
+        },
+        {
+          "kod": "ENG.4.5.W5",
+          "metin": "Pupils can reorganise and use information by reconstructing it in the new written tasks about the “homes, houses and the neighbourhood with life on the seaside; sea/marine animals and their habitats: activities of sea/marine animals: dangers for sea/marine animals; types of houses by the water” to communicate with other people."
+        },
+        {
+          "kod": "ENG.4.5.W6",
+          "metin": "Pupils can convey their knowledge, experiences, thoughts, and feelings related to the writingexpression process about the current content, “homes, houses and the neighbourhood with life on the seaside; sea/marine animals and their habitats: activities of sea/marine animals: dangers for sea/marine animals; types of houses by the water” very simply for reflection in relation to themselves or others, both individually and/or with others."
+        },
+        {
+          "kod": "ENG.4.5.S1",
+          "metin": "Pupils can get ready for speaking-expression process about the current content on “homes, houses and the neighbourhood with life on the seaside; sea/marine animals and their habitats: activities of sea/marine animals: dangers for sea/marine animals; types of houses by the water” with the help of supplementary audio-visual materials."
+        },
+        {
+          "kod": "ENG.4.5.S2",
+          "metin": "Pupils can imitate the model/example for producing verbal content about the current theme on “homes, houses and the neighbourhood with life on the seaside; sea/marine animals and their habitats: activities of sea/marine animals: dangers for sea/marine animals; types of houses by the water”."
+        },
+        {
+          "kod": "ENG.4.5.S3",
+          "metin": "Pupils can organise simple new verbal content on “homes, houses and the neighbourhood with life on the seaside; sea/marine animals and their habitats: activities of sea/marine animals: dangers for sea/marine animals; types of houses by the water” by speaking accurately, efficiently, and authentically."
+        },
+        {
+          "kod": "ENG.4.5.S4",
+          "metin": "Pupils can form a simple new verbal content on “homes, houses and the neighbourhood with life on the seaside; sea/marine animals and their habitats: activities of sea/marine animals: dangers for sea/marine animals; types of houses by the water” through reconstruction by speaking accurately, efficiently, and authentically."
+        },
+        {
+          "kod": "ENG.4.5.S5",
+          "metin": "Pupils can reorganise and use information about the current theme on “homes, houses and the neighbourhood with life on the seaside; sea/marine animals and their habitats: activities of sea/marine animals: dangers for sea/marine animals; types of houses by the water” by reconstructing it to communicate with other people."
+        },
+        {
+          "kod": "ENG.4.5.S6",
+          "metin": "Pupils can convey their knowledge, experiences, thoughts, and feelings related to the writingexpression process about the current content, “homes, houses and the neighbourhood with life on the seaside; sea/marine animals and their habitats: activities of sea/marine animals: dangers for sea/marine animals; types of houses by the water” very simply for reflection in relation to themselves or others, both individually and/or with others."
+        }
+      ]
+    },
+    {
+      "id": "s04.ingilizce.u06",
+      "sira": 6,
+      "ad": "LIFE IN THE CITY & THE WORLD",
+      "konular": [
+        {
+          "id": "s04.ingilizce.u06.k01",
+          "ad": "LIFE IN THE CITY & THE WORLD · Dinleme 1",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "ENG.4.6.L1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s04.ingilizce.u06.k02",
+          "ad": "LIFE IN THE CITY & THE WORLD · Dinleme 2",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "ENG.4.6.L2"
+          ],
+          "kazanim_indeksi": 1
+        },
+        {
+          "id": "s04.ingilizce.u06.k03",
+          "ad": "LIFE IN THE CITY & THE WORLD · Dinleme 3",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "ENG.4.6.L3"
+          ],
+          "kazanim_indeksi": 2
+        },
+        {
+          "id": "s04.ingilizce.u06.k04",
+          "ad": "LIFE IN THE CITY & THE WORLD · Dinleme 4",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "ENG.4.6.L4"
+          ],
+          "kazanim_indeksi": 3
+        },
+        {
+          "id": "s04.ingilizce.u06.k05",
+          "ad": "LIFE IN THE CITY & THE WORLD · Sesletim 1",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "ENG.4.6.P1"
+          ],
+          "kazanim_indeksi": 4
+        },
+        {
+          "id": "s04.ingilizce.u06.k06",
+          "ad": "LIFE IN THE CITY & THE WORLD · Okuma 1",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "ENG.4.6.R1"
+          ],
+          "kazanim_indeksi": 5
+        },
+        {
+          "id": "s04.ingilizce.u06.k07",
+          "ad": "LIFE IN THE CITY & THE WORLD · Okuma 2",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "ENG.4.6.R2"
+          ],
+          "kazanim_indeksi": 6
+        },
+        {
+          "id": "s04.ingilizce.u06.k08",
+          "ad": "LIFE IN THE CITY & THE WORLD · Okuma 3",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "ENG.4.6.R3"
+          ],
+          "kazanim_indeksi": 7
+        },
+        {
+          "id": "s04.ingilizce.u06.k09",
+          "ad": "LIFE IN THE CITY & THE WORLD · Okuma 4",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "ENG.4.6.R4"
+          ],
+          "kazanim_indeksi": 8
+        },
+        {
+          "id": "s04.ingilizce.u06.k10",
+          "ad": "LIFE IN THE CITY & THE WORLD · Kelime bilgisi 1",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "ENG.4.6.V1"
+          ],
+          "kazanim_indeksi": 9
+        },
+        {
+          "id": "s04.ingilizce.u06.k11",
+          "ad": "LIFE IN THE CITY & THE WORLD · Dil bilgisi 1",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "ENG.4.6.G1"
+          ],
+          "kazanim_indeksi": 10
+        },
+        {
+          "id": "s04.ingilizce.u06.k12",
+          "ad": "LIFE IN THE CITY & THE WORLD · Yazma 1",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "ENG.4.6.W1"
+          ],
+          "kazanim_indeksi": 11
+        },
+        {
+          "id": "s04.ingilizce.u06.k13",
+          "ad": "LIFE IN THE CITY & THE WORLD · Yazma 2",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "ENG.4.6.W2"
+          ],
+          "kazanim_indeksi": 12
+        },
+        {
+          "id": "s04.ingilizce.u06.k14",
+          "ad": "LIFE IN THE CITY & THE WORLD · Yazma 3",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "ENG.4.6.W3"
+          ],
+          "kazanim_indeksi": 13
+        },
+        {
+          "id": "s04.ingilizce.u06.k15",
+          "ad": "LIFE IN THE CITY & THE WORLD · Yazma 4",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "ENG.4.6.W4"
+          ],
+          "kazanim_indeksi": 14
+        },
+        {
+          "id": "s04.ingilizce.u06.k16",
+          "ad": "LIFE IN THE CITY & THE WORLD · Yazma 5",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "ENG.4.6.W5"
+          ],
+          "kazanim_indeksi": 15
+        },
+        {
+          "id": "s04.ingilizce.u06.k17",
+          "ad": "LIFE IN THE CITY & THE WORLD · Yazma 6",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "ENG.4.6.W6"
+          ],
+          "kazanim_indeksi": 16
+        },
+        {
+          "id": "s04.ingilizce.u06.k18",
+          "ad": "LIFE IN THE CITY & THE WORLD · Konuşma 1",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "ENG.4.6.S1"
+          ],
+          "kazanim_indeksi": 17
+        },
+        {
+          "id": "s04.ingilizce.u06.k19",
+          "ad": "LIFE IN THE CITY & THE WORLD · Konuşma 2",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "ENG.4.6.S2"
+          ],
+          "kazanim_indeksi": 18
+        },
+        {
+          "id": "s04.ingilizce.u06.k20",
+          "ad": "LIFE IN THE CITY & THE WORLD · Konuşma 3",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "ENG.4.6.S3"
+          ],
+          "kazanim_indeksi": 19
+        },
+        {
+          "id": "s04.ingilizce.u06.k21",
+          "ad": "LIFE IN THE CITY & THE WORLD · Konuşma 4",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "ENG.4.6.S4"
+          ],
+          "kazanim_indeksi": 20
+        },
+        {
+          "id": "s04.ingilizce.u06.k22",
+          "ad": "LIFE IN THE CITY & THE WORLD · Konuşma 5",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "ENG.4.6.S5"
+          ],
+          "kazanim_indeksi": 21
+        },
+        {
+          "id": "s04.ingilizce.u06.k23",
+          "ad": "LIFE IN THE CITY & THE WORLD · Konuşma 6",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "ENG.4.6.S6"
+          ],
+          "kazanim_indeksi": 22
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s04.ingilizce.u06.k01",
+          "to": "s04.ingilizce.u06.k02",
+          "weight": 0.6
+        },
+        {
+          "from": "s04.ingilizce.u06.k02",
+          "to": "s04.ingilizce.u06.k03",
+          "weight": 0.6
+        },
+        {
+          "from": "s04.ingilizce.u06.k03",
+          "to": "s04.ingilizce.u06.k04",
+          "weight": 0.6
+        },
+        {
+          "from": "s04.ingilizce.u06.k04",
+          "to": "s04.ingilizce.u06.k05",
+          "weight": 0.6
+        },
+        {
+          "from": "s04.ingilizce.u06.k05",
+          "to": "s04.ingilizce.u06.k06",
+          "weight": 0.6
+        },
+        {
+          "from": "s04.ingilizce.u06.k06",
+          "to": "s04.ingilizce.u06.k07",
+          "weight": 0.6
+        },
+        {
+          "from": "s04.ingilizce.u06.k07",
+          "to": "s04.ingilizce.u06.k08",
+          "weight": 0.6
+        },
+        {
+          "from": "s04.ingilizce.u06.k08",
+          "to": "s04.ingilizce.u06.k09",
+          "weight": 0.6
+        },
+        {
+          "from": "s04.ingilizce.u06.k09",
+          "to": "s04.ingilizce.u06.k10",
+          "weight": 0.6
+        },
+        {
+          "from": "s04.ingilizce.u06.k10",
+          "to": "s04.ingilizce.u06.k11",
+          "weight": 0.6
+        },
+        {
+          "from": "s04.ingilizce.u06.k11",
+          "to": "s04.ingilizce.u06.k12",
+          "weight": 0.6
+        },
+        {
+          "from": "s04.ingilizce.u06.k12",
+          "to": "s04.ingilizce.u06.k13",
+          "weight": 0.6
+        },
+        {
+          "from": "s04.ingilizce.u06.k13",
+          "to": "s04.ingilizce.u06.k14",
+          "weight": 0.6
+        },
+        {
+          "from": "s04.ingilizce.u06.k14",
+          "to": "s04.ingilizce.u06.k15",
+          "weight": 0.6
+        },
+        {
+          "from": "s04.ingilizce.u06.k15",
+          "to": "s04.ingilizce.u06.k16",
+          "weight": 0.6
+        },
+        {
+          "from": "s04.ingilizce.u06.k16",
+          "to": "s04.ingilizce.u06.k17",
+          "weight": 0.6
+        },
+        {
+          "from": "s04.ingilizce.u06.k17",
+          "to": "s04.ingilizce.u06.k18",
+          "weight": 0.6
+        },
+        {
+          "from": "s04.ingilizce.u06.k18",
+          "to": "s04.ingilizce.u06.k19",
+          "weight": 0.6
+        },
+        {
+          "from": "s04.ingilizce.u06.k19",
+          "to": "s04.ingilizce.u06.k20",
+          "weight": 0.6
+        },
+        {
+          "from": "s04.ingilizce.u06.k20",
+          "to": "s04.ingilizce.u06.k21",
+          "weight": 0.6
+        },
+        {
+          "from": "s04.ingilizce.u06.k21",
+          "to": "s04.ingilizce.u06.k22",
+          "weight": 0.6
+        },
+        {
+          "from": "s04.ingilizce.u06.k22",
+          "to": "s04.ingilizce.u06.k23",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "ENG.4.6.L1",
+          "metin": "Pupils can get ready for the listening/watching-comprehension process for the current content on “life in the city and the world with healthy and unhealthy food; national and international dishes; countries; holidays”."
+        },
+        {
+          "kod": "ENG.4.6.L2",
+          "metin": "Pupils can bring information about the current content on “life in the city and the world with healthy and unhealthy food; national and international dishes; countries; holidays” together with key details and main components while listening/watching it."
+        },
+        {
+          "kod": "ENG.4.6.L3",
+          "metin": "Pupils can make meaning of/derive meaning from the current content on “life in the city and the world with healthy and unhealthy food; national and international dishes; countries; holidays” through details by listening/watching it carefully."
+        },
+        {
+          "kod": "ENG.4.6.L4",
+          "metin": "Pupils can convey their knowledge, experience, thoughts, and feelings about the whole listening/watching-comprehension process in relation to the current content on “life in the city and the world with healthy and unhealthy food; national and international dishes; countries; holidays” in a very simple way."
+        },
+        {
+          "kod": "ENG.4.6.P1",
+          "metin": "Pupils can select and use the target phonological elements of the current content about “life in the city and the world with healthy and unhealthy food; national and international dishes; countries; holidays” accurately, authentically, and naturally through spontaneous selection and using it in an appropriate and effective way when communicating with others."
+        },
+        {
+          "kod": "ENG.4.6.R1",
+          "metin": "Pupils can get ready for the reading-comprehension process about the current content on “life in the city and the world with healthy and unhealthy food; national and international dishes; countries; holidays”."
+        },
+        {
+          "kod": "ENG.4.6.R2",
+          "metin": "Pupils can bring information about the current content on “life in the city and the world with healthy and unhealthy food; national and international dishes; countries; holidays” through skimming (looking quickly at) the audio-visual elements and reading the content very quickly."
+        },
+        {
+          "kod": "ENG.4.6.R3",
+          "metin": "Pupils can make meaning of/derive meaning from the current content about “life in the city and the world with healthy and unhealthy food; national and international dishes; countries; holidays” by reading it carefully."
+        },
+        {
+          "kod": "ENG.4.6.R4",
+          "metin": "Pupils can convey their knowledge, experiences, thoughts, and feelings related to the readingcomprehension process about the current content, “life in the city and the world with healthy and unhealthy food; national and international dishes; countries; holidays” for reflection in relation to themselves or others, both individually and/or with others."
+        },
+        {
+          "kod": "ENG.4.6.V1",
+          "metin": "Pupils can select and use the target vocabulary of the current content about “life in the city and the world with healthy and unhealthy food; national and international dishes; countries; holidays” accurately, authentically, spontaneously, and naturally and use it appropriately and effectively when communicating with others."
+        },
+        {
+          "kod": "ENG.4.6.G1",
+          "metin": "Pupils can select and use the language including target grammatical elements of the current content about “life in the city and the world with healthy and unhealthy food; national and international dishes; countries; holidays” accurately, authentically, spontaneously, and naturally and use it appropriately and effectively when communicating with others."
+        },
+        {
+          "kod": "ENG.4.6.W1",
+          "metin": "Pupils can get ready for the writing-expression process about the current content on “life in the city and the world with healthy and unhealthy food; national and international dishes; countries; holidays” in an age- and level-appropriate way."
+        },
+        {
+          "kod": "ENG.4.6.W2",
+          "metin": "Pupils can copy the model/example on the writing task about the current content on “life in the city and the world with healthy and unhealthy food; national and international dishes; countries; holidays” based on the model/example provided to practise for further writing activities."
+        },
+        {
+          "kod": "ENG.4.6.W3",
+          "metin": "Pupils can organise and form a content for the assigned writing task on the current content “life in the city and the world with healthy and unhealthy food; national and international dishes; countries; holidays” based on the model/example provided."
+        },
+        {
+          "kod": "ENG.4.6.W4",
+          "metin": "Pupils can practise writing by constructing content for the assigned writing task on the current content “life in the city and the world with healthy and unhealthy food; national and international dishes; countries; holidays”."
+        },
+        {
+          "kod": "ENG.4.6.W5",
+          "metin": "Pupils can reorganise and use information by reconstructing it in the new written tasks about the “life in the city and the world with healthy and unhealthy food; national and international dishes; countries; holidays” to communicate with other people."
+        },
+        {
+          "kod": "ENG.4.6.W6",
+          "metin": "Pupils can convey their knowledge, experiences, thoughts, and feelings related to the writingexpression process about the current content, “life in the city and the world with healthy and unhealthy food; national and international dishes; countries; holidays” very simply for reflection in relation to themselves or others, both individually and/or with others."
+        },
+        {
+          "kod": "ENG.4.6.S1",
+          "metin": "Pupils can get ready for speaking-expression process about the current content on “life in the city and the world with healthy and unhealthy food; national and international dishes; countries; holidays” with the help of supplementary audio-visual materials."
+        },
+        {
+          "kod": "ENG.4.6.S2",
+          "metin": "Pupils can imitate the model/example for producing verbal content about the current theme on “life in the city and the world with healthy and unhealthy food; national and international dishes; countries; holidays”."
+        },
+        {
+          "kod": "ENG.4.6.S3",
+          "metin": "Pupils can organise simple new verbal content on “life in the city and the world with healthy and unhealthy food; national and international dishes; countries; holidays” by speaking accurately, efficiently, and authentically."
+        },
+        {
+          "kod": "ENG.4.6.S4",
+          "metin": "Pupils can form a simple new verbal content on “life in the city and the world with healthy and unhealthy food; national and international dishes; countries; holidays” through reconstruction by speaking accurately, efficiently, and authentically."
+        },
+        {
+          "kod": "ENG.4.6.S5",
+          "metin": "Pupils can reorganise and use information about the current theme on “life in the city and the world with healthy and unhealthy food; national and international dishes; countries; holidays” by reconstructing it to communicate with other people."
+        },
+        {
+          "kod": "ENG.4.6.S6",
+          "metin": "Pupils can convey their knowledge, experiences, thoughts, and feelings related to the writingexpression process about the current content, “life in the city and the world with healthy and unhealthy food; national and international dishes; countries; holidays” very simply for reflection in relation to themselves or others, both individually and/or with others."
+        }
+      ]
+    }
+  ],
+  "dis_onkosullar": [
+    {
+      "from": "s03.ingilizce.u01.k01",
+      "to": "s04.ingilizce.u01.k01",
+      "weight": 0.65
+    }
+  ],
+  "not": "PDF metniyle eşleştirilen taslak. Konu sırası ve kapsamı öğretmen incelemesi bekliyor."
+}

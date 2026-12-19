@@ -1,0 +1,298 @@
+{
+  "schema_version": "1.0.0",
+  "sinif": 10,
+  "ders_id": "muzik",
+  "ders_adi": "Müzik",
+  "durum": "taslak_llm",
+  "program": {
+    "ad": "Müzik Dersi Öğretim Programı",
+    "kaynak_url": "https://tymm.meb.gov.tr/assets/pdf/muzik-dersi-ogretim-programi.pdf"
+  },
+  "uniteler": [
+    {
+      "id": "s10.muzik.u01",
+      "sira": 1,
+      "ad": "MÜZİK DİLİ",
+      "konular": [
+        {
+          "id": "s10.muzik.u01.k01",
+          "ad": "İstiklal Marşı’nı ve toplumsal yaşamda önemli yeri olan marşları müziksel söyleyebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "MÜZ.10.1.1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s10.muzik.u01.k02",
+          "ad": "Temel müzik yazı ve işaretlerini verilen eser üzerinde çözümleyebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "MÜZ.10.1.2"
+          ],
+          "kazanim_indeksi": 1
+        },
+        {
+          "id": "s10.muzik.u01.k03",
+          "ad": "Müzikte üç vuruşlu ölçü türlerini karşılaştırabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "MÜZ.10.1.3"
+          ],
+          "kazanim_indeksi": 2
+        },
+        {
+          "id": "s10.muzik.u01.k04",
+          "ad": "Müzikte makamsal yapıyı çözümleyebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "MÜZ.10.1.4"
+          ],
+          "kazanim_indeksi": 3
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s10.muzik.u01.k01",
+          "to": "s10.muzik.u01.k02",
+          "weight": 0.6
+        },
+        {
+          "from": "s10.muzik.u01.k02",
+          "to": "s10.muzik.u01.k03",
+          "weight": 0.6
+        },
+        {
+          "from": "s10.muzik.u01.k03",
+          "to": "s10.muzik.u01.k04",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "MÜZ.10.1.1",
+          "metin": "İstiklal Marşı’nı ve toplumsal yaşamda önemli yeri olan marşları müziksel söyleyebilme"
+        },
+        {
+          "kod": "MÜZ.10.1.2",
+          "metin": "Temel müzik yazı ve işaretlerini verilen eser üzerinde çözümleyebilme"
+        },
+        {
+          "kod": "MÜZ.10.1.3",
+          "metin": "Müzikte üç vuruşlu ölçü türlerini karşılaştırabilme"
+        },
+        {
+          "kod": "MÜZ.10.1.4",
+          "metin": "Müzikte makamsal yapıyı çözümleyebilme"
+        }
+      ]
+    },
+    {
+      "id": "s10.muzik.u02",
+      "sira": 2,
+      "ad": "MÜZİK KÜLTÜRÜ",
+      "konular": [
+        {
+          "id": "s10.muzik.u02.k01",
+          "ad": "Türk müziğinin gelişim sürecini neden ve sonuçlarıyla yorumlayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "MÜZ.10.2.1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s10.muzik.u02.k02",
+          "ad": "Türk müziğine ait eserleri müziksel söyleyebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "MÜZ.10.2.2"
+          ],
+          "kazanim_indeksi": 1
+        },
+        {
+          "id": "s10.muzik.u02.k03",
+          "ad": "Müzik türlerini sınıflandırabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "MÜZ.10.2.3"
+          ],
+          "kazanim_indeksi": 2
+        },
+        {
+          "id": "s10.muzik.u02.k04",
+          "ad": "Marşları, şarkıları ve türküleri müziksel söyleyebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "MÜZ.10.2.4"
+          ],
+          "kazanim_indeksi": 3
+        },
+        {
+          "id": "s10.muzik.u02.k05",
+          "ad": "Yaşanılan şehrin müzik etkinliklerini genelleyebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "MÜZ.10.2.5"
+          ],
+          "kazanim_indeksi": 4
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s10.muzik.u02.k01",
+          "to": "s10.muzik.u02.k02",
+          "weight": 0.6
+        },
+        {
+          "from": "s10.muzik.u02.k02",
+          "to": "s10.muzik.u02.k03",
+          "weight": 0.6
+        },
+        {
+          "from": "s10.muzik.u02.k03",
+          "to": "s10.muzik.u02.k04",
+          "weight": 0.6
+        },
+        {
+          "from": "s10.muzik.u02.k04",
+          "to": "s10.muzik.u02.k05",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "MÜZ.10.2.1",
+          "metin": "Türk müziğinin gelişim sürecini neden ve sonuçlarıyla yorumlayabilme"
+        },
+        {
+          "kod": "MÜZ.10.2.2",
+          "metin": "Türk müziğine ait eserleri müziksel söyleyebilme"
+        },
+        {
+          "kod": "MÜZ.10.2.3",
+          "metin": "Müzik türlerini sınıflandırabilme"
+        },
+        {
+          "kod": "MÜZ.10.2.4",
+          "metin": "Marşları, şarkıları ve türküleri müziksel söyleyebilme"
+        },
+        {
+          "kod": "MÜZ.10.2.5",
+          "metin": "Yaşanılan şehrin müzik etkinliklerini genelleyebilme"
+        }
+      ]
+    },
+    {
+      "id": "s10.muzik.u03",
+      "sira": 3,
+      "ad": "MÜZİKSEL TASARIM",
+      "konular": [
+        {
+          "id": "s10.muzik.u03.k01",
+          "ad": "Üç vuruşlu ölçü türlerinde ritim eşliği yaratabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "MÜZ.10.3.1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s10.muzik.u03.k02",
+          "ad": "Müzikle ritmik hareket edebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "MÜZ.10.3.2"
+          ],
+          "kazanim_indeksi": 1
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s10.muzik.u03.k01",
+          "to": "s10.muzik.u03.k02",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "MÜZ.10.3.1",
+          "metin": "Üç vuruşlu ölçü türlerinde ritim eşliği yaratabilme"
+        },
+        {
+          "kod": "MÜZ.10.3.2",
+          "metin": "Müzikle ritmik hareket edebilme"
+        }
+      ]
+    }
+  ],
+  "dis_onkosullar": [],
+  "zorunlu": false,
+  "not": "PDF metniyle eşleştirilen taslak. Konu sırası ve kapsamı öğretmen incelemesi bekliyor."
+}

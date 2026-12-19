@@ -1,0 +1,697 @@
+{
+  "schema_version": "1.0.0",
+  "sinif": 8,
+  "ders_id": "rehberlik",
+  "ders_adi": "Rehberlik ve Yönlendirme",
+  "durum": "taslak_llm",
+  "program": {
+    "ad": "Rehberlik ve Yönlendirme Dersi Öğretim Programı",
+    "kaynak_url": "https://mufredat.meb.gov.tr/Dosyalar/20209159337507-17143025_SINIF_REHBERLYK_PROGRAMI_2020.pdf"
+  },
+  "uniteler": [
+    {
+      "id": "s08.rehberlik.u01",
+      "sira": 1,
+      "ad": "Sosyal Duygusal Gelişim",
+      "konular": [
+        {
+          "id": "s08.rehberlik.u01.k01",
+          "ad": "Öz bakım becerileri sergiler",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s08.rehberlik.u01.k02",
+          "ad": "Beden imgesini etkileyen faktörleri bilir",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [],
+          "kazanim_indeksi": 1
+        },
+        {
+          "id": "s08.rehberlik.u01.k03",
+          "ad": "Stresle baş etmede uygun yöntemler kullanır",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [],
+          "kazanim_indeksi": 2
+        },
+        {
+          "id": "s08.rehberlik.u01.k04",
+          "ad": "Davranışları ve değerleri arasında bağ kurar",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [],
+          "kazanim_indeksi": 3
+        },
+        {
+          "id": "s08.rehberlik.u01.k05",
+          "ad": "İhtiyaç duyduğunda yardım arar",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [],
+          "kazanim_indeksi": 4
+        },
+        {
+          "id": "s08.rehberlik.u01.k06",
+          "ad": "İyi oluşunu destekleyen duygu ve davranışları fark eder",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [],
+          "kazanim_indeksi": 5
+        },
+        {
+          "id": "s08.rehberlik.u01.k07",
+          "ad": "Kariyer amaçları ile kariyer beklentilerini Kariyer Kariyer Hazırlığı 67 21. karşılaştırır. 22. 1 Akran baskısıyla baş etmede uygun yolları kullanır",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [],
+          "kazanim_indeksi": 6
+        },
+        {
+          "id": "s08.rehberlik.u01.k08",
+          "ad": "Bilişim teknolojileri kullanımında kendini yönetir",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [],
+          "kazanim_indeksi": 7
+        },
+        {
+          "id": "s08.rehberlik.u01.k09",
+          "ad": "Yaşamda karşılaşılan zorlukların çaba ve zaman ile üstesinden gelinebileceğini fark eder",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [],
+          "kazanim_indeksi": 8
+        },
+        {
+          "id": "s08.rehberlik.u01.k10",
+          "ad": "Sahip olduğu karakter güçlerini zorluklar karşısında kullanmayı bilir",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [],
+          "kazanim_indeksi": 9
+        },
+        {
+          "id": "s08.rehberlik.u01.k11",
+          "ad": "Toplum için gönüllü çalışmanın gerekliliğini açıklar",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [],
+          "kazanim_indeksi": 10
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s08.rehberlik.u01.k01",
+          "to": "s08.rehberlik.u01.k02",
+          "weight": 0.6
+        },
+        {
+          "from": "s08.rehberlik.u01.k02",
+          "to": "s08.rehberlik.u01.k03",
+          "weight": 0.6
+        },
+        {
+          "from": "s08.rehberlik.u01.k03",
+          "to": "s08.rehberlik.u01.k04",
+          "weight": 0.6
+        },
+        {
+          "from": "s08.rehberlik.u01.k04",
+          "to": "s08.rehberlik.u01.k05",
+          "weight": 0.6
+        },
+        {
+          "from": "s08.rehberlik.u01.k05",
+          "to": "s08.rehberlik.u01.k06",
+          "weight": 0.6
+        },
+        {
+          "from": "s08.rehberlik.u01.k06",
+          "to": "s08.rehberlik.u01.k07",
+          "weight": 0.6
+        },
+        {
+          "from": "s08.rehberlik.u01.k07",
+          "to": "s08.rehberlik.u01.k08",
+          "weight": 0.6
+        },
+        {
+          "from": "s08.rehberlik.u01.k08",
+          "to": "s08.rehberlik.u01.k09",
+          "weight": 0.6
+        },
+        {
+          "from": "s08.rehberlik.u01.k09",
+          "to": "s08.rehberlik.u01.k10",
+          "weight": 0.6
+        },
+        {
+          "from": "s08.rehberlik.u01.k10",
+          "to": "s08.rehberlik.u01.k11",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": null,
+          "metin": "Öz bakım becerileri sergiler."
+        },
+        {
+          "kod": null,
+          "metin": "Beden imgesini etkileyen faktörleri bilir."
+        },
+        {
+          "kod": null,
+          "metin": "Stresle baş etmede uygun yöntemler kullanır."
+        },
+        {
+          "kod": null,
+          "metin": "Davranışları ve değerleri arasında bağ kurar."
+        },
+        {
+          "kod": null,
+          "metin": "İhtiyaç duyduğunda yardım arar."
+        },
+        {
+          "kod": null,
+          "metin": "İyi oluşunu destekleyen duygu ve davranışları fark eder."
+        },
+        {
+          "kod": null,
+          "metin": "Kariyer amaçları ile kariyer beklentilerini Kariyer Kariyer Hazırlığı 67 21. karşılaştırır. 22. 1 Akran baskısıyla baş etmede uygun yolları kullanır."
+        },
+        {
+          "kod": null,
+          "metin": "Bilişim teknolojileri kullanımında kendini yönetir."
+        },
+        {
+          "kod": null,
+          "metin": "Yaşamda karşılaşılan zorlukların çaba ve zaman ile üstesinden gelinebileceğini fark eder."
+        },
+        {
+          "kod": null,
+          "metin": "Sahip olduğu karakter güçlerini zorluklar karşısında kullanmayı bilir."
+        },
+        {
+          "kod": null,
+          "metin": "Toplum için gönüllü çalışmanın gerekliliğini açıklar."
+        }
+      ]
+    },
+    {
+      "id": "s08.rehberlik.u02",
+      "sira": 2,
+      "ad": "Kariyer Gelişim",
+      "konular": [
+        {
+          "id": "s08.rehberlik.u02.k01",
+          "ad": "Yapabildiği ve hoşlandığı etkinliklere dayalı olarak ilgi ve yeteneklerine örnekler verir",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s08.rehberlik.u02.k02",
+          "ad": "Okul içi veya okul dışındaki etkinliklere katılırken ilgi ve yeteneklerini dikkate alır",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [],
+          "kazanim_indeksi": 1
+        },
+        {
+          "id": "s08.rehberlik.u02.k03",
+          "ad": "Mesleki değerlerinin farkına varır",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [],
+          "kazanim_indeksi": 2
+        },
+        {
+          "id": "s08.rehberlik.u02.k04",
+          "ad": "Kısa ve uzun vadeli kariyer amaçları oluşturur",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [],
+          "kazanim_indeksi": 3
+        },
+        {
+          "id": "s08.rehberlik.u02.k05",
+          "ad": "Kendi özellikleriyle seçmek istediği lise türlerinin özelliklerini ilişkilendirir",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [],
+          "kazanim_indeksi": 4
+        },
+        {
+          "id": "s08.rehberlik.u02.k06",
+          "ad": "Lise türü seçimine ilişkin kararını verirken kendi görüşleri ile aile ve yakın çevresinin görüşlerini karşılaştırır",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [],
+          "kazanim_indeksi": 5
+        },
+        {
+          "id": "s08.rehberlik.u02.k07",
+          "ad": "Lise türü seçimi yaparken karar verme becerisini kullanır",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [],
+          "kazanim_indeksi": 6
+        },
+        {
+          "id": "s08.rehberlik.u02.k08",
+          "ad": "Lise türüne ilişkin kararını tekrar değerlendirir",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [],
+          "kazanim_indeksi": 7
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s08.rehberlik.u02.k01",
+          "to": "s08.rehberlik.u02.k02",
+          "weight": 0.6
+        },
+        {
+          "from": "s08.rehberlik.u02.k02",
+          "to": "s08.rehberlik.u02.k03",
+          "weight": 0.6
+        },
+        {
+          "from": "s08.rehberlik.u02.k03",
+          "to": "s08.rehberlik.u02.k04",
+          "weight": 0.6
+        },
+        {
+          "from": "s08.rehberlik.u02.k04",
+          "to": "s08.rehberlik.u02.k05",
+          "weight": 0.6
+        },
+        {
+          "from": "s08.rehberlik.u02.k05",
+          "to": "s08.rehberlik.u02.k06",
+          "weight": 0.6
+        },
+        {
+          "from": "s08.rehberlik.u02.k06",
+          "to": "s08.rehberlik.u02.k07",
+          "weight": 0.6
+        },
+        {
+          "from": "s08.rehberlik.u02.k07",
+          "to": "s08.rehberlik.u02.k08",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": null,
+          "metin": "Yapabildiği ve hoşlandığı etkinliklere dayalı olarak ilgi ve yeteneklerine örnekler verir."
+        },
+        {
+          "kod": null,
+          "metin": "Okul içi veya okul dışındaki etkinliklere katılırken ilgi ve yeteneklerini dikkate alır."
+        },
+        {
+          "kod": null,
+          "metin": "Mesleki değerlerinin farkına varır."
+        },
+        {
+          "kod": null,
+          "metin": "Kısa ve uzun vadeli kariyer amaçları oluşturur."
+        },
+        {
+          "kod": null,
+          "metin": "Kendi özellikleriyle seçmek istediği lise türlerinin özelliklerini ilişkilendirir."
+        },
+        {
+          "kod": null,
+          "metin": "Lise türü seçimine ilişkin kararını verirken kendi görüşleri ile aile ve yakın çevresinin görüşlerini karşılaştırır."
+        },
+        {
+          "kod": null,
+          "metin": "Lise türü seçimi yaparken karar verme becerisini kullanır."
+        },
+        {
+          "kod": null,
+          "metin": "Lise türüne ilişkin kararını tekrar değerlendirir."
+        }
+      ]
+    },
+    {
+      "id": "s08.rehberlik.u03",
+      "sira": 3,
+      "ad": "Akademik Gelişim",
+      "konular": [
+        {
+          "id": "s08.rehberlik.u03.k01",
+          "ad": "Akademik sorumluluklarını ertelemenin sonuçlarını fark eder",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s08.rehberlik.u03.k02",
+          "ad": "Bir üst öğretim kurumuna ilişkin ön bilgiler edinir",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [],
+          "kazanim_indeksi": 1
+        },
+        {
+          "id": "s08.rehberlik.u03.k03",
+          "ad": "Üst öğretim kurumlarına geçiş sınavlarıyla ilgili bilgi edinir",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [],
+          "kazanim_indeksi": 2
+        },
+        {
+          "id": "s08.rehberlik.u03.k04",
+          "ad": "Sınavlara ilişkin duygularını açıklar",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [],
+          "kazanim_indeksi": 3
+        },
+        {
+          "id": "s08.rehberlik.u03.k05",
+          "ad": "Üst öğretim kurumlarına geçiş sınavlarına hazırlanmak ve başarılı olmak için stratejiler geliştirir",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [],
+          "kazanim_indeksi": 4
+        },
+        {
+          "id": "s08.rehberlik.u03.k06",
+          "ad": "Öğrenme ve verimli çalışma stratejilerini açıklar",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [],
+          "kazanim_indeksi": 5
+        },
+        {
+          "id": "s08.rehberlik.u03.k07",
+          "ad": "Belleğini güçlendirecek stratejileri kullanır",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [],
+          "kazanim_indeksi": 6
+        },
+        {
+          "id": "s08.rehberlik.u03.k08",
+          "ad": "Öğrenme ortamlarındaki duygularını düzenler",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [],
+          "kazanim_indeksi": 7
+        },
+        {
+          "id": "s08.rehberlik.u03.k09",
+          "ad": "Öğrenmenin hayat boyu devam ettiğini fark eder",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [],
+          "kazanim_indeksi": 8
+        },
+        {
+          "id": "s08.rehberlik.u03.k10",
+          "ad": "Bir üst öğretim kurumuna geçiş sürecine yönelik duygu ve düşüncelerini ifade eder",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [],
+          "kazanim_indeksi": 9
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s08.rehberlik.u03.k01",
+          "to": "s08.rehberlik.u03.k02",
+          "weight": 0.6
+        },
+        {
+          "from": "s08.rehberlik.u03.k02",
+          "to": "s08.rehberlik.u03.k03",
+          "weight": 0.6
+        },
+        {
+          "from": "s08.rehberlik.u03.k03",
+          "to": "s08.rehberlik.u03.k04",
+          "weight": 0.6
+        },
+        {
+          "from": "s08.rehberlik.u03.k04",
+          "to": "s08.rehberlik.u03.k05",
+          "weight": 0.6
+        },
+        {
+          "from": "s08.rehberlik.u03.k05",
+          "to": "s08.rehberlik.u03.k06",
+          "weight": 0.6
+        },
+        {
+          "from": "s08.rehberlik.u03.k06",
+          "to": "s08.rehberlik.u03.k07",
+          "weight": 0.6
+        },
+        {
+          "from": "s08.rehberlik.u03.k07",
+          "to": "s08.rehberlik.u03.k08",
+          "weight": 0.6
+        },
+        {
+          "from": "s08.rehberlik.u03.k08",
+          "to": "s08.rehberlik.u03.k09",
+          "weight": 0.6
+        },
+        {
+          "from": "s08.rehberlik.u03.k09",
+          "to": "s08.rehberlik.u03.k10",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": null,
+          "metin": "Akademik sorumluluklarını ertelemenin sonuçlarını fark eder."
+        },
+        {
+          "kod": null,
+          "metin": "Bir üst öğretim kurumuna ilişkin ön bilgiler edinir."
+        },
+        {
+          "kod": null,
+          "metin": "Üst öğretim kurumlarına geçiş sınavlarıyla ilgili bilgi edinir."
+        },
+        {
+          "kod": null,
+          "metin": "Sınavlara ilişkin duygularını açıklar."
+        },
+        {
+          "kod": null,
+          "metin": "Üst öğretim kurumlarına geçiş sınavlarına hazırlanmak ve başarılı olmak için stratejiler geliştirir."
+        },
+        {
+          "kod": null,
+          "metin": "Öğrenme ve verimli çalışma stratejilerini açıklar."
+        },
+        {
+          "kod": null,
+          "metin": "Belleğini güçlendirecek stratejileri kullanır."
+        },
+        {
+          "kod": null,
+          "metin": "Öğrenme ortamlarındaki duygularını düzenler."
+        },
+        {
+          "kod": null,
+          "metin": "Öğrenmenin hayat boyu devam ettiğini fark eder."
+        },
+        {
+          "kod": null,
+          "metin": "Bir üst öğretim kurumuna geçiş sürecine yönelik duygu ve düşüncelerini ifade eder."
+        }
+      ]
+    },
+    {
+      "id": "s08.rehberlik.u04",
+      "sira": 4,
+      "ad": "Tüm Alanlar",
+      "konular": [
+        {
+          "id": "s08.rehberlik.u04.k01",
+          "ad": "Sınıf rehberlik programı etkinliklerine/yaşantılarına ilişkin duygu ve düşüncelerini yansıtır",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [],
+          "kazanim_indeksi": 0
+        }
+      ],
+      "onkosullar": [],
+      "kazanimlar": [
+        {
+          "kod": null,
+          "metin": "Sınıf rehberlik programı etkinliklerine/yaşantılarına ilişkin duygu ve düşüncelerini yansıtır."
+        }
+      ]
+    }
+  ],
+  "dis_onkosullar": []
+}

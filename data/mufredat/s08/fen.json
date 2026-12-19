@@ -3,19 +3,427 @@
   "sinif": 8,
   "ders_id": "fen",
   "ders_adi": "Fen Bilimleri",
-  "durum": "ornek",
+  "durum": "taslak_llm",
   "program": {
     "ad": "Fen Bilimleri Dersi Öğretim Programı",
-    "yil": null,
-    "kaynak_url": null
+    "kaynak_url": "https://mufredat.meb.gov.tr/Dosyalar/201812312311937-FEN%20B%C4%B0L%C4%B0MLER%C4%B0%20%C3%96%C4%9ERET%C4%B0M%20PROGRAMI2018.pdf",
+    "yil": 2018
   },
-  "not": "ÖRNEK: Konu çizgesi elle kuruldu; kazanımlar ve ünite sırası MEB programından henüz doğrulanmadı (Kişi 2).",
   "uniteler": [
+    {
+      "id": "s08.fen.u01",
+      "sira": 1,
+      "ad": "Mevsimler ve İklim",
+      "konular": [
+        {
+          "id": "s08.fen.u01.k01",
+          "ad": "Mevsimlerin oluşumuna yönelik tahminlerde bulunur",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "F.8.1.1.1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s08.fen.u01.k02",
+          "ad": "İklim ve hava olayları arasındaki farkı açıklar",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "F.8.1.2.1"
+          ],
+          "kazanim_indeksi": 1
+        },
+        {
+          "id": "s08.fen.u01.k03",
+          "ad": "İklim biliminin (klimatoloji) bir bilim dalı olduğunu ve bu alanda çalışan uzmanlara iklim bilimci (klimatolog) adı verildiğini söyler",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "F.8.1.2.2"
+          ],
+          "kazanim_indeksi": 2
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s08.fen.u01.k01",
+          "to": "s08.fen.u01.k02",
+          "weight": 0.6
+        },
+        {
+          "from": "s08.fen.u01.k02",
+          "to": "s08.fen.u01.k03",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "F.8.1.1.1",
+          "metin": "Mevsimlerin oluşumuna yönelik tahminlerde bulunur."
+        },
+        {
+          "kod": "F.8.1.2.1",
+          "metin": "İklim ve hava olayları arasındaki farkı açıklar."
+        },
+        {
+          "kod": "F.8.1.2.2",
+          "metin": "İklim biliminin (klimatoloji) bir bilim dalı olduğunu ve bu alanda çalışan uzmanlara iklim bilimci (klimatolog) adı verildiğini söyler."
+        }
+      ]
+    },
+    {
+      "id": "s08.fen.u02",
+      "sira": 2,
+      "ad": "DNA ve Genetik Kod",
+      "konular": [
+        {
+          "id": "s08.fen.u02.k01",
+          "ad": "Nükleotid, gen, DNA ve kromozom kavramlarını açıklayarak bu kavramlar arasında ilişki kurar",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "F.8.2.1.1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s08.fen.u02.k02",
+          "ad": "DNA’nın yapısını model üzerinde gösterir",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "F.8.2.1.2"
+          ],
+          "kazanim_indeksi": 1
+        },
+        {
+          "id": "s08.fen.u02.k03",
+          "ad": "DNA’nın kendini nasıl eşlediğini ifade eder",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "F.8.2.1.3"
+          ],
+          "kazanim_indeksi": 2
+        },
+        {
+          "id": "s08.fen.u02.k04",
+          "ad": "Kalıtım ile ilgili kavramları tanımlar",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "F.8.2.2.1"
+          ],
+          "kazanim_indeksi": 3
+        },
+        {
+          "id": "s08.fen.u02.k05",
+          "ad": "Tek karakter çaprazlamaları ile ilgili problemler çözerek sonuçlar hakkında yorum yapar",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "F.8.2.2.2"
+          ],
+          "kazanim_indeksi": 4
+        },
+        {
+          "id": "s08.fen.u02.k06",
+          "ad": "Akraba evliliklerinin genetik sonuçlarını tartışır",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "F.8.2.2.3"
+          ],
+          "kazanim_indeksi": 5
+        },
+        {
+          "id": "s08.fen.u02.k07",
+          "ad": "Örneklerden yola çıkarak mutasyonu açıklar",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "F.8.2.3.1"
+          ],
+          "kazanim_indeksi": 6
+        },
+        {
+          "id": "s08.fen.u02.k08",
+          "ad": "Örneklerden yola çıkarak modifikasyonu açıklar",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "F.8.2.3.2"
+          ],
+          "kazanim_indeksi": 7
+        },
+        {
+          "id": "s08.fen.u02.k09",
+          "ad": "Mutasyonla modifikasyon arasındaki farklar ile ilgili çıkarımda bulunur",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "F.8.2.3.3"
+          ],
+          "kazanim_indeksi": 8
+        },
+        {
+          "id": "s08.fen.u02.k10",
+          "ad": "Canlıların yaşadıkları çevreye uyumlarını gözlem yaparak açıklar",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "F.8.2.4.1"
+          ],
+          "kazanim_indeksi": 9
+        },
+        {
+          "id": "s08.fen.u02.k11",
+          "ad": "Genetik mühendisliğini ve biyoteknolojiyi ilişkilendirir",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "F.8.2.5.1"
+          ],
+          "kazanim_indeksi": 10
+        },
+        {
+          "id": "s08.fen.u02.k12",
+          "ad": "Biyoteknolojik uygulamalar kapsamında oluşturulan ikilemlerle bu uygulamaların insanlık için yararlı ve zararlı yönlerini tartışır",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "F.8.2.5.2"
+          ],
+          "kazanim_indeksi": 11
+        },
+        {
+          "id": "s08.fen.u02.k13",
+          "ad": "Gelecekteki genetik mühendisliği ve biyoteknoloji uygulamalarının neler olabileceği hakkında tahminde bulunur",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "F.8.2.5.3"
+          ],
+          "kazanim_indeksi": 12
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s08.fen.u02.k01",
+          "to": "s08.fen.u02.k02",
+          "weight": 0.6
+        },
+        {
+          "from": "s08.fen.u02.k02",
+          "to": "s08.fen.u02.k03",
+          "weight": 0.6
+        },
+        {
+          "from": "s08.fen.u02.k03",
+          "to": "s08.fen.u02.k04",
+          "weight": 0.6
+        },
+        {
+          "from": "s08.fen.u02.k04",
+          "to": "s08.fen.u02.k05",
+          "weight": 0.6
+        },
+        {
+          "from": "s08.fen.u02.k05",
+          "to": "s08.fen.u02.k06",
+          "weight": 0.6
+        },
+        {
+          "from": "s08.fen.u02.k06",
+          "to": "s08.fen.u02.k07",
+          "weight": 0.6
+        },
+        {
+          "from": "s08.fen.u02.k07",
+          "to": "s08.fen.u02.k08",
+          "weight": 0.6
+        },
+        {
+          "from": "s08.fen.u02.k08",
+          "to": "s08.fen.u02.k09",
+          "weight": 0.6
+        },
+        {
+          "from": "s08.fen.u02.k09",
+          "to": "s08.fen.u02.k10",
+          "weight": 0.6
+        },
+        {
+          "from": "s08.fen.u02.k10",
+          "to": "s08.fen.u02.k11",
+          "weight": 0.6
+        },
+        {
+          "from": "s08.fen.u02.k11",
+          "to": "s08.fen.u02.k12",
+          "weight": 0.6
+        },
+        {
+          "from": "s08.fen.u02.k12",
+          "to": "s08.fen.u02.k13",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "F.8.2.1.1",
+          "metin": "Nükleotid, gen, DNA ve kromozom kavramlarını açıklayarak bu kavramlar arasında ilişki kurar."
+        },
+        {
+          "kod": "F.8.2.1.2",
+          "metin": "DNA’nın yapısını model üzerinde gösterir."
+        },
+        {
+          "kod": "F.8.2.1.3",
+          "metin": "DNA’nın kendini nasıl eşlediğini ifade eder."
+        },
+        {
+          "kod": "F.8.2.2.1",
+          "metin": "Kalıtım ile ilgili kavramları tanımlar."
+        },
+        {
+          "kod": "F.8.2.2.2",
+          "metin": "Tek karakter çaprazlamaları ile ilgili problemler çözerek sonuçlar hakkında yorum yapar."
+        },
+        {
+          "kod": "F.8.2.2.3",
+          "metin": "Akraba evliliklerinin genetik sonuçlarını tartışır."
+        },
+        {
+          "kod": "F.8.2.3.1",
+          "metin": "Örneklerden yola çıkarak mutasyonu açıklar."
+        },
+        {
+          "kod": "F.8.2.3.2",
+          "metin": "Örneklerden yola çıkarak modifikasyonu açıklar."
+        },
+        {
+          "kod": "F.8.2.3.3",
+          "metin": "Mutasyonla modifikasyon arasındaki farklar ile ilgili çıkarımda bulunur."
+        },
+        {
+          "kod": "F.8.2.4.1",
+          "metin": "Canlıların yaşadıkları çevreye uyumlarını gözlem yaparak açıklar."
+        },
+        {
+          "kod": "F.8.2.5.1",
+          "metin": "Genetik mühendisliğini ve biyoteknolojiyi ilişkilendirir."
+        },
+        {
+          "kod": "F.8.2.5.2",
+          "metin": "Biyoteknolojik uygulamalar kapsamında oluşturulan ikilemlerle bu uygulamaların insanlık için yararlı ve zararlı yönlerini tartışır."
+        },
+        {
+          "kod": "F.8.2.5.3",
+          "metin": "Gelecekteki genetik mühendisliği ve biyoteknoloji uygulamalarının neler olabileceği hakkında tahminde bulunur."
+        }
+      ]
+    },
     {
       "id": "s08.fen.u03",
       "sira": 3,
       "ad": "Basınç",
-      "kazanimlar": [],
+      "kazanimlar": [
+        {
+          "kod": "F.8.3.1.1",
+          "metin": "Katı basıncını etkileyen değişkenleri deneyerek keşfeder."
+        },
+        {
+          "kod": "F.8.3.1.2",
+          "metin": "Sıvı basıncını etkileyen değişkenleri tahmin eder ve tahminlerini test eder."
+        },
+        {
+          "kod": "F.8.3.1.3",
+          "metin": "Katı, sıvı ve gazların basınç özelliklerinin günlük yaşam ve teknolojideki uygulamalarına örnekler verir."
+        }
+      ],
       "konular": [
         {
           "id": "s08.fen.u03.k01",
@@ -26,7 +434,9 @@
             "kolay_soru",
             "flashcard"
           ],
-          "kazanim_kodlari": [],
+          "kazanim_kodlari": [
+            "F.8.3.1.1"
+          ],
           "lab_id": null
         },
         {
@@ -38,7 +448,9 @@
             "kolay_soru",
             "kavram_haritasi"
           ],
-          "kazanim_kodlari": [],
+          "kazanim_kodlari": [
+            "F.8.3.1.1"
+          ],
           "lab_id": null
         },
         {
@@ -52,7 +464,9 @@
             "kolay_soru",
             "lab"
           ],
-          "kazanim_kodlari": [],
+          "kazanim_kodlari": [
+            "F.8.3.1.1"
+          ],
           "lab_id": "lab_kum"
         },
         {
@@ -65,7 +479,9 @@
             "soru",
             "lab"
           ],
-          "kazanim_kodlari": [],
+          "kazanim_kodlari": [
+            "F.8.3.1.1"
+          ],
           "lab_id": "lab_kum"
         },
         {
@@ -77,7 +493,9 @@
             "soru",
             "flashcard"
           ],
-          "kazanim_kodlari": [],
+          "kazanim_kodlari": [
+            "F.8.3.1.3"
+          ],
           "lab_id": null
         },
         {
@@ -91,7 +509,9 @@
             "kolay_soru",
             "lab"
           ],
-          "kazanim_kodlari": [],
+          "kazanim_kodlari": [
+            "F.8.3.1.2"
+          ],
           "lab_id": "lab_tank"
         },
         {
@@ -104,7 +524,9 @@
             "soru",
             "lab"
           ],
-          "kazanim_kodlari": [],
+          "kazanim_kodlari": [
+            "F.8.3.1.2"
+          ],
           "lab_id": "lab_tank"
         },
         {
@@ -116,7 +538,9 @@
             "soru",
             "lab"
           ],
-          "kazanim_kodlari": [],
+          "kazanim_kodlari": [
+            "F.8.3.1.2"
+          ],
           "lab_id": "lab_tank"
         },
         {
@@ -129,7 +553,9 @@
             "soru",
             "kolay_soru"
           ],
-          "kazanim_kodlari": [],
+          "kazanim_kodlari": [
+            "F.8.3.1.3"
+          ],
           "lab_id": null
         },
         {
@@ -141,7 +567,9 @@
             "kavram_haritasi",
             "soru"
           ],
-          "kazanim_kodlari": [],
+          "kazanim_kodlari": [
+            "F.8.3.1.3"
+          ],
           "lab_id": null
         },
         {
@@ -153,7 +581,9 @@
             "soru",
             "flashcard"
           ],
-          "kazanim_kodlari": [],
+          "kazanim_kodlari": [
+            "F.8.3.1.3"
+          ],
           "lab_id": null
         },
         {
@@ -166,7 +596,8 @@
             "soru"
           ],
           "kazanim_kodlari": [],
-          "lab_id": null
+          "lab_id": null,
+          "ek_etkinlik": true
         }
       ],
       "onkosullar": [
@@ -231,7 +662,1046 @@
           "weight": 0.6
         }
       ]
+    },
+    {
+      "id": "s08.fen.u04",
+      "sira": 4,
+      "ad": "Madde ve Endüstri",
+      "konular": [
+        {
+          "id": "s08.fen.u04.k01",
+          "ad": "Periyodik sistemde, grup ve periyotların nasıl oluşturulduğunu açıklar",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "F.8.4.1.1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s08.fen.u04.k02",
+          "ad": "Elementleri periyodik tablo üzerinde metal, yarımetal ve ametal olarak sınıflandırır",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "F.8.4.1.2"
+          ],
+          "kazanim_indeksi": 1
+        },
+        {
+          "id": "s08.fen.u04.k03",
+          "ad": "Fiziksel ve kimyasal değişim arasındaki farkları, çeşitli olayları gözlemleyerek açıklar",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "F.8.4.2.1"
+          ],
+          "kazanim_indeksi": 2
+        },
+        {
+          "id": "s08.fen.u04.k04",
+          "ad": "Bileşiklerin kimyasal tepkime sonucunda oluştuğunu bilir",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "F.8.4.3.1"
+          ],
+          "kazanim_indeksi": 3
+        },
+        {
+          "id": "s08.fen.u04.k05",
+          "ad": "Asit ve bazların genel özelliklerini ifade eder",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "F.8.4.4.1"
+          ],
+          "kazanim_indeksi": 4
+        },
+        {
+          "id": "s08.fen.u04.k06",
+          "ad": "Asit ve bazlara günlük yaşamdan örnekler verir",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "F.8.4.4.2"
+          ],
+          "kazanim_indeksi": 5
+        },
+        {
+          "id": "s08.fen.u04.k07",
+          "ad": "Günlük hayatta ulaşılabilecek malzemeleri asit-baz ayracı olarak kullanır",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "F.8.4.4.3"
+          ],
+          "kazanim_indeksi": 6
+        },
+        {
+          "id": "s08.fen.u04.k08",
+          "ad": "Maddelerin asitlik ve bazlık durumlarına ilişkin pH değerlerini kullanarak çıkarımda bulunur",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "F.8.4.4.4"
+          ],
+          "kazanim_indeksi": 7
+        },
+        {
+          "id": "s08.fen.u04.k09",
+          "ad": "Asit ve bazların çeşitli maddeler üzerindeki etkilerini gözlemler",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "F.8.4.4.5"
+          ],
+          "kazanim_indeksi": 8
+        },
+        {
+          "id": "s08.fen.u04.k10",
+          "ad": "Asit ve bazların temizlik malzemesi olarak kullanılması esnasında oluşabilecek tehlikelerle ilgili gerekli tedbirleri alır",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "F.8.4.4.6"
+          ],
+          "kazanim_indeksi": 9
+        },
+        {
+          "id": "s08.fen.u04.k11",
+          "ad": "Asit yağmurlarının önlenmesine yönelik çözüm önerileri sunar",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "F.8.4.4.7"
+          ],
+          "kazanim_indeksi": 10
+        },
+        {
+          "id": "s08.fen.u04.k12",
+          "ad": "Isınmanın maddenin cinsine, kütlesine ve/veya sıcaklık değişimine bağlı olduğunu deney yaparak keşfeder",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "F.8.4.5.1"
+          ],
+          "kazanim_indeksi": 11
+        },
+        {
+          "id": "s08.fen.u04.k13",
+          "ad": "Hâl değiştirmek için gerekli ısının maddenin cinsi ve kütlesiyle ilişkili olduğunu deney yaparak keşfeder",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "F.8.4.5.2"
+          ],
+          "kazanim_indeksi": 12
+        },
+        {
+          "id": "s08.fen.u04.k14",
+          "ad": "Maddelerin hâl değişimi ve ısınma grafiğini çizerek yorumlar",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "F.8.4.5.3"
+          ],
+          "kazanim_indeksi": 13
+        },
+        {
+          "id": "s08.fen.u04.k15",
+          "ad": "Günlük yaşamda meydana gelen hâl değişimleri ile ısı alışverişini ilişkilendirir",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "F.8.4.5.4"
+          ],
+          "kazanim_indeksi": 14
+        },
+        {
+          "id": "s08.fen.u04.k16",
+          "ad": "Geçmişten günümüze Türkiye’deki kimya endüstrisinin gelişimini araştırır",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "F.8.4.6.1"
+          ],
+          "kazanim_indeksi": 15
+        },
+        {
+          "id": "s08.fen.u04.k17",
+          "ad": "Kimya endüstrisinde meslek dallarını araştırır ve gelecekteki yeni meslek alanları hakkında öneriler sunar",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "F.8.4.6.2"
+          ],
+          "kazanim_indeksi": 16
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s08.fen.u04.k01",
+          "to": "s08.fen.u04.k02",
+          "weight": 0.6
+        },
+        {
+          "from": "s08.fen.u04.k02",
+          "to": "s08.fen.u04.k03",
+          "weight": 0.6
+        },
+        {
+          "from": "s08.fen.u04.k03",
+          "to": "s08.fen.u04.k04",
+          "weight": 0.6
+        },
+        {
+          "from": "s08.fen.u04.k04",
+          "to": "s08.fen.u04.k05",
+          "weight": 0.6
+        },
+        {
+          "from": "s08.fen.u04.k05",
+          "to": "s08.fen.u04.k06",
+          "weight": 0.6
+        },
+        {
+          "from": "s08.fen.u04.k06",
+          "to": "s08.fen.u04.k07",
+          "weight": 0.6
+        },
+        {
+          "from": "s08.fen.u04.k07",
+          "to": "s08.fen.u04.k08",
+          "weight": 0.6
+        },
+        {
+          "from": "s08.fen.u04.k08",
+          "to": "s08.fen.u04.k09",
+          "weight": 0.6
+        },
+        {
+          "from": "s08.fen.u04.k09",
+          "to": "s08.fen.u04.k10",
+          "weight": 0.6
+        },
+        {
+          "from": "s08.fen.u04.k10",
+          "to": "s08.fen.u04.k11",
+          "weight": 0.6
+        },
+        {
+          "from": "s08.fen.u04.k11",
+          "to": "s08.fen.u04.k12",
+          "weight": 0.6
+        },
+        {
+          "from": "s08.fen.u04.k12",
+          "to": "s08.fen.u04.k13",
+          "weight": 0.6
+        },
+        {
+          "from": "s08.fen.u04.k13",
+          "to": "s08.fen.u04.k14",
+          "weight": 0.6
+        },
+        {
+          "from": "s08.fen.u04.k14",
+          "to": "s08.fen.u04.k15",
+          "weight": 0.6
+        },
+        {
+          "from": "s08.fen.u04.k15",
+          "to": "s08.fen.u04.k16",
+          "weight": 0.6
+        },
+        {
+          "from": "s08.fen.u04.k16",
+          "to": "s08.fen.u04.k17",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "F.8.4.1.1",
+          "metin": "Periyodik sistemde, grup ve periyotların nasıl oluşturulduğunu açıklar."
+        },
+        {
+          "kod": "F.8.4.1.2",
+          "metin": "Elementleri periyodik tablo üzerinde metal, yarımetal ve ametal olarak sınıflandırır."
+        },
+        {
+          "kod": "F.8.4.2.1",
+          "metin": "Fiziksel ve kimyasal değişim arasındaki farkları, çeşitli olayları gözlemleyerek açıklar."
+        },
+        {
+          "kod": "F.8.4.3.1",
+          "metin": "Bileşiklerin kimyasal tepkime sonucunda oluştuğunu bilir."
+        },
+        {
+          "kod": "F.8.4.4.1",
+          "metin": "Asit ve bazların genel özelliklerini ifade eder."
+        },
+        {
+          "kod": "F.8.4.4.2",
+          "metin": "Asit ve bazlara günlük yaşamdan örnekler verir."
+        },
+        {
+          "kod": "F.8.4.4.3",
+          "metin": "Günlük hayatta ulaşılabilecek malzemeleri asit-baz ayracı olarak kullanır."
+        },
+        {
+          "kod": "F.8.4.4.4",
+          "metin": "Maddelerin asitlik ve bazlık durumlarına ilişkin pH değerlerini kullanarak çıkarımda bulunur."
+        },
+        {
+          "kod": "F.8.4.4.5",
+          "metin": "Asit ve bazların çeşitli maddeler üzerindeki etkilerini gözlemler."
+        },
+        {
+          "kod": "F.8.4.4.6",
+          "metin": "Asit ve bazların temizlik malzemesi olarak kullanılması esnasında oluşabilecek tehlikelerle ilgili gerekli tedbirleri alır."
+        },
+        {
+          "kod": "F.8.4.4.7",
+          "metin": "Asit yağmurlarının önlenmesine yönelik çözüm önerileri sunar."
+        },
+        {
+          "kod": "F.8.4.5.1",
+          "metin": "Isınmanın maddenin cinsine, kütlesine ve/veya sıcaklık değişimine bağlı olduğunu deney yaparak keşfeder."
+        },
+        {
+          "kod": "F.8.4.5.2",
+          "metin": "Hâl değiştirmek için gerekli ısının maddenin cinsi ve kütlesiyle ilişkili olduğunu deney yaparak keşfeder."
+        },
+        {
+          "kod": "F.8.4.5.3",
+          "metin": "Maddelerin hâl değişimi ve ısınma grafiğini çizerek yorumlar."
+        },
+        {
+          "kod": "F.8.4.5.4",
+          "metin": "Günlük yaşamda meydana gelen hâl değişimleri ile ısı alışverişini ilişkilendirir."
+        },
+        {
+          "kod": "F.8.4.6.1",
+          "metin": "Geçmişten günümüze Türkiye’deki kimya endüstrisinin gelişimini araştırır."
+        },
+        {
+          "kod": "F.8.4.6.2",
+          "metin": "Kimya endüstrisinde meslek dallarını araştırır ve gelecekteki yeni meslek alanları hakkında öneriler sunar."
+        }
+      ]
+    },
+    {
+      "id": "s08.fen.u05",
+      "sira": 5,
+      "ad": "Basit Makineler",
+      "konular": [
+        {
+          "id": "s08.fen.u05.k01",
+          "ad": "Basit makinelerin sağladığı avantajları örnekler üzerinden açıklar",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "F.8.5.1.1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s08.fen.u05.k02",
+          "ad": "Basit makinelerden yararlanarak günlük yaşamda iş kolaylığı sağlayacak bir düzenek tasarlar",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "F.8.5.1.2"
+          ],
+          "kazanim_indeksi": 1
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s08.fen.u05.k01",
+          "to": "s08.fen.u05.k02",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "F.8.5.1.1",
+          "metin": "Basit makinelerin sağladığı avantajları örnekler üzerinden açıklar."
+        },
+        {
+          "kod": "F.8.5.1.2",
+          "metin": "Basit makinelerden yararlanarak günlük yaşamda iş kolaylığı sağlayacak bir düzenek tasarlar."
+        }
+      ]
+    },
+    {
+      "id": "s08.fen.u06",
+      "sira": 6,
+      "ad": "Enerji Dönüşümleri ve Çevre Bilimi",
+      "konular": [
+        {
+          "id": "s08.fen.u06.k01",
+          "ad": "Besin zincirindeki üretici, tüketici, ayrıştırıcılara örnekler verir",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "F.8.6.1.1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s08.fen.u06.k02",
+          "ad": "Bitkilerde besin üretiminde fotosentezin önemini fark eder",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "F.8.6.2.1"
+          ],
+          "kazanim_indeksi": 1
+        },
+        {
+          "id": "s08.fen.u06.k03",
+          "ad": "Fotosentez hızını etkileyen faktörler ile ilgili çıkarımlarda bulunur",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "F.8.6.2.2"
+          ],
+          "kazanim_indeksi": 2
+        },
+        {
+          "id": "s08.fen.u06.k04",
+          "ad": "Canlılarda solunumun önemini belirtir",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "F.8.6.2.3"
+          ],
+          "kazanim_indeksi": 3
+        },
+        {
+          "id": "s08.fen.u06.k05",
+          "ad": "Madde döngülerini şema üzerinde göstererek açıklar",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "F.8.6.3.1"
+          ],
+          "kazanim_indeksi": 4
+        },
+        {
+          "id": "s08.fen.u06.k06",
+          "ad": "Madde döngülerinin yaşam açısından önemini sorgular",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "F.8.6.3.2"
+          ],
+          "kazanim_indeksi": 5
+        },
+        {
+          "id": "s08.fen.u06.k07",
+          "ad": "Küresel iklim değişikliklerinin nedenlerini ve olası sonuçlarını tartışır",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "F.8.6.3.3"
+          ],
+          "kazanim_indeksi": 6
+        },
+        {
+          "id": "s08.fen.u06.k08",
+          "ad": "Kaynakların kullanımında tasarruflu davranmaya özen gösterir",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "F.8.6.4.1"
+          ],
+          "kazanim_indeksi": 7
+        },
+        {
+          "id": "s08.fen.u06.k09",
+          "ad": "Kaynakların tasarruflu kullanımına yönelik proje tasarlar",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "F.8.6.4.2"
+          ],
+          "kazanim_indeksi": 8
+        },
+        {
+          "id": "s08.fen.u06.k10",
+          "ad": "Geri dönüşüm için katı atıkların ayrıştırılmasının önemini açıklar",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "F.8.6.4.3"
+          ],
+          "kazanim_indeksi": 9
+        },
+        {
+          "id": "s08.fen.u06.k11",
+          "ad": "Geri dönüşümün ülke ekonomisine katkısına ilişkin araştırma verilerini kullanarak çözüm önerileri sunar",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "F.8.6.4.4"
+          ],
+          "kazanim_indeksi": 10
+        },
+        {
+          "id": "s08.fen.u06.k12",
+          "ad": "Kaynakların tasarruflu kullanılmaması durumunda gelecekte karşılaşılabilecek problemleri belirterek çözüm önerileri sunar",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "F.8.6.4.5"
+          ],
+          "kazanim_indeksi": 11
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s08.fen.u06.k01",
+          "to": "s08.fen.u06.k02",
+          "weight": 0.6
+        },
+        {
+          "from": "s08.fen.u06.k02",
+          "to": "s08.fen.u06.k03",
+          "weight": 0.6
+        },
+        {
+          "from": "s08.fen.u06.k03",
+          "to": "s08.fen.u06.k04",
+          "weight": 0.6
+        },
+        {
+          "from": "s08.fen.u06.k04",
+          "to": "s08.fen.u06.k05",
+          "weight": 0.6
+        },
+        {
+          "from": "s08.fen.u06.k05",
+          "to": "s08.fen.u06.k06",
+          "weight": 0.6
+        },
+        {
+          "from": "s08.fen.u06.k06",
+          "to": "s08.fen.u06.k07",
+          "weight": 0.6
+        },
+        {
+          "from": "s08.fen.u06.k07",
+          "to": "s08.fen.u06.k08",
+          "weight": 0.6
+        },
+        {
+          "from": "s08.fen.u06.k08",
+          "to": "s08.fen.u06.k09",
+          "weight": 0.6
+        },
+        {
+          "from": "s08.fen.u06.k09",
+          "to": "s08.fen.u06.k10",
+          "weight": 0.6
+        },
+        {
+          "from": "s08.fen.u06.k10",
+          "to": "s08.fen.u06.k11",
+          "weight": 0.6
+        },
+        {
+          "from": "s08.fen.u06.k11",
+          "to": "s08.fen.u06.k12",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "F.8.6.1.1",
+          "metin": "Besin zincirindeki üretici, tüketici, ayrıştırıcılara örnekler verir."
+        },
+        {
+          "kod": "F.8.6.2.1",
+          "metin": "Bitkilerde besin üretiminde fotosentezin önemini fark eder."
+        },
+        {
+          "kod": "F.8.6.2.2",
+          "metin": "Fotosentez hızını etkileyen faktörler ile ilgili çıkarımlarda bulunur."
+        },
+        {
+          "kod": "F.8.6.2.3",
+          "metin": "Canlılarda solunumun önemini belirtir."
+        },
+        {
+          "kod": "F.8.6.3.1",
+          "metin": "Madde döngülerini şema üzerinde göstererek açıklar."
+        },
+        {
+          "kod": "F.8.6.3.2",
+          "metin": "Madde döngülerinin yaşam açısından önemini sorgular."
+        },
+        {
+          "kod": "F.8.6.3.3",
+          "metin": "Küresel iklim değişikliklerinin nedenlerini ve olası sonuçlarını tartışır."
+        },
+        {
+          "kod": "F.8.6.4.1",
+          "metin": "Kaynakların kullanımında tasarruflu davranmaya özen gösterir."
+        },
+        {
+          "kod": "F.8.6.4.2",
+          "metin": "Kaynakların tasarruflu kullanımına yönelik proje tasarlar."
+        },
+        {
+          "kod": "F.8.6.4.3",
+          "metin": "Geri dönüşüm için katı atıkların ayrıştırılmasının önemini açıklar."
+        },
+        {
+          "kod": "F.8.6.4.4",
+          "metin": "Geri dönüşümün ülke ekonomisine katkısına ilişkin araştırma verilerini kullanarak çözüm önerileri sunar."
+        },
+        {
+          "kod": "F.8.6.4.5",
+          "metin": "Kaynakların tasarruflu kullanılmaması durumunda gelecekte karşılaşılabilecek problemleri belirterek çözüm önerileri sunar."
+        }
+      ]
+    },
+    {
+      "id": "s08.fen.u07",
+      "sira": 7,
+      "ad": "Elektrik Yükleri ve Elektrik Enerjisi",
+      "konular": [
+        {
+          "id": "s08.fen.u07.k01",
+          "ad": "Elektriklenmeyi, bazı doğa olayları ve teknolojideki uygulama örnekleri ile açıklar",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "F.8.7.1.1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s08.fen.u07.k02",
+          "ad": "Elektrik yüklerini sınıflandırarak aynı ve farklı cins elektrik yüklerinin birbirlerine etkisini açıklar",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "F.8.7.1.2"
+          ],
+          "kazanim_indeksi": 1
+        },
+        {
+          "id": "s08.fen.u07.k03",
+          "ad": "Deneyler yaparak elektriklenme çeşitlerini fark eder",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "F.8.7.1.3"
+          ],
+          "kazanim_indeksi": 2
+        },
+        {
+          "id": "s08.fen.u07.k04",
+          "ad": "Cisimleri, sahip oldukları elektrik yükleri bakımından sınıflandırır",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "F.8.7.2.1"
+          ],
+          "kazanim_indeksi": 3
+        },
+        {
+          "id": "s08.fen.u07.k05",
+          "ad": "Topraklamayı açıklar",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "F.8.7.2.2"
+          ],
+          "kazanim_indeksi": 4
+        },
+        {
+          "id": "s08.fen.u07.k06",
+          "ad": "Elektrik enerjisinin ısı, ışık ve hareket enerjisine dönüştüğü uygulamalara örnekler verir",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "F.8.7.3.1"
+          ],
+          "kazanim_indeksi": 5
+        },
+        {
+          "id": "s08.fen.u07.k07",
+          "ad": "Elektirik enerjisinin ısı, ışık veya hareket enerjisine dönüşümü temel alan bir model tasarlar",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "F.8.7.3.2"
+          ],
+          "kazanim_indeksi": 6
+        },
+        {
+          "id": "s08.fen.u07.k08",
+          "ad": "Güç santrallerinde elektrik enerjisinin nasıl üretildiğini açıklar",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "F.8.7.3.3"
+          ],
+          "kazanim_indeksi": 7
+        },
+        {
+          "id": "s08.fen.u07.k09",
+          "ad": "Güç santrallerinin avantaj ve dezavantajları konusunda fikirler üretir",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "F.8.7.3.4"
+          ],
+          "kazanim_indeksi": 8
+        },
+        {
+          "id": "s08.fen.u07.k10",
+          "ad": "Elektrik enerjisinin bilinçli ve tasarruflu kullanılmasının aile ve ülke ekonomisi bakımından önemini tartışır",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "F.8.7.3.5"
+          ],
+          "kazanim_indeksi": 9
+        },
+        {
+          "id": "s08.fen.u07.k11",
+          "ad": "Evlerde elektriği tasarruflu kullanmaya özen gösterir",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "F.8.7.3.6"
+          ],
+          "kazanim_indeksi": 10
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s08.fen.u07.k01",
+          "to": "s08.fen.u07.k02",
+          "weight": 0.6
+        },
+        {
+          "from": "s08.fen.u07.k02",
+          "to": "s08.fen.u07.k03",
+          "weight": 0.6
+        },
+        {
+          "from": "s08.fen.u07.k03",
+          "to": "s08.fen.u07.k04",
+          "weight": 0.6
+        },
+        {
+          "from": "s08.fen.u07.k04",
+          "to": "s08.fen.u07.k05",
+          "weight": 0.6
+        },
+        {
+          "from": "s08.fen.u07.k05",
+          "to": "s08.fen.u07.k06",
+          "weight": 0.6
+        },
+        {
+          "from": "s08.fen.u07.k06",
+          "to": "s08.fen.u07.k07",
+          "weight": 0.6
+        },
+        {
+          "from": "s08.fen.u07.k07",
+          "to": "s08.fen.u07.k08",
+          "weight": 0.6
+        },
+        {
+          "from": "s08.fen.u07.k08",
+          "to": "s08.fen.u07.k09",
+          "weight": 0.6
+        },
+        {
+          "from": "s08.fen.u07.k09",
+          "to": "s08.fen.u07.k10",
+          "weight": 0.6
+        },
+        {
+          "from": "s08.fen.u07.k10",
+          "to": "s08.fen.u07.k11",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "F.8.7.1.1",
+          "metin": "Elektriklenmeyi, bazı doğa olayları ve teknolojideki uygulama örnekleri ile açıklar."
+        },
+        {
+          "kod": "F.8.7.1.2",
+          "metin": "Elektrik yüklerini sınıflandırarak aynı ve farklı cins elektrik yüklerinin birbirlerine etkisini açıklar."
+        },
+        {
+          "kod": "F.8.7.1.3",
+          "metin": "Deneyler yaparak elektriklenme çeşitlerini fark eder."
+        },
+        {
+          "kod": "F.8.7.2.1",
+          "metin": "Cisimleri, sahip oldukları elektrik yükleri bakımından sınıflandırır."
+        },
+        {
+          "kod": "F.8.7.2.2",
+          "metin": "Topraklamayı açıklar."
+        },
+        {
+          "kod": "F.8.7.3.1",
+          "metin": "Elektrik enerjisinin ısı, ışık ve hareket enerjisine dönüştüğü uygulamalara örnekler verir."
+        },
+        {
+          "kod": "F.8.7.3.2",
+          "metin": "Elektirik enerjisinin ısı, ışık veya hareket enerjisine dönüşümü temel alan bir model tasarlar."
+        },
+        {
+          "kod": "F.8.7.3.3",
+          "metin": "Güç santrallerinde elektrik enerjisinin nasıl üretildiğini açıklar."
+        },
+        {
+          "kod": "F.8.7.3.4",
+          "metin": "Güç santrallerinin avantaj ve dezavantajları konusunda fikirler üretir."
+        },
+        {
+          "kod": "F.8.7.3.5",
+          "metin": "Elektrik enerjisinin bilinçli ve tasarruflu kullanılmasının aile ve ülke ekonomisi bakımından önemini tartışır."
+        },
+        {
+          "kod": "F.8.7.3.6",
+          "metin": "Evlerde elektriği tasarruflu kullanmaya özen gösterir."
+        }
+      ]
     }
   ],
-  "dis_onkosullar": []
+  "dis_onkosullar": [
+    {
+      "from": "s07.fen.u02.k01",
+      "to": "s08.fen.u03.k01",
+      "weight": 0.65
+    }
+  ],
+  "not": "PDF metniyle eşleştirilen taslak. Konu sırası ve kapsamı öğretmen incelemesi bekliyor. Basınç ünitesinde mevcut demo konuları ve ek etkinlik korunmuştur."
 }

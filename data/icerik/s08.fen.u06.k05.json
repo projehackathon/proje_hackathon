@@ -1,0 +1,84 @@
+{
+  "ozet": "Deniz yüzeyindeki sıvı su, buharlaşarak atmosfere geçer. Soğuyan su buharının damlacıklara dönüşmesine yoğuşma denir.",
+  "sorular": [
+    {
+      "soru": "Boşluğu hangi ifade tamamlar? Soğuyan su buharının damlacıklara dönüşmesine … denir.",
+      "secenekler": {
+        "a": "erime",
+        "b": "yoğuşma",
+        "c": "süblimleşme"
+      },
+      "dogru": "b",
+      "median_time_s": 35,
+      "ipucu": "Önce verilen durumu incele. Konu: Su döngüsü.",
+      "id": "s08.fen.u06.k05.orta.1",
+      "kaynak": "YZ taslağı (kazanım: F.8.6.3.1)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Hangi ifade doğrudur?",
+      "secenekler": {
+        "a": "Deniz yüzeyindeki sıvı su, buharlaşarak magmaya geçer.",
+        "b": "Deniz yüzeyindeki sıvı su, buharlaşarak uzay boşluğuna geçer.",
+        "c": "Deniz yüzeyindeki sıvı su, buharlaşarak atmosfere geçer."
+      },
+      "dogru": "c",
+      "median_time_s": 30,
+      "ipucu": "Seçeneklerde değişen sözcüğe dikkat et.",
+      "id": "s08.fen.u06.k05.orta.2",
+      "kaynak": "YZ taslağı (kazanım: F.8.6.3.1)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bu örnek en çok hangi başlıkla ilgilidir? Soğuyan su buharının damlacıklara dönüşmesine yoğuşma denir.",
+      "secenekler": {
+        "a": "İklim değişikliği",
+        "b": "Su döngüsü",
+        "c": "Su tasarrufu"
+      },
+      "dogru": "b",
+      "median_time_s": 30,
+      "ipucu": "Örneğin hangi kavramı açıkladığını düşün.",
+      "id": "s08.fen.u06.k05.orta.3",
+      "kaynak": "YZ taslağı (kazanım: F.8.6.3.1)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Eksik sözü seç. Deniz yüzeyindeki sıvı su, buharlaşarak … geçer.",
+      "secenekler": {
+        "a": "uzay boşluğuna",
+        "b": "magmaya",
+        "c": "atmosfere"
+      },
+      "dogru": "c",
+      "median_time_s": 20,
+      "ipucu": "Özetteki ilk bilgiye bak.",
+      "id": "s08.fen.u06.k05.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: F.8.6.3.1)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Hangi örnek özetteki bilgiye uygundur?",
+      "secenekler": {
+        "a": "Soğuyan su buharının damlacıklara dönüşmesine erime denir.",
+        "b": "Soğuyan su buharının damlacıklara dönüşmesine yoğuşma denir.",
+        "c": "Soğuyan su buharının damlacıklara dönüşmesine süblimleşme denir."
+      },
+      "dogru": "b",
+      "median_time_s": 20,
+      "ipucu": "Örnekteki sonucu hatırla.",
+      "id": "s08.fen.u06.k05.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: F.8.6.3.1)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.fen.u06.k05",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "GPT-6",
+  "olusturma": "2026-12-19T16:45:38.773544+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: F.8.6.3.1)",
+  "video": null
+}

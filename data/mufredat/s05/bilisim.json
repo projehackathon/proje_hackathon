@@ -1,0 +1,453 @@
+{
+  "schema_version": "1.0.0",
+  "sinif": 5,
+  "ders_id": "bilisim",
+  "ders_adi": "Bilişim Teknolojileri ve Yazılım",
+  "durum": "taslak_llm",
+  "program": {
+    "ad": "Bilişim Teknolojileri ve Yazılım Dersi Öğretim Programı",
+    "kaynak_url": "https://tymm.meb.gov.tr/assets/pdf/bilisim-teknolojileri-ve-yazilim-tegm.pdf"
+  },
+  "uniteler": [
+    {
+      "id": "s05.bilisim.u01",
+      "sira": 1,
+      "ad": "BILIŞIM TEKNOLOJILERININ HAYATIMIZDAKI YERI",
+      "konular": [
+        {
+          "id": "s05.bilisim.u01.k01",
+          "ad": "Günlük yaşamda kullanılan bilişim teknolojilerini sınıflandırabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "BTY.5.1.1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s05.bilisim.u01.k02",
+          "ad": "Bilişim teknolojilerinin birey ve toplum üzerindeki etkilerini özetleyebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "BTY.5.1.2"
+          ],
+          "kazanim_indeksi": 1
+        },
+        {
+          "id": "s05.bilisim.u01.k03",
+          "ad": "Dijital vatandaşlık uygulamalarını sınıflandırabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "BTY.5.1.3"
+          ],
+          "kazanim_indeksi": 2
+        },
+        {
+          "id": "s05.bilisim.u01.k04",
+          "ad": "Yapay zekâ ile ilgili temel kavramları ve özellikleri sorgulayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "BTY.5.1.4"
+          ],
+          "kazanim_indeksi": 3
+        },
+        {
+          "id": "s05.bilisim.u01.k05",
+          "ad": "Bilgisayar sistemlerini çözümleyebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "BTY.5.1.5"
+          ],
+          "kazanim_indeksi": 4
+        },
+        {
+          "id": "s05.bilisim.u01.k06",
+          "ad": "Dosya ve klasör yönetimi ile ilgili temel işlemlerle çalışabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "BTY.5.1.6"
+          ],
+          "kazanim_indeksi": 5
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s05.bilisim.u01.k01",
+          "to": "s05.bilisim.u01.k02",
+          "weight": 0.6
+        },
+        {
+          "from": "s05.bilisim.u01.k02",
+          "to": "s05.bilisim.u01.k03",
+          "weight": 0.6
+        },
+        {
+          "from": "s05.bilisim.u01.k03",
+          "to": "s05.bilisim.u01.k04",
+          "weight": 0.6
+        },
+        {
+          "from": "s05.bilisim.u01.k04",
+          "to": "s05.bilisim.u01.k05",
+          "weight": 0.6
+        },
+        {
+          "from": "s05.bilisim.u01.k05",
+          "to": "s05.bilisim.u01.k06",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "BTY.5.1.1",
+          "metin": "Günlük yaşamda kullanılan bilişim teknolojilerini sınıflandırabilme"
+        },
+        {
+          "kod": "BTY.5.1.2",
+          "metin": "Bilişim teknolojilerinin birey ve toplum üzerindeki etkilerini özetleyebilme"
+        },
+        {
+          "kod": "BTY.5.1.3",
+          "metin": "Dijital vatandaşlık uygulamalarını sınıflandırabilme"
+        },
+        {
+          "kod": "BTY.5.1.4",
+          "metin": "Yapay zekâ ile ilgili temel kavramları ve özellikleri sorgulayabilme"
+        },
+        {
+          "kod": "BTY.5.1.5",
+          "metin": "Bilgisayar sistemlerini çözümleyebilme"
+        },
+        {
+          "kod": "BTY.5.1.6",
+          "metin": "Dosya ve klasör yönetimi ile ilgili temel işlemlerle çalışabilme"
+        }
+      ]
+    },
+    {
+      "id": "s05.bilisim.u02",
+      "sira": 2,
+      "ad": "BİLGİSAYAR AĞLARI VE İLETİŞİM",
+      "konular": [
+        {
+          "id": "s05.bilisim.u02.k01",
+          "ad": "Bilgisayar ağları ve bileşenlerini sorgulayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "BTY.5.3.1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s05.bilisim.u02.k02",
+          "ad": "Bilgisayar ağları ve bağlanma yöntemlerini sınıflandırabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "BTY.5.3.2"
+          ],
+          "kazanim_indeksi": 1
+        },
+        {
+          "id": "s05.bilisim.u02.k03",
+          "ad": "İnternet ile amacına uygun olarak çalışabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "BTY.5.3.3"
+          ],
+          "kazanim_indeksi": 2
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s05.bilisim.u02.k01",
+          "to": "s05.bilisim.u02.k02",
+          "weight": 0.6
+        },
+        {
+          "from": "s05.bilisim.u02.k02",
+          "to": "s05.bilisim.u02.k03",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "BTY.5.3.1",
+          "metin": "Bilgisayar ağları ve bileşenlerini sorgulayabilme"
+        },
+        {
+          "kod": "BTY.5.3.2",
+          "metin": "Bilgisayar ağları ve bağlanma yöntemlerini sınıflandırabilme"
+        },
+        {
+          "kod": "BTY.5.3.3",
+          "metin": "İnternet ile amacına uygun olarak çalışabilme"
+        }
+      ]
+    },
+    {
+      "id": "s05.bilisim.u03",
+      "sira": 3,
+      "ad": "BİLİŞİM ETİĞİ VE SİBER GÜVENLİK",
+      "konular": [
+        {
+          "id": "s05.bilisim.u03.k01",
+          "ad": "Bilişim etiği kural ve ilkelerini yorumlayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "BTY.5.4.1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s05.bilisim.u03.k02",
+          "ad": "Dijital ortamlarda gizlilik ve güvenlik önlemlerini yönetebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "BTY.5.4.2"
+          ],
+          "kazanim_indeksi": 1
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s05.bilisim.u03.k01",
+          "to": "s05.bilisim.u03.k02",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "BTY.5.4.1",
+          "metin": "Bilişim etiği kural ve ilkelerini yorumlayabilme"
+        },
+        {
+          "kod": "BTY.5.4.2",
+          "metin": "Dijital ortamlarda gizlilik ve güvenlik önlemlerini yönetebilme"
+        }
+      ]
+    },
+    {
+      "id": "s05.bilisim.u04",
+      "sira": 4,
+      "ad": "YAPAY ZEKÂ",
+      "konular": [
+        {
+          "id": "s05.bilisim.u04.k01",
+          "ad": "Yapay zekâ uygulamalarını sınıflandırabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "BTY.5.5.1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s05.bilisim.u04.k02",
+          "ad": "Yapay zekâya ilişkin etik ve güvenlik/gizlilik önlemlerini yönetebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "BTY.5.5.2"
+          ],
+          "kazanim_indeksi": 1
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s05.bilisim.u04.k01",
+          "to": "s05.bilisim.u04.k02",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "BTY.5.5.1",
+          "metin": "Yapay zekâ uygulamalarını sınıflandırabilme"
+        },
+        {
+          "kod": "BTY.5.5.2",
+          "metin": "Yapay zekâya ilişkin etik ve güvenlik/gizlilik önlemlerini yönetebilme"
+        }
+      ]
+    },
+    {
+      "id": "s05.bilisim.u05",
+      "sira": 5,
+      "ad": "YAZILIM TASARIMI VE PROGRAMLAMA",
+      "konular": [
+        {
+          "id": "s05.bilisim.u05.k01",
+          "ad": "Problem çözümü için algoritmik düşünebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "BTY.5.6.1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s05.bilisim.u05.k02",
+          "ad": "Algoritma oluşturmada test edebilme-hata ayıklayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "BTY.5.6.2"
+          ],
+          "kazanim_indeksi": 1
+        },
+        {
+          "id": "s05.bilisim.u05.k03",
+          "ad": "Yazılım geliştirme sürecinde kullanılan bileşenlerden yararlanabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "BTY.5.6.3"
+          ],
+          "kazanim_indeksi": 2
+        },
+        {
+          "id": "s05.bilisim.u05.k04",
+          "ad": "Blok tabanlı ortamda yazılım geliştirme sürecini yönetebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "BTY.5.6.4"
+          ],
+          "kazanim_indeksi": 3
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s05.bilisim.u05.k01",
+          "to": "s05.bilisim.u05.k02",
+          "weight": 0.6
+        },
+        {
+          "from": "s05.bilisim.u05.k02",
+          "to": "s05.bilisim.u05.k03",
+          "weight": 0.6
+        },
+        {
+          "from": "s05.bilisim.u05.k03",
+          "to": "s05.bilisim.u05.k04",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "BTY.5.6.1",
+          "metin": "Problem çözümü için algoritmik düşünebilme"
+        },
+        {
+          "kod": "BTY.5.6.2",
+          "metin": "Algoritma oluşturmada test edebilme-hata ayıklayabilme"
+        },
+        {
+          "kod": "BTY.5.6.3",
+          "metin": "Yazılım geliştirme sürecinde kullanılan bileşenlerden yararlanabilme"
+        },
+        {
+          "kod": "BTY.5.6.4",
+          "metin": "Blok tabanlı ortamda yazılım geliştirme sürecini yönetebilme"
+        }
+      ]
+    }
+  ],
+  "dis_onkosullar": [],
+  "not": "PDF metniyle eşleştirilen taslak. Konu sırası ve kapsamı öğretmen incelemesi bekliyor."
+}

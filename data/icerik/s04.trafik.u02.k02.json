@@ -1,0 +1,84 @@
+{
+  "ozet": "Acil görevdeki ambulansın geçiş üstünlüğü vardır. Sirenle yaklaşan ambulansa sürücüler güvenle yol verir.",
+  "sorular": [
+    {
+      "soru": "Boşluğu hangi ifade tamamlar? Sirenle yaklaşan ambulansa sürücüler güvenle ….",
+      "secenekler": {
+        "a": "yarış önerir",
+        "b": "yol verir",
+        "c": "engel olur"
+      },
+      "dogru": "b",
+      "median_time_s": 35,
+      "ipucu": "Önce verilen durumu incele. Konu: Acil araçlar.",
+      "id": "s04.trafik.u02.k02.orta.1",
+      "kaynak": "YZ taslağı (kazanım: TG.4.2.2)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Hangi ifade doğrudur?",
+      "secenekler": {
+        "a": "Acil görevdeki ambulansın oyun izni vardır.",
+        "b": "Acil görevdeki ambulansın geçiş üstünlüğü vardır.",
+        "c": "Acil görevdeki ambulansın yarış hakkı vardır."
+      },
+      "dogru": "b",
+      "median_time_s": 30,
+      "ipucu": "Seçeneklerde değişen sözcüğe dikkat et.",
+      "id": "s04.trafik.u02.k02.orta.2",
+      "kaynak": "YZ taslağı (kazanım: TG.4.2.2)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bu örnek en çok hangi başlıkla ilgilidir? Sirenle yaklaşan ambulansa sürücüler güvenle yol verir.",
+      "secenekler": {
+        "a": "Trafik levhaları",
+        "b": "Trafik kurallarının amacı",
+        "c": "Acil araçlar"
+      },
+      "dogru": "c",
+      "median_time_s": 30,
+      "ipucu": "Örneğin hangi kavramı açıkladığını düşün.",
+      "id": "s04.trafik.u02.k02.orta.3",
+      "kaynak": "YZ taslağı (kazanım: TG.4.2.2)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Eksik sözü seç. Acil görevdeki ambulansın … vardır.",
+      "secenekler": {
+        "a": "yarış hakkı",
+        "b": "oyun izni",
+        "c": "geçiş üstünlüğü"
+      },
+      "dogru": "c",
+      "median_time_s": 20,
+      "ipucu": "Özetteki ilk bilgiye bak.",
+      "id": "s04.trafik.u02.k02.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: TG.4.2.2)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Hangi örnek özetteki bilgiye uygundur?",
+      "secenekler": {
+        "a": "Sirenle yaklaşan ambulansa sürücüler güvenle engel olur.",
+        "b": "Sirenle yaklaşan ambulansa sürücüler güvenle yarış önerir.",
+        "c": "Sirenle yaklaşan ambulansa sürücüler güvenle yol verir."
+      },
+      "dogru": "c",
+      "median_time_s": 20,
+      "ipucu": "Örnekteki sonucu hatırla.",
+      "id": "s04.trafik.u02.k02.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: TG.4.2.2)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s04.trafik.u02.k02",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "GPT-6",
+  "olusturma": "2026-12-19T16:45:38.808909+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: TG.4.2.2)",
+  "video": null
+}

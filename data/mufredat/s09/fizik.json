@@ -1,0 +1,615 @@
+{
+  "schema_version": "1.0.0",
+  "sinif": 9,
+  "ders_id": "fizik",
+  "ders_adi": "Fizik",
+  "durum": "taslak_llm",
+  "program": {
+    "ad": "Fizik Dersi Öğretim Programı",
+    "kaynak_url": "https://tymm.meb.gov.tr/assets/pdf/fizik-dersi_20260819_142915_270.pdf"
+  },
+  "uniteler": [
+    {
+      "id": "s09.fizik.u01",
+      "sira": 1,
+      "ad": "FİZİK BİLİMİ VE KARİYER KEŞFİ",
+      "konular": [
+        {
+          "id": "s09.fizik.u01.k01",
+          "ad": "Fizik biliminin tanımına yönelik tümevarımsal akıl yürütebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "FİZ.9.1.1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s09.fizik.u01.k02",
+          "ad": "Fizik biliminin alt dallarını sınıflandırabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "FİZ.9.1.2"
+          ],
+          "kazanim_indeksi": 1
+        },
+        {
+          "id": "s09.fizik.u01.k03",
+          "ad": "Fizik bilimine katkıda bulunmuş bilim insanlarının deneyimlerini yansıtabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "FİZ.9.1.3"
+          ],
+          "kazanim_indeksi": 2
+        },
+        {
+          "id": "s09.fizik.u01.k04",
+          "ad": "Bilim ve teknoloji alanında faaliyet gösteren kurum veya kuruluşlarda fizik bilimi ile ilişkili kariyer olanaklarını sorgulayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "FİZ.9.1.4"
+          ],
+          "kazanim_indeksi": 3
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s09.fizik.u01.k01",
+          "to": "s09.fizik.u01.k02",
+          "weight": 0.6
+        },
+        {
+          "from": "s09.fizik.u01.k02",
+          "to": "s09.fizik.u01.k03",
+          "weight": 0.6
+        },
+        {
+          "from": "s09.fizik.u01.k03",
+          "to": "s09.fizik.u01.k04",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "FİZ.9.1.1",
+          "metin": "Fizik biliminin tanımına yönelik tümevarımsal akıl yürütebilme"
+        },
+        {
+          "kod": "FİZ.9.1.2",
+          "metin": "Fizik biliminin alt dallarını sınıflandırabilme"
+        },
+        {
+          "kod": "FİZ.9.1.3",
+          "metin": "Fizik bilimine katkıda bulunmuş bilim insanlarının deneyimlerini yansıtabilme"
+        },
+        {
+          "kod": "FİZ.9.1.4",
+          "metin": "Bilim ve teknoloji alanında faaliyet gösteren kurum veya kuruluşlarda fizik bilimi ile ilişkili kariyer olanaklarını sorgulayabilme"
+        }
+      ]
+    },
+    {
+      "id": "s09.fizik.u02",
+      "sira": 2,
+      "ad": "KUVVET VE HAREKET",
+      "konular": [
+        {
+          "id": "s09.fizik.u02.k01",
+          "ad": "Birimleri SI birim sisteminde verilen temel ve türetilmiş nicelikleri sınıflandırabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "FİZ.9.2.1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s09.fizik.u02.k02",
+          "ad": "Skaler ve vektörel nicelikleri karşılaştırabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "FİZ.9.2.2"
+          ],
+          "kazanim_indeksi": 1
+        },
+        {
+          "id": "s09.fizik.u02.k03",
+          "ad": "Aynı doğrultu üzerinde yer alan farklı vektörlerin yön ve büyüklüklerine yönelik bilimsel çıkarım yapabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "FİZ.9.2.3"
+          ],
+          "kazanim_indeksi": 2
+        },
+        {
+          "id": "s09.fizik.u02.k04",
+          "ad": "Vektörlerin toplanmasında kullanılan uç uca ekleme ve paralelkenar yöntemi ile bileşenlerine ayırma işlemine ilişkin tümevarımsal akıl yürütebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "FİZ.9.2.4"
+          ],
+          "kazanim_indeksi": 3
+        },
+        {
+          "id": "s09.fizik.u02.k05",
+          "ad": "Doğadaki temel kuvvetleri karşılaştırabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "FİZ.9.2.5"
+          ],
+          "kazanim_indeksi": 4
+        },
+        {
+          "id": "s09.fizik.u02.k06",
+          "ad": "Hareketin temel kavramlarının tanımlarına yönelik tümevarımsal akıl yürütebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "FİZ.9.2.6"
+          ],
+          "kazanim_indeksi": 5
+        },
+        {
+          "id": "s09.fizik.u02.k07",
+          "ad": "Hareket türlerini sınıflandırabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "FİZ.9.2.7"
+          ],
+          "kazanim_indeksi": 6
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s09.fizik.u02.k01",
+          "to": "s09.fizik.u02.k02",
+          "weight": 0.6
+        },
+        {
+          "from": "s09.fizik.u02.k02",
+          "to": "s09.fizik.u02.k03",
+          "weight": 0.6
+        },
+        {
+          "from": "s09.fizik.u02.k03",
+          "to": "s09.fizik.u02.k04",
+          "weight": 0.6
+        },
+        {
+          "from": "s09.fizik.u02.k04",
+          "to": "s09.fizik.u02.k05",
+          "weight": 0.6
+        },
+        {
+          "from": "s09.fizik.u02.k05",
+          "to": "s09.fizik.u02.k06",
+          "weight": 0.6
+        },
+        {
+          "from": "s09.fizik.u02.k06",
+          "to": "s09.fizik.u02.k07",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "FİZ.9.2.1",
+          "metin": "Birimleri SI birim sisteminde verilen temel ve türetilmiş nicelikleri sınıflandırabilme"
+        },
+        {
+          "kod": "FİZ.9.2.2",
+          "metin": "Skaler ve vektörel nicelikleri karşılaştırabilme"
+        },
+        {
+          "kod": "FİZ.9.2.3",
+          "metin": "Aynı doğrultu üzerinde yer alan farklı vektörlerin yön ve büyüklüklerine yönelik bilimsel çıkarım yapabilme"
+        },
+        {
+          "kod": "FİZ.9.2.4",
+          "metin": "Vektörlerin toplanmasında kullanılan uç uca ekleme ve paralelkenar yöntemi ile bileşenlerine ayırma işlemine ilişkin tümevarımsal akıl yürütebilme"
+        },
+        {
+          "kod": "FİZ.9.2.5",
+          "metin": "Doğadaki temel kuvvetleri karşılaştırabilme"
+        },
+        {
+          "kod": "FİZ.9.2.6",
+          "metin": "Hareketin temel kavramlarının tanımlarına yönelik tümevarımsal akıl yürütebilme"
+        },
+        {
+          "kod": "FİZ.9.2.7",
+          "metin": "Hareket türlerini sınıflandırabilme"
+        }
+      ]
+    },
+    {
+      "id": "s09.fizik.u03",
+      "sira": 3,
+      "ad": "AKIŞKANLAR",
+      "konular": [
+        {
+          "id": "s09.fizik.u03.k01",
+          "ad": "Basınca yönelik bilimsel çıkarımlarda bulunabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "FİZ.9.3.1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s09.fizik.u03.k02",
+          "ad": "Durgun sıvılarda basınca yönelik bilimsel çıkarımlarda bulunabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "FİZ.9.3.2"
+          ],
+          "kazanim_indeksi": 1
+        },
+        {
+          "id": "s09.fizik.u03.k03",
+          "ad": "Sıvılarda basıncın kullanıldığı günlük hayat örneklerine ilişkin sorgulama yapabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "FİZ.9.3.3"
+          ],
+          "kazanim_indeksi": 2
+        },
+        {
+          "id": "s09.fizik.u03.k04",
+          "ad": "Açık hava basıncına ilişkin çıkarım yapabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "FİZ.9.3.4"
+          ],
+          "kazanim_indeksi": 3
+        },
+        {
+          "id": "s09.fizik.u03.k05",
+          "ad": "Kaldırma kuvvetini etkileyen değişkenleri belirlemeye yönelik deney yapabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "FİZ.9.3.5"
+          ],
+          "kazanim_indeksi": 4
+        },
+        {
+          "id": "s09.fizik.u03.k06",
+          "ad": "Kaldırma kuvveti ile sıvılardaki basınca neden olan kuvvet arasındaki ilişkiye yönelik çıkarım yapabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "FİZ.9.3.6"
+          ],
+          "kazanim_indeksi": 5
+        },
+        {
+          "id": "s09.fizik.u03.k07",
+          "ad": "Akışkanın geçtiği borunun kesit alanı ile akışkanın sürati ve boru çeperlerine yaptığı basınç arasındaki ilişkiye yönelik tümevarımsal akıl yürütebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "FİZ.9.3.7"
+          ],
+          "kazanim_indeksi": 6
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s09.fizik.u03.k01",
+          "to": "s09.fizik.u03.k02",
+          "weight": 0.6
+        },
+        {
+          "from": "s09.fizik.u03.k02",
+          "to": "s09.fizik.u03.k03",
+          "weight": 0.6
+        },
+        {
+          "from": "s09.fizik.u03.k03",
+          "to": "s09.fizik.u03.k04",
+          "weight": 0.6
+        },
+        {
+          "from": "s09.fizik.u03.k04",
+          "to": "s09.fizik.u03.k05",
+          "weight": 0.6
+        },
+        {
+          "from": "s09.fizik.u03.k05",
+          "to": "s09.fizik.u03.k06",
+          "weight": 0.6
+        },
+        {
+          "from": "s09.fizik.u03.k06",
+          "to": "s09.fizik.u03.k07",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "FİZ.9.3.1",
+          "metin": "Basınca yönelik bilimsel çıkarımlarda bulunabilme"
+        },
+        {
+          "kod": "FİZ.9.3.2",
+          "metin": "Durgun sıvılarda basınca yönelik bilimsel çıkarımlarda bulunabilme"
+        },
+        {
+          "kod": "FİZ.9.3.3",
+          "metin": "Sıvılarda basıncın kullanıldığı günlük hayat örneklerine ilişkin sorgulama yapabilme"
+        },
+        {
+          "kod": "FİZ.9.3.4",
+          "metin": "Açık hava basıncına ilişkin çıkarım yapabilme"
+        },
+        {
+          "kod": "FİZ.9.3.5",
+          "metin": "Kaldırma kuvvetini etkileyen değişkenleri belirlemeye yönelik deney yapabilme"
+        },
+        {
+          "kod": "FİZ.9.3.6",
+          "metin": "Kaldırma kuvveti ile sıvılardaki basınca neden olan kuvvet arasındaki ilişkiye yönelik çıkarım yapabilme"
+        },
+        {
+          "kod": "FİZ.9.3.7",
+          "metin": "Akışkanın geçtiği borunun kesit alanı ile akışkanın sürati ve boru çeperlerine yaptığı basınç arasındaki ilişkiye yönelik tümevarımsal akıl yürütebilme"
+        }
+      ]
+    },
+    {
+      "id": "s09.fizik.u04",
+      "sira": 4,
+      "ad": "ENERJİ",
+      "konular": [
+        {
+          "id": "s09.fizik.u04.k01",
+          "ad": "İç enerjinin ısı ve sıcaklık ile arasındaki ilişki hakkında tümevarımsal akıl yürütebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "FİZ.9.4.1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s09.fizik.u04.k02",
+          "ad": "Isı, öz ısı, ısı sığası ve sıcaklık farkı arasındaki matematiksel modele ilişkin tümevarımsal akıl yürütebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "FİZ.9.4.2"
+          ],
+          "kazanim_indeksi": 1
+        },
+        {
+          "id": "s09.fizik.u04.k03",
+          "ad": "Hâl değiştirme sıcaklığında bulunan saf bir maddenin hâl değiştirmesi için alınan veya verilen ısı miktarının bağlı olduğu değişkenler hakkında bilimsel çıkarım yapabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "FİZ.9.4.3"
+          ],
+          "kazanim_indeksi": 2
+        },
+        {
+          "id": "s09.fizik.u04.k04",
+          "ad": "Isıl denge durumu hakkında bilimsel gözlem yapabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "FİZ.9.4.4"
+          ],
+          "kazanim_indeksi": 3
+        },
+        {
+          "id": "s09.fizik.u04.k05",
+          "ad": "Isı aktarım yollarını sınıflayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "FİZ.9.4.5"
+          ],
+          "kazanim_indeksi": 4
+        },
+        {
+          "id": "s09.fizik.u04.k06",
+          "ad": "Günlük hayattaki deneyimlerinden yola çıkarak katı maddelerdeki ısı iletim hızını etkileyen etmenlere yönelik yansıtma yapabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "FİZ.9.4.6"
+          ],
+          "kazanim_indeksi": 5
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s09.fizik.u04.k01",
+          "to": "s09.fizik.u04.k02",
+          "weight": 0.6
+        },
+        {
+          "from": "s09.fizik.u04.k02",
+          "to": "s09.fizik.u04.k03",
+          "weight": 0.6
+        },
+        {
+          "from": "s09.fizik.u04.k03",
+          "to": "s09.fizik.u04.k04",
+          "weight": 0.6
+        },
+        {
+          "from": "s09.fizik.u04.k04",
+          "to": "s09.fizik.u04.k05",
+          "weight": 0.6
+        },
+        {
+          "from": "s09.fizik.u04.k05",
+          "to": "s09.fizik.u04.k06",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "FİZ.9.4.1",
+          "metin": "İç enerjinin ısı ve sıcaklık ile arasındaki ilişki hakkında tümevarımsal akıl yürütebilme"
+        },
+        {
+          "kod": "FİZ.9.4.2",
+          "metin": "Isı, öz ısı, ısı sığası ve sıcaklık farkı arasındaki matematiksel modele ilişkin tümevarımsal akıl yürütebilme"
+        },
+        {
+          "kod": "FİZ.9.4.3",
+          "metin": "Hâl değiştirme sıcaklığında bulunan saf bir maddenin hâl değiştirmesi için alınan veya verilen ısı miktarının bağlı olduğu değişkenler hakkında bilimsel çıkarım yapabilme"
+        },
+        {
+          "kod": "FİZ.9.4.4",
+          "metin": "Isıl denge durumu hakkında bilimsel gözlem yapabilme"
+        },
+        {
+          "kod": "FİZ.9.4.5",
+          "metin": "Isı aktarım yollarını sınıflayabilme"
+        },
+        {
+          "kod": "FİZ.9.4.6",
+          "metin": "Günlük hayattaki deneyimlerinden yola çıkarak katı maddelerdeki ısı iletim hızını etkileyen etmenlere yönelik yansıtma yapabilme"
+        }
+      ]
+    }
+  ],
+  "dis_onkosullar": [],
+  "not": "PDF metniyle eşleştirilen taslak. Konu sırası ve kapsamı öğretmen incelemesi bekliyor."
+}

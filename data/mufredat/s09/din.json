@@ -1,0 +1,327 @@
+{
+  "schema_version": "1.0.0",
+  "sinif": 9,
+  "ders_id": "din",
+  "ders_adi": "Din Kültürü ve Ahlak Bilgisi",
+  "durum": "taslak_llm",
+  "program": {
+    "ad": "Din Kültürü ve Ahlak Bilgisi Dersi Öğretim Programı",
+    "kaynak_url": "https://mufredat.meb.gov.tr/Dosyalar/2026313101155916-dkab912.pdf"
+  },
+  "uniteler": [
+    {
+      "id": "s09.din.u01",
+      "sira": 1,
+      "ad": "ALLAH-İNSAN İLİŞKİSİ",
+      "konular": [
+        {
+          "id": "s09.din.u01.k01",
+          "ad": "İnsanın yaratılışını ve özelliklerini ayetlerden hareketle müşahede edebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "DKAB.9.1.1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s09.din.u01.k02",
+          "ad": "İnsanın doğruyu arayan bir varlık olarak bilgiye ulaşma yolları hakkında eleştirel düşünebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "DKAB.9.1.2"
+          ],
+          "kazanim_indeksi": 1
+        },
+        {
+          "id": "s09.din.u01.k03",
+          "ad": "Allah (cc) ile iletişimin ibadet ve dua ile sağlandığını yansıtabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "DKAB.9.1.3"
+          ],
+          "kazanim_indeksi": 2
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s09.din.u01.k01",
+          "to": "s09.din.u01.k02",
+          "weight": 0.6
+        },
+        {
+          "from": "s09.din.u01.k02",
+          "to": "s09.din.u01.k03",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "DKAB.9.1.1",
+          "metin": "İnsanın yaratılışını ve özelliklerini ayetlerden hareketle müşahede edebilme"
+        },
+        {
+          "kod": "DKAB.9.1.2",
+          "metin": "İnsanın doğruyu arayan bir varlık olarak bilgiye ulaşma yolları hakkında eleştirel düşünebilme"
+        },
+        {
+          "kod": "DKAB.9.1.3",
+          "metin": "Allah (cc) ile iletişimin ibadet ve dua ile sağlandığını yansıtabilme"
+        }
+      ]
+    },
+    {
+      "id": "s09.din.u02",
+      "sira": 2,
+      "ad": "İSLAM’DA İNANÇ ESASLARI",
+      "konular": [
+        {
+          "id": "s09.din.u02.k01",
+          "ad": "İmanın mahiyetini müşahede edebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "DKAB.9.2.1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s09.din.u02.k02",
+          "ad": "İslam’ın iman esaslarını ayet ve hadisler bağlamında özetleyebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "DKAB.9.2.2"
+          ],
+          "kazanim_indeksi": 1
+        },
+        {
+          "id": "s09.din.u02.k03",
+          "ad": "İmanın bireye ve topluma kazandırdıklarını idrak edebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "DKAB.9.2.3"
+          ],
+          "kazanim_indeksi": 2
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s09.din.u02.k01",
+          "to": "s09.din.u02.k02",
+          "weight": 0.6
+        },
+        {
+          "from": "s09.din.u02.k02",
+          "to": "s09.din.u02.k03",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "DKAB.9.2.1",
+          "metin": "İmanın mahiyetini müşahede edebilme"
+        },
+        {
+          "kod": "DKAB.9.2.2",
+          "metin": "İslam’ın iman esaslarını ayet ve hadisler bağlamında özetleyebilme"
+        },
+        {
+          "kod": "DKAB.9.2.3",
+          "metin": "İmanın bireye ve topluma kazandırdıklarını idrak edebilme"
+        }
+      ]
+    },
+    {
+      "id": "s09.din.u03",
+      "sira": 3,
+      "ad": "İSLAM’DA İBADETLER",
+      "konular": [
+        {
+          "id": "s09.din.u03.k01",
+          "ad": "İslam’da ibadet ve ibadetin temel ilkeleri hakkında bilgi toplayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "DKAB.9.3.1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s09.din.u03.k02",
+          "ad": "İslam’da temel ibadetleri sınıflandırabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "DKAB.9.3.2"
+          ],
+          "kazanim_indeksi": 1
+        },
+        {
+          "id": "s09.din.u03.k03",
+          "ad": "İnsan ve ibadet ilişkisini yorumlayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "DKAB.9.3.3"
+          ],
+          "kazanim_indeksi": 2
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s09.din.u03.k01",
+          "to": "s09.din.u03.k02",
+          "weight": 0.6
+        },
+        {
+          "from": "s09.din.u03.k02",
+          "to": "s09.din.u03.k03",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "DKAB.9.3.1",
+          "metin": "İslam’da ibadet ve ibadetin temel ilkeleri hakkında bilgi toplayabilme"
+        },
+        {
+          "kod": "DKAB.9.3.2",
+          "metin": "İslam’da temel ibadetleri sınıflandırabilme"
+        },
+        {
+          "kod": "DKAB.9.3.3",
+          "metin": "İnsan ve ibadet ilişkisini yorumlayabilme"
+        }
+      ]
+    },
+    {
+      "id": "s09.din.u04",
+      "sira": 4,
+      "ad": "İSLAM’DA AHLAK İLKELERİ",
+      "konular": [
+        {
+          "id": "s09.din.u04.k01",
+          "ad": "İslam’da ahlakın mahiyetini müşahede edebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "DKAB.9.4.1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s09.din.u04.k02",
+          "ad": "Ahlakın temel unsurlarını sentezleyebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "DKAB.9.4.2"
+          ],
+          "kazanim_indeksi": 1
+        },
+        {
+          "id": "s09.din.u04.k03",
+          "ad": "Ahlaki tutum ve davranışları idrak edebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "DKAB.9.4.3"
+          ],
+          "kazanim_indeksi": 2
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s09.din.u04.k01",
+          "to": "s09.din.u04.k02",
+          "weight": 0.6
+        },
+        {
+          "from": "s09.din.u04.k02",
+          "to": "s09.din.u04.k03",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "DKAB.9.4.1",
+          "metin": "İslam’da ahlakın mahiyetini müşahede edebilme"
+        },
+        {
+          "kod": "DKAB.9.4.2",
+          "metin": "Ahlakın temel unsurlarını sentezleyebilme"
+        },
+        {
+          "kod": "DKAB.9.4.3",
+          "metin": "Ahlaki tutum ve davranışları idrak edebilme"
+        }
+      ]
+    }
+  ],
+  "dis_onkosullar": [],
+  "not": "PDF metniyle eşleştirilen taslak. Konu sırası ve kapsamı öğretmen incelemesi bekliyor."
+}

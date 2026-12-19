@@ -1,0 +1,2661 @@
+{
+  "schema_version": "1.0.0",
+  "sinif": 2,
+  "ders_id": "turkce",
+  "ders_adi": "Türkçe",
+  "durum": "taslak_llm",
+  "program": {
+    "ad": "Türkçe Dersi Öğretim Programı",
+    "kaynak_url": "https://tymm.meb.gov.tr/assets/pdf/ilkokul-turkce-dersi_20260902_111433_940.pdf"
+  },
+  "uniteler": [
+    {
+      "id": "s02.turkce.u01",
+      "sira": 1,
+      "ad": "DEĞERLERİMİZLE VARIZ",
+      "konular": [
+        {
+          "id": "s02.turkce.u01.k01",
+          "ad": "Dinlemeyi/izlemeyi yönetebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "T.D.2.1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s02.turkce.u01.k02",
+          "ad": "Dinledikleri/izledikleri ile ilgili anlam oluşturabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "T.D.2.2"
+          ],
+          "kazanim_indeksi": 1
+        },
+        {
+          "id": "s02.turkce.u01.k03",
+          "ad": "Dinlediklerini/izlediklerini çözümleyebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "T.D.2.3"
+          ],
+          "kazanim_indeksi": 2
+        },
+        {
+          "id": "s02.turkce.u01.k04",
+          "ad": "Konuşmalarını yönetebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "T.K.2.1"
+          ],
+          "kazanim_indeksi": 3
+        },
+        {
+          "id": "s02.turkce.u01.k05",
+          "ad": "Konuşmalarında içerik oluşturabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "T.K.2.2"
+          ],
+          "kazanim_indeksi": 4
+        },
+        {
+          "id": "s02.turkce.u01.k06",
+          "ad": "Konuşma kurallarını uygulayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "T.K.2.3"
+          ],
+          "kazanim_indeksi": 5
+        },
+        {
+          "id": "s02.turkce.u01.k07",
+          "ad": "Okuma sürecini yönetebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "T.O.2.1"
+          ],
+          "kazanim_indeksi": 6
+        },
+        {
+          "id": "s02.turkce.u01.k08",
+          "ad": "Okudukları ile ilgili anlam oluşturabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "T.O.2.2"
+          ],
+          "kazanim_indeksi": 7
+        },
+        {
+          "id": "s02.turkce.u01.k09",
+          "ad": "Okuduklarını çözümleyebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "T.O.2.3"
+          ],
+          "kazanim_indeksi": 8
+        },
+        {
+          "id": "s02.turkce.u01.k10",
+          "ad": "Yazılı anlatım becerilerini yönetebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "T.Y.2.1"
+          ],
+          "kazanim_indeksi": 9
+        },
+        {
+          "id": "s02.turkce.u01.k11",
+          "ad": "Yazılarında içerik oluşturabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "T.Y.2.2"
+          ],
+          "kazanim_indeksi": 10
+        },
+        {
+          "id": "s02.turkce.u01.k12",
+          "ad": "Yazma kurallarını uygulayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "T.Y.2.3"
+          ],
+          "kazanim_indeksi": 11
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s02.turkce.u01.k01",
+          "to": "s02.turkce.u01.k02",
+          "weight": 0.6
+        },
+        {
+          "from": "s02.turkce.u01.k02",
+          "to": "s02.turkce.u01.k03",
+          "weight": 0.6
+        },
+        {
+          "from": "s02.turkce.u01.k03",
+          "to": "s02.turkce.u01.k04",
+          "weight": 0.6
+        },
+        {
+          "from": "s02.turkce.u01.k04",
+          "to": "s02.turkce.u01.k05",
+          "weight": 0.6
+        },
+        {
+          "from": "s02.turkce.u01.k05",
+          "to": "s02.turkce.u01.k06",
+          "weight": 0.6
+        },
+        {
+          "from": "s02.turkce.u01.k06",
+          "to": "s02.turkce.u01.k07",
+          "weight": 0.6
+        },
+        {
+          "from": "s02.turkce.u01.k07",
+          "to": "s02.turkce.u01.k08",
+          "weight": 0.6
+        },
+        {
+          "from": "s02.turkce.u01.k08",
+          "to": "s02.turkce.u01.k09",
+          "weight": 0.6
+        },
+        {
+          "from": "s02.turkce.u01.k09",
+          "to": "s02.turkce.u01.k10",
+          "weight": 0.6
+        },
+        {
+          "from": "s02.turkce.u01.k10",
+          "to": "s02.turkce.u01.k11",
+          "weight": 0.6
+        },
+        {
+          "from": "s02.turkce.u01.k11",
+          "to": "s02.turkce.u01.k12",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "T.D.2.1",
+          "metin": "Dinlemeyi/izlemeyi yönetebilme"
+        },
+        {
+          "kod": "T.D.2.2",
+          "metin": "Dinledikleri/izledikleri ile ilgili anlam oluşturabilme"
+        },
+        {
+          "kod": "T.D.2.3",
+          "metin": "Dinlediklerini/izlediklerini çözümleyebilme"
+        },
+        {
+          "kod": "T.K.2.1",
+          "metin": "Konuşmalarını yönetebilme"
+        },
+        {
+          "kod": "T.K.2.2",
+          "metin": "Konuşmalarında içerik oluşturabilme"
+        },
+        {
+          "kod": "T.K.2.3",
+          "metin": "Konuşma kurallarını uygulayabilme"
+        },
+        {
+          "kod": "T.O.2.1",
+          "metin": "Okuma sürecini yönetebilme"
+        },
+        {
+          "kod": "T.O.2.2",
+          "metin": "Okudukları ile ilgili anlam oluşturabilme"
+        },
+        {
+          "kod": "T.O.2.3",
+          "metin": "Okuduklarını çözümleyebilme"
+        },
+        {
+          "kod": "T.Y.2.1",
+          "metin": "Yazılı anlatım becerilerini yönetebilme"
+        },
+        {
+          "kod": "T.Y.2.2",
+          "metin": "Yazılarında içerik oluşturabilme"
+        },
+        {
+          "kod": "T.Y.2.3",
+          "metin": "Yazma kurallarını uygulayabilme"
+        }
+      ]
+    },
+    {
+      "id": "s02.turkce.u02",
+      "sira": 2,
+      "ad": "ATATÜRK VE ÇOCUK",
+      "konular": [
+        {
+          "id": "s02.turkce.u02.k01",
+          "ad": "Dinlemeyi/izlemeyi yönetebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "T.D.2.1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s02.turkce.u02.k02",
+          "ad": "Dinledikleri/izledikleri ile ilgili anlam oluşturabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "T.D.2.2"
+          ],
+          "kazanim_indeksi": 1
+        },
+        {
+          "id": "s02.turkce.u02.k03",
+          "ad": "Dinlediklerini/izlediklerini çözümleyebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "T.D.2.3"
+          ],
+          "kazanim_indeksi": 2
+        },
+        {
+          "id": "s02.turkce.u02.k04",
+          "ad": "Konuşmalarını yönetebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "T.K.2.1"
+          ],
+          "kazanim_indeksi": 3
+        },
+        {
+          "id": "s02.turkce.u02.k05",
+          "ad": "Konuşmalarında içerik oluşturabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "T.K.2.2"
+          ],
+          "kazanim_indeksi": 4
+        },
+        {
+          "id": "s02.turkce.u02.k06",
+          "ad": "Konuşma kurallarını uygulayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "T.K.2.3"
+          ],
+          "kazanim_indeksi": 5
+        },
+        {
+          "id": "s02.turkce.u02.k07",
+          "ad": "Okuma sürecini yönetebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "T.O.2.1"
+          ],
+          "kazanim_indeksi": 6
+        },
+        {
+          "id": "s02.turkce.u02.k08",
+          "ad": "Okudukları ile ilgili anlam oluşturabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "T.O.2.2"
+          ],
+          "kazanim_indeksi": 7
+        },
+        {
+          "id": "s02.turkce.u02.k09",
+          "ad": "Okuduklarını çözümleyebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "T.O.2.3"
+          ],
+          "kazanim_indeksi": 8
+        },
+        {
+          "id": "s02.turkce.u02.k10",
+          "ad": "Yazılı anlatım becerilerini yönetebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "T.Y.2.1"
+          ],
+          "kazanim_indeksi": 9
+        },
+        {
+          "id": "s02.turkce.u02.k11",
+          "ad": "Yazılarında içerik oluşturabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "T.Y.2.2"
+          ],
+          "kazanim_indeksi": 10
+        },
+        {
+          "id": "s02.turkce.u02.k12",
+          "ad": "Yazma kurallarını uygulayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "T.Y.2.3"
+          ],
+          "kazanim_indeksi": 11
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s02.turkce.u02.k01",
+          "to": "s02.turkce.u02.k02",
+          "weight": 0.6
+        },
+        {
+          "from": "s02.turkce.u02.k02",
+          "to": "s02.turkce.u02.k03",
+          "weight": 0.6
+        },
+        {
+          "from": "s02.turkce.u02.k03",
+          "to": "s02.turkce.u02.k04",
+          "weight": 0.6
+        },
+        {
+          "from": "s02.turkce.u02.k04",
+          "to": "s02.turkce.u02.k05",
+          "weight": 0.6
+        },
+        {
+          "from": "s02.turkce.u02.k05",
+          "to": "s02.turkce.u02.k06",
+          "weight": 0.6
+        },
+        {
+          "from": "s02.turkce.u02.k06",
+          "to": "s02.turkce.u02.k07",
+          "weight": 0.6
+        },
+        {
+          "from": "s02.turkce.u02.k07",
+          "to": "s02.turkce.u02.k08",
+          "weight": 0.6
+        },
+        {
+          "from": "s02.turkce.u02.k08",
+          "to": "s02.turkce.u02.k09",
+          "weight": 0.6
+        },
+        {
+          "from": "s02.turkce.u02.k09",
+          "to": "s02.turkce.u02.k10",
+          "weight": 0.6
+        },
+        {
+          "from": "s02.turkce.u02.k10",
+          "to": "s02.turkce.u02.k11",
+          "weight": 0.6
+        },
+        {
+          "from": "s02.turkce.u02.k11",
+          "to": "s02.turkce.u02.k12",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "T.D.2.1",
+          "metin": "Dinlemeyi/izlemeyi yönetebilme"
+        },
+        {
+          "kod": "T.D.2.2",
+          "metin": "Dinledikleri/izledikleri ile ilgili anlam oluşturabilme"
+        },
+        {
+          "kod": "T.D.2.3",
+          "metin": "Dinlediklerini/izlediklerini çözümleyebilme"
+        },
+        {
+          "kod": "T.K.2.1",
+          "metin": "Konuşmalarını yönetebilme"
+        },
+        {
+          "kod": "T.K.2.2",
+          "metin": "Konuşmalarında içerik oluşturabilme"
+        },
+        {
+          "kod": "T.K.2.3",
+          "metin": "Konuşma kurallarını uygulayabilme"
+        },
+        {
+          "kod": "T.O.2.1",
+          "metin": "Okuma sürecini yönetebilme"
+        },
+        {
+          "kod": "T.O.2.2",
+          "metin": "Okudukları ile ilgili anlam oluşturabilme"
+        },
+        {
+          "kod": "T.O.2.3",
+          "metin": "Okuduklarını çözümleyebilme"
+        },
+        {
+          "kod": "T.Y.2.1",
+          "metin": "Yazılı anlatım becerilerini yönetebilme"
+        },
+        {
+          "kod": "T.Y.2.2",
+          "metin": "Yazılarında içerik oluşturabilme"
+        },
+        {
+          "kod": "T.Y.2.3",
+          "metin": "Yazma kurallarını uygulayabilme"
+        }
+      ]
+    },
+    {
+      "id": "s02.turkce.u03",
+      "sira": 3,
+      "ad": "DOĞADA NELER OLUYOR?",
+      "konular": [
+        {
+          "id": "s02.turkce.u03.k01",
+          "ad": "Dinlemeyi/izlemeyi yönetebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "T.D.2.1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s02.turkce.u03.k02",
+          "ad": "Dinledikleri/izledikleri ile ilgili anlam oluşturabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "T.D.2.2"
+          ],
+          "kazanim_indeksi": 1
+        },
+        {
+          "id": "s02.turkce.u03.k03",
+          "ad": "Dinlediklerini/izlediklerini çözümleyebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "T.D.2.3"
+          ],
+          "kazanim_indeksi": 2
+        },
+        {
+          "id": "s02.turkce.u03.k04",
+          "ad": "Konuşmalarını yönetebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "T.K.2.1"
+          ],
+          "kazanim_indeksi": 3
+        },
+        {
+          "id": "s02.turkce.u03.k05",
+          "ad": "Konuşmalarında içerik oluşturabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "T.K.2.2"
+          ],
+          "kazanim_indeksi": 4
+        },
+        {
+          "id": "s02.turkce.u03.k06",
+          "ad": "Konuşma kurallarını uygulayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "T.K.2.3"
+          ],
+          "kazanim_indeksi": 5
+        },
+        {
+          "id": "s02.turkce.u03.k07",
+          "ad": "Konuşma sürecini değerlendirebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "T.K.2.5"
+          ],
+          "kazanim_indeksi": 6
+        },
+        {
+          "id": "s02.turkce.u03.k08",
+          "ad": "Okuma sürecini yönetebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "T.O.2.1"
+          ],
+          "kazanim_indeksi": 7
+        },
+        {
+          "id": "s02.turkce.u03.k09",
+          "ad": "Okudukları ile ilgili anlam oluşturabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "T.O.2.2"
+          ],
+          "kazanim_indeksi": 8
+        },
+        {
+          "id": "s02.turkce.u03.k10",
+          "ad": "Okuduklarını çözümleyebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "T.O.2.3"
+          ],
+          "kazanim_indeksi": 9
+        },
+        {
+          "id": "s02.turkce.u03.k11",
+          "ad": "Yazılı anlatım becerilerini yönetebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "T.Y.2.1"
+          ],
+          "kazanim_indeksi": 10
+        },
+        {
+          "id": "s02.turkce.u03.k12",
+          "ad": "Yazılarında içerik oluşturabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "T.Y.2.2"
+          ],
+          "kazanim_indeksi": 11
+        },
+        {
+          "id": "s02.turkce.u03.k13",
+          "ad": "Yazma kurallarını uygulayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "T.Y.2.3"
+          ],
+          "kazanim_indeksi": 12
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s02.turkce.u03.k01",
+          "to": "s02.turkce.u03.k02",
+          "weight": 0.6
+        },
+        {
+          "from": "s02.turkce.u03.k02",
+          "to": "s02.turkce.u03.k03",
+          "weight": 0.6
+        },
+        {
+          "from": "s02.turkce.u03.k03",
+          "to": "s02.turkce.u03.k04",
+          "weight": 0.6
+        },
+        {
+          "from": "s02.turkce.u03.k04",
+          "to": "s02.turkce.u03.k05",
+          "weight": 0.6
+        },
+        {
+          "from": "s02.turkce.u03.k05",
+          "to": "s02.turkce.u03.k06",
+          "weight": 0.6
+        },
+        {
+          "from": "s02.turkce.u03.k06",
+          "to": "s02.turkce.u03.k07",
+          "weight": 0.6
+        },
+        {
+          "from": "s02.turkce.u03.k07",
+          "to": "s02.turkce.u03.k08",
+          "weight": 0.6
+        },
+        {
+          "from": "s02.turkce.u03.k08",
+          "to": "s02.turkce.u03.k09",
+          "weight": 0.6
+        },
+        {
+          "from": "s02.turkce.u03.k09",
+          "to": "s02.turkce.u03.k10",
+          "weight": 0.6
+        },
+        {
+          "from": "s02.turkce.u03.k10",
+          "to": "s02.turkce.u03.k11",
+          "weight": 0.6
+        },
+        {
+          "from": "s02.turkce.u03.k11",
+          "to": "s02.turkce.u03.k12",
+          "weight": 0.6
+        },
+        {
+          "from": "s02.turkce.u03.k12",
+          "to": "s02.turkce.u03.k13",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "T.D.2.1",
+          "metin": "Dinlemeyi/izlemeyi yönetebilme"
+        },
+        {
+          "kod": "T.D.2.2",
+          "metin": "Dinledikleri/izledikleri ile ilgili anlam oluşturabilme"
+        },
+        {
+          "kod": "T.D.2.3",
+          "metin": "Dinlediklerini/izlediklerini çözümleyebilme"
+        },
+        {
+          "kod": "T.K.2.1",
+          "metin": "Konuşmalarını yönetebilme"
+        },
+        {
+          "kod": "T.K.2.2",
+          "metin": "Konuşmalarında içerik oluşturabilme"
+        },
+        {
+          "kod": "T.K.2.3",
+          "metin": "Konuşma kurallarını uygulayabilme"
+        },
+        {
+          "kod": "T.K.2.5",
+          "metin": "Konuşma sürecini değerlendirebilme"
+        },
+        {
+          "kod": "T.O.2.1",
+          "metin": "Okuma sürecini yönetebilme"
+        },
+        {
+          "kod": "T.O.2.2",
+          "metin": "Okudukları ile ilgili anlam oluşturabilme"
+        },
+        {
+          "kod": "T.O.2.3",
+          "metin": "Okuduklarını çözümleyebilme"
+        },
+        {
+          "kod": "T.Y.2.1",
+          "metin": "Yazılı anlatım becerilerini yönetebilme"
+        },
+        {
+          "kod": "T.Y.2.2",
+          "metin": "Yazılarında içerik oluşturabilme"
+        },
+        {
+          "kod": "T.Y.2.3",
+          "metin": "Yazma kurallarını uygulayabilme"
+        }
+      ]
+    },
+    {
+      "id": "s02.turkce.u04",
+      "sira": 4,
+      "ad": "OKUMA SERÜVENİMİZ",
+      "konular": [
+        {
+          "id": "s02.turkce.u04.k01",
+          "ad": "Dinlemeyi/izlemeyi yönetebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "T.D.2.1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s02.turkce.u04.k02",
+          "ad": "Dinledikleri/izledikleri ile ilgili anlam oluşturabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "T.D.2.2"
+          ],
+          "kazanim_indeksi": 1
+        },
+        {
+          "id": "s02.turkce.u04.k03",
+          "ad": "Dinlediklerini/izlediklerini çözümleyebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "T.D.2.3"
+          ],
+          "kazanim_indeksi": 2
+        },
+        {
+          "id": "s02.turkce.u04.k04",
+          "ad": "Dinleme/izleme sürecine etki eden durumları gözden geçirebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "T.D.2.4"
+          ],
+          "kazanim_indeksi": 3
+        },
+        {
+          "id": "s02.turkce.u04.k05",
+          "ad": "Dinleme/izleme sürecini değerlendirebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "T.D.2.5"
+          ],
+          "kazanim_indeksi": 4
+        },
+        {
+          "id": "s02.turkce.u04.k06",
+          "ad": "Konuşmalarını yönetebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "T.K.2.1"
+          ],
+          "kazanim_indeksi": 5
+        },
+        {
+          "id": "s02.turkce.u04.k07",
+          "ad": "Konuşmalarında içerik oluşturabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "T.K.2.2"
+          ],
+          "kazanim_indeksi": 6
+        },
+        {
+          "id": "s02.turkce.u04.k08",
+          "ad": "Konuşma kurallarını uygulayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "T.K.2.3"
+          ],
+          "kazanim_indeksi": 7
+        },
+        {
+          "id": "s02.turkce.u04.k09",
+          "ad": "Okuma sürecini yönetebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "T.O.2.1"
+          ],
+          "kazanim_indeksi": 8
+        },
+        {
+          "id": "s02.turkce.u04.k10",
+          "ad": "Okudukları ile ilgili anlam oluşturabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "T.O.2.2"
+          ],
+          "kazanim_indeksi": 9
+        },
+        {
+          "id": "s02.turkce.u04.k11",
+          "ad": "Okuduklarını çözümleyebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "T.O.2.3"
+          ],
+          "kazanim_indeksi": 10
+        },
+        {
+          "id": "s02.turkce.u04.k12",
+          "ad": "Okuma sürecine etki eden durumları gözden geçirebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "T.O.2.4"
+          ],
+          "kazanim_indeksi": 11
+        },
+        {
+          "id": "s02.turkce.u04.k13",
+          "ad": "Yazılı anlatım becerilerini yönetebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "T.Y.2.1"
+          ],
+          "kazanim_indeksi": 12
+        },
+        {
+          "id": "s02.turkce.u04.k14",
+          "ad": "Yazılarında içerik oluşturabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "T.Y.2.2"
+          ],
+          "kazanim_indeksi": 13
+        },
+        {
+          "id": "s02.turkce.u04.k15",
+          "ad": "Yazma kurallarını uygulayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "T.Y.2.3"
+          ],
+          "kazanim_indeksi": 14
+        },
+        {
+          "id": "s02.turkce.u04.k16",
+          "ad": "Yazma sürecini değerlendirebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "T.Y.2.5"
+          ],
+          "kazanim_indeksi": 15
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s02.turkce.u04.k01",
+          "to": "s02.turkce.u04.k02",
+          "weight": 0.6
+        },
+        {
+          "from": "s02.turkce.u04.k02",
+          "to": "s02.turkce.u04.k03",
+          "weight": 0.6
+        },
+        {
+          "from": "s02.turkce.u04.k03",
+          "to": "s02.turkce.u04.k04",
+          "weight": 0.6
+        },
+        {
+          "from": "s02.turkce.u04.k04",
+          "to": "s02.turkce.u04.k05",
+          "weight": 0.6
+        },
+        {
+          "from": "s02.turkce.u04.k05",
+          "to": "s02.turkce.u04.k06",
+          "weight": 0.6
+        },
+        {
+          "from": "s02.turkce.u04.k06",
+          "to": "s02.turkce.u04.k07",
+          "weight": 0.6
+        },
+        {
+          "from": "s02.turkce.u04.k07",
+          "to": "s02.turkce.u04.k08",
+          "weight": 0.6
+        },
+        {
+          "from": "s02.turkce.u04.k08",
+          "to": "s02.turkce.u04.k09",
+          "weight": 0.6
+        },
+        {
+          "from": "s02.turkce.u04.k09",
+          "to": "s02.turkce.u04.k10",
+          "weight": 0.6
+        },
+        {
+          "from": "s02.turkce.u04.k10",
+          "to": "s02.turkce.u04.k11",
+          "weight": 0.6
+        },
+        {
+          "from": "s02.turkce.u04.k11",
+          "to": "s02.turkce.u04.k12",
+          "weight": 0.6
+        },
+        {
+          "from": "s02.turkce.u04.k12",
+          "to": "s02.turkce.u04.k13",
+          "weight": 0.6
+        },
+        {
+          "from": "s02.turkce.u04.k13",
+          "to": "s02.turkce.u04.k14",
+          "weight": 0.6
+        },
+        {
+          "from": "s02.turkce.u04.k14",
+          "to": "s02.turkce.u04.k15",
+          "weight": 0.6
+        },
+        {
+          "from": "s02.turkce.u04.k15",
+          "to": "s02.turkce.u04.k16",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "T.D.2.1",
+          "metin": "Dinlemeyi/izlemeyi yönetebilme"
+        },
+        {
+          "kod": "T.D.2.2",
+          "metin": "Dinledikleri/izledikleri ile ilgili anlam oluşturabilme"
+        },
+        {
+          "kod": "T.D.2.3",
+          "metin": "Dinlediklerini/izlediklerini çözümleyebilme"
+        },
+        {
+          "kod": "T.D.2.4",
+          "metin": "Dinleme/izleme sürecine etki eden durumları gözden geçirebilme"
+        },
+        {
+          "kod": "T.D.2.5",
+          "metin": "Dinleme/izleme sürecini değerlendirebilme"
+        },
+        {
+          "kod": "T.K.2.1",
+          "metin": "Konuşmalarını yönetebilme"
+        },
+        {
+          "kod": "T.K.2.2",
+          "metin": "Konuşmalarında içerik oluşturabilme"
+        },
+        {
+          "kod": "T.K.2.3",
+          "metin": "Konuşma kurallarını uygulayabilme"
+        },
+        {
+          "kod": "T.O.2.1",
+          "metin": "Okuma sürecini yönetebilme"
+        },
+        {
+          "kod": "T.O.2.2",
+          "metin": "Okudukları ile ilgili anlam oluşturabilme"
+        },
+        {
+          "kod": "T.O.2.3",
+          "metin": "Okuduklarını çözümleyebilme"
+        },
+        {
+          "kod": "T.O.2.4",
+          "metin": "Okuma sürecine etki eden durumları gözden geçirebilme"
+        },
+        {
+          "kod": "T.Y.2.1",
+          "metin": "Yazılı anlatım becerilerini yönetebilme"
+        },
+        {
+          "kod": "T.Y.2.2",
+          "metin": "Yazılarında içerik oluşturabilme"
+        },
+        {
+          "kod": "T.Y.2.3",
+          "metin": "Yazma kurallarını uygulayabilme"
+        },
+        {
+          "kod": "T.Y.2.5",
+          "metin": "Yazma sürecini değerlendirebilme"
+        }
+      ]
+    },
+    {
+      "id": "s02.turkce.u05",
+      "sira": 5,
+      "ad": "YETENEKLERİMİZİ TANIYORUZ",
+      "konular": [
+        {
+          "id": "s02.turkce.u05.k01",
+          "ad": "Dinlemeyi/izlemeyi yönetebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "T.D.2.1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s02.turkce.u05.k02",
+          "ad": "Dinledikleri ile ilgili anlam oluşturabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "T.D.2.2"
+          ],
+          "kazanim_indeksi": 1
+        },
+        {
+          "id": "s02.turkce.u05.k03",
+          "ad": "Dinlediklerini/izlediklerini çözümleyebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "T.D.2.3"
+          ],
+          "kazanim_indeksi": 2
+        },
+        {
+          "id": "s02.turkce.u05.k04",
+          "ad": "Konuşmalarını yönetebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "T.K.2.1"
+          ],
+          "kazanim_indeksi": 3
+        },
+        {
+          "id": "s02.turkce.u05.k05",
+          "ad": "Konuşmalarında içerik oluşturabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "T.K.2.2"
+          ],
+          "kazanim_indeksi": 4
+        },
+        {
+          "id": "s02.turkce.u05.k06",
+          "ad": "Konuşma kurallarını uygulayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "T.K.2.3"
+          ],
+          "kazanim_indeksi": 5
+        },
+        {
+          "id": "s02.turkce.u05.k07",
+          "ad": "Okuma sürecini yönetebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "T.O.2.1"
+          ],
+          "kazanim_indeksi": 6
+        },
+        {
+          "id": "s02.turkce.u05.k08",
+          "ad": "Okumaları ile ilgili anlam oluşturabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "T.O.2.2"
+          ],
+          "kazanim_indeksi": 7
+        },
+        {
+          "id": "s02.turkce.u05.k09",
+          "ad": "Okuduklarını çözümleyebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "T.O.2.3"
+          ],
+          "kazanim_indeksi": 8
+        },
+        {
+          "id": "s02.turkce.u05.k10",
+          "ad": "Yazılı anlatım becerilerini yönetebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "T.Y.2.1"
+          ],
+          "kazanim_indeksi": 9
+        },
+        {
+          "id": "s02.turkce.u05.k11",
+          "ad": "Yazılarında içerik oluşturabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "T.Y.2.2"
+          ],
+          "kazanim_indeksi": 10
+        },
+        {
+          "id": "s02.turkce.u05.k12",
+          "ad": "Yazma kurallarını uygulayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "T.Y.2.3"
+          ],
+          "kazanim_indeksi": 11
+        },
+        {
+          "id": "s02.turkce.u05.k13",
+          "ad": "Yazma sürecine etki eden durumları gözden geçirebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "T.Y.2.4"
+          ],
+          "kazanim_indeksi": 12
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s02.turkce.u05.k01",
+          "to": "s02.turkce.u05.k02",
+          "weight": 0.6
+        },
+        {
+          "from": "s02.turkce.u05.k02",
+          "to": "s02.turkce.u05.k03",
+          "weight": 0.6
+        },
+        {
+          "from": "s02.turkce.u05.k03",
+          "to": "s02.turkce.u05.k04",
+          "weight": 0.6
+        },
+        {
+          "from": "s02.turkce.u05.k04",
+          "to": "s02.turkce.u05.k05",
+          "weight": 0.6
+        },
+        {
+          "from": "s02.turkce.u05.k05",
+          "to": "s02.turkce.u05.k06",
+          "weight": 0.6
+        },
+        {
+          "from": "s02.turkce.u05.k06",
+          "to": "s02.turkce.u05.k07",
+          "weight": 0.6
+        },
+        {
+          "from": "s02.turkce.u05.k07",
+          "to": "s02.turkce.u05.k08",
+          "weight": 0.6
+        },
+        {
+          "from": "s02.turkce.u05.k08",
+          "to": "s02.turkce.u05.k09",
+          "weight": 0.6
+        },
+        {
+          "from": "s02.turkce.u05.k09",
+          "to": "s02.turkce.u05.k10",
+          "weight": 0.6
+        },
+        {
+          "from": "s02.turkce.u05.k10",
+          "to": "s02.turkce.u05.k11",
+          "weight": 0.6
+        },
+        {
+          "from": "s02.turkce.u05.k11",
+          "to": "s02.turkce.u05.k12",
+          "weight": 0.6
+        },
+        {
+          "from": "s02.turkce.u05.k12",
+          "to": "s02.turkce.u05.k13",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "T.D.2.1",
+          "metin": "Dinlemeyi/izlemeyi yönetebilme"
+        },
+        {
+          "kod": "T.D.2.2",
+          "metin": "Dinledikleri ile ilgili anlam oluşturabilme"
+        },
+        {
+          "kod": "T.D.2.3",
+          "metin": "Dinlediklerini/izlediklerini çözümleyebilme"
+        },
+        {
+          "kod": "T.K.2.1",
+          "metin": "Konuşmalarını yönetebilme"
+        },
+        {
+          "kod": "T.K.2.2",
+          "metin": "Konuşmalarında içerik oluşturabilme"
+        },
+        {
+          "kod": "T.K.2.3",
+          "metin": "Konuşma kurallarını uygulayabilme"
+        },
+        {
+          "kod": "T.O.2.1",
+          "metin": "Okuma sürecini yönetebilme"
+        },
+        {
+          "kod": "T.O.2.2",
+          "metin": "Okumaları ile ilgili anlam oluşturabilme"
+        },
+        {
+          "kod": "T.O.2.3",
+          "metin": "Okuduklarını çözümleyebilme"
+        },
+        {
+          "kod": "T.Y.2.1",
+          "metin": "Yazılı anlatım becerilerini yönetebilme"
+        },
+        {
+          "kod": "T.Y.2.2",
+          "metin": "Yazılarında içerik oluşturabilme"
+        },
+        {
+          "kod": "T.Y.2.3",
+          "metin": "Yazma kurallarını uygulayabilme"
+        },
+        {
+          "kod": "T.Y.2.4",
+          "metin": "Yazma sürecine etki eden durumları gözden geçirebilme"
+        }
+      ]
+    },
+    {
+      "id": "s02.turkce.u06",
+      "sira": 6,
+      "ad": "MUCİT ÇOCUK",
+      "konular": [
+        {
+          "id": "s02.turkce.u06.k01",
+          "ad": "Dinlemeyi/izlemeyi yönetebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "T.D.2.1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s02.turkce.u06.k02",
+          "ad": "Dinledikleri/izledikleri ile ilgili anlam oluşturabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "T.D.2.2"
+          ],
+          "kazanim_indeksi": 1
+        },
+        {
+          "id": "s02.turkce.u06.k03",
+          "ad": "Dinlediklerini/izlediklerini çözümleyebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "T.D.2.3"
+          ],
+          "kazanim_indeksi": 2
+        },
+        {
+          "id": "s02.turkce.u06.k04",
+          "ad": "Konuşmalarını yönetebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "T.K.2.1"
+          ],
+          "kazanim_indeksi": 3
+        },
+        {
+          "id": "s02.turkce.u06.k05",
+          "ad": "Konuşmalarında içerik oluşturabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "T.K.2.2"
+          ],
+          "kazanim_indeksi": 4
+        },
+        {
+          "id": "s02.turkce.u06.k06",
+          "ad": "Konuşma kurallarını uygulayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "T.K.2.3"
+          ],
+          "kazanim_indeksi": 5
+        },
+        {
+          "id": "s02.turkce.u06.k07",
+          "ad": "Konuşma sürecine etki eden durumları gözden geçirebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "T.K.2.4"
+          ],
+          "kazanim_indeksi": 6
+        },
+        {
+          "id": "s02.turkce.u06.k08",
+          "ad": "Okuma sürecini yönetebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "T.O.2.1"
+          ],
+          "kazanim_indeksi": 7
+        },
+        {
+          "id": "s02.turkce.u06.k09",
+          "ad": "Okudukları ile ilgili anlam oluşturabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "T.O.2.2"
+          ],
+          "kazanim_indeksi": 8
+        },
+        {
+          "id": "s02.turkce.u06.k10",
+          "ad": "Okuduklarını çözümleyebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "T.O.2.3"
+          ],
+          "kazanim_indeksi": 9
+        },
+        {
+          "id": "s02.turkce.u06.k11",
+          "ad": "Yazılı anlatım becerilerini yönetebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "T.Y.2.1"
+          ],
+          "kazanim_indeksi": 10
+        },
+        {
+          "id": "s02.turkce.u06.k12",
+          "ad": "Yazılarında içerik oluşturabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "T.Y.2.2"
+          ],
+          "kazanim_indeksi": 11
+        },
+        {
+          "id": "s02.turkce.u06.k13",
+          "ad": "Yazma kurallarını uygulayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "T.Y.2.3"
+          ],
+          "kazanim_indeksi": 12
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s02.turkce.u06.k01",
+          "to": "s02.turkce.u06.k02",
+          "weight": 0.6
+        },
+        {
+          "from": "s02.turkce.u06.k02",
+          "to": "s02.turkce.u06.k03",
+          "weight": 0.6
+        },
+        {
+          "from": "s02.turkce.u06.k03",
+          "to": "s02.turkce.u06.k04",
+          "weight": 0.6
+        },
+        {
+          "from": "s02.turkce.u06.k04",
+          "to": "s02.turkce.u06.k05",
+          "weight": 0.6
+        },
+        {
+          "from": "s02.turkce.u06.k05",
+          "to": "s02.turkce.u06.k06",
+          "weight": 0.6
+        },
+        {
+          "from": "s02.turkce.u06.k06",
+          "to": "s02.turkce.u06.k07",
+          "weight": 0.6
+        },
+        {
+          "from": "s02.turkce.u06.k07",
+          "to": "s02.turkce.u06.k08",
+          "weight": 0.6
+        },
+        {
+          "from": "s02.turkce.u06.k08",
+          "to": "s02.turkce.u06.k09",
+          "weight": 0.6
+        },
+        {
+          "from": "s02.turkce.u06.k09",
+          "to": "s02.turkce.u06.k10",
+          "weight": 0.6
+        },
+        {
+          "from": "s02.turkce.u06.k10",
+          "to": "s02.turkce.u06.k11",
+          "weight": 0.6
+        },
+        {
+          "from": "s02.turkce.u06.k11",
+          "to": "s02.turkce.u06.k12",
+          "weight": 0.6
+        },
+        {
+          "from": "s02.turkce.u06.k12",
+          "to": "s02.turkce.u06.k13",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "T.D.2.1",
+          "metin": "Dinlemeyi/izlemeyi yönetebilme"
+        },
+        {
+          "kod": "T.D.2.2",
+          "metin": "Dinledikleri/izledikleri ile ilgili anlam oluşturabilme"
+        },
+        {
+          "kod": "T.D.2.3",
+          "metin": "Dinlediklerini/izlediklerini çözümleyebilme"
+        },
+        {
+          "kod": "T.K.2.1",
+          "metin": "Konuşmalarını yönetebilme"
+        },
+        {
+          "kod": "T.K.2.2",
+          "metin": "Konuşmalarında içerik oluşturabilme"
+        },
+        {
+          "kod": "T.K.2.3",
+          "metin": "Konuşma kurallarını uygulayabilme"
+        },
+        {
+          "kod": "T.K.2.4",
+          "metin": "Konuşma sürecine etki eden durumları gözden geçirebilme"
+        },
+        {
+          "kod": "T.O.2.1",
+          "metin": "Okuma sürecini yönetebilme"
+        },
+        {
+          "kod": "T.O.2.2",
+          "metin": "Okudukları ile ilgili anlam oluşturabilme"
+        },
+        {
+          "kod": "T.O.2.3",
+          "metin": "Okuduklarını çözümleyebilme"
+        },
+        {
+          "kod": "T.Y.2.1",
+          "metin": "Yazılı anlatım becerilerini yönetebilme"
+        },
+        {
+          "kod": "T.Y.2.2",
+          "metin": "Yazılarında içerik oluşturabilme"
+        },
+        {
+          "kod": "T.Y.2.3",
+          "metin": "Yazma kurallarını uygulayabilme"
+        }
+      ]
+    },
+    {
+      "id": "s02.turkce.u07",
+      "sira": 7,
+      "ad": "KÜLTÜR HAZİNEMİZ",
+      "konular": [
+        {
+          "id": "s02.turkce.u07.k01",
+          "ad": "Dinlemeyi/izlemeyi yönetebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "T.D.2.1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s02.turkce.u07.k02",
+          "ad": "Dinledikleri/izledikleri ile ilgili anlam oluşturabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "T.D.2.2"
+          ],
+          "kazanim_indeksi": 1
+        },
+        {
+          "id": "s02.turkce.u07.k03",
+          "ad": "Dinledikleri/izlediklerini çözümleyebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "T.D.2.3"
+          ],
+          "kazanim_indeksi": 2
+        },
+        {
+          "id": "s02.turkce.u07.k04",
+          "ad": "Konuşmalarını yönetebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "T.K.2.1"
+          ],
+          "kazanim_indeksi": 3
+        },
+        {
+          "id": "s02.turkce.u07.k05",
+          "ad": "Konuşmalarında içerik oluşturabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "T.K.2.2"
+          ],
+          "kazanim_indeksi": 4
+        },
+        {
+          "id": "s02.turkce.u07.k06",
+          "ad": "Konuşma kurallarını uygulayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "T.K.2.3"
+          ],
+          "kazanim_indeksi": 5
+        },
+        {
+          "id": "s02.turkce.u07.k07",
+          "ad": "Okuma sürecini yönetebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "T.O.2.1"
+          ],
+          "kazanim_indeksi": 6
+        },
+        {
+          "id": "s02.turkce.u07.k08",
+          "ad": "Okudukları ile ilgili anlam oluşturabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "T.O.2.2"
+          ],
+          "kazanim_indeksi": 7
+        },
+        {
+          "id": "s02.turkce.u07.k09",
+          "ad": "Okuduklarını çözümleyebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "T.O.2.3"
+          ],
+          "kazanim_indeksi": 8
+        },
+        {
+          "id": "s02.turkce.u07.k10",
+          "ad": "Okuma sürecini değerlendirebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "T.O.2.5"
+          ],
+          "kazanim_indeksi": 9
+        },
+        {
+          "id": "s02.turkce.u07.k11",
+          "ad": "Yazılı anlatım becerilerini yönetebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "T.Y.2.1"
+          ],
+          "kazanim_indeksi": 10
+        },
+        {
+          "id": "s02.turkce.u07.k12",
+          "ad": "Yazılarında içerik oluşturabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "T.Y.2.2"
+          ],
+          "kazanim_indeksi": 11
+        },
+        {
+          "id": "s02.turkce.u07.k13",
+          "ad": "Yazma kurallarını uygulayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "T.Y.2.3"
+          ],
+          "kazanim_indeksi": 12
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s02.turkce.u07.k01",
+          "to": "s02.turkce.u07.k02",
+          "weight": 0.6
+        },
+        {
+          "from": "s02.turkce.u07.k02",
+          "to": "s02.turkce.u07.k03",
+          "weight": 0.6
+        },
+        {
+          "from": "s02.turkce.u07.k03",
+          "to": "s02.turkce.u07.k04",
+          "weight": 0.6
+        },
+        {
+          "from": "s02.turkce.u07.k04",
+          "to": "s02.turkce.u07.k05",
+          "weight": 0.6
+        },
+        {
+          "from": "s02.turkce.u07.k05",
+          "to": "s02.turkce.u07.k06",
+          "weight": 0.6
+        },
+        {
+          "from": "s02.turkce.u07.k06",
+          "to": "s02.turkce.u07.k07",
+          "weight": 0.6
+        },
+        {
+          "from": "s02.turkce.u07.k07",
+          "to": "s02.turkce.u07.k08",
+          "weight": 0.6
+        },
+        {
+          "from": "s02.turkce.u07.k08",
+          "to": "s02.turkce.u07.k09",
+          "weight": 0.6
+        },
+        {
+          "from": "s02.turkce.u07.k09",
+          "to": "s02.turkce.u07.k10",
+          "weight": 0.6
+        },
+        {
+          "from": "s02.turkce.u07.k10",
+          "to": "s02.turkce.u07.k11",
+          "weight": 0.6
+        },
+        {
+          "from": "s02.turkce.u07.k11",
+          "to": "s02.turkce.u07.k12",
+          "weight": 0.6
+        },
+        {
+          "from": "s02.turkce.u07.k12",
+          "to": "s02.turkce.u07.k13",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "T.D.2.1",
+          "metin": "Dinlemeyi/izlemeyi yönetebilme"
+        },
+        {
+          "kod": "T.D.2.2",
+          "metin": "Dinledikleri/izledikleri ile ilgili anlam oluşturabilme"
+        },
+        {
+          "kod": "T.D.2.3",
+          "metin": "Dinledikleri/izlediklerini çözümleyebilme"
+        },
+        {
+          "kod": "T.K.2.1",
+          "metin": "Konuşmalarını yönetebilme"
+        },
+        {
+          "kod": "T.K.2.2",
+          "metin": "Konuşmalarında içerik oluşturabilme"
+        },
+        {
+          "kod": "T.K.2.3",
+          "metin": "Konuşma kurallarını uygulayabilme"
+        },
+        {
+          "kod": "T.O.2.1",
+          "metin": "Okuma sürecini yönetebilme"
+        },
+        {
+          "kod": "T.O.2.2",
+          "metin": "Okudukları ile ilgili anlam oluşturabilme"
+        },
+        {
+          "kod": "T.O.2.3",
+          "metin": "Okuduklarını çözümleyebilme"
+        },
+        {
+          "kod": "T.O.2.5",
+          "metin": "Okuma sürecini değerlendirebilme"
+        },
+        {
+          "kod": "T.Y.2.1",
+          "metin": "Yazılı anlatım becerilerini yönetebilme"
+        },
+        {
+          "kod": "T.Y.2.2",
+          "metin": "Yazılarında içerik oluşturabilme"
+        },
+        {
+          "kod": "T.Y.2.3",
+          "metin": "Yazma kurallarını uygulayabilme"
+        }
+      ]
+    },
+    {
+      "id": "s02.turkce.u08",
+      "sira": 8,
+      "ad": "HAKLARIMIZI BİLİYORUZ",
+      "konular": [
+        {
+          "id": "s02.turkce.u08.k01",
+          "ad": "Dinlemeyi/izlemeyi yönetebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "T.D.2.1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s02.turkce.u08.k02",
+          "ad": "Dinledikleri/izledikleri ile ilgili anlam oluşturabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "T.D.2.2"
+          ],
+          "kazanim_indeksi": 1
+        },
+        {
+          "id": "s02.turkce.u08.k03",
+          "ad": "Dinlediklerini/izlediklerini çözümleyebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "T.D.2.3"
+          ],
+          "kazanim_indeksi": 2
+        },
+        {
+          "id": "s02.turkce.u08.k04",
+          "ad": "Dinleme/izleme sürecini değerlendirebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "T.D.2.5"
+          ],
+          "kazanim_indeksi": 3
+        },
+        {
+          "id": "s02.turkce.u08.k05",
+          "ad": "Konuşmalarını yönetebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "T.K.2.1"
+          ],
+          "kazanim_indeksi": 4
+        },
+        {
+          "id": "s02.turkce.u08.k06",
+          "ad": "Konuşmalarında içerik oluşturabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "T.K.2.2"
+          ],
+          "kazanim_indeksi": 5
+        },
+        {
+          "id": "s02.turkce.u08.k07",
+          "ad": "Konuşma kurallarını uygulayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "T.K.2.3"
+          ],
+          "kazanim_indeksi": 6
+        },
+        {
+          "id": "s02.turkce.u08.k08",
+          "ad": "Konuşma sürecini değerlendirebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "T.K.2.5"
+          ],
+          "kazanim_indeksi": 7
+        },
+        {
+          "id": "s02.turkce.u08.k09",
+          "ad": "Okuma sürecini yönetebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "T.O.2.1"
+          ],
+          "kazanim_indeksi": 8
+        },
+        {
+          "id": "s02.turkce.u08.k10",
+          "ad": "Okudukları ile ilgili anlam oluşturabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "T.O.2.2"
+          ],
+          "kazanim_indeksi": 9
+        },
+        {
+          "id": "s02.turkce.u08.k11",
+          "ad": "Okuduklarını çözümleyebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "T.O.2.3"
+          ],
+          "kazanim_indeksi": 10
+        },
+        {
+          "id": "s02.turkce.u08.k12",
+          "ad": "Okuma sürecine etki eden durumları gözden geçirebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "T.O.2.4"
+          ],
+          "kazanim_indeksi": 11
+        },
+        {
+          "id": "s02.turkce.u08.k13",
+          "ad": "Okuma sürecini değerlendirebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "T.O.2.5"
+          ],
+          "kazanim_indeksi": 12
+        },
+        {
+          "id": "s02.turkce.u08.k14",
+          "ad": "Yazılı anlatım becerilerini yönetebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "T.Y.2.1"
+          ],
+          "kazanim_indeksi": 13
+        },
+        {
+          "id": "s02.turkce.u08.k15",
+          "ad": "Yazılarında içerik oluşturabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "T.Y.2.2"
+          ],
+          "kazanim_indeksi": 14
+        },
+        {
+          "id": "s02.turkce.u08.k16",
+          "ad": "Yazma kurallarını uygulayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "T.Y.2.3"
+          ],
+          "kazanim_indeksi": 15
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s02.turkce.u08.k01",
+          "to": "s02.turkce.u08.k02",
+          "weight": 0.6
+        },
+        {
+          "from": "s02.turkce.u08.k02",
+          "to": "s02.turkce.u08.k03",
+          "weight": 0.6
+        },
+        {
+          "from": "s02.turkce.u08.k03",
+          "to": "s02.turkce.u08.k04",
+          "weight": 0.6
+        },
+        {
+          "from": "s02.turkce.u08.k04",
+          "to": "s02.turkce.u08.k05",
+          "weight": 0.6
+        },
+        {
+          "from": "s02.turkce.u08.k05",
+          "to": "s02.turkce.u08.k06",
+          "weight": 0.6
+        },
+        {
+          "from": "s02.turkce.u08.k06",
+          "to": "s02.turkce.u08.k07",
+          "weight": 0.6
+        },
+        {
+          "from": "s02.turkce.u08.k07",
+          "to": "s02.turkce.u08.k08",
+          "weight": 0.6
+        },
+        {
+          "from": "s02.turkce.u08.k08",
+          "to": "s02.turkce.u08.k09",
+          "weight": 0.6
+        },
+        {
+          "from": "s02.turkce.u08.k09",
+          "to": "s02.turkce.u08.k10",
+          "weight": 0.6
+        },
+        {
+          "from": "s02.turkce.u08.k10",
+          "to": "s02.turkce.u08.k11",
+          "weight": 0.6
+        },
+        {
+          "from": "s02.turkce.u08.k11",
+          "to": "s02.turkce.u08.k12",
+          "weight": 0.6
+        },
+        {
+          "from": "s02.turkce.u08.k12",
+          "to": "s02.turkce.u08.k13",
+          "weight": 0.6
+        },
+        {
+          "from": "s02.turkce.u08.k13",
+          "to": "s02.turkce.u08.k14",
+          "weight": 0.6
+        },
+        {
+          "from": "s02.turkce.u08.k14",
+          "to": "s02.turkce.u08.k15",
+          "weight": 0.6
+        },
+        {
+          "from": "s02.turkce.u08.k15",
+          "to": "s02.turkce.u08.k16",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "T.D.2.1",
+          "metin": "Dinlemeyi/izlemeyi yönetebilme"
+        },
+        {
+          "kod": "T.D.2.2",
+          "metin": "Dinledikleri/izledikleri ile ilgili anlam oluşturabilme"
+        },
+        {
+          "kod": "T.D.2.3",
+          "metin": "Dinlediklerini/izlediklerini çözümleyebilme"
+        },
+        {
+          "kod": "T.D.2.5",
+          "metin": "Dinleme/izleme sürecini değerlendirebilme"
+        },
+        {
+          "kod": "T.K.2.1",
+          "metin": "Konuşmalarını yönetebilme"
+        },
+        {
+          "kod": "T.K.2.2",
+          "metin": "Konuşmalarında içerik oluşturabilme"
+        },
+        {
+          "kod": "T.K.2.3",
+          "metin": "Konuşma kurallarını uygulayabilme"
+        },
+        {
+          "kod": "T.K.2.5",
+          "metin": "Konuşma sürecini değerlendirebilme"
+        },
+        {
+          "kod": "T.O.2.1",
+          "metin": "Okuma sürecini yönetebilme"
+        },
+        {
+          "kod": "T.O.2.2",
+          "metin": "Okudukları ile ilgili anlam oluşturabilme"
+        },
+        {
+          "kod": "T.O.2.3",
+          "metin": "Okuduklarını çözümleyebilme"
+        },
+        {
+          "kod": "T.O.2.4",
+          "metin": "Okuma sürecine etki eden durumları gözden geçirebilme"
+        },
+        {
+          "kod": "T.O.2.5",
+          "metin": "Okuma sürecini değerlendirebilme"
+        },
+        {
+          "kod": "T.Y.2.1",
+          "metin": "Yazılı anlatım becerilerini yönetebilme"
+        },
+        {
+          "kod": "T.Y.2.2",
+          "metin": "Yazılarında içerik oluşturabilme"
+        },
+        {
+          "kod": "T.Y.2.3",
+          "metin": "Yazma kurallarını uygulayabilme"
+        }
+      ]
+    }
+  ],
+  "dis_onkosullar": [
+    {
+      "from": "s01.turkce.u01.k01",
+      "to": "s02.turkce.u01.k01",
+      "weight": 0.65
+    }
+  ],
+  "not": "PDF metniyle eşleştirilen taslak. Konu sırası ve kapsamı öğretmen incelemesi bekliyor."
+}

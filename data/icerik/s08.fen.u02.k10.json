@@ -1,0 +1,84 @@
+{
+  "ozet": "Bir ortamda yaşama ve üreme başarısını artıran kalıtsal özelliklere adaptasyon denir. Kaktüslerde yaprakların diken biçiminde olması su kaybını azaltır.",
+  "sorular": [
+    {
+      "soru": "Boşluğu hangi ifade tamamlar? Kaktüslerde yaprakların diken biçiminde olması ….",
+      "secenekler": {
+        "a": "su kaybını artırır",
+        "b": "su kaybını azaltır",
+        "c": "yağış oluşturur"
+      },
+      "dogru": "b",
+      "median_time_s": 35,
+      "ipucu": "Önce verilen durumu incele. Konu: Çevreye uyum.",
+      "id": "s08.fen.u02.k10.orta.1",
+      "kaynak": "YZ taslağı (kazanım: F.8.2.4.1)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Hangi ifade doğrudur?",
+      "secenekler": {
+        "a": "Bir ortamda yaşama ve üreme başarısını artıran kalıtsal özelliklere buharlaşma denir.",
+        "b": "Bir ortamda yaşama ve üreme başarısını artıran kalıtsal özelliklere eşlenme denir.",
+        "c": "Bir ortamda yaşama ve üreme başarısını artıran kalıtsal özelliklere adaptasyon denir."
+      },
+      "dogru": "c",
+      "median_time_s": 30,
+      "ipucu": "Seçeneklerde değişen sözcüğe dikkat et.",
+      "id": "s08.fen.u02.k10.orta.2",
+      "kaynak": "YZ taslağı (kazanım: F.8.2.4.1)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bu örnek en çok hangi başlıkla ilgilidir? Kaktüslerde yaprakların diken biçiminde olması su kaybını azaltır.",
+      "secenekler": {
+        "a": "Ağırlık",
+        "b": "Çevreye uyum",
+        "c": "Temas alanı"
+      },
+      "dogru": "b",
+      "median_time_s": 30,
+      "ipucu": "Örneğin hangi kavramı açıkladığını düşün.",
+      "id": "s08.fen.u02.k10.orta.3",
+      "kaynak": "YZ taslağı (kazanım: F.8.2.4.1)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Eksik sözü seç. Bir ortamda yaşama ve üreme başarısını artıran kalıtsal özelliklere … denir.",
+      "secenekler": {
+        "a": "eşlenme",
+        "b": "adaptasyon",
+        "c": "buharlaşma"
+      },
+      "dogru": "b",
+      "median_time_s": 20,
+      "ipucu": "Özetteki ilk bilgiye bak.",
+      "id": "s08.fen.u02.k10.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: F.8.2.4.1)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Hangi örnek özetteki bilgiye uygundur?",
+      "secenekler": {
+        "a": "Kaktüslerde yaprakların diken biçiminde olması su kaybını azaltır.",
+        "b": "Kaktüslerde yaprakların diken biçiminde olması yağış oluşturur.",
+        "c": "Kaktüslerde yaprakların diken biçiminde olması su kaybını artırır."
+      },
+      "dogru": "a",
+      "median_time_s": 20,
+      "ipucu": "Örnekteki sonucu hatırla.",
+      "id": "s08.fen.u02.k10.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: F.8.2.4.1)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.fen.u02.k10",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "GPT-6",
+  "olusturma": "2026-12-19T16:45:38.717141+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: F.8.2.4.1)",
+  "video": null
+}

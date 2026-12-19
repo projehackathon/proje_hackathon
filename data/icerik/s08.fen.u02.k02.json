@@ -1,0 +1,84 @@
+{
+  "ozet": "DNA’nın iki zinciri çift sarmal biçiminde modellenir. Modelde adenin timinle eşleşir. Guaninin karşısına sitozin gelir.",
+  "sorular": [
+    {
+      "soru": "Boşluğu hangi ifade tamamlar? Modelde adenin timinle eşleşir. Guaninin karşısına … gelir.",
+      "secenekler": {
+        "a": "adenin",
+        "b": "sitozin",
+        "c": "timin"
+      },
+      "dogru": "b",
+      "median_time_s": 35,
+      "ipucu": "Önce verilen durumu incele. Konu: DNA modeli.",
+      "id": "s08.fen.u02.k02.orta.1",
+      "kaynak": "YZ taslağı (kazanım: F.8.2.1.2)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Hangi ifade doğrudur?",
+      "secenekler": {
+        "a": "DNA’nın iki zinciri çift sarmal biçiminde modellenir.",
+        "b": "DNA’nın iki zinciri düz halka biçiminde modellenir.",
+        "c": "DNA’nın iki zinciri tek sıra biçiminde modellenir."
+      },
+      "dogru": "a",
+      "median_time_s": 30,
+      "ipucu": "Seçeneklerde değişen sözcüğe dikkat et.",
+      "id": "s08.fen.u02.k02.orta.2",
+      "kaynak": "YZ taslağı (kazanım: F.8.2.1.2)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bu örnek en çok hangi başlıkla ilgilidir? Modelde adenin timinle eşleşir. Guaninin karşısına sitozin gelir.",
+      "secenekler": {
+        "a": "Klimatoloji",
+        "b": "DNA eşlenmesi",
+        "c": "DNA modeli"
+      },
+      "dogru": "c",
+      "median_time_s": 30,
+      "ipucu": "Örneğin hangi kavramı açıkladığını düşün.",
+      "id": "s08.fen.u02.k02.orta.3",
+      "kaynak": "YZ taslağı (kazanım: F.8.2.1.2)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Eksik sözü seç. DNA’nın iki zinciri … biçiminde modellenir.",
+      "secenekler": {
+        "a": "tek sıra",
+        "b": "düz halka",
+        "c": "çift sarmal"
+      },
+      "dogru": "c",
+      "median_time_s": 20,
+      "ipucu": "Özetteki ilk bilgiye bak.",
+      "id": "s08.fen.u02.k02.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: F.8.2.1.2)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Hangi örnek özetteki bilgiye uygundur?",
+      "secenekler": {
+        "a": "Modelde adenin timinle eşleşir. Guaninin karşısına adenin gelir.",
+        "b": "Modelde adenin timinle eşleşir. Guaninin karşısına sitozin gelir.",
+        "c": "Modelde adenin timinle eşleşir. Guaninin karşısına timin gelir."
+      },
+      "dogru": "b",
+      "median_time_s": 20,
+      "ipucu": "Örnekteki sonucu hatırla.",
+      "id": "s08.fen.u02.k02.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: F.8.2.1.2)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.fen.u02.k02",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "GPT-6",
+  "olusturma": "2026-12-19T16:45:38.687852+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: F.8.2.1.2)",
+  "video": null
+}

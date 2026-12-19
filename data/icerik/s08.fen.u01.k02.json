@@ -1,0 +1,84 @@
+{
+  "ozet": "Bir bölgenin uzun yıllardaki hava koşullarını iklim anlatır. “Yarın yağmur bekleniyor” ifadesi hava durumunu anlatır.",
+  "sorular": [
+    {
+      "soru": "Boşluğu hangi ifade tamamlar? “Yarın yağmur bekleniyor” ifadesi … anlatır.",
+      "secenekler": {
+        "a": "otuz yıllık ortalamayı",
+        "b": "hava durumunu",
+        "c": "iklimi"
+      },
+      "dogru": "b",
+      "median_time_s": 35,
+      "ipucu": "Önce verilen durumu incele. Konu: İklim ve hava durumu.",
+      "id": "s08.fen.u01.k02.orta.1",
+      "kaynak": "YZ taslağı (kazanım: F.8.1.2.1)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Hangi ifade doğrudur?",
+      "secenekler": {
+        "a": "Bir bölgenin uzun yıllardaki hava koşullarını iklim anlatır.",
+        "b": "Bir bölgenin uzun yıllardaki hava koşullarını rüzgâr yönü anlatır.",
+        "c": "Bir bölgenin uzun yıllardaki hava koşullarını hava tahmini anlatır."
+      },
+      "dogru": "a",
+      "median_time_s": 30,
+      "ipucu": "Seçeneklerde değişen sözcüğe dikkat et.",
+      "id": "s08.fen.u01.k02.orta.2",
+      "kaynak": "YZ taslağı (kazanım: F.8.1.2.1)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bu örnek en çok hangi başlıkla ilgilidir? “Yarın yağmur bekleniyor” ifadesi hava durumunu anlatır.",
+      "secenekler": {
+        "a": "DNA eşlenmesi",
+        "b": "Klimatoloji",
+        "c": "İklim ve hava durumu"
+      },
+      "dogru": "c",
+      "median_time_s": 30,
+      "ipucu": "Örneğin hangi kavramı açıkladığını düşün.",
+      "id": "s08.fen.u01.k02.orta.3",
+      "kaynak": "YZ taslağı (kazanım: F.8.1.2.1)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Eksik sözü seç. Bir bölgenin uzun yıllardaki hava koşullarını … anlatır.",
+      "secenekler": {
+        "a": "hava tahmini",
+        "b": "iklim",
+        "c": "rüzgâr yönü"
+      },
+      "dogru": "b",
+      "median_time_s": 20,
+      "ipucu": "Özetteki ilk bilgiye bak.",
+      "id": "s08.fen.u01.k02.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: F.8.1.2.1)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Hangi örnek özetteki bilgiye uygundur?",
+      "secenekler": {
+        "a": "“Yarın yağmur bekleniyor” ifadesi hava durumunu anlatır.",
+        "b": "“Yarın yağmur bekleniyor” ifadesi otuz yıllık ortalamayı anlatır.",
+        "c": "“Yarın yağmur bekleniyor” ifadesi iklimi anlatır."
+      },
+      "dogru": "a",
+      "median_time_s": 20,
+      "ipucu": "Örnekteki sonucu hatırla.",
+      "id": "s08.fen.u01.k02.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: F.8.1.2.1)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.fen.u01.k02",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "GPT-6",
+  "olusturma": "2026-12-19T16:45:38.677824+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: F.8.1.2.1)",
+  "video": null
+}

@@ -1,0 +1,84 @@
+{
+  "ozet": "Aa genotipli bir bireyin üreme hücreleri bu gen için A veya a taşır. Aa ile Aa çaprazlandığında AA, Aa, aA ve aa olasılıkları eşittir. aa olasılığı %25 olur.",
+  "sorular": [
+    {
+      "soru": "Boşluğu hangi ifade tamamlar? Aa ile Aa çaprazlandığında AA, Aa, aA ve aa olasılıkları eşittir. aa olasılığı … olur.",
+      "secenekler": {
+        "a": "%25",
+        "b": "%50",
+        "c": "%75"
+      },
+      "dogru": "a",
+      "median_time_s": 35,
+      "ipucu": "Önce verilen durumu incele. Konu: Tek karakter çaprazlaması.",
+      "id": "s08.fen.u02.k05.orta.1",
+      "kaynak": "YZ taslağı (kazanım: F.8.2.2.2)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Hangi ifade doğrudur?",
+      "secenekler": {
+        "a": "Aa genotipli bir bireyin üreme hücreleri bu gen için yalnızca baskın aleli taşır.",
+        "b": "Aa genotipli bir bireyin üreme hücreleri bu gen için her zaman iki aleli birlikte taşır.",
+        "c": "Aa genotipli bir bireyin üreme hücreleri bu gen için A veya a taşır."
+      },
+      "dogru": "c",
+      "median_time_s": 30,
+      "ipucu": "Seçeneklerde değişen sözcüğe dikkat et.",
+      "id": "s08.fen.u02.k05.orta.2",
+      "kaynak": "YZ taslağı (kazanım: F.8.2.2.2)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bu örnek en çok hangi başlıkla ilgilidir? Aa ile Aa çaprazlandığında AA, Aa, aA ve aa olasılıkları eşittir. aa olasılığı %25 olur.",
+      "secenekler": {
+        "a": "Modifikasyon",
+        "b": "Genotip ve fenotip",
+        "c": "Tek karakter çaprazlaması"
+      },
+      "dogru": "c",
+      "median_time_s": 30,
+      "ipucu": "Örneğin hangi kavramı açıkladığını düşün.",
+      "id": "s08.fen.u02.k05.orta.3",
+      "kaynak": "YZ taslağı (kazanım: F.8.2.2.2)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Eksik sözü seç. Aa genotipli bir bireyin üreme hücreleri bu gen için … taşır.",
+      "secenekler": {
+        "a": "her zaman iki aleli birlikte",
+        "b": "yalnızca baskın aleli",
+        "c": "A veya a"
+      },
+      "dogru": "c",
+      "median_time_s": 20,
+      "ipucu": "Özetteki ilk bilgiye bak.",
+      "id": "s08.fen.u02.k05.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: F.8.2.2.2)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Hangi örnek özetteki bilgiye uygundur?",
+      "secenekler": {
+        "a": "Aa ile Aa çaprazlandığında AA, Aa, aA ve aa olasılıkları eşittir. aa olasılığı %25 olur.",
+        "b": "Aa ile Aa çaprazlandığında AA, Aa, aA ve aa olasılıkları eşittir. aa olasılığı %50 olur.",
+        "c": "Aa ile Aa çaprazlandığında AA, Aa, aA ve aa olasılıkları eşittir. aa olasılığı %75 olur."
+      },
+      "dogru": "a",
+      "median_time_s": 20,
+      "ipucu": "Örnekteki sonucu hatırla.",
+      "id": "s08.fen.u02.k05.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: F.8.2.2.2)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.fen.u02.k05",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "GPT-6",
+  "olusturma": "2026-12-19T16:45:38.702349+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: F.8.2.2.2)",
+  "video": null
+}

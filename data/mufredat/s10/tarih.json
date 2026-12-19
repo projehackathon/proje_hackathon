@@ -1,0 +1,375 @@
+{
+  "schema_version": "1.0.0",
+  "sinif": 10,
+  "ders_id": "tarih",
+  "ders_adi": "Tarih",
+  "durum": "taslak_llm",
+  "program": {
+    "ad": "Tarih Dersi Öğretim Programı",
+    "kaynak_url": "https://tymm.meb.gov.tr/assets/pdf/tarih-dersi_20260819_143303_057.pdf"
+  },
+  "uniteler": [
+    {
+      "id": "s10.tarih.u01",
+      "sira": 1,
+      "ad": "TÜRKİSTAN’DAN TÜRKİYE’YE (1040-1299)",
+      "konular": [
+        {
+          "id": "s10.tarih.u01.k01",
+          "ad": "Türkistan’dan Türkiye’ye uzanan süreçte 1040-1299 yılları arasında meydana gelen önemli askerî mücadelelerin Türk tarihinin seyrine etkilerini karşılaştırabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TAR.10.1.1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s10.tarih.u01.k02",
+          "ad": "Türkistan’dan Türkiye’ye uzanan süreçte Türklerde devlet ve ordu teşkilatında meydana gelen değişim ve sürekliliği yorumlayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TAR.10.1.2"
+          ],
+          "kazanim_indeksi": 1
+        },
+        {
+          "id": "s10.tarih.u01.k03",
+          "ad": "Türkistan’dan Türkiye’ye uzanan süreçte Türklerin sosyoekonomik faaliyetleri ile yerleşme ve şehirleşme anlayışları arasındaki ilişkiyi sorgulayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TAR.10.1.3"
+          ],
+          "kazanim_indeksi": 2
+        },
+        {
+          "id": "s10.tarih.u01.k04",
+          "ad": "Türkistan’dan Türkiye’ye uzanan süreçte Türk-İslam medeniyetinde bilim, kültür, eğitim ve sanat alanlarında meydana gelen gelişmeleri Anadolu’nun Türkleşme ve İslamlaşma sürecine etkisi açısından değerlendirebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TAR.10.1.4"
+          ],
+          "kazanim_indeksi": 3
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s10.tarih.u01.k01",
+          "to": "s10.tarih.u01.k02",
+          "weight": 0.6
+        },
+        {
+          "from": "s10.tarih.u01.k02",
+          "to": "s10.tarih.u01.k03",
+          "weight": 0.6
+        },
+        {
+          "from": "s10.tarih.u01.k03",
+          "to": "s10.tarih.u01.k04",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "TAR.10.1.1",
+          "metin": "Türkistan’dan Türkiye’ye uzanan süreçte 1040-1299 yılları arasında meydana gelen önemli askerî mücadelelerin Türk tarihinin seyrine etkilerini karşılaştırabilme"
+        },
+        {
+          "kod": "TAR.10.1.2",
+          "metin": "Türkistan’dan Türkiye’ye uzanan süreçte Türklerde devlet ve ordu teşkilatında meydana gelen değişim ve sürekliliği yorumlayabilme"
+        },
+        {
+          "kod": "TAR.10.1.3",
+          "metin": "Türkistan’dan Türkiye’ye uzanan süreçte Türklerin sosyoekonomik faaliyetleri ile yerleşme ve şehirleşme anlayışları arasındaki ilişkiyi sorgulayabilme"
+        },
+        {
+          "kod": "TAR.10.1.4",
+          "metin": "Türkistan’dan Türkiye’ye uzanan süreçte Türk-İslam medeniyetinde bilim, kültür, eğitim ve sanat alanlarında meydana gelen gelişmeleri Anadolu’nun Türkleşme ve İslamlaşma sürecine etkisi açısından değerlendirebilme"
+        }
+      ]
+    },
+    {
+      "id": "s10.tarih.u02",
+      "sira": 2,
+      "ad": "BEYLİKTEN DEVLETE OSMANLI (1299-1453)",
+      "konular": [
+        {
+          "id": "s10.tarih.u02.k01",
+          "ad": "Osmanlı Devleti’nin kuruluşuna dair farklı görüşleri tartışabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TAR.10.2.1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s10.tarih.u02.k02",
+          "ad": "1299-1453 yılları arasında Osmanlı Devleti’nin Anadolu ve Rumeli’de gerçekleştirdiği siyasi ve askerî mücadeleleri yorumlayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TAR.10.2.2"
+          ],
+          "kazanim_indeksi": 1
+        },
+        {
+          "id": "s10.tarih.u02.k03",
+          "ad": "Osmanlı Devleti’nin ordu, hukuk ve toprak sistemi ile devletleşme süreci arasındaki ilişkiyi çözümleyebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TAR.10.2.3"
+          ],
+          "kazanim_indeksi": 2
+        },
+        {
+          "id": "s10.tarih.u02.k04",
+          "ad": "Osmanlı Devleti’nin fethettiği topraklarda kalıcı olabilmek",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TAR.10.2.4"
+          ],
+          "kazanim_indeksi": 3
+        },
+        {
+          "id": "s10.tarih.u02.k05",
+          "ad": "Osmanlı Devleti’nin ilim ve irfan geleneğinin oluşmasında şehir, kurum ve şahsiyetlerin etkilerine dair fikirler üretebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TAR.10.2.5"
+          ],
+          "kazanim_indeksi": 4
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s10.tarih.u02.k01",
+          "to": "s10.tarih.u02.k02",
+          "weight": 0.6
+        },
+        {
+          "from": "s10.tarih.u02.k02",
+          "to": "s10.tarih.u02.k03",
+          "weight": 0.6
+        },
+        {
+          "from": "s10.tarih.u02.k03",
+          "to": "s10.tarih.u02.k04",
+          "weight": 0.6
+        },
+        {
+          "from": "s10.tarih.u02.k04",
+          "to": "s10.tarih.u02.k05",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "TAR.10.2.1",
+          "metin": "Osmanlı Devleti’nin kuruluşuna dair farklı görüşleri tartışabilme"
+        },
+        {
+          "kod": "TAR.10.2.2",
+          "metin": "1299-1453 yılları arasında Osmanlı Devleti’nin Anadolu ve Rumeli’de gerçekleştirdiği siyasi ve askerî mücadeleleri yorumlayabilme"
+        },
+        {
+          "kod": "TAR.10.2.3",
+          "metin": "Osmanlı Devleti’nin ordu, hukuk ve toprak sistemi ile devletleşme süreci arasındaki ilişkiyi çözümleyebilme"
+        },
+        {
+          "kod": "TAR.10.2.4",
+          "metin": "Osmanlı Devleti’nin fethettiği topraklarda kalıcı olabilmek"
+        },
+        {
+          "kod": "TAR.10.2.5",
+          "metin": "Osmanlı Devleti’nin ilim ve irfan geleneğinin oluşmasında şehir, kurum ve şahsiyetlerin etkilerine dair fikirler üretebilme"
+        }
+      ]
+    },
+    {
+      "id": "s10.tarih.u03",
+      "sira": 3,
+      "ad": "CİHAN DEVLETİ OSMANLI (1453-1683)",
+      "konular": [
+        {
+          "id": "s10.tarih.u03.k01",
+          "ad": "1453-1683 yılları arasındaki siyasi ve askerî mücadelelerin Osmanlı Devleti’nin cihan devleti hâline gelmesindeki rolüne ilişkin özgün fikirler üretebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TAR.10.3.1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s10.tarih.u03.k02",
+          "ad": "1453-1683 yılları arasında Osmanlı Devleti’nin yönetim ve ordu yapısında meydana gelen değişim ve sürekliliğe ilişkin kaynakları yorumlayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TAR.10.3.2"
+          ],
+          "kazanim_indeksi": 1
+        },
+        {
+          "id": "s10.tarih.u03.k03",
+          "ad": "Avrupalıların sömürgeci politikalarının etkilerini tarihsel bağlamı içerisinde değerlendirebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TAR.10.3.3"
+          ],
+          "kazanim_indeksi": 2
+        },
+        {
+          "id": "s10.tarih.u03.k04",
+          "ad": "1453-1683 yılları arasında Osmanlı Devleti’nde gerçekleşen önemli isyanların neden ve sonuçlarını müzakere edebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TAR.10.3.4"
+          ],
+          "kazanim_indeksi": 3
+        },
+        {
+          "id": "s10.tarih.u03.k05",
+          "ad": "1453-1683 yılları arasında Osmanlı Devleti’nde bilim, kültür, eğitim ve sanat alanlarında ortaya çıkan gelişmelere ilişkin oluşturduğu özgün ürünleri paylaşabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "TAR.10.3.5"
+          ],
+          "kazanim_indeksi": 4
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s10.tarih.u03.k01",
+          "to": "s10.tarih.u03.k02",
+          "weight": 0.6
+        },
+        {
+          "from": "s10.tarih.u03.k02",
+          "to": "s10.tarih.u03.k03",
+          "weight": 0.6
+        },
+        {
+          "from": "s10.tarih.u03.k03",
+          "to": "s10.tarih.u03.k04",
+          "weight": 0.6
+        },
+        {
+          "from": "s10.tarih.u03.k04",
+          "to": "s10.tarih.u03.k05",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "TAR.10.3.1",
+          "metin": "1453-1683 yılları arasındaki siyasi ve askerî mücadelelerin Osmanlı Devleti’nin cihan devleti hâline gelmesindeki rolüne ilişkin özgün fikirler üretebilme"
+        },
+        {
+          "kod": "TAR.10.3.2",
+          "metin": "1453-1683 yılları arasında Osmanlı Devleti’nin yönetim ve ordu yapısında meydana gelen değişim ve sürekliliğe ilişkin kaynakları yorumlayabilme"
+        },
+        {
+          "kod": "TAR.10.3.3",
+          "metin": "Avrupalıların sömürgeci politikalarının etkilerini tarihsel bağlamı içerisinde değerlendirebilme"
+        },
+        {
+          "kod": "TAR.10.3.4",
+          "metin": "1453-1683 yılları arasında Osmanlı Devleti’nde gerçekleşen önemli isyanların neden ve sonuçlarını müzakere edebilme"
+        },
+        {
+          "kod": "TAR.10.3.5",
+          "metin": "1453-1683 yılları arasında Osmanlı Devleti’nde bilim, kültür, eğitim ve sanat alanlarında ortaya çıkan gelişmelere ilişkin oluşturduğu özgün ürünleri paylaşabilme"
+        }
+      ]
+    }
+  ],
+  "dis_onkosullar": [
+    {
+      "from": "s09.tarih.u03.k01",
+      "to": "s10.tarih.u01.k01",
+      "weight": 0.65
+    }
+  ],
+  "not": "PDF metniyle eşleştirilen taslak. Konu sırası ve kapsamı öğretmen incelemesi bekliyor."
+}

@@ -1,0 +1,603 @@
+{
+  "schema_version": "1.0.0",
+  "sinif": 2,
+  "ders_id": "hayat_bilgisi",
+  "ders_adi": "Hayat Bilgisi",
+  "durum": "taslak_llm",
+  "program": {
+    "ad": "Hayat Bilgisi Dersi Öğretim Programı",
+    "kaynak_url": "https://tymm.meb.gov.tr/assets/pdf/hayat-bilgisi-dersi_20260902_111246_099.pdf"
+  },
+  "uniteler": [
+    {
+      "id": "s02.hayat_bilgisi.u01",
+      "sira": 1,
+      "ad": "BEN VE OKULUM",
+      "konular": [
+        {
+          "id": "s02.hayat_bilgisi.u01.k01",
+          "ad": "Planlı olmanın kişisel yaşama etkilerini fark edebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "HB.2.1.1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s02.hayat_bilgisi.u01.k02",
+          "ad": "Öğretmen ve arkadaşlarıyla etkili iletişim kurabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "HB.2.1.2"
+          ],
+          "kazanim_indeksi": 1
+        },
+        {
+          "id": "s02.hayat_bilgisi.u01.k03",
+          "ad": "Arkadaşlık ilişkilerini düzenleyebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "HB.2.1.3"
+          ],
+          "kazanim_indeksi": 2
+        },
+        {
+          "id": "s02.hayat_bilgisi.u01.k04",
+          "ad": "Sınıf içi karar alma süreçlerinde sosyal temas oluşturabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "HB.2.1.4"
+          ],
+          "kazanim_indeksi": 3
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s02.hayat_bilgisi.u01.k01",
+          "to": "s02.hayat_bilgisi.u01.k02",
+          "weight": 0.6
+        },
+        {
+          "from": "s02.hayat_bilgisi.u01.k02",
+          "to": "s02.hayat_bilgisi.u01.k03",
+          "weight": 0.6
+        },
+        {
+          "from": "s02.hayat_bilgisi.u01.k03",
+          "to": "s02.hayat_bilgisi.u01.k04",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "HB.2.1.1",
+          "metin": "Planlı olmanın kişisel yaşama etkilerini fark edebilme"
+        },
+        {
+          "kod": "HB.2.1.2",
+          "metin": "Öğretmen ve arkadaşlarıyla etkili iletişim kurabilme"
+        },
+        {
+          "kod": "HB.2.1.3",
+          "metin": "Arkadaşlık ilişkilerini düzenleyebilme"
+        },
+        {
+          "kod": "HB.2.1.4",
+          "metin": "Sınıf içi karar alma süreçlerinde sosyal temas oluşturabilme"
+        }
+      ]
+    },
+    {
+      "id": "s02.hayat_bilgisi.u02",
+      "sira": 2,
+      "ad": "SAĞLIĞIM VE GÜVENLİĞİM",
+      "konular": [
+        {
+          "id": "s02.hayat_bilgisi.u02.k01",
+          "ad": "Sağlıklı büyüme ve gelişme ile alışkanlıkları arasındaki ilişkiyi çözümleyebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "HB.2.2.1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s02.hayat_bilgisi.u02.k02",
+          "ad": "Çevrim içi ortamlarda kişisel güvenliğini sağlayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "HB.2.2.2"
+          ],
+          "kazanim_indeksi": 1
+        },
+        {
+          "id": "s02.hayat_bilgisi.u02.k03",
+          "ad": "Temel trafik işaret levhalarını tanıyabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "HB.2.2.3"
+          ],
+          "kazanim_indeksi": 2
+        },
+        {
+          "id": "s02.hayat_bilgisi.u02.k04",
+          "ad": "Acil bir durumda yetkililerle etkili iletişim kurabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "HB.2.2.4"
+          ],
+          "kazanim_indeksi": 3
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s02.hayat_bilgisi.u02.k01",
+          "to": "s02.hayat_bilgisi.u02.k02",
+          "weight": 0.6
+        },
+        {
+          "from": "s02.hayat_bilgisi.u02.k02",
+          "to": "s02.hayat_bilgisi.u02.k03",
+          "weight": 0.6
+        },
+        {
+          "from": "s02.hayat_bilgisi.u02.k03",
+          "to": "s02.hayat_bilgisi.u02.k04",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "HB.2.2.1",
+          "metin": "Sağlıklı büyüme ve gelişme ile alışkanlıkları arasındaki ilişkiyi çözümleyebilme"
+        },
+        {
+          "kod": "HB.2.2.2",
+          "metin": "Çevrim içi ortamlarda kişisel güvenliğini sağlayabilme"
+        },
+        {
+          "kod": "HB.2.2.3",
+          "metin": "Temel trafik işaret levhalarını tanıyabilme"
+        },
+        {
+          "kod": "HB.2.2.4",
+          "metin": "Acil bir durumda yetkililerle etkili iletişim kurabilme"
+        }
+      ]
+    },
+    {
+      "id": "s02.hayat_bilgisi.u03",
+      "sira": 3,
+      "ad": "AİLEM VE TOPLUM",
+      "konular": [
+        {
+          "id": "s02.hayat_bilgisi.u03.k01",
+          "ad": "Ailenin önemini yorumlayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "HB.2.3.1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s02.hayat_bilgisi.u03.k02",
+          "ad": "Toplumsal yaşamda nezaket ve görgü kurallarına uygun davranabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "HB.2.3.2"
+          ],
+          "kazanim_indeksi": 1
+        },
+        {
+          "id": "s02.hayat_bilgisi.u03.k03",
+          "ad": "Yakın çevresinde üzerine düşen görev ve sorumlulukları günlük yaşamına yansıtabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "HB.2.3.3"
+          ],
+          "kazanim_indeksi": 2
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s02.hayat_bilgisi.u03.k01",
+          "to": "s02.hayat_bilgisi.u03.k02",
+          "weight": 0.6
+        },
+        {
+          "from": "s02.hayat_bilgisi.u03.k02",
+          "to": "s02.hayat_bilgisi.u03.k03",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "HB.2.3.1",
+          "metin": "Ailenin önemini yorumlayabilme"
+        },
+        {
+          "kod": "HB.2.3.2",
+          "metin": "Toplumsal yaşamda nezaket ve görgü kurallarına uygun davranabilme"
+        },
+        {
+          "kod": "HB.2.3.3",
+          "metin": "Yakın çevresinde üzerine düşen görev ve sorumlulukları günlük yaşamına yansıtabilme"
+        }
+      ]
+    },
+    {
+      "id": "s02.hayat_bilgisi.u04",
+      "sira": 4,
+      "ad": "YAŞADIĞIM YER VE ÜLKEM",
+      "konular": [
+        {
+          "id": "s02.hayat_bilgisi.u04.k01",
+          "ad": "Yakın çevresinde bulunan tarihî mekân ve doğal güzellikleri belirleyebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "HB.2.4.1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s02.hayat_bilgisi.u04.k02",
+          "ad": "Yaşadığı yerin yönetim birimleri ile ilgili kaynaklardan bilgi toplayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "HB.2.4.2"
+          ],
+          "kazanim_indeksi": 1
+        },
+        {
+          "id": "s02.hayat_bilgisi.u04.k03",
+          "ad": "Mustafa Kemal Atatürk’ün öğrencilik hayatını ifade edebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "HB.2.4.3"
+          ],
+          "kazanim_indeksi": 2
+        },
+        {
+          "id": "s02.hayat_bilgisi.u04.k04",
+          "ad": "Millî gün ve bayramların önemini yorumlayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "HB.2.4.4"
+          ],
+          "kazanim_indeksi": 3
+        },
+        {
+          "id": "s02.hayat_bilgisi.u04.k05",
+          "ad": "Dinî gün ve bayramların önemini yorumlayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "HB.2.4.5"
+          ],
+          "kazanim_indeksi": 4
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s02.hayat_bilgisi.u04.k01",
+          "to": "s02.hayat_bilgisi.u04.k02",
+          "weight": 0.6
+        },
+        {
+          "from": "s02.hayat_bilgisi.u04.k02",
+          "to": "s02.hayat_bilgisi.u04.k03",
+          "weight": 0.6
+        },
+        {
+          "from": "s02.hayat_bilgisi.u04.k03",
+          "to": "s02.hayat_bilgisi.u04.k04",
+          "weight": 0.6
+        },
+        {
+          "from": "s02.hayat_bilgisi.u04.k04",
+          "to": "s02.hayat_bilgisi.u04.k05",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "HB.2.4.1",
+          "metin": "Yakın çevresinde bulunan tarihî mekân ve doğal güzellikleri belirleyebilme"
+        },
+        {
+          "kod": "HB.2.4.2",
+          "metin": "Yaşadığı yerin yönetim birimleri ile ilgili kaynaklardan bilgi toplayabilme"
+        },
+        {
+          "kod": "HB.2.4.3",
+          "metin": "Mustafa Kemal Atatürk’ün öğrencilik hayatını ifade edebilme"
+        },
+        {
+          "kod": "HB.2.4.4",
+          "metin": "Millî gün ve bayramların önemini yorumlayabilme"
+        },
+        {
+          "kod": "HB.2.4.5",
+          "metin": "Dinî gün ve bayramların önemini yorumlayabilme"
+        }
+      ]
+    },
+    {
+      "id": "s02.hayat_bilgisi.u05",
+      "sira": 5,
+      "ad": "DOĞA VE ÇEVRE",
+      "konular": [
+        {
+          "id": "s02.hayat_bilgisi.u05.k01",
+          "ad": "Hava olayları ve mevsimler arasındaki ilişkiyi çözümleyebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "HB.2.5.1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s02.hayat_bilgisi.u05.k02",
+          "ad": "Doğadan yararlanarak yönünü belirleyebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "HB.2.5.2"
+          ],
+          "kazanim_indeksi": 1
+        },
+        {
+          "id": "s02.hayat_bilgisi.u05.k03",
+          "ad": "Afetlere karşı alınması gereken önlemlere ilişkin bilgi toplayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "HB.2.5.3"
+          ],
+          "kazanim_indeksi": 2
+        },
+        {
+          "id": "s02.hayat_bilgisi.u05.k04",
+          "ad": "Doğal kaynakları tasarruflu kullanma davranışlarını günlük yaşamına yansıtabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "HB.2.5.4"
+          ],
+          "kazanim_indeksi": 3
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s02.hayat_bilgisi.u05.k01",
+          "to": "s02.hayat_bilgisi.u05.k02",
+          "weight": 0.6
+        },
+        {
+          "from": "s02.hayat_bilgisi.u05.k02",
+          "to": "s02.hayat_bilgisi.u05.k03",
+          "weight": 0.6
+        },
+        {
+          "from": "s02.hayat_bilgisi.u05.k03",
+          "to": "s02.hayat_bilgisi.u05.k04",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "HB.2.5.1",
+          "metin": "Hava olayları ve mevsimler arasındaki ilişkiyi çözümleyebilme"
+        },
+        {
+          "kod": "HB.2.5.2",
+          "metin": "Doğadan yararlanarak yönünü belirleyebilme"
+        },
+        {
+          "kod": "HB.2.5.3",
+          "metin": "Afetlere karşı alınması gereken önlemlere ilişkin bilgi toplayabilme"
+        },
+        {
+          "kod": "HB.2.5.4",
+          "metin": "Doğal kaynakları tasarruflu kullanma davranışlarını günlük yaşamına yansıtabilme"
+        }
+      ]
+    },
+    {
+      "id": "s02.hayat_bilgisi.u06",
+      "sira": 6,
+      "ad": "BİLİM, TEKNOLOJİ VE SANAT",
+      "konular": [
+        {
+          "id": "s02.hayat_bilgisi.u06.k01",
+          "ad": "Bilim insanlarının bilime katkılarına yönelik kaynaklardan bilgi toplayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "HB.2.6.1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s02.hayat_bilgisi.u06.k02",
+          "ad": "Teknolojik bir ürünün değişim ve sürekliliğine dair kanıta dayalı öngörüde bulunabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "HB.2.6.2"
+          ],
+          "kazanim_indeksi": 1
+        },
+        {
+          "id": "s02.hayat_bilgisi.u06.k03",
+          "ad": "Sanatın günlük yaşamdaki yerini belirleyebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "HB.2.6.3"
+          ],
+          "kazanim_indeksi": 2
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s02.hayat_bilgisi.u06.k01",
+          "to": "s02.hayat_bilgisi.u06.k02",
+          "weight": 0.6
+        },
+        {
+          "from": "s02.hayat_bilgisi.u06.k02",
+          "to": "s02.hayat_bilgisi.u06.k03",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "HB.2.6.1",
+          "metin": "Bilim insanlarının bilime katkılarına yönelik kaynaklardan bilgi toplayabilme"
+        },
+        {
+          "kod": "HB.2.6.2",
+          "metin": "Teknolojik bir ürünün değişim ve sürekliliğine dair kanıta dayalı öngörüde bulunabilme"
+        },
+        {
+          "kod": "HB.2.6.3",
+          "metin": "Sanatın günlük yaşamdaki yerini belirleyebilme"
+        }
+      ]
+    }
+  ],
+  "dis_onkosullar": [],
+  "not": "PDF metniyle eşleştirilen taslak. Konu sırası ve kapsamı öğretmen incelemesi bekliyor."
+}

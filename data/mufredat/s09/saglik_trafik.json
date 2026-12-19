@@ -1,0 +1,549 @@
+{
+  "schema_version": "1.0.0",
+  "sinif": 9,
+  "ders_id": "saglik_trafik",
+  "ders_adi": "Sağlık Bilgisi ve Trafik Kültürü",
+  "durum": "taslak_llm",
+  "program": {
+    "ad": "Sağlık Bilgisi ve Trafik Kültürü Dersi Öğretim Programı",
+    "kaynak_url": "https://tymm.meb.gov.tr/assets/pdf/saglik-bilgisi-ve-trafik-kulturu-dersi_20260908_183434_364.pdf"
+  },
+  "uniteler": [
+    {
+      "id": "s09.saglik_trafik.u01",
+      "sira": 1,
+      "ad": "SAĞLIKLI İNSAN VE TOPLUM",
+      "konular": [
+        {
+          "id": "s09.saglik_trafik.u01.k01",
+          "ad": "Sağlığı etkileyen faktörlerin toplum sağlığı üzerindeki etkilerini sorgulayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "SBTK.1.1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s09.saglik_trafik.u01.k02",
+          "ad": "Halk sağlığı ve sağlık hizmetleri ile ilgili bilgi toplayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "SBTK.1.2"
+          ],
+          "kazanim_indeksi": 1
+        },
+        {
+          "id": "s09.saglik_trafik.u01.k03",
+          "ad": "Kişisel hijyen ve temizliğin sağlığa etkileri ile ilgili eleştirel dü şünebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "SBTK.1.3"
+          ],
+          "kazanim_indeksi": 2
+        },
+        {
+          "id": "s09.saglik_trafik.u01.k04",
+          "ad": "Hastalıklar ve engellilik ile ilgili güvenli ortam oluşturabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "SBTK.1.4"
+          ],
+          "kazanim_indeksi": 3
+        },
+        {
+          "id": "s09.saglik_trafik.u01.k05",
+          "ad": "İlaçlar ve ilaçların etkileri ile ilgili bilgi toplayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "SBTK.1.5"
+          ],
+          "kazanim_indeksi": 4
+        },
+        {
+          "id": "s09.saglik_trafik.u01.k06",
+          "ad": "Psikolojinin biyopsikososyal yaklaşımı doğrultusunda, bireyin zihinsel, duygusal ve davranışsal süreçlerinin sağlık üzerindeki etkilerini değerler ve maneviyat çerçevesinde yorumlayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "SBTK.1.6"
+          ],
+          "kazanim_indeksi": 5
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s09.saglik_trafik.u01.k01",
+          "to": "s09.saglik_trafik.u01.k02",
+          "weight": 0.6
+        },
+        {
+          "from": "s09.saglik_trafik.u01.k02",
+          "to": "s09.saglik_trafik.u01.k03",
+          "weight": 0.6
+        },
+        {
+          "from": "s09.saglik_trafik.u01.k03",
+          "to": "s09.saglik_trafik.u01.k04",
+          "weight": 0.6
+        },
+        {
+          "from": "s09.saglik_trafik.u01.k04",
+          "to": "s09.saglik_trafik.u01.k05",
+          "weight": 0.6
+        },
+        {
+          "from": "s09.saglik_trafik.u01.k05",
+          "to": "s09.saglik_trafik.u01.k06",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "SBTK.1.1",
+          "metin": "Sağlığı etkileyen faktörlerin toplum sağlığı üzerindeki etkilerini sorgulayabilme"
+        },
+        {
+          "kod": "SBTK.1.2",
+          "metin": "Halk sağlığı ve sağlık hizmetleri ile ilgili bilgi toplayabilme"
+        },
+        {
+          "kod": "SBTK.1.3",
+          "metin": "Kişisel hijyen ve temizliğin sağlığa etkileri ile ilgili eleştirel dü şünebilme"
+        },
+        {
+          "kod": "SBTK.1.4",
+          "metin": "Hastalıklar ve engellilik ile ilgili güvenli ortam oluşturabilme"
+        },
+        {
+          "kod": "SBTK.1.5",
+          "metin": "İlaçlar ve ilaçların etkileri ile ilgili bilgi toplayabilme"
+        },
+        {
+          "kod": "SBTK.1.6",
+          "metin": "Psikolojinin biyopsikososyal yaklaşımı doğrultusunda, bireyin zihinsel, duygusal ve davranışsal süreçlerinin sağlık üzerindeki etkilerini değerler ve maneviyat çerçevesinde yorumlayabilme"
+        }
+      ]
+    },
+    {
+      "id": "s09.saglik_trafik.u02",
+      "sira": 2,
+      "ad": "SAĞLIKLI YAŞAM ALIŞKANLIKLARI",
+      "konular": [
+        {
+          "id": "s09.saglik_trafik.u02.k01",
+          "ad": "Fiziksel aktivitenin sağlık üzerindeki etkilerine yönelik eleştirel dü şünebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "SBTK.2.1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s09.saglik_trafik.u02.k02",
+          "ad": "Uykunun sağlık üzerindeki etkilerini sorgulayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "SBTK.2.2"
+          ],
+          "kazanim_indeksi": 1
+        },
+        {
+          "id": "s09.saglik_trafik.u02.k03",
+          "ad": "Beslenme davranışlarını yapılandırabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "SBTK.2.3"
+          ],
+          "kazanim_indeksi": 2
+        },
+        {
+          "id": "s09.saglik_trafik.u02.k04",
+          "ad": "Gıda kaynaklı hastalıklara ilişkin problemleri çözebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "SBTK.2.4"
+          ],
+          "kazanim_indeksi": 3
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s09.saglik_trafik.u02.k01",
+          "to": "s09.saglik_trafik.u02.k02",
+          "weight": 0.6
+        },
+        {
+          "from": "s09.saglik_trafik.u02.k02",
+          "to": "s09.saglik_trafik.u02.k03",
+          "weight": 0.6
+        },
+        {
+          "from": "s09.saglik_trafik.u02.k03",
+          "to": "s09.saglik_trafik.u02.k04",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "SBTK.2.1",
+          "metin": "Fiziksel aktivitenin sağlık üzerindeki etkilerine yönelik eleştirel dü şünebilme"
+        },
+        {
+          "kod": "SBTK.2.2",
+          "metin": "Uykunun sağlık üzerindeki etkilerini sorgulayabilme"
+        },
+        {
+          "kod": "SBTK.2.3",
+          "metin": "Beslenme davranışlarını yapılandırabilme"
+        },
+        {
+          "kod": "SBTK.2.4",
+          "metin": "Gıda kaynaklı hastalıklara ilişkin problemleri çözebilme"
+        }
+      ]
+    },
+    {
+      "id": "s09.saglik_trafik.u03",
+      "sira": 3,
+      "ad": "ERGENLIK VE SOSYAL YAŞAM",
+      "konular": [
+        {
+          "id": "s09.saglik_trafik.u03.k01",
+          "ad": "Ergenlik döneminde gerçekleşen fiziksel ve sosyal-duygusal değişimleri çözümleyebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "SBTK.3.1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s09.saglik_trafik.u03.k02",
+          "ad": "Stres ve stres kaynaklarına ilişkin problem çözebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "SBTK.3.2"
+          ],
+          "kazanim_indeksi": 1
+        },
+        {
+          "id": "s09.saglik_trafik.u03.k03",
+          "ad": "Bağımlılığın birey, aile ve toplum üzerindeki etkilerine yönelik eleştirel dü şü- nebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "SBTK.3.3"
+          ],
+          "kazanim_indeksi": 2
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s09.saglik_trafik.u03.k01",
+          "to": "s09.saglik_trafik.u03.k02",
+          "weight": 0.6
+        },
+        {
+          "from": "s09.saglik_trafik.u03.k02",
+          "to": "s09.saglik_trafik.u03.k03",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "SBTK.3.1",
+          "metin": "Ergenlik döneminde gerçekleşen fiziksel ve sosyal-duygusal değişimleri çözümleyebilme"
+        },
+        {
+          "kod": "SBTK.3.2",
+          "metin": "Stres ve stres kaynaklarına ilişkin problem çözebilme"
+        },
+        {
+          "kod": "SBTK.3.3",
+          "metin": "Bağımlılığın birey, aile ve toplum üzerindeki etkilerine yönelik eleştirel dü şü- nebilme"
+        }
+      ]
+    },
+    {
+      "id": "s09.saglik_trafik.u04",
+      "sira": 4,
+      "ad": "HAYAT KURTARAN BILGILER",
+      "konular": [
+        {
+          "id": "s09.saglik_trafik.u04.k01",
+          "ad": "İlk yardım bilgilerine dair deneyimleri yansıtabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "SBTK.4.1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s09.saglik_trafik.u04.k02",
+          "ad": "Sağlıklı ve güvenli yaşam için güvenli ortam oluşturabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "SBTK.4.2"
+          ],
+          "kazanim_indeksi": 1
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s09.saglik_trafik.u04.k01",
+          "to": "s09.saglik_trafik.u04.k02",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "SBTK.4.1",
+          "metin": "İlk yardım bilgilerine dair deneyimleri yansıtabilme"
+        },
+        {
+          "kod": "SBTK.4.2",
+          "metin": "Sağlıklı ve güvenli yaşam için güvenli ortam oluşturabilme"
+        }
+      ]
+    },
+    {
+      "id": "s09.saglik_trafik.u05",
+      "sira": 5,
+      "ad": "GÜVENLI ULAŞIM VE TRAFIK BILINCI",
+      "konular": [
+        {
+          "id": "s09.saglik_trafik.u05.k01",
+          "ad": "Trafikteki tutum ve davranışlarda etkili iletişimin toplum üzerindeki etkisine yönelik eleştirel düşünebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "SBTK.5.1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s09.saglik_trafik.u05.k02",
+          "ad": "Trafik güvenliği bilincinin insan hayatına etkilerini sorgulayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "SBTK.5.2"
+          ],
+          "kazanim_indeksi": 1
+        },
+        {
+          "id": "s09.saglik_trafik.u05.k03",
+          "ad": "Yaya güvenliği ile ilgili bilgi toplayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "SBTK.5.3"
+          ],
+          "kazanim_indeksi": 2
+        },
+        {
+          "id": "s09.saglik_trafik.u05.k04",
+          "ad": "Yolcu güvenliği ile ilgili bilgi toplayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "SBTK.5.4"
+          ],
+          "kazanim_indeksi": 3
+        },
+        {
+          "id": "s09.saglik_trafik.u05.k05",
+          "ad": "Sürücü güvenliği ile ilgili bilgi toplayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "SBTK.5.5"
+          ],
+          "kazanim_indeksi": 4
+        },
+        {
+          "id": "s09.saglik_trafik.u05.k06",
+          "ad": "Trafiğin çevre üzerindeki etkileri ile ilgili tümevarımsal akıl yürütebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "SBTK.5.6"
+          ],
+          "kazanim_indeksi": 5
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s09.saglik_trafik.u05.k01",
+          "to": "s09.saglik_trafik.u05.k02",
+          "weight": 0.6
+        },
+        {
+          "from": "s09.saglik_trafik.u05.k02",
+          "to": "s09.saglik_trafik.u05.k03",
+          "weight": 0.6
+        },
+        {
+          "from": "s09.saglik_trafik.u05.k03",
+          "to": "s09.saglik_trafik.u05.k04",
+          "weight": 0.6
+        },
+        {
+          "from": "s09.saglik_trafik.u05.k04",
+          "to": "s09.saglik_trafik.u05.k05",
+          "weight": 0.6
+        },
+        {
+          "from": "s09.saglik_trafik.u05.k05",
+          "to": "s09.saglik_trafik.u05.k06",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "SBTK.5.1",
+          "metin": "Trafikteki tutum ve davranışlarda etkili iletişimin toplum üzerindeki etkisine yönelik eleştirel düşünebilme"
+        },
+        {
+          "kod": "SBTK.5.2",
+          "metin": "Trafik güvenliği bilincinin insan hayatına etkilerini sorgulayabilme"
+        },
+        {
+          "kod": "SBTK.5.3",
+          "metin": "Yaya güvenliği ile ilgili bilgi toplayabilme"
+        },
+        {
+          "kod": "SBTK.5.4",
+          "metin": "Yolcu güvenliği ile ilgili bilgi toplayabilme"
+        },
+        {
+          "kod": "SBTK.5.5",
+          "metin": "Sürücü güvenliği ile ilgili bilgi toplayabilme"
+        },
+        {
+          "kod": "SBTK.5.6",
+          "metin": "Trafiğin çevre üzerindeki etkileri ile ilgili tümevarımsal akıl yürütebilme"
+        }
+      ]
+    }
+  ],
+  "dis_onkosullar": [],
+  "not": "PDF metniyle eşleştirilen taslak. Konu sırası ve kapsamı öğretmen incelemesi bekliyor."
+}

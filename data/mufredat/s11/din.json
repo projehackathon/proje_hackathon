@@ -1,0 +1,332 @@
+{
+  "schema_version": "1.0.0",
+  "sinif": 11,
+  "ders_id": "din",
+  "ders_adi": "Din Kültürü ve Ahlak Bilgisi",
+  "durum": "taslak_llm",
+  "program": {
+    "ad": "Din Kültürü ve Ahlak Bilgisi Dersi Öğretim Programı",
+    "kaynak_url": "https://mufredat.meb.gov.tr/Dosyalar/2026313101155916-dkab912.pdf"
+  },
+  "uniteler": [
+    {
+      "id": "s11.din.u01",
+      "sira": 1,
+      "ad": "KADER, İRADE VE SORUMLULUK",
+      "konular": [
+        {
+          "id": "s11.din.u01.k01",
+          "ad": "Kader ve kaderle ilgili kavramları yapılandırabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "DKAB.11.1.1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s11.din.u01.k02",
+          "ad": "İnsan, akıl, irade ve sorumluluk kavramları arasındaki ilişki hakkında eleştirel düşünebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "DKAB.11.1.2"
+          ],
+          "kazanim_indeksi": 1
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s11.din.u01.k01",
+          "to": "s11.din.u01.k02",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "DKAB.11.1.1",
+          "metin": "Kader ve kaderle ilgili kavramları yapılandırabilme"
+        },
+        {
+          "kod": "DKAB.11.1.2",
+          "metin": "İnsan, akıl, irade ve sorumluluk kavramları arasındaki ilişki hakkında eleştirel düşünebilme"
+        }
+      ]
+    },
+    {
+      "id": "s11.din.u02",
+      "sira": 2,
+      "ad": "DİN, FELSEFE, BİLİM VE SANAT",
+      "konular": [
+        {
+          "id": "s11.din.u02.k01",
+          "ad": "Din tanımlarını ve farklı disiplinlerin dine yaklaşımları arasında mukayese yapabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "DKAB.11.2.1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s11.din.u02.k02",
+          "ad": "Dinin felsefe ve bilimle ilişkisini sorgulayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "DKAB.11.2.2"
+          ],
+          "kazanim_indeksi": 1
+        },
+        {
+          "id": "s11.din.u02.k03",
+          "ad": "Din ve sanat arasındaki ilişkiyi çözümleyebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "DKAB.11.2.3"
+          ],
+          "kazanim_indeksi": 2
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s11.din.u02.k01",
+          "to": "s11.din.u02.k02",
+          "weight": 0.6
+        },
+        {
+          "from": "s11.din.u02.k02",
+          "to": "s11.din.u02.k03",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "DKAB.11.2.1",
+          "metin": "Din tanımlarını ve farklı disiplinlerin dine yaklaşımları arasında mukayese yapabilme"
+        },
+        {
+          "kod": "DKAB.11.2.2",
+          "metin": "Dinin felsefe ve bilimle ilişkisini sorgulayabilme"
+        },
+        {
+          "kod": "DKAB.11.2.3",
+          "metin": "Din ve sanat arasındaki ilişkiyi çözümleyebilme"
+        }
+      ]
+    },
+    {
+      "id": "s11.din.u03",
+      "sira": 3,
+      "ad": "İSLAM MEDENİYETİ VE GÖNÜL COĞRAFYAMIZ",
+      "konular": [
+        {
+          "id": "s11.din.u03.k01",
+          "ad": "Medeniyetin oluşumuna etki eden unsurları çözümleyebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "DKAB.11.3.1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s11.din.u03.k02",
+          "ad": "İslam medeniyetinin izlerini özetleyebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "DKAB.11.3.2"
+          ],
+          "kazanim_indeksi": 1
+        },
+        {
+          "id": "s11.din.u03.k03",
+          "ad": "İslam medeniyetinin bugünü ve geleceği hakkında akıl yürütebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "DKAB.11.3.3"
+          ],
+          "kazanim_indeksi": 2
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s11.din.u03.k01",
+          "to": "s11.din.u03.k02",
+          "weight": 0.6
+        },
+        {
+          "from": "s11.din.u03.k02",
+          "to": "s11.din.u03.k03",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "DKAB.11.3.1",
+          "metin": "Medeniyetin oluşumuna etki eden unsurları çözümleyebilme"
+        },
+        {
+          "kod": "DKAB.11.3.2",
+          "metin": "İslam medeniyetinin izlerini özetleyebilme"
+        },
+        {
+          "kod": "DKAB.11.3.3",
+          "metin": "İslam medeniyetinin bugünü ve geleceği hakkında akıl yürütebilme"
+        }
+      ]
+    },
+    {
+      "id": "s11.din.u04",
+      "sira": 4,
+      "ad": "İNANÇLA İLGİLİ MESELELER",
+      "konular": [
+        {
+          "id": "s11.din.u04.k01",
+          "ad": "İnançla ilgili felsefi yaklaşımları sorgulayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "DKAB.11.4.1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s11.din.u04.k02",
+          "ad": "Kötülük problemi hakkında eleştirel düşünebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "DKAB.11.4.2"
+          ],
+          "kazanim_indeksi": 1
+        },
+        {
+          "id": "s11.din.u04.k03",
+          "ad": "Din istismarının ve yeni dinî hareketlerin ortaya çıkış sebeplerinisonuçlarını sorgulayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "DKAB.11.4.3"
+          ],
+          "kazanim_indeksi": 2
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s11.din.u04.k01",
+          "to": "s11.din.u04.k02",
+          "weight": 0.6
+        },
+        {
+          "from": "s11.din.u04.k02",
+          "to": "s11.din.u04.k03",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "DKAB.11.4.1",
+          "metin": "İnançla ilgili felsefi yaklaşımları sorgulayabilme"
+        },
+        {
+          "kod": "DKAB.11.4.2",
+          "metin": "Kötülük problemi hakkında eleştirel düşünebilme"
+        },
+        {
+          "kod": "DKAB.11.4.3",
+          "metin": "Din istismarının ve yeni dinî hareketlerin ortaya çıkış sebeplerinisonuçlarını sorgulayabilme"
+        }
+      ]
+    },
+    {
+      "id": "s11.din.u05",
+      "sira": 5,
+      "ad": "YAHUDİLİK VE HRİSTİYANLIK",
+      "konular": [
+        {
+          "id": "s11.din.u05.k01",
+          "ad": "Yahudilik ve Hristiyanlık dinlerinin tarihini ve temel özelliklerini özetleyebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "DKAB.11.5.1"
+          ],
+          "kazanim_indeksi": 0
+        }
+      ],
+      "onkosullar": [],
+      "kazanimlar": [
+        {
+          "kod": "DKAB.11.5.1",
+          "metin": "Yahudilik ve Hristiyanlık dinlerinin tarihini ve temel özelliklerini özetleyebilme"
+        }
+      ]
+    }
+  ],
+  "dis_onkosullar": [],
+  "not": "PDF metniyle eşleştirilen taslak. Konu sırası ve kapsamı öğretmen incelemesi bekliyor."
+}

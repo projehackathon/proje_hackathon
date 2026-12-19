@@ -1,0 +1,627 @@
+{
+  "schema_version": "1.0.0",
+  "sinif": 6,
+  "ders_id": "bilisim",
+  "ders_adi": "Bilişim Teknolojileri ve Yazılım",
+  "durum": "taslak_llm",
+  "program": {
+    "ad": "Bilişim Teknolojileri ve Yazılım Dersi Öğretim Programı",
+    "kaynak_url": "https://tymm.meb.gov.tr/assets/pdf/bilisim-teknolojileri-ve-yazilim-tegm.pdf"
+  },
+  "uniteler": [
+    {
+      "id": "s06.bilisim.u01",
+      "sira": 1,
+      "ad": "BILIŞIM TEKNOLOJILERININ HAYATIMIZDAKI YERI",
+      "konular": [
+        {
+          "id": "s06.bilisim.u01.k01",
+          "ad": "Yenilikçi bilişim teknolojilerini sınıflandırabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "BTY.6.1.1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s06.bilisim.u01.k02",
+          "ad": "Bilişim teknolojinin gelecekteki durumlarına yönelik çıkarım yapabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "BTY.6.1.2"
+          ],
+          "kazanim_indeksi": 1
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s06.bilisim.u01.k01",
+          "to": "s06.bilisim.u01.k02",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "BTY.6.1.1",
+          "metin": "Yenilikçi bilişim teknolojilerini sınıflandırabilme"
+        },
+        {
+          "kod": "BTY.6.1.2",
+          "metin": "Bilişim teknolojinin gelecekteki durumlarına yönelik çıkarım yapabilme"
+        }
+      ]
+    },
+    {
+      "id": "s06.bilisim.u02",
+      "sira": 2,
+      "ad": "DİJİTAL ÜRÜN TASARIMI VE GELİŞTİRME",
+      "konular": [
+        {
+          "id": "s06.bilisim.u02.k01",
+          "ad": "Tablolama programlarından yararlanabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "BTY.6.2.1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s06.bilisim.u02.k02",
+          "ad": "Tablolama programlarının kullanımına yönelik problemleri belirleyebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "BTY.6.2.2"
+          ],
+          "kazanim_indeksi": 1
+        },
+        {
+          "id": "s06.bilisim.u02.k03",
+          "ad": "Tablolama dosyasında kullanılacak verileri toplayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "BTY.6.2.3"
+          ],
+          "kazanim_indeksi": 2
+        },
+        {
+          "id": "s06.bilisim.u02.k04",
+          "ad": "Tablolama programları kullanarak bulgulara ulaşabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "BTY.6.2.4"
+          ],
+          "kazanim_indeksi": 3
+        },
+        {
+          "id": "s06.bilisim.u02.k05",
+          "ad": "Ses düzenleme programlarından yararlanabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "BTY.6.2.5"
+          ],
+          "kazanim_indeksi": 4
+        },
+        {
+          "id": "s06.bilisim.u02.k06",
+          "ad": "Ses dosyası için kurgu oluşturabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "BTY.6.2.6"
+          ],
+          "kazanim_indeksi": 5
+        },
+        {
+          "id": "s06.bilisim.u02.k07",
+          "ad": "Ses dosyası geliştirebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "BTY.6.2.7"
+          ],
+          "kazanim_indeksi": 6
+        },
+        {
+          "id": "s06.bilisim.u02.k08",
+          "ad": "Video düzenleme programlarından yararlanabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "BTY.6.2.8"
+          ],
+          "kazanim_indeksi": 7
+        },
+        {
+          "id": "s06.bilisim.u02.k09",
+          "ad": "Video dosyası için kurgu oluşturabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "BTY.6.2.9"
+          ],
+          "kazanim_indeksi": 8
+        },
+        {
+          "id": "s06.bilisim.u02.k10",
+          "ad": "Video dosyası geliştirebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "BTY.6.2.10"
+          ],
+          "kazanim_indeksi": 9
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s06.bilisim.u02.k01",
+          "to": "s06.bilisim.u02.k02",
+          "weight": 0.6
+        },
+        {
+          "from": "s06.bilisim.u02.k02",
+          "to": "s06.bilisim.u02.k03",
+          "weight": 0.6
+        },
+        {
+          "from": "s06.bilisim.u02.k03",
+          "to": "s06.bilisim.u02.k04",
+          "weight": 0.6
+        },
+        {
+          "from": "s06.bilisim.u02.k04",
+          "to": "s06.bilisim.u02.k05",
+          "weight": 0.6
+        },
+        {
+          "from": "s06.bilisim.u02.k05",
+          "to": "s06.bilisim.u02.k06",
+          "weight": 0.6
+        },
+        {
+          "from": "s06.bilisim.u02.k06",
+          "to": "s06.bilisim.u02.k07",
+          "weight": 0.6
+        },
+        {
+          "from": "s06.bilisim.u02.k07",
+          "to": "s06.bilisim.u02.k08",
+          "weight": 0.6
+        },
+        {
+          "from": "s06.bilisim.u02.k08",
+          "to": "s06.bilisim.u02.k09",
+          "weight": 0.6
+        },
+        {
+          "from": "s06.bilisim.u02.k09",
+          "to": "s06.bilisim.u02.k10",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "BTY.6.2.1",
+          "metin": "Tablolama programlarından yararlanabilme"
+        },
+        {
+          "kod": "BTY.6.2.2",
+          "metin": "Tablolama programlarının kullanımına yönelik problemleri belirleyebilme"
+        },
+        {
+          "kod": "BTY.6.2.3",
+          "metin": "Tablolama dosyasında kullanılacak verileri toplayabilme"
+        },
+        {
+          "kod": "BTY.6.2.4",
+          "metin": "Tablolama programları kullanarak bulgulara ulaşabilme"
+        },
+        {
+          "kod": "BTY.6.2.5",
+          "metin": "Ses düzenleme programlarından yararlanabilme"
+        },
+        {
+          "kod": "BTY.6.2.6",
+          "metin": "Ses dosyası için kurgu oluşturabilme"
+        },
+        {
+          "kod": "BTY.6.2.7",
+          "metin": "Ses dosyası geliştirebilme"
+        },
+        {
+          "kod": "BTY.6.2.8",
+          "metin": "Video düzenleme programlarından yararlanabilme"
+        },
+        {
+          "kod": "BTY.6.2.9",
+          "metin": "Video dosyası için kurgu oluşturabilme"
+        },
+        {
+          "kod": "BTY.6.2.10",
+          "metin": "Video dosyası geliştirebilme"
+        }
+      ]
+    },
+    {
+      "id": "s06.bilisim.u03",
+      "sira": 3,
+      "ad": "BİLGİSAYAR AĞLARI VE İLETİŞİM",
+      "konular": [
+        {
+          "id": "s06.bilisim.u03.k01",
+          "ad": "İnternet ile amacına uygun olarak çalışabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "BTY.6.3.1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s06.bilisim.u03.k02",
+          "ad": "İletişim teknolojilerini sınıflandırabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "BTY.6.3.2"
+          ],
+          "kazanim_indeksi": 1
+        },
+        {
+          "id": "s06.bilisim.u03.k03",
+          "ad": "İletişim teknolojileri ile çalışabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "BTY.6.3.3"
+          ],
+          "kazanim_indeksi": 2
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s06.bilisim.u03.k01",
+          "to": "s06.bilisim.u03.k02",
+          "weight": 0.6
+        },
+        {
+          "from": "s06.bilisim.u03.k02",
+          "to": "s06.bilisim.u03.k03",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "BTY.6.3.1",
+          "metin": "İnternet ile amacına uygun olarak çalışabilme"
+        },
+        {
+          "kod": "BTY.6.3.2",
+          "metin": "İletişim teknolojilerini sınıflandırabilme"
+        },
+        {
+          "kod": "BTY.6.3.3",
+          "metin": "İletişim teknolojileri ile çalışabilme"
+        }
+      ]
+    },
+    {
+      "id": "s06.bilisim.u04",
+      "sira": 4,
+      "ad": "BİLİŞİM ETİĞİ VE SİBER GÜVENLİK",
+      "konular": [
+        {
+          "id": "s06.bilisim.u04.k01",
+          "ad": "Bilişim etiği kapsamında güvenlik önlemlerini yönetebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "BTY.6.4.1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s06.bilisim.u04.k02",
+          "ad": "Telif hakkı kavramını sorgulayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "BTY.6.4.2"
+          ],
+          "kazanim_indeksi": 1
+        },
+        {
+          "id": "s06.bilisim.u04.k03",
+          "ad": "Siber ortamda güvenlik önlemlerini yönetebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "BTY.6.4.3"
+          ],
+          "kazanim_indeksi": 2
+        },
+        {
+          "id": "s06.bilisim.u04.k04",
+          "ad": "Kullanım haklarına göre lisans türlerini karşılaştırabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "BTY.6.4.4"
+          ],
+          "kazanim_indeksi": 3
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s06.bilisim.u04.k01",
+          "to": "s06.bilisim.u04.k02",
+          "weight": 0.6
+        },
+        {
+          "from": "s06.bilisim.u04.k02",
+          "to": "s06.bilisim.u04.k03",
+          "weight": 0.6
+        },
+        {
+          "from": "s06.bilisim.u04.k03",
+          "to": "s06.bilisim.u04.k04",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "BTY.6.4.1",
+          "metin": "Bilişim etiği kapsamında güvenlik önlemlerini yönetebilme"
+        },
+        {
+          "kod": "BTY.6.4.2",
+          "metin": "Telif hakkı kavramını sorgulayabilme"
+        },
+        {
+          "kod": "BTY.6.4.3",
+          "metin": "Siber ortamda güvenlik önlemlerini yönetebilme"
+        },
+        {
+          "kod": "BTY.6.4.4",
+          "metin": "Kullanım haklarına göre lisans türlerini karşılaştırabilme"
+        }
+      ]
+    },
+    {
+      "id": "s06.bilisim.u05",
+      "sira": 5,
+      "ad": "YAPAY ZEKÂ",
+      "konular": [
+        {
+          "id": "s06.bilisim.u05.k01",
+          "ad": "Yapay zekâ girdileri hakkında bilgi toplayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "BTY.6.5.1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s06.bilisim.u05.k02",
+          "ad": "Yapay zekâ araç ve teknolojileri ile çalışabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "BTY.6.5.2"
+          ],
+          "kazanim_indeksi": 1
+        },
+        {
+          "id": "s06.bilisim.u05.k03",
+          "ad": "Yapay zekâ araç ve teknolojileri ile model geliştirebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "BTY.6.5.3"
+          ],
+          "kazanim_indeksi": 2
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s06.bilisim.u05.k01",
+          "to": "s06.bilisim.u05.k02",
+          "weight": 0.6
+        },
+        {
+          "from": "s06.bilisim.u05.k02",
+          "to": "s06.bilisim.u05.k03",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "BTY.6.5.1",
+          "metin": "Yapay zekâ girdileri hakkında bilgi toplayabilme"
+        },
+        {
+          "kod": "BTY.6.5.2",
+          "metin": "Yapay zekâ araç ve teknolojileri ile çalışabilme"
+        },
+        {
+          "kod": "BTY.6.5.3",
+          "metin": "Yapay zekâ araç ve teknolojileri ile model geliştirebilme"
+        }
+      ]
+    },
+    {
+      "id": "s06.bilisim.u06",
+      "sira": 6,
+      "ad": "YAZILIM TASARIMI VE PROGRAMLAMA",
+      "konular": [
+        {
+          "id": "s06.bilisim.u06.k01",
+          "ad": "Blok tabanlı ortamda yazılım geliştirme sürecinde kullanılan bileşenlerden yararlanabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "BTY.6.6.1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s06.bilisim.u06.k02",
+          "ad": "Blok tabanlı ortamda yazılım geliştirme sürecini yönetebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "BTY.6.6.2"
+          ],
+          "kazanim_indeksi": 1
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s06.bilisim.u06.k01",
+          "to": "s06.bilisim.u06.k02",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "BTY.6.6.1",
+          "metin": "Blok tabanlı ortamda yazılım geliştirme sürecinde kullanılan bileşenlerden yararlanabilme"
+        },
+        {
+          "kod": "BTY.6.6.2",
+          "metin": "Blok tabanlı ortamda yazılım geliştirme sürecini yönetebilme"
+        }
+      ]
+    }
+  ],
+  "dis_onkosullar": [],
+  "not": "PDF metniyle eşleştirilen taslak. Konu sırası ve kapsamı öğretmen incelemesi bekliyor."
+}

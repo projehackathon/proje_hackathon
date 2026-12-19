@@ -1,0 +1,84 @@
+{
+  "ozet": "Oda sıcaklığında pH değeri 7 olan saf su nötrdür. pH değerleri 3, 7 ve 9 olan üç çözeltiden en asidik olanın pH değeri 3 olur.",
+  "sorular": [
+    {
+      "soru": "Boşluğu hangi ifade tamamlar? pH değerleri 3, 7 ve 9 olan üç çözeltiden en asidik olanın pH değeri … olur.",
+      "secenekler": {
+        "a": "3",
+        "b": "7",
+        "c": "9"
+      },
+      "dogru": "a",
+      "median_time_s": 35,
+      "ipucu": "Önce verilen durumu incele. Konu: pH ölçeği.",
+      "id": "s08.fen.u04.k08.orta.1",
+      "kaynak": "YZ taslağı (kazanım: F.8.4.4.4)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Hangi ifade doğrudur?",
+      "secenekler": {
+        "a": "Oda sıcaklığında pH değeri 7 olan saf su baziktir.",
+        "b": "Oda sıcaklığında pH değeri 7 olan saf su asidiktir.",
+        "c": "Oda sıcaklığında pH değeri 7 olan saf su nötrdür."
+      },
+      "dogru": "c",
+      "median_time_s": 30,
+      "ipucu": "Seçeneklerde değişen sözcüğe dikkat et.",
+      "id": "s08.fen.u04.k08.orta.2",
+      "kaynak": "YZ taslağı (kazanım: F.8.4.4.4)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bu örnek en çok hangi başlıkla ilgilidir? pH değerleri 3, 7 ve 9 olan üç çözeltiden en asidik olanın pH değeri 3 olur.",
+      "secenekler": {
+        "a": "Fiziksel ve kimyasal değişim",
+        "b": "pH ölçeği",
+        "c": "Hâl değişimi için gereken ısı"
+      },
+      "dogru": "b",
+      "median_time_s": 30,
+      "ipucu": "Örneğin hangi kavramı açıkladığını düşün.",
+      "id": "s08.fen.u04.k08.orta.3",
+      "kaynak": "YZ taslağı (kazanım: F.8.4.4.4)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Eksik sözü seç. Oda sıcaklığında pH değeri 7 olan saf su ….",
+      "secenekler": {
+        "a": "nötrdür",
+        "b": "asidiktir",
+        "c": "baziktir"
+      },
+      "dogru": "a",
+      "median_time_s": 20,
+      "ipucu": "Özetteki ilk bilgiye bak.",
+      "id": "s08.fen.u04.k08.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: F.8.4.4.4)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Hangi örnek özetteki bilgiye uygundur?",
+      "secenekler": {
+        "a": "pH değerleri 3, 7 ve 9 olan üç çözeltiden en asidik olanın pH değeri 7 olur.",
+        "b": "pH değerleri 3, 7 ve 9 olan üç çözeltiden en asidik olanın pH değeri 9 olur.",
+        "c": "pH değerleri 3, 7 ve 9 olan üç çözeltiden en asidik olanın pH değeri 3 olur."
+      },
+      "dogru": "c",
+      "median_time_s": 20,
+      "ipucu": "Örnekteki sonucu hatırla.",
+      "id": "s08.fen.u04.k08.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: F.8.4.4.4)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.fen.u04.k08",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "GPT-6",
+  "olusturma": "2026-12-19T16:45:38.746415+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: F.8.4.4.4)",
+  "video": null
+}

@@ -1,0 +1,363 @@
+{
+  "schema_version": "1.0.0",
+  "sinif": 11,
+  "ders_id": "matematik",
+  "ders_adi": "Matematik",
+  "durum": "taslak_llm",
+  "program": {
+    "ad": "Matematik Dersi Öğretim Programı",
+    "kaynak_url": "https://tymm.meb.gov.tr/assets/pdf/matematik-dersi_20260819_143102_154.pdf"
+  },
+  "uniteler": [
+    {
+      "id": "s11.matematik.u01",
+      "sira": 1,
+      "ad": "İSTATİSTİKSEL ARAŞTIRMA SÜRECİ",
+      "konular": [
+        {
+          "id": "s11.matematik.u01.k01",
+          "ad": "İki nicel değişkenli veri ile çalışabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "MAT.11.1.1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s11.matematik.u01.k02",
+          "ad": "Başkaları tarafından oluşturulan iki nicel değişkenli verilerin ilişkililiğine dayalı istatistiksel sonuç veya yorumları tartışabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "MAT.11.1.2"
+          ],
+          "kazanim_indeksi": 1
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s11.matematik.u01.k01",
+          "to": "s11.matematik.u01.k02",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "MAT.11.1.1",
+          "metin": "İki nicel değişkenli veri ile çalışabilme"
+        },
+        {
+          "kod": "MAT.11.1.2",
+          "metin": "Başkaları tarafından oluşturulan iki nicel değişkenli verilerin ilişkililiğine dayalı istatistiksel sonuç veya yorumları tartışabilme"
+        }
+      ]
+    },
+    {
+      "id": "s11.matematik.u02",
+      "sira": 2,
+      "ad": "GEOMETRİK ŞEKİLLER",
+      "konular": [
+        {
+          "id": "s11.matematik.u02.k01",
+          "ad": "Üçgenlerde açı, benzerlik ve alan özelliklerinden yola çıkarak dörtgenlerin açı, kenar, köşegen, simetri ve alan özelliklerine ilişkin muhakeme yapabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "MAT.11.2.1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s11.matematik.u02.k02",
+          "ad": "Özel dörtgenlerin kenar, açı, köşegen ve simetri özelliklerinden hareketle aralarındaki ilişkileri yapılandırabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "MAT.11.2.2"
+          ],
+          "kazanim_indeksi": 1
+        },
+        {
+          "id": "s11.matematik.u02.k03",
+          "ad": "Çokgenleri içbükey veya dışbükey olarak sınıflandırabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "MAT.11.2.3"
+          ],
+          "kazanim_indeksi": 2
+        },
+        {
+          "id": "s11.matematik.u02.k04",
+          "ad": "Dışbükey çokgenlerin kenar, açı, köşegen, simetri ve alan özelliklerine dair çıkarım yapabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "MAT.11.2.4"
+          ],
+          "kazanim_indeksi": 3
+        },
+        {
+          "id": "s11.matematik.u02.k05",
+          "ad": "Çokgenlerin kenar, açı, köşegen, simetri ve alan özelliklerini içeren problemler çözebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "MAT.11.2.5"
+          ],
+          "kazanim_indeksi": 4
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s11.matematik.u02.k01",
+          "to": "s11.matematik.u02.k02",
+          "weight": 0.6
+        },
+        {
+          "from": "s11.matematik.u02.k02",
+          "to": "s11.matematik.u02.k03",
+          "weight": 0.6
+        },
+        {
+          "from": "s11.matematik.u02.k03",
+          "to": "s11.matematik.u02.k04",
+          "weight": 0.6
+        },
+        {
+          "from": "s11.matematik.u02.k04",
+          "to": "s11.matematik.u02.k05",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "MAT.11.2.1",
+          "metin": "Üçgenlerde açı, benzerlik ve alan özelliklerinden yola çıkarak dörtgenlerin açı, kenar, köşegen, simetri ve alan özelliklerine ilişkin muhakeme yapabilme"
+        },
+        {
+          "kod": "MAT.11.2.2",
+          "metin": "Özel dörtgenlerin kenar, açı, köşegen ve simetri özelliklerinden hareketle aralarındaki ilişkileri yapılandırabilme"
+        },
+        {
+          "kod": "MAT.11.2.3",
+          "metin": "Çokgenleri içbükey veya dışbükey olarak sınıflandırabilme"
+        },
+        {
+          "kod": "MAT.11.2.4",
+          "metin": "Dışbükey çokgenlerin kenar, açı, köşegen, simetri ve alan özelliklerine dair çıkarım yapabilme"
+        },
+        {
+          "kod": "MAT.11.2.5",
+          "metin": "Çokgenlerin kenar, açı, köşegen, simetri ve alan özelliklerini içeren problemler çözebilme"
+        }
+      ]
+    },
+    {
+      "id": "s11.matematik.u03",
+      "sira": 3,
+      "ad": "NİCELİKLER VE DEĞİŞİMLER (1)",
+      "konular": [
+        {
+          "id": "s11.matematik.u03.k01",
+          "ad": "Trigonometrik fonksiyonlarla ifade edilebilen denklemleri içeren problemleri çözebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "MAT.11.3.2"
+          ],
+          "kazanim_indeksi": 0
+        }
+      ],
+      "onkosullar": [],
+      "kazanimlar": [
+        {
+          "kod": "MAT.11.3.2",
+          "metin": "Trigonometrik fonksiyonlarla ifade edilebilen denklemleri içeren problemleri çözebilme"
+        }
+      ]
+    },
+    {
+      "id": "s11.matematik.u04",
+      "sira": 4,
+      "ad": "NİCELİKLER VE DEĞİŞİMLER (2)",
+      "konular": [
+        {
+          "id": "s11.matematik.u04.k01",
+          "ad": "Gerçek sayılarda f(x) = ax (a > 0, a ≠ 1) şeklinde tanımlı üstel referans fonksiyonun nitel özellikleri ile bu fonksiyondan türetilen [g(x) = k ∙ f (mx ± r) ± s (k, m, r, s ∈ ℝ, k ≠ 0, m ≠ 0)] üstel fonksiyonların nitel özelliklerine ilişkin matematiksel muhakeme yapabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "MAT.11.3.3"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s11.matematik.u04.k02",
+          "ad": "Üstel fonksiyonların ters fonksiyonlarını inceleyerek logaritmik fonksiyona dair çıkarım yapabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "MAT.11.3.4"
+          ],
+          "kazanim_indeksi": 1
+        },
+        {
+          "id": "s11.matematik.u04.k03",
+          "ad": "Gerçek yaşam durumlarında üstel ve logaritmik fonksiyonlarla ifade edilen denklem ve eşitsizlikleri içeren problemler çözebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "MAT.11.3.6"
+          ],
+          "kazanim_indeksi": 2
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s11.matematik.u04.k01",
+          "to": "s11.matematik.u04.k02",
+          "weight": 0.6
+        },
+        {
+          "from": "s11.matematik.u04.k02",
+          "to": "s11.matematik.u04.k03",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "MAT.11.3.3",
+          "metin": "Gerçek sayılarda f(x) = ax (a > 0, a ≠ 1) şeklinde tanımlı üstel referans fonksiyonun nitel özellikleri ile bu fonksiyondan türetilen [g(x) = k ∙ f (mx ± r) ± s (k, m, r, s ∈ ℝ, k ≠ 0, m ≠ 0)] üstel fonksiyonların nitel özelliklerine ilişkin matematiksel muhakeme yapabilme"
+        },
+        {
+          "kod": "MAT.11.3.4",
+          "metin": "Üstel fonksiyonların ters fonksiyonlarını inceleyerek logaritmik fonksiyona dair çıkarım yapabilme"
+        },
+        {
+          "kod": "MAT.11.3.6",
+          "metin": "Gerçek yaşam durumlarında üstel ve logaritmik fonksiyonlarla ifade edilen denklem ve eşitsizlikleri içeren problemler çözebilme"
+        }
+      ]
+    },
+    {
+      "id": "s11.matematik.u05",
+      "sira": 5,
+      "ad": "NİCELİKLER VE DEĞİŞİMLER (3)",
+      "konular": [
+        {
+          "id": "s11.matematik.u05.k01",
+          "ad": "Fonksiyonların bileşkelerine ilişkin muhakeme yapabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "MAT.11.3.7"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s11.matematik.u05.k02",
+          "ad": "Fonksiyonlarda dört işlem özelliklerini yorumlayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "MAT.11.3.8"
+          ],
+          "kazanim_indeksi": 1
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s11.matematik.u05.k01",
+          "to": "s11.matematik.u05.k02",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "MAT.11.3.7",
+          "metin": "Fonksiyonların bileşkelerine ilişkin muhakeme yapabilme"
+        },
+        {
+          "kod": "MAT.11.3.8",
+          "metin": "Fonksiyonlarda dört işlem özelliklerini yorumlayabilme"
+        }
+      ]
+    }
+  ],
+  "dis_onkosullar": [
+    {
+      "from": "s10.matematik.u02.k01",
+      "to": "s11.matematik.u01.k01",
+      "weight": 0.65
+    }
+  ],
+  "zorunlu": false,
+  "not": "PDF metniyle eşleştirilen taslak. Konu sırası ve kapsamı öğretmen incelemesi bekliyor."
+}

@@ -1,0 +1,84 @@
+{
+  "ozet": "Temizlik ürünleri birbirine karıştırıldığında tehlikeli gazlar oluşabilir. Etiketsiz bir temizlik ürünü gören çocuk en güvenli davranış olarak uzak durup yetişkine haber verir.",
+  "sorular": [
+    {
+      "soru": "Boşluğu hangi ifade tamamlar? Etiketsiz bir temizlik ürünü gören çocuk en güvenli davranış olarak ….",
+      "secenekler": {
+        "a": "uzak durup yetişkine haber verir",
+        "b": "kendi başına kullanır",
+        "c": "kokusunu inceler"
+      },
+      "dogru": "a",
+      "median_time_s": 35,
+      "ipucu": "Önce verilen durumu incele. Konu: Temizlik ürünlerinde güvenlik.",
+      "id": "s08.fen.u04.k10.orta.1",
+      "kaynak": "YZ taslağı (kazanım: F.8.4.4.6)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Hangi ifade doğrudur?",
+      "secenekler": {
+        "a": "Temizlik ürünleri birbirine karıştırıldığında tehlikeli gazlar asla oluşmaz.",
+        "b": "Temizlik ürünleri birbirine karıştırıldığında tehlikeli gazlar yok olmak zorundadır.",
+        "c": "Temizlik ürünleri birbirine karıştırıldığında tehlikeli gazlar oluşabilir."
+      },
+      "dogru": "c",
+      "median_time_s": 30,
+      "ipucu": "Seçeneklerde değişen sözcüğe dikkat et.",
+      "id": "s08.fen.u04.k10.orta.2",
+      "kaynak": "YZ taslağı (kazanım: F.8.4.4.6)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bu örnek en çok hangi başlıkla ilgilidir? Etiketsiz bir temizlik ürünü gören çocuk en güvenli davranış olarak uzak durup yetişkine haber verir.",
+      "secenekler": {
+        "a": "Temizlik ürünlerinde güvenlik",
+        "b": "Buharlaşma ve soğuma",
+        "c": "Hâl değişimi için gereken ısı"
+      },
+      "dogru": "a",
+      "median_time_s": 30,
+      "ipucu": "Örneğin hangi kavramı açıkladığını düşün.",
+      "id": "s08.fen.u04.k10.orta.3",
+      "kaynak": "YZ taslağı (kazanım: F.8.4.4.6)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Eksik sözü seç. Temizlik ürünleri birbirine karıştırıldığında tehlikeli gazlar ….",
+      "secenekler": {
+        "a": "yok olmak zorundadır",
+        "b": "asla oluşmaz",
+        "c": "oluşabilir"
+      },
+      "dogru": "c",
+      "median_time_s": 20,
+      "ipucu": "Özetteki ilk bilgiye bak.",
+      "id": "s08.fen.u04.k10.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: F.8.4.4.6)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Hangi örnek özetteki bilgiye uygundur?",
+      "secenekler": {
+        "a": "Etiketsiz bir temizlik ürünü gören çocuk en güvenli davranış olarak kokusunu inceler.",
+        "b": "Etiketsiz bir temizlik ürünü gören çocuk en güvenli davranış olarak kendi başına kullanır.",
+        "c": "Etiketsiz bir temizlik ürünü gören çocuk en güvenli davranış olarak uzak durup yetişkine haber verir."
+      },
+      "dogru": "c",
+      "median_time_s": 20,
+      "ipucu": "Örnekteki sonucu hatırla.",
+      "id": "s08.fen.u04.k10.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: F.8.4.4.6)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.fen.u04.k10",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "GPT-6",
+  "olusturma": "2026-12-19T16:45:38.749635+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: F.8.4.4.6)",
+  "video": null
+}

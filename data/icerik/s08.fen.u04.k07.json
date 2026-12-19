@@ -1,0 +1,84 @@
+{
+  "ozet": "Ortamın asitliğine göre renk değiştiren maddelere ayraç denir. Mor lahana suyunun farklı ortamlarda farklı renk alması onun ayraç olarak kullanılabileceğini gösterir.",
+  "sorular": [
+    {
+      "soru": "Boşluğu hangi ifade tamamlar? Mor lahana suyunun farklı ortamlarda farklı renk alması onun … gösterir.",
+      "secenekler": {
+        "a": "mutlaka nötr olduğunu",
+        "b": "elektrik ürettiğini",
+        "c": "ayraç olarak kullanılabileceğini"
+      },
+      "dogru": "c",
+      "median_time_s": 35,
+      "ipucu": "Önce verilen durumu incele. Konu: Doğal ayraçlar.",
+      "id": "s08.fen.u04.k07.orta.1",
+      "kaynak": "YZ taslağı (kazanım: F.8.4.4.3)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Hangi ifade doğrudur?",
+      "secenekler": {
+        "a": "Ortamın asitliğine göre renk değiştiren maddelere yalıtkan denir.",
+        "b": "Ortamın asitliğine göre renk değiştiren maddelere ayraç denir.",
+        "c": "Ortamın asitliğine göre renk değiştiren maddelere iletken denir."
+      },
+      "dogru": "b",
+      "median_time_s": 30,
+      "ipucu": "Seçeneklerde değişen sözcüğe dikkat et.",
+      "id": "s08.fen.u04.k07.orta.2",
+      "kaynak": "YZ taslağı (kazanım: F.8.4.4.3)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bu örnek en çok hangi başlıkla ilgilidir? Mor lahana suyunun farklı ortamlarda farklı renk alması onun ayraç olarak kullanılabileceğini gösterir.",
+      "secenekler": {
+        "a": "Asitlerin yüzeylere etkisi",
+        "b": "Günlük hayatta asit ve baz",
+        "c": "Doğal ayraçlar"
+      },
+      "dogru": "c",
+      "median_time_s": 30,
+      "ipucu": "Örneğin hangi kavramı açıkladığını düşün.",
+      "id": "s08.fen.u04.k07.orta.3",
+      "kaynak": "YZ taslağı (kazanım: F.8.4.4.3)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Eksik sözü seç. Ortamın asitliğine göre renk değiştiren maddelere … denir.",
+      "secenekler": {
+        "a": "yalıtkan",
+        "b": "ayraç",
+        "c": "iletken"
+      },
+      "dogru": "b",
+      "median_time_s": 20,
+      "ipucu": "Özetteki ilk bilgiye bak.",
+      "id": "s08.fen.u04.k07.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: F.8.4.4.3)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Hangi örnek özetteki bilgiye uygundur?",
+      "secenekler": {
+        "a": "Mor lahana suyunun farklı ortamlarda farklı renk alması onun mutlaka nötr olduğunu gösterir.",
+        "b": "Mor lahana suyunun farklı ortamlarda farklı renk alması onun ayraç olarak kullanılabileceğini gösterir.",
+        "c": "Mor lahana suyunun farklı ortamlarda farklı renk alması onun elektrik ürettiğini gösterir."
+      },
+      "dogru": "b",
+      "median_time_s": 20,
+      "ipucu": "Örnekteki sonucu hatırla.",
+      "id": "s08.fen.u04.k07.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: F.8.4.4.3)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.fen.u04.k07",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "GPT-6",
+  "olusturma": "2026-12-19T16:45:38.745397+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: F.8.4.4.3)",
+  "video": null
+}

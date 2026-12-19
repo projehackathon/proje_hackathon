@@ -1,0 +1,483 @@
+{
+  "schema_version": "1.0.0",
+  "sinif": 10,
+  "ders_id": "biyoloji",
+  "ders_adi": "Biyoloji",
+  "durum": "taslak_llm",
+  "program": {
+    "ad": "Biyoloji Dersi Öğretim Programı",
+    "kaynak_url": "https://tymm.meb.gov.tr/assets/pdf/biyoloji-dersi_20260819_142444_074.pdf"
+  },
+  "uniteler": [
+    {
+      "id": "s10.biyoloji.u01",
+      "sira": 1,
+      "ad": "ENERJİ",
+      "konular": [
+        {
+          "id": "s10.biyoloji.u01.k01",
+          "ad": "Canlıların yaşamına devam edebilmesi için enerjinin gerekliliğini sorgulayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "BİY.10.1.1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s10.biyoloji.u01.k02",
+          "ad": "Fotosentez reaksiyonlarıyla ilgili bilimsel model oluşturabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "BİY.10.1.2"
+          ],
+          "kazanim_indeksi": 1
+        },
+        {
+          "id": "s10.biyoloji.u01.k03",
+          "ad": "Fotosentezde kullanılan ve üretilen maddelerle ilgili deney yapabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "BİY.10.1.3"
+          ],
+          "kazanim_indeksi": 2
+        },
+        {
+          "id": "s10.biyoloji.u01.k04",
+          "ad": "Kemosentez hakkında bilgi toplayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "BİY.10.1.4"
+          ],
+          "kazanim_indeksi": 3
+        },
+        {
+          "id": "s10.biyoloji.u01.k05",
+          "ad": "Canlılarda sindirim çeşitlerini ve yapılarını sınıflandırabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "BİY.10.1.5"
+          ],
+          "kazanim_indeksi": 4
+        },
+        {
+          "id": "s10.biyoloji.u01.k06",
+          "ad": "İnsanda enerji eldesi için sindirim, emilim ve taşıma süreçlerinin gerekliliği ile ilgili bilimsel çıkarım yapabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "BİY.10.1.6"
+          ],
+          "kazanim_indeksi": 5
+        },
+        {
+          "id": "s10.biyoloji.u01.k07",
+          "ad": "Hücresel solunum reaksiyonlarıyla ilgili bilimsel model oluşturabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "BİY.10.1.7"
+          ],
+          "kazanim_indeksi": 6
+        },
+        {
+          "id": "s10.biyoloji.u01.k08",
+          "ad": "Farklı besin gruplarından enerji eldesi süreçlerini karşılaştırabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "BİY.10.1.8"
+          ],
+          "kazanim_indeksi": 7
+        },
+        {
+          "id": "s10.biyoloji.u01.k09",
+          "ad": "Fermantasyon ile ilgili deney yapabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "BİY.10.1.9"
+          ],
+          "kazanim_indeksi": 8
+        },
+        {
+          "id": "s10.biyoloji.u01.k10",
+          "ad": "Besinlerden elde edilen enerjinin canlının metabolik süreçlerine katkısı ile ilgili bilimsel çıkarım yapabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "BİY.10.1.10"
+          ],
+          "kazanim_indeksi": 9
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s10.biyoloji.u01.k01",
+          "to": "s10.biyoloji.u01.k02",
+          "weight": 0.6
+        },
+        {
+          "from": "s10.biyoloji.u01.k02",
+          "to": "s10.biyoloji.u01.k03",
+          "weight": 0.6
+        },
+        {
+          "from": "s10.biyoloji.u01.k03",
+          "to": "s10.biyoloji.u01.k04",
+          "weight": 0.6
+        },
+        {
+          "from": "s10.biyoloji.u01.k04",
+          "to": "s10.biyoloji.u01.k05",
+          "weight": 0.6
+        },
+        {
+          "from": "s10.biyoloji.u01.k05",
+          "to": "s10.biyoloji.u01.k06",
+          "weight": 0.6
+        },
+        {
+          "from": "s10.biyoloji.u01.k06",
+          "to": "s10.biyoloji.u01.k07",
+          "weight": 0.6
+        },
+        {
+          "from": "s10.biyoloji.u01.k07",
+          "to": "s10.biyoloji.u01.k08",
+          "weight": 0.6
+        },
+        {
+          "from": "s10.biyoloji.u01.k08",
+          "to": "s10.biyoloji.u01.k09",
+          "weight": 0.6
+        },
+        {
+          "from": "s10.biyoloji.u01.k09",
+          "to": "s10.biyoloji.u01.k10",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "BİY.10.1.1",
+          "metin": "Canlıların yaşamına devam edebilmesi için enerjinin gerekliliğini sorgulayabilme"
+        },
+        {
+          "kod": "BİY.10.1.2",
+          "metin": "Fotosentez reaksiyonlarıyla ilgili bilimsel model oluşturabilme"
+        },
+        {
+          "kod": "BİY.10.1.3",
+          "metin": "Fotosentezde kullanılan ve üretilen maddelerle ilgili deney yapabilme"
+        },
+        {
+          "kod": "BİY.10.1.4",
+          "metin": "Kemosentez hakkında bilgi toplayabilme"
+        },
+        {
+          "kod": "BİY.10.1.5",
+          "metin": "Canlılarda sindirim çeşitlerini ve yapılarını sınıflandırabilme"
+        },
+        {
+          "kod": "BİY.10.1.6",
+          "metin": "İnsanda enerji eldesi için sindirim, emilim ve taşıma süreçlerinin gerekliliği ile ilgili bilimsel çıkarım yapabilme"
+        },
+        {
+          "kod": "BİY.10.1.7",
+          "metin": "Hücresel solunum reaksiyonlarıyla ilgili bilimsel model oluşturabilme"
+        },
+        {
+          "kod": "BİY.10.1.8",
+          "metin": "Farklı besin gruplarından enerji eldesi süreçlerini karşılaştırabilme"
+        },
+        {
+          "kod": "BİY.10.1.9",
+          "metin": "Fermantasyon ile ilgili deney yapabilme"
+        },
+        {
+          "kod": "BİY.10.1.10",
+          "metin": "Besinlerden elde edilen enerjinin canlının metabolik süreçlerine katkısı ile ilgili bilimsel çıkarım yapabilme"
+        }
+      ]
+    },
+    {
+      "id": "s10.biyoloji.u02",
+      "sira": 2,
+      "ad": "EKOLOJİ",
+      "konular": [
+        {
+          "id": "s10.biyoloji.u02.k01",
+          "ad": "Ekosistemin cansız ve canlı bileşenleri arasındaki ilişkileri çözümleyebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "BİY.10.2.1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s10.biyoloji.u02.k02",
+          "ad": "Komünitelerde ve popülasyonlarda görülen etkileşimleri ve değişimleri sorgulayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "BİY.10.2.2"
+          ],
+          "kazanim_indeksi": 1
+        },
+        {
+          "id": "s10.biyoloji.u02.k03",
+          "ad": "Ekosistemdeki enerji akışıyla ilgili tümevarımsal akıl yürütebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "BİY.10.2.3"
+          ],
+          "kazanim_indeksi": 2
+        },
+        {
+          "id": "s10.biyoloji.u02.k04",
+          "ad": "Madde döngüleri ile ilgili bilimsel model oluşturabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "BİY.10.2.4"
+          ],
+          "kazanim_indeksi": 3
+        },
+        {
+          "id": "s10.biyoloji.u02.k05",
+          "ad": "Ekolojik sürdürülebilirliğin önemini yorumlayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "BİY.10.2.5"
+          ],
+          "kazanim_indeksi": 4
+        },
+        {
+          "id": "s10.biyoloji.u02.k06",
+          "ad": "Çevresinde sürdürülebilirliği kısıtlayan durumlarla ilgili gözleme dayalı tahmin yapabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "BİY.10.2.6"
+          ],
+          "kazanim_indeksi": 5
+        },
+        {
+          "id": "s10.biyoloji.u02.k07",
+          "ad": "Ekolojik ayak izini küçültebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "BİY.10.2.7"
+          ],
+          "kazanim_indeksi": 6
+        },
+        {
+          "id": "s10.biyoloji.u02.k08",
+          "ad": "Doğal kaynakların ve biyoçeşitliliğin korunması için alınan önlemleri sorgulayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "BİY.10.2.8"
+          ],
+          "kazanim_indeksi": 7
+        },
+        {
+          "id": "s10.biyoloji.u02.k09",
+          "ad": "Çevresinde atık yönetimi konusunda yapılan çalışmalarla ilgili bilgi toplayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "BİY.10.2.9"
+          ],
+          "kazanim_indeksi": 8
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s10.biyoloji.u02.k01",
+          "to": "s10.biyoloji.u02.k02",
+          "weight": 0.6
+        },
+        {
+          "from": "s10.biyoloji.u02.k02",
+          "to": "s10.biyoloji.u02.k03",
+          "weight": 0.6
+        },
+        {
+          "from": "s10.biyoloji.u02.k03",
+          "to": "s10.biyoloji.u02.k04",
+          "weight": 0.6
+        },
+        {
+          "from": "s10.biyoloji.u02.k04",
+          "to": "s10.biyoloji.u02.k05",
+          "weight": 0.6
+        },
+        {
+          "from": "s10.biyoloji.u02.k05",
+          "to": "s10.biyoloji.u02.k06",
+          "weight": 0.6
+        },
+        {
+          "from": "s10.biyoloji.u02.k06",
+          "to": "s10.biyoloji.u02.k07",
+          "weight": 0.6
+        },
+        {
+          "from": "s10.biyoloji.u02.k07",
+          "to": "s10.biyoloji.u02.k08",
+          "weight": 0.6
+        },
+        {
+          "from": "s10.biyoloji.u02.k08",
+          "to": "s10.biyoloji.u02.k09",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "BİY.10.2.1",
+          "metin": "Ekosistemin cansız ve canlı bileşenleri arasındaki ilişkileri çözümleyebilme"
+        },
+        {
+          "kod": "BİY.10.2.2",
+          "metin": "Komünitelerde ve popülasyonlarda görülen etkileşimleri ve değişimleri sorgulayabilme"
+        },
+        {
+          "kod": "BİY.10.2.3",
+          "metin": "Ekosistemdeki enerji akışıyla ilgili tümevarımsal akıl yürütebilme"
+        },
+        {
+          "kod": "BİY.10.2.4",
+          "metin": "Madde döngüleri ile ilgili bilimsel model oluşturabilme"
+        },
+        {
+          "kod": "BİY.10.2.5",
+          "metin": "Ekolojik sürdürülebilirliğin önemini yorumlayabilme"
+        },
+        {
+          "kod": "BİY.10.2.6",
+          "metin": "Çevresinde sürdürülebilirliği kısıtlayan durumlarla ilgili gözleme dayalı tahmin yapabilme"
+        },
+        {
+          "kod": "BİY.10.2.7",
+          "metin": "Ekolojik ayak izini küçültebilme"
+        },
+        {
+          "kod": "BİY.10.2.8",
+          "metin": "Doğal kaynakların ve biyoçeşitliliğin korunması için alınan önlemleri sorgulayabilme"
+        },
+        {
+          "kod": "BİY.10.2.9",
+          "metin": "Çevresinde atık yönetimi konusunda yapılan çalışmalarla ilgili bilgi toplayabilme"
+        }
+      ]
+    }
+  ],
+  "dis_onkosullar": [],
+  "not": "PDF metniyle eşleştirilen taslak. Konu sırası ve kapsamı öğretmen incelemesi bekliyor."
+}

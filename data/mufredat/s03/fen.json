@@ -1,0 +1,543 @@
+{
+  "schema_version": "1.0.0",
+  "sinif": 3,
+  "ders_id": "fen",
+  "ders_adi": "Fen Bilimleri",
+  "durum": "taslak_llm",
+  "program": {
+    "ad": "Fen Bilimleri Dersi Öğretim Programı",
+    "kaynak_url": "https://tymm.meb.gov.tr/assets/pdf/fen-bilimleri-dersi_20260902_111309_119.pdf"
+  },
+  "uniteler": [
+    {
+      "id": "s03.fen.u01",
+      "sira": 1,
+      "ad": "BİLİMSEL KEŞİF YOLCULUĞU",
+      "konular": [
+        {
+          "id": "s03.fen.u01.k01",
+          "ad": "Bilimsel bilgiye ulaşma yollarını sorgulayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "FB.3.1.1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s03.fen.u01.k02",
+          "ad": "Bilim insanlarının özelliklerini genelleyebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "FB.3.1.2"
+          ],
+          "kazanim_indeksi": 1
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s03.fen.u01.k01",
+          "to": "s03.fen.u01.k02",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "FB.3.1.1",
+          "metin": "Bilimsel bilgiye ulaşma yollarını sorgulayabilme"
+        },
+        {
+          "kod": "FB.3.1.2",
+          "metin": "Bilim insanlarının özelliklerini genelleyebilme"
+        }
+      ]
+    },
+    {
+      "id": "s03.fen.u02",
+      "sira": 2,
+      "ad": "CANLILAR DÜNYASINA YOLCULUK",
+      "konular": [
+        {
+          "id": "s03.fen.u02.k01",
+          "ad": "Canlıları; mikroskopla görülebilen canlılar, mantarlar, bitkiler ve hayvanlar olarak sınıflandırabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "FB.3.2.1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s03.fen.u02.k02",
+          "ad": "Canlıların çevrelerini farklı yollarla algılamaları konusunda bilimsel çıkarım yapabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "FB.3.2.2"
+          ],
+          "kazanim_indeksi": 1
+        },
+        {
+          "id": "s03.fen.u02.k03",
+          "ad": "Canlıların yaşam döngülerini açıklamada tümevarımsal akıl yürütebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "FB.3.2.3"
+          ],
+          "kazanim_indeksi": 2
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s03.fen.u02.k01",
+          "to": "s03.fen.u02.k02",
+          "weight": 0.6
+        },
+        {
+          "from": "s03.fen.u02.k02",
+          "to": "s03.fen.u02.k03",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "FB.3.2.1",
+          "metin": "Canlıları; mikroskopla görülebilen canlılar, mantarlar, bitkiler ve hayvanlar olarak sınıflandırabilme"
+        },
+        {
+          "kod": "FB.3.2.2",
+          "metin": "Canlıların çevrelerini farklı yollarla algılamaları konusunda bilimsel çıkarım yapabilme"
+        },
+        {
+          "kod": "FB.3.2.3",
+          "metin": "Canlıların yaşam döngülerini açıklamada tümevarımsal akıl yürütebilme"
+        }
+      ]
+    },
+    {
+      "id": "s03.fen.u03",
+      "sira": 3,
+      "ad": "YER BİLİMCİLER İŞ BAŞINDA",
+      "konular": [
+        {
+          "id": "s03.fen.u03.k01",
+          "ad": "Kayaçlar, madenler ve mineraller ile ilgili tümdengelimsel akıl yürütebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "FB.3.3.1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s03.fen.u03.k02",
+          "ad": "Fosil oluşumu ile ilgili bilgileri sentezleyebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "FB.3.3.2"
+          ],
+          "kazanim_indeksi": 1
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s03.fen.u03.k01",
+          "to": "s03.fen.u03.k02",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "FB.3.3.1",
+          "metin": "Kayaçlar, madenler ve mineraller ile ilgili tümdengelimsel akıl yürütebilme"
+        },
+        {
+          "kod": "FB.3.3.2",
+          "metin": "Fosil oluşumu ile ilgili bilgileri sentezleyebilme"
+        }
+      ]
+    },
+    {
+      "id": "s03.fen.u04",
+      "sira": 4,
+      "ad": "MADDEYİ TANIYALIM, KARIŞTIRIP AYIRALIM",
+      "konular": [
+        {
+          "id": "s03.fen.u04.k01",
+          "ad": "Çevresindeki maddeleri hâllerine göre sınıflandırabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "FB.3.4.1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s03.fen.u04.k02",
+          "ad": "Günlük yaşamda karşılaştığı karışımların ayrılmasında kullanılabilecek uygun yöntemleri kullanarak deney yapabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "FB.3.4.2"
+          ],
+          "kazanim_indeksi": 1
+        },
+        {
+          "id": "s03.fen.u04.k03",
+          "ad": "Atıkların ayrıştırılmasına ilişkin problem çözebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "FB.3.4.3"
+          ],
+          "kazanim_indeksi": 2
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s03.fen.u04.k01",
+          "to": "s03.fen.u04.k02",
+          "weight": 0.6
+        },
+        {
+          "from": "s03.fen.u04.k02",
+          "to": "s03.fen.u04.k03",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "FB.3.4.1",
+          "metin": "Çevresindeki maddeleri hâllerine göre sınıflandırabilme"
+        },
+        {
+          "kod": "FB.3.4.2",
+          "metin": "Günlük yaşamda karşılaştığı karışımların ayrılmasında kullanılabilecek uygun yöntemleri kullanarak deney yapabilme"
+        },
+        {
+          "kod": "FB.3.4.3",
+          "metin": "Atıkların ayrıştırılmasına ilişkin problem çözebilme"
+        }
+      ]
+    },
+    {
+      "id": "s03.fen.u05",
+      "sira": 5,
+      "ad": "HAREKETİ KEŞFEDİYORUM",
+      "konular": [
+        {
+          "id": "s03.fen.u05.k01",
+          "ad": "Varlıkların hareket durumlarını gözleme dayalı tahmin edebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "FB.3.5.1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s03.fen.u05.k02",
+          "ad": "Kuvvetin varlıklar üzerindeki etkilerini bilimsel gözleme dayalı tahmin edebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "FB.3.5.2"
+          ],
+          "kazanim_indeksi": 1
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s03.fen.u05.k01",
+          "to": "s03.fen.u05.k02",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "FB.3.5.1",
+          "metin": "Varlıkların hareket durumlarını gözleme dayalı tahmin edebilme"
+        },
+        {
+          "kod": "FB.3.5.2",
+          "metin": "Kuvvetin varlıklar üzerindeki etkilerini bilimsel gözleme dayalı tahmin edebilme"
+        }
+      ]
+    },
+    {
+      "id": "s03.fen.u06",
+      "sira": 6,
+      "ad": "YAŞAMIMIZI KOLAYLAŞTIRAN ELEKTRİK",
+      "konular": [
+        {
+          "id": "s03.fen.u06.k01",
+          "ad": "Bazı araç gerecin elektrikli olduğuna ilişkin bilimsel çıkarım yapabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "FB.3.6.1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s03.fen.u06.k02",
+          "ad": "Elektrikli araç gerecin güvenli kullanımı ile ilgili eleştirel düşünebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "FB.3.6.2"
+          ],
+          "kazanim_indeksi": 1
+        },
+        {
+          "id": "s03.fen.u06.k03",
+          "ad": "Elektriği tasarruflu kullanma konusunda bilimsel veriye dayalı tahmin edebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "FB.3.6.3"
+          ],
+          "kazanim_indeksi": 2
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s03.fen.u06.k01",
+          "to": "s03.fen.u06.k02",
+          "weight": 0.6
+        },
+        {
+          "from": "s03.fen.u06.k02",
+          "to": "s03.fen.u06.k03",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "FB.3.6.1",
+          "metin": "Bazı araç gerecin elektrikli olduğuna ilişkin bilimsel çıkarım yapabilme"
+        },
+        {
+          "kod": "FB.3.6.2",
+          "metin": "Elektrikli araç gerecin güvenli kullanımı ile ilgili eleştirel düşünebilme"
+        },
+        {
+          "kod": "FB.3.6.3",
+          "metin": "Elektriği tasarruflu kullanma konusunda bilimsel veriye dayalı tahmin edebilme"
+        }
+      ]
+    },
+    {
+      "id": "s03.fen.u07",
+      "sira": 7,
+      "ad": "TOPRAĞI TANIYORUM, TARIMI KEŞFEDİYORUM",
+      "konular": [
+        {
+          "id": "s03.fen.u07.k01",
+          "ad": "Toprak oluşumunu ve yapısını bilimsel olarak gözlemleyebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "FB.3.7.1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s03.fen.u07.k02",
+          "ad": "Bir bitkinin yetişmesi için gerekenleri genelleyebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "FB.3.7.2"
+          ],
+          "kazanim_indeksi": 1
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s03.fen.u07.k01",
+          "to": "s03.fen.u07.k02",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "FB.3.7.1",
+          "metin": "Toprak oluşumunu ve yapısını bilimsel olarak gözlemleyebilme"
+        },
+        {
+          "kod": "FB.3.7.2",
+          "metin": "Bir bitkinin yetişmesi için gerekenleri genelleyebilme"
+        }
+      ]
+    },
+    {
+      "id": "s03.fen.u08",
+      "sira": 8,
+      "ad": "CANLILARIN YAŞAM ALANLARINA YOLCULUK",
+      "konular": [
+        {
+          "id": "s03.fen.u08.k01",
+          "ad": "Canlıların yaşam alanlarının özelliklerini belirlemeye yönelik kanıt kullanabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "FB.3.8.1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s03.fen.u08.k02",
+          "ad": "Yaşam alanındaki canlı çeşitliliğini operasyonel olarak tanımlayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "FB.3.8.2"
+          ],
+          "kazanim_indeksi": 1
+        },
+        {
+          "id": "s03.fen.u08.k03",
+          "ad": "Yaşam alanlarının korunması için yapılacakları sorgulayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "FB.3.8.3"
+          ],
+          "kazanim_indeksi": 2
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s03.fen.u08.k01",
+          "to": "s03.fen.u08.k02",
+          "weight": 0.6
+        },
+        {
+          "from": "s03.fen.u08.k02",
+          "to": "s03.fen.u08.k03",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "FB.3.8.1",
+          "metin": "Canlıların yaşam alanlarının özelliklerini belirlemeye yönelik kanıt kullanabilme"
+        },
+        {
+          "kod": "FB.3.8.2",
+          "metin": "Yaşam alanındaki canlı çeşitliliğini operasyonel olarak tanımlayabilme"
+        },
+        {
+          "kod": "FB.3.8.3",
+          "metin": "Yaşam alanlarının korunması için yapılacakları sorgulayabilme"
+        }
+      ]
+    }
+  ],
+  "dis_onkosullar": [],
+  "not": "PDF metniyle eşleştirilen taslak. Konu sırası ve kapsamı öğretmen incelemesi bekliyor."
+}

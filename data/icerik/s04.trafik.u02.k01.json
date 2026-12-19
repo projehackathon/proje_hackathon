@@ -1,0 +1,84 @@
+{
+  "ozet": "Tren raylar üzerinde gider. Bir demir yolu aracıdır. İki kıyı arasında suda yolculuk için vapur seçilir.",
+  "sorular": [
+    {
+      "soru": "Boşluğu hangi ifade tamamlar? İki kıyı arasında suda yolculuk için … seçilir.",
+      "secenekler": {
+        "a": "vapur",
+        "b": "tren",
+        "c": "kamyon"
+      },
+      "dogru": "a",
+      "median_time_s": 35,
+      "ipucu": "Önce verilen durumu incele. Konu: Ulaşım türleri.",
+      "id": "s04.trafik.u02.k01.orta.1",
+      "kaynak": "YZ taslağı (kazanım: TG.4.2.1)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Hangi ifade doğrudur?",
+      "secenekler": {
+        "a": "Tren raylar üzerinde gider. Bir deniz yolu aracıdır.",
+        "b": "Tren raylar üzerinde gider. Bir hava yolu aracıdır.",
+        "c": "Tren raylar üzerinde gider. Bir demir yolu aracıdır."
+      },
+      "dogru": "c",
+      "median_time_s": 30,
+      "ipucu": "Seçeneklerde değişen sözcüğe dikkat et.",
+      "id": "s04.trafik.u02.k01.orta.2",
+      "kaynak": "YZ taslağı (kazanım: TG.4.2.1)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bu örnek en çok hangi başlıkla ilgilidir? İki kıyı arasında suda yolculuk için vapur seçilir.",
+      "secenekler": {
+        "a": "Ulaşım türleri",
+        "b": "Tehlikeyi fark etme",
+        "c": "Acil araçlar"
+      },
+      "dogru": "a",
+      "median_time_s": 30,
+      "ipucu": "Örneğin hangi kavramı açıkladığını düşün.",
+      "id": "s04.trafik.u02.k01.orta.3",
+      "kaynak": "YZ taslağı (kazanım: TG.4.2.1)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Eksik sözü seç. Tren raylar üzerinde gider. Bir … aracıdır.",
+      "secenekler": {
+        "a": "hava yolu",
+        "b": "demir yolu",
+        "c": "deniz yolu"
+      },
+      "dogru": "b",
+      "median_time_s": 20,
+      "ipucu": "Özetteki ilk bilgiye bak.",
+      "id": "s04.trafik.u02.k01.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: TG.4.2.1)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Hangi örnek özetteki bilgiye uygundur?",
+      "secenekler": {
+        "a": "İki kıyı arasında suda yolculuk için tren seçilir.",
+        "b": "İki kıyı arasında suda yolculuk için vapur seçilir.",
+        "c": "İki kıyı arasında suda yolculuk için kamyon seçilir."
+      },
+      "dogru": "b",
+      "median_time_s": 20,
+      "ipucu": "Örnekteki sonucu hatırla.",
+      "id": "s04.trafik.u02.k01.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: TG.4.2.1)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s04.trafik.u02.k01",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "GPT-6",
+  "olusturma": "2026-12-19T16:45:38.806455+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: TG.4.2.1)",
+  "video": null
+}

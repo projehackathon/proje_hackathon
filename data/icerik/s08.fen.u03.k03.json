@@ -31,6 +31,20 @@
       "dogru": "a",
       "ipucu": "Kuvvet aynı, yüzey küçülürse basınca ne olur?",
       "kaynak": "Ekip tarafından yazıldı (örnek)"
+    },
+    {
+      "id": "q_k03_3",
+      "soru": "60 N ağırlığındaki bir sandık 2 m² yüzeye düzgün basıyor. Basınç kaç Pa olur?",
+      "zorluk": "orta",
+      "median_time_s": 30,
+      "secenekler": {
+        "a": "120",
+        "b": "30",
+        "c": "62"
+      },
+      "dogru": "b",
+      "ipucu": "Kuvveti alana böl.",
+      "kaynak": "YZ taslağı (kazanım: F.8.3.1.1)"
     }
   ],
   "kolay_sorular": [
@@ -59,8 +73,8 @@
       "kaynak": "Ekip tarafından yazıldı (örnek)"
     }
   ],
-  "uretim": "elle",
-  "model": null,
+  "uretim": "llm",
+  "model": "GPT-6",
   "dogrulandi": false,
   "olusturma": "2026-12-19T00:00:00Z"
 }

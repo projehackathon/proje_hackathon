@@ -1,0 +1,142 @@
+{
+  "version": "1.0.0",
+  "note": "Görsel şemalar soruda yer alır. Açık uçlu maddede puanlayıcının beklediği yuzey, kuvvet ve basinc anahtarları sırasıyla ana fikir, gerekçe ve örnek için kullanılır.",
+  "items": [
+    {
+      "id": "v1",
+      "channel": "visual",
+      "type": "secim",
+      "soru": "↑ → ↓ ← ↑ ? — Dönüşler aynı biçimde sürerse sıradaki ok hangisi?",
+      "secenekler": {
+        "a": "↓",
+        "b": "←",
+        "c": "↑",
+        "d": "→"
+      },
+      "dogru": "d",
+      "gorsel": "↑ → ↓ ← ↑ ?"
+    },
+    {
+      "id": "v2",
+      "channel": "visual",
+      "type": "secim",
+      "soru": "Pazartesi ■■   Salı ■■■■   Çarşamba ■■■ — Her kare bir kitap. En çok kitap ne zaman okunmuş?",
+      "secenekler": {
+        "a": "Salı",
+        "b": "Pazartesi",
+        "c": "Çarşamba",
+        "d": "Her gün eşit"
+      },
+      "dogru": "a",
+      "gorsel": "Pazartesi ■■   Salı ■■■■   Çarşamba ■■■"
+    },
+    {
+      "id": "v3",
+      "channel": "visual",
+      "type": "secim",
+      "soru": "A → B → D ve A → C → D — İki yolda da hangi noktalar var?",
+      "secenekler": {
+        "a": "B ve C",
+        "b": "A ve B",
+        "c": "A ve D",
+        "d": "C ve D"
+      },
+      "dogru": "c",
+      "gorsel": "A → B → D ve A → C → D"
+    },
+    {
+      "id": "s1",
+      "channel": "verbal",
+      "type": "secim",
+      "soru": "“Kerem, zil çalmadan önce defterini kapattı.” Hangisi kesin?",
+      "secenekler": {
+        "a": "Kerem eve gitti.",
+        "b": "Önce defter kapandı.",
+        "c": "Zil bozuktu.",
+        "d": "Önce zil çaldı."
+      },
+      "dogru": "b"
+    },
+    {
+      "id": "s2",
+      "channel": "verbal",
+      "type": "acik_uclu",
+      "soru": "Bir grup çalışmasında işleri paylaşmak neden yararlı olur? Bir örnek ver.",
+      "rubrik": {
+        "yuzey": [
+          "paylaş",
+          "bölüş",
+          "iş bölümü",
+          "görev",
+          "dağıt"
+        ],
+        "kuvvet": [
+          "zaman",
+          "kolay",
+          "hız",
+          "erken",
+          "çabuk",
+          "birlikte"
+        ],
+        "basinc": [
+          "afiş",
+          "araştır",
+          "yazı",
+          "resim",
+          "sunum"
+        ]
+      },
+      "puanlama": "Ana fikir 1 puan. Gerekçe ya da örnekle 2 puan. Toplam ikiye bölünür."
+    },
+    {
+      "id": "s3",
+      "channel": "verbal",
+      "type": "sira",
+      "soru": "Bir arkadaşına yazılı davetiye göndermek için bu adımları sırala.",
+      "adimlar": {
+        "x": "Zarfı postaya ver.",
+        "y": "Metni karta yaz.",
+        "z": "Kartı zarfa koy ve kapat.",
+        "w": "Davet metnini planla."
+      },
+      "dogru": [
+        "w",
+        "y",
+        "z",
+        "x"
+      ]
+    },
+    {
+      "id": "a1",
+      "channel": "affective",
+      "type": "likert",
+      "ters": false,
+      "soru": "Yeni bir konuyu çalışarak öğrenebileceğime inanırım."
+    },
+    {
+      "id": "a2",
+      "channel": "affective",
+      "type": "likert",
+      "ters": true,
+      "soru": "Zor bir soruyla karşılaşınca gerilirim."
+    },
+    {
+      "id": "a3",
+      "channel": "affective",
+      "type": "senaryo",
+      "soru": "İlk çözümün işe yaramadı. Ne yaparsın?",
+      "secenekler": {
+        "a": "Başka bir yol denerim",
+        "b": "Takıldığım adımı sorarım",
+        "c": "Daha sonra bakarım",
+        "d": "Konuyu bırakırım"
+      },
+      "puan": {
+        "a": 1,
+        "b": 1,
+        "c": 0.5,
+        "d": 0
+      }
+    }
+  ]
+}

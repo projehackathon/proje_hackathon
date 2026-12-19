@@ -1,0 +1,84 @@
+{
+  "ozet": "Dağa çıkıldıkça kişinin üzerinde kalan hava sütununun ağırlığı genellikle azalır. Aynı hava koşullarında deniz kıyısındaki barometre dağın zirvesindekinden daha yüksek değer gösterir.",
+  "sorular": [
+    {
+      "soru": "Boşluğu hangi ifade tamamlar? Aynı hava koşullarında deniz kıyısındaki barometre dağın zirvesindekinden … değer gösterir.",
+      "secenekler": {
+        "a": "daha yüksek",
+        "b": "daha düşük",
+        "c": "aynı"
+      },
+      "dogru": "a",
+      "median_time_s": 35,
+      "ipucu": "Önce verilen durumu incele. Konu: Yükselti ve basınç.",
+      "id": "s08.fen.u03.k10.orta.1",
+      "kaynak": "YZ taslağı (kazanım: F.8.3.1.3)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Hangi ifade doğrudur?",
+      "secenekler": {
+        "a": "Dağa çıkıldıkça kişinin üzerinde kalan hava sütununun ağırlığı genellikle artar.",
+        "b": "Dağa çıkıldıkça kişinin üzerinde kalan hava sütununun ağırlığı genellikle sabit kalır.",
+        "c": "Dağa çıkıldıkça kişinin üzerinde kalan hava sütununun ağırlığı genellikle azalır."
+      },
+      "dogru": "c",
+      "median_time_s": 30,
+      "ipucu": "Seçeneklerde değişen sözcüğe dikkat et.",
+      "id": "s08.fen.u03.k10.orta.2",
+      "kaynak": "YZ taslağı (kazanım: F.8.3.1.3)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bu örnek en çok hangi başlıkla ilgilidir? Aynı hava koşullarında deniz kıyısındaki barometre dağın zirvesindekinden daha yüksek değer gösterir.",
+      "secenekler": {
+        "a": "Element sınıfları",
+        "b": "Yükselti ve basınç",
+        "c": "Fiziksel ve kimyasal değişim"
+      },
+      "dogru": "b",
+      "median_time_s": 30,
+      "ipucu": "Örneğin hangi kavramı açıkladığını düşün.",
+      "id": "s08.fen.u03.k10.orta.3",
+      "kaynak": "YZ taslağı (kazanım: F.8.3.1.3)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Eksik sözü seç. Dağa çıkıldıkça kişinin üzerinde kalan hava sütununun ağırlığı genellikle ….",
+      "secenekler": {
+        "a": "artar",
+        "b": "sabit kalır",
+        "c": "azalır"
+      },
+      "dogru": "c",
+      "median_time_s": 20,
+      "ipucu": "Özetteki ilk bilgiye bak.",
+      "id": "s08.fen.u03.k10.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: F.8.3.1.3)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Hangi örnek özetteki bilgiye uygundur?",
+      "secenekler": {
+        "a": "Aynı hava koşullarında deniz kıyısındaki barometre dağın zirvesindekinden daha düşük değer gösterir.",
+        "b": "Aynı hava koşullarında deniz kıyısındaki barometre dağın zirvesindekinden daha yüksek değer gösterir.",
+        "c": "Aynı hava koşullarında deniz kıyısındaki barometre dağın zirvesindekinden aynı değer gösterir."
+      },
+      "dogru": "b",
+      "median_time_s": 20,
+      "ipucu": "Örnekteki sonucu hatırla.",
+      "id": "s08.fen.u03.k10.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: F.8.3.1.3)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.fen.u03.k10",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "GPT-6",
+  "olusturma": "2026-12-19T16:45:38.735988+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: F.8.3.1.3)",
+  "video": null
+}

@@ -1,0 +1,84 @@
+{
+  "ozet": "Yolculukta uygun emniyet kemerini takarız. Araçta herkes kendi kemerini kullanır.",
+  "sorular": [
+    {
+      "soru": "Boşluğu hangi ifade tamamlar? Araçta herkes … kullanır.",
+      "secenekler": {
+        "a": "kendi kemerini",
+        "b": "sürücünün kemerini",
+        "c": "tek bir ortak kemeri"
+      },
+      "dogru": "a",
+      "median_time_s": 35,
+      "ipucu": "Önce verilen durumu incele. Konu: Yolcuların sorumluluğu.",
+      "id": "s04.trafik.u03.k01.orta.1",
+      "kaynak": "YZ taslağı (kazanım: TG.4.3.1)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Hangi ifade doğrudur?",
+      "secenekler": {
+        "a": "Yolculukta uygun emniyet kemerini çıkarırız.",
+        "b": "Yolculukta uygun emniyet kemerini paylaşırız.",
+        "c": "Yolculukta uygun emniyet kemerini takarız."
+      },
+      "dogru": "c",
+      "median_time_s": 30,
+      "ipucu": "Seçeneklerde değişen sözcüğe dikkat et.",
+      "id": "s04.trafik.u03.k01.orta.2",
+      "kaynak": "YZ taslağı (kazanım: TG.4.3.1)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bu örnek en çok hangi başlıkla ilgilidir? Araçta herkes kendi kemerini kullanır.",
+      "secenekler": {
+        "a": "Acil yardım",
+        "b": "Trafikte teknoloji",
+        "c": "Yolcuların sorumluluğu"
+      },
+      "dogru": "c",
+      "median_time_s": 30,
+      "ipucu": "Örneğin hangi kavramı açıkladığını düşün.",
+      "id": "s04.trafik.u03.k01.orta.3",
+      "kaynak": "YZ taslağı (kazanım: TG.4.3.1)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Eksik sözü seç. Yolculukta uygun emniyet kemerini ….",
+      "secenekler": {
+        "a": "paylaşırız",
+        "b": "takarız",
+        "c": "çıkarırız"
+      },
+      "dogru": "b",
+      "median_time_s": 20,
+      "ipucu": "Özetteki ilk bilgiye bak.",
+      "id": "s04.trafik.u03.k01.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: TG.4.3.1)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Hangi örnek özetteki bilgiye uygundur?",
+      "secenekler": {
+        "a": "Araçta herkes kendi kemerini kullanır.",
+        "b": "Araçta herkes tek bir ortak kemeri kullanır.",
+        "c": "Araçta herkes sürücünün kemerini kullanır."
+      },
+      "dogru": "a",
+      "median_time_s": 20,
+      "ipucu": "Örnekteki sonucu hatırla.",
+      "id": "s04.trafik.u03.k01.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: TG.4.3.1)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s04.trafik.u03.k01",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "GPT-6",
+  "olusturma": "2026-12-19T16:45:38.814878+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: TG.4.3.1)",
+  "video": null
+}

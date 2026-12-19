@@ -1,0 +1,351 @@
+{
+  "schema_version": "1.0.0",
+  "sinif": 4,
+  "ders_id": "insan_haklari",
+  "ders_adi": "İnsan Hakları, Vatandaşlık ve Demokrasi",
+  "durum": "taslak_llm",
+  "program": {
+    "ad": "İnsan Hakları, Vatandaşlık ve Demokrasi Dersi Öğretim Programı",
+    "kaynak_url": "https://tymm.meb.gov.tr/assets/pdf/2024programvat4Onayli.pdf"
+  },
+  "uniteler": [
+    {
+      "id": "s04.insan_haklari.u01",
+      "sira": 1,
+      "ad": "ÇOCUK OLARAK HAKLARIMLA VARIM",
+      "konular": [
+        {
+          "id": "s04.insan_haklari.u01.k01",
+          "ad": "Çocuk olmanın özelliklerini belirleyebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "İHVD.4.1.1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s04.insan_haklari.u01.k02",
+          "ad": "Çocuk haklarıyla ilgili kanıta dayalı olarak oluşturduğu ürünü paylaşabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "İHVD.4.1.2"
+          ],
+          "kazanim_indeksi": 1
+        },
+        {
+          "id": "s04.insan_haklari.u01.k03",
+          "ad": "İnsan olmanın getirdiği temel hak ve özgürlükleri yorumlayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "İHVD.4.1.3"
+          ],
+          "kazanim_indeksi": 2
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s04.insan_haklari.u01.k01",
+          "to": "s04.insan_haklari.u01.k02",
+          "weight": 0.6
+        },
+        {
+          "from": "s04.insan_haklari.u01.k02",
+          "to": "s04.insan_haklari.u01.k03",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "İHVD.4.1.1",
+          "metin": "Çocuk olmanın özelliklerini belirleyebilme"
+        },
+        {
+          "kod": "İHVD.4.1.2",
+          "metin": "Çocuk haklarıyla ilgili kanıta dayalı olarak oluşturduğu ürünü paylaşabilme"
+        },
+        {
+          "kod": "İHVD.4.1.3",
+          "metin": "İnsan olmanın getirdiği temel hak ve özgürlükleri yorumlayabilme"
+        }
+      ]
+    },
+    {
+      "id": "s04.insan_haklari.u02",
+      "sira": 2,
+      "ad": "HAYATIMDA EŞİTLİK VE ADALET",
+      "konular": [
+        {
+          "id": "s04.insan_haklari.u02.k01",
+          "ad": "Eşitlik kavramının anlamını sorgulayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "İHVD.4.2.1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s04.insan_haklari.u02.k02",
+          "ad": "Adalet ve eşitlik arasındaki ilişkiyi yorumlayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "İHVD.4.2.2"
+          ],
+          "kazanim_indeksi": 1
+        },
+        {
+          "id": "s04.insan_haklari.u02.k03",
+          "ad": "Fırsat eşitliğinin anlamını yorumlayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "İHVD.4.2.3"
+          ],
+          "kazanim_indeksi": 2
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s04.insan_haklari.u02.k01",
+          "to": "s04.insan_haklari.u02.k02",
+          "weight": 0.6
+        },
+        {
+          "from": "s04.insan_haklari.u02.k02",
+          "to": "s04.insan_haklari.u02.k03",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "İHVD.4.2.1",
+          "metin": "Eşitlik kavramının anlamını sorgulayabilme"
+        },
+        {
+          "kod": "İHVD.4.2.2",
+          "metin": "Adalet ve eşitlik arasındaki ilişkiyi yorumlayabilme"
+        },
+        {
+          "kod": "İHVD.4.2.3",
+          "metin": "Fırsat eşitliğinin anlamını yorumlayabilme"
+        }
+      ]
+    },
+    {
+      "id": "s04.insan_haklari.u03",
+      "sira": 3,
+      "ad": "ETKİN BİR VATANDAŞIM",
+      "konular": [
+        {
+          "id": "s04.insan_haklari.u03.k01",
+          "ad": "Vatandaş olmanın getirdiği hak ve özgürlükleri yorumlayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "İHVD.4.3.1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s04.insan_haklari.u03.k02",
+          "ad": "Etkin vatandaş olmanın gerektirdiği sorumlulukları belirleyebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "İHVD.4.3.2"
+          ],
+          "kazanim_indeksi": 1
+        },
+        {
+          "id": "s04.insan_haklari.u03.k03",
+          "ad": "Dijital vatandaşlığın gerektirdiği özellikleri belirleyebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "İHVD.4.3.3"
+          ],
+          "kazanim_indeksi": 2
+        },
+        {
+          "id": "s04.insan_haklari.u03.k04",
+          "ad": "Etkin bir vatandaş olarak toplumsal yardımlaşma faaliyetleri ile ilgili fikir üretebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "İHVD.4.3.4"
+          ],
+          "kazanim_indeksi": 3
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s04.insan_haklari.u03.k01",
+          "to": "s04.insan_haklari.u03.k02",
+          "weight": 0.6
+        },
+        {
+          "from": "s04.insan_haklari.u03.k02",
+          "to": "s04.insan_haklari.u03.k03",
+          "weight": 0.6
+        },
+        {
+          "from": "s04.insan_haklari.u03.k03",
+          "to": "s04.insan_haklari.u03.k04",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "İHVD.4.3.1",
+          "metin": "Vatandaş olmanın getirdiği hak ve özgürlükleri yorumlayabilme"
+        },
+        {
+          "kod": "İHVD.4.3.2",
+          "metin": "Etkin vatandaş olmanın gerektirdiği sorumlulukları belirleyebilme"
+        },
+        {
+          "kod": "İHVD.4.3.3",
+          "metin": "Dijital vatandaşlığın gerektirdiği özellikleri belirleyebilme"
+        },
+        {
+          "kod": "İHVD.4.3.4",
+          "metin": "Etkin bir vatandaş olarak toplumsal yardımlaşma faaliyetleri ile ilgili fikir üretebilme"
+        }
+      ]
+    },
+    {
+      "id": "s04.insan_haklari.u04",
+      "sira": 4,
+      "ad": "HAYATIMDA DEMOKRASİ",
+      "konular": [
+        {
+          "id": "s04.insan_haklari.u04.k01",
+          "ad": "Grup çalışmalarında karar alma süreçlerine katılarak grup dinamiğini sağlayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "İHVD.4.4.1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s04.insan_haklari.u04.k02",
+          "ad": "Grup arkadaşları ile farklı fikirler hakkında müzakere edebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "İHVD.4.4.2"
+          ],
+          "kazanim_indeksi": 1
+        },
+        {
+          "id": "s04.insan_haklari.u04.k03",
+          "ad": "Seçme ve seçilme hakkı konusunda fikir üretebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "İHVD.4.4.3"
+          ],
+          "kazanim_indeksi": 2
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s04.insan_haklari.u04.k01",
+          "to": "s04.insan_haklari.u04.k02",
+          "weight": 0.6
+        },
+        {
+          "from": "s04.insan_haklari.u04.k02",
+          "to": "s04.insan_haklari.u04.k03",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "İHVD.4.4.1",
+          "metin": "Grup çalışmalarında karar alma süreçlerine katılarak grup dinamiğini sağlayabilme"
+        },
+        {
+          "kod": "İHVD.4.4.2",
+          "metin": "Grup arkadaşları ile farklı fikirler hakkında müzakere edebilme"
+        },
+        {
+          "kod": "İHVD.4.4.3",
+          "metin": "Seçme ve seçilme hakkı konusunda fikir üretebilme"
+        }
+      ]
+    }
+  ],
+  "dis_onkosullar": [],
+  "not": "PDF metniyle eşleştirilen taslak. Konu sırası ve kapsamı öğretmen incelemesi bekliyor."
+}

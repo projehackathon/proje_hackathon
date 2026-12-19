@@ -1,0 +1,524 @@
+{
+  "schema_version": "1.0.0",
+  "sinif": 4,
+  "ders_id": "fen",
+  "ders_adi": "Fen Bilimleri",
+  "durum": "taslak_llm",
+  "program": {
+    "ad": "Fen Bilimleri Dersi Öğretim Programı",
+    "kaynak_url": "https://tymm.meb.gov.tr/assets/pdf/fen-bilimleri-dersi_20260902_111309_119.pdf"
+  },
+  "uniteler": [
+    {
+      "id": "s04.fen.u01",
+      "sira": 1,
+      "ad": "BİLİME YOLCULUK",
+      "konular": [
+        {
+          "id": "s04.fen.u01.k01",
+          "ad": "Bilimin özellikleri ile ilgili deneyimlerini yansıtabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "FB.4.1.1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s04.fen.u01.k02",
+          "ad": "Bilgi kaynağının güvenilirliğini sorgulayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "FB.4.1.2"
+          ],
+          "kazanim_indeksi": 1
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s04.fen.u01.k01",
+          "to": "s04.fen.u01.k02",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "FB.4.1.1",
+          "metin": "Bilimin özellikleri ile ilgili deneyimlerini yansıtabilme"
+        },
+        {
+          "kod": "FB.4.1.2",
+          "metin": "Bilgi kaynağının güvenilirliğini sorgulayabilme"
+        }
+      ]
+    },
+    {
+      "id": "s04.fen.u02",
+      "sira": 2,
+      "ad": "SAĞLIKLI BESLENİYORUM",
+      "konular": [
+        {
+          "id": "s04.fen.u02.k01",
+          "ad": "Besin içeriklerini ayırt etmek için deney yapabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "FB.4.2.1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s04.fen.u02.k02",
+          "ad": "Besinlerde vitamin ve/veya mineral bulunması durumunu genelleyebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "FB.4.2.2"
+          ],
+          "kazanim_indeksi": 1
+        },
+        {
+          "id": "s04.fen.u02.k03",
+          "ad": "Besinlerin işlevleri ile ilgili hipotez oluşturabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "FB.4.2.3"
+          ],
+          "kazanim_indeksi": 2
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s04.fen.u02.k01",
+          "to": "s04.fen.u02.k02",
+          "weight": 0.6
+        },
+        {
+          "from": "s04.fen.u02.k02",
+          "to": "s04.fen.u02.k03",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "FB.4.2.1",
+          "metin": "Besin içeriklerini ayırt etmek için deney yapabilme"
+        },
+        {
+          "kod": "FB.4.2.2",
+          "metin": "Besinlerde vitamin ve/veya mineral bulunması durumunu genelleyebilme"
+        },
+        {
+          "kod": "FB.4.2.3",
+          "metin": "Besinlerin işlevleri ile ilgili hipotez oluşturabilme"
+        }
+      ]
+    },
+    {
+      "id": "s04.fen.u03",
+      "sira": 3,
+      "ad": "DÜNYAMIZI KEŞFEDELİM",
+      "konular": [
+        {
+          "id": "s04.fen.u03.k01",
+          "ad": "Dünya’nın şekli ile ilgili bilimsel gözleme dayalı tahmin yapabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "FB.4.3.1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s04.fen.u03.k02",
+          "ad": "Dünya’nın yapısıyla ilgili bilimsel model oluşturabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "FB.4.3.2"
+          ],
+          "kazanim_indeksi": 1
+        },
+        {
+          "id": "s04.fen.u03.k03",
+          "ad": "Dünya’nın hareketlerini gözlemlerine dayanarak tahmin edebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "FB.4.3.3"
+          ],
+          "kazanim_indeksi": 2
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s04.fen.u03.k01",
+          "to": "s04.fen.u03.k02",
+          "weight": 0.6
+        },
+        {
+          "from": "s04.fen.u03.k02",
+          "to": "s04.fen.u03.k03",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "FB.4.3.1",
+          "metin": "Dünya’nın şekli ile ilgili bilimsel gözleme dayalı tahmin yapabilme"
+        },
+        {
+          "kod": "FB.4.3.2",
+          "metin": "Dünya’nın yapısıyla ilgili bilimsel model oluşturabilme"
+        },
+        {
+          "kod": "FB.4.3.3",
+          "metin": "Dünya’nın hareketlerini gözlemlerine dayanarak tahmin edebilme"
+        }
+      ]
+    },
+    {
+      "id": "s04.fen.u04",
+      "sira": 4,
+      "ad": "MADDENİN DEĞİŞİMİ",
+      "konular": [
+        {
+          "id": "s04.fen.u04.k01",
+          "ad": "Maddelerin hâl değişimine yönelik bilimsel çıkarım yapabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "FB.4.4.1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s04.fen.u04.k02",
+          "ad": "Maddelerin ısı etkisiyle değişimine yönelik deney yapabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "FB.4.4.2"
+          ],
+          "kazanim_indeksi": 1
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s04.fen.u04.k01",
+          "to": "s04.fen.u04.k02",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "FB.4.4.1",
+          "metin": "Maddelerin hâl değişimine yönelik bilimsel çıkarım yapabilme"
+        },
+        {
+          "kod": "FB.4.4.2",
+          "metin": "Maddelerin ısı etkisiyle değişimine yönelik deney yapabilme"
+        }
+      ]
+    },
+    {
+      "id": "s04.fen.u05",
+      "sira": 5,
+      "ad": "MIKNATISI KEŞFEDİYORUM",
+      "konular": [
+        {
+          "id": "s04.fen.u05.k01",
+          "ad": "Mıknatısın kutupları ve birbirleriyle etkileşimleri ile ilgili tümevarımsal akıl yürütebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "FB.4.5.1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s04.fen.u05.k02",
+          "ad": "Mıknatısın etki ettiği maddelere ilişkin bilimsel gözleme dayalı tahmin yapabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "FB.4.5.2"
+          ],
+          "kazanim_indeksi": 1
+        },
+        {
+          "id": "s04.fen.u05.k03",
+          "ad": "Mıknatısın kullanım alanlarına yönelik bilimsel olarak sorgulayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "FB.4.5.3"
+          ],
+          "kazanim_indeksi": 2
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s04.fen.u05.k01",
+          "to": "s04.fen.u05.k02",
+          "weight": 0.6
+        },
+        {
+          "from": "s04.fen.u05.k02",
+          "to": "s04.fen.u05.k03",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "FB.4.5.1",
+          "metin": "Mıknatısın kutupları ve birbirleriyle etkileşimleri ile ilgili tümevarımsal akıl yürütebilme"
+        },
+        {
+          "kod": "FB.4.5.2",
+          "metin": "Mıknatısın etki ettiği maddelere ilişkin bilimsel gözleme dayalı tahmin yapabilme"
+        },
+        {
+          "kod": "FB.4.5.3",
+          "metin": "Mıknatısın kullanım alanlarına yönelik bilimsel olarak sorgulayabilme"
+        }
+      ]
+    },
+    {
+      "id": "s04.fen.u06",
+      "sira": 6,
+      "ad": "ELEKTRİK VE ENERJİ KAYNAKLARI",
+      "konular": [
+        {
+          "id": "s04.fen.u06.k01",
+          "ad": "Basit bir elektrik devresi kurmaya ilişkin bilimsel olarak sorgulayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "FB.4.6.1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s04.fen.u06.k02",
+          "ad": "Elektrik üretiminde yenilenebilir ve yenilenemeyen enerji kaynaklarını kullanmaya ilişkin eleştirel düşünebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "FB.4.6.2"
+          ],
+          "kazanim_indeksi": 1
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s04.fen.u06.k01",
+          "to": "s04.fen.u06.k02",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "FB.4.6.1",
+          "metin": "Basit bir elektrik devresi kurmaya ilişkin bilimsel olarak sorgulayabilme"
+        },
+        {
+          "kod": "FB.4.6.2",
+          "metin": "Elektrik üretiminde yenilenebilir ve yenilenemeyen enerji kaynaklarını kullanmaya ilişkin eleştirel düşünebilme"
+        }
+      ]
+    },
+    {
+      "id": "s04.fen.u07",
+      "sira": 7,
+      "ad": "IŞIĞI TANIYALIM",
+      "konular": [
+        {
+          "id": "s04.fen.u07.k01",
+          "ad": "Görme olayının gerçekleşebilmesi için ışığın rolüne ilişkin deney yapabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "FB.4.7.1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s04.fen.u07.k02",
+          "ad": "Doğal ve yapay ışık kaynaklarını karşılaştırabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "FB.4.7.2"
+          ],
+          "kazanim_indeksi": 1
+        },
+        {
+          "id": "s04.fen.u07.k03",
+          "ad": "Işık kirliliğinin canlılara etkisine ilişkin problemleri çözebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "FB.4.7.3"
+          ],
+          "kazanim_indeksi": 2
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s04.fen.u07.k01",
+          "to": "s04.fen.u07.k02",
+          "weight": 0.6
+        },
+        {
+          "from": "s04.fen.u07.k02",
+          "to": "s04.fen.u07.k03",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "FB.4.7.1",
+          "metin": "Görme olayının gerçekleşebilmesi için ışığın rolüne ilişkin deney yapabilme"
+        },
+        {
+          "kod": "FB.4.7.2",
+          "metin": "Doğal ve yapay ışık kaynaklarını karşılaştırabilme"
+        },
+        {
+          "kod": "FB.4.7.3",
+          "metin": "Işık kirliliğinin canlılara etkisine ilişkin problemleri çözebilme"
+        }
+      ]
+    },
+    {
+      "id": "s04.fen.u08",
+      "sira": 8,
+      "ad": "SÜRDÜRÜLEBİLİR YAŞAM ALANLARI",
+      "konular": [
+        {
+          "id": "s04.fen.u08.k01",
+          "ad": "Sürdürülebilir bir yaşam alanı kurmayı bilimsel olarak sorgulayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "FB.4.8.1"
+          ],
+          "kazanim_indeksi": 0
+        }
+      ],
+      "onkosullar": [],
+      "kazanimlar": [
+        {
+          "kod": "FB.4.8.1",
+          "metin": "Sürdürülebilir bir yaşam alanı kurmayı bilimsel olarak sorgulayabilme"
+        }
+      ]
+    }
+  ],
+  "dis_onkosullar": [
+    {
+      "from": "s03.fen.u04.k01",
+      "to": "s04.fen.u04.k01",
+      "weight": 0.65
+    }
+  ],
+  "not": "PDF metniyle eşleştirilen taslak. Konu sırası ve kapsamı öğretmen incelemesi bekliyor."
+}

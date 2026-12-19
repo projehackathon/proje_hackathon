@@ -1,0 +1,387 @@
+{
+  "schema_version": "1.0.0",
+  "sinif": 4,
+  "ders_id": "beden_oyun",
+  "ders_adi": "Beden Eğitimi ve Oyun",
+  "durum": "taslak_llm",
+  "program": {
+    "ad": "Beden Eğitimi ve Oyun Dersi Öğretim Programı",
+    "kaynak_url": "https://tymm.meb.gov.tr/assets/pdf/beden-egitimi-ve-oyun-programi.pdf"
+  },
+  "uniteler": [
+    {
+      "id": "s04.beden_oyun.u01",
+      "sira": 1,
+      "ad": "HAREKET EDİYORUM VE KOORDİNASYONUMU GELİŞTİRİYORUM",
+      "konular": [
+        {
+          "id": "s04.beden_oyun.u01.k01",
+          "ad": "Koordinasyon ve denge içeren hareket becerilerini sergileyebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "BEO.4.1.1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s04.beden_oyun.u01.k02",
+          "ad": "Koordinasyon ve denge geliştirici oyunlarda taktik ve strateji geliştirebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "BEO.4.1.2"
+          ],
+          "kazanim_indeksi": 1
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s04.beden_oyun.u01.k01",
+          "to": "s04.beden_oyun.u01.k02",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "BEO.4.1.1",
+          "metin": "Koordinasyon ve denge içeren hareket becerilerini sergileyebilme"
+        },
+        {
+          "kod": "BEO.4.1.2",
+          "metin": "Koordinasyon ve denge geliştirici oyunlarda taktik ve strateji geliştirebilme"
+        }
+      ]
+    },
+    {
+      "id": "s04.beden_oyun.u02",
+      "sira": 2,
+      "ad": "DÜNYA ÇOCUK OYUNLARINI OYNUYORUM",
+      "konular": [
+        {
+          "id": "s04.beden_oyun.u02.k01",
+          "ad": "Farklı kültürlere ait çocuk oyunlarında hareket becerilerini sergileyebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "BEO.4.2.1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s04.beden_oyun.u02.k02",
+          "ad": "Mustafa Kemal Atatürk’ün spora verdiği önemi açıklayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "BEO.4.2.2"
+          ],
+          "kazanim_indeksi": 1
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s04.beden_oyun.u02.k01",
+          "to": "s04.beden_oyun.u02.k02",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "BEO.4.2.1",
+          "metin": "Farklı kültürlere ait çocuk oyunlarında hareket becerilerini sergileyebilme"
+        },
+        {
+          "kod": "BEO.4.2.2",
+          "metin": "Mustafa Kemal Atatürk’ün spora verdiği önemi açıklayabilme"
+        }
+      ]
+    },
+    {
+      "id": "s04.beden_oyun.u03",
+      "sira": 3,
+      "ad": "YARATICI RİTMİK ADIMLAR SERGİLİYORUM",
+      "konular": [
+        {
+          "id": "s04.beden_oyun.u03.k01",
+          "ad": "Birleştirilmiş hareket becerilerini kullanarak ritmik hareket becerilerini sergileyebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "BEO.4.3.1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s04.beden_oyun.u03.k02",
+          "ad": "Ritmik aktivitelerde grup liderliği sergileyebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "BEO.4.3.2"
+          ],
+          "kazanim_indeksi": 1
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s04.beden_oyun.u03.k01",
+          "to": "s04.beden_oyun.u03.k02",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "BEO.4.3.1",
+          "metin": "Birleştirilmiş hareket becerilerini kullanarak ritmik hareket becerilerini sergileyebilme"
+        },
+        {
+          "kod": "BEO.4.3.2",
+          "metin": "Ritmik aktivitelerde grup liderliği sergileyebilme"
+        }
+      ]
+    },
+    {
+      "id": "s04.beden_oyun.u04",
+      "sira": 4,
+      "ad": "FİZİKSEL AKTİVİTEYE KATILIYORUM VE SAĞLIKLI BESLENİYORUM",
+      "konular": [
+        {
+          "id": "s04.beden_oyun.u04.k01",
+          "ad": "Fiziksel aktivite ve beslenme ilişkisini açıklayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "BEO.4.4.1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s04.beden_oyun.u04.k02",
+          "ad": "Fiziksel aktivite ve beslenme ilişkisini destekleyici oyunlarda hareket becerilerini sergileyebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "BEO.4.4.2"
+          ],
+          "kazanim_indeksi": 1
+        },
+        {
+          "id": "s04.beden_oyun.u04.k03",
+          "ad": "Beslenme programı hazırlayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "BEO.4.4.3"
+          ],
+          "kazanim_indeksi": 2
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s04.beden_oyun.u04.k01",
+          "to": "s04.beden_oyun.u04.k02",
+          "weight": 0.6
+        },
+        {
+          "from": "s04.beden_oyun.u04.k02",
+          "to": "s04.beden_oyun.u04.k03",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "BEO.4.4.1",
+          "metin": "Fiziksel aktivite ve beslenme ilişkisini açıklayabilme"
+        },
+        {
+          "kod": "BEO.4.4.2",
+          "metin": "Fiziksel aktivite ve beslenme ilişkisini destekleyici oyunlarda hareket becerilerini sergileyebilme"
+        },
+        {
+          "kod": "BEO.4.4.3",
+          "metin": "Beslenme programı hazırlayabilme"
+        }
+      ]
+    },
+    {
+      "id": "s04.beden_oyun.u05",
+      "sira": 5,
+      "ad": "HAREKET EDEREK DOĞAYI KEŞFEDİYORUM",
+      "konular": [
+        {
+          "id": "s04.beden_oyun.u05.k01",
+          "ad": "Açık alan ve macera etkinliklerinde güvenli ortam oluşturabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "BEO.4.5.1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s04.beden_oyun.u05.k02",
+          "ad": "Açık alan ve macera etkinliklerine ilişkin hareket kavramlarını uygulayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "BEO.4.5.2"
+          ],
+          "kazanim_indeksi": 1
+        },
+        {
+          "id": "s04.beden_oyun.u05.k03",
+          "ad": "Açık alan ve macera etkinliklerine ilişkin hareketi sergileyebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "BEO.4.5.3"
+          ],
+          "kazanim_indeksi": 2
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s04.beden_oyun.u05.k01",
+          "to": "s04.beden_oyun.u05.k02",
+          "weight": 0.6
+        },
+        {
+          "from": "s04.beden_oyun.u05.k02",
+          "to": "s04.beden_oyun.u05.k03",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "BEO.4.5.1",
+          "metin": "Açık alan ve macera etkinliklerinde güvenli ortam oluşturabilme"
+        },
+        {
+          "kod": "BEO.4.5.2",
+          "metin": "Açık alan ve macera etkinliklerine ilişkin hareket kavramlarını uygulayabilme"
+        },
+        {
+          "kod": "BEO.4.5.3",
+          "metin": "Açık alan ve macera etkinliklerine ilişkin hareketi sergileyebilme"
+        }
+      ]
+    },
+    {
+      "id": "s04.beden_oyun.u06",
+      "sira": 6,
+      "ad": "HAREKET ENGEL TANIMAZ",
+      "konular": [
+        {
+          "id": "s04.beden_oyun.u06.k01",
+          "ad": "Uyarlanmış fiziksel aktivitelerde birleştirilmiş hareket becerilerini sergileyebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "BEO.4.6.1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s04.beden_oyun.u06.k02",
+          "ad": "Fiziksel aktivitelerde kapsayıcılığa uygun çözümler geliştirebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "BEO.4.6.2"
+          ],
+          "kazanim_indeksi": 1
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s04.beden_oyun.u06.k01",
+          "to": "s04.beden_oyun.u06.k02",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "BEO.4.6.1",
+          "metin": "Uyarlanmış fiziksel aktivitelerde birleştirilmiş hareket becerilerini sergileyebilme"
+        },
+        {
+          "kod": "BEO.4.6.2",
+          "metin": "Fiziksel aktivitelerde kapsayıcılığa uygun çözümler geliştirebilme"
+        }
+      ]
+    }
+  ],
+  "dis_onkosullar": [],
+  "not": "PDF metniyle eşleştirilen taslak. Konu sırası ve kapsamı öğretmen incelemesi bekliyor."
+}

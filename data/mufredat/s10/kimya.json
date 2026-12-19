@@ -1,0 +1,537 @@
+{
+  "schema_version": "1.0.0",
+  "sinif": 10,
+  "ders_id": "kimya",
+  "ders_adi": "Kimya",
+  "durum": "taslak_llm",
+  "program": {
+    "ad": "Kimya Dersi Öğretim Programı",
+    "kaynak_url": "https://tymm.meb.gov.tr/assets/pdf/kimya-dersi_20260819_143012_862.pdf"
+  },
+  "uniteler": [
+    {
+      "id": "s10.kimya.u01",
+      "sira": 1,
+      "ad": "ETKİLEŞİM",
+      "konular": [
+        {
+          "id": "s10.kimya.u01.k01",
+          "ad": "Kimyasal değişimlere ilişkin kanıtları belirlemeye yönelik bilimsel gözlem yapabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "KİM.10.1.1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s10.kimya.u01.k02",
+          "ad": "Kimyasal tepkimelerin oluşumunu açıklamak için bilimsel model oluşturabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "KİM.10.1.2"
+          ],
+          "kazanim_indeksi": 1
+        },
+        {
+          "id": "s10.kimya.u01.k03",
+          "ad": "Kimyasal tepkime türlerinin oluşum sürecine ilişkin bilimsel gözlem yapabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "KİM.10.1.3"
+          ],
+          "kazanim_indeksi": 2
+        },
+        {
+          "id": "s10.kimya.u01.k04",
+          "ad": "Mol kavramına ilişkin operasyonel tanımlama yapabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "KİM.10.1.4"
+          ],
+          "kazanim_indeksi": 3
+        },
+        {
+          "id": "s10.kimya.u01.k05",
+          "ad": "Saf maddelerin ölçülebilir özellikleri arasındaki ilişkileri belirlemeye yönelik tümdengelimsel akıl yürütebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "KİM.10.1.5"
+          ],
+          "kazanim_indeksi": 4
+        },
+        {
+          "id": "s10.kimya.u01.k06",
+          "ad": "Kimyasal tepkime denklemlerinde tanecik sayılarının tutarsızlıklarına ilişkin çelişkiyi giderebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "KİM.10.1.6"
+          ],
+          "kazanim_indeksi": 5
+        },
+        {
+          "id": "s10.kimya.u01.k07",
+          "ad": "Kimyasal tepkimelerde stokiyometrik ilişkilere yönelik tümdengelimsel akıl yürütebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "KİM.10.1.7"
+          ],
+          "kazanim_indeksi": 6
+        },
+        {
+          "id": "s10.kimya.u01.k08",
+          "ad": "Gazların özelliklerine ilişkin bilimsel gözlem yapabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "KİM.10.1.8"
+          ],
+          "kazanim_indeksi": 7
+        },
+        {
+          "id": "s10.kimya.u01.k09",
+          "ad": "Gazların özellikleri arasındaki ilişkileri bilimsel sorgulayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "KİM.10.1.9"
+          ],
+          "kazanim_indeksi": 8
+        },
+        {
+          "id": "s10.kimya.u01.k10",
+          "ad": "İdeal gaz denklemini tümevarımsal akıl yürütme yoluyla oluşturabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "KİM.10.1.10"
+          ],
+          "kazanim_indeksi": 9
+        },
+        {
+          "id": "s10.kimya.u01.k11",
+          "ad": "Gazların farklı ortamlarda yayılmasına ilişkin deney yapabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "KİM.10.1.11"
+          ],
+          "kazanim_indeksi": 10
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s10.kimya.u01.k01",
+          "to": "s10.kimya.u01.k02",
+          "weight": 0.6
+        },
+        {
+          "from": "s10.kimya.u01.k02",
+          "to": "s10.kimya.u01.k03",
+          "weight": 0.6
+        },
+        {
+          "from": "s10.kimya.u01.k03",
+          "to": "s10.kimya.u01.k04",
+          "weight": 0.6
+        },
+        {
+          "from": "s10.kimya.u01.k04",
+          "to": "s10.kimya.u01.k05",
+          "weight": 0.6
+        },
+        {
+          "from": "s10.kimya.u01.k05",
+          "to": "s10.kimya.u01.k06",
+          "weight": 0.6
+        },
+        {
+          "from": "s10.kimya.u01.k06",
+          "to": "s10.kimya.u01.k07",
+          "weight": 0.6
+        },
+        {
+          "from": "s10.kimya.u01.k07",
+          "to": "s10.kimya.u01.k08",
+          "weight": 0.6
+        },
+        {
+          "from": "s10.kimya.u01.k08",
+          "to": "s10.kimya.u01.k09",
+          "weight": 0.6
+        },
+        {
+          "from": "s10.kimya.u01.k09",
+          "to": "s10.kimya.u01.k10",
+          "weight": 0.6
+        },
+        {
+          "from": "s10.kimya.u01.k10",
+          "to": "s10.kimya.u01.k11",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "KİM.10.1.1",
+          "metin": "Kimyasal değişimlere ilişkin kanıtları belirlemeye yönelik bilimsel gözlem yapabilme"
+        },
+        {
+          "kod": "KİM.10.1.2",
+          "metin": "Kimyasal tepkimelerin oluşumunu açıklamak için bilimsel model oluşturabilme"
+        },
+        {
+          "kod": "KİM.10.1.3",
+          "metin": "Kimyasal tepkime türlerinin oluşum sürecine ilişkin bilimsel gözlem yapabilme"
+        },
+        {
+          "kod": "KİM.10.1.4",
+          "metin": "Mol kavramına ilişkin operasyonel tanımlama yapabilme"
+        },
+        {
+          "kod": "KİM.10.1.5",
+          "metin": "Saf maddelerin ölçülebilir özellikleri arasındaki ilişkileri belirlemeye yönelik tümdengelimsel akıl yürütebilme"
+        },
+        {
+          "kod": "KİM.10.1.6",
+          "metin": "Kimyasal tepkime denklemlerinde tanecik sayılarının tutarsızlıklarına ilişkin çelişkiyi giderebilme"
+        },
+        {
+          "kod": "KİM.10.1.7",
+          "metin": "Kimyasal tepkimelerde stokiyometrik ilişkilere yönelik tümdengelimsel akıl yürütebilme"
+        },
+        {
+          "kod": "KİM.10.1.8",
+          "metin": "Gazların özelliklerine ilişkin bilimsel gözlem yapabilme"
+        },
+        {
+          "kod": "KİM.10.1.9",
+          "metin": "Gazların özellikleri arasındaki ilişkileri bilimsel sorgulayabilme"
+        },
+        {
+          "kod": "KİM.10.1.10",
+          "metin": "İdeal gaz denklemini tümevarımsal akıl yürütme yoluyla oluşturabilme"
+        },
+        {
+          "kod": "KİM.10.1.11",
+          "metin": "Gazların farklı ortamlarda yayılmasına ilişkin deney yapabilme"
+        }
+      ]
+    },
+    {
+      "id": "s10.kimya.u02",
+      "sira": 2,
+      "ad": "ÇEŞİTLİLİK",
+      "konular": [
+        {
+          "id": "s10.kimya.u02.k01",
+          "ad": "Çözünme sürecine ilişkin bilimsel model oluşturabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "KİM.10.2.1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s10.kimya.u02.k02",
+          "ad": "Farklı maddelerin birbiri içinde çözünebilirliğini kanıt kullanarak açıklayabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "KİM.10.2.2"
+          ],
+          "kazanim_indeksi": 1
+        },
+        {
+          "id": "s10.kimya.u02.k03",
+          "ad": "Çözünme olayını sınıflandırabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "KİM.10.2.3"
+          ],
+          "kazanim_indeksi": 2
+        },
+        {
+          "id": "s10.kimya.u02.k04",
+          "ad": "Çözünürlük kavramına ilişkin operasyonel tanımlama yapabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "KİM.10.2.4"
+          ],
+          "kazanim_indeksi": 3
+        },
+        {
+          "id": "s10.kimya.u02.k05",
+          "ad": "Çözünürlüğe etki eden faktörleri belirlemeye yönelik kanıt kullanabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "KİM.10.2.5"
+          ],
+          "kazanim_indeksi": 4
+        },
+        {
+          "id": "s10.kimya.u02.k06",
+          "ad": "Çözeltileri sınıflandırabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "KİM.10.2.6"
+          ],
+          "kazanim_indeksi": 5
+        },
+        {
+          "id": "s10.kimya.u02.k07",
+          "ad": "Çözeltilerin molar derişimine ilişkin tümevarımsal akıl yürütebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "KİM.10.2.7"
+          ],
+          "kazanim_indeksi": 6
+        },
+        {
+          "id": "s10.kimya.u02.k08",
+          "ad": "Çözünen maddenin tanecik sayısının çözeltilerin kaynama ve donma noktasına etkisini belirlemeye yönelik hipotez oluşturabilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "KİM.10.2.8"
+          ],
+          "kazanim_indeksi": 7
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s10.kimya.u02.k01",
+          "to": "s10.kimya.u02.k02",
+          "weight": 0.6
+        },
+        {
+          "from": "s10.kimya.u02.k02",
+          "to": "s10.kimya.u02.k03",
+          "weight": 0.6
+        },
+        {
+          "from": "s10.kimya.u02.k03",
+          "to": "s10.kimya.u02.k04",
+          "weight": 0.6
+        },
+        {
+          "from": "s10.kimya.u02.k04",
+          "to": "s10.kimya.u02.k05",
+          "weight": 0.6
+        },
+        {
+          "from": "s10.kimya.u02.k05",
+          "to": "s10.kimya.u02.k06",
+          "weight": 0.6
+        },
+        {
+          "from": "s10.kimya.u02.k06",
+          "to": "s10.kimya.u02.k07",
+          "weight": 0.6
+        },
+        {
+          "from": "s10.kimya.u02.k07",
+          "to": "s10.kimya.u02.k08",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "KİM.10.2.1",
+          "metin": "Çözünme sürecine ilişkin bilimsel model oluşturabilme"
+        },
+        {
+          "kod": "KİM.10.2.2",
+          "metin": "Farklı maddelerin birbiri içinde çözünebilirliğini kanıt kullanarak açıklayabilme"
+        },
+        {
+          "kod": "KİM.10.2.3",
+          "metin": "Çözünme olayını sınıflandırabilme"
+        },
+        {
+          "kod": "KİM.10.2.4",
+          "metin": "Çözünürlük kavramına ilişkin operasyonel tanımlama yapabilme"
+        },
+        {
+          "kod": "KİM.10.2.5",
+          "metin": "Çözünürlüğe etki eden faktörleri belirlemeye yönelik kanıt kullanabilme"
+        },
+        {
+          "kod": "KİM.10.2.6",
+          "metin": "Çözeltileri sınıflandırabilme"
+        },
+        {
+          "kod": "KİM.10.2.7",
+          "metin": "Çözeltilerin molar derişimine ilişkin tümevarımsal akıl yürütebilme"
+        },
+        {
+          "kod": "KİM.10.2.8",
+          "metin": "Çözünen maddenin tanecik sayısının çözeltilerin kaynama ve donma noktasına etkisini belirlemeye yönelik hipotez oluşturabilme"
+        }
+      ]
+    },
+    {
+      "id": "s10.kimya.u03",
+      "sira": 3,
+      "ad": "SÜRDÜRÜLEBİLİRLİK",
+      "konular": [
+        {
+          "id": "s10.kimya.u03.k01",
+          "ad": "Kimya dersinde mikro ölçekli deney tercih etmenin sonuçlarını ekosistem açısından değerlendirebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "KİM.10.3.1"
+          ],
+          "kazanim_indeksi": 0
+        },
+        {
+          "id": "s10.kimya.u03.k02",
+          "ad": "Kimyasal tepkimeler sonucunda atmosferin doğasındaki değişimin ekosisteme etkilerine yönelik problem çözebilme",
+          "zorluk": 0.5,
+          "icerik_turleri": [
+            "ozet",
+            "soru",
+            "kolay_soru",
+            "kavram_haritasi"
+          ],
+          "kazanim_kodlari": [
+            "KİM.10.3.2"
+          ],
+          "kazanim_indeksi": 1
+        }
+      ],
+      "onkosullar": [
+        {
+          "from": "s10.kimya.u03.k01",
+          "to": "s10.kimya.u03.k02",
+          "weight": 0.6
+        }
+      ],
+      "kazanimlar": [
+        {
+          "kod": "KİM.10.3.1",
+          "metin": "Kimya dersinde mikro ölçekli deney tercih etmenin sonuçlarını ekosistem açısından değerlendirebilme"
+        },
+        {
+          "kod": "KİM.10.3.2",
+          "metin": "Kimyasal tepkimeler sonucunda atmosferin doğasındaki değişimin ekosisteme etkilerine yönelik problem çözebilme"
+        }
+      ]
+    }
+  ],
+  "dis_onkosullar": [],
+  "not": "PDF metniyle eşleştirilen taslak. Konu sırası ve kapsamı öğretmen incelemesi bekliyor."
+}

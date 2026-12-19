@@ -1,0 +1,84 @@
+{
+  "ozet": "Bir hidroelektrik santralinde akan su türbini döndürür. Türbinin dönme enerjisini elektrik enerjisine çeviren araç jeneratör olarak adlandırılır.",
+  "sorular": [
+    {
+      "soru": "Boşluğu hangi ifade tamamlar? Türbinin dönme enerjisini elektrik enerjisine çeviren araç … olarak adlandırılır.",
+      "secenekler": {
+        "a": "jeneratör",
+        "b": "termometre",
+        "c": "barometre"
+      },
+      "dogru": "a",
+      "median_time_s": 35,
+      "ipucu": "Önce verilen durumu incele. Konu: Elektrik santralleri.",
+      "id": "s08.fen.u07.k08.orta.1",
+      "kaynak": "YZ taslağı (kazanım: F.8.7.3.3)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Hangi ifade doğrudur?",
+      "secenekler": {
+        "a": "Bir hidroelektrik santralinde akan su pili döndürür.",
+        "b": "Bir hidroelektrik santralinde akan su türbini döndürür.",
+        "c": "Bir hidroelektrik santralinde akan su güneş panelini döndürür."
+      },
+      "dogru": "b",
+      "median_time_s": 30,
+      "ipucu": "Seçeneklerde değişen sözcüğe dikkat et.",
+      "id": "s08.fen.u07.k08.orta.2",
+      "kaynak": "YZ taslağı (kazanım: F.8.7.3.3)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bu örnek en çok hangi başlıkla ilgilidir? Türbinin dönme enerjisini elektrik enerjisine çeviren araç jeneratör olarak adlandırılır.",
+      "secenekler": {
+        "a": "Elektrik santralleri",
+        "b": "Topraklama",
+        "c": "Elektrikli model"
+      },
+      "dogru": "a",
+      "median_time_s": 30,
+      "ipucu": "Örneğin hangi kavramı açıkladığını düşün.",
+      "id": "s08.fen.u07.k08.orta.3",
+      "kaynak": "YZ taslağı (kazanım: F.8.7.3.3)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Eksik sözü seç. Bir hidroelektrik santralinde akan su … döndürür.",
+      "secenekler": {
+        "a": "pili",
+        "b": "türbini",
+        "c": "güneş panelini"
+      },
+      "dogru": "b",
+      "median_time_s": 20,
+      "ipucu": "Özetteki ilk bilgiye bak.",
+      "id": "s08.fen.u07.k08.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: F.8.7.3.3)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Hangi örnek özetteki bilgiye uygundur?",
+      "secenekler": {
+        "a": "Türbinin dönme enerjisini elektrik enerjisine çeviren araç termometre olarak adlandırılır.",
+        "b": "Türbinin dönme enerjisini elektrik enerjisine çeviren araç jeneratör olarak adlandırılır.",
+        "c": "Türbinin dönme enerjisini elektrik enerjisine çeviren araç barometre olarak adlandırılır."
+      },
+      "dogru": "b",
+      "median_time_s": 20,
+      "ipucu": "Örnekteki sonucu hatırla.",
+      "id": "s08.fen.u07.k08.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: F.8.7.3.3)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.fen.u07.k08",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "GPT-6",
+  "olusturma": "2026-12-19T16:45:38.796371+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: F.8.7.3.3)",
+  "video": null
+}

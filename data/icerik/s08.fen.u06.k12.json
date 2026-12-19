@@ -1,0 +1,84 @@
+{
+  "ozet": "Bir kaynak yenilenme hızından daha hızlı tüketilirse miktarı azalır. Bir gölden her yıl girenden daha fazla su çekilmesi uzun vadede su kıtlığı riski yaratır.",
+  "sorular": [
+    {
+      "soru": "Boşluğu hangi ifade tamamlar? Bir gölden her yıl girenden daha fazla su çekilmesi uzun vadede … riski yaratır.",
+      "secenekler": {
+        "a": "daha yüksek su seviyesi",
+        "b": "su kıtlığı",
+        "c": "kalıcı su fazlası"
+      },
+      "dogru": "b",
+      "median_time_s": 35,
+      "ipucu": "Önce verilen durumu incele. Konu: Kaynakların sürdürülebilirliği.",
+      "id": "s08.fen.u06.k12.orta.1",
+      "kaynak": "YZ taslağı (kazanım: F.8.6.4.5)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Hangi ifade doğrudur?",
+      "secenekler": {
+        "a": "Bir kaynak yenilenme hızından daha hızlı tüketilirse miktarı sabit kalır.",
+        "b": "Bir kaynak yenilenme hızından daha hızlı tüketilirse miktarı artar.",
+        "c": "Bir kaynak yenilenme hızından daha hızlı tüketilirse miktarı azalır."
+      },
+      "dogru": "c",
+      "median_time_s": 30,
+      "ipucu": "Seçeneklerde değişen sözcüğe dikkat et.",
+      "id": "s08.fen.u06.k12.orta.2",
+      "kaynak": "YZ taslağı (kazanım: F.8.6.4.5)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bu örnek en çok hangi başlıkla ilgilidir? Bir gölden her yıl girenden daha fazla su çekilmesi uzun vadede su kıtlığı riski yaratır.",
+      "secenekler": {
+        "a": "Elektriklenme çeşitleri",
+        "b": "Topraklama",
+        "c": "Kaynakların sürdürülebilirliği"
+      },
+      "dogru": "c",
+      "median_time_s": 30,
+      "ipucu": "Örneğin hangi kavramı açıkladığını düşün.",
+      "id": "s08.fen.u06.k12.orta.3",
+      "kaynak": "YZ taslağı (kazanım: F.8.6.4.5)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Eksik sözü seç. Bir kaynak yenilenme hızından daha hızlı tüketilirse miktarı ….",
+      "secenekler": {
+        "a": "azalır",
+        "b": "sabit kalır",
+        "c": "artar"
+      },
+      "dogru": "a",
+      "median_time_s": 20,
+      "ipucu": "Özetteki ilk bilgiye bak.",
+      "id": "s08.fen.u06.k12.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: F.8.6.4.5)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Hangi örnek özetteki bilgiye uygundur?",
+      "secenekler": {
+        "a": "Bir gölden her yıl girenden daha fazla su çekilmesi uzun vadede kalıcı su fazlası riski yaratır.",
+        "b": "Bir gölden her yıl girenden daha fazla su çekilmesi uzun vadede daha yüksek su seviyesi riski yaratır.",
+        "c": "Bir gölden her yıl girenden daha fazla su çekilmesi uzun vadede su kıtlığı riski yaratır."
+      },
+      "dogru": "c",
+      "median_time_s": 20,
+      "ipucu": "Örnekteki sonucu hatırla.",
+      "id": "s08.fen.u06.k12.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: F.8.6.4.5)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.fen.u06.k12",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "GPT-6",
+  "olusturma": "2026-12-19T16:45:38.783720+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: F.8.6.4.5)",
+  "video": null
+}
