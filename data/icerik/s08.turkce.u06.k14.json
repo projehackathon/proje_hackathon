@@ -1,0 +1,84 @@
+{
+  "ozet": "Söz varlığını geliştirmek, bir metni okurken karşılaştığımız bilinmeyen kelimelerin anlamlarını bağlamdan yola çıkarak tahmin etme ve onları günlük hayatta kullanma sürecidir. Örneğin, bir hikayede 'sabırsızlıkla bekliyordu' ifadesi geçtiğinde, karakterin heyecanlı veya aceleci olduğunu çıkarabiliriz. Bu süreçte sadece sözlük anlamıyla yetinmeyip, kelimenin cümleye kattığı duyguyu ve yan anlamları da kavramak önemlidir. Kelimeleri sadece ezberlemek yerine, kendi kurduğumuz cümlelerin içine yerleştirerek hafızamıza daha kalıcı şekilde dahil edebiliriz. Birçok öğrenci, kelimeleri cümlelerden kopararak tek başına öğrenmeye çalışır ki bu, kelimenin bağlamdaki asıl anlamının kaçırılmasına yol açar. Sözcük dağarcığınızı zenginleştirmek için okuma yaparken dikkatinizi çeken yeni kavramları bir deftere not edip onları birer özgün cümlede kullanmayı alışkanlık haline getirmelisiniz.",
+  "sorular": [
+    {
+      "soru": "Bir metinde geçen 'göz ardı etmek' deyimiyle ilgili olarak aşağıdakilerden hangisi söylenebilir?",
+      "secenekler": {
+        "a": "Bir durumu dikkatle incelemek anlamındadır.",
+        "b": "Önem vermeyip görmezden gelmek anlamındadır.",
+        "c": "Bir konuyu derinlemesine araştırmak anlamındadır."
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Deyimdeki 'ardına atmak' veya 'görmemek' vurgusuna odaklan.",
+      "id": "s08.turkce.u06.k14.orta.1",
+      "kaynak": "YZ taslağı (kazanım: T.O.8.20)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Deneme türündeki bir metinde 'yazarın dili yalındır' ifadesi kullanılmışsa, yazarın nasıl bir anlatımı olduğu kastedilmektedir?",
+      "secenekler": {
+        "a": "Süslemesiz, sade ve anlaşılır.",
+        "b": "Ağır, karmaşık ve edebi.",
+        "c": "Değişken, heyecanlı ve coşkulu."
+      },
+      "dogru": "a",
+      "median_time_s": 40,
+      "ipucu": "Yalın kelimesinin günlük hayattaki 'sade' karşılığını düşün.",
+      "id": "s08.turkce.u06.k14.orta.2",
+      "kaynak": "YZ taslağı (kazanım: T.O.8.20)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir paragrafta 'Düşüncelerini kağıda aktarırken kelimeleri adeta bir terzi titizliğiyle seçiyordu.' cümlesi yer alıyorsa, burada hangi anlatım özelliği vurgulanmıştır?",
+      "secenekler": {
+        "a": "Hızlı ve aceleci yazma.",
+        "b": "Dikkatsizce ve rastgele seçme.",
+        "c": "Özenli ve dikkatli tercihlerde bulunma."
+      },
+      "dogru": "c",
+      "median_time_s": 50,
+      "ipucu": "Terzinin bir kıyafeti dikerken gösterdiği özeni kelime seçimine uyarlayın.",
+      "id": "s08.turkce.u06.k14.orta.3",
+      "kaynak": "YZ taslağı (kazanım: T.O.8.20)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Aşağıdaki kelimelerden hangisi 'anlaşılmayan, kapalı' anlamındaki bir ifadeye karşılık gelir?",
+      "secenekler": {
+        "a": "Açık",
+        "b": "Muğlak",
+        "c": "Net"
+      },
+      "dogru": "b",
+      "median_time_s": 20,
+      "ipucu": "Belirsiz olan durumlar için kullanılan kelimeyi düşün.",
+      "id": "s08.turkce.u06.k14.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: T.O.8.20)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "'Sözcük dağarcığı' ifadesi ne anlama gelir?",
+      "secenekler": {
+        "a": "Bir kimsenin bildiği kelimelerin toplamı.",
+        "b": "Kelime yazılış kuralları sözlüğü.",
+        "c": "Sadece yabancı dilden gelen kelimeler."
+      },
+      "dogru": "a",
+      "median_time_s": 25,
+      "ipucu": "Dağarcık kelimesi kişinin elindeki hazineyi, sahip olduklarını temsil eder.",
+      "id": "s08.turkce.u06.k14.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: T.O.8.20)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.turkce.u06.k14",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:38:16.944231+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: T.O.8.20)",
+  "video": null
+}

@@ -1,0 +1,84 @@
+{
+  "ozet": "Ortak repertuvar, bir toplumun veya öğrenci grubunun birlikte öğrenip seslendirdiği, kültürel değerlerimizi yansıtan eserler bütünüdür. Bu eserler genellikle türküler, marşlar veya sevilen popüler şarkılardan oluşur. Örneğin, sınıfta hep bir ağızdan İstiklal Marşı'nı veya Çanakkale Türküsü'nü söylemek, ortak bir repertuvar oluşturmanın en güzel yoludur. Birlikte şarkı söylerken herkesin aynı tempoda ve aynı tonlarda ilerlemesi müziğin kalitesini artırır. Sık yapılan temel bir yanlış, şarkının sözlerini ezberlemiş olmanın eseri doğru söylemek için yeterli olduğunu düşünmektir; oysa asıl önemli olan eserin duygusuna ve müzikal dinamiklerine uyum sağlamaktır. Ortak repertuvar sayesinde insanlar arasında güçlü bir bağ kurulur. Müziğin bu birleştirici gücü, toplumsal uyumu pekiştiren bir temeldir.",
+  "sorular": [
+    {
+      "soru": "Bir okul korosu, repertuvarındaki bir halk türküsünü seslendirirken koronun bazı üyeleri hızlı, bazıları ise yavaş tempoda şarkıya devam etmektedir. Bu durumun müziğe olan etkisi ve çözüm yolu aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "a": "Bireysel yorum ön plana çıktığı için eser daha duygulu olur.",
+        "b": "Müzikal bütünlük bozulur, şefin belirlediği tempoya uyulmalıdır.",
+        "c": "Şarkıdaki duyguyu değiştirmek için tempo farklılıkları gereklidir."
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Toplu söylenen eserlerde en önemli kural beraberliktir.",
+      "id": "s08.muzik.u02.k08.orta.1",
+      "kaynak": "YZ taslağı (kazanım: MÜZ.8.2.8)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir grup arkadaşın birlikte şarkı söylerken, sadece kendi sesini diğer arkadaşlarından daha yüksek çıkarmaya çalışması hangi müzikal ilkeye aykırıdır?",
+      "secenekler": {
+        "a": "Birlikte şarkı söyleme (repertuvar uyumu) ilkesine aykırıdır.",
+        "b": "Sesleri eğitme yöntemine aykırıdır.",
+        "c": "Ritim duygusunu geliştirme ilkesine aykırıdır."
+      },
+      "dogru": "a",
+      "median_time_s": 40,
+      "ipucu": "Ortak repertuvar bireysel şov değil, uyum işidir.",
+      "id": "s08.muzik.u02.k08.orta.2",
+      "kaynak": "YZ taslağı (kazanım: MÜZ.8.2.8)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Okul konserinde ortak bir repertuvar sunan öğrenciler, şarkı sözlerini çok iyi bilmelerine rağmen makam ve ritim uyumunda zorluk yaşıyorlar. Bu sorunu aşmak için öğrencilerin önceliği ne olmalıdır?",
+      "secenekler": {
+        "a": "Sözleri daha hızlı okuyarak telaffuzu geliştirmek.",
+        "b": "Eserin melodik yapısını ve ritimlerini grupça çalışarak içselleştirmek.",
+        "c": "Daha yüksek sesle söyleyerek hataları bastırmak."
+      },
+      "dogru": "b",
+      "median_time_s": 50,
+      "ipucu": "Müzikte sadece sözler değil, melodik uyum da esastır.",
+      "id": "s08.muzik.u02.k08.orta.3",
+      "kaynak": "YZ taslağı (kazanım: MÜZ.8.2.8)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Aşağıdakilerden hangisi bir topluluğun ortak repertuvarında bulunabilecek bir özellik değildir?",
+      "secenekler": {
+        "a": "Birlikte söylenebilen bir türkü olması.",
+        "b": "Sadece tek bir kişinin bildiği çok zor bir solo eser olması.",
+        "c": "Tüm grubun üzerinde uzlaştığı bir marş olması."
+      },
+      "dogru": "b",
+      "median_time_s": 20,
+      "ipucu": "Ortak repertuvar 'ortak' yani herkesin bildiği eserlerden oluşur.",
+      "id": "s08.muzik.u02.k08.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: MÜZ.8.2.8)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Aynı eseri söyleyen bir grubun sergilediği uyumlu tavra ne ad verilir?",
+      "secenekler": {
+        "a": "Akustik",
+        "b": "Bireysellik",
+        "c": "Birliktelik"
+      },
+      "dogru": "c",
+      "median_time_s": 15,
+      "ipucu": "Birlik olmak kelimesiyle bağlantılıdır.",
+      "id": "s08.muzik.u02.k08.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: MÜZ.8.2.8)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.muzik.u02.k08",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:16:13.028957+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: MÜZ.8.2.8)",
+  "video": null
+}

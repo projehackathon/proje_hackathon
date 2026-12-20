@@ -1,0 +1,84 @@
+{
+  "ozet": "Şehir ve kırsal yaşam, insanların tercih ettikleri sosyal çevreye göre farklı deneyimler sunar. Şehir hayatı; sinemalar, spor tesisleri ve alışveriş merkezleri gibi zengin sosyal imkanlar sağlarken, kırsal yaşam daha sakin, doğa ile iç içe ve huzurlu bir ortam sunar. Örneğin, bir kişi şehirde her gün farklı bir spor etkinliğine katılabilirken, kırsal alanda temiz havanın ve geniş bahçelerin tadını çıkarabilir. Şehir yaşamanın avantajı kolay ulaşımken, dezavantajı gürültü ve trafik olabilir; kırsalın avantajı huzur iken, dezavantajı sosyal aktivitelerin azlığıdır. Birçok öğrenci, şehir yaşamının sadece alışverişten ibaret olduğunu düşünerek büyük bir yanılgıya düşmektedir. Oysa şehir, kültürel etkinliklerin ve spor kulüplerinin de merkezi konumundadır. Bu iki yaşam tarzını kıyaslarken hem sosyal olanakları hem de yaşam hızını bir bütün olarak değerlendirmek gerekir.",
+  "sorular": [
+    {
+      "soru": "Ayşe, şehirde yaşamayı tercih ediyor çünkü her hafta sonu arkadaşlarıyla tiyatroya gitmek ve spor merkezlerinde yüzmek istiyor. Buna göre Ayşe'nin beklentisi nedir?",
+      "secenekler": {
+        "a": "Kırsalın sakinliğine ihtiyaç duymaktadır.",
+        "b": "Sosyal etkinliklere kolayca erişmek istemektedir.",
+        "c": "Doğa sporlarını şehirdeki tesislere tercih etmektedir."
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Metinde Ayşe'nin tiyatro ve spor gibi sosyal faaliyetlere vurgu yaptığına dikkat et.",
+      "id": "s08.ingilizce.u05.k07.orta.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.5.R2)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir turist rehberi şehir yaşamını anlatırken 'Şehirler çok canlıdır ancak bazen yoğun trafik nedeniyle ulaşım sıkıntılı olabilir' diyor. Rehberin bu cümlesinden ne çıkarılabilir?",
+      "secenekler": {
+        "a": "Şehir hayatının hem olumlu hem de olumsuz yanları vardır.",
+        "b": "Kırsal alanlar trafik konusunda şehirden daha kötüdür.",
+        "c": "Şehirde yaşamak sadece trafik sorunu yaratır."
+      },
+      "dogru": "a",
+      "median_time_s": 40,
+      "ipucu": "Cümledeki 'canlı' ve 'trafik' kelimelerinin zıtlığını değerlendir.",
+      "id": "s08.ingilizce.u05.k07.orta.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.5.R2)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Kırsal yaşamın avantajlarını araştıran bir öğrenci, hangi ifadeyi raporuna yazması daha uygun olur?",
+      "secenekler": {
+        "a": "Eğlence merkezlerine yakın olmak.",
+        "b": "Modern ve hızlı bir yaşam sürmek.",
+        "c": "Daha temiz hava ve huzurlu bir ortam."
+      },
+      "dogru": "c",
+      "median_time_s": 35,
+      "ipucu": "Kırsalın en temel özelliklerinin sakinlik ve doğa olduğunu hatırla.",
+      "id": "s08.ingilizce.u05.k07.orta.3",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.5.R2)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Hangisi bir şehirde yapabileceğiniz sosyal aktivitelerden biri değildir?",
+      "secenekler": {
+        "a": "Tiyatroya gitmek.",
+        "b": "Sinemada film izlemek.",
+        "c": "İnek sağmak."
+      },
+      "dogru": "c",
+      "median_time_s": 20,
+      "ipucu": "Hangi etkinlik şehir hayatının modern sosyal olanaklarıyla örtüşmez?",
+      "id": "s08.ingilizce.u05.k07.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.5.R2)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Şehir hayatının en büyük avantajı nedir?",
+      "secenekler": {
+        "a": "Sessiz bir ortam.",
+        "b": "Kolay ulaşım ve sosyal imkanlar.",
+        "c": "Trafik gürültüsü."
+      },
+      "dogru": "b",
+      "median_time_s": 20,
+      "ipucu": "Şehirde kolaylıkla erişebileceğimiz yerleri düşün.",
+      "id": "s08.ingilizce.u05.k07.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.5.R2)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.ingilizce.u05.k07",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:02:04.134963+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: ENG.8.5.R2)",
+  "video": null
+}

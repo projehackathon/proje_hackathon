@@ -1,0 +1,84 @@
+{
+  "ozet": "Birinci Dünya Savaşı, 1914-1918 yılları arasında dünyayı derinden etkileyen ve haritaların yeniden çizilmesine sebep olan küresel bir çatışmadır. Savaşın sonuçlarını anlamak için verileri; tablo, grafik veya diyagramlar gibi görsel araçlarla analiz etmek bize olayların boyutunu daha net gösterir. Örneğin bir sütun grafiğinde savaş öncesi ve sonrası imparatorlukların toprak kaybını kıyaslamak, yıkılan düzeni anlamamızı sağlar. Sık yapılan temel bir yanlış ise sadece asker kaybına odaklanıp savaşın siyasi ve sosyal değişimlerini yani yeni kurulan devletleri göz ardı etmektir. Verilere bakarken sadece sayılara değil, bu sayıların dünya düzeninde neleri değiştirdiğine de dikkat etmeliyiz. Böylece tarihteki kırılma noktalarını daha iyi kavrayabiliriz.",
+  "sorular": [
+    {
+      "soru": "Birinci Dünya Savaşı sonrasında imparatorlukların yıkılışını gösteren bir diyagramda, Avusturya-Macaristan ve Osmanlı gibi yapıların parçalandığı görülmektedir. Bu veriye göre, savaşın siyasi sonuçları hakkında hangisi söylenebilir?",
+      "secenekler": {
+        "a": "Dünya barışı kalıcı olarak sağlanmıştır",
+        "b": "Çok uluslu imparatorluk yapısı sona ermiştir",
+        "c": "Sömürgecilik faaliyetleri tamamen bitmiştir"
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "İmparatorlukların yıkılması ile yeni ulus devletlerin kurulması arasındaki ilişkiye odaklan.",
+      "id": "s08.inkilap.u02.k04.orta.1",
+      "kaynak": "YZ taslağı (kazanım: İTA.8.2.4)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Savaş sonrası nüfus kaybını gösteren bir tabloda, Avrupa'daki çalışma çağındaki erkek nüfusunun ciddi oranda azaldığı gözlenmektedir. Bu grafik verisi, savaş sonrası ekonomiyi nasıl etkilemiş olabilir?",
+      "secenekler": {
+        "a": "Tarım ve sanayi üretiminde iş gücü ihtiyacı artmıştır",
+        "b": "Eğitim sisteminde köklü değişiklikler yaşanmıştır",
+        "c": "Teknolojik gelişmeler tamamen durmuştur"
+      },
+      "dogru": "a",
+      "median_time_s": 50,
+      "ipucu": "Üretim yapmak için insan gücünün önemini düşün.",
+      "id": "s08.inkilap.u02.k04.orta.2",
+      "kaynak": "YZ taslağı (kazanım: İTA.8.2.4)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Savaş öncesi ve sonrası dünya haritasını gösteren bir karşılaştırma tablosunda, yeni devletlerin isimlerinin (Polonya, Çekoslovakya gibi) eklenmesi neyi kanıtlar?",
+      "secenekler": {
+        "a": "Avrupa'da sınırların korunduğunu",
+        "b": "Milli irade kavramının önem kazandığını",
+        "c": "İmparatorlukların daha da büyüdüğünü"
+      },
+      "dogru": "b",
+      "median_time_s": 40,
+      "ipucu": "Yeni kurulan devletlerin genellikle kendi milletlerini temsil ettiğini hatırla.",
+      "id": "s08.inkilap.u02.k04.orta.3",
+      "kaynak": "YZ taslağı (kazanım: İTA.8.2.4)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Birinci Dünya Savaşı sonunda imzalanan barış antlaşmalarını listeleyen bir tabloya baktığımızda, savaşın hangi alanda bir sonuç doğurduğunu söyleyebiliriz?",
+      "secenekler": {
+        "a": "Hukuki",
+        "b": "Sanatsal",
+        "c": "Sportif"
+      },
+      "dogru": "a",
+      "median_time_s": 25,
+      "ipucu": "Antlaşmalar hangi kuralları belirler?",
+      "id": "s08.inkilap.u02.k04.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: İTA.8.2.4)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Savaş sonrası toprak kayıplarını gösteren bir grafikte en çok bölge kaybeden devletler arasında yer alan Osmanlı Devleti, bu görsel veriye göre hangi durumu yaşamıştır?",
+      "secenekler": {
+        "a": "Genişleme",
+        "b": "Küçülme",
+        "c": "Tarafsızlık"
+      },
+      "dogru": "b",
+      "median_time_s": 20,
+      "ipucu": "Toprak kaybetmek devletin boyutunu nasıl değiştirir?",
+      "id": "s08.inkilap.u02.k04.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: İTA.8.2.4)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.inkilap.u02.k04",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:12:04.690644+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: İTA.8.2.4)",
+  "video": null
+}

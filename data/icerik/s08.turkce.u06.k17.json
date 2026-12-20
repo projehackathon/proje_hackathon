@@ -1,0 +1,84 @@
+{
+  "ozet": "Sözlü olarak tartışabilme, belirli bir konu üzerinde farklı bakış açılarının kanıtlar sunularak konuşulması sürecidir. Bu beceri, karşılıklı saygı çerçevesinde fikirlerin özgürce ifade edilmesini ve ortak bir sonuca ulaşılmasını hedefler. Örneğin bir grup arkadaşın hangi oyunun oynanacağına karar verirken her bireyin nedenini açıklaması, etkili bir tartışma sürecidir. Tartışma sırasında karşıdaki kişinin sözünü kesmeden dinlemek ve onun fikrine değer vermek oldukça önemlidir. Ancak birçok kişi, tartışmayı bir kazanma mücadelesi olarak görüp duygusal tepkiler verir. Bu yaklaşım, ortak bir paydada buluşmayı zorlaştırarak iletişimi koparır. İyi bir tartışmacı, başkasının düşüncesini çürütmeye odaklanmak yerine kendi düşüncesini destekleyen mantıklı gerekçeler sunmalıdır.",
+  "sorular": [
+    {
+      "soru": "Bir okul projesi tartışmasında arkadaşınızın görüşünüze katılmadığını gördünüz. Bu durumda akademik bir tutumla nasıl karşılık verirsiniz?",
+      "secenekler": {
+        "a": "Kendi fikrimin neden daha iyi olduğunu kanıtlarla açıklarım.",
+        "b": "Arkadaşıma yanlış düşündüğünü söyleyerek tartışmayı bitiririm.",
+        "c": "Düşüncelerini söylememesi gerektiğini belirterek konuyu kapatırım."
+      },
+      "dogru": "a",
+      "median_time_s": 45,
+      "ipucu": "Tartışmalarda kişiye değil fikre odaklanmak ve kanıt sunmak esastır.",
+      "id": "s08.turkce.u06.k17.orta.1",
+      "kaynak": "YZ taslağı (kazanım: T.K.8.16)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Sınıf başkanlığı seçiminde bir tartışma ortamı oluşturuldu. Hangi davranış etkili bir tartışma becerisi göstergesi değildir?",
+      "secenekler": {
+        "a": "Düşünceleri ifade ederken nazik ve net bir dil kullanmak.",
+        "b": "Karşı taraf konuşurken sözünü kesmeden dikkatle dinlemek.",
+        "c": "Kendi fikrimi kabul ettirmek için karşı tarafın hatalarını aramak."
+      },
+      "dogru": "c",
+      "median_time_s": 40,
+      "ipucu": "Tartışma, diğerini küçük düşürme yeri değil, fikir alışverişi alanıdır.",
+      "id": "s08.turkce.u06.k17.orta.2",
+      "kaynak": "YZ taslağı (kazanım: T.K.8.16)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Grup ödevinde bir konu hakkında fikir birliğine varılamadığında 'Önerini anlıyorum ancak şu noktada farklı düşünüyorum çünkü...' cümlesiyle başlamak neyi sağlar?",
+      "secenekler": {
+        "a": "Tartışmayı kazandığınızı gösterir.",
+        "b": "İletişimi sağlıklı tutarak mantıklı gerekçe sunmanızı sağlar.",
+        "c": "Karşı tarafın düşüncesini tamamen yok saymanızı sağlar."
+      },
+      "dogru": "b",
+      "median_time_s": 50,
+      "ipucu": "Empati ve nezaket, tartışmanın seviyesini belirler.",
+      "id": "s08.turkce.u06.k17.orta.3",
+      "kaynak": "YZ taslağı (kazanım: T.K.8.16)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Sözlü tartışma yaparken aşağıdakilerden hangisi yapılması gereken olumlu bir davranıştır?",
+      "secenekler": {
+        "a": "Sadece kendi düşüncemi sesli söylemek.",
+        "b": "Karşımızdakini nezaketle dinlemek.",
+        "c": "Tartışmayı yüksek sesle yönetmek."
+      },
+      "dogru": "b",
+      "median_time_s": 20,
+      "ipucu": "İyi bir konuşmacı olmanın yarısı iyi bir dinleyici olmaktır.",
+      "id": "s08.turkce.u06.k17.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: T.K.8.16)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Sözlü olarak tartışabilme becerisi ile ilgili hangisi doğrudur?",
+      "secenekler": {
+        "a": "Sadece uzman kişilerin yapabileceği bir eylemdir.",
+        "b": "Fikirlerin kanıtlarla ifade edildiği bir iletişim sürecidir.",
+        "c": "Her zaman tartışmanın kazananı olması gerekir."
+      },
+      "dogru": "b",
+      "median_time_s": 25,
+      "ipucu": "Tartışmak, çatışmak değil, fikirleri paylaşmaktır.",
+      "id": "s08.turkce.u06.k17.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: T.K.8.16)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.turkce.u06.k17",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:39:04.086295+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: T.K.8.16)",
+  "video": null
+}

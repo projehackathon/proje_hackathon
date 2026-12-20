@@ -1,0 +1,84 @@
+{
+  "ozet": "Problem çözümüne yönelik konuşma, bir zorluk karşısında mantıklı, kanıta dayalı ve çözüm odaklı çözüm önerilerini sözlü olarak sunma becerisini ifade eder. Örneğin, okul kantininde oluşan uzun sıraları önlemek için 'sıra numarası uygulaması' fikrini nedenleriyle açıklayan bir konuşma, bu yeteneğin tipik bir göstergesidir. İyi bir çözüm konuşmasında, sorunun sadece etkileri değil, kök nedenleri de analiz edilmelidir. Konuşmacı, çözümünü sunarken verilerden ve somut önerilerden yararlanarak dinleyicileri ikna etmeye çalışır. Sık yapılan temel bir yanlış ise, sorunu tanımlarken çözüm üretmek yerine sürekli şikayet edip başkalarını suçlayan bir dil kullanmaktır. Bu durum, yapıcı bir diyalog ortamını zedeleyerek sorunun çözülmesini engeller. Etkili bir çözüm konuşması, her zaman çözümün uygulanabilirliğini ve faydalarını vurgulamalıdır.",
+  "sorular": [
+    {
+      "soru": "Bir öğrenci, sınıfın havalandırma sorunu için hazırladığı konuşmada önce durumu analiz etmiş, ardından çözüm önerilerini sunmuştur. Öğrencinin konuşmasında izlediği hangi yaklaşım, problem çözme becerisi açısından en hatalıdır?",
+      "secenekler": {
+        "a": "Sorunun sadece mevcut sonuçlarından şikayet edip kimin suçlu olduğunu vurgulaması",
+        "b": "Çözümün maliyetini ve uygulanabilirlik aşamalarını tek tek açıklaması",
+        "c": "Daha önce benzer durumlarda işe yarayan yöntemlerden örnekler vermesi"
+      },
+      "dogru": "a",
+      "median_time_s": 45,
+      "ipucu": "Problem çözme odaklı konuşmalar şikayet etmek yerine geliştirici ve yapıcı öneriler sunmalıdır.",
+      "id": "s08.turkce.u06.k18.orta.1",
+      "kaynak": "YZ taslağı (kazanım: T.K.8.18)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Okul bahçesindeki atık yönetimi üzerine konuşma yapan bir arkadaşınız, 'Bahçedeki çöpler çevre kirliliğine yol açıyor; eğer çöp kutusu sayılarını artırırsak hem temizlik personeline destek oluruz hem de çevre bilinci gelişir.' demiştir. Bu konuşmacı ile ilgili aşağıdakilerden hangisi söylenebilir?",
+      "secenekler": {
+        "a": "Sadece sorunu dile getirip bir öneri sunmaktan kaçınmıştır",
+        "b": "Sorunu tanımlayıp somut bir çözüm ve fayda ilişkisi kurmuştur",
+        "c": "Konuşmasında duygusal bir dil kullanarak kanıt sunmayı ihmal etmiştir"
+      },
+      "dogru": "b",
+      "median_time_s": 40,
+      "ipucu": "Konuşmacının önerisi, 'yaparsak-olur' şeklinde bir mantıkla oluşturulmuş.",
+      "id": "s08.turkce.u06.k18.orta.2",
+      "kaynak": "YZ taslağı (kazanım: T.K.8.18)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir arkadaşınızın okul yemekhanesindeki yoğunluk için 'Herkes acele ediyor, yemekler zaten kötü' şeklinde bir konuşma yaptığı gözlemlenmiştir. Bu arkadaşınızın yaptığı konuşmada eksik olan temel unsurlar nelerdir?",
+      "secenekler": {
+        "a": "Kişisel fikir belirtme ve yüksek sesle konuşma",
+        "b": "Problem tanımı yapma ve çözüm önerisi sunma",
+        "c": "İstatistiksel veri kullanma ve dinleyiciyi selamlama"
+      },
+      "dogru": "b",
+      "median_time_s": 35,
+      "ipucu": "Etkili bir problem çözme konuşması sadece sorunu betimlemekle kalmaz, iyileştirme adımları da önerir.",
+      "id": "s08.turkce.u06.k18.orta.3",
+      "kaynak": "YZ taslağı (kazanım: T.K.8.18)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Aşağıdakilerden hangisi bir 'problem çözümüne yönelik konuşma' yapan birinin temel amacı olmalıdır?",
+      "secenekler": {
+        "a": "Sadece başkalarını eleştirmek",
+        "b": "Soruna dair mantıklı ve yapıcı çözüm önerileri sunmak",
+        "c": "Sorunu anlatırken mümkün olduğunca çok kişiyi suçlamak"
+      },
+      "dogru": "b",
+      "median_time_s": 20,
+      "ipucu": "Çözüm odaklılık yapıcı olmayı gerektirir.",
+      "id": "s08.turkce.u06.k18.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: T.K.8.18)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Problem çözme konuşması yapacak bir öğrencinin konuşmasına başlarken aşağıdakilerden hangisini yapması beklenir?",
+      "secenekler": {
+        "a": "Sorunu açık ve anlaşılır bir şekilde tanımlamak",
+        "b": "Hiç kimseyle konuşmadan sessizce beklemek",
+        "c": "Sorunla ilgisi olmayan farklı konulardan bahsetmek"
+      },
+      "dogru": "a",
+      "median_time_s": 20,
+      "ipucu": "Etkili bir konuşma, sorunun ne olduğunu net bir şekilde tanımlayarak başlamalıdır.",
+      "id": "s08.turkce.u06.k18.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: T.K.8.18)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.turkce.u06.k18",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:39:05.333507+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: T.K.8.18)",
+  "video": null
+}

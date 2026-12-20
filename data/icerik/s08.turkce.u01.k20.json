@@ -1,0 +1,84 @@
+{
+  "ozet": "Konuşma sürecini yönetmek, karşılıklı etkileşim sırasında düşüncelerimizi düzenli, anlaşılır ve etkili bir biçimde aktarma becerisidir. Bu süreçte konuşmacı, dinleyicinin tepkilerini takip ederek gerektiğinde anlatımını sadeleştirir veya vurgularını değiştirir. Örneğin, bir arkadaşınıza oyun stratejisini anlatırken onun anlamadığını fark edip örneklerinizi çoğaltmanız, süreci başarılı bir şekilde yönettiğinizi gösterir. İyi bir yönetici, kendi konuşma süresini verimli kullanırken karşı tarafa da söz hakkı tanıyarak dengeli bir iletişim kurar. Ancak en sık yapılan yanlışlardan biri, konuşmayı tek taraflı hale getirip karşımızdaki kişinin geri bildirimlerini dikkate almadan uzun süre sadece kendimizin konuşmasıdır. Bu durum iletişimin kopmasına ve mesajın yanlış anlaşılmasına yol açabilir.",
+  "sorular": [
+    {
+      "soru": "Bir grup çalışmasında konuşma sırası sana geldiğinde, arkadaşının az önce anlattığı konuya atıfta bulunarak 'Dediğin fikre katılıyorum, üzerine şunu da ekleyebilirim' şeklinde başlaman, süreci nasıl etkiler?",
+      "secenekler": {
+        "a": "İletişimi koparır ve zaman kaybına neden olur.",
+        "b": "Konuşmalar arasındaki bağı güçlendirir ve tutarlılığı artırır.",
+        "c": "Kendi düşüncelerini gizlemeni sağlar."
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Konuşma akışını sürdürmek için önceki bilgilerle bağ kurmak önemlidir.",
+      "id": "s08.turkce.u01.k20.orta.1",
+      "kaynak": "YZ taslağı (kazanım: T.K.8.1)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Sunum sırasında dinleyicilerin ilgisinin dağıldığını fark eden bir öğrenci, konuşma sürecini yönetmek için hangisini yapmalıdır?",
+      "secenekler": {
+        "a": "Sadece elindeki notları okumaya devam etmelidir.",
+        "b": "Hızla konuşup konuyu bitirmelidir.",
+        "c": "Soru sorarak veya konuyu örneklendirerek dinleyiciyi sürece dahil etmelidir."
+      },
+      "dogru": "c",
+      "median_time_s": 50,
+      "ipucu": "Geri bildirimleri kullanmak etkili bir konuşma stratejisidir.",
+      "id": "s08.turkce.u01.k20.orta.2",
+      "kaynak": "YZ taslağı (kazanım: T.K.8.1)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir tartışma anında arkadaşınız sözünüzü kestiğinde, 'Şu an anlatacaklarım bittiğinde sözü sana bırakacağım, lütfen tamamlamama izin ver' demeniz neyi ifade eder?",
+      "secenekler": {
+        "a": "Konuşma sırasını ve sınırlarını saygılı bir şekilde koruduğunuzu.",
+        "b": "Arkadaşınızla tartışmaya devam etmek istemediğinizi.",
+        "c": "Karşınızdaki kişinin fikrine değer vermediğinizi."
+      },
+      "dogru": "a",
+      "median_time_s": 40,
+      "ipucu": "Sınır belirlemek konuşmanın kalitesini artırır.",
+      "id": "s08.turkce.u01.k20.orta.3",
+      "kaynak": "YZ taslağı (kazanım: T.K.8.1)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Konuşma sürecini yönetmek ne anlama gelir?",
+      "secenekler": {
+        "a": "Sadece çok hızlı konuşmaktır.",
+        "b": "İletişimi düzenli, etkili ve dengeli bir şekilde sürdürmektir.",
+        "c": "Sadece başkalarını dinlemektir."
+      },
+      "dogru": "b",
+      "median_time_s": 20,
+      "ipucu": "İletişim sürecini planlı bir şekilde yönetmekten bahsediyoruz.",
+      "id": "s08.turkce.u01.k20.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: T.K.8.1)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Konuşurken karşıdaki kişinin vücut dilini takip etmek bize ne kazandırır?",
+      "secenekler": {
+        "a": "Konuşmamızı ne zaman hızlandıracağımızı veya değiştireceğimizi anlamamızı sağlar.",
+        "b": "Sadece dinleyiciyi izlememizi sağlar.",
+        "c": "Kendi bildiğimizi okumamızı kolaylaştırır."
+      },
+      "dogru": "a",
+      "median_time_s": 25,
+      "ipucu": "İletişim bir etkileşim sürecidir.",
+      "id": "s08.turkce.u01.k20.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: T.K.8.1)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.turkce.u01.k20",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:23:13.272019+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: T.K.8.1)",
+  "video": null
+}

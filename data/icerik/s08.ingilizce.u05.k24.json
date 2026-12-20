@@ -1,0 +1,84 @@
+{
+  "ozet": "Yaşadığımız çevre, günlük sosyal hayatımızı ve kişisel mutluluğumuzu doğrudan etkileyen en önemli unsurlardan biridir. Şehir hayatı sunduğu imkanlar ve sosyal etkinliklerle renkli olsa da bazen gürültülü ve kalabalık olabilir. Kırsal yaşam ise daha sakin, doğayla iç içe ve huzurlu bir atmosfer sunar. Örneğin, şehirde yaşayan biri hafta sonu tiyatroya gitmeyi tercih ederken, köyde yaşayan biri bahçe işleriyle uğraşarak gününü geçirebilir. Yaşadığımız yerin avantaj ve dezavantajlarını tartarken kişisel tercihlerimiz ön plandadır. En sık yapılan yanlış, sadece şehrin imkanlarına odaklanıp kırsalın huzurlu doğasını göz ardı etmektir. Kendi yaşam deneyimlerimizi başkalarınınkiyle kıyaslayarak nerede daha mutlu olduğumuzu keşfedebiliriz.",
+  "sorular": [
+    {
+      "soru": "Ayşe şehirde yaşamayı seviyor çünkü ulaşım imkanları çok fazla. Ancak büyük şehirlerin gürültüsünden ve hava kirliliğinden bazen yoruluyor. Bu duruma göre Ayşe için en uygun çıkarım hangisidir?",
+      "secenekler": {
+        "a": "Şehir hayatının konforunu seviyor ama huzur arayışı da devam ediyor.",
+        "b": "Köy hayatının sıkıcılığından dolayı şehri terk etmek istiyor.",
+        "c": "Sosyal etkinliklerden tamamen vazgeçerek sakin bir yere yerleşecek."
+      },
+      "dogru": "a",
+      "median_time_s": 45,
+      "ipucu": "Metindeki hem olumlu (konfor) hem olumsuz (gürültü) yönlere odaklan.",
+      "id": "s08.ingilizce.u05.k24.orta.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.5.S6)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Ali, arkadaşı Cem'in köy hayatı hakkında söylediklerini dinledi: 'Köyde market uzak ama trafik sorunu yok, komşuluk ilişkileri de çok samimi.' Buna göre Ali ne düşünmelidir?",
+      "secenekler": {
+        "a": "Köy hayatı sadece eksikliklerle doludur.",
+        "b": "Kırsal yaşamın kendine has zorlukları kadar sosyal avantajları da vardır.",
+        "c": "Şehirde yaşamak her zaman daha sağlıklı bir tercihtir."
+      },
+      "dogru": "b",
+      "median_time_s": 40,
+      "ipucu": "Hem trafik yok diyerek avantajı hem market uzak diyerek zorluğu belirtiyor.",
+      "id": "s08.ingilizce.u05.k24.orta.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.5.S6)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Eğer biri 'Şehirdeki spor merkezleri ve konserler benim için çok önemli' diyorsa, bu kişi sosyal hayatı hakkında hangi düşünceyi yansıtıyor?",
+      "secenekler": {
+        "a": "Doğa yürüyüşlerini sosyal aktiviteye tercih ediyor.",
+        "b": "Fiziksel imkanların olduğu bir çevrede yaşamanın mutluluğunu önemsiyor.",
+        "c": "Kırsal bölgelerin sunduğu sessizlikten hoşlanıyor."
+      },
+      "dogru": "b",
+      "median_time_s": 35,
+      "ipucu": "Spor merkezi ve konser kelimeleri sosyal ve fiziksel imkanlarla ilgilidir.",
+      "id": "s08.ingilizce.u05.k24.orta.3",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.5.S6)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Hangi seçenek şehir hayatının bir avantajı olarak değerlendirilebilir?",
+      "secenekler": {
+        "a": "Daha fazla ulaşım ve sosyal etkinlik seçeneği.",
+        "b": "Sokaklarda sürekli trafik yoğunluğu.",
+        "c": "Çok fazla hava kirliliği."
+      },
+      "dogru": "a",
+      "median_time_s": 20,
+      "ipucu": "Avantaj, hayatı kolaylaştıran veya eğlendiren unsurdur.",
+      "id": "s08.ingilizce.u05.k24.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.5.S6)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Kırsal yaşamın öne çıkan özelliği aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "a": "Gökdelenlerin ve çok kalabalık yerlerin olması.",
+        "b": "Doğa ile iç içe, daha sakin ve huzurlu olması.",
+        "c": "Çok sayıda alışveriş merkezinin bulunması."
+      },
+      "dogru": "b",
+      "median_time_s": 20,
+      "ipucu": "Kırsal (rural) denilince akla gelen ilk şey sakinliktir.",
+      "id": "s08.ingilizce.u05.k24.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.5.S6)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.ingilizce.u05.k24",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:03:16.596548+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: ENG.8.5.S6)",
+  "video": null
+}

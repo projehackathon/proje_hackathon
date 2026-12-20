@@ -1,0 +1,84 @@
+{
+  "ozet": "Müzik kültürü, bir toplumun değerlerini, duygularını ve tarihini yansıtan seslerin bütünüdür. Yaşadığımız çevredeki müzik etkinliklerini gözlemlemek, kültürel zenginliğimizi keşfetmemize ve sanata olan bakış açımızı geliştirmemize yardımcı olur. Örneğin, şehrinizdeki bir belediye konserini veya mahallenizdeki bir halk müziği dinletisini takip etmek, müziğin toplumsal işlevini anlamanızı sağlar. Bu tür etkinliklere katılırken sadece dinleyici olmak yerine, kullanılan çalgıları ve müzik türlerinin özelliklerini analiz etmeye çalışmak önemlidir. Pek çok kişi müzik etkinliğini sadece konser salonuyla sınırlı görür; ancak koro çalışmaları, müzik atölyeleri ve sokak müzisyenlerinin icraları da birer kültürel etkinliktir. Çevrenizdeki bu fırsatları değerlendirmek, müzikal birikiminizi artıracaktır.",
+  "sorular": [
+    {
+      "soru": "Ahmet, yaşadığı ilçedeki müzik etkinliklerini araştırırken yerel kütüphanede düzenlenen 'Türk Halk Müziği' seminerine ve ardından belediyenin açtığı bağlama kursuna katılmıştır. Ahmet'in bu tutumuyla ilgili aşağıdakilerden hangisi söylenebilir?",
+      "secenekler": {
+        "a": "Sadece popüler müzik etkinliklerine ilgi duymaktadır.",
+        "b": "Müzik kültürünü öğrenmek için çevresindeki olanakları aktif bir şekilde değerlendirmektedir.",
+        "c": "Etkinlikleri sadece eğlenmek amacıyla takip etmektedir."
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Ahmet'in katıldığı etkinliklerin hem teorik hem de uygulamalı olması, onun müzik kültürü konusundaki istekliliğini gösterir.",
+      "id": "s08.muzik.u02.k05.orta.1",
+      "kaynak": "YZ taslağı (kazanım: MÜZ.8.2.5)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir grup öğrenci, çevrelerindeki müzikal gelişmeleri takip etmek için bir çizelge hazırlamıştır. Aşağıdakilerden hangisi bu çizelgede 'müzik etkinliği' başlığı altında yer alabilir?",
+      "secenekler": {
+        "a": "Okul bahçesinde yapılan satranç turnuvası",
+        "b": "Şehir merkezinde düzenlenen koro festivali",
+        "c": "Yerel parktaki ağaç dikme töreni"
+      },
+      "dogru": "b",
+      "median_time_s": 40,
+      "ipucu": "Müzik etkinliği, ses ve ezgilerin ön planda olduğu, icracıların ve dinleyicilerin bir araya geldiği bir organizasyon olmalıdır.",
+      "id": "s08.muzik.u02.k05.orta.2",
+      "kaynak": "YZ taslağı (kazanım: MÜZ.8.2.5)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Yaşadığı yerdeki müzik etkinliklerini gözlemleyen bir öğrenci, konser sonrası orkestra şefiyle konuşarak müziğin toplumsal birleştiriciliği üzerine bilgi alıyor. Bu öğrencinin davranışı hakkında ne söylenebilir?",
+      "secenekler": {
+        "a": "Müzik etkinliğini sadece izleyici olarak tüketmekle yetinmiştir.",
+        "b": "Etkinliğin içeriğine dair eleştirel ve araştırmacı bir tutum sergilemiştir.",
+        "c": "Sadece profesyonel müzisyen olmak istediği için etkinliklere katılmıştır."
+      },
+      "dogru": "b",
+      "median_time_s": 50,
+      "ipucu": "Etkinlik sonrası yapılan sorgulamalar, kişinin müzik kültürünü daha derinden kavradığının göstergesidir.",
+      "id": "s08.muzik.u02.k05.orta.3",
+      "kaynak": "YZ taslağı (kazanım: MÜZ.8.2.5)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Aşağıdakilerden hangisi yaşadığımız çevrede katılabileceğimiz bir müzik etkinliğidir?",
+      "secenekler": {
+        "a": "Resim sergisi açılışı",
+        "b": "İlçe belediyesi tarafından düzenlenen halk konseri",
+        "c": "Okulda yapılan matematik sınavı"
+      },
+      "dogru": "b",
+      "median_time_s": 20,
+      "ipucu": "Konser, müzik ile ilgili bir etkinliktir.",
+      "id": "s08.muzik.u02.k05.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: MÜZ.8.2.5)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Yaşadığımız yerdeki müzik etkinliklerini gözlemlemek bize ne kazandırır?",
+      "secenekler": {
+        "a": "Daha fazla ödev yapmamızı sağlar.",
+        "b": "Müzik kültürümüzün gelişmesine katkı sağlar.",
+        "c": "Müzik aletlerinin fiyatlarını öğrenmemizi sağlar."
+      },
+      "dogru": "b",
+      "median_time_s": 25,
+      "ipucu": "Gözlem yapmak, yeni bilgileri öğrenmemize ve kültürel olarak gelişmemize yardımcı olur.",
+      "id": "s08.muzik.u02.k05.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: MÜZ.8.2.5)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.muzik.u02.k05",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:16:04.705788+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: MÜZ.8.2.5)",
+  "video": null
+}

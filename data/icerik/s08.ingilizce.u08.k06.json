@@ -1,0 +1,84 @@
+{
+  "ozet": "Gelecekte yaşam ve ulaşım konusu, teknolojinin dünyamızı nasıl değiştireceğini hayal etmemizi sağlar. Gelecekte, kendi kendine giden otomobiller ve uçan araçlar gibi taşıtlar sayesinde ulaşım daha hızlı ve güvenli olacaktır. Örneğin, trafiğe takılmadan gideceğimiz uçan araçlar, ulaşım anlayışımızı tamamen dönüştürecektir. Bu teknolojiler sayesinde insanlar çok daha uzun mesafeleri kısa sürede aşabilecektir. Ancak birçok öğrenci, gelecekte sadece otomobillerin olacağını düşünerek büyük bir yanılgıya düşmektedir. Oysa geleceğin dünyası, robotik sistemler ve yapay zeka ile entegre olmuş çok modlu bir ulaşım ağına sahip olacaktır. Bu yenilikler, günlük hayatımızı kolaylaştırmayı amaçlayan sürdürülebilir tasarımlardır.",
+  "sorular": [
+    {
+      "soru": "If scientists develop faster flying vehicles for public transport, what will most likely happen to the urban daily life of people?",
+      "secenekler": {
+        "a": "People will spend more time waiting for traffic jams in cars.",
+        "b": "Commuting between home and work will become much shorter and easier.",
+        "c": "Walking will be the only way to reach city centers."
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Think about the main purpose of faster vehicles in busy cities.",
+      "id": "s08.ingilizce.u08.k06.orta.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.8.R1)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Self-driving cars are expected to have advanced sensors. Why is this feature important for the future of road safety?",
+      "secenekler": {
+        "a": "Because sensors can help cars avoid human errors and accidents.",
+        "b": "Because sensors make the car consume more energy than manual cars.",
+        "c": "Because sensors allow the passengers to drive the car themselves."
+      },
+      "dogru": "a",
+      "median_time_s": 40,
+      "ipucu": "Consider what happens when a machine detects obstacles better than a human.",
+      "id": "s08.ingilizce.u08.k06.orta.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.8.R1)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Imagine a world where autonomous cars are everywhere. Which of these outcomes is the most logical prediction for the future?",
+      "secenekler": {
+        "a": "We will have more accidents because of technology.",
+        "b": "Individual driving skills will become more important than ever.",
+        "c": "The need for manual steering will decrease significantly."
+      },
+      "dogru": "c",
+      "median_time_s": 50,
+      "ipucu": "If a car is 'autonomous', does it need a driver to hold the wheel?",
+      "id": "s08.ingilizce.u08.k06.orta.3",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.8.R1)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Which of these is a vehicle that we expect to see more of in the future?",
+      "secenekler": {
+        "a": "Horse carriages",
+        "b": "Flying vehicles",
+        "c": "Steam trains"
+      },
+      "dogru": "b",
+      "median_time_s": 15,
+      "ipucu": "Look for a modern transportation concept.",
+      "id": "s08.ingilizce.u08.k06.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.8.R1)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "What do we call cars that can drive themselves without a human driver?",
+      "secenekler": {
+        "a": "Self-driving cars",
+        "b": "Manual bicycles",
+        "c": "Walking paths"
+      },
+      "dogru": "a",
+      "median_time_s": 15,
+      "ipucu": "The prefix 'self-' means by itself.",
+      "id": "s08.ingilizce.u08.k06.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.8.R1)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.ingilizce.u08.k06",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:09:04.174954+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: ENG.8.8.R1)",
+  "video": null
+}

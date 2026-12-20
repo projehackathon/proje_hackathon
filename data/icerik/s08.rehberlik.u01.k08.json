@@ -1,0 +1,84 @@
+{
+  "ozet": "Bilişim teknolojilerini kullanırken kendini yönetmek, dijital araçların karşısında zamanı, dikkati ve davranışları bilinçli bir şekilde kontrol edebilme becerisidir. Bu süreç, sadece teknolojiye erişmek değil, dijital dünyada attığımız her adımın sorumluluğunu üstlenmek anlamına gelir. Örneğin, bir arkadaşınla mesajlaşırken veya oyun oynarken saatin farkında olup ödevlerine zaman ayırmak, kendini yönetebildiğini gösterir. Birçok öğrenci, sosyal medya akışında kaybolarak vaktin nasıl geçtiğini anlamaz ve akademik sorumluluklarını aksatır. Dijital ortamdaki bu kontrolsüz kullanım, genellikle ekran bağımlılığına veya odaklanma sorunlarına yol açar. Kendi sınırlarını belirlemek ve dijital alışkanlıklarını düzenli gözden geçirmek, sağlıklı bir teknoloji kullanımı için şarttır.",
+  "sorular": [
+    {
+      "soru": "Eren, online bir oyunda arkadaşlarıyla vakit geçirirken akşam saat 20.00'de derslerine başlaması gerektiğini hatırlar. Ancak arkadaşları bir tur daha atmayı teklif eder. Eren, 'Ödevlerimi bitirdikten sonra tekrar geleceğim.' diyerek oyundan çıkar. Bu durum Eren'in hangi beceriye sahip olduğunu gösterir?",
+      "secenekler": {
+        "a": "Sosyal uyum sağlama",
+        "b": "Dijital ortamda kendini yönetme",
+        "c": "Teknolojiye meraklı olma"
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Eren kendi kararıyla teknoloji kullanımına sınır koymuştur.",
+      "id": "s08.rehberlik.u01.k08.orta.1",
+      "kaynak": "YZ taslağı (kazanım: kod yok)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Seda, akşam saatlerinde ders çalışırken sürekli telefonundan gelen bildirim sesleri nedeniyle odaklanmakta zorlanır. Telefonunu başka bir odaya bırakarak çalışmaya devam eder. Seda'nın bu davranışı için ne söylenebilir?",
+      "secenekler": {
+        "a": "Dijital araçların dikkat dağıtıcı etkisini yönetmiştir.",
+        "b": "Teknolojik araçları kullanmayı tamamen bırakmıştır.",
+        "c": "Sadece ders çalışırken teknolojiye karşı önyargılıdır."
+      },
+      "dogru": "a",
+      "median_time_s": 50,
+      "ipucu": "Seda bildirimlerin dikkatini dağıtmasına izin vermemiştir.",
+      "id": "s08.rehberlik.u01.k08.orta.2",
+      "kaynak": "YZ taslağı (kazanım: kod yok)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir öğrencinin dijital dünyada kendini yönettiğini kanıtlayan en net davranış hangisidir?",
+      "secenekler": {
+        "a": "Çok fazla uygulama indirip hepsini denemek",
+        "b": "Teknolojiyi kullanırken fiziksel ve zihinsel sınırlarını korumak",
+        "c": "İnternette her gördüğü bilgiyi hızlıca başkalarıyla paylaşmak"
+      },
+      "dogru": "b",
+      "median_time_s": 40,
+      "ipucu": "Kendi sınırlarını ve sağlığını korumak öz yönetimdir.",
+      "id": "s08.rehberlik.u01.k08.orta.3",
+      "kaynak": "YZ taslağı (kazanım: kod yok)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Bilişim teknolojilerini kullanırken ekran karşısında geçirilen süreyi planlamak hangi kavrama girer?",
+      "secenekler": {
+        "a": "Kendini yönetme",
+        "b": "Başkalarını yönetme",
+        "c": "Teknolojiyi yasaklama"
+      },
+      "dogru": "a",
+      "median_time_s": 25,
+      "ipucu": "Kontrolün sizde olduğu süreçlerden bahsediyoruz.",
+      "id": "s08.rehberlik.u01.k08.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: kod yok)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Aşağıdakilerden hangisi bilinçli bir teknoloji kullanıcısının davranışıdır?",
+      "secenekler": {
+        "a": "Sabaha kadar oyun oynamak",
+        "b": "Belirlenen sürede teknolojiyi kullanıp bırakmak",
+        "c": "Ders saatlerinde sürekli sosyal medyaya girmek"
+      },
+      "dogru": "b",
+      "median_time_s": 20,
+      "ipucu": "Bilinçli kullanım bir düzen gerektirir.",
+      "id": "s08.rehberlik.u01.k08.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: kod yok)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.rehberlik.u01.k08",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:17:14.647791+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: kod yok)",
+  "video": null
+}

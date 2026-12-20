@@ -1,0 +1,84 @@
+{
+  "ozet": "Tasarımı ürüne dönüştürmek, zihninizde kurguladığınız fikirleri somut bir nesneye dönüştürme sürecidir. Bu süreçte sadece çizim yapmak yeterli değildir; seçilen malzemelerin işlevselliği, dayanıklılığı ve birleştirme yöntemleri büyük önem taşır. Örneğin, geri dönüştürülebilir malzemelerden bir kalemlik tasarlarken, hangi yapıştırıcının kartonu daha güçlü tutacağını ve parçaların nasıl dengeli duracağını planlamanız gerekir. Bir tasarımı ürüne çevirirken sıkça yapılan en temel yanlış, malzemelerin özelliklerini dikkate almadan sadece görünüme odaklanmaktır. İyi bir tasarım, kullanışlılık ile estetiğin doğru birleşiminden doğar. Üretim aşamasında hataları önlemek için önce küçük ölçekli prototipler hazırlamak, ürünün başarısını artıracaktır.",
+  "sorular": [
+    {
+      "soru": "Bir öğrenci, eski plastik şişelerden otomatik sulama sistemi tasarlamıştır. Ürünü yaparken şişenin içine yerleştireceği borunun sızdırmaz olması gerekmektedir. Öğrenci süreci başarıyla tamamlamak için hangi adımı izlemelidir?",
+      "secenekler": {
+        "a": "Sadece dış görünüşe odaklanıp boruları boyamalıdır.",
+        "b": "Sızdırmazlık testi yaparak bağlantı noktalarını iyileştirmelidir.",
+        "c": "Ürünün ağırlığını artırmak için içini taşla doldurmalıdır."
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Sızıntıyı engellemek için bağlantı noktalarının sağlamlığı kontrol edilmelidir.",
+      "id": "s08.teknoloji.u07.k02.orta.1",
+      "kaynak": "YZ taslağı (kazanım: TT.8.7.2)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Ekolojik bir oyuncak tasarlayan Ahmet, ahşap parçaları birleştirmek için yanlış yapıştırıcı seçtiğinden parçaların ayrıldığını görmüştür. Ahmet'in yaşadığı bu sorunun temel sebebi aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "a": "Tasarımın çizim aşamasını atlaması.",
+        "b": "Malzeme ve birleştirme yöntemi uyumsuzluğu.",
+        "c": "Oyuncak için çok fazla malzeme kullanması."
+      },
+      "dogru": "b",
+      "median_time_s": 40,
+      "ipucu": "Malzemenin fiziksel özelliklerine göre birleştirme yöntemi seçilmelidir.",
+      "id": "s08.teknoloji.u07.k02.orta.2",
+      "kaynak": "YZ taslağı (kazanım: TT.8.7.2)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "İşlevsel bir kitaplık tasarlayan Elif, kitapların ağırlığını taşıyacak rafların esnememesi için daha kalın bir malzeme kullanmaya karar vermiştir. Bu karar, tasarımın hangi aşamasıyla doğrudan ilgilidir?",
+      "secenekler": {
+        "a": "Tasarımı ürüne dönüştürürken malzeme dayanıklılığını hesaba katma.",
+        "b": "Ürünü estetik açıdan daha renkli hale getirme.",
+        "c": "Kitaplığı herkesin kolayca taşıyabileceği hafiflikte yapma."
+      },
+      "dogru": "a",
+      "median_time_s": 50,
+      "ipucu": "Ürünün yük taşıma kapasitesi malzeme seçimiyle doğrudan bağlantılıdır.",
+      "id": "s08.teknoloji.u07.k02.orta.3",
+      "kaynak": "YZ taslağı (kazanım: TT.8.7.2)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Zihnimizdeki bir tasarımın elle tutulur, gerçek bir nesne haline gelmesine ne ad verilir?",
+      "secenekler": {
+        "a": "Ürüne dönüştürme",
+        "b": "Sadece çizim yapma",
+        "c": "Hayal etme"
+      },
+      "dogru": "a",
+      "median_time_s": 20,
+      "ipucu": "Tasarımın somutlaşması sürecidir.",
+      "id": "s08.teknoloji.u07.k02.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: TT.8.7.2)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Tasarımı ürüne dönüştürme aşamasında aşağıdakilerden hangisi en temel ihtiyaçtır?",
+      "secenekler": {
+        "a": "Sadece pahalı malzemeler kullanmak",
+        "b": "Planlı ve uygun malzeme seçimi",
+        "c": "Ürünü hiç kimseye göstermemek"
+      },
+      "dogru": "b",
+      "median_time_s": 25,
+      "ipucu": "Başarılı bir üretim süreci planlama gerektirir.",
+      "id": "s08.teknoloji.u07.k02.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: TT.8.7.2)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.teknoloji.u07.k02",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:21:11.854472+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: TT.8.7.2)",
+  "video": null
+}

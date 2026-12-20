@@ -1,0 +1,84 @@
+{
+  "ozet": "Kurumsal kimlik, bir işletmenin müşterilerine sunduğu imajın bütünüdür; logosu, renkleri, yazı tipleri ve değerleri onun karakterini oluşturur. Pazarlama teknikleri ise bu kimliği hedef kitleye ulaştırmak için kullanılan stratejilerdir. Örneğin, bir spor markasının canlı renkler ve enerjik bir logo kullanması, gençlere hitap eden dinamik bir kimlik oluşturma çabasıdır. Şirketler bu yöntemlerle tüketicilerde güven ve aidiyet hissi uyandırmayı hedefler. Ancak pek çok kişi sadece güzel bir logonun kurumsal kimlik için yeterli olduğunu sanır, oysa marka değerleri ve hizmet kalitesi tutarlılığı en önemli unsurdur. Kurumsal kimlik, sadece görsel değil, bir şirketin sunduğu her türlü deneyimin yansımasıdır.",
+  "sorular": [
+    {
+      "soru": "Bir teknoloji firmasının hem modern bir logo kullanıp hem de müşteri hizmetlerinde çok kaba davranması hangi pazarlama ilkesiyle çelişir?",
+      "secenekler": {
+        "a": "Görsel tasarımın önemsiz olması",
+        "b": "Kurumsal kimliğin bütünlük ve tutarlılık ilkesi",
+        "c": "Sadece reklam bütçesinin yüksek olması"
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Kurumsal kimlik hem dış görünüş hem de davranışsal değerlerden oluşur.",
+      "id": "s08.teknoloji.u02.k02.orta.1",
+      "kaynak": "YZ taslağı (kazanım: TT.8.2.2)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Doğa dostu ürünler satan bir şirketin, paketlemelerinde geri dönüştürülebilir kağıt kullanması nasıl bir pazarlama etkisine sahiptir?",
+      "secenekler": {
+        "a": "Ürünlerin daha pahalıya üretilmesine neden olur",
+        "b": "Şirketin doğa dostu imajını destekleyen görsel ve fiziksel bir kimliktir",
+        "c": "Sadece ürünün kargoda zarar görmesini engellemek için yapılmıştır"
+      },
+      "dogru": "b",
+      "median_time_s": 50,
+      "ipucu": "Şirketin vaat ettiği değerler ile sunduğu materyaller uyumlu olmalıdır.",
+      "id": "s08.teknoloji.u02.k02.orta.2",
+      "kaynak": "YZ taslağı (kazanım: TT.8.2.2)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir okul kantininin her yerde aynı mavi önlükleri ve aynı yazı fontlarını kullanması, kurumsal kimlik açısından ne ifade eder?",
+      "secenekler": {
+        "a": "Farklı bölümlerde karmaşa yaratmak",
+        "b": "Öğrencilerin kantine olan güvenini ve marka tanınırlığını artırmak",
+        "c": "Sadece okul yönetiminin estetik tercihleri"
+      },
+      "dogru": "b",
+      "median_time_s": 40,
+      "ipucu": "Tutarlı görsel kullanım, hafızalarda kalıcı bir iz bırakır.",
+      "id": "s08.teknoloji.u02.k02.orta.3",
+      "kaynak": "YZ taslağı (kazanım: TT.8.2.2)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Bir şirketin kendini ifade etmek için kullandığı logo, renk ve yazı tipi gibi görsel ögelerin bütününe ne ad verilir?",
+      "secenekler": {
+        "a": "Kurumsal kimlik",
+        "b": "Üretim maliyeti",
+        "c": "Pazar payı"
+      },
+      "dogru": "a",
+      "median_time_s": 20,
+      "ipucu": "İşletmenin 'kimliği' ifadesini hatırlayın.",
+      "id": "s08.teknoloji.u02.k02.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: TT.8.2.2)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Aşağıdakilerden hangisi pazarlama teknikleri arasında yer alır?",
+      "secenekler": {
+        "a": "Ürünlerin depoda bekletilmesi",
+        "b": "Hedef kitleye yönelik reklam kampanyaları",
+        "c": "Çalışanların maaşlarının hesaplanması"
+      },
+      "dogru": "b",
+      "median_time_s": 20,
+      "ipucu": "Pazarlama, ürünün müşteriye ulaşma sürecidir.",
+      "id": "s08.teknoloji.u02.k02.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: TT.8.2.2)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.teknoloji.u02.k02",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:20:04.723272+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: TT.8.2.2)",
+  "video": null
+}

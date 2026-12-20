@@ -1,0 +1,84 @@
+{
+  "ozet": "Vatan sevgisi, insanın üzerinde doğup büyüdüğü, hatıralarını biriktirdiği toprak parçasına duyduğu derin bağlılık ve sorumluluk duygusudur. Bu kavram sadece toprak üzerinde yaşamak değil, o toprakların değerlerini koruma bilincini taşımak anlamına gelir. Örneğin, bir öğrencinin okulunun bahçesindeki fidanları sulayıp koruması, vatan sevgisinin somut bir yansımasıdır. Dinlediğimiz bir metindeki vatan sevgisi temasını anlamak için satır aralarına bakmalı ve yazarın vermek istediği örtülü mesajları sezmeliyiz. Sık yapılan en büyük yanlış ise vatan sevgisini sadece büyük olaylarda hatırlanan bir duygu sanmaktır. Oysa vatan sevgisi, günlük hayatın her anında, küçük iyiliklerle ve özverili davranışlarla gösterilen bir yaşam tarzıdır.",
+  "sorular": [
+    {
+      "soru": "Bir yazar metninde 'Cebimdeki son kuruşla değil, zihnimdeki her bir bilgi kırıntısıyla bu toprakları yükselteceğim' demiştir. Bu cümleden hareketle yazarın vatan sevgisi anlayışı için aşağıdakilerden hangisi söylenebilir?",
+      "secenekler": {
+        "a": "Vatanı korumanın tek yolunun maddi güce bağlı olduğunu düşünmektedir.",
+        "b": "Vatan sevgisini, çalışmak ve topluma faydalı bilgi üretmekle eş tutmaktadır.",
+        "c": "Ülkenin gelişimini sadece geçmişteki başarılara dayandırmaktadır."
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Yazarın maddi imkan yerine zihinsel birikim vurgusu yaptığına odaklanın.",
+      "id": "s08.turkce.u02.k04.orta.1",
+      "kaynak": "YZ taslağı (kazanım: T.D.8.6)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Dinlediğiniz bir konuşmada 'Herkes kendi kapısının önünü temiz tutarsa, tüm vatan tertemiz olur' ifadesi geçiyorsa bu cümleden çıkarılabilecek en kapsamlı anlam nedir?",
+      "secenekler": {
+        "a": "Vatan sevgisi, bireyin kendi görevlerini özenle yapmasıyla başlar ve yayılır.",
+        "b": "Sadece sokakları temiz tutmak vatanseverlik için yeterli bir kriterdir.",
+        "c": "Büyük sorunları çözmek için yerel temizliğe gerek yoktur."
+      },
+      "dogru": "a",
+      "median_time_s": 40,
+      "ipucu": "Bireysel sorumluluğun toplumsal bütüne etkisini değerlendirin.",
+      "id": "s08.turkce.u02.k04.orta.2",
+      "kaynak": "YZ taslağı (kazanım: T.D.8.6)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir metinde 'Bayrağın gölgesinde huzurla yürümek, o bayrağın yükselmesi için ter dökenlerin eseridir' denilmiştir. Bu metinden çıkarılabilecek temel yargı hangisidir?",
+      "secenekler": {
+        "a": "Huzurlu bir vatan hayatı, geçmişteki çabaların bir sonucudur.",
+        "b": "Vatan sevgisi sadece bayrak törenlerinde hissedilen bir duygudur.",
+        "c": "Gelecekte vatanın durumu geçmişten bağımsız bir şekilde ilerleyecektir."
+      },
+      "dogru": "a",
+      "median_time_s": 40,
+      "ipucu": "Cümledeki 'eseri' kelimesinin geçmişte yapılan bir çalışmayı ifade ettiğini hatırlayın.",
+      "id": "s08.turkce.u02.k04.orta.3",
+      "kaynak": "YZ taslağı (kazanım: T.D.8.6)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Vatan sevgisi nedir?",
+      "secenekler": {
+        "a": "Sadece bir şehirde yaşama isteğidir.",
+        "b": "İnsanın kendi topraklarına karşı duyduğu bağlılık ve sorumluluktur.",
+        "c": "Sadece başka ülkelere seyahat etmektir."
+      },
+      "dogru": "b",
+      "median_time_s": 15,
+      "ipucu": "Vatan sevgisi, kişinin yaşadığı topraklara duyduğu duygusal bağdır.",
+      "id": "s08.turkce.u02.k04.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: T.D.8.6)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Aşağıdakilerden hangisi bir kişinin vatanını sevdiğini gösteren basit bir örnek olabilir?",
+      "secenekler": {
+        "a": "Çevresini temiz tutmak ve kurallara uymak",
+        "b": "Sadece tatillerde vatanını hatırlamak",
+        "c": "Ülkesinin sorunlarını sadece eleştirmek"
+      },
+      "dogru": "a",
+      "median_time_s": 15,
+      "ipucu": "Vatanseverlik günlük davranışlarla kendini belli eder.",
+      "id": "s08.turkce.u02.k04.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: T.D.8.6)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.turkce.u02.k04",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:25:05.561976+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: T.D.8.6)",
+  "video": null
+}

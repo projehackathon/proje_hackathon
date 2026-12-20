@@ -1,0 +1,84 @@
+{
+  "ozet": "Yazılı bir tartışma, belirli bir konu hakkında farklı fikirleri kanıtlarla destekleyerek ifade etme sanatıdır. Bu süreçte sadece kendi düşüncenizi söylemekle kalmaz, karşı tarafın olası fikirlerini de nezaketle değerlendirirsiniz. Örneğin, \"Okul formaları kalkmalı mı?\" sorusunu ele alırken, hem rahatlığı hem de eşitlik ilkesini bir arada değerlendiren bir metin yazmak etkili bir tartışmadır. Birçok öğrenci tartışmayı kavga etmekle karıştırarak sadece karşıdakini haksız çıkarmaya çalışır. Oysa gerçek tartışma, ortak bir sonuca ulaşmak veya bakış açımızı zenginleştirmek için yapılır. Yazarken kullanılan dilin yapıcı ve saygılı olması, fikrinizin değerini artırır. Başarılı bir yazılı tartışma, kendi görüşünüzü güçlü bir temele oturturken karşı fikre de mantıklı bir çerçevede cevap vermeyi gerektirir.",
+  "sorular": [
+    {
+      "soru": "Bir arkadaşın, 'Teknolojinin arkadaşlıkları zayıflattığını' savunan bir yazı yazıyor. Sen ise bu fikre karşı çıkarken hangi yaklaşımın tartışma metninin amacına daha uygundur?",
+      "secenekler": {
+        "a": "Onun fikrini tamamen saçma bularak konuyu değiştirmek",
+        "b": "Teknolojinin uzak mesafedeki arkadaşlarla bağ kurmayı kolaylaştırdığına dair somut örnekler sunmak",
+        "c": "Onu sadece kişisel olarak eleştirmek"
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Tartışmada fikri savunurken karşı teze mantıklı bir alternatif sunmak önemlidir.",
+      "id": "s08.turkce.u06.k24.orta.1",
+      "kaynak": "YZ taslağı (kazanım: T.Y.8.12)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Okul kütüphanesine sadece klasiklerin alınması gerektiğini savunan bir metinde, 'Modern kitaplar zaman kaybıdır' ifadesi yer alıyor. Bu metindeki tartışma hatası nedir?",
+      "secenekler": {
+        "a": "Öznel bir genellemeyi kanıt olmadan mutlak bir doğru gibi sunması",
+        "b": "Kütüphane kurallarından hiç bahsetmemesi",
+        "c": "Yazarın çok kısa cümleler kurması"
+      },
+      "dogru": "a",
+      "median_time_s": 50,
+      "ipucu": "Bir tartışmada kanıtlanmamış genellemeler metnin ikna ediciliğini zayıflatır.",
+      "id": "s08.turkce.u06.k24.orta.2",
+      "kaynak": "YZ taslağı (kazanım: T.Y.8.12)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "İnternet ortamında bir tartışmaya katılıyorsun. Karşı tarafın fikrini çürütmek için hangisini yapman en etik davranıştır?",
+      "secenekler": {
+        "a": "Fikri değil, o fikri savunan kişiyi hedef alan bir dil kullanmak",
+        "b": "Karşı fikri nazikçe özetleyip kendi gerekçelerle neden katılmadığını açıklamak",
+        "c": "Tartışmayı kazandığını iddia ederek cevabı kapatmak"
+      },
+      "dogru": "b",
+      "median_time_s": 40,
+      "ipucu": "Akademik düşünmede amaç kişiyi değil, fikri tartışmaktır.",
+      "id": "s08.turkce.u06.k24.orta.3",
+      "kaynak": "YZ taslağı (kazanım: T.Y.8.12)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Yazılı bir tartışma metninde aşağıdakilerden hangisi bulunmalıdır?",
+      "secenekler": {
+        "a": "Sadece tek bir kişinin görüşü ve emir kipleri",
+        "b": "Savunulan bir görüş ve bu görüşü destekleyen kanıtlar",
+        "c": "Konuyla tamamen ilgisiz günlük olaylar"
+      },
+      "dogru": "b",
+      "median_time_s": 20,
+      "ipucu": "Tartışma, bir düşünceyi kanıtlama çabasıdır.",
+      "id": "s08.turkce.u06.k24.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: T.Y.8.12)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Tartışma metni yazarken en çok dikkat etmemiz gereken kural nedir?",
+      "secenekler": {
+        "a": "Karşımızdakine karşı saygılı ve nezaketli bir dil kullanmak",
+        "b": "Tartışmayı mutlaka kısa sürede bitirmek",
+        "c": "Sadece çok zor kelimeler kullanmak"
+      },
+      "dogru": "a",
+      "median_time_s": 25,
+      "ipucu": "İletişimin temeli nezakettir.",
+      "id": "s08.turkce.u06.k24.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: T.Y.8.12)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.turkce.u06.k24",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:40:04.429709+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: T.Y.8.12)",
+  "video": null
+}

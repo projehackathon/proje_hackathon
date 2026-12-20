@@ -1,0 +1,84 @@
+{
+  "ozet": "Aile yaşamı ve ev hayatı ünitesinde, aile bireyleri arasındaki ilişkileri, ev işlerini ve yaşadığımız ortamı ifade ederken belirli zaman yapılarını ve sıklık zarflarını kullanırız. Örneğin, 'My father usually cleans the garage, but I am tidying my room now' cümlesi, alışkanlıklar ile o an yapılan işlerin farkını gösterir. Aile içi sorumlulukları paylaşmak, evdeki uyumu artırır ve sağlıklı bir iletişimi destekler. Sık yapılan bir hata, alışkanlıklar için 'is/are' yapısını gereksiz yere kullanmaktır. Unutmayın ki, alışkanlıklar için 'present simple', şu an yapılan işler için 'present continuous' yapısı uygundur. Bu bilgiler, günlük hayatınızda kendinizi ve ailenizi daha iyi anlatmanıza yardımcı olacaktır.",
+  "sorular": [
+    {
+      "soru": "Ayşe: 'Why is your sister so busy tonight?' Burak: 'She ____ her bedroom because our guests are coming tomorrow.' Seçeneklerden hangisi boşluğu en iyi doldurur?",
+      "secenekler": {
+        "a": "is cleaning",
+        "b": "cleans",
+        "c": "clean"
+      },
+      "dogru": "a",
+      "median_time_s": 45,
+      "ipucu": "Cümledeki 'tonight' ve 'guests are coming' ifadeleri, şu an gerçekleşen bir eylemi belirtir.",
+      "id": "s08.ingilizce.u04.k11.orta.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.4.G1)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Mert: 'Do you help your mother with the chores?' Can: 'Yes, I ____ vacuum the floor, but my brother never helps.' Boşluğa gelmesi gereken en uygun ifade nedir?",
+      "secenekler": {
+        "a": "is vacuuming",
+        "b": "usually",
+        "c": "right now"
+      },
+      "dogru": "b",
+      "median_time_s": 50,
+      "ipucu": "Düzenli yapılan eylemleri belirten bir sıklık zarfı seçmelisin.",
+      "id": "s08.ingilizce.u04.k11.orta.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.4.G1)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Diyaloğu inceleyin: 'Mother: Can you set the table? Child: I ____ my homework at the moment, can I do it later?' Boşluğa ne gelmelidir?",
+      "secenekler": {
+        "a": "do",
+        "b": "am doing",
+        "c": "does"
+      },
+      "dogru": "b",
+      "median_time_s": 40,
+      "ipucu": "Cümlede geçen 'at the moment' ifadesi şimdiki zamanı işaret eder.",
+      "id": "s08.ingilizce.u04.k11.orta.3",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.4.G1)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Geniş zaman (Present Simple) ile kurulan bir cümlede, sıklıkla yapılan bir eylemi ifade eden kelime hangisidir?",
+      "secenekler": {
+        "a": "Always",
+        "b": "Now",
+        "c": "At the moment"
+      },
+      "dogru": "a",
+      "median_time_s": 20,
+      "ipucu": "Sıklık zarfları genellikle geniş zaman ile kullanılır.",
+      "id": "s08.ingilizce.u04.k11.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.4.G1)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "'I am washing the dishes right now.' cümlesindeki eylem ne zaman gerçekleşmektedir?",
+      "secenekler": {
+        "a": "Geçmişte",
+        "b": "Her gün",
+        "c": "Şu anda"
+      },
+      "dogru": "c",
+      "median_time_s": 20,
+      "ipucu": "'Right now' ifadesi anlık zamanı belirtir.",
+      "id": "s08.ingilizce.u04.k11.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.4.G1)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.ingilizce.u04.k11",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T01:59:13.637869+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: ENG.8.4.G1)",
+  "video": null
+}

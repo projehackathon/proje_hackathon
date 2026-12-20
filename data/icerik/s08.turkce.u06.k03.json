@@ -1,0 +1,84 @@
+{
+  "ozet": "Akademik düşünme dünyasında derin anlamı belirlemek, bir metni veya konuşmayı sadece yüzeysel olarak anlamak yerine, satır aralarında gizlenen düşünceleri keşfetmek demektir. Bu süreç, yazarın veya konuşmacının doğrudan söylemediği ancak ifade ettikleriyle işaret ettiği mesajları fark etmemizi sağlar. Örneğin, bir arkadaşınız 'Yarınki sınav için çok az çalıştım, içim hiç rahat değil' dediğinde, onun aslında sadece çalışmadığını değil, başarısız olmaktan endişe duyduğunu anlamanız bir çıkarımdır. Sık yapılan en büyük yanlış ise konuşmacının kelimelerini olduğu gibi kabul edip, o kelimelerin arkasındaki duygu veya amacı hiç sorgulamamaktır. Doğru çıkarım yapmak için dinlediğiniz bilgiyi kendi hayat tecrübenizle harmanlamanız gerekir. Böylece, konuşmacının neyi amaçladığını ve hangi duyguları aktarmak istediğini başarıyla çözebilirsiniz. Bu beceri, bizi sadece iyi birer dinleyici değil, aynı zamanda eleştirel düşünen bireyler haline getirir.",
+  "sorular": [
+    {
+      "soru": "Bir doğa belgeselinde anlatıcının 'Son ağaç kesildiğinde, son nehir kuruduğunda, insanoğlu paranın yenmeyecek bir şey olduğunu anlayacak' cümlesiyle asıl anlatmak istediği aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "a": "Doğal kaynakların sınırsız olduğu.",
+        "b": "Ekonomik kazancın, yaşamın devamlılığından daha önemsiz olduğu.",
+        "c": "Paranın sadece gıda alımı için kullanılabileceği."
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Cümledeki 'paranın yenmeyecek bir şey olması' ifadesi, paradan daha değerli neye işaret ediyor olabilir?",
+      "id": "s08.turkce.u06.k03.orta.1",
+      "kaynak": "YZ taslağı (kazanım: T.D.8.6)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir öğretmen, ödevini getirmeyen öğrencisine bakarak 'Ödevini bugün getireceğini söylemiştin, görünüşe göre ajandan yerine hayal gücünü kullanmayı tercih etmişsin' demiştir. Öğretmenin bu çıkarımı neyi kanıtlar?",
+      "secenekler": {
+        "a": "Öğrencinin hayal gücünün çok gelişmiş olduğunu.",
+        "b": "Öğretmenin öğrencinin yalan söylediğini nazik bir yolla belirttiğini.",
+        "c": "Öğrencinin ödevini evde unutmuş olduğunu."
+      },
+      "dogru": "b",
+      "median_time_s": 50,
+      "ipucu": "Öğretmen 'hayal gücü' derken öğrencinin bir bahane uydurduğunu mu ima ediyor?",
+      "id": "s08.turkce.u06.k03.orta.2",
+      "kaynak": "YZ taslağı (kazanım: T.D.8.6)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir yazarın 'Kütüphanesi olmayan bir ev, pencereleri örülmüş bir binaya benzer' cümlesinden yola çıkarak, yazarın kitaplar hakkındaki görüşü nedir?",
+      "secenekler": {
+        "a": "Kitapların sadece dekorasyon amacıyla kullanıldığı.",
+        "b": "Okumanın, dünyaya bakış açımızı geliştiren bir ışık kaynağı olduğu.",
+        "c": "Evlerin pencerelerinin kitaplardan daha önemli olduğu."
+      },
+      "dogru": "b",
+      "median_time_s": 40,
+      "ipucu": "Pencere, bir binanın dış dünyayı görmesini sağlayan bir araçtır. Kitaplar bizim için neyi sağlar?",
+      "id": "s08.turkce.u06.k03.orta.3",
+      "kaynak": "YZ taslağı (kazanım: T.D.8.6)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Bir konuşmacı, 'Zaman, parayla satın alınamayacak kadar değerlidir' dediğinde, aşağıdaki hangi çıkarımı yapmak en doğrudur?",
+      "secenekler": {
+        "a": "Zamanın boş yere harcanması gerektiği.",
+        "b": "Zamanın her şeyden daha kıymetli olduğu.",
+        "c": "Paranın zamanı geri getirebileceği."
+      },
+      "dogru": "b",
+      "median_time_s": 25,
+      "ipucu": "Cümledeki 'değerli' kelimesine odaklanın.",
+      "id": "s08.turkce.u06.k03.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: T.D.8.6)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Bir arkadaşınız 'Bugün gökyüzü çok gri, sanki biraz hüzünlü' dediğinde, onun asıl vurgulamak istediği nedir?",
+      "secenekler": {
+        "a": "Havanın çok sıcak olduğu.",
+        "b": "Havanın kapalı olmasının kendi ruh haline yansıdığı.",
+        "c": "Gökyüzünün gerçekten duyguları olduğu."
+      },
+      "dogru": "b",
+      "median_time_s": 30,
+      "ipucu": "İnsanlar genellikle ruh hallerini doğa betimlemeleriyle anlatır.",
+      "id": "s08.turkce.u06.k03.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: T.D.8.6)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.turkce.u06.k03",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:37:17.440588+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: T.D.8.6)",
+  "video": null
+}

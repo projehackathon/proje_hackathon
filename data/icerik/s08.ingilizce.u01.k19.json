@@ -1,0 +1,84 @@
+{
+  "ozet": "Okul hayatı ve eğitim, sadece derslerden değil aynı zamanda spor müsabakaları, müzik gösterileri ve tiyatro gibi sosyal etkinliklerden oluşan kapsamlı bir süreçtir. Bu etkinlikler, okul ortamını daha verimli hale getirir ve öğrenciler arasındaki bağı güçlendirir. Örneğin, bir okul kermesi veya ulusal bir bayram töreni düzenlemek, öğrencilerin sorumluluk bilincini ve iş birliği yapma yeteneğini artırır. Bu süreçlerde kendi fikirlerimizi akıcı ve nazik bir dille ifade edebilmek, okul topluluğunun bir parçası olarak kendimizi değerli hissetmemizi sağlar. Birçok öğrenci okul etkinliklerini anlatırken sadece 'iyiydi' gibi genel ifadeler kullanma hatasına düşer. Oysa detay vererek okulda yaşadığınız duyguları veya etkinlikteki görevlerinizi betimlemek, konuşmanızı çok daha etkili ve anlamlı kılacaktır.",
+  "sorular": [
+    {
+      "soru": "Ayşe okul tiyatrosunda başrol oynamıştır. Arkadaşlarına bu deneyimini anlatırken hangi ifade onun süreci daha anlamlı anlattığını gösterir?",
+      "secenekler": {
+        "a": "The play was okay and I was there.",
+        "b": "I felt very excited on the stage while performing my character in front of all my friends.",
+        "c": "I like school events and drama club is one of them."
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Duygularınızı ve o anki atmosferi detaylandıran seçeneği bulun.",
+      "id": "s08.ingilizce.u01.k19.orta.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.1.S1)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Okulunuzda düzenlenen geleneksel bir spor turnuvası hakkında konuşuyorsunuz. Aşağıdaki cümlelerden hangisi okul ortamının geliştirilmesi ile ilgili bir katkıyı vurgular?",
+      "secenekler": {
+        "a": "We organized this tournament to improve our team spirit and have fun together in our school yard.",
+        "b": "There are many sports events in our school every year.",
+        "c": "I think sports are more important than science lessons."
+      },
+      "dogru": "a",
+      "median_time_s": 50,
+      "ipucu": "Okul ortamını (environment) geliştirme amacını içeren ifadeyi seçin.",
+      "id": "s08.ingilizce.u01.k19.orta.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.1.S1)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Ulusal bir bayram kutlaması için bir konuşma hazırlıyorsunuz. Hangi ifade kutlamanın önemini en iyi şekilde açıklar?",
+      "secenekler": {
+        "a": "National days are just days when we do not go to school.",
+        "b": "We celebrate national days because we want to see our teachers.",
+        "c": "We celebrate national days to remember our history and show our respect to our nation together."
+      },
+      "dogru": "c",
+      "median_time_s": 40,
+      "ipucu": "Ulusal bayramların toplumsal anlamını yansıtan seçeneğe odaklanın.",
+      "id": "s08.ingilizce.u01.k19.orta.3",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.1.S1)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Okulda düzenlenen konserler, tiyatro oyunları ve spor turnuvaları hangi başlık altında toplanır?",
+      "secenekler": {
+        "a": "School events",
+        "b": "School subjects",
+        "c": "Classroom rules"
+      },
+      "dogru": "a",
+      "median_time_s": 20,
+      "ipucu": "Konser ve turnuva gibi faaliyetler birer etkinliktir.",
+      "id": "s08.ingilizce.u01.k19.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.1.S1)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Bir arkadaşınız size 'What is your favorite school event?' diye sorduğunda hangisi uygun bir cevap olur?",
+      "secenekler": {
+        "a": "I usually go to school by bus.",
+        "b": "My favorite event is the spring music festival.",
+        "c": "I am good at mathematics."
+      },
+      "dogru": "b",
+      "median_time_s": 20,
+      "ipucu": "Soru bir okul etkinliği hakkında, yanıtınız da bir etkinlik olmalı.",
+      "id": "s08.ingilizce.u01.k19.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.1.S1)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.ingilizce.u01.k19",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T01:53:08.069878+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: ENG.8.1.S1)",
+  "video": null
+}

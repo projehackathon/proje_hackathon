@@ -1,0 +1,84 @@
+{
+  "ozet": "İki üçgenin benzer olması için karşılıklı kenar uzunluklarının oranlarının eşit olması veya karşılıklı açı ölçülerinin aynı olması gerekmektedir. Bir üçgenin benzerini çizmek için temel benzerlik teoreminden yararlanarak kenar-açı-kenar veya açı-açı benzerlik kurallarını kullanırız. Örneğin elinizdeki küçük bir üçgenin tüm açılarını koruyarak kenar uzunluklarını iki katına çıkarırsanız, oluşan yeni üçgen ilk üçgen ile benzerdir. En sık yapılan hata ise sadece açıların aynı olmasının yeterli olduğunu düşünüp kenar oranlarını kontrol etmemektir. Benzerlikte sadece açıların eşitliği üçgenlerin eş değil benzer olduğunu kanıtlar, boyutlarının farklı olması benzerliğin temel özelliğidir. Bu kuralları doğru uygulamak, geometrik modellemelerde hata payını düşürür.",
+  "sorular": [
+    {
+      "soru": "Bir ABC üçgeninin kenarları 3, 4 ve 6 cm'dir. Bu üçgene benzer olan bir DEF üçgeninin en kısa kenarı 6 cm olduğuna göre, bu üçgenin çevre uzunluğu kaç cm'dir?",
+      "secenekler": {
+        "a": "13",
+        "b": "20",
+        "c": "26"
+      },
+      "dogru": "c",
+      "median_time_s": 90,
+      "ipucu": "Benzerlik oranını bulmak için verilen kenarları oranlayın.",
+      "id": "s08.matematik.u03.k04.orta.1",
+      "kaynak": "YZ taslağı (kazanım: MAT.8.3.4)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir üçgenin iki kenarının uzunlukları 5 cm ve 8 cm, bu kenarlar arasındaki açı ise 60 derecedir. Benzer bir üçgen oluşturmak için hangi bilgiye sahip olunması kesinlikle yeterlidir?",
+      "secenekler": {
+        "a": "Diğer açının ölçüsünün 60 derece olması",
+        "b": "Kenarların 10 cm ve 16 cm, aradaki açının 60 derece olması",
+        "c": "Sadece 10 cm'lik bir kenarın uzunluğu"
+      },
+      "dogru": "b",
+      "median_time_s": 75,
+      "ipucu": "Kenar-Açı-Kenar benzerlik kuralını hatırlayın.",
+      "id": "s08.matematik.u03.k04.orta.2",
+      "kaynak": "YZ taslağı (kazanım: MAT.8.3.4)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir bahçedeki üçgen şeklindeki havuzun kenarları 4m, 7m ve 9m'dir. Bu havuzun benzeri olan bir çizim yapılırken 4m'lik kenar yerine 2m kullanılmıştır. Çizimde 9m'lik kenarın karşılığı kaç metredir?",
+      "secenekler": {
+        "a": "4",
+        "b": "4.5",
+        "c": "5"
+      },
+      "dogru": "b",
+      "median_time_s": 60,
+      "ipucu": "Ölçek oranını 4/2 olarak hesaplayıp diğer kenarlara uygulayın.",
+      "id": "s08.matematik.u03.k04.orta.3",
+      "kaynak": "YZ taslağı (kazanım: MAT.8.3.4)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "İki üçgenin benzer olması için açıları arasında nasıl bir ilişki olmalıdır?",
+      "secenekler": {
+        "a": "Açılar toplamı farklı olmalı",
+        "b": "Karşılıklı açılar eş olmalı",
+        "c": "Açılar iki katı olmalı"
+      },
+      "dogru": "b",
+      "median_time_s": 30,
+      "ipucu": "Benzer üçgenlerde şekil değişmez, sadece boyut değişir.",
+      "id": "s08.matematik.u03.k04.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: MAT.8.3.4)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Kenar uzunlukları 2, 3 ve 4 cm olan bir üçgenin, benzeri olan bir üçgende kenar oranları aşağıdakilerden hangisi gibi olabilir?",
+      "secenekler": {
+        "a": "4, 6, 8",
+        "b": "3, 4, 5",
+        "c": "2, 4, 6"
+      },
+      "dogru": "a",
+      "median_time_s": 40,
+      "ipucu": "Tüm kenarlar aynı oranda artmalıdır.",
+      "id": "s08.matematik.u03.k04.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: MAT.8.3.4)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.matematik.u03.k04",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:14:08.603260+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: MAT.8.3.4)",
+  "video": null
+}

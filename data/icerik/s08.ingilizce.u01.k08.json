@@ -1,0 +1,84 @@
+{
+  "ozet": "Okul hayatı ve eğitim; öğrencilerin akademik gelişimlerinin yanı sıra sosyal becerilerini kazandıkları, spor, müzik ve tiyatro gibi etkinliklerle kendilerini ifade ettikleri dinamik bir süreçtir. Okullar, öğrencilerin sadece ders çalıştığı yerler değil, aynı zamanda milli bayramlar ve özel günler sayesinde toplumsal değerleri ve kültürel mirasımızı öğrendiği sosyal alanlardır. Örneğin, 23 Nisan Ulusal Egemenlik ve Çocuk Bayramı'nda düzenlenen gösteriler, öğrencilerin iş birliği yapma ve öz güven kazanma yeteneklerini geliştirir. Okul çevresinin ağaçlandırılması veya temiz tutulması gibi çevre projeleri de eğitimin sorumluluk bilinci kazandırma boyutunu oluşturur. Öğrenciler arasında sık yapılan bir yanlış, okul etkinliklerini sadece ders dışı vakit kaybı olarak görmektir. Oysa bu etkinlikler, sınıf içi öğrenilen teorik bilgilerin gerçek hayatla bağdaştırılmasını sağlayan önemli birer eğitim aracıdır.",
+  "sorular": [
+    {
+      "soru": "Ayşe, okulundaki çevre koruma kulübüyle birlikte bahçeye ağaç dikme etkinliği düzenlemek istiyor. Bu etkinlik kapsamında 'environment' ve 'school events' kavramlarını nasıl ilişkilendirebilir?",
+      "secenekler": {
+        "a": "Sadece matematik dersinde çevreyle ilgili problemler çözerek.",
+        "b": "Okul yönetiminden izin alıp diğer öğrencileri doğayı güzelleştirmeye teşvik eden bir proje planlayarak.",
+        "c": "Sınıfın kapısını süsleyerek öğretmenine hediye vererek."
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Okul etkinliklerinin çevresel sorumlulukla birleştiği seçeneğe odaklan.",
+      "id": "s08.ingilizce.u01.k08.orta.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.1.R3)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Milli bayramlarda düzenlenen drama gösterileri ve okul konserleri öğrencilerin hangi sosyal becerisini geliştirmek için daha etkili bir araçtır?",
+      "secenekler": {
+        "a": "Kendi başına ders çalışma hızını artırmak.",
+        "b": "Takım çalışması, yardımlaşma ve topluluk önünde konuşma yeteneği.",
+        "c": "Sadece sınavlara hazırlık sürecindeki akademik notlarını yükseltmek."
+      },
+      "dogru": "b",
+      "median_time_s": 40,
+      "ipucu": "Drama ve konser gibi etkinlikler bireysel değil, grup içinde yapılır.",
+      "id": "s08.ingilizce.u01.k08.orta.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.1.R3)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Okulunda düzenlenen bir spor turnuvasına katılan bir öğrenci, galibiyetin yanında 'fair play' anlayışını da öğrenmektedir. Bu durum okul hayatı için ne anlama gelir?",
+      "secenekler": {
+        "a": "Eğitimin sadece akademik başarıdan değil, karakter gelişiminden de ibaret olduğunu.",
+        "b": "Sporun akademik derslerden çok daha önemli olduğunu.",
+        "c": "Okulun sadece kupa kazanmak için kurulduğunu."
+      },
+      "dogru": "a",
+      "median_time_s": 35,
+      "ipucu": "Kazanmak kadar oyunun kurallarına uymak karakter eğitiminin bir parçasıdır.",
+      "id": "s08.ingilizce.u01.k08.orta.3",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.1.R3)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Okulda kutlanan 23 Nisan Ulusal Egemenlik ve Çocuk Bayramı İngilizcede hangi kategoride tanımlanır?",
+      "secenekler": {
+        "a": "National days and celebrations",
+        "b": "Academic exams",
+        "c": "School subjects"
+      },
+      "dogru": "a",
+      "median_time_s": 20,
+      "ipucu": "Milli bayramlar 'National' kelimesi ile ifade edilir.",
+      "id": "s08.ingilizce.u01.k08.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.1.R3)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Okulda düzenlenen müzik korosu ve tiyatro kulübü çalışmaları için hangi terim kullanılır?",
+      "secenekler": {
+        "a": "School events",
+        "b": "Scientific research",
+        "c": "Daily homework"
+      },
+      "dogru": "a",
+      "median_time_s": 20,
+      "ipucu": "Müzik ve tiyatro okul içindeki etkinliklerdir.",
+      "id": "s08.ingilizce.u01.k08.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.1.R3)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.ingilizce.u01.k08",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T01:52:05.052058+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: ENG.8.1.R3)",
+  "video": null
+}

@@ -1,0 +1,84 @@
+{
+  "ozet": "Lise seçimi, eğitim hayatındaki hedeflerine ulaşmak için attığın önemli bir adımdır. Kariyer gelişimi, ilgi duyduğun alanlara uygun lise türünü seçerek gelecekteki meslek yaşantına temel hazırlamaktır. Örneğin, fen bilimlerine yoğun bir merak duyuyorsan Fen Lisesi veya teknik becerilerini geliştirmek istiyorsan Mesleki ve Teknik Anadolu Lisesi senin için uygun olabilir. Karar verme sürecinde sadece arkadaş çevrenin veya popülerlik algısının etkisinde kalmak büyük bir yanılgıdır. Kendi akademik yeteneklerini, güçlü yönlerini ve hayat beklentilerini merkeze alman başarı oranını artırır. Bu süreçte uzmanlardan destek alarak seçeneklerini tekrar gözden geçirmek en sağlıklı yöntemdir.",
+  "sorular": [
+    {
+      "soru": "Ahmet, sayısal derslerde çok başarılıdır ve gelecekte mühendislik fakültesine gitmeyi hedeflemektedir. Ancak, yakın arkadaşları sosyal imkanları nedeniyle farklı bir lise türünü seçtiği için o da arkadaşlarına uymayı düşünmektedir. Ahmet'in bu durumuyla ilgili aşağıdakilerden hangisi en sağlıklı yaklaşımı ifade eder?",
+      "secenekler": {
+        "a": "Arkadaşları nereye gidiyorsa Ahmet de oraya gitmelidir.",
+        "b": "Kendi kariyer hedeflerine uygun, akademik odaklı lise tercihlerine yönelmelidir.",
+        "c": "Lise türünün başarısına hiçbir etkisi olmadığını düşünerek rastgele bir tercih yapmalıdır."
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Kişisel hedeflerin arkadaş tercihlerinden daha önemlidir.",
+      "id": "s08.rehberlik.u02.k08.orta.1",
+      "kaynak": "YZ taslağı (kazanım: kod yok)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir öğrenci, okulundaki teknoloji atölyelerinde çalışmaktan büyük keyif alıyor ve erken yaşta mesleki beceri kazanmak istiyor. Bu öğrencinin kariyer planlaması açısından en mantıklı değerlendirme hangisidir?",
+      "secenekler": {
+        "a": "Sadece yüksek sınav puanı gerektiren teorik eğitim odaklı okullara odaklanmalıdır.",
+        "b": "İlgi ve yetenekleri doğrultusunda teknik eğitim imkanı sunan lise türlerini araştırmalıdır.",
+        "c": "Lise türünün ilgi alanlarıyla ilişkili olmadığını varsayarak tercihini ertelemelidir."
+      },
+      "dogru": "b",
+      "median_time_s": 40,
+      "ipucu": "İlgi duyulan alan, okul türüyle eşleşmelidir.",
+      "id": "s08.rehberlik.u02.k08.orta.2",
+      "kaynak": "YZ taslağı (kazanım: kod yok)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Ayşe, lise tercihi yaparken sadece okulun evine olan yakınlığına bakarak karar vermiştir. Lise döneminin kariyer basamakları üzerindeki etkisini göz ardı eden Ayşe'nin bu tutumu ile ilgili hangisi söylenebilir?",
+      "secenekler": {
+        "a": "Kariyer hedefleri ile uyumlu, bilinçli bir seçim yapmıştır.",
+        "b": "Okulun sunduğu akademik ve mesleki fırsatları göz ardı ederek hata yapmaktadır.",
+        "c": "Konfor odaklı tercih yapmak, akademik başarıyı garantiler."
+      },
+      "dogru": "b",
+      "median_time_s": 50,
+      "ipucu": "Lise seçimi sadece ulaşım kolaylığı ile değil, içerik ile değerlendirilmelidir.",
+      "id": "s08.rehberlik.u02.k08.orta.3",
+      "kaynak": "YZ taslağı (kazanım: kod yok)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Lise türü seçerken aşağıdaki faktörlerden hangisi en öncelikli olmalıdır?",
+      "secenekler": {
+        "a": "Kendi ilgi ve yeteneklerin",
+        "b": "Arkadaşlarının tercihleri",
+        "c": "Popüler okul isimleri"
+      },
+      "dogru": "a",
+      "median_time_s": 20,
+      "ipucu": "Kariyer senin geleceğin, senin tercihin olmalı.",
+      "id": "s08.rehberlik.u02.k08.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: kod yok)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Aşağıdakilerden hangisi bir lise tercih süreci yanlışıdır?",
+      "secenekler": {
+        "a": "Kendi yeteneklerini analiz etmek",
+        "b": "Sadece arkadaşlarla aynı okula gitmeye odaklanmak",
+        "c": "Gelecek hedeflerini göz önünde bulundurmak"
+      },
+      "dogru": "b",
+      "median_time_s": 20,
+      "ipucu": "Kendi hedeflerini arkadaşlarınla aynı yere göre belirleme.",
+      "id": "s08.rehberlik.u02.k08.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: kod yok)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.rehberlik.u02.k08",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:18:13.095024+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: kod yok)",
+  "video": null
+}

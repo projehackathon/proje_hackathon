@@ -1,0 +1,84 @@
+{
+  "ozet": "İngilizce konuşurken kelimelerin doğru sesletimi ve vurgusu, duygu ve düşüncelerimizi daha etkili ifade etmemizi sağlar. Şehir ve kırsal yaşamı karşılaştırırken, cümlenin akışına göre vurguyu doğru yere koymak karşımızdaki kişinin bizi anlamasını kolaylaştırır. Örneğin 'City life is fast' derken 'fast' kelimesini vurgulamak, şehrin hızına dikkat çekmemize yardımcı olur. Ancak, her kelimeyi eşit vurguyla okumak monoton bir anlatıma neden olur ve vurguyu yanlış yapmak anlam karmaşasına yol açabilir. Doğal bir konuşma için cümle içerisindeki önemli kavramları biraz daha belirgin söylemek önemlidir. Ses tonunu cümle sonlarında doğru kullanmak, bir soru mu sorduğumuzu yoksa bilgi mi verdiğimizi netleştirir.",
+  "sorular": [
+    {
+      "soru": "Bir arkadaşınız 'Living in a village is peaceful, but it is too quiet.' diyor. Bu cümlede 'peaceful' kelimesini daha uzun ve yüksek sesle söylemesi ne anlama gelir?",
+      "secenekler": {
+        "a": "Köyde yaşamaktan memnun olmadığını.",
+        "b": "Köyün huzurlu yapısını vurguladığını.",
+        "c": "Cümlenin sonunu getiremediğini."
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Vurgu, konuşmacının en önemli bulduğu sıfatı öne çıkarır.",
+      "id": "s08.ingilizce.u05.k05.orta.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.5.P1)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Şehirdeki trafik sorunundan bahseden birisi 'The traffic is awful!' derken sesini aşağıdan yukarıya doğru yükseltiyorsa, bu durum neyi yansıtır?",
+      "secenekler": {
+        "a": "Trafik hakkındaki güçlü şikayetini ve duygusunu.",
+        "b": "Sadece bir trafik kuralından bahsettiğini.",
+        "c": "Trafikte beklemekten mutlu olduğunu."
+      },
+      "dogru": "a",
+      "median_time_s": 40,
+      "ipucu": "Tonlama (intonation), duygusal yoğunluğu gösterir.",
+      "id": "s08.ingilizce.u05.k05.orta.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.5.P1)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Kırsal yaşamı anlatan 'Rural areas provide a natural life' cümlesinde vurguyu 'natural' yerine yanlışlıkla 'a' kelimesine yaparsak ne olur?",
+      "secenekler": {
+        "a": "Cümle daha nazik duyulur.",
+        "b": "Kırsal yaşamın doğallığı geri plana düşer ve konuşma doğal akışını kaybeder.",
+        "c": "Cümlenin gramer yapısı otomatik olarak düzelir."
+      },
+      "dogru": "b",
+      "median_time_s": 50,
+      "ipucu": "Vurgu, cümlenin anlam merkezini belirler.",
+      "id": "s08.ingilizce.u05.k05.orta.3",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.5.P1)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Bir kelimenin doğru sesletilmesi için aşağıdakilerden hangisi en önemlidir?",
+      "secenekler": {
+        "a": "Sadece kelimeyi çok hızlı okumak.",
+        "b": "Kelimenin seslerini ve vurgusunu doğru çıkarmak.",
+        "c": "Kelimeyi hiç telaffuz etmemek."
+      },
+      "dogru": "b",
+      "median_time_s": 20,
+      "ipucu": "Sesletim, kelimelerin doğru seslerle üretilmesidir.",
+      "id": "s08.ingilizce.u05.k05.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.5.P1)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Bir soru sorarken cümlenin sonunda ses tonumuz genellikle nasıl olmalıdır?",
+      "secenekler": {
+        "a": "Sessizce alçalmalıdır.",
+        "b": "Değişmemelidir.",
+        "c": "Yukarıya doğru yükselmelidir."
+      },
+      "dogru": "c",
+      "median_time_s": 25,
+      "ipucu": "Soru cümlelerinde ses genellikle yükselme eğilimindedir.",
+      "id": "s08.ingilizce.u05.k05.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.5.P1)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.ingilizce.u05.k05",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:01:16.928872+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: ENG.8.5.P1)",
+  "video": null
+}

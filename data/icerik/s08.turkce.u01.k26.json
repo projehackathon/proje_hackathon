@@ -1,0 +1,84 @@
+{
+  "ozet": "Beden dili, konuşurken kelimelerin gücünü destekleyen, jest ve mimiklerden oluşan sözsüz bir iletişim biçimidir. Bir arkadaşınızla konuşurken göz teması kurmak ve gülümsemek, söylediklerinizin daha içten algılanmasını sağlar. Örneğin, bir hikaye anlatırken ellerinizi heyecanla kullanmak dinleyicinin dikkatini artırır. Ancak sadece beden diline güvenip sözlü ifadeyi boşlamak, mesajın anlaşılmasını zorlaştırabilir. Öte yandan en sık yapılan yanlışlardan biri, konuşurken kolların sıkıca kavuşturulmasıdır çünkü bu durum karşı tarafa kapalı bir tavır sergilediğinizi hissettirir. Beden dilini bilinçli kullanarak, kurduğunuz iletişimi çok daha etkili ve etkileyici bir hale getirebilirsiniz.",
+  "sorular": [
+    {
+      "soru": "Bir öğrenci sunum yaparken elleri cebinde, başı öne eğik şekilde konuşuyor. Öğretmeni ise ondan daha etkileyici olması için beden dilini kullanmasını istiyor. Bu öğrencinin yapması gereken en mantıklı değişiklik nedir?",
+      "secenekler": {
+        "a": "Ellerini masanın üzerinde tutarak göz teması kurmak.",
+        "b": "Sunum metnini daha hızlı bir tempoyla okumak.",
+        "c": "Daha karmaşık ve ağır cümleler seçerek konuşmak."
+      },
+      "dogru": "a",
+      "median_time_s": 45,
+      "ipucu": "Bedenin dışa dönük ve iletişime hazır durması etkileyiciliği artırır.",
+      "id": "s08.turkce.u01.k26.orta.1",
+      "kaynak": "YZ taslağı (kazanım: T.K.8.25)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Sınıfta söz alan bir arkadaşınızın konuşurken sürekli gözlerini kaçırması ve sadece duvara bakması, dinleyiciler tarafından nasıl yorumlanır?",
+      "secenekler": {
+        "a": "Konunun uzmanı olduğu şeklinde yorumlanır.",
+        "b": "Kendine güvenmediği veya heyecanlı olduğu şeklinde yorumlanır.",
+        "c": "Dinleyicilere çok saygı duyduğu şeklinde yorumlanır."
+      },
+      "dogru": "b",
+      "median_time_s": 40,
+      "ipucu": "Göz teması kurmak, karşı tarafa güven duygusunu doğrudan etkiler.",
+      "id": "s08.turkce.u01.k26.orta.2",
+      "kaynak": "YZ taslağı (kazanım: T.K.8.25)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir arkadaşınız size yardım ettiği için teşekkür ederken aynı zamanda içten bir şekilde gülümsemesi ve hafifçe başını sallaması iletişimi nasıl etkiler?",
+      "secenekler": {
+        "a": "Mesajın samimiyetini artırarak iletişimi güçlendirir.",
+        "b": "Teşekkürün aslında ciddiye alınmadığını gösterir.",
+        "c": "Sadece nezaket kuralları gereği yapıldığı anlaşılır."
+      },
+      "dogru": "a",
+      "median_time_s": 35,
+      "ipucu": "Yüz ifadesi, sözlü mesajı destekleyen en güçlü unsurdur.",
+      "id": "s08.turkce.u01.k26.orta.3",
+      "kaynak": "YZ taslağı (kazanım: T.K.8.25)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Aşağıdakilerden hangisi konuşurken etkili bir beden dili kullanımıdır?",
+      "secenekler": {
+        "a": "Kolları göğüs hizasında sıkıca birleştirmek.",
+        "b": "Dinleyicilerle göz teması kurmak.",
+        "c": "Konuşurken sürekli başka yöne bakmak."
+      },
+      "dogru": "b",
+      "median_time_s": 20,
+      "ipucu": "İletişimde gözler kalbin aynasıdır.",
+      "id": "s08.turkce.u01.k26.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: T.K.8.25)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Birine bir şey anlatırken vücudumuzun duruşu ve el hareketlerimiz hangi iletişim türüne girer?",
+      "secenekler": {
+        "a": "Sözsüz iletişim (Beden dili)",
+        "b": "Sözlü iletişim",
+        "c": "Yazılı iletişim"
+      },
+      "dogru": "a",
+      "median_time_s": 15,
+      "ipucu": "Kelime kullanılmayan her türlü ifade beden dili ile ilgilidir.",
+      "id": "s08.turkce.u01.k26.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: T.K.8.25)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.turkce.u01.k26",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:24:04.733369+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: T.K.8.25)",
+  "video": null
+}

@@ -1,0 +1,84 @@
+{
+  "ozet": "Sınıf içi öğrenme yaşamı, öğrencilerin dersleri anlama yöntemlerini ve tercih ettikleri teknolojik araçları kapsayan bir süreçtir. Kendi öğrenme tarzımızı bilmek, örneğin görsel bir öğrenciyseniz grafiklerle çalışmak, bilgiyi daha hızlı hatırlamanıza yardımcı olur. Teknolojiyi kullanırken sadece oyun oynamak yerine etkileşimli eğitim uygulamalarından faydalanmak öğrenme kalitenizi artıracaktır. Birçok öğrenci, en verimli çalışma yönteminin sadece okumak olduğunu düşünerek hata yapar; oysa aktif öğrenme ve tercih edilen yöntemlerin çeşitliliği başarıyı doğrudan etkiler. Başkalarıyla konuşurken kendi tercihlerinizi ifade etmek, sosyal ve akademik gelişiminiz için oldukça önemlidir. Kısacası, nasıl öğrendiğinizi bilmek ve bunu doğru araçlarla desteklemek eğitim hayatınızdaki en güçlü anahtardır.",
+  "sorular": [
+    {
+      "soru": "Ayşe, yabancı dil öğrenirken kelime kartları kullanmayı ve renkli şemalar çizmeyi çok seviyor. Arkadaşı Berk ise sadece ses kayıtlarını dinleyerek çalışmayı tercih ediyor. Bu duruma göre Ayşe ve Berk'in tercihleri için hangisi söylenebilir?",
+      "secenekler": {
+        "a": "İkisi de sadece teknolojik araçlara bağımlıdır.",
+        "b": "İkisi de aynı öğrenme materyallerini kullanmaktadır.",
+        "c": "İkisinin de öğrenme stilleri ve tercih ettikleri yöntemler farklıdır."
+      },
+      "dogru": "c",
+      "median_time_s": 45,
+      "ipucu": "Öğrenme tercihlerinin kişiden kişiye değişebileceğini düşünün.",
+      "id": "s08.ingilizce.u02.k23.orta.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.2.S5)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Can: 'I prefer using online simulators to visualize physics experiments because they are interactive.' Zeynep: 'I find it boring, I would rather use a textbook to read the steps.' Bu diyalogda Zeynep'in tercihini en iyi açıklayan ifade hangisidir?",
+      "secenekler": {
+        "a": "Geleneksel kaynaklarla çalışmayı teknolojik simülasyonlara tercih etmektedir.",
+        "b": "Teknolojiyi öğrenme sürecinde en etkili araç olarak görmektedir.",
+        "c": "Deneyleri sanal ortamda yaparak vakit kaybetmek istememektedir."
+      },
+      "dogru": "a",
+      "median_time_s": 50,
+      "ipucu": "Zeynep'in 'would rather' yapısıyla neyi seçtiğine dikkat edin.",
+      "id": "s08.ingilizce.u02.k23.orta.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.2.S5)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir grup projesi hazırlarken arkadaşlarınızla 'Dijital araçlar mı yoksa kağıt tabanlı dokümanlar mı?' tartışması yapıyorsunuz. Sınıf ortamında iş birliğini artırmak için hangisi daha kapsayıcı bir tercihtir?",
+      "secenekler": {
+        "a": "Sadece hızlı olduğu için dijital araçları zorunlu tutmak.",
+        "b": "Her iki yöntemi de harmanlayarak herkesin öğrenme tarzına uyum sağlamak.",
+        "c": "Herkesin kendi yöntemini seçmesi ve grupla iletişimi kesmesi."
+      },
+      "dogru": "b",
+      "median_time_s": 40,
+      "ipucu": "İş birliği ve herkesin katılımı hangi seçenekte daha iyi korunmuştur?",
+      "id": "s08.ingilizce.u02.k23.orta.3",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.2.S5)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Eğer görsel bir öğrenciyseniz ve ders çalışırken tercihlerinizi belirtmeniz gerekirse, aşağıdakilerden hangisini söylemeniz en mantıklıdır?",
+      "secenekler": {
+        "a": "I prefer watching videos and using charts.",
+        "b": "I hate learning with technology.",
+        "c": "I only listen to my teacher in class."
+      },
+      "dogru": "a",
+      "median_time_s": 20,
+      "ipucu": "Görsel öğrenme için hangi materyaller gereklidir?",
+      "id": "s08.ingilizce.u02.k23.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.2.S5)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Aşağıdaki cümlelerden hangisi bir öğrencinin 'öğrenme tercihini' (preference) ifade etmektedir?",
+      "secenekler": {
+        "a": "The classroom is very crowded today.",
+        "b": "I prefer practicing with online quizzes.",
+        "c": "My school is close to my house."
+      },
+      "dogru": "b",
+      "median_time_s": 15,
+      "ipucu": "'Prefer' kelimesinin kullanıldığı cümleyi bulun.",
+      "id": "s08.ingilizce.u02.k23.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.2.S5)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.ingilizce.u02.k23",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T01:56:05.158932+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: ENG.8.2.S5)",
+  "video": null
+}

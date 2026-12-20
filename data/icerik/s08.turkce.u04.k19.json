@@ -1,0 +1,84 @@
+{
+  "ozet": "Okuma süreci, bir metnin yalnızca gözlerle takip edilmesi değil, yazarın iletmek istediği duygu ve düşüncelerin zihinde anlamlı bir bütüne dönüştürülmesidir. Bu süreç, metin öncesi hazırlık, okuma anındaki aktif sorgulama ve okuma sonrası değerlendirme aşamalarını kapsar. Örneğin bir destanı okurken sadece olayları takip etmek yerine, kahramanın karşılaştığı zorluklarda neden böyle davrandığını sorgulamak okuma kalitesini artırır. Okuma sürecini değerlendirmek, okur olarak hangi yöntemlerin anlamayı kolaylaştırdığını keşfetmek demektir. Birçok öğrenci okuma yaparken metni sadece sesli veya sessiz olarak hızlıca bitirmeye odaklanır, bu büyük bir yanlıştır. Oysa gerçek okuma, metinle kurulan bağın kalitesiyle ölçülür. Okuma sonrası kendine sorular sormak, metnin ana fikrini kendi cümlelerinle özetlemek bu sürecin en değerli parçasıdır.",
+  "sorular": [
+    {
+      "soru": "Bir destan okurken okuma sürecini değerlendirmek isteyen bir öğrenci, aşağıdaki sorulardan hangisini kendine sormalıdır?",
+      "secenekler": {
+        "a": "Metin kaç sayfadan oluşuyor?",
+        "b": "Okuma sırasında hangi bölümlerde anlamakta zorlandım ve neden?",
+        "c": "Yazarın doğum tarihi hangi yüzyıla denk geliyor?"
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Süreç değerlendirmesi, okuma performansını ve anlama düzeyini sorgulamayı gerektirir.",
+      "id": "s08.turkce.u04.k19.orta.1",
+      "kaynak": "YZ taslağı (kazanım: T.O.8.26)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Metinle kurulan bağı güçlendirmek isteyen bir öğrenci, okuma sonrası hangi adımı atarsa okuma sürecini daha verimli hale getirmiş olur?",
+      "secenekler": {
+        "a": "Metindeki tüm kelimelerin sözlük anlamlarını ezberlerse",
+        "b": "Okuduğu metnin karakterlerini kendi hayatındaki kişilerle kıyaslayıp çıkarım yaparsa",
+        "c": "Metni okumayı bitirip hemen başka bir kitaba geçerse"
+      },
+      "dogru": "b",
+      "median_time_s": 50,
+      "ipucu": "Etkili bir okuma süreci, metinle kişisel bir bağ kurarak derinlemesine yorum yapmayı içerir.",
+      "id": "s08.turkce.u04.k19.orta.2",
+      "kaynak": "YZ taslağı (kazanım: T.O.8.26)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir öğrenci 'Okuma sürecimi değerlendiriyorum' diyen biri olarak aşağıdakilerden hangisini yapmamalıdır?",
+      "secenekler": {
+        "a": "Metni hızlıca okuyup içeriği hakkında detaylı düşünmekten kaçınmak",
+        "b": "Okuma sırasında dikkatini dağıtan etkenleri belirleyip gidermek",
+        "c": "Metnin anlatım tarzının duygularına etkisini analiz etmek"
+      },
+      "dogru": "a",
+      "median_time_s": 40,
+      "ipucu": "Okuma sürecini değerlendirmek, içeriği derinlemesine anlamaya çalışmaktır, sadece bitirmeye odaklanmak değildir.",
+      "id": "s08.turkce.u04.k19.orta.3",
+      "kaynak": "YZ taslağı (kazanım: T.O.8.26)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Okuma sürecini değerlendirmek ne anlama gelir?",
+      "secenekler": {
+        "a": "Okuma hızını artırmak için yarışmak",
+        "b": "Okuduğunu anlama yöntemlerini gözden geçirmek",
+        "c": "Metindeki tüm yazım hatalarını bulmak"
+      },
+      "dogru": "b",
+      "median_time_s": 25,
+      "ipucu": "Değerlendirme, yaptığın işin niteliğini analiz etmektir.",
+      "id": "s08.turkce.u04.k19.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: T.O.8.26)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Aşağıdakilerden hangisi okuma sürecinin bir parçasıdır?",
+      "secenekler": {
+        "a": "Okuma öncesi metne göz atıp amaç belirlemek",
+        "b": "Okuma yaparken sadece televizyon izlemek",
+        "c": "Okuduğun kitabı arkadaşına hediye etmek"
+      },
+      "dogru": "a",
+      "median_time_s": 20,
+      "ipucu": "Okuma süreci metinle etkileşime geçtiğin hazırlık aşamasıyla başlar.",
+      "id": "s08.turkce.u04.k19.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: T.O.8.26)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.turkce.u04.k19",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:33:07.771398+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: T.O.8.26)",
+  "video": null
+}

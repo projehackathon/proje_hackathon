@@ -1,0 +1,84 @@
+{
+  "ozet": "Okul hayatı, sadece derslerden değil aynı zamanda sosyal etkinliklerden ve özel gün kutlamalarından oluşur. Okul yaşamı; spor müsabakaları, müzik gösterileri, tiyatro oyunları ve bayram kutlamaları gibi sosyal becerilerimizi geliştiren anları içerir. Örneğin, bir okul kermesi düzenlemek hem takım çalışmasını öğretir hem de okul ortamını daha renkli hale getirir. Bu etkinlikler, öğrenciler arasındaki bağı güçlendirir ve okul aidiyetini artırır. Çevreyi düzenleme çalışmaları ise öğrencilerde sorumluluk bilinci oluşturur. Bu konuda en sık yapılan yanlış, okul etkinliklerini sadece eğlence olarak görmek ve onların sosyal gelişime olan katkısını göz ardı etmektir. Etkinliklere aktif katılım sağlamak, okul kültürünü anlamanın en iyi yoludur.",
+  "sorular": [
+    {
+      "soru": "Ayşe, okul tiyatro kulübünün bir parçasıdır ve cuma günü bir oyun sergileyeceklerdir. Okul müdürü herkesin bu gösteriye katılımını bekliyor. Bu durum okul hayatındaki hangi alanı temsil eder?",
+      "secenekler": {
+        "a": "Akademik başarı",
+        "b": "Okul etkinlikleri ve drama",
+        "c": "Ders programı hazırlama"
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Tiyatro bir sahne sanatıdır ve sosyal bir etkinliktir.",
+      "id": "s08.ingilizce.u01.k21.orta.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.1.S3)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir okulun çevresini ağaçlandırma etkinliği düzenlemesinin temel amacı aşağıdakilerden hangisi olabilir?",
+      "secenekler": {
+        "a": "Ders saatlerini kısaltmak",
+        "b": "Çevreyi iyileştirme ve sorumluluk",
+        "c": "Sadece sınavlara odaklanmak"
+      },
+      "dogru": "b",
+      "median_time_s": 50,
+      "ipucu": "Ağaç dikmek çevresel bir katkı ve sosyal sorumluluk projesidir.",
+      "id": "s08.ingilizce.u01.k21.orta.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.1.S3)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Okulda düzenlenen bir müzik festivaline katılan bir öğrenci, hangi becerisini daha çok geliştirir?",
+      "secenekler": {
+        "a": "Matematiksel problem çözme",
+        "b": "Sanatsal ve sosyal yetenekler",
+        "c": "Sınav kaygısı yönetimi"
+      },
+      "dogru": "b",
+      "median_time_s": 40,
+      "ipucu": "Müzik, sanatsal bir ifade biçimidir.",
+      "id": "s08.ingilizce.u01.k21.orta.3",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.1.S3)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Okul bahçesinde yapılan bir spor turnuvası okul hayatının hangi parçasıdır?",
+      "secenekler": {
+        "a": "Sosyal okul etkinliği",
+        "b": "Sınav hazırlığı",
+        "c": "Ev ödevi"
+      },
+      "dogru": "a",
+      "median_time_s": 20,
+      "ipucu": "Spor müsabakaları okulda yapılan eğlenceli etkinliklerdir.",
+      "id": "s08.ingilizce.u01.k21.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.1.S3)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Ulusal bayramlar okulda nasıl değerlendirilir?",
+      "secenekler": {
+        "a": "Sadece ders çalışılarak",
+        "b": "Tören ve kutlamalarla",
+        "c": "Okula gitmeyerek"
+      },
+      "dogru": "b",
+      "median_time_s": 25,
+      "ipucu": "Bayramlar özel günlerdir ve okullarda törenle kutlanır.",
+      "id": "s08.ingilizce.u01.k21.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.1.S3)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.ingilizce.u01.k21",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T01:53:08.845083+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: ENG.8.1.S3)",
+  "video": null
+}

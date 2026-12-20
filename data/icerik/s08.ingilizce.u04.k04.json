@@ -1,0 +1,84 @@
+{
+  "ozet": "Aile hayatı, evimizdeki ilişkilerimizi ve yaşam tarzımızı kapsayan temel bir toplumsal yapıdır. Aile içinde herkesin belirli görevleri ve sorumlulukları vardır; örneğin odasını toplamak veya sofrayı kurmak ev düzenine katkı sağlar. Sağlıklı bir aile ortamı için birbirimizi dinlemek ve sorunları konuşarak çözmek çok önemlidir. Birçok öğrenci evdeki sorumlulukların sadece ebeveynlere ait olduğunu düşünerek hata yapar. Oysa her birey, ev ortamının huzurlu olması için çaba göstermelidir. Empati kurmak, aile bireyleri arasındaki bağları güçlendiren en temel unsurdur. Evimiz sadece fiziksel bir yapı değil, aynı zamanda paylaştığımız deneyimlerin merkezidir.",
+  "sorular": [
+    {
+      "soru": "Ayşe ailesiyle ev işlerini paylaşıyor. O, tabakları masaya taşıyor ancak kardeşi bulaşıkları yıkamıyor. Ayşe'nin bu durumu düzeltmek için yapabileceği en iyi çözüm nedir?",
+      "secenekler": {
+        "a": "Kardeşiyle konuşup iş bölümünü hatırlatmak",
+        "b": "Tüm işleri tek başına üstlenmek",
+        "c": "Annesine kardeşini şikayet etmek"
+      },
+      "dogru": "a",
+      "median_time_s": 45,
+      "ipucu": "Sorunu çözmek için doğrudan iletişim kurmak her zaman daha yapıcıdır.",
+      "id": "s08.ingilizce.u04.k04.orta.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.4.L4)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Farklı ev tipleri ve yaşam tarzları düşünülürse, kalabalık bir ailede huzuru korumak için hangi davranış daha doğrudur?",
+      "secenekler": {
+        "a": "Sadece kendi odasında vakit geçirmek",
+        "b": "Ortak alanlarda kurallara saygılı olmak",
+        "c": "Evin kurallarını her zaman tek başına belirlemek"
+      },
+      "dogru": "b",
+      "median_time_s": 40,
+      "ipucu": "Ortak yaşam alanlarında başkalarını da düşünmek gerekir.",
+      "id": "s08.ingilizce.u04.k04.orta.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.4.L4)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Ebeveynlerin iş yükü çok arttığında, bir çocuk aile içindeki sorunları çözmeye nasıl destek olabilir?",
+      "secenekler": {
+        "a": "Daha fazla kişisel alan isteyerek",
+        "b": "Ev işlerinde daha aktif sorumluluk alarak",
+        "c": "Sorunları görmezden gelerek kendi oyunlarına dönerek"
+      },
+      "dogru": "b",
+      "median_time_s": 50,
+      "ipucu": "Sorumluluk almak, ailedeki yükü paylaşmak anlamına gelir.",
+      "id": "s08.ingilizce.u04.k04.orta.3",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.4.L4)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Evimizdeki iş bölümünde 'Helping each other' kavramı ne anlama gelir?",
+      "secenekler": {
+        "a": "Herkesin kendi işini yapıp diğerlerine karışmaması",
+        "b": "Aile üyelerinin birbirine yardımcı olması",
+        "c": "İşlerin sadece babalar tarafından yapılması"
+      },
+      "dogru": "b",
+      "median_time_s": 20,
+      "ipucu": "Help kelimesinin anlamını hatırlayın.",
+      "id": "s08.ingilizce.u04.k04.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.4.L4)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Aile bireyleri arasında yaşanan bir anlaşmazlıkta yapılması gereken en doğru eylem hangisidir?",
+      "secenekler": {
+        "a": "Tartışıp bağırmak",
+        "b": "Sakince konuşup uzlaşmak",
+        "c": "Kimseyle konuşmamak"
+      },
+      "dogru": "b",
+      "median_time_s": 15,
+      "ipucu": "İletişim, sorunları çözmenin anahtarıdır.",
+      "id": "s08.ingilizce.u04.k04.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.4.L4)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.ingilizce.u04.k04",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T01:59:04.024366+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: ENG.8.4.L4)",
+  "video": null
+}

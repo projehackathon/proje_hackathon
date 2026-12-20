@@ -1,0 +1,84 @@
+{
+  "ozet": "Gelecekte yaşam, teknolojik gelişmelerle birlikte bugünkünden çok daha farklı bir hale gelecektir. Özellikle ulaşım araçları, yapay zeka entegrasyonu ve sürücüsüz teknolojilerle evrim geçirmektedir. Örneğin, uçan arabalar ve tamamen otonom araçlar sayesinde trafik sorunları tarih olabilir. Gelecekte ulaşım hem daha hızlı hem de çevre dostu enerji kaynaklarıyla çalışacaktır. Temel kavram olarak, gelecekteki yaşam teknolojinin hayatımızı kolaylaştıracağı bir süreçtir. Sık yapılan bir yanlış ise, teknolojinin sadece bilgisayarlardan ibaret olduğunu düşünmek ve ulaşım sistemlerindeki devrimsel değişimleri göz ardı etmektir. Yenilikleri takip etmek, geleceğin dünyasına hazırlanmanın en iyi yoludur.",
+  "sorular": [
+    {
+      "soru": "Jane is reading a futuristic article about transport. Which sentence describes a logical prediction about life in the future?",
+      "secenekler": {
+        "a": "Cars will always need human drivers to operate them.",
+        "b": "Flying vehicles will probably reduce traffic congestion in big cities.",
+        "c": "Public transport will disappear because everyone will walk to work."
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Think about how flying vehicles change the way we travel.",
+      "id": "s08.ingilizce.u08.k01.orta.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.8.L1)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Tom watches a documentary about self-driving cars. What is the most likely advantage of this technology?",
+      "secenekler": {
+        "a": "They might decrease accidents caused by human errors.",
+        "b": "They will make all other types of transport illegal.",
+        "c": "They will require people to take driving lessons every day."
+      },
+      "dogru": "a",
+      "median_time_s": 50,
+      "ipucu": "Consider the role of artificial intelligence in safety.",
+      "id": "s08.ingilizce.u08.k01.orta.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.8.L1)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Scientists suggest that future vehicles will use solar energy. Why is this significant for the planet?",
+      "secenekler": {
+        "a": "It will make vehicles go much slower than current cars.",
+        "b": "It will increase the cost of travelling for everyone.",
+        "c": "It will help protect the environment by reducing harmful emissions."
+      },
+      "dogru": "c",
+      "median_time_s": 40,
+      "ipucu": "Focus on the environmental impact of renewable energy sources.",
+      "id": "s08.ingilizce.u08.k01.orta.3",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.8.L1)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Which of these is a vehicle we might see in the future?",
+      "secenekler": {
+        "a": "A flying car",
+        "b": "A wooden horse",
+        "c": "A stone wheel"
+      },
+      "dogru": "a",
+      "median_time_s": 20,
+      "ipucu": "Think about advanced technology in transportation.",
+      "id": "s08.ingilizce.u08.k01.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.8.L1)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "What is a 'self-driving' car?",
+      "secenekler": {
+        "a": "A car that uses a horse to move.",
+        "b": "A car that moves without a human driver.",
+        "c": "A car that only works in the rain."
+      },
+      "dogru": "b",
+      "median_time_s": 20,
+      "ipucu": "The prefix 'self' means it does the action by itself.",
+      "id": "s08.ingilizce.u08.k01.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.8.L1)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.ingilizce.u08.k01",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:08:15.609522+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: ENG.8.8.L1)",
+  "video": null
+}

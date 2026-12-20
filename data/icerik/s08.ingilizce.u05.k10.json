@@ -1,0 +1,84 @@
+{
+  "ozet": "Şehir ve mahalle hayatı, sosyal yaşamın kalbidir ve hem avantajları hem de dezavantajları ile tanımlanır. Şehirler, gelişmiş ulaşım ağı, büyük alışveriş merkezleri ve spor etkinlikleri ile dinamik bir yaşam sunarken, kırsal bölgeler daha sakin ve doğayla iç içe bir atmosfer sağlar. Örneğin, bir şehirde büyük bir stadyuma gidip basketbol maçı izlemek sosyal hayatı zenginleştirir. Ancak, şehir hayatının gürültülü olması ve trafik gibi olumsuz yönleri de bulunabilir. Öğrencilerin sık yaptığı bir hata, 'city' ve 'neighbourhood' terimlerini eş anlamlı sanmaktır; oysa 'neighbourhood' daha küçük bir topluluk alanını ifade eder. Kırsal ve kentsel yaşam tarzlarını karşılaştırırken, kişisel ihtiyaçlarınıza göre hangisinin daha uygun olduğunu ayırt edebilmeniz önemlidir. Bu süreçte yerel etkinlikleri takip etmek ve sosyal yaşam alanlarını doğru tanımlamak dil becerinizi geliştirir.",
+  "sorular": [
+    {
+      "soru": "Ahmet, her hafta sonu arkadaşlarıyla stadyumda maç izlemeye gidiyor ve merkezdeki kütüphaneden kitap alıyor. Ahmet'in yaşam tarzıyla ilgili hangisi söylenebilir?",
+      "secenekler": {
+        "a": "Kırsal hayatta izole bir yaşam sürdürüyor.",
+        "b": "Şehir yaşamının sunduğu sosyal imkanlardan faydalanıyor.",
+        "c": "Doğa yürüyüşleri yaparak sakin kalmayı tercih ediyor."
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Metindeki stadyum ve merkez kavramlarını sosyal hayat bağlamında düşün.",
+      "id": "s08.ingilizce.u05.k10.orta.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.5.V1)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Ayşe, köyde yaşamanın en büyük avantajının gürültüsüz bir ortam olduğunu söylüyor. Ayşe'nin vurguladığı durum aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "a": "Kentsel yaşamın avantajı olan trafik.",
+        "b": "Kırsal yaşamın sağladığı huzurlu ve sessiz ortam.",
+        "c": "Şehir merkezindeki spor tesislerinin çokluğu."
+      },
+      "dogru": "b",
+      "median_time_s": 40,
+      "ipucu": "Gürültüsüz kavramı şehir merkezinden çok kırsal bölgeye özgüdür.",
+      "id": "s08.ingilizce.u05.k10.orta.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.5.V1)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir arkadaşınız 'Living in the city is chaotic' diyor. Buna karşılık hangisi onu destekler?",
+      "secenekler": {
+        "a": "Yes, it is very crowded and noisy.",
+        "b": "No, it is very peaceful and quiet.",
+        "c": "I disagree, the nature is beautiful."
+      },
+      "dogru": "a",
+      "median_time_s": 50,
+      "ipucu": "Chaotic kelimesi kargaşayı ifade eder, bununla uyumlu sıfatlara bak.",
+      "id": "s08.ingilizce.u05.k10.orta.3",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.5.V1)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Hangisi bir şehirde bulunabilecek bir sosyal etkinlik yeridir?",
+      "secenekler": {
+        "a": "Stadium",
+        "b": "Forest",
+        "c": "Farm"
+      },
+      "dogru": "a",
+      "median_time_s": 20,
+      "ipucu": "Spor etkinliklerinin yapıldığı büyük yapıya ne denir?",
+      "id": "s08.ingilizce.u05.k10.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.5.V1)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Şehir hayatının en büyük olumsuz yönlerinden biri nedir?",
+      "secenekler": {
+        "a": "Fresh air",
+        "b": "Traffic jams",
+        "c": "Green areas"
+      },
+      "dogru": "b",
+      "median_time_s": 25,
+      "ipucu": "Yollarda araçların uzun süre beklemesi bir sorundur.",
+      "id": "s08.ingilizce.u05.k10.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.5.V1)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.ingilizce.u05.k10",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:02:08.940306+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: ENG.8.5.V1)",
+  "video": null
+}

@@ -1,0 +1,84 @@
+{
+  "ozet": "Müzik dili ünitesinde farklı türdeki eserleri söyleyebilmek, sesimizi çeşitli müzik geleneklerine uygun olarak kullanabilme becerisidir. Halk müziği, sanat müziği veya popüler müzik gibi farklı türler, kendi özel ritmik ve melodi yapılarıyla birbirinden ayrılır. Örneğin, bir türkü söylerken yöresel ağız özelliklerine dikkat etmek, eserin ruhunu yansıtmamıza yardımcı olur. Farklı türlerde şarkı söylerken sadece notaları takip etmek değil, aynı zamanda o müziğin duygu dünyasını da kavramak önemlidir. Sık yapılan bir yanlış, tüm eserlerin tek bir tarzda ve aynı duygu ifadesiyle okunmaya çalışılmasıdır. Oysa her müzik türü kendine özgü bir teknik ve ifade tarzı gerektirir. Bu beceriyi geliştirmek, farklı müzik kültürlerini anlamamızı ve çok yönlü bir müzik kulağına sahip olmamızı sağlar.",
+  "sorular": [
+    {
+      "soru": "Bir konserde önce ritmik yapısı keskin bir marş, ardından duygusal bir halk türküsü seslendiren öğrenci; iki eseri de aynı gürlükte ve aynı hızda okumuştur. Bu öğrencinin yaptığı temel hata nedir?",
+      "secenekler": {
+        "a": "Eserlerin türüne uygun farklı ifade ve teknikleri kullanmaması",
+        "b": "Müzik bilgilerini yanlış sıralamayla uygulaması",
+        "c": "Daha önce hiç duyulmamış şarkılar tercih etmesi"
+      },
+      "dogru": "a",
+      "median_time_s": 45,
+      "ipucu": "Müziğin türü değiştikçe, yorumlama tekniği de değişmelidir.",
+      "id": "s08.muzik.u01.k02.orta.1",
+      "kaynak": "YZ taslağı (kazanım: MÜZ.8.1.2)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Ege yöresine ait bir zeybek türküsü söyleyen bir öğrencinin, yöresel söyleyiş tarzını yansıtırken aynı zamanda eserin ritmik yapısını koruması beklenir. Bu süreçte öğrencinin dikkate alması gereken temel unsur aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "a": "Sadece eserin en hızlı bölümlerini ön plana çıkarması",
+        "b": "Eserin yöresel karakteri ile müzikal kuralları birleştirmesi",
+        "c": "Nota değerlerini dikkate almadan kendi bestesini katması"
+      },
+      "dogru": "b",
+      "median_time_s": 40,
+      "ipucu": "Türküler, bağlı oldukları bölgenin kültürel kimliğini yansıtır.",
+      "id": "s08.muzik.u01.k02.orta.2",
+      "kaynak": "YZ taslağı (kazanım: MÜZ.8.1.2)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir okul korosu hem klasik batı müziği hem de geleneksel Anadolu türküleri seslendirecektir. Bu iki farklı türü başarıyla icra edebilmek için koronun en doğru yaklaşımı ne olmalıdır?",
+      "secenekler": {
+        "a": "Her iki türü de aynı teknikle ve aynı tınıyla söylemek",
+        "b": "Farklı türlerin gerektirdiği ses rengi ve yorum tarzını uygulamak",
+        "c": "Sadece en kolay olan tür üzerinde yoğunlaşmak"
+      },
+      "dogru": "b",
+      "median_time_s": 35,
+      "ipucu": "Farklı türlerin doğası, farklı icra yöntemleri gerektirir.",
+      "id": "s08.muzik.u01.k02.orta.3",
+      "kaynak": "YZ taslağı (kazanım: MÜZ.8.1.2)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Müzikte halk müziği, sanat müziği ve popüler müzik gibi farklı kategorilere ne ad verilir?",
+      "secenekler": {
+        "a": "Müzik türü",
+        "b": "Müzik enstrümanı",
+        "c": "Nota değeri"
+      },
+      "dogru": "a",
+      "median_time_s": 15,
+      "ipucu": "Sınıflandırma yaparken hangi ifadeyi kullanırız?",
+      "id": "s08.muzik.u01.k02.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: MÜZ.8.1.2)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Aşağıdakilerden hangisi bir müzik eseri söylenirken dikkat edilmesi gereken temel öğelerden biridir?",
+      "secenekler": {
+        "a": "Sadece eserin sözlerini ezberlemek",
+        "b": "Eserin ritmik yapısına ve duygusuna uygun okumak",
+        "c": "Eseri sadece bağırarak seslendirmek"
+      },
+      "dogru": "b",
+      "median_time_s": 20,
+      "ipucu": "Şarkıyı sadece okumak değil, ruhuna uygun okumak önemlidir.",
+      "id": "s08.muzik.u01.k02.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: MÜZ.8.1.2)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.muzik.u01.k02",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:15:04.385692+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: MÜZ.8.1.2)",
+  "video": null
+}

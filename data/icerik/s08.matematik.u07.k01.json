@@ -1,0 +1,84 @@
+{
+  "ozet": "Olasılık, bir olayın gerçekleşme şansını sayısal olarak ifade eden bir matematik dalıdır. Teorik olasılık, her sonucun eşit şansa sahip olduğu durumlarda kullanılırken; deneysel olasılık, gerçek verilerin gözlemlenmesiyle elde edilir. Öznel olasılık ise kişisel deneyimlere dayalı tahminleri içerir. Örneğin, bir madeni paranın yazı gelme olasılığı teorik olarak 1/2'dir. Ancak 10 kez atılan bir paranın 7 kez tura gelmesi, deneysel olasılığın teorikten farklı olabileceğini gösterir. Sık yapılan en büyük yanlış, geçmişte yaşanan olayların gelecekteki sonuçları kesinlikle etkileyeceğini düşünmektir. Olasılık sadece şansın bir ölçüsüdür, geleceği garanti etmez.",
+  "sorular": [
+    {
+      "soru": "Bir basketbolcunun bu sezon kullandığı 100 serbest atışın 80'inde isabet sağlaması hangi olasılık türüne dayanır ve bu veriden yola çıkarak bir sonraki atışının isabetli olma olasılığı nasıl yorumlanmalıdır?",
+      "secenekler": {
+        "a": "Teorik olasılıktır ve isabet oranı kesinlikle %80'dir.",
+        "b": "Deneysel olasılıktır ve geçmiş performansı gelecekteki başarısının bir göstergesi olarak kabul edilir.",
+        "c": "Öznel olasılıktır ve basketbolcunun hissiyatına göre değişir."
+      },
+      "dogru": "b",
+      "median_time_s": 60,
+      "ipucu": "Gerçekleşmiş gözlemlere ve sayılara dayanan olasılık türünü düşünün.",
+      "id": "s08.matematik.u07.k01.orta.1",
+      "kaynak": "YZ taslağı (kazanım: MAT.8.7.1)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir kutudaki renkleri dışında özdeş olan 3 kırmızı ve 3 mavi top arasından rastgele çekilen bir topun kırmızı gelme durumu için teorik olasılık ile deneysel olasılık arasındaki fark nedir?",
+      "secenekler": {
+        "a": "Teorik olasılık hesaplama yapılmadan sadece tahmindir.",
+        "b": "Deneysel olasılık her zaman teorik olasılığa eşittir.",
+        "c": "Teorik olasılık mantıksal hesaplamaya, deneysel olasılık ise fiili çekim sonuçlarına dayanır."
+      },
+      "dogru": "c",
+      "median_time_s": 50,
+      "ipucu": "Teorik hesapta ihtimallerin eşitliği, deneysel hesapta ise gerçek tekrarlar ön plandadır.",
+      "id": "s08.matematik.u07.k01.orta.2",
+      "kaynak": "YZ taslağı (kazanım: MAT.8.7.1)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Hava durumu raporunu hazırlayan bir meteoroloğun, yarın yağmur yağma ihtimalini %40 olarak belirtmesi hangi olasılık yaklaşımı ile en iyi açıklanır?",
+      "secenekler": {
+        "a": "Öznel olasılık, çünkü meteorolog uzman görüşünü kullanır.",
+        "b": "Teorik olasılık, çünkü yağmur yağması veya yağmaması iki eşit sonuçtur.",
+        "c": "Deneysel olasılık, çünkü geçmişte her gün yağmur yağmıştır."
+      },
+      "dogru": "a",
+      "median_time_s": 45,
+      "ipucu": "Olayın doğası gereği kesin hesaplama yerine uzman tecrübesi ve modelleme kullanıldığında hangi tür devreye girer?",
+      "id": "s08.matematik.u07.k01.orta.3",
+      "kaynak": "YZ taslağı (kazanım: MAT.8.7.1)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Sadece gözlemlere ve gerçek deney sonuçlarına dayalı olasılık yaklaşımı hangisidir?",
+      "secenekler": {
+        "a": "Teorik olasılık",
+        "b": "Deneysel olasılık",
+        "c": "Öznel olasılık"
+      },
+      "dogru": "b",
+      "median_time_s": 20,
+      "ipucu": "Deneysel ifadesi, deney yapıldığını anımsatır.",
+      "id": "s08.matematik.u07.k01.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: MAT.8.7.1)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Kişisel görüş veya uzman tahminlerine dayalı olan olasılık yaklaşımı hangisidir?",
+      "secenekler": {
+        "a": "Öznel olasılık",
+        "b": "Teorik olasılık",
+        "c": "Deneysel olasılık"
+      },
+      "dogru": "a",
+      "median_time_s": 20,
+      "ipucu": "Kişiden kişiye değişen fikirler özneldir.",
+      "id": "s08.matematik.u07.k01.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: MAT.8.7.1)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.matematik.u07.k01",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:15:05.070623+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: MAT.8.7.1)",
+  "video": null
+}

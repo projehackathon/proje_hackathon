@@ -1,0 +1,84 @@
+{
+  "ozet": "Dünya üzerindeki kültürler, yemek yeme alışkanlıkları ve mutfak tarzları ile birbirlerinden farklılık gösterir. Her toplumun kendine has yerel malzemeleri ve pişirme yöntemleri vardır; örneğin bazı kültürler buharda pişirmeyi tercih ederken bazıları kızartmayı sever. Yemek kültürü, bir toplumun coğrafyası ve gelenekleri hakkında bize çok önemli ipuçları verir. Ancak birçok öğrenci, dünya mutfaklarını değerlendirirken sadece kendi damak tadını baz alarak diğer kültürlerin yemeklerini 'tuhaf' veya 'yanlış' olarak nitelendirme hatasına düşer. Oysa her mutfak tarzı, o coğrafyanın tarihsel gelişimiyle şekillenmiş kıymetli birer mirastır. Farklı tatları denemek ve yeni yemek kültürlerini keşfetmek, bir dünya vatandaşı olarak ufkumuzu genişletmemizi sağlar. Bu nedenle, yemek alışkanlıklarını sadece lezzet açısından değil, kültürel bir deneyim olarak değerlendirmek gerekir.",
+  "sorular": [
+    {
+      "soru": "Ayşe, Japonya'daki sushi geleneğinin deniz ürünlerinin tazeliğine dayandığını öğreniyor. İspanya'da ise 'tapas' denilen küçük atıştırmalıkların sosyal bir etkileşim aracı olduğunu fark ediyor. Bu iki durumdan yola çıkarak mutfak kültürleri hakkında ne söylenebilir?",
+      "secenekler": {
+        "a": "Mutfak kültürleri yalnızca iklim şartları tarafından belirlenir.",
+        "b": "Yemek alışkanlıkları, toplumun sosyal yaşamı ve coğrafyası ile doğrudan ilişkilidir.",
+        "c": "Dünyadaki tüm kültürler birbirine benzer pişirme teknikleri kullanır."
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Yemeklerin sadece malzeme değil, yaşam biçimiyle olan bağına odaklanın.",
+      "id": "s08.ingilizce.u06.k03.orta.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.6.L3)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir arkadaşınız geleneksel bir Hint yemeği olan baharatlı 'curry'yi yerken çok acı bulduğu için tadının kötü olduğunu iddia ediyor. Bu durumda arkadaşınızın yaptığı temel hata nedir?",
+      "secenekler": {
+        "a": "Kendi damak tadını evrensel bir doğru gibi kabul edip farklı kültürleri küçümsemesi.",
+        "b": "Yemeğin içindeki malzemelerin adını bilmemesi.",
+        "c": "Hint mutfağının dünyanın en popüler mutfağı olduğunu bilmemesi."
+      },
+      "dogru": "a",
+      "median_time_s": 40,
+      "ipucu": "Kültürel görelilik kavramını ve öznel yargıları düşünün.",
+      "id": "s08.ingilizce.u06.k03.orta.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.6.L3)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Meksika mutfağında mısır temelli yiyeceklerin, İtalya mutfağında ise hamur işlerinin ağırlıkta olması bize neyi kanıtlar?",
+      "secenekler": {
+        "a": "Mutfakların birbirini taklit ederek geliştiğini.",
+        "b": "Dünyada sadece iki ana yemek kategorisi olduğunu.",
+        "c": "Yerel tarımsal üretimin ve coğrafi koşulların beslenme alışkanlıklarını şekillendirdiğini."
+      },
+      "dogru": "c",
+      "median_time_s": 35,
+      "ipucu": "Besinlerin kaynağına ve yetiştirildiği topraklara dikkat edin.",
+      "id": "s08.ingilizce.u06.k03.orta.3",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.6.L3)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Farklı ülkelerin kendine has yemek hazırlama biçimlerine ne ad verilir?",
+      "secenekler": {
+        "a": "Mutfak kültürü",
+        "b": "Teknolojik aletler",
+        "c": "Okul etkinlikleri"
+      },
+      "dogru": "a",
+      "median_time_s": 15,
+      "ipucu": "Soruda geçen 'yemek hazırlama biçimi' ifadesini hatırlayın.",
+      "id": "s08.ingilizce.u06.k03.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.6.L3)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Aşağıdakilerden hangisi bir mutfak kültürü ögesidir?",
+      "secenekler": {
+        "a": "Trafik kuralları",
+        "b": "Pişirme yöntemleri",
+        "c": "Matematik formülleri"
+      },
+      "dogru": "b",
+      "median_time_s": 15,
+      "ipucu": "Yemekle doğrudan ilgili olan seçeneği bulun.",
+      "id": "s08.ingilizce.u06.k03.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.6.L3)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.ingilizce.u06.k03",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:04:05.336385+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: ENG.8.6.L3)",
+  "video": null
+}

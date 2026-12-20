@@ -1,0 +1,84 @@
+{
+  "ozet": "Dinleme veya izleme süreci, sadece sesleri duymak ya da görüntüleri takip etmek değil, içerikteki ana düşünceyi ve ayrıntıları zihinsel olarak yapılandırmaktır. Etkili bir dinleyici, konuşmacının iletmek istediği mesajı analiz ederken aynı zamanda kendi ön bilgilerini de kullanır. Örneğin, bir belgesel izlerken sunucunun vurguladığı önemli noktaları not almak ve bu bilgilerin neden önemli olduğunu sorgulamak aktif dinleme sürecidir. Sık yapılan en büyük yanlış ise dinleme veya izleme sırasında yalnızca yüzeysel ifadelere odaklanıp, verilen bilginin arkasındaki asıl amacın veya duygusal tonun göz ardı edilmesidir. Bu süreç, bilgiyi pasif bir şekilde almak yerine, içerik üzerine düşünerek ve çıkarımlar yaparak gerçekleşmelidir. Sürecin sonunda kişinin aldığı bilgiyi değerlendirmesi, öğrenme becerisini üst seviyeye taşır.",
+  "sorular": [
+    {
+      "soru": "Bir arkadaşınızın okul projesiyle ilgili sunumunu izledikten sonra 'Sunumun görselleri çok renkliydi ancak veriler konuyla biraz alakasız kalmış' demeniz, dinleme ve izleme sürecini nasıl değerlendirdiğinizi gösterir?",
+      "secenekler": {
+        "a": "Sadece sunumun estetik yönüne odaklandığınızı.",
+        "b": "İçeriği tutarlılık ve amaç açısından eleştirel süzgeçten geçirdiğinizi.",
+        "c": "Sunumu genel bir beğeniyle tarafsız olarak değerlendirdiğinizi."
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Eleştirel bir yaklaşım, içerik ve amaç arasındaki uyumu sorgulamayı gerektirir.",
+      "id": "s08.turkce.u06.k08.orta.1",
+      "kaynak": "YZ taslağı (kazanım: T.D.8.25)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir konferansta konuşmacının vücut dilini ve ses tonunu analiz ederek 'Sözleri ile mimikleri birbirini desteklemediği için söylediklerine ikna olmadım' diyen bir öğrenci için aşağıdakilerden hangisi söylenebilir?",
+      "secenekler": {
+        "a": "Konuşmacının sözlerinin sadece kelime anlamına odaklanmıştır.",
+        "b": "Dinleme sürecini sadece fiziksel olarak tamamlamıştır.",
+        "c": "Görsel ve işitsel unsurları bir bütün olarak analiz ederek süreç değerlendirmesi yapmıştır."
+      },
+      "dogru": "c",
+      "median_time_s": 50,
+      "ipucu": "Sadece söylenene değil, nasıl söylendiğine de dikkat edilmesi süreci derinleştirir.",
+      "id": "s08.turkce.u06.k08.orta.2",
+      "kaynak": "YZ taslağı (kazanım: T.D.8.25)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "İzlediğiniz bir haber programında muhabirin aktardığı olayla ilgili 'Verilen bilgiler çelişkili, bu durum haberin güvenilirliğini zayıflatıyor' yorumunu yapmanız, aşağıdaki yeteneklerden hangisiyle doğrudan ilgilidir?",
+      "secenekler": {
+        "a": "Dinleme ve izleme sürecinin niteliğini sorgulama.",
+        "b": "Haberin genel akışını sadece takip etme.",
+        "c": "Sadece kendi düşüncelerinizi ön plana çıkarma."
+      },
+      "dogru": "a",
+      "median_time_s": 40,
+      "ipucu": "Güvenilirlik sorgulaması, sürecin kalitesini değerlendirmenin bir parçasıdır.",
+      "id": "s08.turkce.u06.k08.orta.3",
+      "kaynak": "YZ taslağı (kazanım: T.D.8.25)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Dinleme ve izleme sürecini değerlendirmek ne anlama gelir?",
+      "secenekler": {
+        "a": "Sadece duyulanları ezberlemek.",
+        "b": "İzlenen veya dinlenen içeriğin etkili ve doğru olup olmadığını sorgulamak.",
+        "c": "Sadece izleme süresine odaklanmak."
+      },
+      "dogru": "b",
+      "median_time_s": 20,
+      "ipucu": "Değerlendirme, içeriğin kalitesine yönelik bir yargı oluşturmaktır.",
+      "id": "s08.turkce.u06.k08.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: T.D.8.25)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Aşağıdakilerden hangisi etkili bir dinleme ve izleme değerlendirmesinin parçası değildir?",
+      "secenekler": {
+        "a": "İçeriğin ana fikrini belirlemek.",
+        "b": "Sunumdaki eksik yönleri fark etmek.",
+        "c": "Sadece izlenen videonun süresini not etmek."
+      },
+      "dogru": "c",
+      "median_time_s": 25,
+      "ipucu": "Süre, içeriğin niteliği hakkında bilgi vermeyen niceliksel bir veridir.",
+      "id": "s08.turkce.u06.k08.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: T.D.8.25)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.turkce.u06.k08",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:38:05.273880+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: T.D.8.25)",
+  "video": null
+}

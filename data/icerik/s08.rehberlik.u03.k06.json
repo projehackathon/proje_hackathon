@@ -1,0 +1,84 @@
+{
+  "ozet": "Öğrenme ve verimli çalışma stratejileri, bilgiyi daha kalıcı hale getirmek ve zamanı etkili yönetmek için kullanılan sistemli yöntemlerdir. Bu stratejiler, öğrencinin ders çalışırken pasif bir dinleyici olmaktan çıkıp bilgiyi yapılandıran aktif bir özneye dönüşmesini sağlar. Örneğin, sadece ders kitabını tekrar okumak yerine, öğrenilenleri kendi cümlelerinizle özetleyip zihin haritaları oluşturmak bilginin kalıcılığını artırır. Ayrıca Pomodoro tekniği gibi yöntemlerle çalışma sürelerini kısa parçalara ayırarak odaklanma kapasitesini koruyabilirsiniz. Sık yapılan en büyük yanlış ise saatlerce mola vermeden çalışmanın çok verimli olduğunu düşünmektir; oysa beyin belirli sürelerden sonra dinlenmeye ihtiyaç duyar. Düzenli aralıklarla tekrarlar yapmak, bilgiyi kısa süreli hafızadan uzun süreli hafızaya aktarmanıza yardımcı olur. Bu stratejiler sayesinde akademik hedeflerinize çok daha kolay ulaşabilirsiniz.",
+  "sorular": [
+    {
+      "soru": "Ahmet, sınavlara hazırlanırken sadece notlarını baştan sona okumaktadır. Ancak denemelerde öğrendiklerini çabuk unuttuğunu fark eder. Ahmet'in öğrenme stratejisini geliştirmek için hangisini yapması daha verimli olur?",
+      "secenekler": {
+        "a": "Daha kalın kitaplar alıp okumaya devam etmesi",
+        "b": "Okuduğu bilgileri kendi cümleleriyle özetlemesi ve kavram haritaları oluşturması",
+        "c": "Ders çalışırken müzik dinleyerek çalışma süresini uzatması"
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Pasif okuma yerine bilgiyi işleme ve görselleştirme yöntemlerini düşün.",
+      "id": "s08.rehberlik.u03.k06.orta.1",
+      "kaynak": "YZ taslağı (kazanım: kod yok)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir öğrenci fen bilimleri dersinde hücre konusunu çalışırken 25 dakika odaklanıp 5 dakika mola veriyor. Bu stratejiye dair yapılan aşağıdaki yorumlardan hangisi doğrudur?",
+      "secenekler": {
+        "a": "Mola vermek dikkati dağıttığı için verimsiz bir yöntemdir",
+        "b": "Çalışma süresini kısa tutmak öğrencinin bilgisini eksik bırakır",
+        "c": "Zihni dinlendirmek odaklanma kapasitesini korumaya yardımcı olur"
+      },
+      "dogru": "c",
+      "median_time_s": 40,
+      "ipucu": "Düzenli aralıkların zihin üzerindeki etkisine odaklan.",
+      "id": "s08.rehberlik.u03.k06.orta.2",
+      "kaynak": "YZ taslağı (kazanım: kod yok)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Zeynep, bir konuyu öğrendikten bir gün, bir hafta ve bir ay sonra tekrar etme yöntemini kullanmaktadır. Zeynep'in amacı aşağıdakilerden hangisi olabilir?",
+      "secenekler": {
+        "a": "Bilgiyi uzun süreli hafızada tutarak kalıcılığı artırmak",
+        "b": "Sınav anında sadece hatırladığı bilgileri kullanmak",
+        "c": "Öğrenme sürecini mümkün olduğunca yavaşlatmak"
+      },
+      "dogru": "a",
+      "median_time_s": 50,
+      "ipucu": "Düzenli tekrarın hafıza üzerindeki temel etkisini hatırla.",
+      "id": "s08.rehberlik.u03.k06.orta.3",
+      "kaynak": "YZ taslağı (kazanım: kod yok)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Aşağıdakilerden hangisi verimli çalışma stratejilerinden biri değildir?",
+      "secenekler": {
+        "a": "Düzenli mola vermek",
+        "b": "Çalışma planı hazırlamak",
+        "c": "Ders çalışırken sürekli televizyon izlemek"
+      },
+      "dogru": "c",
+      "median_time_s": 20,
+      "ipucu": "Odaklanmayı engelleyen unsurları düşün.",
+      "id": "s08.rehberlik.u03.k06.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: kod yok)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Bir konuyu kendi cümleleriyle özetleyerek çalışan öğrenci hangi stratejiyi kullanmaktadır?",
+      "secenekler": {
+        "a": "Bilgiyi yapılandırma (aktif öğrenme)",
+        "b": "Sadece ezberleme",
+        "c": "Hiçbir strateji kullanmama"
+      },
+      "dogru": "a",
+      "median_time_s": 25,
+      "ipucu": "Öğrencinin bilgiyi kendine göre işlemesine ne ad verilir?",
+      "id": "s08.rehberlik.u03.k06.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: kod yok)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.rehberlik.u03.k06",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:19:04.887077+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: kod yok)",
+  "video": null
+}

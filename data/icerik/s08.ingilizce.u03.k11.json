@@ -1,0 +1,84 @@
+{
+  "ozet": "Kişisel yaşam ve esenlik konusu, günlük alışkanlıklarımızın sağlığımız ve sosyal ilişkilerimiz üzerindeki etkilerini incelemeyi hedefler. Akıllı telefon kullanımı, film tercihleri ve görsel sanatlar gibi ilgi alanlarımızı ifade ederken doğru dil bilgisi yapılarını kullanmak iletişimi güçlendirir. Örneğin, 'I prefer watching documentaries to playing mobile games' cümlesinde tercihlerimizi karşılaştırarak anlatırız. Bu ünitede, alışkanlıklarımızı anlatırken geniş zamanı (Present Simple) doğru bir şekilde kullanmayı öğreniyoruz. En sık yapılan yanlış ise üçüncü tekil şahıslarda fiile gelen '-s' takısının unutulmasıdır. Düzenli ve sağlıklı bir yaşam için teknolojiyi dengeli kullanmak ve ilgi alanlarımızı sosyal etkileşimle birleştirmek oldukça önemlidir.",
+  "sorular": [
+    {
+      "soru": "Ayşe, arkadaşlarına sosyal medya kullanma alışkanlıklarını anlatıyor: 'I prefer checking my notifications to playing games because it makes me feel connected.' Cümleye göre Ayşe'nin tercihi hakkında ne söylenebilir?",
+      "secenekler": {
+        "a": "Oyun oynamayı bildirimleri kontrol etmeye tercih eder.",
+        "b": "Sosyal etkileşimi, dijital oyun oynamaya tercih eder.",
+        "c": "Bildirim kontrol etmenin sağlığa zararlı olduğunu düşünür."
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Cümledeki 'prefer... to...' yapısı tercihi belirtir.",
+      "id": "s08.ingilizce.u03.k11.orta.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.3.G1)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Ahmet telefon kullanımını şöyle tanımlıyor: 'I spend too much time on my phone, and it affects my sleep badly.' Ahmet'in yaşadığı sorunun temel sebebi aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "a": "Düzenli bir uyku düzenine sahip olması.",
+        "b": "Teknolojiyi kontrollü bir şekilde kullanması.",
+        "c": "Aşırı ekran süresinin günlük yaşam kalitesini düşürmesi."
+      },
+      "dogru": "c",
+      "median_time_s": 40,
+      "ipucu": "Cümledeki 'affects... badly' ifadesine odaklanın.",
+      "id": "s08.ingilizce.u03.k11.orta.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.3.G1)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Arkadaşı Mehmet, 'I think films are more educational than cartoons,' diyor. Bu görüşe destek veren bir öğrenci ne söylemiş olabilir?",
+      "secenekler": {
+        "a": "Kesinlikle haklısın, filmler bize yeni şeyler öğretiyor.",
+        "b": "Bence çizgi filmler çok daha sıkıcı.",
+        "c": "Ben genellikle telefonumda oyun oynamayı tercih ederim."
+      },
+      "dogru": "a",
+      "median_time_s": 50,
+      "ipucu": "Karşılaştırma (comparative) cümlesini destekleyen bir fikir arayın.",
+      "id": "s08.ingilizce.u03.k11.orta.3",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.3.G1)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Aşağıdaki cümlelerden hangisi bir tercih belirtir?",
+      "secenekler": {
+        "a": "I love taking photos.",
+        "b": "I prefer reading to watching TV.",
+        "c": "My phone is very smart."
+      },
+      "dogru": "b",
+      "median_time_s": 20,
+      "ipucu": "Tercih bildiren 'prefer' kelimesini arayın.",
+      "id": "s08.ingilizce.u03.k11.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.3.G1)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "'My brother ... mobile games every evening.' cümlesindeki boşluğa hangi fiil gelmelidir?",
+      "secenekler": {
+        "a": "plays",
+        "b": "play",
+        "c": "playing"
+      },
+      "dogru": "a",
+      "median_time_s": 25,
+      "ipucu": "Özne 'My brother' (he) olduğu için fiile gelen eki hatırlayın.",
+      "id": "s08.ingilizce.u03.k11.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.3.G1)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.ingilizce.u03.k11",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T01:57:09.389254+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: ENG.8.3.G1)",
+  "video": null
+}

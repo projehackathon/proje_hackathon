@@ -1,0 +1,84 @@
+{
+  "ozet": "İnovatif ürünlerin tanıtım ve pazarlaması, tüketicilerin ilgisini çekmek için görsel, işitsel ve etkileşimli içeriklerin bir arada kullanıldığı çoklu ortam sunumlarını gerektirir. Çoklu ortam sunumu; metin, resim, ses, video ve animasyon gibi farklı medya türlerini tek bir platformda buluşturarak ürünün işlevini net bir şekilde anlatır. Örneğin, tasarladığınız akıllı bir atık ayrıştırma kutusunu tanıtırken, cihazın nasıl çalıştığını gösteren kısa bir video ve özelliklerini açıklayan grafiklerle desteklenmiş bir sunum hazırlayabilirsiniz. Etkili bir pazarlama süreci, yalnızca ürünün teknik özelliklerini anlatmakla kalmaz, aynı zamanda kullanıcının hayatında yaratacağı kolaylığı da vurgular. Sunumlarda sık yapılan bir yanlış, çok fazla yazı ekleyerek izleyiciyi metinlere boğmaktır. Oysa bir sunumun amacı, ürünün faydasını dinamik ve akılda kalıcı görsellerle destekleyerek izleyiciye bir deneyim yaşatmaktır.",
+  "sorular": [
+    {
+      "soru": "Bir arkadaşın, tasarladığı 'otomatik bitki sulama cihazını' sınıfa tanıtırken sadece ürünün parçalarının isimlerini tek tek okuyan bir liste hazırlamıştır. Arkadaşınızın bu sunumunu geliştirmesi için en etkili öneri hangisidir?",
+      "secenekler": {
+        "a": "Sunuma daha fazla teknik terim ve karmaşık tablo eklemelidir.",
+        "b": "Cihazın çalışırken çekilmiş kısa bir videosunu ve faydasını gösteren bir animasyon eklemelidir.",
+        "c": "Sunumdaki metinlerin yazı tipini ve boyutunu değiştirmelidir."
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "İzleyicilerin ürünle bağ kurması için cihazın nasıl çözüm sunduğunu görselleştirmek gerekir.",
+      "id": "s08.teknoloji.u02.k03.orta.1",
+      "kaynak": "YZ taslağı (kazanım: TT.8.2.3)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "İnovatif bir kulaklık tanıtımı yapan bir grup, sunumlarına kulaklığın ses kalitesini dinleten bir ses efekti ve ürünün tasarımını gösteren 3D bir görsel eklemiştir. Bu grubun sunum stratejisi hakkında ne söylenebilir?",
+      "secenekler": {
+        "a": "Çoklu ortam öğelerini kullanarak ürünün değerini ve deneyimini ön plana çıkarmışlardır.",
+        "b": "Sunumda çok fazla gereksiz materyal kullanarak izleyicinin dikkatini dağıtmışlardır.",
+        "c": "Ürünün teknik özelliklerini açıklamayı tamamen ihmal etmişlerdir."
+      },
+      "dogru": "a",
+      "median_time_s": 50,
+      "ipucu": "Çoklu ortam sunumlarında farklı duyulara hitap etmek, pazarlama başarısını artırır.",
+      "id": "s08.teknoloji.u02.k03.orta.2",
+      "kaynak": "YZ taslağı (kazanım: TT.8.2.3)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir grup, hazırladıkları inovatif çanta tasarımını pazarlarken 'Ürünümüz çok kaliteli ve kullanışlıdır' yazılı bir slayt hazırlamıştır. Ancak izleyiciler bu çantanın neden özel olduğunu anlamamıştır. Grubun hatasını düzeltebilecek en iyi adım hangisidir?",
+      "secenekler": {
+        "a": "Slayttaki yazı tipini daha dikkat çekici hale getirmelidir.",
+        "b": "Çantanın taşınma kolaylığını ve iç bölmelerini gösteren kısa bir tanıtım filmi eklemelidir.",
+        "c": "Ürünün fiyat bilgisini sunumun en başına eklemelidir."
+      },
+      "dogru": "b",
+      "median_time_s": 40,
+      "ipucu": "İddia edilen özelliklerin bir görsel kanıtı (video veya animasyon) her zaman daha ikna edicidir.",
+      "id": "s08.teknoloji.u02.k03.orta.3",
+      "kaynak": "YZ taslağı (kazanım: TT.8.2.3)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Aşağıdakilerden hangisi bir çoklu ortam sunumunda kullanılabilecek öğelerden biri değildir?",
+      "secenekler": {
+        "a": "Video kayıtları",
+        "b": "Sesli anlatım ve müzik",
+        "c": "Sadece el yazısı ile yazılmış notlar"
+      },
+      "dogru": "c",
+      "median_time_s": 20,
+      "ipucu": "Çoklu ortam, dijital araçların bir araya gelmesiyle oluşur.",
+      "id": "s08.teknoloji.u02.k03.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: TT.8.2.3)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "İnovatif bir ürünün tanıtımını yaparken neden sadece metin kullanmak yerine görsellerden de faydalanırız?",
+      "secenekler": {
+        "a": "Ürünü daha akılda kalıcı ve anlaşılır hale getirmek için",
+        "b": "Sunumun dosya boyutunu küçültmek için",
+        "c": "Sunumu daha uzun süreli hale getirmek için"
+      },
+      "dogru": "a",
+      "median_time_s": 25,
+      "ipucu": "İnsan beyni görsel bilgileri daha hızlı işler ve hatırlar.",
+      "id": "s08.teknoloji.u02.k03.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: TT.8.2.3)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.teknoloji.u02.k03",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:20:05.261879+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: TT.8.2.3)",
+  "video": null
+}

@@ -1,0 +1,84 @@
+{
+  "ozet": "Üst düzey çıkarımlar, bir metinde açıkça yazılmayan ama satır aralarına gizlenmiş derin anlamları mantıksal bir süzgeçten geçirerek bulma becerisidir. Yazarın kelimelerle doğrudan ifade etmediği duyguları, tutumları veya olayların altında yatan asıl sebepleri, metindeki ipuçlarını birleştirerek keşfederiz. Örneğin, bir hikayede karakterin eve girer girmez pencereyi açıp derin bir nefes alması, o karakterin evde boğulduğunu veya bir şeyden kaçmak istediğini hissettirir. Burada yazar 'mutsuzum' demez, davranışıyla bunu anlatır. Sık yapılan en büyük yanlış ise metinde sadece yazılı olan kelimelere odaklanıp, satır arasındaki o duygusal veya mantıksal bağı göz ardı etmektir. Metni sadece okumak yetmez, karakterlerin neden böyle davrandığını sorgulayarak derin anlamı çözümlemek gerekir.",
+  "sorular": [
+    {
+      "soru": "Bir destan kahramanı, düşmanıyla savaşırken elindeki kılıcı yere bırakıp sadece kalkanını kullanmaya başlamıştır. Bu davranış, kahramanın hangi değerini vurgulamaktadır?",
+      "secenekler": {
+        "a": "Düşmanını küçümsediğini",
+        "b": "Mücadelesini adil şartlarda sürdürmek istediğini",
+        "c": "Silahının bozulduğunu göstermekten çekindiğini"
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Kahramanın kılıcı bırakması, gücünden ziyade karakterinin asaletine dair bir ipucudur.",
+      "id": "s08.turkce.u04.k14.orta.1",
+      "kaynak": "YZ taslağı (kazanım: T.O.8.8)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Dede Korkut hikayelerinde bir karakterin 'gözü görmez, eli tutmaz oldu' ifadesi, metnin derininde neyi sembolize ediyor olabilir?",
+      "secenekler": {
+        "a": "Karakterin fiziksel bir hastalık geçirdiğini",
+        "b": "Artık gücünü yitirdiğini ve yaşlandığını",
+        "c": "Yaşanan büyük bir acının kişiyi hayattan kopardığını"
+      },
+      "dogru": "c",
+      "median_time_s": 50,
+      "ipucu": "Destanlarda fiziksel betimlemeler bazen ruhsal bir çöküşü anlatmak için metafor olarak kullanılır.",
+      "id": "s08.turkce.u04.k14.orta.2",
+      "kaynak": "YZ taslağı (kazanım: T.O.8.8)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Hikayede yaşlı bilge, gence 'Yolu yürürken önüne çıkan taşları değil, yolun nereye vardığını düşün' demiştir. Bilgenin bu sözüyle yaptığı çıkarım aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "a": "Engellerin önemsiz olduğu",
+        "b": "Hedefin zorluklardan daha değerli olduğu",
+        "c": "Yolun taşlı olduğu için gidilmemesi gerektiği"
+      },
+      "dogru": "b",
+      "median_time_s": 40,
+      "ipucu": "Taşlar geçici zorlukları, varılan yer ise ana hedefi temsil etmektedir.",
+      "id": "s08.turkce.u04.k14.orta.3",
+      "kaynak": "YZ taslağı (kazanım: T.O.8.8)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Metindeki açıkça söylenmeyen anlamları bulma sürecine ne ad verilir?",
+      "secenekler": {
+        "a": "Özetleme",
+        "b": "Çıkarım yapma",
+        "c": "Kopyalama"
+      },
+      "dogru": "b",
+      "median_time_s": 15,
+      "ipucu": "Satır aralarını okumak ile aynı anlama gelir.",
+      "id": "s08.turkce.u04.k14.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: T.O.8.8)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Bir yazarın 'yüzünün rengi atmıştı' ifadesiyle, karakterin hangi durumunu anlatmak istediği söylenebilir?",
+      "secenekler": {
+        "a": "Çok korktuğunu",
+        "b": "Çok sevindiğini",
+        "c": "Çok yorulduğunu"
+      },
+      "dogru": "a",
+      "median_time_s": 20,
+      "ipucu": "Korku anında vücudun verdiği tepkilerden birini düşünün.",
+      "id": "s08.turkce.u04.k14.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: T.O.8.8)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.turkce.u04.k14",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:32:04.524992+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: T.O.8.8)",
+  "video": null
+}

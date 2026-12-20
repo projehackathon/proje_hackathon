@@ -1,0 +1,84 @@
+{
+  "ozet": "Mahalle, şehir ve kırsal yaşam; insanların günlük rutinlerini, sosyal etkileşimlerini ve boş zaman aktivitelerini şekillendiren temel çevrelerdir. Şehirler genellikle modern imkanlar, spor etkinlikleri ve kültürel faaliyetler açısından zengindir, ancak gürültülü ve kalabalık olabilirler. Buna karşın kırsal alanlar daha sakin bir atmosfer, temiz hava ve doğayla iç içe olma imkanı sunar. Örneğin, bir şehirde arkadaşlarınızla büyük bir stadyumda basketbol maçı izleyebilirken, köyde bisikletinizle uzun doğa gezilerine çıkabilirsiniz. Kişinin tercihleri genellikle kendi karakterine ve hobilerine göre şekillenir. Sık yapılan bir yanlış ise yaşam tarzlarının birbirine kesinlikle üstün olduğunu savunmaktır; oysa her yaşam biçiminin kendine has avantajları ve dezavantajları vardır.",
+  "sorular": [
+    {
+      "soru": "Ayşe şehirde yaşamayı seviyor çünkü büyük spor merkezlerine ve konser salonlarına kolayca ulaşabiliyor. Ancak hafta sonları çok gürültülü olduğunu düşünüyor. Ayşe'nin bu durumu değerlendirildiğinde aşağıdakilerden hangisi doğrudur?",
+      "secenekler": {
+        "a": "Ayşe şehir yaşamının sosyal imkanlarından memnun ama gürültüden rahatsız.",
+        "b": "Ayşe şehirdeki spor aktivitelerini hiç sevmiyor.",
+        "c": "Ayşe kırsal hayatta daha fazla konser seçeneği bulacağını düşünüyor."
+      },
+      "dogru": "a",
+      "median_time_s": 45,
+      "ipucu": "Metindeki 'sosyal imkanlar' ve 'gürültü' ifadelerine odaklan.",
+      "id": "s08.ingilizce.u05.k09.orta.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.5.R4)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Ahmet köyde yaşamayı tercih ediyor çünkü kendi bahçesinde sebze yetiştirmeyi ve temiz havada yürüyüş yapmayı seviyor. Ahmet'in tercihine göre, onun bakış açısını en iyi yansıtan cümle hangisidir?",
+      "secenekler": {
+        "a": "Şehirdeki sinemalar ve kafeler benim için en önemli şeylerdir.",
+        "b": "Doğal bir çevrede huzurlu vakit geçirmek bana daha uygun.",
+        "c": "Köyde yaşamak çok sıkıcı çünkü hiç alışveriş merkezi yok."
+      },
+      "dogru": "b",
+      "median_time_s": 40,
+      "ipucu": "Ahmet'in sevdiği aktivitelerin doğa ile ilişkisini düşün.",
+      "id": "s08.ingilizce.u05.k09.orta.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.5.R4)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir grup öğrenci 'Şehirde yaşamak mı, kırsalda yaşamak mı daha iyi?' konulu bir tartışma yapıyor. Hangi öğrencinin yaklaşımı dengeli ve objektif bir bakış açısıdır?",
+      "secenekler": {
+        "a": "Şehirler sadece beton yığınından ibaret, asla yaşamaya değer değil.",
+        "b": "Kırsal alanlar çok ilkel, orada modern hiçbir şey bulunamaz.",
+        "c": "Her iki yaşam alanının da kendi avantajları var; şehri iş imkanları, köyü ise huzuru için seçebiliriz."
+      },
+      "dogru": "c",
+      "median_time_s": 50,
+      "ipucu": "Hangi seçenek hem avantajları hem de dezavantajları kabul ediyor?",
+      "id": "s08.ingilizce.u05.k09.orta.3",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.5.R4)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Hangisi şehirde yaşamın bir avantajı olabilir?",
+      "secenekler": {
+        "a": "Pek çok tiyatro ve müze bulunması",
+        "b": "Her yerin çok sessiz olması",
+        "c": "Hiç komşu olmaması"
+      },
+      "dogru": "a",
+      "median_time_s": 20,
+      "ipucu": "Şehirdeki kültürel etkinlikleri hatırla.",
+      "id": "s08.ingilizce.u05.k09.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.5.R4)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Kırsal yaşam ile ilgili hangisi doğru bir ifadedir?",
+      "secenekler": {
+        "a": "Kırsal alanlar genellikle çok kalabalık ve gürültülüdür.",
+        "b": "Kırsal alanlarda doğa ile iç içe bir yaşam sürmek mümkündür.",
+        "c": "Kırsal alanlarda her zaman dev alışveriş merkezleri vardır."
+      },
+      "dogru": "b",
+      "median_time_s": 20,
+      "ipucu": "Kırsal kelimesinin doğa ile olan ilişkisini düşün.",
+      "id": "s08.ingilizce.u05.k09.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.5.R4)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.ingilizce.u05.k09",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:02:04.520096+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: ENG.8.5.R4)",
+  "video": null
+}

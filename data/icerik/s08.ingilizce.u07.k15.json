@@ -1,0 +1,84 @@
+{
+  "ozet": "Doğa, içinde yaşadığımız tüm canlıların evidir ve onu korumak hepimizin sorumluluğudur. Doğal afetler, depremler, seller veya orman yangınları gibi olaylar hem hayvanların doğal yaşam alanlarına hem de insanların günlük yaşamına büyük zararlar verir. Örneğin, şiddetli bir orman yangını sadece ağaçları değil, orada yaşayan birçok canlı türünü de evsiz bırakır. İnsanlar ise bu afetler sonucunda temel ihtiyaçlarına erişmekte zorlanabilirler. Birçok öğrenci sadece büyük afetlerin çevreye zarar verdiğini düşünür ancak küçük çaplı kirlilikler de ekosistemi yavaşça bozar. Doğayı korumak için israfı azaltmak ve çevre bilincini artırmak en etkili yoldur. Küçük adımlar atmak, büyük bir fark yaratmanın ilk basamağıdır.",
+  "sorular": [
+    {
+      "soru": "Ahmet, haberlerde orman yangınlarının nesli tükenen hayvanlar üzerindeki etkisini izlemiştir. Buna göre, orman yangınlarının en doğrudan olumsuz sonucu hangisidir?",
+      "secenekler": {
+        "a": "Hayvanların güvenli barınma alanlarını kaybetmesi.",
+        "b": "Dünyadaki oksijen miktarının bir gecede yok olması.",
+        "c": "Şehirlerdeki trafik yoğunluğunun azalması."
+      },
+      "dogru": "a",
+      "median_time_s": 45,
+      "ipucu": "Yangınlar hayvanların yaşadığı evleri yok eder.",
+      "id": "s08.ingilizce.u07.k15.orta.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.7.W4)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir doğal afet sonrası insanların evsiz kaldığı ve yiyecek bulmakta zorlandığı bir senaryoda, afetlerin insan hayatı üzerindeki etkisi en iyi nasıl açıklanır?",
+      "secenekler": {
+        "a": "İnsanların tatil yapma imkanlarının artması.",
+        "b": "Günlük rutinlerin ve temel yaşam standartlarının bozulması.",
+        "c": "Yeni teknolojik araçların geliştirilmesine katkı sağlaması."
+      },
+      "dogru": "b",
+      "median_time_s": 50,
+      "ipucu": "Afetler insanların yaşam düzenini zorlaştırır.",
+      "id": "s08.ingilizce.u07.k15.orta.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.7.W4)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Sel felaketlerinin tarım alanlarına verdiği zararı düşündüğümüzde, bu durumun gıda zinciri üzerindeki etkisi nedir?",
+      "secenekler": {
+        "a": "Gıda fiyatlarının düşmesi ve bolluk yaşanması.",
+        "b": "Bitkilerin daha hızlı büyümesi.",
+        "c": "Besin kaynaklarının azalması ve kıtlık riski oluşması."
+      },
+      "dogru": "c",
+      "median_time_s": 55,
+      "ipucu": "Ekinler zarar görürse gıdaya ulaşım zorlaşır.",
+      "id": "s08.ingilizce.u07.k15.orta.3",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.7.W4)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Aşağıdakilerden hangisi bir doğal afet örneğidir?",
+      "secenekler": {
+        "a": "Parkta yürüyüş yapmak.",
+        "b": "Deprem meydana gelmesi.",
+        "c": "Kitap okumak."
+      },
+      "dogru": "b",
+      "median_time_s": 20,
+      "ipucu": "Doğal afetler genellikle ani ve zarar verici olaylardır.",
+      "id": "s08.ingilizce.u07.k15.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.7.W4)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Doğal afetler sırasında hayvanları korumak için hangisi yapılmalıdır?",
+      "secenekler": {
+        "a": "Onları kendi hallerine bırakıp görmezden gelmek.",
+        "b": "Yaşam alanlarını daha fazla kirletmek.",
+        "c": "Güvenli alanlara geçmelerine yardımcı olmak."
+      },
+      "dogru": "c",
+      "median_time_s": 25,
+      "ipucu": "Onlara yardım etmek sorumluluğumuzdur.",
+      "id": "s08.ingilizce.u07.k15.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.7.W4)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.ingilizce.u07.k15",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:07:17.112606+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: ENG.8.7.W4)",
+  "video": null
+}

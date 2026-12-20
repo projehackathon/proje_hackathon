@@ -1,0 +1,84 @@
+{
+  "ozet": "Gelecekte ulaşım teknolojileri, bilim kurgu filmlerinden gerçek hayata taşınan heyecan verici bir dönüşüm geçirmektedir. Temel olarak otonom sürüş teknolojileri ve uçan araçlar, şehir içi trafiği azaltmayı ve seyahat sürelerini kısaltmayı hedefler. Örneğin, kendi kendini süren arabalar sayesinde direksiyon başında vakit kaybetmeden kitap okuyabilir veya arkadaşlarınızla sohbet edebilirsiniz. Uçan araçlar ise üç boyutlu bir trafik sistemi kurarak yollardaki sıkışıklığı tarihe gömebilir. Geleceğin dünyasında ulaşımın tamamen çevre dostu enerjilerle çalışması da en büyük hedeflerden biridir. Sık yapılan bir yanlış ise, otonom araçların her türlü hava koşulunda mükemmel çalışacağını ve hiçbir kaza riskinin kalmayacağını düşünmektir; ancak güvenlik sistemleri hala geliştirilmektedir.",
+  "sorular": [
+    {
+      "soru": "Gelecekte uçan araçların yaygınlaşmasıyla birlikte şehir yaşamında en çok hangi değişikliğin olması beklenmektedir?",
+      "secenekler": {
+        "a": "İnsanların yürüyerek seyahat etme oranının artması",
+        "b": "İki boyutlu trafik yapısının üç boyuta taşınarak trafiğin rahatlaması",
+        "c": "Otonom araçların tamamen yasaklanarak geleneksel araçlara dönülmesi"
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Trafik sadece yerle sınırlı kalmayıp gökyüzüne de yayılacaktır.",
+      "id": "s08.ingilizce.u08.k23.orta.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.8.S5)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Otonom araçların (self-driving cars) insanların günlük rutinleri üzerinde yaratacağı en büyük etki aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "a": "İnsanların araç kullanma becerilerinin profesyonel düzeyde artması",
+        "b": "Sürücülerin sürüş süresini diğer kişisel faaliyetlerine ayırabilmesi",
+        "c": "Toplu taşıma kullanımının tamamen ortadan kalkması"
+      },
+      "dogru": "b",
+      "median_time_s": 40,
+      "ipucu": "Direksiyon başında geçen zamanı başka bir şey yaparak geçirdiğinizi düşünün.",
+      "id": "s08.ingilizce.u08.k23.orta.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.8.S5)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Geleceğin ulaşım teknolojileri hakkında yapılan hangi yorum bilimsel bir bakış açısıyla daha tutarlıdır?",
+      "secenekler": {
+        "a": "Otonom araçlar sayesinde trafik kazaları %100 oranında yok olacaktır",
+        "b": "Uçan araçlar sayesinde herkes her yere istediği saatte ulaşabilecektir",
+        "c": "Yenilikçi teknolojiler ulaşımı daha verimli hale getirirken güvenlik odaklı geliştirilmelidir"
+      },
+      "dogru": "c",
+      "median_time_s": 50,
+      "ipucu": "Teknoloji gelişimleri genellikle riskleri yönetmeye odaklanır.",
+      "id": "s08.ingilizce.u08.k23.orta.3",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.8.S5)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Bir aracın sürücüye ihtiyaç duymadan kendi kendini yönetebilmesine ne ad verilir?",
+      "secenekler": {
+        "a": "Otonom sürüş (Self-driving)",
+        "b": "Geleneksel ulaşım",
+        "c": "Manuel sürüş"
+      },
+      "dogru": "a",
+      "median_time_s": 20,
+      "ipucu": "Kendi kendine anlamına gelen bir terimdir.",
+      "id": "s08.ingilizce.u08.k23.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.8.S5)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Gelecekte trafiği rahatlatması beklenen ve yolların üstünde hareket eden taşıt türü hangisidir?",
+      "secenekler": {
+        "a": "Buharlı trenler",
+        "b": "Uçan araçlar (Flying vehicles)",
+        "c": "Bisikletler"
+      },
+      "dogru": "b",
+      "median_time_s": 15,
+      "ipucu": "Gökyüzünde hareket edebilen araçlardan bahsediyoruz.",
+      "id": "s08.ingilizce.u08.k23.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.8.S5)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.ingilizce.u08.k23",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:10:15.627876+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: ENG.8.8.S5)",
+  "video": null
+}

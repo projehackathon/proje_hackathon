@@ -1,0 +1,84 @@
+{
+  "ozet": "Kişisel yaşam ve esenlik konusu, dijital alışkanlıklarımızın sağlığımız ve sosyal ilişkilerimiz üzerindeki etkisini anlamamızı sağlar. Örneğin, telefonla çok vakit geçirmek uykumuzu bozabilir veya arkadaşlarımızla yüz yüze sohbet etmemizi engelleyebilir. Günlük hayatta sevdiğimiz filmler veya sanat dalları ise bize hem dinlenme alanı sunar hem de kendimizi ifade etmemize yardımcı olur. Bu konuda sık yapılan bir yanlış ise dijital cihazları bir zorunluluk olarak görüp sosyal çevremizi tamamen ihmal etmektir. Dengeli bir yaşam sürmek için hem dijital dünyadan faydalanmalı hem de gerçek hayatın sunduğu güzelliklere vakit ayırmalıyız. Kendi tercihlerimizi sorgulamak ve bunların sağlığımıza nasıl yansıdığını gözlemlemek, bilinçli bir birey olmamıza katkı sağlar.",
+  "sorular": [
+    {
+      "soru": "Ayşe, her gün okuldan sonra üç saatini sosyal medyada geçiriyor ve bu yüzden ders çalışmaya vakit bulamayıp geceleri geç uyuyor. Ayşe'nin bu alışkanlığı için aşağıdakilerden hangisi söylenebilir?",
+      "secenekler": {
+        "a": "Sağlıklı bir uyku düzeni için çok verimli bir yöntemdir.",
+        "b": "Fiziksel ve sosyal esenliğini olumsuz yönde etkilemektedir.",
+        "c": "Sanat ve film tercihlerini geliştirmek için en iyi yoldur."
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Ayşe'nin hem dersleri hem de uyku düzeni zarar görüyor.",
+      "id": "s08.ingilizce.u03.k04.orta.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.3.L4)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir arkadaşınızla sinemaya gitmek istiyorsunuz ancak o sürekli telefonuyla meşgul oluyor. Bu durumu yaşadığınızda 'Well-being' açısından en uygun tepki hangisidir?",
+      "secenekler": {
+        "a": "Sadece telefona odaklanarak filmi izlemeyi beklemek.",
+        "b": "Telefonun dikkat dağıttığını nazikçe belirtip sosyal etkileşime davet etmek.",
+        "c": "Siz de telefonunuzu çıkarıp hiç konuşmadan vakit geçirmek."
+      },
+      "dogru": "b",
+      "median_time_s": 40,
+      "ipucu": "Sosyal ilişkilerde kaliteli zaman geçirmek için iletişim kurmak önemlidir.",
+      "id": "s08.ingilizce.u03.k04.orta.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.3.L4)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Teknolojiyi sağlıklı bir şekilde kullanmak isteyen bir öğrenci, aşağıdaki tercihlerden hangisini yaparak 'kişisel esenliğini' artırabilir?",
+      "secenekler": {
+        "a": "Uykudan hemen önce en sevdiği korku filmlerini izlemek.",
+        "b": "Telefon bildirimlerini kapatıp akşamları kitap okumaya vakit ayırmak.",
+        "c": "Arkadaşlarıyla buluştuğunda bile tüm zamanını oyun oynayarak geçirmek."
+      },
+      "dogru": "b",
+      "median_time_s": 35,
+      "ipucu": "Dijitalden uzaklaşmak zihinsel dinlenme sağlar.",
+      "id": "s08.ingilizce.u03.k04.orta.3",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.3.L4)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Aşağıdakilerden hangisi telefonun sağlığımızı olumsuz etkileyen bir kullanım şeklidir?",
+      "secenekler": {
+        "a": "Günde birkaç dakika önemli haberleri kontrol etmek.",
+        "b": "Gece geç saatlere kadar ekran başında kalmak.",
+        "c": "Ödev araştırmak için internetten faydalanmak."
+      },
+      "dogru": "b",
+      "median_time_s": 20,
+      "ipucu": "Gece geç saatlerde ekran başında kalmak uyku kalitesini düşürür.",
+      "id": "s08.ingilizce.u03.k04.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.3.L4)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Kişisel tercihlerimiz ve ilgi alanlarımız hakkında aşağıdakilerden hangisi bir 'sanat' dalı örneğidir?",
+      "secenekler": {
+        "a": "Bilgisayar başında uzun saatler oyun oynamak.",
+        "b": "Düzenli olarak sosyal medya hesaplarını güncellemek.",
+        "c": "Bir tiyatro oyununa gitmek veya resim yapmak."
+      },
+      "dogru": "c",
+      "median_time_s": 15,
+      "ipucu": "Sanat dalları genellikle yaratıcılık içerir.",
+      "id": "s08.ingilizce.u03.k04.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.3.L4)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.ingilizce.u03.k04",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T01:56:31.888443+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: ENG.8.3.L4)",
+  "video": null
+}

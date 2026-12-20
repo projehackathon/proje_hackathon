@@ -1,0 +1,84 @@
+{
+  "ozet": "Kişisel yaşam ve iyi olma hali, hem fiziksel hem de dijital dünyadaki seçimlerimizi kapsar. Örneğin, ekran başında çok uzun vakit geçirmek yerine fiziksel egzersiz yapmak zihinsel sağlığımızı korumamıza yardımcı olur. Aynı şekilde, izlediğimiz filmlerin veya dijital içeriklerin türü, günlük modumuzu ve sosyal etkileşimlerimizi doğrudan etkileyebilir. Bu ünite, teknoloji kullanımının dengelenmesini ve sanatsal tercihlerimizin bizi nasıl yansıttığını analiz etmeyi hedefler. Birçok öğrenci, sosyal medyadaki içeriklerin sadece eğlence amaçlı olduğunu düşünerek bunların sağlık üzerindeki etkilerini göz ardı eder. Oysa bilinçli bir kullanıcı olmak, hem vaktimizi verimli yönetmemizi hem de sosyal ilişkilerimizi güçlendirmemizi sağlar. Kendi alışkanlıklarımızı yazarken sadece kelimeleri değil, bu alışkanlıkların iyi olma halimize etkilerini de düşünmeliyiz.",
+  "sorular": [
+    {
+      "soru": "Ayşe, arkadaşlarıyla buluştuğunda telefonunu çantasına koymayı tercih ediyor ve sadece yüz yüze sohbet etmeye odaklanıyor. Ayşe'nin bu davranışı hakkında ne söylenebilir?",
+      "secenekler": {
+        "a": "Sosyal hayatını teknoloji ile kısıtlamaktadır.",
+        "b": "Dijital bağımlılığı önleyerek gerçek bağlara değer vermektedir.",
+        "c": "Kişisel tercihlerinde teknolojik gelişmeleri reddetmektedir."
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Yüz yüze iletişim ve odaklanma üzerine yoğunlaşın.",
+      "id": "s08.ingilizce.u03.k13.orta.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.3.W2)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Eğer bir öğrenci her gün uyumadan önce saatlerce aksiyon dolu filmler izleyip ardından uykusuzluk çektiğini belirtiyorsa, hangi tavsiye onun iyi olma halini iyileştirir?",
+      "secenekler": {
+        "a": "Film türünü daha heyecanlı olanlarla değiştirmeli.",
+        "b": "İzleme süresini artırarak daha hızlı bitirmeli.",
+        "c": "Uyku öncesi rutininde daha sakin içeriklere yönelmeli."
+      },
+      "dogru": "c",
+      "median_time_s": 50,
+      "ipucu": "Uyku kalitesini etkileyen faktörlere dikkat edin.",
+      "id": "s08.ingilizce.u03.k13.orta.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.3.W2)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir metin yazarının 'Ekran süresi, sosyal becerilerim üzerinde olumsuz bir etki yaratıyor' demesinin ana sebebi ne olabilir?",
+      "secenekler": {
+        "a": "Dijital içeriklerin bilgi verici olması.",
+        "b": "Fiziksel etkileşim süresinin teknoloji kullanımı nedeniyle azalması.",
+        "c": "Kişisel tercihlerin sosyal yaşamla tamamen uyumlu olması."
+      },
+      "dogru": "b",
+      "median_time_s": 40,
+      "ipucu": "Zaman yönetimi ve sosyal dengeyi düşünün.",
+      "id": "s08.ingilizce.u03.k13.orta.3",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.3.W2)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Aşağıdakilerden hangisi fiziksel sağlık için daha faydalı bir alışkanlıktır?",
+      "secenekler": {
+        "a": "Sürekli oturarak film izlemek.",
+        "b": "Açık havada yürüyüş yapmak.",
+        "c": "Telefonla oyun oynamak."
+      },
+      "dogru": "b",
+      "median_time_s": 20,
+      "ipucu": "Hareket etmek iyi olma halini destekler.",
+      "id": "s08.ingilizce.u03.k13.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.3.W2)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Bir kişinin film izlemekten hoşlanması onun hangi yönünü ifade eder?",
+      "secenekler": {
+        "a": "Kişisel tercihlerini.",
+        "b": "Dijital sağlık sorunlarını.",
+        "c": "Fiziksel aktivite zorunluluğunu."
+      },
+      "dogru": "a",
+      "median_time_s": 25,
+      "ipucu": "Hoşlanmak, tercih ve zevk ile ilgilidir.",
+      "id": "s08.ingilizce.u03.k13.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.3.W2)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.ingilizce.u03.k13",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T01:57:09.695460+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: ENG.8.3.W2)",
+  "video": null
+}

@@ -1,0 +1,84 @@
+{
+  "ozet": "Gelecekte ulaşım, teknolojinin gelişimiyle bugünkünden çok daha farklı ve pratik bir yapıya kavuşacaktır. Uzayda yaşam arayışları ve fütüristik araçlar, insanların günlük hayatını kökten değiştirmeyi hedefleyen heyecan verici konulardır. Örneğin, kendi kendini süren otonom araçlar sayesinde gelecekte trafik kazalarının ciddi oranda azalması beklenmektedir. Ayrıca, uçan araçlar sayesinde şehir içi ulaşımda yaşanan trafik sıkışıklığı tarihe karışabilir. Birçok öğrenci gelecekteki ulaşım araçlarının sadece daha hızlı olacağını düşünerek hata yapar. Oysa asıl amaç, bu teknolojilerin çevre dostu ve daha güvenli ulaşım çözümleri sunmasıdır. Geleceğin dünyasında teknoloji ve insan hayatı birbirine daha entegre bir şekilde ilerleyecektir.",
+  "sorular": [
+    {
+      "soru": "If cities were filled with self-driving cars instead of human-operated ones, what would be the most likely result for our daily routines?",
+      "secenekler": {
+        "a": "Traffic accidents would probably increase.",
+        "b": "Commuting time could be used for other activities like reading.",
+        "c": "People would stop traveling to work entirely."
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Think about what you can do in a car if you do not have to steer the wheel.",
+      "id": "s08.ingilizce.u08.k08.orta.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.8.R3)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Why do engineers design flying vehicles for the future instead of focusing only on traditional roads?",
+      "secenekler": {
+        "a": "To avoid the congestion and limits of the ground transportation.",
+        "b": "Because ground roads are not useful for short distances.",
+        "c": "To make cars slower and safer for everyone."
+      },
+      "dogru": "a",
+      "median_time_s": 50,
+      "ipucu": "Consider the limitations of roads compared to the open air.",
+      "id": "s08.ingilizce.u08.k08.orta.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.8.R3)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Which of the following statements explains the main purpose of future transportation technology in the universe?",
+      "secenekler": {
+        "a": "Creating vehicles that are harder to operate.",
+        "b": "Building expensive machines only for space travel.",
+        "c": "Improving safety, efficiency, and environmental sustainability."
+      },
+      "dogru": "c",
+      "median_time_s": 40,
+      "ipucu": "Focus on the overall benefit of technology for society and the planet.",
+      "id": "s08.ingilizce.u08.k08.orta.3",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.8.R3)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Which vehicle moves automatically without a human driver?",
+      "secenekler": {
+        "a": "Self-driving car",
+        "b": "Bicycle",
+        "c": "Classic bus"
+      },
+      "dogru": "a",
+      "median_time_s": 15,
+      "ipucu": "The name contains the word 'self'.",
+      "id": "s08.ingilizce.u08.k08.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.8.R3)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "What is the primary function of a 'flying vehicle' in future city planning?",
+      "secenekler": {
+        "a": "To travel only in the water.",
+        "b": "To provide transportation through the air.",
+        "c": "To stay parked in the garage."
+      },
+      "dogru": "b",
+      "median_time_s": 15,
+      "ipucu": "Think about where flying objects usually move.",
+      "id": "s08.ingilizce.u08.k08.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.8.R3)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.ingilizce.u08.k08",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:09:11.344702+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: ENG.8.8.R3)",
+  "video": null
+}

@@ -1,0 +1,84 @@
+{
+  "ozet": "Okul yaşamı, sadece derslerden değil aynı zamanda okul etkinlikleri ve kutlamalardan oluşan renkli bir bütündür. Spor turnuvaları, müzik resitalleri ve tiyatro gösterileri gibi etkinlikler, öğrencilerin sosyal becerilerini ve özgüvenlerini geliştirmelerine yardımcı olur. Örneğin, 23 Nisan gibi ulusal bayramların okulda kutlanması, toplumsal aidiyet duygusunu güçlendiren önemli bir okul deneyimidir. Okul ortamını geliştirmek ise hem fiziksel imkanların iyileştirilmesini hem de iş birliğine dayalı bir okul kültürünün benimsenmesini gerektirir. Birçok öğrenci okul etkinliklerini sadece eğlence olarak görür, ancak bu aktiviteler aslında dil ve iletişim yeteneklerini geliştiren en etkili yöntemlerden biridir. Başarılı bir öğrenci, hem akademik sorumluluklarına odaklanır hem de bu sosyal etkinliklere aktif şekilde katılarak okul topluluğunun bir parçası olur.",
+  "sorular": [
+    {
+      "soru": "Ayşe okul tiyatrosunda başrol oynamak istemektedir ancak provaların derslerini aksatacağını düşünmektedir. Aşağıdaki tavsiyelerden hangisi hem okul başarısını koruyup hem de sanatsal gelişimini destekler?",
+      "secenekler": {
+        "a": "Tiyatro çalışmalarını tamamen bırakmalı ve sadece derslerine odaklanmalıdır.",
+        "b": "Ders saatlerini ve provaları dengelemek için bir haftalık çalışma planı hazırlamalıdır.",
+        "c": "Derslerine girmeyip sadece tiyatro provalarına katılarak yeteneğini geliştirmelidir."
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Zaman yönetimi ve denge kurmak başarı için anahtardır.",
+      "id": "s08.ingilizce.u01.k20.orta.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.1.S2)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Okul kulüpleriyle ilgili bir sunum yapan Can, 'Müzik kulübü öğrencilerin sadece eğlenmesini sağlar' demiştir. Can'ın bu düşüncesindeki hata nedir ve nasıl düzeltilebilir?",
+      "secenekler": {
+        "a": "Hata yoktur, müzik kulüpleri sadece eğlence odaklıdır.",
+        "b": "Can okulun başarısını göz ardı etmiştir, kulüplerin iş birliği ve disiplin kazandırdığını belirtmelidir.",
+        "c": "Can müzik derslerinin zorunlu olduğunu söylemeliydi."
+      },
+      "dogru": "b",
+      "median_time_s": 50,
+      "ipucu": "Eğitimsel etkinliklerin akademik olmayan faydalarını düşün.",
+      "id": "s08.ingilizce.u01.k20.orta.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.1.S2)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Okul meclisi başkanı olan Ece, okul bahçesini güzelleştirmek için bir proje başlatacaktır. Projenin toplumsal farkındalık yaratması için hangi yaklaşım en etkilidir?",
+      "secenekler": {
+        "a": "Sadece okul yönetiminden bütçe talep edip profesyonel bir ekibe yaptırmak.",
+        "b": "Tüm öğrencileri içeren bir 'bahçe düzenleme günü' organize edip iş birliğini teşvik etmek.",
+        "c": "Bahçeyi sadece bahçıvanın sorumluluğuna bırakıp öğrencilerin girmesini yasaklamak."
+      },
+      "dogru": "b",
+      "median_time_s": 40,
+      "ipucu": "Okul topluluğunun katılımını ve ortak sorumluluğu teşvik eden seçeneği bul.",
+      "id": "s08.ingilizce.u01.k20.orta.3",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.1.S2)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Aşağıdakilerden hangisi bir okul etkinliği (school event) örneğidir?",
+      "secenekler": {
+        "a": "Evde televizyon izlemek",
+        "b": "Okulda düzenlenen bahar kermesi",
+        "c": "Marketten alışveriş yapmak"
+      },
+      "dogru": "b",
+      "median_time_s": 15,
+      "ipucu": "Okul çatısı altında gerçekleşen sosyal bir aktiviteyi ara.",
+      "id": "s08.ingilizce.u01.k20.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.1.S2)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Ulusal bayramlar kutlanırken okul ortamında genellikle ne yapılır?",
+      "secenekler": {
+        "a": "Öğrenciler kendi evlerinde yalnız otururlar.",
+        "b": "Okul bahçesinde törenler ve gösteriler düzenlenir.",
+        "c": "Sadece matematik problemleri çözülür."
+      },
+      "dogru": "b",
+      "median_time_s": 20,
+      "ipucu": "Kutlama kelimesinin anlamını düşün.",
+      "id": "s08.ingilizce.u01.k20.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.1.S2)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.ingilizce.u01.k20",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T01:53:08.955411+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: ENG.8.1.S2)",
+  "video": null
+}

@@ -1,0 +1,84 @@
+{
+  "ozet": "Aile yaşamı, bireylerin ev ortamında birbirleriyle kurdukları sevgi, saygı ve yardımlaşmaya dayalı ilişkiler bütünüdür. Ev içindeki sorumlulukların paylaşılması, aile bireylerinin hem bireysel gelişimine hem de toplumsal uyumuna katkıda bulunur. Örneğin, her aile üyesinin bulaşıkları yıkamak veya odasını toplamak gibi düzenli görevleri üstlenmesi, ev içindeki huzuru artırır. Ancak en sık yapılan yanlış, sorumlulukların tek bir kişinin üzerine yıkılmasıdır; bu durum aile üyeleri arasında çatışmalara yol açabilir. Farklı ev tipleri ve yaşam biçimleri, ailenin ihtiyaçlarına göre şekillenir ve herkesin aidiyet duygusunu besler. Dengeli bir aile yaşamı için empati kurmak ve açık iletişim kanalları oluşturmak en temel şarttır.",
+  "sorular": [
+    {
+      "soru": "Ayse usually helps her mother with the laundry but today she has a lot of homework. If she wants to maintain a good relationship with her mother, what should she do?",
+      "secenekler": {
+        "a": "She should ignore the chores and watch television.",
+        "b": "She should explain the situation to her mother and offer to do the laundry later.",
+        "c": "She should tell her mother that doing chores is not her responsibility."
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Try to find the most responsible and communicative option.",
+      "id": "s08.ingilizce.u04.k06.orta.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.4.R1)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "In many modern houses, kitchens are connected to the living room. How does this architectural choice generally affect family life?",
+      "secenekler": {
+        "a": "It makes family members spend more time together while cooking and chatting.",
+        "b": "It forces family members to stay in separate rooms all day long.",
+        "c": "It prevents family members from sharing their daily experiences."
+      },
+      "dogru": "a",
+      "median_time_s": 40,
+      "ipucu": "Think about how an open-plan home influences communication.",
+      "id": "s08.ingilizce.u04.k06.orta.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.4.R1)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "If a brother and sister always argue about who should take out the trash, what is the best solution for their problem?",
+      "secenekler": {
+        "a": "They should both stop doing it and wait for their parents.",
+        "b": "They should create a weekly schedule to share the task equally.",
+        "c": "The older one should force the younger one to do it every time."
+      },
+      "dogru": "b",
+      "median_time_s": 35,
+      "ipucu": "Think about fairness and cooperation.",
+      "id": "s08.ingilizce.u04.k06.orta.3",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.4.R1)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Which of the following activities is a common household chore?",
+      "secenekler": {
+        "a": "Playing video games",
+        "b": "Setting the table",
+        "c": "Reading a magazine"
+      },
+      "dogru": "b",
+      "median_time_s": 15,
+      "ipucu": "Consider tasks that contribute to home organization.",
+      "id": "s08.ingilizce.u04.k06.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.4.R1)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "What do we call the people we live with in our house?",
+      "secenekler": {
+        "a": "Family members",
+        "b": "Strangers",
+        "c": "Tourists"
+      },
+      "dogru": "a",
+      "median_time_s": 10,
+      "ipucu": "These are the people you share your daily life with at home.",
+      "id": "s08.ingilizce.u04.k06.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.4.R1)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.ingilizce.u04.k06",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T01:59:08.371560+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: ENG.8.4.R1)",
+  "video": null
+}

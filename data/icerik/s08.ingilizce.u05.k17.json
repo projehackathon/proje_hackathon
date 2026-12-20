@@ -1,0 +1,84 @@
+{
+  "ozet": "Şehir ve mahalle hayatı, sosyal imkanların çeşitliliği ile yaşam tarzı tercihlerini inceleyen önemli bir konudur. Örneğin, büyükşehirde yaşayan bir birey kolay ulaşım ve sosyal etkinliklerden yararlanırken, kırsal alanda yaşayanlar daha sakin ve huzurlu bir ortamı deneyimler. Şehrin sunduğu imkanlar ile doğayla iç içe olmanın avantajlarını karşılaştırmak, doğru bir ifade biçimi oluşturmak için gereklidir. Yazma çalışmalarında sıkça yapılan bir yanlış, sadece tek bir tarafı savunup diğerinin olumlu yanlarını tamamen görmezden gelmektir. İletişimi güçlendirmek için her iki yaşam tarzının artılarını ve eksilerini dengeli bir şekilde ele almalısınız. Kendi mahallenizi veya şehrinizi anlatırken bu dengeli yaklaşımı kullanmak, anlatımınızın daha ikna edici olmasını sağlar.",
+  "sorular": [
+    {
+      "soru": "Ali, şehrin gürültüsünden uzaklaşmak istiyor ama konserlere ve spor salonlarına yakın kalmayı tercih ediyor. Hangi yaşam tarzı Ali'nin ihtiyaçlarına daha uygun olabilir?",
+      "secenekler": {
+        "a": "Sadece çok uzak bir köyde yaşamak.",
+        "b": "Şehir merkezinin sakin bir mahallesinde yaşamak.",
+        "c": "Sosyal etkinliklerden tamamen kopmak."
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Ali hem sakinlik hem de sosyal etkinliklere yakınlık istiyor.",
+      "id": "s08.ingilizce.u05.k17.orta.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.5.W6)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir arkadaşınız 'Köyde yaşamak çok sıkıcı çünkü hiç alışveriş merkezi yok' dediğinde, ona nasıl bir karşı argüman sunabilirsiniz?",
+      "secenekler": {
+        "a": "Evet, köyde yaşamak kesinlikle çok kötü bir fikir.",
+        "b": "Alışveriş merkezi yok ama doğa ile iç içe olmak ve daha az trafik stresi yaşamak büyük bir avantaj.",
+        "c": "Şehirde yaşamak her zaman köyde yaşamaktan daha iyidir."
+      },
+      "dogru": "b",
+      "median_time_s": 50,
+      "ipucu": "Cevap, köy hayatının olumlu bir yanını vurgulamalı.",
+      "id": "s08.ingilizce.u05.k17.orta.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.5.W6)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Şehirde yaşamın avantajlarını içeren bir yazı yazarken hangi cümlenin kullanılması daha profesyonel bir yaklaşım olur?",
+      "secenekler": {
+        "a": "Şehirler sadece trafik ve gürültüden ibarettir.",
+        "b": "Şehirler, spor kompleksleri ve kültürel etkinliklere erişim kolaylığı sayesinde sosyal gelişimi destekler.",
+        "c": "Kırsal alanlar şehirlerden çok daha üstündür."
+      },
+      "dogru": "b",
+      "median_time_s": 40,
+      "ipucu": "Dengeli ve olumlu bir bakış açısı arayın.",
+      "id": "s08.ingilizce.u05.k17.orta.3",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.5.W6)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Aşağıdakilerden hangisi bir şehirde bulunabilecek bir sosyal olanaktır?",
+      "secenekler": {
+        "a": "Kütüphane ve spor salonu",
+        "b": "Sadece ormanlık alan",
+        "c": "Hiçbir tesisin olmaması"
+      },
+      "dogru": "a",
+      "median_time_s": 20,
+      "ipucu": "Sosyal olanak demek insanların bir araya geldiği yerler demektir.",
+      "id": "s08.ingilizce.u05.k17.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.5.W6)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Kırsal hayatta yaşamanın en yaygın bilinen avantajı hangisidir?",
+      "secenekler": {
+        "a": "Daha fazla trafik",
+        "b": "Taze hava ve huzurlu bir yaşam",
+        "c": "Daha fazla alışveriş merkezi"
+      },
+      "dogru": "b",
+      "median_time_s": 25,
+      "ipucu": "Şehirlerin kalabalığından uzak yerlere kırsal denir.",
+      "id": "s08.ingilizce.u05.k17.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.5.W6)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.ingilizce.u05.k17",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:03:07.958508+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: ENG.8.5.W6)",
+  "video": null
+}

@@ -1,0 +1,84 @@
+{
+  "ozet": "Öyküleyici metinler; olay örgüsü, kişiler, zaman ve mekân unsurlarından oluşan bir bütündür. Olay örgüsü metnin belkemiğidir, kişiler ise bu olayları yaşayan kahramanlardır. Örneğin, bir arkadaşınızla parkta yaşadığınız bir kavgayı anlatırken olayın nerede geçtiği mekânı, hangi saatte olduğu zamanı gösterir. Sık yapılan bir yanlış ise metindeki tüm ayrıntıların ana olay sanılmasıdır; oysa sadece ana olaya yön veren temel unsurlar hikâye ögeleridir. Bu unsurları doğru belirlemek, metni daha iyi anlamamızı sağlar. Her öyküleyici metin, bu dört temel taş üzerine inşa edilir.",
+  "sorular": [
+    {
+      "soru": "Bir öyküde 'güneşin batmak üzere olduğu, gölgelerin uzadığı bir akşamüstü' ifadesi kullanılıyorsa bu metnin hangi unsuruyla ilgilidir?",
+      "secenekler": {
+        "a": "Kişiler",
+        "b": "Zaman",
+        "c": "Mekân"
+      },
+      "dogru": "b",
+      "median_time_s": 35,
+      "ipucu": "Metindeki akşamüstü ve güneşin batışı gibi kavramlar bize ne zamanı anlatır?",
+      "id": "s08.turkce.u04.k15.orta.1",
+      "kaynak": "YZ taslağı (kazanım: T.O.8.12)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir hikâyede 'Ali, kitaplıktaki eski haritayı bulduğunda heyecandan elleri titriyordu.' cümlesinde hangi hikâye unsurları belirgindir?",
+      "secenekler": {
+        "a": "Kişi ve olay",
+        "b": "Zaman ve mekân",
+        "c": "Kişi ve zaman"
+      },
+      "dogru": "a",
+      "median_time_s": 45,
+      "ipucu": "Cümledeki özneye ve yapılan işe odaklanmalısın.",
+      "id": "s08.turkce.u04.k15.orta.2",
+      "kaynak": "YZ taslağı (kazanım: T.O.8.12)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Hikâyenin geçtiği okul kütüphanesi, betimlemelerle anlatılıyorsa yazar hangi unsuru vurgulamaktadır?",
+      "secenekler": {
+        "a": "Olay örgüsü",
+        "b": "Kişi özellikleri",
+        "c": "Mekân"
+      },
+      "dogru": "c",
+      "median_time_s": 40,
+      "ipucu": "Kütüphane, hikâyenin yaşandığı yerdir.",
+      "id": "s08.turkce.u04.k15.orta.3",
+      "kaynak": "YZ taslağı (kazanım: T.O.8.12)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Hikâyedeki olayları yaşayan veya gerçekleştiren varlıklara ne ad verilir?",
+      "secenekler": {
+        "a": "Kişiler",
+        "b": "Zaman",
+        "c": "Mekân"
+      },
+      "dogru": "a",
+      "median_time_s": 20,
+      "ipucu": "Olayın kahramanlarıdır.",
+      "id": "s08.turkce.u04.k15.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: T.O.8.12)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Hikâyenin gerçekleştiği çevreye veya yere ne ad verilir?",
+      "secenekler": {
+        "a": "Zaman",
+        "b": "Mekân",
+        "c": "Olay"
+      },
+      "dogru": "b",
+      "median_time_s": 20,
+      "ipucu": "Yer kavramı ile aynı anlama gelir.",
+      "id": "s08.turkce.u04.k15.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: T.O.8.12)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.turkce.u04.k15",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:32:12.763059+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: T.O.8.12)",
+  "video": null
+}

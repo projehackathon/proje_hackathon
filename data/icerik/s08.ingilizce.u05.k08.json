@@ -1,0 +1,84 @@
+{
+  "ozet": "Şehir ve mahalle hayatı, sosyal yaşamın kalbinin attığı yerlerdir. Şehirler, gelişmiş olanakları ve spor merkezleri ile dikkat çekerken, kırsal bölgeler sakinlik ve doğa ile iç içe bir yaşam sunar. Örneğin, bir şehirde büyük stadyumlarda maç izlemek sosyal bir aktivite iken, kırsal alanda doğa yürüyüşü yapmak huzur vericidir. Şehirde yaşamanın trafik ve gürültü gibi zorlukları olabilir; kırsal bölgelerde ise ulaşım imkanları daha sınırlı kalabilir. Sosyal hayat, insanların çevreleriyle kurduğu bu etkileşimlerin toplamıdır. Birçok öğrenci, şehirdeki tüm sosyal imkanların her zaman daha iyi olduğunu düşünerek hata yapabilir; ancak her yaşam tarzının kendi içinde avantajları ve dezavantajları vardır. Bu yüzden, hangi ortamın daha iyi olduğu tamamen kişinin beklentilerine bağlıdır.",
+  "sorular": [
+    {
+      "soru": "Ayşe, gürültüden uzaklaşmak ve temiz havada yürüyüş yapmak istiyor. Arkadaşı ise büyük bir alışveriş merkezine gidip film izlemeyi tercih ediyor. İkisinin tercihleri göz önüne alındığında aşağıdakilerden hangisi doğrudur?",
+      "secenekler": {
+        "a": "İkisi de aynı yaşam tarzını savunmaktadır.",
+        "b": "Arkadaşının tercihi daha sosyal bir ortam gerektirir.",
+        "c": "Ayşe şehirde yaşamayı daha çok sevmektedir."
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Film izlemek ve alışveriş yapmak hareketli bir şehir yaşamının tipik özellikleridir.",
+      "id": "s08.ingilizce.u05.k08.orta.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.5.R3)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir kırsal bölgede yaşayan Ahmet, şehre taşındıktan sonra sosyal imkanların arttığını ancak stres seviyesinin yükseldiğini fark etmiştir. Buna göre şehir hayatı hakkında ne söylenebilir?",
+      "secenekler": {
+        "a": "Sosyal olanaklar artarken huzur azalmıştır.",
+        "b": "Şehir yaşamı her zaman daha az yorucudur.",
+        "c": "Kırsal alanlar spor etkinlikleri için daha uygundur."
+      },
+      "dogru": "a",
+      "median_time_s": 40,
+      "ipucu": "Metinde geçen stres ve olanak arasındaki ilişkiye odaklanın.",
+      "id": "s08.ingilizce.u05.k08.orta.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.5.R3)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Spor kulüplerine erişim ve ulaşım kolaylığı açısından şehri, doğallık ve sakinlik açısından kırsal hayatı tercih eden bir kişi için hangisi en doğru çıkarımdır?",
+      "secenekler": {
+        "a": "İki yaşam alanı da birbirinden tamamen bağımsızdır.",
+        "b": "İnsanların tercihlerinde öncelikleri rol oynamaktadır.",
+        "c": "Kırsal yaşamın hiç dezavantajı yoktur."
+      },
+      "dogru": "b",
+      "median_time_s": 50,
+      "ipucu": "Kişinin tercihlerinin, ihtiyaçlarına göre şekillendiğini hatırlayın.",
+      "id": "s08.ingilizce.u05.k08.orta.3",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.5.R3)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Hangi aktivite genellikle şehir merkezlerinde daha kolay erişilebilir durumdadır?",
+      "secenekler": {
+        "a": "Büyük stadyumda profesyonel bir maç izlemek",
+        "b": "Kendi bahçesinde elma yetiştirmek",
+        "c": "Tamamen sessiz bir ormanda uyumak"
+      },
+      "dogru": "a",
+      "median_time_s": 20,
+      "ipucu": "Şehirlerdeki gelişmiş spor olanaklarını düşünün.",
+      "id": "s08.ingilizce.u05.k08.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.5.R3)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Kırsal alanlarda yaşamayı tercih eden biri için aşağıdakilerden hangisi bir 'avantaj' olabilir?",
+      "secenekler": {
+        "a": "Yoğun trafik",
+        "b": "Doğa ile iç içe ve sakin bir yaşam",
+        "c": "Gürültülü kalabalıklar"
+      },
+      "dogru": "b",
+      "median_time_s": 15,
+      "ipucu": "Kırsal kelimesinin sessizlik ile ilişkisine bakın.",
+      "id": "s08.ingilizce.u05.k08.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.5.R3)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.ingilizce.u05.k08",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:02:04.698196+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: ENG.8.5.R3)",
+  "video": null
+}

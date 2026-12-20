@@ -1,0 +1,84 @@
+{
+  "ozet": "Dünya kültürü, insanların yeme-içme alışkanlıkları ve yaşam biçimleri üzerinden şekillenir. Her coğrafyanın kendine özgü bir mutfak kültürü vardır ve bu kültürler, o toplumun gelenekleri hakkında önemli ipuçları verir. Örneğin, Akdeniz ülkelerinde sebze ve zeytinyağı kullanımı oldukça yaygınken, Uzak Doğu mutfaklarında baharatlar ve deniz ürünleri ön plandadır. Bir kültür hakkında okuma yaparken, sadece yemek türlerine değil, bu yemeklerin nasıl servis edildiğine de dikkat etmek gerekir. Sık yapılan bir yanlış, sadece popüler yemekleri bilmenin o ülkenin tüm kültürünü anlamak için yeterli olduğunu düşünmektir. Oysa yemek kültürü, bir toplumun tarihini ve coğrafi özelliklerini bir arada barındıran zengin bir yapıdır.",
+  "sorular": [
+    {
+      "soru": "Seda, farklı ülkelerin yemek alışkanlıklarını araştırmaktadır. İtalya'da makarna ve pizza popülerken, Japonya'da deniz ürünleri ve pirinç temel besindir. Seda'nın bu bilgilere dayanarak çıkarabileceği en mantıklı sonuç nedir?",
+      "secenekler": {
+        "a": "Ülkelerin mutfak kültürleri coğrafi konumlarından ve alışkanlıklarından etkilenir.",
+        "b": "Tüm dünyadaki insanlar birbirine benzer yemekler tüketmektedir.",
+        "c": "Geleneksel yemekler her zaman sağlıklı beslenme kurallarına uygundur."
+      },
+      "dogru": "a",
+      "median_time_s": 45,
+      "ipucu": "İki farklı ülkenin yemek tercihlerinin neden farklı olabileceğini düşün.",
+      "id": "s08.ingilizce.u06.k06.orta.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.6.R1)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir arkadaşınız size ülkesinde ana yemeğin yanında genellikle çorba içildiğini ve baharatlı yemeklerin sevildiğini anlatıyor. Bu kişinin anlatımına göre aşağıdakilerden hangisi bir kültürün 'yemek tercihi' ile doğrudan ilgilidir?",
+      "secenekler": {
+        "a": "Yemeklerin pişirilme ve tüketilme biçimleri.",
+        "b": "Ülkedeki turistik yerlerin sayısı ve özellikleri.",
+        "c": "Yemeklerin fiyatları ve pazar değerleri."
+      },
+      "dogru": "a",
+      "median_time_s": 40,
+      "ipucu": "Kişi yemek yeme sırası ve tat tercihinden bahsetmektedir.",
+      "id": "s08.ingilizce.u06.k06.orta.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.6.R1)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Farklı bir ülkenin mutfak kültürünü öğrenmek isteyen bir öğrenci, okuduğu metinde 'Baharatlar, bu bölgenin yemeklerinde hem tat vermek hem de yiyecekleri korumak için yüzyıllardır kullanılır' cümlesine rastlıyor. Bu cümle neyi vurgulamaktadır?",
+      "secenekler": {
+        "a": "Yemeklerin sadece lezzet için yapıldığını.",
+        "b": "Kültürün yemek alışkanlıklarının geçmişi olduğunu.",
+        "c": "Baharatların yemeklerdeki tek amacının renk olduğunu."
+      },
+      "dogru": "b",
+      "median_time_s": 50,
+      "ipucu": "Cümledeki 'yüzyıllardır' kelimesine dikkat et.",
+      "id": "s08.ingilizce.u06.k06.orta.3",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.6.R1)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Hangi seçenek bir ülkenin yemek kültürünü anlamak için en iyi başlangıç noktasıdır?",
+      "secenekler": {
+        "a": "O ülkenin sevilen geleneksel yemeklerini araştırmak.",
+        "b": "O ülkenin para birimini ezberlemek.",
+        "c": "O ülkenin tüm şehirlerinin isimlerini saymak."
+      },
+      "dogru": "a",
+      "median_time_s": 20,
+      "ipucu": "Konumuz yemek kültürü olduğu için yemekle ilgili olanı seç.",
+      "id": "s08.ingilizce.u06.k06.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.6.R1)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Aşağıdakilerden hangisi yemek kültürü içerisinde yer alan bir kavramdır?",
+      "secenekler": {
+        "a": "Hava durumu tahmini.",
+        "b": "Geleneksel servis yöntemleri.",
+        "c": "Matematik formülleri."
+      },
+      "dogru": "b",
+      "median_time_s": 15,
+      "ipucu": "Yemek yerken kullanılan ritüelleri düşün.",
+      "id": "s08.ingilizce.u06.k06.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.6.R1)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.ingilizce.u06.k06",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:04:11.705666+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: ENG.8.6.R1)",
+  "video": null
+}

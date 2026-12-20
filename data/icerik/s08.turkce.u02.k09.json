@@ -1,0 +1,84 @@
+{
+  "ozet": "Okumada materyal seçimi, okuyucunun ilgi alanlarına ve öğrenme hedeflerine uygun içerikleri bilinçli bir şekilde belirleme sürecidir. Vatan sevgisi gibi derin konuları işlerken, sadece duygusal anlatımlara değil, aynı zamanda güvenilir ve bilgi veren kaynaklara yönelmek oldukça önemlidir. Örneğin, bir konu hakkında sadece sosyal medyada paylaşılan kısa videolara güvenmek yerine, yazarın uzmanlığını kanıtlamış kitapları tercih etmek seçimi yönetmek demektir. Sık yapılan en büyük yanlış, her okunan metni doğru kabul ederek detaylı bir inceleme yapmadan içeriği temel bilgi kaynağı haline getirmektir. Bu durum, yanlış bilgilerin yayılmasına ve konunun sadece yüzeysel kalmasına neden olur. Doğru materyali seçmek, hem zamandan tasarruf sağlar hem de bilginin niteliğini artırır. Bu yüzden her okuyucu, kendi okuma amacına uygun bir süzgeç mekanizması geliştirmelidir.",
+  "sorular": [
+    {
+      "soru": "Bir öğrenci 'Vatan Sevgisi' temalı bir araştırma ödevi için kaynak seçmektedir. Aşağıdaki materyallerden hangisi bilimsel temelli bir içerik için en doğru tercihtir?",
+      "secenekler": {
+        "a": "Kurgusal olayların anlatıldığı kısa bir roman",
+        "b": "Tarih profesörlerinin yazdığı hakemli bir makale",
+        "c": "İsimsiz bir kullanıcının paylaştığı duygusal gönderiler"
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Akademik ve kanıtlanabilir bilgiyi yansıtan kaynağı tercih etmelisin.",
+      "id": "s08.turkce.u02.k09.orta.1",
+      "kaynak": "YZ taslağı (kazanım: T.O.8.1)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Okuduğu materyalin güvenilirliğini sorgulayan bir okuyucu, 'Bu metin vatan sevgisi konusunu hangi bakış açısıyla ele alıyor ve yazarın amacı nedir?' sorusunu soruyorsa aşağıdakilerden hangisini yapmaktadır?",
+      "secenekler": {
+        "a": "Metni okumadan önce ön yargı oluşturmaktadır",
+        "b": "Okumada materyal seçimini eleştirel bir süzgeçten geçirmektedir",
+        "c": "Sadece eğlence amaçlı okuma yapmaktadır"
+      },
+      "dogru": "b",
+      "median_time_s": 60,
+      "ipucu": "Okuma sürecini yönetmek, metni analiz etmeyi gerektirir.",
+      "id": "s08.turkce.u02.k09.orta.2",
+      "kaynak": "YZ taslağı (kazanım: T.O.8.1)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir kütüphaneye giden Ayşe, vatan sevgisiyle ilgili bir kitap ararken arka kapak yazısını okuyup kitabın içeriğinin kendi seviyesine uygun olmadığını anlıyor. Ayşe'nin bu davranışı aşağıdakilerden hangisiyle açıklanabilir?",
+      "secenekler": {
+        "a": "Okuma materyallerini amacına ve seviyesine göre seçmektedir",
+        "b": "Kütüphanedeki kitapları incelemekten vazgeçmiştir",
+        "c": "Sadece kalın kitapları okumayı hedeflemektedir"
+      },
+      "dogru": "a",
+      "median_time_s": 50,
+      "ipucu": "Kendi okuma seviyenize uygun materyalleri seçmek bir beceridir.",
+      "id": "s08.turkce.u02.k09.orta.3",
+      "kaynak": "YZ taslağı (kazanım: T.O.8.1)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Okumada materyal seçimi yaparken aşağıdakilerden hangisi dikkate alınmalıdır?",
+      "secenekler": {
+        "a": "Sadece kitabın kapağının rengi",
+        "b": "Okuma amacımıza ve ilgi alanımıza uygunluğu",
+        "c": "Arkadaşımızın tavsiye ettiği en kalın kitap"
+      },
+      "dogru": "b",
+      "median_time_s": 20,
+      "ipucu": "Okuma amacını düşünmelisin.",
+      "id": "s08.turkce.u02.k09.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: T.O.8.1)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Materyal seçimi yaparken yanlış bir davranış aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "a": "İçeriğin güvenilirliğini sorgulamadan her şeyi doğru kabul etmek",
+        "b": "Yazarın yetkinliğini araştırmak",
+        "c": "Metnin seviyesinin uygunluğunu kontrol etmek"
+      },
+      "dogru": "a",
+      "median_time_s": 25,
+      "ipucu": "Sorgulamadan bilgi edinmek doğru değildir.",
+      "id": "s08.turkce.u02.k09.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: T.O.8.1)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.turkce.u02.k09",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:25:13.498047+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: T.O.8.1)",
+  "video": null
+}

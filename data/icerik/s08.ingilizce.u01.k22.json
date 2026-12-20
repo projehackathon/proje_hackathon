@@ -1,0 +1,84 @@
+{
+  "ozet": "Okul hayatı ve eğitim, sadece derslere girmekten ibaret değil, aynı zamanda sosyal etkinliklerle zenginleşen bir süreçtir. Okul etkinlikleri; spor karşılaşmaları, müzik dinletileri, tiyatro oyunları ve ulusal gün kutlamaları gibi sosyal becerilerimizi geliştiren faaliyetleri kapsar. Örneğin, 23 Nisan Çocuk Bayramı'nda yapılan gösteriler veya okul bahçesine ağaç dikme etkinlikleri, okul ortamını daha renkli ve paylaşımlı bir hale getirir. Bu tür etkinlikler, öğrencilerin sorumluluk almasını sağlar ve okul aidiyetini güçlendirir. Sık yapılan bir yanlış ise, öğrencilerin bu faaliyetleri sadece derslerden kopuş olarak görmeleridir; oysa bu etkinlikler, öğrenme sürecinin tamamlayıcı bir parçasıdır. Okul hayatınızı güzelleştiren bu anlar, gelecekteki anılarınızda önemli bir yer tutacaktır.",
+  "sorular": [
+    {
+      "soru": "Ayşe okulunun 'Müzik Haftası'nda bir piyano dinletisi hazırlamak istiyor. Okul yönetimine dilekçe verirken okul ortamını nasıl tanımlamalıdır?",
+      "secenekler": {
+        "a": "Sadece matematik ve fen derslerinin işlendiği sıkıcı bir bina.",
+        "b": "Hem derslerin hem de sosyal etkinliklerin bir arada olduğu bir öğrenme alanı.",
+        "c": "Derslerden kaçmak için kullanılan bir sığınak."
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Okul hayatının çok yönlü olduğunu düşünerek cevabı seç.",
+      "id": "s08.ingilizce.u01.k22.orta.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.1.S4)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Okulunuzda düzenlenen geleneksel spor turnuvası, öğrencilerde hangi duyguyu en çok geliştirmek için kurgulanmıştır?",
+      "secenekler": {
+        "a": "Sadece bireysel kazanma hırsını.",
+        "b": "Dersleri tamamen ihmal etme isteğini.",
+        "c": "Takım çalışması ve okul arkadaşlığı bağını."
+      },
+      "dogru": "c",
+      "median_time_s": 40,
+      "ipucu": "Spor müsabakalarının iş birliği odaklı yapısına dikkat et.",
+      "id": "s08.ingilizce.u01.k22.orta.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.1.S4)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Ulusal gün kutlamaları okul takviminde neden özel bir yere sahiptir?",
+      "secenekler": {
+        "a": "Ders saatlerini kısalttığı için tercih edilir.",
+        "b": "Toplumsal değerleri ve birlik duygusunu okul ortamında pekiştirdiği için.",
+        "c": "Öğrencilerin okul kıyafetlerini giymek zorunda olmadığı bir gün olduğu için."
+      },
+      "dogru": "b",
+      "median_time_s": 50,
+      "ipucu": "Ulusal günlerin toplumsal önemini düşün.",
+      "id": "s08.ingilizce.u01.k22.orta.3",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.1.S4)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Aşağıdakilerden hangisi bir okul etkinliği (school event) örneği değildir?",
+      "secenekler": {
+        "a": "Yıl sonu tiyatro gösterisi.",
+        "b": "Evde televizyon izlemek.",
+        "c": "Okul bahçesinde düzenlenen kermes."
+      },
+      "dogru": "b",
+      "median_time_s": 20,
+      "ipucu": "Etkinliğin okul sınırları içerisinde gerçekleşmesine odaklan.",
+      "id": "s08.ingilizce.u01.k22.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.1.S4)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Okul çevresini iyileştirme (developing the environment) projesi kapsamında hangisi yapılabilir?",
+      "secenekler": {
+        "a": "Okul bahçesine yeni ağaçlar dikmek.",
+        "b": "Sınıftaki sıraları dışarı atmak.",
+        "c": "Okulun tüm camlarını kırmak."
+      },
+      "dogru": "a",
+      "median_time_s": 20,
+      "ipucu": "Çevreyi iyileştirmenin, ona zarar vermemek olduğunu hatırla.",
+      "id": "s08.ingilizce.u01.k22.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.1.S4)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.ingilizce.u01.k22",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T01:53:12.082519+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: ENG.8.1.S4)",
+  "video": null
+}

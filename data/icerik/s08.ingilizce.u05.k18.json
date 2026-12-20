@@ -1,0 +1,84 @@
+{
+  "ozet": "Şehirde veya kırsal alanda yaşamak, sosyal hayatımızı ve günlük aktivitelerimizi doğrudan etkileyen önemli bir tercih sürecidir. Şehir hayatı, çeşitli spor etkinliklerine erişim ve hareketli bir sosyal çevre sunarken, kırsal yaşam genellikle daha sakin, huzurlu ve doğal bir ortam sağlar. Bir yerleşim yeri hakkında yazarken sadece mekanları listelemek yerine, orada yaşamanın size nasıl hissettirdiğini ve sosyal olanakların hayat kalitenizi nasıl değiştirdiğini ifade etmek çok önemlidir. Örneğin, büyük bir şehirde yaşamanın avantajı olarak ulaşım kolaylığını yazarken, dezavantajı olarak trafik sorununa değinebilirsiniz. Öğrencilerin sık yaptığı bir hata ise sadece fiziksel özelliklere odaklanıp, bu ortamların sosyal hayatları üzerindeki kişisel etkilerini göz ardı etmeleridir. Kendi fikirlerinizi ve deneyimlerinizi yazıya dökmek, bu konudaki dil becerilerinizi en iyi şekilde geliştirmenizi sağlayacaktır.",
+  "sorular": [
+    {
+      "soru": "Ayşe şehri çok seviyor çünkü burada birçok spor tesisi ve arkadaşlarıyla gidebileceği kafeler var. Ancak gürültüden şikayetçi. Aşağıdaki cümlelerden hangisi Ayşe'nin bu karmaşık duygularını yansıtan en uygun değerlendirmedir?",
+      "secenekler": {
+        "a": "City life is boring and empty.",
+        "b": "The city offers great social opportunities but it can be too noisy sometimes.",
+        "c": "Living in the countryside is always better for everyone."
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Ayşe'nin hem sevdiği hem de hoşlanmadığı noktaları içeren seçeneği bulun.",
+      "id": "s08.ingilizce.u05.k18.orta.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.5.W7)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Mehmet köyde yaşıyor. Doğayı sevdiğini ancak kışın sosyal etkinliklerin az olmasından dolayı sıkıldığını belirtiyor. Mehmet'in durumu için en doğru çıkarım hangisidir?",
+      "secenekler": {
+        "a": "He enjoys the peace of nature but misses city social life.",
+        "b": "He hates living in the countryside because there is nothing to do.",
+        "c": "He wants to live in the city only to go to the cinema."
+      },
+      "dogru": "a",
+      "median_time_s": 50,
+      "ipucu": "Köydeki huzur ile sosyal yaşam eksikliğini kıyaslayan ifadeye odaklanın.",
+      "id": "s08.ingilizce.u05.k18.orta.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.5.W7)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir arkadaşınız 'Şehir hayatının stresi, kırsalın sessizliği yanında çok fazla' diyorsa, onun tercihini ve düşünce yapısını nasıl tanımlarsınız?",
+      "secenekler": {
+        "a": "He prefers a fast-paced city life.",
+        "b": "He thinks rural life is more stressful than the city.",
+        "c": "He values peace and quiet more than the crowd of the city."
+      },
+      "dogru": "c",
+      "median_time_s": 40,
+      "ipucu": "Arkadaşın 'sessizlik' vurgusunu hangi yönde kullandığına dikkat edin.",
+      "id": "s08.ingilizce.u05.k18.orta.3",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.5.W7)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Şehirde sosyal olanakların bol olması aşağıdakilerden hangisini ifade eder?",
+      "secenekler": {
+        "a": "Having many options for sports and entertainment.",
+        "b": "Having a very small and quiet house.",
+        "c": "Living far away from all people."
+      },
+      "dogru": "a",
+      "median_time_s": 20,
+      "ipucu": "Sosyal olanak kelimesinin eğlence ve aktivite ile ilişkisini düşünün.",
+      "id": "s08.ingilizce.u05.k18.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.5.W7)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Aşağıdakilerden hangisi 'pros' (avantajlar) kelimesinin eş anlamlısı olarak kullanılabilir?",
+      "secenekler": {
+        "a": "Disadvantages",
+        "b": "Benefits",
+        "c": "Problems"
+      },
+      "dogru": "b",
+      "median_time_s": 15,
+      "ipucu": "Avantaj ve fayda kelimeleri arasındaki ilişkiye bakın.",
+      "id": "s08.ingilizce.u05.k18.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.5.W7)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.ingilizce.u05.k18",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:03:07.900011+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: ENG.8.5.W7)",
+  "video": null
+}

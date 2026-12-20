@@ -1,0 +1,84 @@
+{
+  "ozet": "Aile yaşamı ve ev düzeni, bireylerin birbirine karşı sorumluluklarını yerine getirdiği ve ortak bir yaşam alanı paylaştığı temel bir yapıdır. Bu ünitede, ev içindeki günlük işlerin paylaşılması ve aile bireyleri arasındaki sağlıklı iletişimin önemi üzerinde durulmaktadır. Örneğin, akşam yemeğinden sonra bulaşıkların yıkanmasına yardım etmek hem dayanışmayı artırır hem de aile ilişkilerini güçlendirir. Farklı kültürlerdeki yaşam biçimlerini ve ev mimarisini anlamak, dünya üzerindeki çeşitliliği kavramamıza yardımcı olur. Ancak, ev içinde sorumluluk almaktan kaçınmak ve sadece kendi isteklerimize odaklanmak aile içindeki huzuru bozabilecek en büyük hatalardan biridir. İş birliği içinde olmak ve sorunları konuşarak çözmek, herkesin mutlu olduğu bir ortam yaratır. Bu konular, hem kendi ailemizle olan bağlarımızı geliştirmemizi sağlar hem de toplumsal yaşam kurallarını ev içinde öğrenmemize olanak tanır.",
+  "sorular": [
+    {
+      "soru": "Ayşe evde temizlik konusunda annesine yardım etmediği için ev işleri aksıyor ve annesi yoruluyor. Bu durumu çözmek için Ayşe'nin öncelikli olarak yapması gereken davranış nedir?",
+      "secenekler": {
+        "a": "Odasında kapıyı kilitleyip ders çalışmaya devam etmek",
+        "b": "Annesiyle konuşarak iş bölümü yapmak ve sorumluluk almak",
+        "c": "Dışarı çıkıp arkadaşlarıyla vakit geçirmek"
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Aile içi sorunların çözümünde iletişim ve iş birliği anahtardır.",
+      "id": "s08.ingilizce.u04.k07.orta.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.4.R2)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Modern bir apartman dairesi ile geleneksel bir köy evini karşılaştırdığımızda hangisi 'farklı yaşam stilleri' ifadesini en iyi açıklar?",
+      "secenekler": {
+        "a": "Apartmanlarda sadece zengin insanlar, köy evlerinde ise sadece yoksul insanlar yaşar",
+        "b": "İki ev türü de aynı malzemelerden yapıldığı için hiçbir farkları yoktur",
+        "c": "Fiziksel yapı, bahçe kullanımı ve sosyal çevre insanların yaşam alışkanlıklarını doğrudan etkiler"
+      },
+      "dogru": "c",
+      "median_time_s": 50,
+      "ipucu": "Evin mimarisi ve bulunduğu çevre, günlük rutinlerimizi şekillendirir.",
+      "id": "s08.ingilizce.u04.k07.orta.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.4.R2)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Kardeşinle aynı odayı paylaşıyorsun ve eşyalarınızın düzeni konusunda sürekli tartışıyorsunuz. Bu problemi çözmek için izlenecek en saygılı yol hangisidir?",
+      "secenekler": {
+        "a": "Kardeşinin eşyalarını gizlice dolabın arkasına atmak",
+        "b": "Odayı bölümlere ayırmak için karşılıklı kurallar belirlemek",
+        "c": "Kendi eşyalarını onun tarafına yığarak alanı ele geçirmek"
+      },
+      "dogru": "b",
+      "median_time_s": 40,
+      "ipucu": "Paylaşılan alanlarda uzlaşma, kişisel sınırların korunmasını sağlar.",
+      "id": "s08.ingilizce.u04.k07.orta.3",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.4.R2)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Ev içindeki görevleri (sofra kurmak, çöp dökmek gibi) paylaşmanın temel amacı nedir?",
+      "secenekler": {
+        "a": "Sadece bir kişinin çok yorulmasını sağlamak",
+        "b": "Aile bireyleri arasında dayanışmayı artırmak",
+        "c": "Evde daha az vakit geçirmek"
+      },
+      "dogru": "b",
+      "median_time_s": 20,
+      "ipucu": "Paylaşım, yardımlaşma demektir.",
+      "id": "s08.ingilizce.u04.k07.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.4.R2)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Aşağıdakilerden hangisi bir ev işi görevi olarak kabul edilir?",
+      "secenekler": {
+        "a": "Kütüphaneden kitap ödünç almak",
+        "b": "Okulda teneffüse çıkmak",
+        "c": "Akşam yemeğinden sonra masayı toplamak"
+      },
+      "dogru": "c",
+      "median_time_s": 15,
+      "ipucu": "Evde yapılan rutin görevleri düşün.",
+      "id": "s08.ingilizce.u04.k07.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.4.R2)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.ingilizce.u04.k07",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T01:59:09.011454+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: ENG.8.4.R2)",
+  "video": null
+}

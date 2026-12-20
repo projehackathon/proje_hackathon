@@ -1,0 +1,84 @@
+{
+  "ozet": "Kişisel yaşam ve esenlik kavramı, günlük alışkanlıklarımızın fiziksel ve zihinsel sağlığımız üzerindeki etkilerini kapsar. Özellikle akıllı telefon kullanımı, zaman yönetimi ve sosyal etkileşimler üzerinde belirleyici bir role sahiptir. Örneğin, gece geç saatlere kadar telefonla ilgilenmek uyku kalitesini düşürerek ertesi günkü ruh halimizi olumsuz etkileyebilir. Film ve görsel sanat tercihleri ise boş zamanlarımızı değerlendirirken nasıl hissettiğimizi ve dünyayı nasıl algıladığımızı şekillendirir. Bu süreçte kendi tercihlerimizin başkaları üzerindeki yansımalarını fark etmek, bilinçli bir birey olmamızı sağlar. Sık yapılan en büyük hata, teknoloji kullanımını sınırsız bir özgürlük sanıp fiziksel hareketliliği ihmal etmektir. Dengeli bir yaşam için dijital dünyayı bir araç olarak görmeli ve gerçek hayatın sunduğu sosyal değerleri ön plana koymalıyız.",
+  "sorular": [
+    {
+      "soru": "Ayşe her gün 4 saat sosyal medyada vakit geçirdiği için ödevlerini yetiştiremediğini ve çok yorgun hissettiğini söylüyor. Ayşe'nin bu durumu hakkında aşağıdakilerden hangisi en uygun yorumdur?",
+      "secenekler": {
+        "a": "Telefon kullanımı Ayşe'nin sosyal hayatını geliştirmiştir.",
+        "b": "Dijital bağımlılık, Ayşe'nin hem akademik başarısını hem de fiziksel enerjisini olumsuz etkilemektedir.",
+        "c": "Daha fazla telefon kullanmak Ayşe'nin daha huzurlu olmasını sağlar."
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Zaman yönetimi ve yorgunluk arasındaki ilişkiye dikkat et.",
+      "id": "s08.ingilizce.u03.k24.orta.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.3.S6)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir arkadaşınız 'Ben film izlerken sadece aksiyon dolu filmleri seviyorum, diğerlerini çok sıkıcı buluyorum' dediğinde ona nasıl bir tavsiyede bulunmak kendi esenliğiniz açısından daha sağlıklıdır?",
+      "secenekler": {
+        "a": "Her zaman kendi sevdiğin türü izle, başka bir şeye bakmana gerek yok.",
+        "b": "Sadece aksiyon izlemek her zaman en iyi yoldur.",
+        "c": "Farklı türlerdeki filmleri denemek, genel kültürünü artırabilir ve farklı bakış açıları kazanmanı sağlar."
+      },
+      "dogru": "c",
+      "median_time_s": 40,
+      "ipucu": "Yeni fikirlerin gelişim üzerindeki rolünü düşün.",
+      "id": "s08.ingilizce.u03.k24.orta.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.3.S6)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Akıllı telefonlarda bulunan 'Ekran Süresi' özelliğini takip eden bir öğrenci için aşağıdakilerden hangisi doğru bir hedeftir?",
+      "secenekler": {
+        "a": "Günde 8 saatten fazla ekran süresine ulaşmak.",
+        "b": "Ekran süresini azaltıp, bu zamanı dışarıda fiziksel bir spor yaparak değerlendirmek.",
+        "c": "Telefonu asla kapatmadan sürekli bildirimleri kontrol etmek."
+      },
+      "dogru": "b",
+      "median_time_s": 35,
+      "ipucu": "Dijital sağlık için dengeyi hatırlayın.",
+      "id": "s08.ingilizce.u03.k24.orta.3",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.3.S6)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Aşağıdakilerden hangisi sağlıklı bir yaşam tarzını destekleyen bir alışkanlıktır?",
+      "secenekler": {
+        "a": "Uyku saatinden önce telefonla uzun süre vakit geçirmek.",
+        "b": "Arkadaşlarla dışarıda yürüyüşe çıkmak.",
+        "c": "Sürekli olarak ekrana bakarak hareketsiz kalmak."
+      },
+      "dogru": "b",
+      "median_time_s": 20,
+      "ipucu": "Hangisi hareket içeriyor?",
+      "id": "s08.ingilizce.u03.k24.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.3.S6)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Kişisel tercihlerimiz (sevdiğimiz filmler veya hobiler) ile ilgili aşağıdakilerden hangisi doğrudur?",
+      "secenekler": {
+        "a": "Herkesin tek bir film türünü sevmesi zorunludur.",
+        "b": "Herkesin ilgi alanları farklıdır ve bu kişisel yaşamımızı zenginleştirir.",
+        "c": "Film izlemek hiçbir zaman dinlenmemizi sağlamaz."
+      },
+      "dogru": "b",
+      "median_time_s": 20,
+      "ipucu": "Farklılıkların önemi üzerine düşün.",
+      "id": "s08.ingilizce.u03.k24.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.3.S6)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.ingilizce.u03.k24",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T01:58:15.219287+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: ENG.8.3.S6)",
+  "video": null
+}

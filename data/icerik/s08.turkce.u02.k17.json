@@ -1,0 +1,84 @@
+{
+  "ozet": "Vatan sevgisi, kişinin doğup büyüdüğü topraklara, bu toprakların değerlerine ve üzerinde yaşayan halka karşı duyduğu derin bağlılık hissidir. Bir birey için vatan, sadece coğrafi bir sınır değil, aynı zamanda ortak hatıraların ve geleceğe dair umutların paylaşıldığı kutsal bir yuvadır. Örneğin, milli bayramlarda coşkuyla törenlere katılmak ve vatanın kalkınması için çalışmak bu sevginin en somut göstergelerindendir. Ancak, vatanseverliği sadece sözde bırakıp sorumluluklardan kaçınmak sık yapılan büyük bir yanılgıdır. Gerçek vatan sevgisi, kişinin üzerine düşen görevleri en iyi şekilde yaparak ülkesine fayda sağlamasıyla ölçülür. Okuduğumuz metinlerdeki vatan sevgisi temalı ifadeleri değerlendirirken, yazarın bu duyguyu hangi gerekçelerle temellendirdiğine dikkat etmeliyiz. Metnin ana fikrini analiz ederek, duygusal bir yaklaşımdan ziyade mantıksal bir çerçevede vatan sevgisinin toplumsal birliği nasıl pekiştirdiğini anlamaya çalışmalıyız. Böylece, vatan sevgisini sadece bir duygu değil, toplumsal bir sorumluluk bilinci olarak kavramış oluruz.",
+  "sorular": [
+    {
+      "soru": "Bir yazar, vatan sevgisini anlatırken 'Vatan, sadece toprak parçası değil, bir milletin geçmişte kurduğu hayallerin, bugün attığı adımların toplamıdır.' demiştir. Bu ifadede yazarın 'toplam' sözcüğü ile vurgulamak istediği nedir?",
+      "secenekler": {
+        "a": "Vatanın sadece geçmişteki başarılardan ibaret olduğu",
+        "b": "Vatanın hem tarihi mirasın hem de bugünkü çabaların birleşimi olduğu",
+        "c": "Vatanın coğrafi sınırlarının genişlemesi gerektiği"
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Cümledeki 'geçmişte kurulan hayaller' ve 'bugün atılan adımlar' ifadelerini birlikte düşünmelisiniz.",
+      "id": "s08.turkce.u02.k17.orta.1",
+      "kaynak": "YZ taslağı (kazanım: T.O.8.22)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Okuduğu bir metinde yazarın 'Vatan sevgisi, fedakarlık yapmayı gerektirir.' cümlesini değerlendiren bir öğrenci, hangi örnekle bu görüşü en iyi şekilde destekler?",
+      "secenekler": {
+        "a": "Sadece milli maçları televizyondan izleyip desteklemekle",
+        "b": "Tarihi eserlerin korunması için bilinçli davranıp çevre temizliğine dikkat etmekle",
+        "c": "Sadece başkalarının vatansever olmasını bekleyip kendisinin hiçbir şey yapmamasıyla"
+      },
+      "dogru": "b",
+      "median_time_s": 50,
+      "ipucu": "Fedakarlık, kişisel bir çaba ve sorumluluk almayı gerektirir.",
+      "id": "s08.turkce.u02.k17.orta.2",
+      "kaynak": "YZ taslağı (kazanım: T.O.8.22)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir metinde 'Vatan sevgisi, bir ağacın kökleri gibidir; ağacı ayakta tutar.' ifadesi geçmektedir. Bu benzetmeden hareketle yazar için vatan sevgisi neyi temsil eder?",
+      "secenekler": {
+        "a": "Toplumu ayakta tutan temel ve hayati bir dayanağı",
+        "b": "Toplumun her dönemde değişebilen geçici bir duygusunu",
+        "c": "Yalnızca zor zamanlarda ortaya çıkması gereken bir gerekliliği"
+      },
+      "dogru": "a",
+      "median_time_s": 40,
+      "ipucu": "Kökler, bir ağacı ayakta tutan ve besleyen en temel kısımdır.",
+      "id": "s08.turkce.u02.k17.orta.3",
+      "kaynak": "YZ taslağı (kazanım: T.O.8.22)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Vatan sevgisi kavramının en temel tanımı aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "a": "Doğup büyüdüğümüz topraklara karşı duyulan sevgi ve bağlılık",
+        "b": "Sadece başka ülkelere karşı üstünlük sağlama arzusu",
+        "c": "Kişinin sadece kendi çıkarlarını koruması"
+      },
+      "dogru": "a",
+      "median_time_s": 20,
+      "ipucu": "Vatan sevgisi, kişinin bağlı olduğu topluma ve yere karşı hissedilir.",
+      "id": "s08.turkce.u02.k17.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: T.O.8.22)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Aşağıdaki davranışlardan hangisi vatan sevgisini en iyi yansıtan bir örnektir?",
+      "secenekler": {
+        "a": "Çevreyi kirletmek",
+        "b": "Ülkenin gelişimine katkı sağlamak",
+        "c": "Kuralları önemsememek"
+      },
+      "dogru": "b",
+      "median_time_s": 15,
+      "ipucu": "Vatan sevgisi, faydalı olmayı ve korumayı içerir.",
+      "id": "s08.turkce.u02.k17.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: T.O.8.22)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.turkce.u02.k17",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:26:14.332505+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: T.O.8.22)",
+  "video": null
+}

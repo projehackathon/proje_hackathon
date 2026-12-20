@@ -1,0 +1,84 @@
+{
+  "ozet": "Bilmediğimiz sözcüklerin anlamını tahmin etmek, okuduğumuz veya dinlediğimiz metinleri daha iyi anlamamıza yardımcı olan temel bir beceridir. Bir metni takip ederken anlamını bilmediğimiz bir ifadeyle karşılaştığımızda, cümlenin bütününe ve kelimenin kullanıldığı bağlama odaklanmalıyız. Örneğin 'esrarengiz' kelimesini hiç duymadıysak, cümledeki 'gizemli' veya 'açıklanamayan' ifadeleriyle kurduğu mantıksal ilişkiye bakarak anlamını sezebiliriz. Ayrıca kelimenin köküne veya aldığı eklere dikkat etmek de tahminimizi güçlendirir. Bu süreçte sık yapılan en büyük yanlış, bilmediğimiz tek bir kelime yüzünden tüm parçanın anlamını kaybetmiş gibi hissetmek ve okumayı bırakmaktır. Oysa bağlam ipuçlarını takip etmek, metnin geri kalanının sunduğu anahtarları kullanmak demektir. Kelimelerin cümle içindeki görevlerini gözlemleyerek sözcük dağarcığımızı doğal yollarla genişletebiliriz.",
+  "sorular": [
+    {
+      "soru": "Bir arkadaşınız size şöyle diyor: 'Dün izlediğim belgeseldeki karakter, çok metanetli olduğu için zorluklara karşı hiç yılmadı.' Bu cümledeki 'metanetli' ifadesinin anlamını, cümlenin devamındaki 'zorluklara karşı yılmama' durumuna göre nasıl yorumlarsınız?",
+      "secenekler": {
+        "a": "Hızlı hareket eden ve çevik biri",
+        "b": "Zor durumlarda sabırlı ve dayanıklı olan",
+        "c": "Çok konuşkan ve sosyal bir kişiliğe sahip"
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Cümledeki 'yılmama' ifadesi, kişinin dayanıklılığına işaret eder.",
+      "id": "s08.turkce.u04.k03.orta.1",
+      "kaynak": "YZ taslağı (kazanım: T.D.8.4)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir metinde 'Eski şehirdeki binalar zamanla iyice köhnemişti; boyaları dökülmüş, balkonları paslanmaya başlamıştı.' deniliyor. Bu bağlamda 'köhnemiş' kelimesinin anlamı nedir?",
+      "secenekler": {
+        "a": "Bakımsız kalmış ve eskimiş",
+        "b": "Modern ve yeni inşa edilmiş",
+        "c": "Renkli ve canlı bir görünüme kavuşmuş"
+      },
+      "dogru": "a",
+      "median_time_s": 40,
+      "ipucu": "Cümlenin devamındaki boya dökülmesi ve paslanma detaylarına odaklanın.",
+      "id": "s08.turkce.u04.k03.orta.2",
+      "kaynak": "YZ taslağı (kazanım: T.D.8.4)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Hikaye anlatıcısı, 'O kadar vakur bir şekilde salona girdi ki herkes onu saygıyla izledi.' cümlesini kuruyor. 'Vakur' kelimesini anlamak için hangi ipucu daha güvenilirdir?",
+      "secenekler": {
+        "a": "Karakterin salona hızlıca girmesi",
+        "b": "Salondaki diğer insanların ona gösterdiği saygı",
+        "c": "Salonun dekorasyonunun çok lüks olması"
+      },
+      "dogru": "b",
+      "median_time_s": 50,
+      "ipucu": "Vakur kelimesinin anlamı, çevresindekilerin o kişiye karşı takındığı tutumla ilişkilidir.",
+      "id": "s08.turkce.u04.k03.orta.3",
+      "kaynak": "YZ taslağı (kazanım: T.D.8.4)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Bilmediğimiz bir kelimenin anlamını tahmin ederken aşağıdakilerden hangisi bir 'bağlam ipucu' değildir?",
+      "secenekler": {
+        "a": "Cümlenin tamamındaki genel konu",
+        "b": "Kelimeyle ilgili zıt anlamlı ifadeler",
+        "c": "Kelimenin kaç harften oluştuğu"
+      },
+      "dogru": "c",
+      "median_time_s": 25,
+      "ipucu": "Anlam tahmini kelimenin içeriğiyle ilgilidir, şekliyle değil.",
+      "id": "s08.turkce.u04.k03.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: T.D.8.4)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Cümle içinde 'mutlu' kelimesinin yerine 'neşeli' kelimesi kullanıldığında cümlenin anlamı bozulmuyorsa, bu iki kelime için ne söylenebilir?",
+      "secenekler": {
+        "a": "Eş anlamlı oldukları",
+        "b": "Zıt anlamlı oldukları",
+        "c": "Alakasız kelimeler oldukları"
+      },
+      "dogru": "a",
+      "median_time_s": 20,
+      "ipucu": "Birbirinin yerine geçebilen kelimeler benzer anlam taşır.",
+      "id": "s08.turkce.u04.k03.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: T.D.8.4)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.turkce.u04.k03",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:31:04.881765+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: T.D.8.4)",
+  "video": null
+}

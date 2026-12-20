@@ -1,0 +1,84 @@
+{
+  "ozet": "Tasarım ürünü oluşturmak, günlük yaşamdaki bir ihtiyacı belirleyip onu karşılayacak yaratıcı bir çözüm geliştirme sürecidir. Bu süreç, problemin tanımıyla başlar, fikir geliştirme, çizim yapma ve sonunda bir prototip üretme ile devam eder. Örneğin, çalışma masasında kalemlerin sürekli dağılmasından şikayetçiysen, atık kartonları kullanarak özel bölmeli bir kalemlik tasarlayabilirsin. Tasarladığın bu ürün, senin mühendislik bakış açını yansıtan özgün bir çalışmadır. Pek çok öğrenci tasarım sürecinde hemen malzemeye odaklanıp planlama aşamasını atlar. Ancak, iyi bir tasarım için önce ihtiyaç analizi yapmak ve kağıt üzerinde detaylı bir plan hazırlamak çok önemlidir. Planlama olmadan başlanan çalışmalar genellikle hedeflenen işlevi yerine getiremez ve zaman kaybına neden olur.",
+  "sorular": [
+    {
+      "soru": "Ayşe, mutfaktaki kağıt havluların çok yer kapladığını fark ederek duvara monte edilebilecek, havluyu kolayca koparmayı sağlayan bir mekanizma tasarlamak istiyor. Ayşe'nin tasarım sürecinde ilk yapması gereken eylem hangisidir?",
+      "secenekler": {
+        "a": "Hemen mutfaktaki plastik şişeleri keserek bir prototip oluşturmak.",
+        "b": "Mevcut kağıt havlu askılarını inceleyip neden yetersiz kaldıklarını raporlamak.",
+        "c": "İnternetten en pahalı ve şık görünümlü askı modelini sipariş etmek."
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Tasarım sürecinin başında mevcut durumu analiz etmek ve gerçek sorunu tanımlamak gerekir.",
+      "id": "s08.teknoloji.u05.k04.orta.1",
+      "kaynak": "YZ taslağı (kazanım: TT.8.5.4)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir grup öğrenci, okul bahçesindeki çöplerin rüzgarla uçtuğunu fark edip kapaklı bir çöp kutusu tasarlıyor. Tasarımlarını yaparken 'yükseklik', 'çöp hacmi' ve 'rüzgar direnci' gibi faktörleri dikkate alıyorlar. Bu öğrencilerin yaptıkları çalışma hangi aşamayı en iyi açıklar?",
+      "secenekler": {
+        "a": "Sadece ürünün dış görünüşünü güzelleştirme.",
+        "b": "Mühendislik prensiplerini kullanarak işlevsel bir çözüm üretme.",
+        "c": "Ürünü en hızlı şekilde seri üretime geçirme."
+      },
+      "dogru": "b",
+      "median_time_s": 50,
+      "ipucu": "Tasarım sürecinde sadece estetik değil, ürünün işlevselliği ve dayanıklılığı gibi mühendislik kriterleri de önemlidir.",
+      "id": "s08.teknoloji.u05.k04.orta.2",
+      "kaynak": "YZ taslağı (kazanım: TT.8.5.4)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Kerem, tekerlekli sandalye kullanan arkadaşı için okul merdivenlerine uygun bir rampa tasarlıyor. Ancak yaptığı denemelerde rampanın çok dik olduğunu ve arkadaşının çıkarken zorlandığını görüyor. Kerem'in bir sonraki adımı ne olmalıdır?",
+      "secenekler": {
+        "a": "Rampayı olduğu gibi bırakıp başka bir projeye geçmek.",
+        "b": "Tasarımını arkadaşının geri bildirimlerine göre test edip revize etmek.",
+        "c": "Rampanın rengini değiştirerek daha dikkat çekici hale getirmek."
+      },
+      "dogru": "b",
+      "median_time_s": 40,
+      "ipucu": "Tasarım sürecinde deneme-yanılma ve geliştirme aşaması, ürünü mükemmelleştirmek için temel bir adımdır.",
+      "id": "s08.teknoloji.u05.k04.orta.3",
+      "kaynak": "YZ taslağı (kazanım: TT.8.5.4)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Tasarım sürecinin en başında yapılması gereken, problemin ne olduğunu belirlediğimiz aşamaya ne ad verilir?",
+      "secenekler": {
+        "a": "İhtiyaç analizi",
+        "b": "Pazarlama çalışması",
+        "c": "Boyama aşaması"
+      },
+      "dogru": "a",
+      "median_time_s": 20,
+      "ipucu": "Problem çözme süreci, problemin kendisini anlamakla başlar.",
+      "id": "s08.teknoloji.u05.k04.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: TT.8.5.4)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Bir ürünün ilk deneme örneğine veya çalışma modeline ne denir?",
+      "secenekler": {
+        "a": "Reklam",
+        "b": "Prototip",
+        "c": "Sergi"
+      },
+      "dogru": "b",
+      "median_time_s": 15,
+      "ipucu": "Tasarlanan ürünün işlevini kontrol etmek için hazırlanan ilk örnektir.",
+      "id": "s08.teknoloji.u05.k04.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: TT.8.5.4)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.teknoloji.u05.k04",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:20:18.096774+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: TT.8.5.4)",
+  "video": null
+}

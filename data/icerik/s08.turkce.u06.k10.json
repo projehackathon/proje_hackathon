@@ -1,0 +1,84 @@
+{
+  "ozet": "Metnin yüzey anlamı, bir metni okuduğumuzda ilk bakışta doğrudan anladığımız, satır aralarına girmeden metnin kendi içindeki açık ifadelerden çıkarılan somut bilgilerdir. Temel olarak metinde kimin, nerede, ne zaman ve ne yaptığını gösteren temel yargıları içerir. Örneğin 'Ahmet sabah erkenden uyanıp çantasını aldı ve okula doğru yürümeye başladı.' cümlesinde yüzey anlam, Ahmet'in sabah erken saatte okula gitmek için yola çıktığıdır. Burada Ahmet'in neden erken kalktığına dair derin yorumlar yapmayız, sadece metnin verdiği bilgiyi alırız. Sık yapılan en büyük yanlış, metni okurken yazarın anlatmak istediği gizli mesajları veya mecazları, metnin doğrudan verdiği somut bilgilerden ayırmamaktır. Metnin sadece yüzeyine odaklanmak, yazarın dolaylı yollarla anlatmak istediği yan anlamları kaçırmamıza neden olabilir. Dolayısıyla yüzey anlam, analizimizin ilk ve en temel basamağıdır.",
+  "sorular": [
+    {
+      "soru": "Pazartesi günü kütüphaneye giden Elif, ödevi için gerekli olan ansiklopediyi bulamadığı için görevliden yardım istedi. Görevli, kitabın alt katta olduğunu söyleyince Elif teşekkür ederek oraya yöneldi. Bu parçanın yüzey anlamı ile ilgili aşağıdakilerden hangisi doğrudur?",
+      "secenekler": {
+        "a": "Elif'in kütüphaneye gitme amacı ders çalışmaktır.",
+        "b": "Elif, aradığı kitabı bulmak için kütüphane görevlisinden destek almıştır.",
+        "c": "Kütüphane görevlisi Elif'e yeni bir ödev konusu vermiştir."
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Metnin sadece gerçekleşen eylemlere ve verilen somut bilgiye odaklanın.",
+      "id": "s08.turkce.u06.k10.orta.1",
+      "kaynak": "YZ taslağı (kazanım: T.O.8.5)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bahçedeki ağacın dallarını budayan babam, çıkan kalın dalları kışın yakmak için bir kenara istifledi. Annem ise mutfakta hazırladığı taze limonatayı bizlere ikram ederek kısa bir mola vermemizi sağladı. Metne göre ailenin o anki ortak faaliyeti nedir?",
+      "secenekler": {
+        "a": "Kış hazırlığı yapmak.",
+        "b": "Bahçe işleriyle uğraşmak ve dinlenmek.",
+        "c": "Limonata yapmak için meyve toplamak."
+      },
+      "dogru": "b",
+      "median_time_s": 50,
+      "ipucu": "Cümlelerde geçen kişilerin o an somut olarak ne yaptığına dikkat edin.",
+      "id": "s08.turkce.u06.k10.orta.2",
+      "kaynak": "YZ taslağı (kazanım: T.O.8.5)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Okul çıkışında servisi kaçıran Kerem, yağmurun şiddetini artırması üzerine yakındaki kırtasiyeye sığındı. İçerideki rafları incelerken boya kalemlerinin fiyatının geçen haftaya göre değiştiğini fark etti. Parçadan hareketle aşağıdakilerden hangisine ulaşılabilir?",
+      "secenekler": {
+        "a": "Kerem, kırtasiyeye alışveriş yapma planıyla girmiştir.",
+        "b": "Kerem, hava muhalefeti nedeniyle planının dışında bir yere girmiştir.",
+        "c": "Kırtasiyedeki ürünlerin fiyatı Kerem'in bütçesini aşmıştır."
+      },
+      "dogru": "b",
+      "median_time_s": 55,
+      "ipucu": "Metindeki 'servisi kaçırmak' ve 'yağmurun artması' ifadelerinin somut sonucunu bulun.",
+      "id": "s08.turkce.u06.k10.orta.3",
+      "kaynak": "YZ taslağı (kazanım: T.O.8.5)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Sınıfa elinde üç kitapla giren öğretmen, masanın üzerine kitapları bırakarak tahtaya günün tarihini yazdı. Bu metne göre öğretmen tahtaya ne yazmıştır?",
+      "secenekler": {
+        "a": "Dersin konusunu.",
+        "b": "Günün tarihini.",
+        "c": "Öğrencilerin isimlerini."
+      },
+      "dogru": "b",
+      "median_time_s": 20,
+      "ipucu": "Metnin açık ifadesine bakın.",
+      "id": "s08.turkce.u06.k10.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: T.O.8.5)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Hafta sonu arkadaşlarıyla parka giden Can, burada bisiklet sürerek keyifli vakit geçirdi. Metne göre Can hafta sonu nerede vakit geçirmiştir?",
+      "secenekler": {
+        "a": "Parkta.",
+        "b": "Okulda.",
+        "c": "Evde."
+      },
+      "dogru": "a",
+      "median_time_s": 15,
+      "ipucu": "Cümledeki 'nereye' sorusunun cevabını bulun.",
+      "id": "s08.turkce.u06.k10.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: T.O.8.5)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.turkce.u06.k10",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:38:14.185117+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: T.O.8.5)",
+  "video": null
+}

@@ -1,0 +1,84 @@
+{
+  "ozet": "Dinlediğini veya izlediğini değerlendirmek, sunulan içeriği sadece duymak değil, onun ne anlattığını ve ne amaçladığını eleştirel bir süzgeçten geçirmektir. Bu beceri, duyduğumuz bir bilginin doğruluğunu sorgulamamızı ve konuşmacının bize neyi, neden anlatmaya çalıştığını anlamamızı sağlar. Örneğin, bir belgesel izlerken anlatıcının verdiği bilgilerin kaynaklarını düşünmek ve kendi fikirlerinizle karşılaştırmak bu sürecin bir parçasıdır. Pek çok kişi duyduğu her bilgiyi olduğu gibi kabul ederek değerlendirme yapmadan paylaşma yanlışına düşmektedir. Oysa bilinçli bir dinleyici, içeriğin içeriğine, tonuna ve tutarlılığına dikkat ederek kendi yargısını oluşturmalıdır. Böylece çevremizdeki olaylara karşı daha tarafsız ve derinlikli bir bakış açısı geliştirebiliriz.",
+  "sorular": [
+    {
+      "soru": "Bir arkadaşınızın size anlattığı bir çevre projesini dinledikten sonra, anlatılanları değerlendirirken 'Bu projenin maliyeti ve uygulanabilirliği hakkında yeterli kanıt sunuldu mu?' diye sormanız aşağıdakilerden hangisini gösterir?",
+      "secenekler": {
+        "a": "Sadece dinleyici olduğunuzu",
+        "b": "Eleştirel dinleme yaptığınızı",
+        "c": "Konuşmacıyı reddettiğinizi"
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Sadece bilgiyi almak değil, bilginin kalitesini sorgulamak eleştirel düşüncenin bir göstergesidir.",
+      "id": "s08.turkce.u03.k07.orta.1",
+      "kaynak": "YZ taslağı (kazanım: T.D.8.21)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir haber bülteninde 'Doğa her geçen gün daha kötüye gidiyor' cümlesini duyan bir öğrencinin, 'Acaba bu yargıyı destekleyen güncel bilimsel veriler var mı?' diye düşünmesi, dinleme sürecinin hangi aşamasıdır?",
+      "secenekler": {
+        "a": "Değerlendirme aşaması",
+        "b": "Not alma aşaması",
+        "c": "Sadece odaklanma aşaması"
+      },
+      "dogru": "a",
+      "median_time_s": 50,
+      "ipucu": "Duyulan bilginin kanıtlarla tutarlı olup olmadığını tartmak değerlendirmektir.",
+      "id": "s08.turkce.u03.k07.orta.2",
+      "kaynak": "YZ taslağı (kazanım: T.D.8.21)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "İzlediği bir doğa temalı kısa filmde, sadece insanların hatalarının gösterilmesi üzerine bir arkadaşınız 'Sanki burada tek taraflı bir bakış açısı var, doğayı koruyanların çabalarından hiç bahsedilmedi' demiştir. Bu yorumu yapan kişi ne yapmıştır?",
+      "secenekler": {
+        "a": "İzlediği içeriği çözümleyerek tutarlılığını sorgulamıştır",
+        "b": "Filmdeki teknik hatalara odaklanmıştır",
+        "c": "Görsel öğelerin güzelliğini övmüştür"
+      },
+      "dogru": "a",
+      "median_time_s": 55,
+      "ipucu": "Eksik kalan noktaları fark etmek, içeriğin bütünsel olarak değerlendirildiğini gösterir.",
+      "id": "s08.turkce.u03.k07.orta.3",
+      "kaynak": "YZ taslağı (kazanım: T.D.8.21)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Dinlediğini veya izlediğini değerlendiren bir kişi için aşağıdakilerden hangisi yanlıştır?",
+      "secenekler": {
+        "a": "Duyduğu bilgiyi hemen doğru kabul eder",
+        "b": "Sunulan içeriği mantık süzgecinden geçirir",
+        "c": "İçeriğin amacını anlamaya çalışır"
+      },
+      "dogru": "a",
+      "median_time_s": 25,
+      "ipucu": "Değerlendirme yapmak, sorgulamayı gerektirir.",
+      "id": "s08.turkce.u03.k07.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: T.D.8.21)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "İzlediği bir videodaki bilgilerin doğruluğundan şüphe duyan ve bunu araştıran birine ne denir?",
+      "secenekler": {
+        "a": "Pasif dinleyici",
+        "b": "Sorgulayan/Eleştirel dinleyici",
+        "c": "Sadece izleyici"
+      },
+      "dogru": "b",
+      "median_time_s": 20,
+      "ipucu": "Bilginin doğruluğunu araştıran kişi aktif bir tutum içindedir.",
+      "id": "s08.turkce.u03.k07.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: T.D.8.21)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.turkce.u03.k07",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:28:12.361916+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: T.D.8.21)",
+  "video": null
+}

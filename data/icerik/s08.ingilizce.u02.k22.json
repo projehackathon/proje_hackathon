@@ -1,0 +1,84 @@
+{
+  "ozet": "Sınıf içi yaşam ve öğrenme yöntemleri, eğitim hayatımızın en önemli parçalarından biridir. Öğrenciler olarak farklı öğrenme tarzlarına ve teknolojik araçlara karşı kişisel tercihlerimiz olabilir. Örneğin, görsel bir öğreniciyseniz ders videoları izlemekten keyif alırken, okuyarak öğrenmeyi tercih eden bir arkadaşınız kitap okumaya yönelebilir. Ayrıca dijital araçların sınıfa entegre edilmesi, öğrenme sürecini daha etkileşimli hale getirir. Kendi tercihlerimizi ifade ederken 'I prefer using online apps' veya 'I find it more effective to study in groups' gibi kalıpları kullanırız. Sık yapılan bir hata ise tercihlerden bahsederken cümle yapısını 'like' veya 'prefer' fiillerine uygun olmayan şekilde kurmaktır. Kendi öğrenme tarzınızı bilmek, başarıya giden yolda size büyük bir avantaj sağlar.",
+  "sorular": [
+    {
+      "soru": "Ayşe, arkadaşlarına sınıftaki öğrenme tercihlerini anlatıyor: 'I prefer solving interactive quizzes on the smart board because they are fun, but I dislike working with long textbooks.' Ayşe'nin tercihine göre aşağıdakilerden hangisi doğrudur?",
+      "secenekler": {
+        "a": "Ayşe ders kitaplarını kullanmaktan büyük zevk alır.",
+        "b": "Ayşe akıllı tahta uygulamalarını geleneksel kitaplara tercih eder.",
+        "c": "Ayşe teknolojik araçlardan ziyade basılı materyalleri sever."
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Cümledeki 'prefer' kelimesi kişinin daha çok sevdiği şeyi ifade eder.",
+      "id": "s08.ingilizce.u02.k22.orta.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.2.S4)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Ali: 'I find it boring to listen to the teacher for an hour. I learn better when we do role-play activities.' Buna göre, Ali'nin sınıfta hangi aktiviteden daha fazla verim aldığı söylenebilir?",
+      "secenekler": {
+        "a": "Sadece öğretmeni dinlediği pasif anlatım yöntemleri.",
+        "b": "İçinde aktif yer aldığı dramatik ve uygulamalı çalışmalar.",
+        "c": "Ders boyunca sadece sessizce kitap okuduğu zamanlar."
+      },
+      "dogru": "b",
+      "median_time_s": 40,
+      "ipucu": "Ali'nin 'daha iyi öğreniyorum' dediği kısma odaklanın.",
+      "id": "s08.ingilizce.u02.k22.orta.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.2.S4)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir öğretmen sınıfa 'Which learning tool helps you most?' diye sorar. Can: 'I prefer using digital language apps to learn new vocabulary because they give instant feedback.' Öğretmenin sorusuyla karşılaştırıldığında Can'ın cevabı neyi vurgulamaktadır?",
+      "secenekler": {
+        "a": "Dijital uygulamaların anlık dönüt sağlama avantajını.",
+        "b": "Kelime öğrenmenin sadece sözlüklerle yapılması gerektiğini.",
+        "c": "Öğretmenlerin teknoloji kullanımına karşı olduğunu."
+      },
+      "dogru": "a",
+      "median_time_s": 50,
+      "ipucu": "'Instant feedback' ifadesinin anlamını düşünün.",
+      "id": "s08.ingilizce.u02.k22.orta.3",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.2.S4)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Hangisi bir öğrenme teknolojisi aracıdır?",
+      "secenekler": {
+        "a": "Smart board",
+        "b": "School garden",
+        "c": "Cafeteria"
+      },
+      "dogru": "a",
+      "median_time_s": 15,
+      "ipucu": "Teknoloji ile ilişkili olanı seçin.",
+      "id": "s08.ingilizce.u02.k22.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.2.S4)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Bir aktiviteyi sevdiğinizi belirtmek için hangi ifadeyi kullanırsınız?",
+      "secenekler": {
+        "a": "I hate this.",
+        "b": "I enjoy this.",
+        "c": "I don't like this."
+      },
+      "dogru": "b",
+      "median_time_s": 15,
+      "ipucu": "Pozitif bir ifade arayın.",
+      "id": "s08.ingilizce.u02.k22.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.2.S4)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.ingilizce.u02.k22",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T01:56:05.159912+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: ENG.8.2.S4)",
+  "video": null
+}

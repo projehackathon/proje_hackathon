@@ -1,0 +1,84 @@
+{
+  "ozet": "Dünya üzerindeki kültürler, sahip oldukları benzersiz yemek alışkanlıkları ve pişirme teknikleri ile birbirlerinden ayrılırlar. Yemek kültürü, bir toplumun coğrafyası ve gelenekleri hakkında bize doğrudan ipuçları verir. Örneğin; Asya mutfağında buharda pişirme ve çubukla yeme alışkanlığı yaygınken, Akdeniz mutfağında zeytinyağlılar ve ızgara çeşitleri ön plandadır. Her bölgenin kendine has lezzetleri, o toplumun yaşam tarzını yansıtan birer kültür elçisidir. Ancak bazen insanlar, kendi bildikleri yemek tarzının dünyadaki tek veya en doğru yöntem olduğunu düşünerek yanılgıya düşebilirler. Oysa her mutfağın kendine özgü kuralları ve lezzet değerleri vardır. Farklı kültürlerin mutfaklarını tanımak, hoşgörüyü ve dünya vatandaşlığı bilincini geliştiren eğlenceli bir keşif yolculuğudur.",
+  "sorular": [
+    {
+      "soru": "Read the text: 'In Japan, people prefer steaming and boiling their food to keep the original flavors. On the other hand, in Mexico, spicy sauces and frying are very common parts of daily meals.' Based on this, which statement is true?",
+      "secenekler": {
+        "a": "Both cultures use exactly the same cooking methods.",
+        "b": "Cooking preferences reflect the cultural characteristics of the nations.",
+        "c": "People in Japan never enjoy spicy food in their meals."
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Metinde iki farklı ülkenin yemek tarzlarının farklı olduğu vurgulanıyor; bu da kültürle bağlantılıdır.",
+      "id": "s08.ingilizce.u06.k07.orta.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.6.R2)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Imagine you are a food critic. You visited Italy and saw pasta with tomato sauce, then visited India and saw spicy curry. What can you conclude about global food culture?",
+      "secenekler": {
+        "a": "Every country in the world serves the same kind of food.",
+        "b": "Global food culture is diverse because of local traditions and spices.",
+        "c": "There is only one standard way to prepare a healthy meal globally."
+      },
+      "dogru": "b",
+      "median_time_s": 50,
+      "ipucu": "Farklı ülkelerdeki farklı tatlar, dünya mutfağının çeşitliliğini gösterir.",
+      "id": "s08.ingilizce.u06.k07.orta.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.6.R2)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "If a travel blog says 'The Mediterranean diet focuses on fresh vegetables, olive oil, and grilled fish,' which conclusion is logical regarding this culture?",
+      "secenekler": {
+        "a": "They prefer deep-frying most of their dishes.",
+        "b": "Their cooking style relies on local and fresh ingredients.",
+        "c": "This culture avoids using any healthy cooking techniques."
+      },
+      "dogru": "b",
+      "median_time_s": 40,
+      "ipucu": "Taze sebze ve ızgara, sağlıklı ve yerel ürünlere odaklanıldığını gösterir.",
+      "id": "s08.ingilizce.u06.k07.orta.3",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.6.R2)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Which of the following is a common cooking method used in many cultures?",
+      "secenekler": {
+        "a": "Reading",
+        "b": "Steaming",
+        "c": "Swimming"
+      },
+      "dogru": "b",
+      "median_time_s": 20,
+      "ipucu": "Pişirme tekniklerini düşün; seçeneklerden hangisi bir yemek hazırlama yöntemidir?",
+      "id": "s08.ingilizce.u06.k07.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.6.R2)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "What do we call the collection of traditions and cooking habits of a specific group of people?",
+      "secenekler": {
+        "a": "Food culture",
+        "b": "Weather forecast",
+        "c": "Sports equipment"
+      },
+      "dogru": "a",
+      "median_time_s": 20,
+      "ipucu": "Konumuz yemekler ve yaşam tarzı olduğuna göre doğru terimi seç.",
+      "id": "s08.ingilizce.u06.k07.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.6.R2)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.ingilizce.u06.k07",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:04:11.253978+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: ENG.8.6.R2)",
+  "video": null
+}

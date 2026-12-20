@@ -1,0 +1,84 @@
+{
+  "ozet": "Türkçe konuşurken kelime dağarcığını etkili kullanmak, kendimizi ifade etme becerimizi güçlendirir. Söz varlığını zenginleştirmek, sadece bilinen kelimeleri tekrarlamak yerine, duygu ve düşüncelerimize en uygun ifadeyi seçmek anlamına gelir. Örneğin 'güzel' demek yerine 'büyüleyici', 'etkileyici' veya 'göz alıcı' kelimelerini tercih etmek, dinleyicinin zihninde daha canlı imgeler oluşturur. Bu durum, kurduğumuz cümlelerin derinliğini artırarak iletişim kalitemizi yükseltir. Ancak en sık yapılan hata, anlamını tam bilmediğimiz ağdalı kelimeleri yerli yersiz kullanarak konuşmayı doğallıktan uzaklaştırmaktır. Kelime seçimlerinde hem doğru anlamı bulmak hem de samimiyeti korumak oldukça önemlidir. Zengin bir söz varlığı, hayal gücümüzü geliştiren bir köprü gibidir.",
+  "sorular": [
+    {
+      "soru": "Bir arkadaşınız size gününün nasıl geçtiğini sorduğunda 'Çok iyiydi' demek yerine 'Oldukça verimli ve neşeliydi' ifadesini kullanmanız, dil kullanımınız hakkında neyi gösterir?",
+      "secenekler": {
+        "a": "Kelimelerin duygusal değerlerini gözeterek anlamı güçlendirdiğinizi.",
+        "b": "Daha karmaşık cümleler kurarak arkadaşınızı etkilemeye çalıştığınızı.",
+        "c": "Sadece yabancı kökenli kelimelere odaklandığınızı."
+      },
+      "dogru": "a",
+      "median_time_s": 45,
+      "ipucu": "Cümlenizin yarattığı etkiye odaklanın.",
+      "id": "s08.turkce.u03.k21.orta.1",
+      "kaynak": "YZ taslağı (kazanım: T.K.8.21)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Sürekli olarak 'güzel', 'yaptım', 'gittim' gibi sınırlı kelimelerle konuşan birinin anlatımında hangi eksiklik gözlemlenir?",
+      "secenekler": {
+        "a": "Kelimelerin anlamlarını doğru kullanmama eksikliği.",
+        "b": "Anlatımda tekrara düşülmesi ve duyguların yüzeysel kalması.",
+        "c": "Cümlelerin dil bilgisi kurallarına aykırı olması."
+      },
+      "dogru": "b",
+      "median_time_s": 40,
+      "ipucu": "Kelime çeşitliliği az olan konuşmalarda çeşitlilik kaybolur.",
+      "id": "s08.turkce.u03.k21.orta.2",
+      "kaynak": "YZ taslağı (kazanım: T.K.8.21)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Aşağıdaki cümlelerden hangisi, konuşmayı zenginleştirmek adına daha etkili bir sözcük tercihi yapıldığını gösterir?",
+      "secenekler": {
+        "a": "Sınavda çok başarılı bir not aldığım için kendimi mutlu hissettim.",
+        "b": "Sınavda elde ettiğim bu başarı beni havalara uçurdu.",
+        "c": "Sınavdaki başarım, içimde tarif edilemez bir sevinç dalgası yarattı."
+      },
+      "dogru": "c",
+      "median_time_s": 50,
+      "ipucu": "Deyim veya mecaz kullanımı anlatımı somutlaştırır.",
+      "id": "s08.turkce.u03.k21.orta.3",
+      "kaynak": "YZ taslağı (kazanım: T.K.8.21)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Konuşurken kelime dağarcığımızı zengin tutmak bize ne kazandırır?",
+      "secenekler": {
+        "a": "İfade gücümüzün ve etkileşimimizin artmasını.",
+        "b": "Daha hızlı konuşmamızı.",
+        "c": "Daha az kelime kullanmamızı."
+      },
+      "dogru": "a",
+      "median_time_s": 20,
+      "ipucu": "Daha çok kelime bilmek daha iyi anlatmak demektir.",
+      "id": "s08.turkce.u03.k21.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: T.K.8.21)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Aşağıdakilerden hangisi bir konuşmacının söz varlığını geliştirmek için yapması gerekenlerden biridir?",
+      "secenekler": {
+        "a": "Hep aynı kelimeleri tekrar etmek.",
+        "b": "Bol bol kitap okuyarak farklı kelimelerle tanışmak.",
+        "c": "Sadece kısa cümleler kurarak konuşmak."
+      },
+      "dogru": "b",
+      "median_time_s": 25,
+      "ipucu": "Okumak, kelime hazinesini besler.",
+      "id": "s08.turkce.u03.k21.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: T.K.8.21)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.turkce.u03.k21",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:30:04.466915+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: T.K.8.21)",
+  "video": null
+}

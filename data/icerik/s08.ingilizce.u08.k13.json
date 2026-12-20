@@ -1,0 +1,84 @@
+{
+  "ozet": "Gelecekte yaşam ve ulaşım teknolojileri, dünyamızı kökten değiştirecek heyecan verici yenilikler sunuyor. Ulaşım araçları, insan müdahalesi gerektirmeyen otonom sistemlere dönüşerek sürücüsüz arabalar ve uçan araçlar gibi kavramları hayatımıza dahil edecek. Örneğin; otoyollarda kendi rotasını çizen bir araç, trafiği azaltıp güvenliği artıracaktır. Bu teknolojileri hayal ederken kullandığımız 'will' yapısı, geleceğe dair tahminlerimizde bize yol gösterir. Ancak öğrencilerin yaptığı yaygın bir hata, 'will' kelimesinden sonra fiillere -s, -ed veya -ing gibi ekler getirmektir. Unutmayın ki yardımcı fiilden sonra her zaman fiilin yalın hali kullanılır. Geleceği tasarlamak, bugünkü yaratıcı fikirlerimize bağlıdır.",
+  "sorular": [
+    {
+      "soru": "Technology is changing so fast. In the future, I believe we will not drive our cars because smart sensors will manage traffic. Which of the following is correct according to the text?",
+      "secenekler": {
+        "a": "People will continue to drive manually in the future.",
+        "b": "Intelligent systems will handle transportation tasks.",
+        "c": "Sensors will increase the amount of traffic on roads."
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Metinde geçen 'smart sensors will manage traffic' ifadesine odaklan.",
+      "id": "s08.ingilizce.u08.k13.orta.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.8.W2)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Flying vehicles will be popular in 2050. They will save time, but they will be quite expensive. What can we infer about the future of transportation?",
+      "secenekler": {
+        "a": "Flying cars will be accessible to everyone immediately.",
+        "b": "Modern vehicles will be slower than current cars.",
+        "c": "New transportation methods will offer efficiency at a high cost."
+      },
+      "dogru": "c",
+      "median_time_s": 50,
+      "ipucu": "'Expensive' ifadesi maliyeti, 'save time' ifadesi ise verimliliği temsil eder.",
+      "id": "s08.ingilizce.u08.k13.orta.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.8.W2)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Self-driving cars communicate with each other to avoid accidents. This means they are safer than human drivers. Why will people prefer self-driving cars?",
+      "secenekler": {
+        "a": "Because they are controlled by human reaction.",
+        "b": "Because they reduce risks through inter-vehicle communication.",
+        "c": "Because they communicate only with traffic lights."
+      },
+      "dogru": "b",
+      "median_time_s": 40,
+      "ipucu": "Metindeki 'safer than human drivers' kısmının nedenini bul.",
+      "id": "s08.ingilizce.u08.k13.orta.3",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.8.W2)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Which one is a type of futuristic vehicle mentioned in the lesson?",
+      "secenekler": {
+        "a": "Horse carriages",
+        "b": "Flying vehicles",
+        "c": "Steam trains"
+      },
+      "dogru": "b",
+      "median_time_s": 20,
+      "ipucu": "Gökyüzünde hareket eden araç türünü seç.",
+      "id": "s08.ingilizce.u08.k13.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.8.W2)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Choose the correct sentence for the future tense.",
+      "secenekler": {
+        "a": "Cars will flies in the sky.",
+        "b": "Cars will fly in the sky.",
+        "c": "Cars will flying in the sky."
+      },
+      "dogru": "b",
+      "median_time_s": 25,
+      "ipucu": "'Will' yardımcı fiilinden sonra fiilin yalın halini kullanmalısın.",
+      "id": "s08.ingilizce.u08.k13.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.8.W2)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.ingilizce.u08.k13",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:09:15.696731+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: ENG.8.8.W2)",
+  "video": null
+}

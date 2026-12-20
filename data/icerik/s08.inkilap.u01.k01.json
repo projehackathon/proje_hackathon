@@ -1,0 +1,84 @@
+{
+  "ozet": "Mustafa Kemal'in doğduğu dönemde Osmanlı Devleti, hem siyasi hem de ekonomik olarak zorlu bir süreçten geçmekteydi. Siyasi istikrarsızlık ve toprak kayıpları, devletin zayıflamasına yol açan temel unsurlardı. Örneğin, Balkanlar'daki milliyetçilik akımları, imparatorluğun parçalanma hızını artırmıştı. Ekonomik olarak ise dış borçlar ve kapitülasyonlar, devletin bağımsızlığını kısıtlıyordu. Bu dönemi yorumlarken yapılan en büyük yanlış, Osmanlı'nın çöküşünü sadece tek bir sebebe, yani sadece askeri başarısızlığa bağlamaktır. Oysa mesele çok boyutlu olup eğitim, ekonomi ve toplumsal yapıdaki eksikliklerin bir bütünüdür. Bu yüzden Mustafa Kemal, hem geçmişin mirasını analiz ederek hem de yenilikçi bakış açısıyla geleceği kurgulamıştır.",
+  "sorular": [
+    {
+      "soru": "Osmanlı Devleti'nin 19. yüzyılda yabancı devletlere ekonomik ayrıcalıklar (kapitülasyonlar) vermesi ve dış borçlanmaya gitmesi, devletin tam bağımsızlığı üzerinde hangi sonucu doğurmuştur?",
+      "secenekler": {
+        "a": "Ülkedeki üretimin artarak dışa bağımlılığın azalması",
+        "b": "Mali bağımsızlığın yitirilmesi ve devlet kararlarının dış güçler tarafından etkilenmesi",
+        "c": "Osmanlı parasının değerinin dünyada sabit kalması"
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Ekonomik bağımlılık, genellikle siyasi bağımsızlığı da zayıflatır.",
+      "id": "s08.inkilap.u01.k01.orta.1",
+      "kaynak": "YZ taslağı (kazanım: İTA.8.1.1)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Balkanlar'da yaşayan halkların milliyetçilik akımıyla Osmanlı'ya karşı ayaklanmaları, devletin siyasi yapısını nasıl etkilemiştir?",
+      "secenekler": {
+        "a": "Devletin merkeziyetçi yapısı daha da güçlenmiştir",
+        "b": "Çok uluslu yapı zarar görmüş ve toprak kayıpları artmıştır",
+        "c": "Azınlıkların devlete bağlılığı ve sadakati artmıştır"
+      },
+      "dogru": "b",
+      "median_time_s": 40,
+      "ipucu": "Milliyetçilik, imparatorluk içindeki halkların kendi devletlerini kurma isteğidir.",
+      "id": "s08.inkilap.u01.k01.orta.2",
+      "kaynak": "YZ taslağı (kazanım: İTA.8.1.1)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Osmanlı Devleti'nde görülen 'Duyun-ı Umumiye' idaresinin kurulması, devletin hangi alanda zorluk çektiğinin en açık kanıtıdır?",
+      "secenekler": {
+        "a": "Askeri teşkilatlanma",
+        "b": "Eğitim reformları",
+        "c": "Ekonomik ve mali yönetim"
+      },
+      "dogru": "c",
+      "median_time_s": 35,
+      "ipucu": "Bu kurum, yabancı alacaklıların Osmanlı'nın gelirlerine el koymasını ifade eder.",
+      "id": "s08.inkilap.u01.k01.orta.3",
+      "kaynak": "YZ taslağı (kazanım: İTA.8.1.1)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Mustafa Kemal'in doğduğu dönemde Osmanlı Devleti'nin yaşadığı, halkların kendi devletlerini kurma isteği olarak tanımlanan kavram hangisidir?",
+      "secenekler": {
+        "a": "Milliyetçilik",
+        "b": "Demokrasi",
+        "c": "Kapitülasyon"
+      },
+      "dogru": "a",
+      "median_time_s": 20,
+      "ipucu": "Fransız İhtilali ile dünyaya yayılmış bir fikir akımıdır.",
+      "id": "s08.inkilap.u01.k01.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: İTA.8.1.1)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Osmanlı Devleti'nin ekonomik olarak dışa bağımlı hale gelmesine yol açan ve yabancı devletlere verilen ayrıcalıklara ne ad verilir?",
+      "secenekler": {
+        "a": "Meşrutiyet",
+        "b": "Kapitülasyon",
+        "c": "İstibdat"
+      },
+      "dogru": "b",
+      "median_time_s": 20,
+      "ipucu": "Bu ayrıcalıklar, Osmanlı ekonomisini dış rekabete karşı zayıf bırakmıştır.",
+      "id": "s08.inkilap.u01.k01.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: İTA.8.1.1)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.inkilap.u01.k01",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:11:12.153740+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: İTA.8.1.1)",
+  "video": null
+}

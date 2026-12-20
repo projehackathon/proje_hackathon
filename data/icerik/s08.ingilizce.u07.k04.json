@@ -1,0 +1,84 @@
+{
+  "ozet": "Doğa yaşamı ve küresel sorunlar, gezegenimizin dengesini korumak için anlamamız gereken temel konulardır. Bu konu, doğal afetlerin hem insanlar hem de hayvanlar üzerindeki yıkıcı etkilerini incelememizi sağlar. Örneğin, orman yangınları sonucunda birçok canlı türü evini kaybeder ve ekosistem zarar görür. Afetlerin sadece fiziksel değil, psikolojik ve sosyal sonuçları da vardır. Öğrenciler bu süreci izlerken veya dinlerken, olayların kendi hayatlarına veya çevresindekilere nasıl yansıdığını düşünmelidir. Sık yapılan bir yanlış, doğal afetlerin sadece uzak ülkeleri ilgilendirdiğini düşünmektir; oysa küresel sorunlar hepimizin ortak sorumluluğudur. Duyarlı bireyler olarak çevremize karşı daha dikkatli olmak, doğayı koruma bilincimizi geliştirecektir.",
+  "sorular": [
+    {
+      "soru": "Bir haber videosunda depremin hayvanlar üzerindeki etkilerini izleyen bir öğrenci, olayı kendi çevresindeki sokak hayvanları için düşündüğünde hangi çıkarımı yapması en uygundur?",
+      "secenekler": {
+        "a": "Doğal afetler sadece insanlar için endişe vericidir.",
+        "b": "Afet sonrası sokak hayvanları barınma ve yiyecek arayışında yardıma muhtaç kalabilir.",
+        "c": "Hayvanlar kendi doğal ortamlarında her zaman tamamen güvendedir."
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Doğal afetlerde savunmasız canlıların durumunu kendi çevreniz üzerinden düşünün.",
+      "id": "s08.ingilizce.u07.k04.orta.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.7.L4)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Küresel ısınmanın deniz seviyelerindeki artışa neden olduğu bir belgeseli izleyen Ayşe, gelecekte sahil kasabalarının nasıl etkilenebileceği hakkında şunları not etmiştir. Hangisi Ayşe'nin mantıklı bir çıkarımıdır?",
+      "secenekler": {
+        "a": "İnsanların yaşadığı yerleşim yerleri su riski ile karşı karşıya kalabilir ve insanlar taşınmak zorunda kalabilir.",
+        "b": "Denizler ısınırsa balıklar daha hızlı büyür ve ekosistem gelişir.",
+        "c": "Küresel sorunlar sadece kutuplardaki canlıları ilgilendirir, insanların yerleşimini etkilemez."
+      },
+      "dogru": "a",
+      "median_time_s": 50,
+      "ipucu": "Küresel sorunların insan hayatı üzerindeki doğrudan etkilerine odaklanın.",
+      "id": "s08.ingilizce.u07.k04.orta.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.7.L4)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Doğal afetlerin insanlar üzerindeki duygusal etkilerini anlatan bir konuşmayı dinleyen Ali, afetzede bir arkadaşına karşı nasıl bir empati kurmalıdır?",
+      "secenekler": {
+        "a": "Afetin sadece fiziksel zararlarını konuşarak üzülmemesini söylemelidir.",
+        "b": "Yaşadığı deneyimin zorluğunu anlayıp ona destek verici ve nazik davranmalıdır.",
+        "c": "Olayın üzerinden zaman geçtiği için artık hiçbir şey hissetmemesi gerektiğini savunmalıdır."
+      },
+      "dogru": "b",
+      "median_time_s": 40,
+      "ipucu": "Empati, karşımızdaki kişinin hislerine karşı anlayışlı olmaktır.",
+      "id": "s08.ingilizce.u07.k04.orta.3",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.7.L4)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Aşağıdakilerden hangisi bir 'doğal afet' örneğidir?",
+      "secenekler": {
+        "a": "Kitap okumak",
+        "b": "Deprem",
+        "c": "Park yapmak"
+      },
+      "dogru": "b",
+      "median_time_s": 15,
+      "ipucu": "Doğanın kendi döngüsünde meydana gelen yıkıcı olayları düşünün.",
+      "id": "s08.ingilizce.u07.k04.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.7.L4)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Orman yangınları doğadaki hayvanlar için ne anlama gelir?",
+      "secenekler": {
+        "a": "Daha fazla yemek bulurlar.",
+        "b": "Doğal yaşam alanları zarar görür.",
+        "c": "Daha iyi barınma sağlarlar."
+      },
+      "dogru": "b",
+      "median_time_s": 20,
+      "ipucu": "Yangın, ormandaki canlıların yuvalarını etkiler.",
+      "id": "s08.ingilizce.u07.k04.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.7.L4)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.ingilizce.u07.k04",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:06:11.961839+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: ENG.8.7.L4)",
+  "video": null
+}

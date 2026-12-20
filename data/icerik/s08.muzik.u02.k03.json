@@ -1,0 +1,84 @@
+{
+  "ozet": "Müzik kültürü içinde farklı türlerde eserler söylemek, kültürel zenginliğimizi keşfetmemize ve sesimizi çok yönlü geliştirmemize olanak tanır. Tür, bir müzik eserinin yapısını, içeriğini ve icra biçimini belirleyen karakteristik özellikler bütünüdür. Örneğin, Anadolu'nun derin duygularını yansıtan bir türkü ile daha modern ritimlere sahip bir çocuk şarkısını söylemek, sesimizin farklı tınılarını tanımamızı sağlar. Her müzik türünün kendine has bir duygusu ve anlatım dili vardır. Bu yüzden bir türkü söylerken kullanılan vurgularla, bir marşı söylerken kullanılan enerji birbirinden tamamen farklı olmalıdır. En sık yapılan yanlışlardan biri ise, her eseri tek düze bir ses tonuyla ve aynı duygusal derinlikle söylemeye çalışmaktır; bu durum şarkının ruhunu yansıtmamıza engel olur.",
+  "sorular": [
+    {
+      "soru": "Bir okul konserinde hem neşeli bir pop şarkısı hem de hüzünlü bir Karadeniz türküsü söylemeniz istendi. Bu eserleri icra ederken nelere dikkat etmelisiniz?",
+      "secenekler": {
+        "a": "Her iki eseri de en hızlı tempoda ve yüksek sesle söylemelisiniz.",
+        "b": "Şarkıların türüne uygun olarak nefes kontrolü yapmalı ve eserin taşıdığı duyguyu sesinize yansıtmalısınız.",
+        "c": "Eserlerin duygusunu göz ardı ederek sadece notaların doğruluğuna odaklanmalısınız."
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Müziğin türü, eserin duygusu ve icra şekli üzerinde belirleyicidir.",
+      "id": "s08.muzik.u02.k03.orta.1",
+      "kaynak": "YZ taslağı (kazanım: MÜZ.8.2.3)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Sınıf arkadaşlarınızla geleneksel bir çocuk şarkısı söylerken sesinizi daha canlı çıkarmak istiyorsunuz. Bu süreçte hangi yöntemi uygulamak eserin türüne uygun bir yaklaşım olur?",
+      "secenekler": {
+        "a": "Şarkının ritmine uygun beden perküsyonu kullanarak eserin hareketliliğini desteklemek.",
+        "b": "Şarkıyı tamamen sessiz bir tonda ve robotik bir vurguyla söylemek.",
+        "c": "Şarkının sözlerini melodiden bağımsız olarak bir şiir gibi okumak."
+      },
+      "dogru": "a",
+      "median_time_s": 40,
+      "ipucu": "Hareketli bir çocuk şarkısı, ritmik eşliklerle daha keyifli hale gelir.",
+      "id": "s08.muzik.u02.k03.orta.2",
+      "kaynak": "YZ taslağı (kazanım: MÜZ.8.2.3)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir törende marş söylerken göstermeniz gereken duruş ve ses kullanımı ile bir ninni söylerken sergileyeceğiniz performans neden farklı olmalıdır?",
+      "secenekler": {
+        "a": "Çünkü her iki eser de aynı hızda ve aynı nota değerlerinde yazılmıştır.",
+        "b": "Çünkü marşlar coşkulu ve gür, ninniler ise sakin ve huzurlu bir ifade gerektirir.",
+        "c": "Çünkü müzik kültüründe sadece marşların türü vardır, ninniler bir tür sayılmaz."
+      },
+      "dogru": "b",
+      "median_time_s": 50,
+      "ipucu": "Marşlar coşkuyu, ninniler ise sakinliği temsil eder.",
+      "id": "s08.muzik.u02.k03.orta.3",
+      "kaynak": "YZ taslağı (kazanım: MÜZ.8.2.3)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Müzikte tür kavramı temel olarak aşağıdakilerden hangisini ifade eder?",
+      "secenekler": {
+        "a": "Eserlerin hangi kağıda yazıldığını.",
+        "b": "Eserin yapısını, içeriğini ve icra biçimini.",
+        "c": "Şarkıların sadece ritmik hızını."
+      },
+      "dogru": "b",
+      "median_time_s": 20,
+      "ipucu": "Tür, müziğin karakteristik özelliklerini belirleyen bir yapıdır.",
+      "id": "s08.muzik.u02.k03.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: MÜZ.8.2.3)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Aşağıdakilerden hangisi bir müzik türü örneğidir?",
+      "secenekler": {
+        "a": "Mikrofon kullanmak.",
+        "b": "Türk Halk Müziği.",
+        "c": "Sessizce dinlemek."
+      },
+      "dogru": "b",
+      "median_time_s": 15,
+      "ipucu": "Kültürümüzün bir parçası olan, geleneksel bir müzik alanı düşünün.",
+      "id": "s08.muzik.u02.k03.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: MÜZ.8.2.3)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.muzik.u02.k03",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:16:04.856803+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: MÜZ.8.2.3)",
+  "video": null
+}

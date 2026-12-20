@@ -1,0 +1,84 @@
+{
+  "ozet": "Doğadaki yaşam ve küresel sorunlar, çevremizdeki doğal afetleri ve bunların canlılar üzerindeki etkilerini anlamamızı sağlar. Bu konuda kelimelerin vurgusu ve doğru sesletimi, mesajımızı net bir şekilde ifade etmek için çok önemlidir. Örneğin, 'disaster' kelimesini söylerken ilk heceye vurgu yapmak, karşı tarafa tehlikenin ciddiyetini hissettirir. Özellikle İngilizcede cümle içindeki tonlama, bir olayın üzücü mü yoksa uyarıcı mı olduğunu belirlemek için kullanılır. En sık yapılan yanlış ise, kelimelerin Türkçe okunuş kurallarıyla telaffuz edilmesidir. Doğru sesletim, global sorunları başkalarına anlatırken daha etkili olmamızı sağlar. Bu sayede hem doğayı koruma mesajımız hem de çözüm önerilerimiz daha anlaşılır olur.",
+  "sorular": [
+    {
+      "soru": "Ayşe, bir depremin hayvanlara verdiği zararı anlatırken 'Earthquakes destroy natural habitats' cümlesini kuruyor. Ayşe'nin bu cümleyi 'disaster' vurgusuyla daha etkili ifade etmesi için nasıl bir tonlama kullanması gerekir?",
+      "secenekler": {
+        "a": "Her kelimeyi aynı hız ve tonla okumalıdır.",
+        "b": "Destroy ve habitats kelimelerine vurgu yaparak uyarıcı bir ton seçmelidir.",
+        "c": "Cümleyi çok hızlı bir şekilde bitirmelidir."
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Cümledeki anahtar kelimelerin anlam yoğunluğu, ses vurgusunun nerede olması gerektiğini belirler.",
+      "id": "s08.ingilizce.u07.k05.orta.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.7.P1)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir arkadaşınız 'Global warming is a serious problem' derken ses tonunu aşağı doğru indirerek bitiriyor. Bu durum dinleyiciye hangi duyguyu iletir?",
+      "secenekler": {
+        "a": "Olayın ciddiyetini ve üzücü bir gerçek olduğunu.",
+        "b": "Konunun aslında eğlenceli ve heyecan verici olduğunu.",
+        "c": "Cümlenin bir soru cümlesi olduğunu."
+      },
+      "dogru": "a",
+      "median_time_s": 40,
+      "ipucu": "Düz cümlelerde (statement) ses tonunun sona doğru alçalması, konunun net ve ciddi olduğunu ifade eder.",
+      "id": "s08.ingilizce.u07.k05.orta.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.7.P1)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Doğal afetler hakkında bir sunum hazırlayan Can, 'Flood' kelimesini söylerken sesini uzatarak vurguluyor. Can'ın bu davranışı hakkında hangisi doğrudur?",
+      "secenekler": {
+        "a": "Kelimenin yanlış okunduğunu gösterir.",
+        "b": "Kelimenin önemini vurgulamak için bilinçli bir sesletim tercihidir.",
+        "c": "Kelimelerin sesletim kurallarını tamamen ihmal etmiştir."
+      },
+      "dogru": "b",
+      "median_time_s": 50,
+      "ipucu": "Sesletimde bazı kelimelere baskı yapmak, mesajın önemini artırmak için kullanılan doğal bir yöntemdir.",
+      "id": "s08.ingilizce.u07.k05.orta.3",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.7.P1)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Aşağıdaki kelimelerden hangisi 'doğal afet' anlamını taşıyan ve doğru telaffuz edilmesi gereken bir terimdir?",
+      "secenekler": {
+        "a": "Disaster",
+        "b": "Garden",
+        "c": "Table"
+      },
+      "dogru": "a",
+      "median_time_s": 20,
+      "ipucu": "Doğa olayları ve küresel sorunlar ünitesinde geçen bir kelimedir.",
+      "id": "s08.ingilizce.u07.k05.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.7.P1)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "İngilizcede cümle kurarken kelimelerin doğru sesletimi (pronunciation) için en temel kural nedir?",
+      "secenekler": {
+        "a": "Kelimeleri her zaman Türkçe harflere göre okumak.",
+        "b": "Kelimenin vurgu kurallarına ve ses değerlerine dikkat etmek.",
+        "c": "Sadece hızlı konuşmaya çalışmak."
+      },
+      "dogru": "b",
+      "median_time_s": 25,
+      "ipucu": "Doğru konuşma becerisi, kelimenin orijinal ses yapısına sadık kalmayı gerektirir.",
+      "id": "s08.ingilizce.u07.k05.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.7.P1)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.ingilizce.u07.k05",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:07:04.387446+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: ENG.8.7.P1)",
+  "video": null
+}

@@ -1,0 +1,84 @@
+{
+  "ozet": "Doğa, tüm canlıların yuvasıdır ve doğal afetler bu dengeyi doğrudan etkileyen büyük olaylardır. Deprem, sel veya kuraklık gibi afetler sadece binalara değil, aynı zamanda hayvanların yaşam alanlarına ve ekosisteme de ciddi zararlar verir. Örneğin, orman yangınları sonucunda birçok canlı yuvasını kaybeder ve bu durum zincirleme olarak doğadaki yaşamı zorlaştırır. İnsanlar ise bu afetler karşısında genellikle sadece kendi kayıplarına odaklanırlar, ancak doğanın bir parçası olduğumuzu unutmamalıyız. Sık yapılan en büyük yanlış ise afetlerin sadece gerçekleştiği an ile sınırlandırılması ve sonrasındaki çevresel etkilerin göz ardı edilmesidir. Doğayı korumak, aslında afetlerin verebileceği zararları en aza indirmek için attığımız en önemli adımdır.",
+  "sorular": [
+    {
+      "soru": "After a massive earthquake, animal habitats are destroyed. How does this situation affect the local ecosystem in the long term?",
+      "secenekler": {
+        "a": "It helps plants grow faster and more efficiently.",
+        "b": "It disturbs the food chain and causes species to migrate.",
+        "c": "It has no impact because animals can adapt to any environment."
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Think about what happens to predators and prey when their environment suddenly changes.",
+      "id": "s08.ingilizce.u07.k09.orta.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.7.R4)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Global warming causes extreme weather events. Why should we care about this from a perspective other than just human safety?",
+      "secenekler": {
+        "a": "Because nature belongs to humans to use whenever we want.",
+        "b": "Because the damage to natural resources will affect all living things eventually.",
+        "c": "Because weather events do not happen when humans take care of the environment."
+      },
+      "dogru": "b",
+      "median_time_s": 50,
+      "ipucu": "Consider the connection between human actions and the survival of other species.",
+      "id": "s08.ingilizce.u07.k09.orta.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.7.R4)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "When a flood destroys a forest, people often focus on rebuilding houses. Based on the concept of 'life in nature', what is missing in this approach?",
+      "secenekler": {
+        "a": "Ignoring the restoration of the natural environment for local wildlife.",
+        "b": "Building houses too quickly without waiting for the water to drain.",
+        "c": "Asking for help from other people to clean the streets."
+      },
+      "dogru": "a",
+      "median_time_s": 40,
+      "ipucu": "The question asks what is ignored regarding the 'life in nature' aspect.",
+      "id": "s08.ingilizce.u07.k09.orta.3",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.7.R4)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Which of the following is an example of a natural disaster that harms nature?",
+      "secenekler": {
+        "a": "Planting trees in a park.",
+        "b": "A forest fire caused by high temperatures.",
+        "c": "Recycling plastic bottles at home."
+      },
+      "dogru": "b",
+      "median_time_s": 20,
+      "ipucu": "Look for an event that causes destruction in nature.",
+      "id": "s08.ingilizce.u07.k09.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.7.R4)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "What is the primary effect of severe droughts on animals?",
+      "secenekler": {
+        "a": "They have too much water to drink.",
+        "b": "They find more food in the forests.",
+        "c": "They struggle to find water and food sources."
+      },
+      "dogru": "c",
+      "median_time_s": 25,
+      "ipucu": "Drought means a long period without rain.",
+      "id": "s08.ingilizce.u07.k09.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.7.R4)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.ingilizce.u07.k09",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:07:04.388362+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: ENG.8.7.R4)",
+  "video": null
+}

@@ -1,0 +1,84 @@
+{
+  "ozet": "Yazma sürecini yönetmek, bir metni oluştururken planlama, taslak hazırlama, düzeltme ve yayımlama aşamalarını bilinçli bir şekilde uygulamaktır. Örneğin, bir hikaye yazmadan önce olay örgüsünü belirlemek, karakterleri kurgulamak ve ardından bu taslağı metne dökmek etkili bir yönetim sürecidir. Metin yazılırken en sık yapılan yanlışlardan biri, planlama aşamasını atlayıp doğrudan yazmaya başlamak ve bu yüzden düşünce akışının kopmasına izin vermektir. Oysa iyi bir yazar, yazısını bir mimari yapı gibi düşünerek önce iskeletini oluşturur. Kendi yazdıklarını bir okur gözüyle tekrar okuyup eksikleri gidermek de bu sürecin en kıymetli parçasıdır. Disiplinli bir çalışma yöntemi, sadece ödevlerde değil, günlük hayattaki iletişim becerilerimizi de geliştirir.",
+  "sorular": [
+    {
+      "soru": "Bir öğrenci, yazma sürecinde ilk olarak 'Düşüncelerimi mantıklı bir sıraya koymalı ve hangi bilgilerin önemli olduğuna karar vermeliyim.' diye düşünmüştür. Öğrencinin bu adımı yazma sürecinin hangi aşamasını temsil eder?",
+      "secenekler": {
+        "a": "Düzeltme yapma",
+        "b": "Planlama ve taslak oluşturma",
+        "c": "Yayımlama ve paylaşma"
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Metni oluşturmadan önce yapılan hazırlık evresidir.",
+      "id": "s08.turkce.u06.k23.orta.1",
+      "kaynak": "YZ taslağı (kazanım: T.Y.8.1)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Yazdığı bir kompozisyonda imla hatalarını kontrol eden, cümle düşüklüklerini gideren ve anlatım bozukluklarını düzelten bir yazar, yazma sürecinin hangi evresindedir?",
+      "secenekler": {
+        "a": "Gözden geçirme ve düzenleme",
+        "b": "Fikir üretme ve araştırma",
+        "c": "Taslak yazımı"
+      },
+      "dogru": "a",
+      "median_time_s": 40,
+      "ipucu": "Yazının bitiminden sonra yapılan iyileştirme çalışmalarıdır.",
+      "id": "s08.turkce.u06.k23.orta.2",
+      "kaynak": "YZ taslağı (kazanım: T.Y.8.1)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir yazarın yazma sürecinde yaptığı aşağıdaki davranışlardan hangisi 'yazma sürecini yönetme' becerisiyle doğrudan ilgilidir?",
+      "secenekler": {
+        "a": "Sadece başkalarının fikirlerini kopyalamak",
+        "b": "Yazıyı yazarken sürekli yeni bir konu seçmek",
+        "c": "Yazı yazmaya başlamadan önce ana hatları belirlemek"
+      },
+      "dogru": "c",
+      "median_time_s": 50,
+      "ipucu": "Süreci yönetmek bir plan dahilinde ilerlemeyi gerektirir.",
+      "id": "s08.turkce.u06.k23.orta.3",
+      "kaynak": "YZ taslağı (kazanım: T.Y.8.1)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Yazma sürecinde fikirlerin düzenli bir şekilde kağıda dökülmeye başlandığı aşamaya ne ad verilir?",
+      "secenekler": {
+        "a": "Taslak oluşturma",
+        "b": "Yayınlama",
+        "c": "Konu belirleme"
+      },
+      "dogru": "a",
+      "median_time_s": 20,
+      "ipucu": "Metnin ilk halinin yazıldığı bölümdür.",
+      "id": "s08.turkce.u06.k23.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: T.Y.8.1)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Yazma sürecinin son aşamasında aşağıdakilerden hangisinin yapılması beklenir?",
+      "secenekler": {
+        "a": "Konu bulma",
+        "b": "İmla kurallarını denetleme",
+        "c": "Gözlem yapma"
+      },
+      "dogru": "b",
+      "median_time_s": 20,
+      "ipucu": "Yazının hatasız olması için son kontrolleri yapmaktır.",
+      "id": "s08.turkce.u06.k23.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: T.Y.8.1)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.turkce.u06.k23",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:39:17.492781+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: T.Y.8.1)",
+  "video": null
+}

@@ -1,0 +1,84 @@
+{
+  "ozet": "Doğada yaşam ve küresel sorunlar, gezegenimizin dengesini korumak için anlamamız gereken temel konulardır. Doğal afetler, hem insanların günlük yaşamını hem de hayvanların doğal ortamlarını ciddi şekilde etkileyen olaylardır. Örneğin, orman yangınları ağaçlara zarar verirken aynı zamanda pek çok canlı türünün yuvasız kalmasına neden olur. Bu süreçleri yazarken sadece teknik bilgi vermekle kalmayıp, kendi duygularımızı ve gözlemlerimizi de ifade etmemiz oldukça önemlidir. En sık yapılan yanlış ise, küresel sorunları sadece uzak birer haber olarak görmektir; oysa her küçük adım doğa için büyük bir değişim yaratabilir. Doğayı korumak, sadece kaynakları tüketmemek değil, aynı zamanda canlıların yaşam hakkına saygı duymaktır.",
+  "sorular": [
+    {
+      "soru": "Bir doğal afet sonrası orman ekosistemini gözlemleyen bir öğrenci, hayvanların yaşadığı güçlükleri anlatırken hangisini vurgulaması daha doğru olur?",
+      "secenekler": {
+        "a": "Sadece ormanların ekonomik değerini tartışmalı",
+        "b": "Hayvanların doğal yaşam alanlarının kaybının yarattığı zorlukları tanımlamalı",
+        "c": "Doğal afetleri tamamen insanların engellemesi gerektiğini söylemeli"
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Canlıların barınma ve beslenme ihtiyaçlarının afetle nasıl değiştiğini düşün.",
+      "id": "s08.ingilizce.u07.k18.orta.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.7.W7)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Küresel ısınmanın doğal afetler üzerindeki etkisi üzerine bir yazı yazan Can, hangi yaklaşımı benimserse daha etik bir bakış açısı sergilemiş olur?",
+      "secenekler": {
+        "a": "Doğa olaylarının sadece insan hayatına etkilerine odaklanmak",
+        "b": "Olayları kişisel duygularla birleştirerek çözüm önerilerine yer vermek",
+        "c": "Sadece bilimsel terimlerin olduğu karmaşık veriler kullanmak"
+      },
+      "dogru": "b",
+      "median_time_s": 40,
+      "ipucu": "Kazanımda belirtilen 'kendi düşünceleri ve duygularını yansıtma' kısmını hatırla.",
+      "id": "s08.ingilizce.u07.k18.orta.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.7.W7)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir arkadaşınızın sel felaketinden sonra yazdığı metinde 'Doğa sadece bize zarar vermek için var' cümlesini okudunuz. Bu durumu düzeltmek için ne söyleyebilirsiniz?",
+      "secenekler": {
+        "a": "Doğanın sadece insanlara hizmet etmesi gerektiğini belirtmelisin",
+        "b": "Bu cümleyi tamamen silip hiç tepki vermemelisin",
+        "c": "Doğal afetlerin ekosistemin bir parçası olduğunu ve korunmamız gerektiğini belirtmelisin"
+      },
+      "dogru": "c",
+      "median_time_s": 50,
+      "ipucu": "Doğayı bir düşman değil, dengede kalması gereken bir sistem olarak değerlendir.",
+      "id": "s08.ingilizce.u07.k18.orta.3",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.7.W7)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Doğal afetler çevremizdeki hayvanları nasıl etkiler?",
+      "secenekler": {
+        "a": "Yaşam alanlarını ve besin kaynaklarını yok eder",
+        "b": "Hayvanların sayısını artırır",
+        "c": "Hepsine ev sahipliği yapar"
+      },
+      "dogru": "a",
+      "median_time_s": 20,
+      "ipucu": "Afetler habitatlara zarar verir.",
+      "id": "s08.ingilizce.u07.k18.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.7.W7)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Küresel sorunlar hakkında bir yazı yazarken en etkili yöntem hangisidir?",
+      "secenekler": {
+        "a": "Sadece başkalarının fikirlerini kopyalamak",
+        "b": "Kendi gözlemlerimizi ve duygularımızı yansıtmak",
+        "c": "Konuyla ilgili hiç konuşmamak"
+      },
+      "dogru": "b",
+      "median_time_s": 25,
+      "ipucu": "Kazanım metninde özgünlük vurgulanmaktadır.",
+      "id": "s08.ingilizce.u07.k18.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.7.W7)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.ingilizce.u07.k18",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:07:16.160621+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: ENG.8.7.W7)",
+  "video": null
+}

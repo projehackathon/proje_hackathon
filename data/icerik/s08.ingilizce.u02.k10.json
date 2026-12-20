@@ -1,0 +1,84 @@
+{
+  "ozet": "Classroom life and learning, okulda geçirdiğimiz zamanı daha verimli ve keyifli kılmak için tercih ettiğimiz öğrenme araçlarını ve aktiviteleri ifade eder. Örneğin, karmaşık konuları anlamak için interaktif eğitim uygulamalarını veya grup çalışmalarını tercih edebilirsiniz. Kelime bilgimizi geliştirmek, farklı öğrenme ortamlarında neyi sevdiğimizi veya neye ihtiyaç duyduğumuzu İngilizce olarak ifade etmemizi sağlar. Bir konuyu tercih ettiğinizi söylerken sadece 'like' demek yerine, ilgi seviyenize göre 'prefer' veya 'enjoy' kelimelerini de kullanmalısınız. Sık yapılan bir yanlış ise kelimelerin kullanım alanlarını karıştırarak 'I am studying homework' yerine 'I am doing homework' gibi dil bilgisi hatası yapmaktır. Kendi öğrenme tarzınızı keşfetmek, okul başarınızı doğrudan artıran en önemli adımlardan biridir.",
+  "sorular": [
+    {
+      "soru": "Ayşe, öğretmeninin tahtaya yansıttığı dijital eğitim platformlarını kullanmayı, geleneksel kitaplardan daha heyecan verici buluyor. Ayşe'nin bu tercihini en iyi ifade eden cümle hangisidir?",
+      "secenekler": {
+        "a": "She prefers using interactive digital tools for her lessons.",
+        "b": "She avoids studying with digital technologies in class.",
+        "c": "She thinks that traditional books are more efficient than apps."
+      },
+      "dogru": "a",
+      "median_time_s": 45,
+      "ipucu": "Dijital araçları, kitaplara tercih ettiğini belirten ifadeyi seçin.",
+      "id": "s08.ingilizce.u02.k10.orta.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.2.V1)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Mehmet bir grup çalışması sırasında arkadaşlarına 'I find solving puzzles together more engaging than working alone' diyor. Mehmet'in çalışma tarzı hakkında ne söylenebilir?",
+      "secenekler": {
+        "a": "Mehmet yalnız çalışmayı tercih eden bir öğrencidir.",
+        "b": "Mehmet iş birliği içinde öğrenmekten keyif almaktadır.",
+        "c": "Mehmet bulmacalardan hoşlanmadığı için gruptan ayrılmak istiyor."
+      },
+      "dogru": "b",
+      "median_time_s": 50,
+      "ipucu": "Engaging (ilgi çekici) kelimesine ve birlikte çalışma vurgusuna dikkat edin.",
+      "id": "s08.ingilizce.u02.k10.orta.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.2.V1)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir İngilizce dersinde öğretmenin 'Please, use the visuals to support your presentation' demesi ne anlama gelir?",
+      "secenekler": {
+        "a": "Sadece ses kaydı ile sunum yapmasını ister.",
+        "b": "Görsel materyallerden yararlanarak sunumunu geliştirmesini bekler.",
+        "c": "Sunumu tamamen metinlerden oluşturmasını tavsiye eder."
+      },
+      "dogru": "b",
+      "median_time_s": 40,
+      "ipucu": "Visuals kelimesi görsel araçları ifade eder.",
+      "id": "s08.ingilizce.u02.k10.orta.3",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.2.V1)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Eğer bir öğrenci 'I prefer doing projects instead of taking exams' diyorsa, o neyi tercih ediyordur?",
+      "secenekler": {
+        "a": "Sınav olmayı",
+        "b": "Proje yapmayı",
+        "c": "Sessiz kalmayı"
+      },
+      "dogru": "b",
+      "median_time_s": 20,
+      "ipucu": "Project kelimesi proje anlamına gelir.",
+      "id": "s08.ingilizce.u02.k10.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.2.V1)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Sınıfta öğretmenin 'Please, look at the interactive whiteboard' demesi neyi işaret eder?",
+      "secenekler": {
+        "a": "Akıllı tahtaya bakılmasını",
+        "b": "Sıraların altına bakılmasını",
+        "c": "Pencereden dışarı bakılmasını"
+      },
+      "dogru": "a",
+      "median_time_s": 15,
+      "ipucu": "Whiteboard okulda yazı yazdığımız tahtadır.",
+      "id": "s08.ingilizce.u02.k10.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.2.V1)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.ingilizce.u02.k10",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T01:54:12.209969+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: ENG.8.2.V1)",
+  "video": null
+}

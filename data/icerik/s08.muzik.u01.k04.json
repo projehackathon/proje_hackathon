@@ -1,0 +1,84 @@
+{
+  "ozet": "Ortak repertuvar, bir topluluğun birlikte öğrendiği ve beraber seslendirdiği şarkılar bütünüdür. Bu eserler, müzik kültürümüzü paylaşmamızı ve birlikte hareket etme becerimizi geliştirir. Örneğin, okul törenlerinde hep bir ağızdan söylediğimiz İstiklal Marşı en temel ortak repertuvar eserimizdir. Bu süreçte dikkat edilmesi gereken en önemli nokta, herkesin aynı tonda ve ritimde söylemeye gayret etmesidir. Sık yapılan bir yanlış ise, şarkının kendi ritmine uymak yerine çok hızlı veya çok yavaş söylemektir. Birlikte şarkı söylerken karşımızdakini dinlemek, müziğin birleştirici gücünü açığa çıkarır. Müzik dili, doğru teknik ve uyumla herkes için keyifli bir ortak yaşama dönüşür.",
+  "sorular": [
+    {
+      "soru": "Bir okul korosunun ortak repertuvardan bir türkü söylerken uyumunu artırmak için atması gereken ilk adım nedir?",
+      "secenekler": {
+        "a": "Herkesin kendi sesini diğerlerinden daha baskın çıkarmaya çalışması",
+        "b": "Eserin temposuna ve şefin işaretlerine odaklanarak grubun sesini dinlemek",
+        "c": "Eserin melodisini kendi zevkine göre değiştirerek yorumlamak"
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Topluluk içinde bireysel çaba yerine ortak işleyişe dikkat etmelisin.",
+      "id": "s08.muzik.u01.k04.orta.1",
+      "kaynak": "YZ taslağı (kazanım: MÜZ.8.1.4)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Ortak repertuvar eserlerini icra ederken 'ritmik uyum' neden kritik bir öneme sahiptir?",
+      "secenekler": {
+        "a": "Şarkının daha uzun sürmesini sağladığı için",
+        "b": "Müziğin karmaşık yapısının daha kolay anlaşılmasını sağladığı için",
+        "c": "Birden fazla kişinin tek bir ses gibi hareket etmesini mümkün kıldığı için"
+      },
+      "dogru": "c",
+      "median_time_s": 50,
+      "ipucu": "Ritmik uyum, birliktelik ve senkronizasyon ile doğrudan ilişkilidir.",
+      "id": "s08.muzik.u01.k04.orta.2",
+      "kaynak": "YZ taslağı (kazanım: MÜZ.8.1.4)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Sınıfta ortak bir şarkı söylenirken bir öğrencinin şarkıyı diğerlerinden daha hızlı söylemesi durumu nasıl sonuçlanır?",
+      "secenekler": {
+        "a": "Gruptaki müzikal bütünlüğün ve uyumun bozulmasına neden olur",
+        "b": "Diğer arkadaşların şarkıyı daha hızlı öğrenmesine yardımcı olur",
+        "c": "Ses seviyesinin dengelenmesini sağlayarak şarkıyı güzelleştirir"
+      },
+      "dogru": "a",
+      "median_time_s": 40,
+      "ipucu": "Grup etkinliklerinde bireysel hareketlerin bütüne etkisini düşün.",
+      "id": "s08.muzik.u01.k04.orta.3",
+      "kaynak": "YZ taslağı (kazanım: MÜZ.8.1.4)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Bir topluluğun bildiği ve beraber söyleyebildiği şarkı listesine ne ad verilir?",
+      "secenekler": {
+        "a": "Müzik defteri",
+        "b": "Ortak repertuvar",
+        "c": "Solo performans"
+      },
+      "dogru": "b",
+      "median_time_s": 20,
+      "ipucu": "Bu terim, grubun paylaştığı müzikal dağarcığı ifade eder.",
+      "id": "s08.muzik.u01.k04.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: MÜZ.8.1.4)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Birlikte şarkı söylerken uyum sağlamak için en önemli kural nedir?",
+      "secenekler": {
+        "a": "Sadece yüksek sesle söylemek",
+        "b": "Kendi bildiğin tempoda söylemek",
+        "c": "Diğer arkadaşlarınla aynı anda başlayıp bitirmek"
+      },
+      "dogru": "c",
+      "median_time_s": 25,
+      "ipucu": "Birlik ve beraberlik vurgusunu hatırla.",
+      "id": "s08.muzik.u01.k04.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: MÜZ.8.1.4)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.muzik.u01.k04",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:15:13.932871+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: MÜZ.8.1.4)",
+  "video": null
+}

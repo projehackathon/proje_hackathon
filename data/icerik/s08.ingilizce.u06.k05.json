@@ -1,0 +1,84 @@
+{
+  "ozet": "Dünya üzerindeki farklı kültürleri tanımak, sadece yemek tarifleri öğrenmek değil, aynı zamanda o dillerin kendine has tınılarını ve sesletim kurallarını keşfetmektir. İngilizce konuşurken kelimelerin doğru vurgulanması ve cümle içindeki tonlama, karşınızdakine kendinizi daha doğal ifade etmenize yardımcı olur. Örneğin 'sushi' veya 'taco' gibi yerel yemek isimlerini telaffuz ederken, o kültürün diline ait sesleri taklit etmeye çalışmak iletişimi güçlendirir. En sık yapılan yanlışlardan biri, tüm kelimeleri düz ve tekdüze bir tonda okumaktır; oysa İngilizce melodik bir dildir ve duyguya göre yükselip alçalır. Farklı yemek kültürlerini konuşurken vurguları doğru kelimelere yerleştirmek, anlama düzeyinizi ve akıcılığınızı doğrudan artırır. Bu süreç, sadece dil bilgisi değil, kültürel bir farkındalık yolculuğudur.",
+  "sorular": [
+    {
+      "soru": "Bir arkadaşınızla Japon suşisi hakkında konuşuyorsunuz. 'Sushi is quite popular in Japan' cümlesinde en güçlü vurguyu hangi kelimeye yapmalısınız?",
+      "secenekler": {
+        "a": "is",
+        "b": "popular",
+        "c": "in"
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Vurgu genellikle cümlenin anlamını taşıyan anahtar kelimelere yapılır.",
+      "id": "s08.ingilizce.u06.k05.orta.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.6.P1)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "İspanyol mutfağını anlatırken 'Paella is a traditional Spanish dish' cümlesini okuyorsunuz. 'Spanish' kelimesindeki 'sh' sesini nasıl çıkarmak daha doğal olur?",
+      "secenekler": {
+        "a": "Sessizce yutarak",
+        "b": "Sert bir 'ş' sesi çıkararak",
+        "c": "Kelimeyi heceleyerek"
+      },
+      "dogru": "b",
+      "median_time_s": 40,
+      "ipucu": "İngilizcede 'sh' harf yan yana gelince Türkçe 'ş' harfine benzer bir ses üretir.",
+      "id": "s08.ingilizce.u06.k05.orta.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.6.P1)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir dünya mutfağı sunumu yaparken 'Do you prefer spicy food?' diye soruyorsunuz. Soru cümlesi olduğu için ses tonunuzu nasıl kullanmalısınız?",
+      "secenekler": {
+        "a": "Son kelimede yükseltmelisiniz",
+        "b": "Cümle boyunca düz tutmalısınız",
+        "c": "Cümlenin başında alçaltmalısınız"
+      },
+      "dogru": "a",
+      "median_time_s": 50,
+      "ipucu": "İngilizcede evet-hayır sorularında cümle sonuna doğru ses tonu hafifçe yukarı çıkar.",
+      "id": "s08.ingilizce.u06.k05.orta.3",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.6.P1)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "İngilizcede kelimelerin doğru ve anlaşılır bir şekilde söylenmesine ne ad verilir?",
+      "secenekler": {
+        "a": "Pronunciation",
+        "b": "Cooking",
+        "c": "Writing"
+      },
+      "dogru": "a",
+      "median_time_s": 20,
+      "ipucu": "Sesletim kelimesinin İngilizce karşılığıdır.",
+      "id": "s08.ingilizce.u06.k05.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.6.P1)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Cümle içinde vurgu yapılması gereken kelimeler genellikle hangileridir?",
+      "secenekler": {
+        "a": "Edatlar",
+        "b": "İsimler ve fiiller",
+        "c": "Bağlaçlar"
+      },
+      "dogru": "b",
+      "median_time_s": 25,
+      "ipucu": "Cümlenin ana fikrini taşıyan kelimeleri düşünün.",
+      "id": "s08.ingilizce.u06.k05.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.6.P1)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.ingilizce.u06.k05",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:04:04.972833+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: ENG.8.6.P1)",
+  "video": null
+}

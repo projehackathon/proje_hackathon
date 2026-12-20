@@ -1,0 +1,84 @@
+{
+  "ozet": "Rasyonel sayılar, a ve b birer tam sayı ve b sıfırdan farklı olmak üzere a bölü b şeklinde yazılabilen sayılardır; irrasyonel sayılar ise bu şekilde yazılamayan, ondalık kısmı sonsuza kadar düzenli bir tekrar göstermeyen sayılardır. Örneğin, 4 bölü 5 bir rasyonel sayıyken, karekök 2 gibi tam bir sayıya eşit olmayan kareköklü ifadeler irrasyoneldir. Pi sayısı da rasyonel gibi görünse de aslında irrasyoneldir çünkü ondalık açılımı hiçbir zaman bitmez ve periyodik değildir. Bir sayının rasyonel olması için mutlaka kesir çizgisiyle ifade edilebilir olması gerekir. Birçok öğrenci, devirli ondalık sayıların irrasyonel olduğunu düşünür; ancak devirli sayılar her zaman rasyonel olarak ifade edilebilir. Bu ayrımı yapmak, sayıların sayı doğrusundaki yerlerini anlamamıza yardımcı olur.",
+  "sorular": [
+    {
+      "soru": "Bir okulun bahçesine, alanı 12 metrekare olan kare şeklinde bir oyun alanı yapılmıştır. Bu oyun alanının bir kenar uzunluğu hangi sayı kümesine aittir?",
+      "secenekler": {
+        "a": "Rasyonel sayılar",
+        "b": "İrrasyonel sayılar",
+        "c": "Doğal sayılar"
+      },
+      "dogru": "b",
+      "median_time_s": 60,
+      "ipucu": "Tam kare olmayan sayıların kareköklerini düşünmelisin.",
+      "id": "s08.matematik.u01.k03.orta.1",
+      "kaynak": "YZ taslağı (kazanım: MAT.8.1.3)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Aşağıdaki sayılardan hangisi a bölü b şeklinde yazılamaz ve sayı doğrusunda tam bir noktaya denk gelmeyen, ondalık kısmı sonsuza kadar giden bir değerdir?",
+      "secenekler": {
+        "a": "2,333...",
+        "b": "Karekök 16",
+        "c": "Karekök 5"
+      },
+      "dogru": "c",
+      "median_time_s": 45,
+      "ipucu": "Hangi sayının karekökü bir tam sayıya eşit değildir?",
+      "id": "s08.matematik.u01.k03.orta.2",
+      "kaynak": "YZ taslağı (kazanım: MAT.8.1.3)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir yarışmada, bir öğrenci karekök 0,25 ile karekök 2 sayılarını toplamıştır. Bu toplam sonucunda elde edilen sayı hangi kümenin elemanıdır?",
+      "secenekler": {
+        "a": "Rasyonel sayı",
+        "b": "İrrasyonel sayı",
+        "c": "Tam sayı"
+      },
+      "dogru": "b",
+      "median_time_s": 75,
+      "ipucu": "İrrasyonel bir sayı ile rasyonel bir sayının toplamı her zaman irrasyoneldir.",
+      "id": "s08.matematik.u01.k03.orta.3",
+      "kaynak": "YZ taslağı (kazanım: MAT.8.1.3)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Aşağıdakilerden hangisi rasyonel bir sayıdır?",
+      "secenekler": {
+        "a": "Karekök 3",
+        "b": "Karekök 9",
+        "c": "Pi sayısı"
+      },
+      "dogru": "b",
+      "median_time_s": 20,
+      "ipucu": "Tam kare olan sayıların karekökleri rasyoneldir.",
+      "id": "s08.matematik.u01.k03.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: MAT.8.1.3)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Karekök 7 sayısı hangi sayı kümesine aittir?",
+      "secenekler": {
+        "a": "İrrasyonel sayılar",
+        "b": "Rasyonel sayılar",
+        "c": "Tam sayılar"
+      },
+      "dogru": "a",
+      "median_time_s": 20,
+      "ipucu": "7 sayısı bir tam karesi değildir.",
+      "id": "s08.matematik.u01.k03.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: MAT.8.1.3)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.matematik.u01.k03",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:13:04.219989+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: MAT.8.1.3)",
+  "video": null
+}

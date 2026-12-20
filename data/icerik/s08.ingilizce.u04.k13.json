@@ -1,0 +1,84 @@
+{
+  "ozet": "Aile yaşamı ve ev hayatı, bireylerin birbirleriyle kurduğu ilişkileri ve paylaştığı sorumlulukları kapsayan sosyal bir süreçtir. Ev içindeki huzuru korumak için herkesin görevlerini yerine getirmesi ve sorunları açıkça konuşması çok önemlidir. Örneğin, sofrayı hazırlarken veya odanızı toplarken yardım etmek aile bağlarını güçlendiren değerli bir sorumluluk paylaşımıdır. Birçok öğrenci, evde sadece kendi isteklerinin önemli olduğunu düşünerek bir hata yapar. Oysa ev hayatı, her aile üyesinin ihtiyaçlarına saygı duymayı gerektiren ortak bir alandır. Başarılı bir aile ortamı için dürüst iletişim ve iş birliği, en etkili çözüm yoludur.",
+  "sorular": [
+    {
+      "soru": "Ayşe evde bulaşıkları yıkarken kardeşi ödev yaptığı için ona yardım edemiyor. Ayşe'nin bu duruma verdiği tepki aşağıdakilerden hangisi olduğunda aile içi huzuru koruyan bir yaklaşım olur?",
+      "secenekler": {
+        "a": "Kardeşine bağırarak odadan çıkmasını söylemek.",
+        "b": "Durumu anlayışla karşılayıp işi bitince ondan yardım istemek.",
+        "c": "Bulaşıkları yıkamayı reddedip annesine şikayet etmek."
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Empati kurmak, sorunları çözmenin en hızlı yoludur.",
+      "id": "s08.ingilizce.u04.k13.orta.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.4.W2)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Modern yaşamda aileler hem apartman dairesinde hem de müstakil evlerde yaşayabilir. Bu farklı yaşam alanları göz önüne alındığında, evde sorumluluk paylaşımı konusunda aşağıdakilerden hangisi doğrudur?",
+      "secenekler": {
+        "a": "Sadece müstakil evlerde yaşayan çocukların ev işlerine yardım etmesi gerekir.",
+        "b": "Evin tipi ne olursa olsun aile üyelerinin ortak alanların temizliğine katkı sağlaması önemlidir.",
+        "c": "Apartman dairelerinde yaşayan çocukların ev sorumluluğu bulunmaz."
+      },
+      "dogru": "b",
+      "median_time_s": 50,
+      "ipucu": "Sorumluluk, mekan fark etmeksizin paylaşılan bir değerdir.",
+      "id": "s08.ingilizce.u04.k13.orta.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.4.W2)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir aile toplantısında anne baba ve çocuklar haftalık ev işlerini planlıyor. Ali odasını toplamayı unutuyor ve bu durum annesini üzüyor. Ali'nin bu hatayı düzeltmek için yapacağı en yapıcı davranış nedir?",
+      "secenekler": {
+        "a": "Annesinden özür dileyip hemen odasını temizlemeye başlamak.",
+        "b": "Odasını temizlemekten tamamen vazgeçmek.",
+        "c": "Kardeşinin de odasını toplamadığını öne sürerek kendini savunmak."
+      },
+      "dogru": "a",
+      "median_time_s": 40,
+      "ipucu": "Hataları kabul etmek ve telafi etmek ilişkileri güçlendirir.",
+      "id": "s08.ingilizce.u04.k13.orta.3",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.4.W2)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Aile içinde evdeki kurallar ve iş paylaşımı hakkında konuşurken kullanılan, 'çatışmaları çözmek' anlamındaki ifade hangisidir?",
+      "secenekler": {
+        "a": "Ignoring problems",
+        "b": "Communication and cooperation",
+        "c": "Breaking the rules"
+      },
+      "dogru": "b",
+      "median_time_s": 25,
+      "ipucu": "Bu kelime 'iletişim ve iş birliği' anlamına gelir.",
+      "id": "s08.ingilizce.u04.k13.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.4.W2)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Aşağıdakilerden hangisi bir çocuğun evde üstlenebileceği olumlu bir sorumluluktur?",
+      "secenekler": {
+        "a": "Kendi yatağını düzenli tutmak",
+        "b": "Sadece televizyon izlemek",
+        "c": "Tüm gün odasında oyun oynamak"
+      },
+      "dogru": "a",
+      "median_time_s": 20,
+      "ipucu": "Kişisel alanın düzeni, sorumluluk bilincini gösterir.",
+      "id": "s08.ingilizce.u04.k13.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.4.W2)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.ingilizce.u04.k13",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:00:04.545195+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: ENG.8.4.W2)",
+  "video": null
+}

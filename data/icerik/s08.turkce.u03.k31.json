@@ -1,0 +1,84 @@
+{
+  "ozet": "Yazım ve noktalama işaretleri, duygu ve düşüncelerimizi daha anlaşılır bir şekilde ifade etmemizi sağlayan temel dil bilgisi kurallarıdır. Büyük harflerin kullanımı, birleşik kelimelerin yazımı ve noktalama işaretleri metne düzen vererek anlam kaymalarını önler. Örneğin, bir arkadaşınıza mesaj yazarken 'mi' soru ekinin ayrı yazılması gerektiğini unutmamalısınız. Noktalama işaretlerinden virgül ise eş görevli kelimeleri ayırmak veya cümlede anlamı netleştirmek için kullanılır. En sık yapılan hatalardan biri, 'de/da' bağlacının bitişik yazılmasıdır; oysa bağlaç olan 'de' daima ayrı yazılır. Bu kuralları uygulamak, yazdığımız metinlerin kalitesini ve okunaklılığını doğrudan artırır.",
+  "sorular": [
+    {
+      "soru": "Ahmet, sınıf panosuna astığı yazıda 'Bugün sinemaya Ayşe'de gidiyoruz.' cümlesini kurmuştur. Bu cümledeki yazım yanlışını düzeltmek için ne yapılmalıdır?",
+      "secenekler": {
+        "a": "Sinemaya kelimesi büyük harfle başlamalıdır.",
+        "b": "Ayşe'de kelimesindeki kesme işareti kaldırılmalı ve 'de' ayrı yazılmalıdır.",
+        "c": "Cümlenin sonuna nokta yerine ünlem konulmalıdır."
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Bulunma durumu eki ile bağlaç olan 'de' farkına dikkat et.",
+      "id": "s08.turkce.u03.k31.orta.1",
+      "kaynak": "YZ taslağı (kazanım: T.Y.8.20)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Aşağıdaki cümlelerin hangisinde virgülün kullanımı ile ilgili bir yanlışlık yapılmıştır?",
+      "secenekler": {
+        "a": "Pazardan elma, armut, muz ve çilek aldık.",
+        "b": "Genç, doktorun yanına yavaş adımlarla ilerledi.",
+        "c": "Kitaplarını, masanın üzerine, bırakıp odasına gitti."
+      },
+      "dogru": "c",
+      "median_time_s": 50,
+      "ipucu": "Özne ile yüklem arasına veya gereksiz yere virgül konulmamalıdır.",
+      "id": "s08.turkce.u03.k31.orta.2",
+      "kaynak": "YZ taslağı (kazanım: T.Y.8.20)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir metinde 'Yarınki toplantıya katılacak mısın?' cümlesinde kullanılan 'mı' soru ekinin yazımıyla ilgili kural, aşağıdakilerden hangisinde doğru uygulanmıştır?",
+      "secenekler": {
+        "a": "Okul çıkışı bize gelecekmisin?",
+        "b": "Ödevlerini bitirdin mi?",
+        "c": "Sınavdan iyi not aldınmı?"
+      },
+      "dogru": "b",
+      "median_time_s": 40,
+      "ipucu": "Soru eki olan 'mı' her zaman kendinden önceki kelimeden ayrı yazılır.",
+      "id": "s08.turkce.u03.k31.orta.3",
+      "kaynak": "YZ taslağı (kazanım: T.Y.8.20)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Aşağıdaki cümlelerin hangisinde büyük harflerin kullanımı ile ilgili bir yanlışlık yapılmıştır?",
+      "secenekler": {
+        "a": "Yarın Ankara'ya gideceğiz.",
+        "b": "Okumak en güzel hobimdir.",
+        "c": "Dün ali ile kütüphaneye gittik."
+      },
+      "dogru": "c",
+      "median_time_s": 25,
+      "ipucu": "Özel isimler her zaman büyük harfle başlar.",
+      "id": "s08.turkce.u03.k31.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: T.Y.8.20)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Aşağıdaki cümlelerin hangisinde soru işareti (?) yanlış kullanılmıştır?",
+      "secenekler": {
+        "a": "Nereye gidiyorsun?",
+        "b": "Akşam kaçta geleceğini bilmiyorum?",
+        "c": "Bu kitabı daha önce okudun mu?"
+      },
+      "dogru": "b",
+      "median_time_s": 30,
+      "ipucu": "Soru bildirmeyen cümlelerin sonuna soru işareti konulmaz.",
+      "id": "s08.turkce.u03.k31.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: T.Y.8.20)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.turkce.u03.k31",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:31:04.040485+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: T.Y.8.20)",
+  "video": null
+}

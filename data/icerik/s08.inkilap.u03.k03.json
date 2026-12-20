@@ -1,0 +1,84 @@
+{
+  "ozet": "Millî Mücadele, Türk milletinin bağımsızlığını kazanmak için başlattığı topyekûn bir savunma hareketidir. Bu süreçteki siyasi ve askerî gelişmeler, birbirini tamamlayan neden-sonuç ilişkileriyle örülüdür. Örneğin, Sakarya Meydan Muharebesi'nin askerî başarısı, diplomatik alanda Kars Antlaşması'nın imzalanmasını sağlamıştır. Bir gelişmeyi yorumlarken sadece sonucu değil, o sonucu doğuran askerî durumu da değerlendirmek gerekir. En büyük hata, olayları birbirlerinden bağımsız, kopuk parçalar halinde düşünmektir. Oysa her zafer, yeni bir siyasi imkânın kapısını açan bir anahtardır. Tarihi olayları neden-sonuç zinciriyle okumak, millî bilincin temelini oluşturur.",
+  "sorular": [
+    {
+      "soru": "Birinci İnönü Zaferi'nden sonra Londra Konferansı'nın toplanması, İtilaf Devletleri'nin hangi amaçla hareket ettiğini gösterir?",
+      "secenekler": {
+        "a": "Sevr Antlaşması'nı tüm şartlarıyla yürürlüğe koymak",
+        "b": "Türk tarafının gücünü kabul edip uzlaşma zemini aramak",
+        "c": "Doğu Anadolu'da yeni bir devlet kurmak"
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Askerî başarılar, diplomatik alanda masaya oturulmasını sağlamıştır.",
+      "id": "s08.inkilap.u03.k03.orta.1",
+      "kaynak": "YZ taslağı (kazanım: İTA.8.3.3)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Sakarya Meydan Muharebesi'nden sonra imzalanan Ankara Antlaşması ile Güney Cephesi'nin kapanması, hangi sonucun göstergesidir?",
+      "secenekler": {
+        "a": "İtilaf Devletleri arasındaki görüş birliğinin arttığının",
+        "b": "Fransa'nın Türk devletini resmen tanıdığının",
+        "c": "Güney sınırının henüz çizilmediğinin"
+      },
+      "dogru": "b",
+      "median_time_s": 50,
+      "ipucu": "Antlaşmalar, taraflar arasında hukuki bir tanınma sağlar.",
+      "id": "s08.inkilap.u03.k03.orta.2",
+      "kaynak": "YZ taslağı (kazanım: İTA.8.3.3)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Mustafa Kemal'in 'Ordular, ilk hedefiniz Akdeniz'dir, ileri!' emrini vermesi, Türk ordusunun o anki durumu hakkında ne söylenmesine imkân verir?",
+      "secenekler": {
+        "a": "Savunma aşamasından taarruz aşamasına geçildiğinin",
+        "b": "Düşmanın denize dökülerek savaşı hemen bitirdiğinin",
+        "c": "Savaşın henüz diplomatik yollarla çözülmeye çalışıldığının"
+      },
+      "dogru": "a",
+      "median_time_s": 40,
+      "ipucu": "Taarruz, karşı tarafa saldırı başlatılan aktif bir aşamadır.",
+      "id": "s08.inkilap.u03.k03.orta.3",
+      "kaynak": "YZ taslağı (kazanım: İTA.8.3.3)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Millî Mücadele döneminde Batı Cephesi'nde Yunanlılara karşı kazanılan ilk askerî başarı hangisidir?",
+      "secenekler": {
+        "a": "Birinci İnönü Muharebesi",
+        "b": "Büyük Taarruz",
+        "c": "Sakarya Meydan Muharebesi"
+      },
+      "dogru": "a",
+      "median_time_s": 20,
+      "ipucu": "Düzenli ordunun ilk sınavıdır.",
+      "id": "s08.inkilap.u03.k03.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: İTA.8.3.3)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Millî Mücadele'de diplomatik alanda elde edilen başarılar neyi ifade eder?",
+      "secenekler": {
+        "a": "Sadece savaşarak kazanmayı",
+        "b": "Antlaşmalar yoluyla haklarını korumayı",
+        "c": "Başka devletlerin emrine girmeyi"
+      },
+      "dogru": "b",
+      "median_time_s": 25,
+      "ipucu": "Diplomasi, devletler arası görüşme ve antlaşma sürecidir.",
+      "id": "s08.inkilap.u03.k03.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: İTA.8.3.3)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.inkilap.u03.k03",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:12:12.412412+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: İTA.8.3.3)",
+  "video": null
+}

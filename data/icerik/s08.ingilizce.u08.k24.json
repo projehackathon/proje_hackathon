@@ -1,0 +1,84 @@
+{
+  "ozet": "Gelecekte ulaşım dünyası, teknolojinin gelişimiyle bugünden çok daha farklı bir hale gelecektir. Kendi kendine giden araçlar ve uçan taşıtlar gibi yenilikler, günlük hayatımızı kolaylaştırmak için tasarlanmaktadır. Bu teknolojiler sayesinde trafik sorunlarının azalması ve seyahatlerin daha güvenli olması hedeflenmektedir. Örneğin, gelecekte bir okula gitmek için otonom bir araca binip sadece gitmek istediğimiz yeri söylememiz yeterli olacaktır. Ancak bu teknolojileri tartışırken, sadece hızlı ulaşıma odaklanmak bir yanlıştır; aynı zamanda çevre dostu olup olmadıklarını ve güvenlik standartlarını da değerlendirmeliyiz. Teknolojiyi sadece hayal etmek değil, onu nasıl daha iyi kullanabileceğimizi düşünmek geleceği inşa etmemize yardımcı olur.",
+  "sorular": [
+    {
+      "soru": "If you are traveling in a self-driving car in the future, which action would be unnecessary compared to driving a current car?",
+      "secenekler": {
+        "a": "Deciding on the destination",
+        "b": "Steering the wheel manually",
+        "c": "Fastening your seatbelt"
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Self-driving cars control themselves, so you don't need to do the physical task of driving.",
+      "id": "s08.ingilizce.u08.k24.orta.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.8.S6)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Why might flying vehicles be a better solution for cities in the future than the cars we use today?",
+      "secenekler": {
+        "a": "Because they will require more parking space",
+        "b": "Because they will be cheaper than walking",
+        "c": "Because they can bypass traffic jams on the ground"
+      },
+      "dogru": "c",
+      "median_time_s": 50,
+      "ipucu": "Think about where the traffic congestion usually happens.",
+      "id": "s08.ingilizce.u08.k24.orta.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.8.S6)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Imagine a world with only fully automated transport. What is the most likely positive effect on individual lives?",
+      "secenekler": {
+        "a": "People will have more time to read or rest while commuting",
+        "b": "Everyone will be required to get a professional driving license",
+        "c": "Travel times will be exactly the same for every distance"
+      },
+      "dogru": "a",
+      "median_time_s": 55,
+      "ipucu": "If the car drives itself, what can you do with your hands and eyes instead of focusing on the road?",
+      "id": "s08.ingilizce.u08.k24.orta.3",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.8.S6)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Which of the following is a type of transportation mentioned in the topic of future technology?",
+      "secenekler": {
+        "a": "Flying vehicles",
+        "b": "Ancient wooden ships",
+        "c": "Animal-drawn carriages"
+      },
+      "dogru": "a",
+      "median_time_s": 20,
+      "ipucu": "Look for a vehicle that moves in the air.",
+      "id": "s08.ingilizce.u08.k24.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.8.S6)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "What does 'self-driving' mean in the context of future cars?",
+      "secenekler": {
+        "a": "The car is driven by a professional pilot",
+        "b": "The car operates without a human driver",
+        "c": "The car is powered by human energy"
+      },
+      "dogru": "b",
+      "median_time_s": 25,
+      "ipucu": "The prefix 'self' means it does it by itself.",
+      "id": "s08.ingilizce.u08.k24.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.8.S6)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.ingilizce.u08.k24",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:11:11.213875+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: ENG.8.8.S6)",
+  "video": null
+}

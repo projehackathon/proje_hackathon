@@ -1,0 +1,84 @@
+{
+  "ozet": "Gelecekte ulaşım teknolojileri, bilim kurgu filmlerinden çıkıp günlük yaşamımızın bir parçası haline gelmektedir. Özellikle otonom araçlar ve uçan taşıtlar, ulaşımı daha hızlı ve güvenli kılmayı hedeflemektedir. Bu teknolojiler sayesinde trafik kazalarının azalması ve şehir içi ulaşımın kolaylaşması beklenmektedir. Örneğin, trafikte vakit kaybetmek yerine kendi kendine giden bir araçta kitap okuyarak seyahat etmek artık mümkün olmaktadır. Sık yapılan bir yanlış ise, bu araçların hiçbir şekilde hata yapmayacağına inanmaktır; bu sistemler yazılım ve sensörlerle çalışır. Geleceği planlarken teknolojinin sunduğu imkanları, güvenlik ve çevre bilinciyle harmanlamalıyız.",
+  "sorular": [
+    {
+      "soru": "Ayşe gelecekte trafiğin tamamen ortadan kalkacağını ve herkesin uçan araçlar kullanacağını hayal etmektedir. Bu durum için hangi yorum en mantıklıdır?",
+      "secenekler": {
+        "a": "Uçan araçlar sayesinde trafik sorunu tamamen yok olur.",
+        "b": "Gelecekteki ulaşım sistemleri daha hızlı ve verimli olabilir.",
+        "c": "Otonom araçlar uçan araçlardan daha yavaştır."
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Metin içerisinde ulaşımın gelecekte daha kolay ve hızlı olacağına dair vurguya odaklan.",
+      "id": "s08.ingilizce.u08.k04.orta.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.8.L4)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Kendi kendine giden bir araçta (self-driving car) bulunan bir yolcunun, manuel sürüş yapan bir araca göre en büyük avantajı nedir?",
+      "secenekler": {
+        "a": "Aracı kullanmak zorunda olmadığı için zamanını başka işlere ayırabilir.",
+        "b": "Kendi kendine giden araçlar her zaman manuel araçlardan daha hızlıdır.",
+        "c": "Bu araçlar uçabildiği için trafik lambalarına ihtiyaç duymazlar."
+      },
+      "dogru": "a",
+      "median_time_s": 40,
+      "ipucu": "Otonom sürüş teknolojisinin sürücünün üzerindeki yükü nasıl hafiflettiğini düşün.",
+      "id": "s08.ingilizce.u08.k04.orta.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.8.L4)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Gelecekteki ulaşım araçları hakkındaki düşüncelerini paylaşan bir öğrencinin, 'Bu araçlar hayatımızı kolaylaştıracak ama çevreye olan etkilerini de düşünmeliyiz' demesi neyi gösterir?",
+      "secenekler": {
+        "a": "Sadece hıza odaklandığını.",
+        "b": "Teknolojiyi eleştirerek reddettiğini.",
+        "c": "Sorumlu bir bakış açısıyla geleceği değerlendirdiğini."
+      },
+      "dogru": "c",
+      "median_time_s": 50,
+      "ipucu": "Öğrencinin hem kolaylığı hem de çevreyi bir arada değerlendirmesi olumlu bir farkındalıktır.",
+      "id": "s08.ingilizce.u08.k04.orta.3",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.8.L4)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Kendi kendine giden araçlar için kullanılan terim aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "a": "Self-driving cars",
+        "b": "Traditional buses",
+        "c": "Old trains"
+      },
+      "dogru": "a",
+      "median_time_s": 20,
+      "ipucu": "Cümlenin başında verilen 'kendi kendine' ifadesinin İngilizce karşılığına bak.",
+      "id": "s08.ingilizce.u08.k04.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.8.L4)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Gelecekte ulaşımda kullanılması beklenen, trafikte vakit kaybetmemeyi sağlayan teknolojik araç türü hangisidir?",
+      "secenekler": {
+        "a": "At arabaları",
+        "b": "Uçan taşıtlar",
+        "c": "Bisikletler"
+      },
+      "dogru": "b",
+      "median_time_s": 15,
+      "ipucu": "Ulaşım teknolojilerindeki en popüler gelecek hayali olan taşıt türünü hatırla.",
+      "id": "s08.ingilizce.u08.k04.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.8.L4)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.ingilizce.u08.k04",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:09:04.049479+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: ENG.8.8.L4)",
+  "video": null
+}

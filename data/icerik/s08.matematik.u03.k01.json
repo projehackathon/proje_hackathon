@@ -1,0 +1,84 @@
+{
+  "ozet": "Üçgenlerde kenar uzunlukları ile bu kenarların karşısındaki açıların ölçüleri arasında doğrudan bir ilişki vardır. Geometride bir üçgende büyük açı karşısında her zaman daha uzun bir kenar bulunur. Örneğin, iç açıları 50, 60 ve 70 derece olan bir üçgende, 70 derecelik açının karşısındaki kenar en uzun kenardır. Teknolojik araçlar kullanarak farklı üçgen modelleri oluşturduğunuzda bu kuralın her zaman değişmez olduğunu gözlemleyebilirsiniz. Sık yapılan bir yanlış ise, sadece görseldeki şekle bakarak kenarları tahmin etmektir; oysa matematiksel olarak kesinlik için açı değerleri bilinmelidir. Bu kurallar, mimarideki çatılardan pusula tasarımlarına kadar birçok alanda karşımıza çıkar. Geometrik yazılımlar sayesinde bu değişkenleri anlık olarak değiştirip üçgenin nasıl esnediğini inceleyebiliriz.",
+  "sorular": [
+    {
+      "soru": "Bir parkta kurulan üçgen şeklindeki oyun çadırının iç açıları 40, 70 ve 70 derecedir. Hangi kenarların uzunlukları birbirine eşittir?",
+      "secenekler": {
+        "a": "En küçük iki açının karşısındaki kenarlar",
+        "b": "En büyük iki açının karşısındaki kenarlar",
+        "c": "Tüm kenarlar birbirinden farklıdır"
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Eşit açılar, her zaman eşit uzunluktaki kenarları görür.",
+      "id": "s08.matematik.u03.k01.orta.1",
+      "kaynak": "YZ taslağı (kazanım: MAT.8.3.1)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir teknoloji yazılımında bir üçgenin A açısını 80 dereceden 100 dereceye çıkardığımızda, bu açının karşısındaki kenar için ne söylenebilir?",
+      "secenekler": {
+        "a": "Kenar uzunluğu kısalır",
+        "b": "Kenar uzunluğu uzar",
+        "c": "Kenar uzunluğu değişmez"
+      },
+      "dogru": "b",
+      "median_time_s": 50,
+      "ipucu": "Açının büyümesi, karşısındaki kenarın gerilerek uzamasını sağlar.",
+      "id": "s08.matematik.u03.k01.orta.2",
+      "kaynak": "YZ taslağı (kazanım: MAT.8.3.1)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Kenar uzunlukları 5 cm, 7 cm ve 9 cm olan bir üçgende, 5 cm'lik kenarın karşısındaki açı için hangisi doğrudur?",
+      "secenekler": {
+        "a": "En büyük açıdır",
+        "b": "Orta büyüklükteki açıdır",
+        "c": "En küçük açıdır"
+      },
+      "dogru": "c",
+      "median_time_s": 40,
+      "ipucu": "En kısa kenar, üçgenin en küçük açısının karşısında yer alır.",
+      "id": "s08.matematik.u03.k01.orta.3",
+      "kaynak": "YZ taslağı (kazanım: MAT.8.3.1)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Bir üçgende en büyük açının karşısında hangi kenar bulunur?",
+      "secenekler": {
+        "a": "En kısa kenar",
+        "b": "En uzun kenar",
+        "c": "Orta uzunluktaki kenar"
+      },
+      "dogru": "b",
+      "median_time_s": 20,
+      "ipucu": "Açı büyüdükçe karşısındaki kenar da büyür.",
+      "id": "s08.matematik.u03.k01.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: MAT.8.3.1)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "İç açıları 30, 60 ve 90 derece olan bir dik üçgende en küçük açı hangisidir?",
+      "secenekler": {
+        "a": "30 derece",
+        "b": "60 derece",
+        "c": "90 derece"
+      },
+      "dogru": "a",
+      "median_time_s": 15,
+      "ipucu": "Verilen sayılardan en küçük olanı belirleyiniz.",
+      "id": "s08.matematik.u03.k01.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: MAT.8.3.1)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.matematik.u03.k01",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:13:19.011326+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: MAT.8.3.1)",
+  "video": null
+}

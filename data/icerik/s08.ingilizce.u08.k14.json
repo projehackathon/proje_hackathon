@@ -1,0 +1,84 @@
+{
+  "ozet": "Gelecekte yaşam ve uzaydaki potansiyel medeniyetler, bilim kurgu ile gerçeğin kesiştiği heyecan verici bir alandır. Geleceğin teknolojileri denildiğinde, özellikle otonom araçlar ve uçan taşıtlar sayesinde ulaşımın nasıl dönüşeceği ön plana çıkar. Örneğin, trafik sıkışıklığına çözüm olarak tasarlanan uçan hava taksileri, şehir içi seyahat sürelerini dakikalara indirebilir. Birçok kişi gelecekteki teknolojilerin sihirli bir şekilde kendiliğinden mükemmel çalışacağını düşünür, ancak unutulmamalıdır ki her yeni teknoloji beraberinde güvenlik ve altyapı düzenlemeleri gerektirir. Sürücüsüz otomobillerin yaygınlaşması, sadece bir lüks değil, insan hatalarından kaynaklanan trafik kazalarını azaltma hedefi taşıyan bir güvenlik adımıdır. Ulaşımın geleceği, sürdürülebilirlik ve hız ilkeleri üzerine inşa edilmektedir.",
+  "sorular": [
+    {
+      "soru": "Imagine a world where people use flying vehicles for daily commutes. If these vehicles are fully automated to avoid air traffic collisions, what is the most logical outcome?",
+      "secenekler": {
+        "a": "People will have to learn how to pilot planes to go to work.",
+        "b": "Traveling will become safer and much faster than driving cars.",
+        "c": "Flying vehicles will replace public transportation completely."
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Think about the benefits of automation and avoiding road traffic.",
+      "id": "s08.ingilizce.u08.k14.orta.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.8.W3)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Self-driving cars use sensors and artificial intelligence to navigate roads. If a city replaces all manual cars with self-driving ones, what happens to the traffic flow?",
+      "secenekler": {
+        "a": "Traffic jams will increase because computers cannot think like humans.",
+        "b": "The number of road accidents will decrease due to the removal of human error.",
+        "c": "Drivers will need to take more training courses to use the roads."
+      },
+      "dogru": "b",
+      "median_time_s": 40,
+      "ipucu": "Consider the main advantage of machines over human reactions.",
+      "id": "s08.ingilizce.u08.k14.orta.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.8.W3)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Many scientists believe space travel will become common in the future. If private space companies make space tourism affordable, what will be the primary effect on our society?",
+      "secenekler": {
+        "a": "We will have to live on Mars within a few months.",
+        "b": "Space travel will transform from an scientific experiment into a global industry.",
+        "c": "Earth will no longer be the primary home for humanity."
+      },
+      "dogru": "b",
+      "median_time_s": 50,
+      "ipucu": "Focus on how accessibility changes the purpose of a technology.",
+      "id": "s08.ingilizce.u08.k14.orta.3",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.8.W3)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Which of these is a vehicle that we might use in the future to travel above the ground?",
+      "secenekler": {
+        "a": "Flying cars",
+        "b": "Steam trains",
+        "c": "Horse carriages"
+      },
+      "dogru": "a",
+      "median_time_s": 15,
+      "ipucu": "Look for a vehicle designed for the air.",
+      "id": "s08.ingilizce.u08.k14.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.8.W3)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "What is the main feature of a 'self-driving' car?",
+      "secenekler": {
+        "a": "It needs a pilot all the time.",
+        "b": "It moves without a human driver.",
+        "c": "It only works on water."
+      },
+      "dogru": "b",
+      "median_time_s": 15,
+      "ipucu": "Think about the prefix 'self' and what it means for the operation of the car.",
+      "id": "s08.ingilizce.u08.k14.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.8.W3)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.ingilizce.u08.k14",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:09:16.133571+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: ENG.8.8.W3)",
+  "video": null
+}

@@ -1,0 +1,84 @@
+{
+  "ozet": "Konuşmasını zenginleştirmek, seçtiğimiz kelimelerin sadece doğru değil, aynı zamanda etkileyici ve anlam derinliği taşımasıdır. Örneğin, sıradan bir durumdan bahsederken 'güzel' yerine 'büyüleyici' veya 'etkileyici' kelimelerini tercih etmek, dinleyicinin zihninde daha canlı bir resim çizer. Kelime hazinemizi geliştirmek için kitap okumak, deyimler ve atasözlerinden faydalanmak, konuşmamızın kalitesini artırır. Ancak, günlük dilde yer alan argoları veya anlamını tam bilmediğimiz yabancı kökenli kelimeleri kullanmak, anlatımı zayıflatan en yaygın yanlışlardandır. Gerçek bir zenginlik, kelimelerin yerli yerinde ve anlam bütünlüğü içinde kullanılmasından geçer. Sözcük dağarcığı geniş olan bir kişi, kendini çok daha özgün ve net ifade edebilir.",
+  "sorular": [
+    {
+      "soru": "Bir arkadaşınız size dün gittiği bir doğa yürüyüşünü anlatırken 'Her yer çok değişikti.' diyor. Onun bu cümlesini daha zengin ve betimleyici bir hale getirmek isterseniz hangi ifadeyi kullanması en doğru olur?",
+      "secenekler": {
+        "a": "Her yer hayal gücümü zorlayan gizemli detaylarla doluydu.",
+        "b": "Her yer bugün çok farklı görünüyordu.",
+        "c": "Her yer oldukça tuhaf bir görünüme sahipti."
+      },
+      "dogru": "a",
+      "median_time_s": 45,
+      "ipucu": "Cümlenin dinleyicide görsel bir etki bırakmasını ve daha estetik olmasını sağlayan ifadeyi seçin.",
+      "id": "s08.turkce.u06.k20.orta.1",
+      "kaynak": "YZ taslağı (kazanım: T.K.8.21)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir münazarada 'Bence bu fikir yanlış.' demek yerine daha ikna edici ve zengin bir anlatım kullanmak isteyen öğrenci hangisini seçmelidir?",
+      "secenekler": {
+        "a": "Bence bu fikir saçma ve üzerinde durulmamalı.",
+        "b": "Söylediğiniz görüşün temellerini mevcut verilerle desteklemek zor görünüyor.",
+        "c": "Bu fikrin doğru olmadığını hemen anlayabiliyorum."
+      },
+      "dogru": "b",
+      "median_time_s": 50,
+      "ipucu": "Daha nezaketli, eleştirel düşünmeye dayalı ve kelime çeşitliliği yüksek seçeneği bulun.",
+      "id": "s08.turkce.u06.k20.orta.2",
+      "kaynak": "YZ taslağı (kazanım: T.K.8.21)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Aşağıdaki ifadelerden hangisi, bir yazarın 'etkileyici bir anlatım' sergilemek için söz varlığını zengin kullandığını kanıtlar?",
+      "secenekler": {
+        "a": "Kısa ve tek düze cümleler kurarak herkesin anlayacağı bir dil benimsemesi.",
+        "b": "Olayın duygusunu izleyiciye hissettirecek mecazlı söyleyişlerden ve sıfatlardan yararlanması.",
+        "c": "Sürekli olarak günlük hayatta kullanılan en basit fiil kalıplarını tekrar etmesi."
+      },
+      "dogru": "b",
+      "median_time_s": 40,
+      "ipucu": "Anlatımı zenginleştirmek, ifadeye derinlik ve renk katmakla ilgilidir.",
+      "id": "s08.turkce.u06.k20.orta.3",
+      "kaynak": "YZ taslağı (kazanım: T.K.8.21)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Aşağıdakilerden hangisi 'konuşmayı zenginleştirmek' için yapılan doğru bir davranıştır?",
+      "secenekler": {
+        "a": "Deyim ve atasözlerini anlamlarına uygun şekilde kullanmak.",
+        "b": "Bir konuşmada aynı kelimeyi sürekli tekrarlamak.",
+        "c": "Anlamını bilmediğimiz kelimeleri gelişigüzel konuşmaya eklemek."
+      },
+      "dogru": "a",
+      "median_time_s": 20,
+      "ipucu": "Dil bilgisi ve söz varlığı kullanımı için en yapıcı yöntemi hatırlayın.",
+      "id": "s08.turkce.u06.k20.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: T.K.8.21)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Kelimelerin duygusal ve görsel değerini artırarak konuşmaya 'zenginlik' katan unsurlar nelerdir?",
+      "secenekler": {
+        "a": "Sadece yabancı dilden gelen kelimeler.",
+        "b": "Deyimler, benzetmeler ve zıt anlamlı kelimelerin kullanımı.",
+        "c": "Cümlelerin mümkün olduğunca kısa ve devrik olması."
+      },
+      "dogru": "b",
+      "median_time_s": 25,
+      "ipucu": "Dilin görselleştirilmesini ve etkileyiciliğini sağlayan anlatım biçimlerini düşünün.",
+      "id": "s08.turkce.u06.k20.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: T.K.8.21)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.turkce.u06.k20",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:39:13.197292+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: T.K.8.21)",
+  "video": null
+}

@@ -1,0 +1,84 @@
+{
+  "ozet": "Şehirde veya kırsal alanda yaşamak, sosyal hayatımızı ve günlük rutinlerimizi doğrudan etkileyen önemli bir tercihtir. Şehir hayatı, kolay ulaşım ve zengin spor aktiviteleri gibi imkanlar sunarken, kırsal yaşam daha sakin ve doğal bir ortam vaat eder. Örneğin, bir şehirli olarak sinema veya büyük spor komplekslerine yürüyerek gidebilirsiniz, ancak kırsalda yaşayanlar daha çok doğa yürüyüşlerine vakit ayırır. Bu konular hakkında konuşurken genellikle 'artı' (pros) ve 'eksi' (cons) yönlerini karşılaştırmalı olarak ifade etmelisiniz. Öğrencilerin sıkça yaptığı bir yanlış ise sadece 'I like city' demekle yetinip, bunun nedenini veya karşılaştırmasını yapmamaktır. Oysa 'I prefer city life because it offers more social activities' gibi cümleler kurmak, kendinizi çok daha akıcı ve anlamlı bir şekilde ifade etmenizi sağlar. Bu ünitede amaç, günlük yaşamın bu farklılıklarını İngilizce kelimelerle detaylandırarak akıcı bir şekilde anlatabilmektir.",
+  "sorular": [
+    {
+      "soru": "Seda, 'I prefer living in a village because it is peaceful and quiet, but I cannot find big stadiums to watch matches there,' diyor. Seda'nın bu ifadesinden yola çıkarak aşağıdakilerden hangisine ulaşılabilir?",
+      "secenekler": {
+        "a": "Seda şehir hayatının daha gürültülü olduğunu savunuyor.",
+        "b": "Seda köyde yaşamaktan hiç mutlu değil.",
+        "c": "Seda kırsal yaşamın avantaj ve dezavantajlarını birlikte değerlendiriyor."
+      },
+      "dogru": "c",
+      "median_time_s": 45,
+      "ipucu": "Cümledeki 'but' bağlacına ve Seda'nın hem sevdiği hem de eksik bulduğu yönlere dikkat et.",
+      "id": "s08.ingilizce.u05.k19.orta.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.5.S1)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir arkadaşınız 'Living in a city is tiring due to traffic jams, but I love the social events,' diyor. Arkadaşınızın bu cümlesindeki ana fikir nedir?",
+      "secenekler": {
+        "a": "Trafik yüzünden şehri terk etmek istiyor.",
+        "b": "Şehrin sosyal imkanlarını, trafik dezavantajına rağmen seviyor.",
+        "c": "Sosyal etkinliklerin trafiği azalttığını düşünüyor."
+      },
+      "dogru": "b",
+      "median_time_s": 40,
+      "ipucu": "Cümlenin başındaki şikayet ile 'I love' dediği kısım arasındaki ilişkiyi kur.",
+      "id": "s08.ingilizce.u05.k19.orta.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.5.S1)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Spor aktiviteleri açısından kırsal ve şehir hayatını kıyaslarsak hangisi en mantıklı çıkarımdır?",
+      "secenekler": {
+        "a": "Kırsal alanlar her türlü profesyonel spor için şehirden daha uygundur.",
+        "b": "Şehirlerde büyük spor kompleksleri ve sosyal etkinliklere ulaşım daha kolaydır.",
+        "c": "İnsanlar sadece köyde spor yapabilir, şehirde bu mümkün değildir."
+      },
+      "dogru": "b",
+      "median_time_s": 35,
+      "ipucu": "Şehirlerdeki altyapı imkanları ile köylerdeki imkanları karşılaştır.",
+      "id": "s08.ingilizce.u05.k19.orta.3",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.5.S1)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Hangi seçenek şehir yaşamının bir 'avantajı' (pro) olabilir?",
+      "secenekler": {
+        "a": "Yoğun trafik",
+        "b": "Pek çok sosyal ve kültürel etkinlik",
+        "c": "Hava kirliliği"
+      },
+      "dogru": "b",
+      "median_time_s": 20,
+      "ipucu": "Şehirde vakit geçirirken eğlenmek için neler yapabileceğini düşün.",
+      "id": "s08.ingilizce.u05.k19.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.5.S1)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Aşağıdakilerden hangisi kırsal bir bölgenin (village) belirgin bir özelliğidir?",
+      "secenekler": {
+        "a": "Gökdelenler ve alışveriş merkezleri",
+        "b": "Hızlı ve karmaşık bir ulaşım ağı",
+        "c": "Sessiz, sakin ve doğa ile iç içe bir ortam"
+      },
+      "dogru": "c",
+      "median_time_s": 15,
+      "ipucu": "Köy hayatının şehir hayatından en temel farkını hatırla.",
+      "id": "s08.ingilizce.u05.k19.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.5.S1)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.ingilizce.u05.k19",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:03:08.087967+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: ENG.8.5.S1)",
+  "video": null
+}

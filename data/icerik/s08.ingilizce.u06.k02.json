@@ -1,0 +1,84 @@
+{
+  "ozet": "Dünya üzerindeki farklı kültürler, beslenme alışkanlıkları ve yemek pişirme teknikleri üzerinden birbirleriyle etkileşim kurar. Yemek kültürü, bir toplumun coğrafi özelliklerini, geleneklerini ve yaşam tarzını yansıtan en önemli unsurlardan biridir. Örneğin, Akdeniz ülkelerinde sebze ve zeytinyağı odaklı yemekler tercih edilirken, bazı Asya mutfaklarında baharat kullanımı ve kızartma teknikleri ön plana çıkar. Bir yemeğin sunumu ve içeriği, o milletin değerleri hakkında önemli ipuçları verir. İnsanların damak tadı, dünyanın çeşitli yerlerinde yetişen ürünlere göre şekillenir. Ancak, birçok kişi tüm kültürlerin yemek alışkanlıklarının birbirinin aynısı olduğunu varsayma hatasına düşer. Oysa her toplumun kendi özgün mutfak kimliği vardır ve bu çeşitlilik dünya kültürünü zenginleştirir.",
+  "sorular": [
+    {
+      "soru": "Ayşe, Japonya'daki bir arkadaşını ziyaret ettiğinde masada çatal yerine 'chopsticks' (çubuklar) kullanıldığını ve pirinç bazlı yemeklerin çok yaygın olduğunu gördü. Buna göre aşağıdakilerden hangisi Ayşe'nin gözlemiyle doğrudan ilgilidir?",
+      "secenekler": {
+        "a": "Japon mutfağında deniz ürünlerinin yeri yoktur.",
+        "b": "Yemek yeme araçları ve içerik kültürün bir parçasıdır.",
+        "c": "Tüm dünyada insanlar aynı pişirme tekniklerini kullanır."
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Kültürel farklılıkların günlük hayattaki yansımalarını düşün.",
+      "id": "s08.ingilizce.u06.k02.orta.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.6.L2)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir turist rehberi, 'Meksika'da çok acı biber kullanımı yaygındır ancak Kuzey Avrupa mutfağında daha az baharatlı, haşlama ağırlıklı yemekler tercih edilir' diyor. Bu ifadeden yola çıkarak aşağıdakilerden hangisine ulaşılabilir?",
+      "secenekler": {
+        "a": "İklim ve coğrafya, insanların yemek tercihlerini etkiler.",
+        "b": "Dünyadaki tüm mutfaklar birbirinin aynısıdır.",
+        "c": "Sadece tatlılar kültürleri birbirinden ayırır."
+      },
+      "dogru": "a",
+      "median_time_s": 40,
+      "ipucu": "Coğrafi bölge ile beslenme alışkanlığı arasındaki ilişkiye odaklan.",
+      "id": "s08.ingilizce.u06.k02.orta.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.6.L2)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "İtalyan mutfağında 'pizza' ve 'makarna' gibi hamur işleri temel gıda iken, bazı Afrika ülkelerinde 'couscous' gibi tahıl ürünleri ön plandadır. Bu durum bize neyi kanıtlar?",
+      "secenekler": {
+        "a": "Kültürlerin sadece görsel sanatlar aracılığıyla tanınabileceğini.",
+        "b": "Yemek kültürlerinin o bölgedeki yerel ürünlere dayandığını.",
+        "c": "Dünyadaki herkesin aynı malzemeleri tükettiğini."
+      },
+      "dogru": "b",
+      "median_time_s": 50,
+      "ipucu": "Yerel tarım ürünlerinin mutfak üzerindeki etkisini hatırla.",
+      "id": "s08.ingilizce.u06.k02.orta.3",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.6.L2)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Hangi kavram, bir toplumun geleneksel yemeklerini ve onları hazırlama yöntemlerini ifade eder?",
+      "secenekler": {
+        "a": "Kültürel mutfak",
+        "b": "Spor kültürü",
+        "c": "İklim değişikliği"
+      },
+      "dogru": "a",
+      "median_time_s": 20,
+      "ipucu": "Soru, yemekle ilgili olanı bulmanı istiyor.",
+      "id": "s08.ingilizce.u06.k02.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.6.L2)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Farklı ülkelerdeki insanların farklı yemekleri tercih etmesine ne ad verilir?",
+      "secenekler": {
+        "a": "Küresel benzerlik",
+        "b": "Kültürel çeşitlilik",
+        "c": "Tek tip yaşam"
+      },
+      "dogru": "b",
+      "median_time_s": 20,
+      "ipucu": "Çeşitlilik, farklılıkların bir arada olması demektir.",
+      "id": "s08.ingilizce.u06.k02.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.6.L2)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.ingilizce.u06.k02",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:04:05.241010+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: ENG.8.6.L2)",
+  "video": null
+}

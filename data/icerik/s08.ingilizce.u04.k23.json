@@ -1,0 +1,84 @@
+{
+  "ozet": "Aile yaşamı ve ev hayatı, bireylerin birbirleriyle kurdukları ilişkileri, paylaşılan sorumlulukları ve günlük ev düzenini kapsayan temel bir kavramdır. Örneğin, akşam yemeği hazırlamak veya odasını düzenli tutmak gibi yardımlaşma içeren davranışlar, sağlıklı bir aile ortamının oluşmasına yardımcı olur. Bu konuda sık yapılan bir yanlış ise, tüm ev işlerinin sadece bir kişiye yüklenmesidir; oysa uyumlu bir ailede sorumluluklar adil bir şekilde paylaşılmalıdır. Ev içindeki sorunları çözmek için dürüstçe konuşmak ve birbirini dinlemek en etkili yöntemdir. Farklı yaşam tarzlarına ve ev tiplerine saygı duymak da bu eğitimin ayrılmaz bir parçasıdır. Aile içi iletişimde net olmak ve nazik bir dil kullanmak, huzurlu bir yaşamın anahtarıdır.",
+  "sorular": [
+    {
+      "soru": "Ayşe ve kardeşi ev işlerini bölüşürken bir sorun yaşamaktadır. Ayşe, kardeşinin odasını toplamasına yardım etmesini ister, ancak kardeşi ders çalıştığını söyler. Bu durumda sağlıklı bir çözüm yolu hangisidir?",
+      "secenekler": {
+        "a": "Kardeşini görmezden gelmek ve küsmek.",
+        "b": "Ortak bir zaman dilimi belirlemek için sakin bir şekilde konuşmak.",
+        "c": "Annesine şikayet ederek kardeşinin cezalandırılmasını istemek."
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "İletişim ve uzlaşma, aile içi sorunları çözmenin en iyi yoludur.",
+      "id": "s08.ingilizce.u04.k23.orta.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.4.S5)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Modern bir apartman dairesi ile bahçeli müstakil bir ev karşılaştırıldığında, hangisi aile yaşam tarzı üzerinde doğrudan bir etkiye sahip olan en temel farktır?",
+      "secenekler": {
+        "a": "Evlerin rengi ve dekorasyonu.",
+        "b": "Kullanım alanı ve ortak alanların (bahçe, balkon gibi) paylaşımı.",
+        "c": "Evin şehrin hangi tarafında bulunduğu."
+      },
+      "dogru": "b",
+      "median_time_s": 50,
+      "ipucu": "Fiziksel alan, günlük alışkanlıklarımızı ve evdeki hareketliliğimizi belirler.",
+      "id": "s08.ingilizce.u04.k23.orta.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.4.S5)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir ailede görev dağılımı yapılırken 'herkesin kendi yeteneklerine göre bir iş alması' neden önemlidir?",
+      "secenekler": {
+        "a": "Daha az iş yapmak için bahane üretmek.",
+        "b": "Bireylerin motivasyonunu ve sorumluluk bilincini artırmak.",
+        "c": "Evdeki tüm işleri bir kişinin yapmasını sağlamak."
+      },
+      "dogru": "b",
+      "median_time_s": 40,
+      "ipucu": "Sorumlulukları verimli paylaştırmak, aile içi uyumu güçlendirir.",
+      "id": "s08.ingilizce.u04.k23.orta.3",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.4.S5)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Aile içinde huzurlu bir yaşam sürmek için yapılması gereken en temel davranış nedir?",
+      "secenekler": {
+        "a": "Birbirine karşı nazik ve saygılı olmak.",
+        "b": "Sadece kendi istediğini yapmak.",
+        "c": "Ev işlerini hiç yapmamak."
+      },
+      "dogru": "a",
+      "median_time_s": 20,
+      "ipucu": "Saygı, sevginin ilk adımıdır.",
+      "id": "s08.ingilizce.u04.k23.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.4.S5)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Aşağıdakilerden hangisi bir ev işi veya aile içi sorumluluk örneğidir?",
+      "secenekler": {
+        "a": "Televizyon izlemek.",
+        "b": "Sofrayı kurmaya yardım etmek.",
+        "c": "Uyuyup dinlenmek."
+      },
+      "dogru": "b",
+      "median_time_s": 15,
+      "ipucu": "Sorumluluk, başkasına fayda sağlayan bir katkıdır.",
+      "id": "s08.ingilizce.u04.k23.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.4.S5)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.ingilizce.u04.k23",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:01:04.369987+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: ENG.8.4.S5)",
+  "video": null
+}

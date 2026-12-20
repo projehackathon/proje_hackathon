@@ -1,0 +1,84 @@
+{
+  "ozet": "Doğa yaşamı ve küresel sorunlar, gezegenimizin dengesini korumak için anlamamız gereken kritik konulardır. Doğal afetler; deprem, sel veya orman yangınları gibi olaylar sonucunda hem doğayı tahrip eder hem de hayvanların yaşam alanlarını yok eder. Örneğin, bir orman yangını sadece ağaçları değil, orada yaşayan birçok canlıyı da evsiz bırakarak ekosistemi bozar. Küresel sorunlar ise insanların günlük alışkanlıklarının bazen doğrudan sonucu olarak ortaya çıkar. Birçok kişi çevre kirliliğini sadece çöpleri yere atmamakla çözebileceğini düşünür, ancak sorun çok daha kapsamlıdır. Sürdürülebilir bir gelecek için kaynaklarımızı daha bilinçli tüketmemiz gerekir. Doğayı anlamak ve korumak, bizim sorumluluğumuzdadır.",
+  "sorular": [
+    {
+      "soru": "Bir orman yangını sonrasında bölgedeki yaban hayatı ciddi şekilde etkilenir. Buna göre, yangın sonrası ekosistemi yeniden dengelemek için en etkili yol hangisidir?",
+      "secenekler": {
+        "a": "Ormanlık alanı hızlıca inşaata açmak",
+        "b": "Bölgedeki ekosistemi doğal haline bırakıp ağaçlandırmak",
+        "c": "Bölgeye egzotik hayvan türleri getirmek"
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Doğal yaşamın kendi kendine iyileşmesine yardımcı olacak seçenek üzerinde dur.",
+      "id": "s08.ingilizce.u07.k20.orta.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.7.S2)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Küresel ısınmanın deniz seviyelerini yükseltmesi, kıyı şehirlerinde yaşayan canlılar ve insanlar için büyük bir tehdittir. Bu durumu engellemek için atılması gereken öncelikli adım nedir?",
+      "secenekler": {
+        "a": "Daha fazla fosil yakıt kullanarak sanayiyi artırmak",
+        "b": "Karbon ayak izini azaltacak sürdürülebilir enerjiye geçmek",
+        "c": "Deniz kıyısına daha fazla duvar inşa etmek"
+      },
+      "dogru": "b",
+      "median_time_s": 50,
+      "ipucu": "Küresel ısınmanın temel sebebi olan sera gazlarını azaltmayı düşün.",
+      "id": "s08.ingilizce.u07.k20.orta.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.7.S2)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Doğal afetler sırasında hayvanlar evlerini kaybederken, insanlar da gıda ve su kıtlığı çekebilir. Bu iki durum arasındaki ortak payda nedir?",
+      "secenekler": {
+        "a": "Doğal kaynakların zarar görmesi ve kıtlaşması",
+        "b": "Hayvanların insanlardan daha dirençli olması",
+        "c": "Afetlerin sadece şehirlerde etkili olması"
+      },
+      "dogru": "a",
+      "median_time_s": 40,
+      "ipucu": "İki grup için de temel yaşam alanının ve kaynakların kaybına odaklan.",
+      "id": "s08.ingilizce.u07.k20.orta.3",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.7.S2)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Aşağıdakilerden hangisi doğal bir afet örneği değildir?",
+      "secenekler": {
+        "a": "Deprem",
+        "b": "Sel",
+        "c": "Trafik kazası"
+      },
+      "dogru": "c",
+      "median_time_s": 15,
+      "ipucu": "Doğal olayları, insan kaynaklı olaylardan ayır.",
+      "id": "s08.ingilizce.u07.k20.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.7.S2)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Aşağıdakilerden hangisi doğayı korumaya yardımcı olan olumlu bir davranıştır?",
+      "secenekler": {
+        "a": "Suyu gereksiz yere açık bırakmak",
+        "b": "Geri dönüşüm kutularını kullanmak",
+        "c": "Kağıtları israf etmek"
+      },
+      "dogru": "b",
+      "median_time_s": 15,
+      "ipucu": "Çevreyi temiz tutmakla ilgili olan seçeneği seç.",
+      "id": "s08.ingilizce.u07.k20.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.7.S2)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.ingilizce.u07.k20",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:08:04.380265+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: ENG.8.7.S2)",
+  "video": null
+}

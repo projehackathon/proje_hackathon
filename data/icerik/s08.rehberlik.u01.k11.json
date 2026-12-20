@@ -1,0 +1,84 @@
+{
+  "ozet": "Gönüllülük, hiçbir maddi karşılık beklemeden zamanımızı, emeğimizi veya yeteneklerimizi toplum yararına yapılan bir iş için kullanmaktır. Bu çalışmalar, toplumsal bağları güçlendirerek çevremizdeki insanların hayatına dokunmamızı ve sorunların çözümüne katkı sağlamamızı sağlar. Örneğin, okul bahçesindeki atıkları toplamak veya mahalledeki yaşlı bir komşuya alışveriş konusunda destek olmak basit ama değerli bir gönüllülük faaliyetidir. Sadece büyük projelerin gönüllülük sayılacağı düşüncesi bir yanlıştır; aslında her küçük yardım, daha güçlü ve mutlu bir toplum inşa etmenin ilk adımıdır. Gönüllü olan kişi, başkalarına fayda sağlarken kendi empati yeteneğini ve sosyal sorumluluk bilincini de geliştirir. Paylaşmanın ve yardımlaşmanın olduğu bir ortamda, herkesin kendini daha güvende hissettiği bir gelecek kurulur.",
+  "sorular": [
+    {
+      "soru": "Ayşe, okul çıkışında arkadaşlarıyla oyun oynamak yerine, sokak hayvanları için oluşturulan bir barınakta mama dağıtımı yapmaktadır. Ayşe'nin bu davranışı ve amacı düşünüldüğünde, gönüllü çalışmanın en temel faydası aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "a": "Kendi kişisel isteklerini her zaman ön planda tutması",
+        "b": "Toplumsal bir ihtiyaca destek vererek dayanışma sağlaması",
+        "c": "Bunu sadece ödev notu almak için zorunlu hissetmesi"
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Bireysel çıkar yerine toplumsal bir soruna yönelik çabayı analiz et.",
+      "id": "s08.rehberlik.u01.k11.orta.1",
+      "kaynak": "YZ taslağı (kazanım: kod yok)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir grup öğrenci, mahallelerindeki parkta bulunan çöpleri temizlemek için bir kampanya başlatıyor. Bu öğrencilerin amacı sadece çevreyi temizlemek değil, aynı zamanda mahalle halkının çevreyi koruma bilincini artırmaktır. Bu yaklaşım, gönüllü çalışmanın hangi yönünü ortaya koyar?",
+      "secenekler": {
+        "a": "Sadece çevresel temizliğe odaklanan bireysel bir çaba",
+        "b": "Maddi kazanç elde etmeyi hedefleyen bir ticari girişim",
+        "c": "Toplumsal farkındalığı artıran kolektif bir sorumluluk"
+      },
+      "dogru": "c",
+      "median_time_s": 50,
+      "ipucu": "Kişisel çabanın topluma yansıyan etkisini düşün.",
+      "id": "s08.rehberlik.u01.k11.orta.2",
+      "kaynak": "YZ taslağı (kazanım: kod yok)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir gönüllülük projesinde yer alan kişinin, yaptığı işten maddi bir karşılık beklememesi neden önemlidir?",
+      "secenekler": {
+        "a": "Çünkü gönüllülüğün temelinde karşılıksız hizmet ve sosyal fayda bilinci yatar",
+        "b": "Çünkü maddi beklenti olan işlerde başarılı olmak imkansızdır",
+        "c": "Çünkü gönüllü çalışmaların yasal olarak ücretlendirilmesi yasaktır"
+      },
+      "dogru": "a",
+      "median_time_s": 40,
+      "ipucu": "Gönüllülüğün en temel tanımındaki 'karşılıksız' kavramına odaklan.",
+      "id": "s08.rehberlik.u01.k11.orta.3",
+      "kaynak": "YZ taslağı (kazanım: kod yok)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Hiçbir maddi karşılık beklemeden, toplum yararına yapılan çalışmalara ne ad verilir?",
+      "secenekler": {
+        "a": "Gönüllülük",
+        "b": "Ticaret",
+        "c": "Yatırım"
+      },
+      "dogru": "a",
+      "median_time_s": 20,
+      "ipucu": "Kendi isteğiyle, iyilik için yapılan işi hatırla.",
+      "id": "s08.rehberlik.u01.k11.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: kod yok)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Aşağıdakilerden hangisi bir gönüllülük örneği olabilir?",
+      "secenekler": {
+        "a": "Sadece arkadaşınla ders çalışmak",
+        "b": "Bir sivil toplum kuruluşunda ihtiyaç sahiplerine yardım etmek",
+        "c": "Okul eşyalarını sadece kendi temizliğini yapmak için düzenlemek"
+      },
+      "dogru": "b",
+      "median_time_s": 25,
+      "ipucu": "Toplumsal bir fayda sağlayan seçeneği bul.",
+      "id": "s08.rehberlik.u01.k11.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: kod yok)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.rehberlik.u01.k11",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:17:12.437911+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: kod yok)",
+  "video": null
+}

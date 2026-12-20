@@ -1,0 +1,84 @@
+{
+  "ozet": "Sözlü sunum, belirli bir konu hakkında bilgilerin dinleyicilere konuşma yoluyla aktarılması sürecidir. İyi bir sunum yapmak için konuya hakim olmak, beden dilini etkili kullanmak ve göz teması kurmak temel becerilerdir. Örneğin, vatan sevgisi hakkında bir sunum yaparken sadece vatanın sınırlarından değil, ona duyulan aidiyet duygusundan ve toplumsal değerlerden bahsetmek dinleyicilerde derin bir etki bırakır. Konuşma sırasında metni sadece kağıttan okumak, dinleyiciyle kurulan bağı koparan sık yapılan bir yanlıştır. Etkili sunum, metni ezberlemek değil, bilgiyi içselleştirip samimi bir dille paylaşmaktır. Planlı bir hazırlık ve doğru vurgular, sunumun başarısını belirleyen en önemli unsurlardır.",
+  "sorular": [
+    {
+      "soru": "Bir öğrenci, 'Vatan Sevgisi' başlıklı sunumunda sadece metni baştan sona okumuş, dinleyicilerle hiç göz teması kurmamış ve görsellerden yararlanmamıştır. Bu öğrencinin sunumunda eksik olan temel unsurlar nelerdir?",
+      "secenekler": {
+        "a": "Konu seçimi ve bilgi doğruluğu",
+        "b": "Beden dili, etkileşim ve görsel destek kullanımı",
+        "c": "Sunum süresi ve kelime sayısı"
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Sunum sadece konuşmak değil, dinleyiciyle kurulan bağdır.",
+      "id": "s08.turkce.u02.k21.orta.1",
+      "kaynak": "YZ taslağı (kazanım: T.K.8.9)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Vatan sevgisi konulu bir sunumda, sadece 'vatanı sevmeliyiz' demek yerine, 'vatanımıza olan sevgimizi korumak için okulumuzdaki ortak alanları temiz tutmalıyız' demek sunuma ne katar?",
+      "secenekler": {
+        "a": "Sunumun süresini gereksiz yere uzatır.",
+        "b": "Konunun soyut kalmasını engelleyip somut bir sorumluluk bilinci oluşturur.",
+        "c": "Dinleyicilerin konudan uzaklaşmasına neden olur."
+      },
+      "dogru": "b",
+      "median_time_s": 50,
+      "ipucu": "Örnekler, soyut kavramları günlük hayatla birleştirir.",
+      "id": "s08.turkce.u02.k21.orta.2",
+      "kaynak": "YZ taslağı (kazanım: T.K.8.9)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Sözlü sunum hazırlarken, dinleyicilerin ilgisini canlı tutmak için aşağıdakilerden hangisi bir 'sunum stratejisi' olarak kullanılabilir?",
+      "secenekler": {
+        "a": "Konuyla ilgili ilginç bir soru sorarak veya kısa bir anı paylaşarak başlamak",
+        "b": "Sunumun tamamını kağıda yazıp, bir an bile kağıttan başını kaldırmadan okumak",
+        "c": "Konuyla ilgili karmaşık terimleri hiçbir açıklama yapmadan kullanmak"
+      },
+      "dogru": "a",
+      "median_time_s": 40,
+      "ipucu": "Sunumun giriş bölümü dinleyiciyi yakalamak için kritiktir.",
+      "id": "s08.turkce.u02.k21.orta.3",
+      "kaynak": "YZ taslağı (kazanım: T.K.8.9)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Sözlü sunum yapılırken dikkat edilmesi gereken en temel kural aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "a": "Konuyu sadece öğretmenin istediği kadar uzun anlatmak",
+        "b": "Dinleyicilerle göz teması kurmak ve net bir ses tonu kullanmak",
+        "c": "Sunumu mutlaka bir kağıttan okumak"
+      },
+      "dogru": "b",
+      "median_time_s": 25,
+      "ipucu": "İletişim, göz teması ile güçlenir.",
+      "id": "s08.turkce.u02.k21.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: T.K.8.9)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Sözlü sunumun amacı nedir?",
+      "secenekler": {
+        "a": "Sadece yüksek not almayı sağlamak",
+        "b": "Bilgiyi dinleyiciye etkili ve anlaşılır bir şekilde aktarmak",
+        "c": "Sınıf arkadaşları üzerinde otorite kurmak"
+      },
+      "dogru": "b",
+      "median_time_s": 20,
+      "ipucu": "Sunum bir bilgi aktarım aracıdır.",
+      "id": "s08.turkce.u02.k21.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: T.K.8.9)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.turkce.u02.k21",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:26:17.248784+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: T.K.8.9)",
+  "video": null
+}

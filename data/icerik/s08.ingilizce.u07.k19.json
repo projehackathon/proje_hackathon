@@ -1,0 +1,84 @@
+{
+  "ozet": "Doğadaki yaşam, tüm canlıların birbirine bağlı olduğu hassas bir denge üzerine kuruludur. Küresel sorunlar, özellikle doğal afetler, bu dengeyi bozarak hem hayvanların yaşam alanlarını yok etmekte hem de insanların günlük hayatını olumsuz etkilemektedir. Örneğin, şiddetli bir kuraklık hem tarım ürünlerine zarar verir hem de vahşi yaşamın su kaynaklarına ulaşmasını engeller. Doğal afetlerin sadece fiziksel hasarlara yol açtığını düşünmek büyük bir yanlıştır; bu olaylar aslında ekosistemin işleyişini ve canlıların geleceğini de doğrudan tehdit eder. Bilinçli bireyler olarak doğayı korumak ve bu sorunlara karşı duyarlı olmak, gezegenimizin geleceği için hayati önem taşır. Sürdürülebilir bir yaşam için bugün attığımız küçük adımlar yarın büyük değişimler yaratabilir.",
+  "sorular": [
+    {
+      "soru": "Bir doğal afet sonrası bir bölgede hayvanların yiyecek bulmakta zorlandığı gözlemleniyor. Bu durumu en iyi özetleyen ifade nedir?",
+      "secenekler": {
+        "a": "Animals are safe because nature repairs itself quickly.",
+        "b": "Disasters affect biodiversity and threaten animal habitats.",
+        "c": "People prefer to live in areas with many natural disasters."
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Doğal afetlerin hayvanların yaşam alanları üzerindeki yıkıcı etkisini düşünün.",
+      "id": "s08.ingilizce.u07.k19.orta.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.7.S1)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Küresel ısınma nedeniyle kutup ayılarının yaşam alanlarının daralması aşağıdakilerden hangisiyle doğrudan ilişkilidir?",
+      "secenekler": {
+        "a": "The increase in human population in arctic regions.",
+        "b": "Global problems affecting wildlife and nature.",
+        "c": "The migration of birds to warmer climates."
+      },
+      "dogru": "b",
+      "median_time_s": 40,
+      "ipucu": "Buzulların erimesi ve hayvanların evsiz kalması bir küresel sorundur.",
+      "id": "s08.ingilizce.u07.k19.orta.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.7.S1)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Şiddetli bir sel felaketinin ardından bölgedeki insanların yaşadığı temel zorluklar göz önüne alındığında, hangisi en doğru çıkarımdır?",
+      "secenekler": {
+        "a": "Floods only damage the natural vegetation in the region.",
+        "b": "People's daily lives, homes, and infrastructure are deeply damaged.",
+        "c": "Natural disasters always provide new opportunities for animal survival."
+      },
+      "dogru": "b",
+      "median_time_s": 50,
+      "ipucu": "Sel gibi afetler sadece doğayı değil, insan yaşamını ve altyapıyı da olumsuz etkiler.",
+      "id": "s08.ingilizce.u07.k19.orta.3",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.7.S1)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Hangisi bir doğal afet türüdür?",
+      "secenekler": {
+        "a": "Earthquake",
+        "b": "Recycling",
+        "c": "Planting trees"
+      },
+      "dogru": "a",
+      "median_time_s": 20,
+      "ipucu": "Yerin sallanması sonucu meydana gelen doğa olayını hatırlayın.",
+      "id": "s08.ingilizce.u07.k19.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.7.S1)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Doğayı korumak için hangisi yapılması gereken bir eylemdir?",
+      "secenekler": {
+        "a": "Polluting the oceans",
+        "b": "Cutting down all the forests",
+        "c": "Protecting animal habitats"
+      },
+      "dogru": "c",
+      "median_time_s": 20,
+      "ipucu": "Doğaya zarar vermeyen, tam tersine ona yardım eden seçeneği bulun.",
+      "id": "s08.ingilizce.u07.k19.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.7.S1)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.ingilizce.u07.k19",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:08:04.556818+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: ENG.8.7.S1)",
+  "video": null
+}

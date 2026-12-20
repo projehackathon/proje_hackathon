@@ -1,0 +1,84 @@
+{
+  "ozet": "Doğal yaşam ve küresel sorunlar, gezegenimizin dengesini korumak için anlamamız gereken kritik konulardır. Küresel ısınma, orman yangınları veya depremler gibi doğal felaketler hem hayvanların yaşam alanlarını yok eder hem de insan hayatını derinden etkiler. Örneğin, kutup buzullarının erimesi kutup ayılarının yuvalarını kaybetmesine neden olurken, ani sel baskınları tarım arazilerine zarar verir. Bir metin yazarken en sık yapılan hata, sadece felaketi tanımlayıp çözüm önerisi sunmamaktır. Oysa iyi bir yazıda felaketin etkisi kadar, ona karşı nasıl önlem alabileceğimize de yer vermeliyiz. Bilinçli birer birey olarak doğayı korumak için küçük adımlar atmak bile büyük değişimler yaratabilir.",
+  "sorular": [
+    {
+      "soru": "Global warming causes extreme weather events. If we don't take action, polar bears will lose their habitats. Which of the following is a logical conclusion based on this?",
+      "secenekler": {
+        "a": "Polar bears can adapt to warmer climates easily.",
+        "b": "Global warming is a threat to the biodiversity of the Arctic.",
+        "c": "People should build more cities to stop global warming."
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Cümledeki 'kayıp' ve 'habitat' kelimelerine odaklan.",
+      "id": "s08.ingilizce.u07.k13.orta.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.7.W2)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Many animals lose their homes due to illegal logging. This leads to an imbalance in the ecosystem. What should humans do to help these animals?",
+      "secenekler": {
+        "a": "We should protect forests and plant more trees.",
+        "b": "We should increase logging to build more houses.",
+        "c": "We should ignore the situation and focus on ourselves."
+      },
+      "dogru": "a",
+      "median_time_s": 40,
+      "ipucu": "Ekosistemi dengelemek için ormanları korumak bir çözümdür.",
+      "id": "s08.ingilizce.u07.k13.orta.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.7.W2)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "A recent article states that air pollution is increasing significantly in big cities, affecting people's health. Which of the following actions best supports the effort to reduce this problem?",
+      "secenekler": {
+        "a": "Using private cars instead of public transportation.",
+        "b": "Turning off lights when they are not in use.",
+        "c": "Encouraging people to use bicycles for short distances."
+      },
+      "dogru": "c",
+      "median_time_s": 50,
+      "ipucu": "Hava kirliliğini azaltmak için egzoz dumanını azaltacak bir yöntem seçmelisin.",
+      "id": "s08.ingilizce.u07.k13.orta.3",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.7.W2)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Which of the following is a natural disaster?",
+      "secenekler": {
+        "a": "Earthquake",
+        "b": "Education",
+        "c": "Technology"
+      },
+      "dogru": "a",
+      "median_time_s": 15,
+      "ipucu": "Doğada kendiliğinden meydana gelen ani olayları düşün.",
+      "id": "s08.ingilizce.u07.k13.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.7.W2)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "What is the main reason for melting glaciers?",
+      "secenekler": {
+        "a": "Recycling",
+        "b": "Global warming",
+        "c": "Planting trees"
+      },
+      "dogru": "b",
+      "median_time_s": 15,
+      "ipucu": "Dünyanın ısınması buzullara ne yapar?",
+      "id": "s08.ingilizce.u07.k13.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.7.W2)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.ingilizce.u07.k13",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:07:10.858808+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: ENG.8.7.W2)",
+  "video": null
+}

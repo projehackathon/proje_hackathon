@@ -1,0 +1,84 @@
+{
+  "ozet": "Farklı kültürlerin yemek alışkanlıkları, o toplumun coğrafyası ve gelenekleri hakkında bize çok şey anlatır. Dünyayı anlamak için çeşitli pişirme tekniklerini ve temel yemek kelimelerini bilmek çok önemlidir. Örneğin, bazı ülkeler yiyeceklerini buharda pişirmeyi tercih ederken, bazıları kızartmayı veya mangal yapmayı tercih eder. Bu kelimeleri sadece öğrenmek yetmez, onları bir yemek tarifi veya kültür anlatırken doğru yerlerde kullanmalıyız. Sık yapılan bir hata, her mutfak terimini kendi ana dilimizdeki karşılığı ile birebir eşleştirmeye çalışmaktır. Oysa her kelimenin kendine özgü bir kültürel bağlamı vardır.",
+  "sorular": [
+    {
+      "soru": "Japonya'da yemekler genellikle yağsız ve sağlıklı olması için buharda pişirilir. Buna göre, bir Japon restoranında 'steamed' ifadesiyle karşılaştığınızda hangi pişirme yöntemini beklemelisiniz?",
+      "secenekler": {
+        "a": "Yağda kızartılmış yiyecekler",
+        "b": "Buhar ısısıyla pişmiş yiyecekler",
+        "c": "Doğrudan ateş üzerinde pişmiş yiyecekler"
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Steam kelimesinin buhar anlamına geldiğini hatırlayın.",
+      "id": "s08.ingilizce.u06.k10.orta.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.6.V1)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Ayşe, arkadaşlarına geleneksel bir Türk tatlısı tarifi anlatırken 'You should sprinkle some cinnamon on top' cümlesini kullanıyor. Buradaki 'sprinkle' eylemi neyi ifade eder?",
+      "secenekler": {
+        "a": "Üzerine azar azar serpiştirmek",
+        "b": "İçine karıştırıp yoğurmak",
+        "c": "Büyük parçalar halinde eklemek"
+      },
+      "dogru": "a",
+      "median_time_s": 50,
+      "ipucu": "Baharatı yemeğin üzerine nasıl eklersiniz?",
+      "id": "s08.ingilizce.u06.k10.orta.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.6.V1)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "İtalya'da 'al dente' ifadesi makarnanın pişme derecesini belirtir. Bir şef makarnayı çok yumuşak olmamak kaydıyla 'al dente' pişirdiğini söylüyorsa, tercih ettiği doku nasıldır?",
+      "secenekler": {
+        "a": "Tamamen erimiş ve lapa olmuş",
+        "b": "Dişe gelir, hafif diri bir kıvamda",
+        "c": "Henüz hiç pişmemiş, sert"
+      },
+      "dogru": "b",
+      "median_time_s": 60,
+      "ipucu": "İtalyanca kökenli bir terimdir ve çiğnemek ile ilgilidir.",
+      "id": "s08.ingilizce.u06.k10.orta.3",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.6.V1)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Aşağıdaki kelimelerden hangisi bir 'pişirme yöntemi' (cooking method) değildir?",
+      "secenekler": {
+        "a": "Boil",
+        "b": "Fry",
+        "c": "Plate"
+      },
+      "dogru": "c",
+      "median_time_s": 20,
+      "ipucu": "Plate kelimesi mutfak eşyası ile ilgilidir.",
+      "id": "s08.ingilizce.u06.k10.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.6.V1)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Yiyecekleri yüksek ateşte ve az yağda hızlıca çevirerek pişirmeye İngilizcede ne denir?",
+      "secenekler": {
+        "a": "Stir-fry",
+        "b": "Bake",
+        "c": "Roast"
+      },
+      "dogru": "a",
+      "median_time_s": 25,
+      "ipucu": "Stir kelimesi karıştırmak anlamına gelir.",
+      "id": "s08.ingilizce.u06.k10.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.6.V1)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.ingilizce.u06.k10",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:05:03.706723+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: ENG.8.6.V1)",
+  "video": null
+}

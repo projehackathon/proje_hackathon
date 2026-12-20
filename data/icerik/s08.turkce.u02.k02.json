@@ -1,0 +1,84 @@
+{
+  "ozet": "Vatan sevgisi üzerine bir metin dinlerken ya da izlerken karşılaştığımız bilmediğimiz kelimelerin anlamlarını, cümlenin gelişinden yola çıkarak tahmin etme becerisine bağlamdan yararlanma denir. Örneğin bir metinde vatan uğruna canını siper eden kahramanlardan bahsediliyorsa, siper etmek ifadesinin korumak veya önüne geçmek anlamına geldiğini tahmin edebiliriz. Tahmin yürütürken cümlenin sadece baş kısmına odaklanmak yerine cümlenin tamamını dikkate almak gerekir. Sık yapılan bir hata ise, kelimenin ilk akla gelen genel anlamını cümleye zorla uyarlamaya çalışmaktır. Oysa sözcükler her zaman aynı anlamı taşımazlar. Bu nedenle cümledeki yardımcı ipuçlarını göz ardı etmemeliyiz. Etkili bir tahmin için bağlamdaki diğer kelimeler arasında mantıklı bir köprü kurmalıyız.",
+  "sorular": [
+    {
+      "soru": "Bir metinde 'Bayrağımızın gönderde nazlı nazlı dalgalanması, ecdadımızın bize bıraktığı en değerli mirastır.' cümlesi geçmektedir. Bu cümlede altı çizili 'gönder' kelimesinin anlamı aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "a": "Bayrağın çekildiği direk",
+        "b": "Bir yere gönderilen kişi",
+        "c": "Savaş alanındaki büyük meydan"
+      },
+      "dogru": "a",
+      "median_time_s": 45,
+      "ipucu": "Cümledeki bayrak ile ilişki kurarak direk anlamını düşünün.",
+      "id": "s08.turkce.u02.k02.orta.1",
+      "kaynak": "YZ taslağı (kazanım: T.D.8.4)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Vatan sevgisi konulu bir konuşmada, 'Şehitlerimizin hatırasını yüreğimizde yaşatmak, toplumsal huzurumuzun teminatıdır.' ifadesi kullanılmıştır. Burada geçen 'teminat' kelimesi hangi anlama gelmektedir?",
+      "secenekler": {
+        "a": "Beklenti ve arzu",
+        "b": "Güvence ve dayanak",
+        "c": "Duygusal bir bağ"
+      },
+      "dogru": "b",
+      "median_time_s": 50,
+      "ipucu": "Cümlenin devamındaki huzuru sağlayan şey nedir?",
+      "id": "s08.turkce.u02.k02.orta.2",
+      "kaynak": "YZ taslağı (kazanım: T.D.8.4)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "'Bu topraklarda yaşayan herkesin kaderi birdir, ayrılık gayrılık ise birliğimizi zedeler.' cümlesinde altı çizili ifade ile vurgulanmak istenen durum nedir?",
+      "secenekler": {
+        "a": "Farklı görüşlere sahip olmak",
+        "b": "Bölünmüşlük ve uzaklaşma",
+        "c": "Ortak bir geleceğe inanmak"
+      },
+      "dogru": "b",
+      "median_time_s": 55,
+      "ipucu": "Birliğimizi zedelediğine göre olumsuz bir durum olmalıdır.",
+      "id": "s08.turkce.u02.k02.orta.3",
+      "kaynak": "YZ taslağı (kazanım: T.D.8.4)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "'Vatanın selameti için herkes üzerine düşeni yapmalıdır.' cümlesinde geçen 'selamet' kelimesi hangi anlama gelir?",
+      "secenekler": {
+        "a": "Büyüklük",
+        "b": "Esenlik ve güvenlik",
+        "c": "Zorluk"
+      },
+      "dogru": "b",
+      "median_time_s": 30,
+      "ipucu": "Vatanın iyi durumda olması ne demektir?",
+      "id": "s08.turkce.u02.k02.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: T.D.8.4)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "'Milli mücadele yıllarında milletimiz büyük fedakarlıklar göstermiştir.' cümlesindeki 'fedakarlık' kelimesi neyi ifade eder?",
+      "secenekler": {
+        "a": "Özveride bulunmak",
+        "b": "Savaşmak",
+        "c": "Yorulmak"
+      },
+      "dogru": "a",
+      "median_time_s": 30,
+      "ipucu": "Kendi çıkarlarından vazgeçip başkası için çalışmak.",
+      "id": "s08.turkce.u02.k02.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: T.D.8.4)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.turkce.u02.k02",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:24:18.131044+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: T.D.8.4)",
+  "video": null
+}

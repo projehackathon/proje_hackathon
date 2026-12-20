@@ -1,0 +1,84 @@
+{
+  "ozet": "Okul hayatı, sadece derslerden değil; aynı zamanda kulüp etkinlikleri, spor müsabakaları, yıl sonu gösterileri ve milli bayram kutlamaları gibi sosyal faaliyetlerden oluşan renkli bir bütündür. Bu kavram, öğrencilerin akademik bilgilerinin yanı sıra sosyal becerilerini de geliştirdikleri okul ortamını ifade eder. Örneğin, okul bahçesinde düzenlenen bir 'Bilim Şenliği' veya 'Ulusal Egemenlik ve Çocuk Bayramı' kutlaması, okul hayatının en keyifli parçalarındandır. Bir metin yazarken en sık yapılan yanlış, sadece derslerden bahsetmek ve okulun sosyal yönünü tamamen göz ardı etmektir. Oysa okul, içinde farklı yetenekleri sergilediğimiz canlı bir topluluk alanıdır. Yazılarınızda bu etkinliklere yer vererek okuldaki deneyimlerinizi daha etkileyici bir şekilde anlatabilirsiniz.",
+  "sorular": [
+    {
+      "soru": "Seda, okulun bahçesini güzelleştirmek için arkadaşlarıyla birlikte ağaç dikme etkinliği düzenlemek istiyor. Seda'nın bu planı okul hayatının hangi yönüyle en iyi ilişkilendirilebilir?",
+      "secenekler": {
+        "a": "Akademik ders çalışmaları",
+        "b": "Okul çevresinin geliştirilmesi",
+        "c": "Sınavlara hazırlık süreci"
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Etkinlik bahçeyi güzelleştirmek ve çevreyi geliştirmek üzerine kurgulanmıştır.",
+      "id": "s08.ingilizce.u01.k14.orta.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.1.W3)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Okulda düzenlenen bir tiyatro gösterisinde sahne almak isteyen bir öğrenci, bu hazırlığı kendi 'School Life' günlüğüne ekleyecektir. Öğrencinin kullanması gereken en uygun ifade hangisidir?",
+      "secenekler": {
+        "a": "I am studying math for the exam.",
+        "b": "I am practicing for our school drama play.",
+        "c": "I have to finish my homework on time."
+      },
+      "dogru": "b",
+      "median_time_s": 40,
+      "ipucu": "Soruda bahsedilen etkinlik bir tiyatro gösterisidir.",
+      "id": "s08.ingilizce.u01.k14.orta.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.1.W3)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Okulda düzenlenen 29 Ekim Cumhuriyet Bayramı kutlamaları için görev alan bir öğrenci, bu etkinliğin okul hayatındaki yerini nasıl tanımlamalıdır?",
+      "secenekler": {
+        "a": "It is a boring academic lesson.",
+        "b": "It is just a holiday without any meaning.",
+        "c": "It is a national celebration that connects us."
+      },
+      "dogru": "c",
+      "median_time_s": 50,
+      "ipucu": "Milli bayramlar toplumları ve öğrencileri birleştiren özel kutlamalardır.",
+      "id": "s08.ingilizce.u01.k14.orta.3",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.1.W3)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Aşağıdakilerden hangisi okulda düzenlenen sosyal bir etkinliğe örnektir?",
+      "secenekler": {
+        "a": "Sınav kağıdı okumak",
+        "b": "Okul futbol turnuvası",
+        "c": "Ders saatlerini düzenlemek"
+      },
+      "dogru": "b",
+      "median_time_s": 20,
+      "ipucu": "Spor müsabakaları okul içi sosyal faaliyetlerdendir.",
+      "id": "s08.ingilizce.u01.k14.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.1.W3)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Okul hayatı kapsamında değerlendirilen 'National Days' ifadesi Türkçede ne anlama gelir?",
+      "secenekler": {
+        "a": "Milli bayramlar",
+        "b": "Okul kuralları",
+        "c": "Ders programı"
+      },
+      "dogru": "a",
+      "median_time_s": 15,
+      "ipucu": "National kelimesi 'ulusal' veya 'milli' anlamını taşır.",
+      "id": "s08.ingilizce.u01.k14.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.1.W3)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.ingilizce.u01.k14",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T01:53:04.448694+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: ENG.8.1.W3)",
+  "video": null
+}

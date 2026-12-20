@@ -1,0 +1,84 @@
+{
+  "ozet": "Yazıda içerik ve yapı yönetimi, metnin amacına ve hedef kitlesine uygun olarak planlanması sürecidir. İyi bir yazar; konu seçimini yapar, düşünceleri mantıklı bir sıraya koyar ve paragraf yapısını düzenli tutar. Örneğin bir gezi yazısı yazıyorsanız önce gidilen yerin genel özelliklerinden, sonra detaylı gözlemlerinizden bahsetmek okuyucunun konuyu anlamasını kolaylaştırır. Sık yapılan en büyük yanlış ise yazı yazarken planlama yapmadan akla ilk gelen bilgileri karmaşık bir biçimde arka arkaya dizmektir. Bu durum, okuyucunun metinle bağ kurmasını zorlaştırır ve anlatılmak istenen ana fikrin kaybolmasına yol açar. Bilinçli bir seçim süreci, yazının etkileyiciliğini ve akıcılığını doğrudan artırır.",
+  "sorular": [
+    {
+      "soru": "Bir arkadaşınıza okul gezisi hakkında bilgilendirici bir mektup yazarken aşağıdaki içerik seçimlerinden hangisi en uygun yapısal tercih olur?",
+      "secenekler": {
+        "a": "Önce arkadaşınızın okul notlarını sormak sonra aniden gezi detaylarına geçmek.",
+        "b": "Geziye çıkış saatini, gidilen yerin adını ve oradaki en ilginç gözlemlerinizi sırasıyla anlatmak.",
+        "c": "Geziyle ilgili olmayan kişisel anılarınızı detaylıca anlatıp konuyu en sona bırakmak."
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Metnin amacına hizmet eden bilgilerin hiyerarşik sıralamasına dikkat et.",
+      "id": "s08.turkce.u01.k28.orta.1",
+      "kaynak": "YZ taslağı (kazanım: T.Y.8.3)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir öykü yazarken yazarın 'olay örgüsünde zaman atlaması yapması' hangi yapısal amaca hizmet eder?",
+      "secenekler": {
+        "a": "Karakterin değişimini ve gelişen olayların sonucunu daha etkili vurgulamaya.",
+        "b": "Yazının toplam sayfa sayısını azaltarak daha az kelime kullanmaya.",
+        "c": "Okuyucunun olayları kronolojik bir sırayla takip etmesini engellemeye."
+      },
+      "dogru": "a",
+      "median_time_s": 50,
+      "ipucu": "Zaman kullanımı olay örgüsünün ritmini ve etkisini belirler.",
+      "id": "s08.turkce.u01.k28.orta.2",
+      "kaynak": "YZ taslağı (kazanım: T.Y.8.3)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Aşağıdaki paragraf taslaklarından hangisinde 'içerik yönetimi' açısından bir kopukluk vardır?",
+      "secenekler": {
+        "a": "Hava bugün çok sıcaktı. Bu yüzden pikniğe gitmekten vazgeçtik. Evde oturup kitap okumaya karar verdik.",
+        "b": "Yarın sınavım var. Çok iyi ders çalıştım. Sınavdan sonra futbol oynamaya gideceğim.",
+        "c": "En sevdiğim renk mavidir. Okulumuzun bahçesindeki ağaçlar çok uzundur. Mavi renk huzur verir."
+      },
+      "dogru": "c",
+      "median_time_s": 40,
+      "ipucu": "Paragrafın kendi içinde konu bütünlüğü taşıması gerektiğini hatırla.",
+      "id": "s08.turkce.u01.k28.orta.3",
+      "kaynak": "YZ taslağı (kazanım: T.Y.8.3)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Yazısında içerik ve yapıya yönelik seçim yapan bir öğrenci aşağıdakilerden hangisini yapar?",
+      "secenekler": {
+        "a": "Yazıyı rastgele cümlelerle doldurur.",
+        "b": "Metnin ana fikrine uygun bir plan yapar.",
+        "c": "Yazıdaki tüm yazım hatalarını göz ardı eder."
+      },
+      "dogru": "b",
+      "median_time_s": 20,
+      "ipucu": "Planlı yazmak içerik yönetiminin ilk adımıdır.",
+      "id": "s08.turkce.u01.k28.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: T.Y.8.3)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Metnin yapısını oluştururken paragrafların işlevi nedir?",
+      "secenekler": {
+        "a": "Düşünceleri belirli bir düzen içinde gruplara ayırmaktır.",
+        "b": "Yazının estetik görünmesini sağlamaktır.",
+        "c": "Kelime sayısını artırmaktır."
+      },
+      "dogru": "a",
+      "median_time_s": 25,
+      "ipucu": "Paragraflar düşünce bütünlüğünü korumaya yarar.",
+      "id": "s08.turkce.u01.k28.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: T.Y.8.3)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.turkce.u01.k28",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:24:04.735486+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: T.Y.8.3)",
+  "video": null
+}

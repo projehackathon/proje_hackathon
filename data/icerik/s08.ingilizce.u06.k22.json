@@ -1,0 +1,84 @@
+{
+  "ozet": "Dünya kültürü, insanların günlük yaşam tarzları ve mutfak alışkanlıkları üzerinden şekillenen zengin bir mozaiktir. Her toplumun yemek pişirme teknikleri, o bölgenin iklimi ve gelenekleri ile doğrudan bağlantılıdır. Örneğin, Asya mutfağında buharda pişirme yöntemi yaygınken, Batı mutfaklarında genellikle fırınlama tercih edilir. Yemekleri sadece karın doyurmak için değil, kültürel bir deneyim olarak görmek dünya vatandaşlığının önemli bir parçasıdır. Öğrenciler genellikle tüm kültürlerin aynı malzemeleri kullandığını varsayar, ancak bu doğru değildir. Farklı coğrafyalarda yetişen baharatlar ve tarım ürünleri yemeklerin karakterini tamamen değiştirir. Bir ülkenin kültürünü anlamak için o insanların sofrasında neler paylaştığına bakmak, en samimi yoldur.",
+  "sorular": [
+    {
+      "soru": "Meksika'da çok popüler olan 'taco' yaparken kullanılan mısır tortillası ve çeşitli baharatlar o bölgenin iklimiyle ilişkilidir. Eğer arkadaşınız baharatlı yemeklerden hoşlanmıyorsa, Meksika mutfağına nasıl bir yaklaşım sergilemelidir?",
+      "secenekler": {
+        "a": "Tüm Meksika yemeklerini baharatsız servis etmeyi teklif etmelidir.",
+        "b": "Meksika mutfağının genelde baharatlı olduğunu bilerek, az baharatlı seçenekleri araştırmalıdır.",
+        "c": "Baharatlı yemekleri sevmediği için Meksika kültürünü keşfetmeyi tamamen reddetmelidir."
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Kültürleri reddetmek yerine alternatif aramak daha yapıcıdır.",
+      "id": "s08.ingilizce.u06.k22.orta.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.6.S4)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Japonya'da taze balık ve sebzeler 'sushi' gibi çiğ veya hafif pişmiş yöntemlerle hazırlanırken, Türk mutfağında etler genellikle mangalda veya tencerede iyice pişirilir. Bu farkın temel nedeni aşağıdakilerden hangisi olabilir?",
+      "secenekler": {
+        "a": "Japonların sadece soğuk yemekleri seviyor olması.",
+        "b": "İki ülkenin geçmişten gelen farklı coğrafi ve kültürel alışkanlıkları.",
+        "c": "Türk mutfağının sadece etli yemeklerden oluşması."
+      },
+      "dogru": "b",
+      "median_time_s": 50,
+      "ipucu": "Pişirme teknikleri coğrafi kaynaklara göre değişiklik gösterir.",
+      "id": "s08.ingilizce.u06.k22.orta.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.6.S4)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir değişim programı ile İtalya'ya giden bir öğrenci, pizzanın ana vatanında tadına bakmak istemektedir. Geleneksel bir İtalyan pizzası ve alışık olduğu fast-food pizzası arasında bir fark fark ederse, ne yapması en uygun davranış olur?",
+      "secenekler": {
+        "a": "Kendi bildiği pizzanın daha iyi olduğunu iddia ederek aşçıya itiraz etmeli.",
+        "b": "İtalyanların yerel pişirme tarzına saygı duyarak yeni lezzeti deneyimlemeli.",
+        "c": "Pizza yemeyi tamamen bırakıp başka bir yemeğe geçmeli."
+      },
+      "dogru": "b",
+      "median_time_s": 40,
+      "ipucu": "Farklı kültürleri deneyimlemek bir keşif sürecidir.",
+      "id": "s08.ingilizce.u06.k22.orta.3",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.6.S4)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Farklı ülkelerin yemek pişirme tarzlarına ne ad verilir?",
+      "secenekler": {
+        "a": "Mutfak kültürü",
+        "b": "Sadece teknoloji",
+        "c": "Coğrafya dersi"
+      },
+      "dogru": "a",
+      "median_time_s": 15,
+      "ipucu": "Yemekle ilgili olan terimi seçin.",
+      "id": "s08.ingilizce.u06.k22.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.6.S4)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Aşağıdakilerden hangisi bir pişirme tekniğidir?",
+      "secenekler": {
+        "a": "Buharda pişirme",
+        "b": "Yemek yemek",
+        "c": "Pazar alışverişi"
+      },
+      "dogru": "a",
+      "median_time_s": 15,
+      "ipucu": "Isı ile yapılan işleme odaklanın.",
+      "id": "s08.ingilizce.u06.k22.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.6.S4)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.ingilizce.u06.k22",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:06:04.080262+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: ENG.8.6.S4)",
+  "video": null
+}

@@ -1,0 +1,84 @@
+{
+  "ozet": "Aile hayatı, bireylerin ev içerisinde kurdukları sağlıklı iletişim ve sorumluluk paylaşımı temeline dayanır. Bu ünite, evdeki günlük görevleri, aile içi ilişkileri ve yaşam biçimlerini İngilizce olarak ifade etmeyi amaçlar. Örneğin, 'set the table' ifadesi yemek hazırlığı sırasındaki sorumluluğumuzu anlatır. İletişim, çatışmaları çözmek için temel anahtardır; dürüst olmak ise en önemli değerdir. Birçok öğrenci 'do' ve 'make' fiillerini karıştırarak hata yapmaktadır. Ev işleri ve sorumluluklar söz konusu olduğunda genellikle 'do' fiili kullanılır, örneğin 'do the chores'. Bu kavramları doğru kullanarak ev ortamındaki düzeni ve aile üyeleriyle olan bağlarımızı daha iyi ifade edebiliriz.",
+  "sorular": [
+    {
+      "soru": "Ayşe, ailesiyle evdeki işleri paylaşıyor. O, akşam yemeğinden sonra bulaşıkları makineye yerleştiriyor. Ayşe'nin bu sorumluluğunu ifade eden en uygun seçenek hangisidir?",
+      "secenekler": {
+        "a": "do the laundry",
+        "b": "load the dishwasher",
+        "c": "iron the clothes"
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Yemek sonrası bulaşıklar için hangi makine kullanılır?",
+      "id": "s08.ingilizce.u04.k10.orta.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.4.V1)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Ahmet annesine ev işlerinde yardımcı olmuyor ve odasını dağınık bırakıyor. Annesi bu durumdan memnun değil. Ahmet'in sergilediği bu tutum aile içinde nasıl bir sonuca yol açar?",
+      "secenekler": {
+        "a": "It strengthens the family bond.",
+        "b": "It creates a conflict in the house.",
+        "c": "It shows he is very responsible."
+      },
+      "dogru": "b",
+      "median_time_s": 55,
+      "ipucu": "Sorumluluk almamak ailede huzursuzluğa yani bir soruna yol açar.",
+      "id": "s08.ingilizce.u04.k10.orta.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.4.V1)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir arkadaşınız 'I think we should respect each other's privacy' dediğinde, aslında neyi savunmaktadır?",
+      "secenekler": {
+        "a": "Kişisel alana ve sınırlara saygı duyulması gerektiğini.",
+        "b": "Sadece kurallara uymanın yeterli olduğunu.",
+        "c": "Ev işlerinin eşit bölünmesi gerektiğini."
+      },
+      "dogru": "a",
+      "median_time_s": 50,
+      "ipucu": "Privacy kelimesinin Türkçedeki karşılığı nedir?",
+      "id": "s08.ingilizce.u04.k10.orta.3",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.4.V1)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Evde kıyafetleri yıkama ve kurutma sorumluluğuna verilen İngilizce isim hangisidir?",
+      "secenekler": {
+        "a": "do the laundry",
+        "b": "mop the floor",
+        "c": "set the table"
+      },
+      "dogru": "a",
+      "median_time_s": 20,
+      "ipucu": "Laundry kelimesi yıkama ve temiz çamaşırlarla ilgilidir.",
+      "id": "s08.ingilizce.u04.k10.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.4.V1)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Yemekten önce masayı hazırlamak için hangi ifade kullanılır?",
+      "secenekler": {
+        "a": "sweep the floor",
+        "b": "set the table",
+        "c": "take out the garbage"
+      },
+      "dogru": "b",
+      "median_time_s": 15,
+      "ipucu": "Tabakları masaya koymak anlamını düşün.",
+      "id": "s08.ingilizce.u04.k10.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.4.V1)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.ingilizce.u04.k10",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:00:03.925308+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: ENG.8.4.V1)",
+  "video": null
+}

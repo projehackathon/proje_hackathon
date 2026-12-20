@@ -1,0 +1,84 @@
+{
+  "ozet": "Okumada strateji yönetimi, bir metni amacımıza en uygun şekilde anlamlandırmak için bilinçli yöntemler seçme becerisidir. Örneğin, vatan sevgisini anlatan bir şiiri okurken estetik haz duymak için sesli ve vurgulu okuma yaparken, bir makaledeki verileri analiz etmek için göz gezdirme tekniğini kullanırız. Okuma amacımız değiştikçe, uyguladığımız yöntem de değişmelidir. En sık yapılan hata, her metin türüne aynı tempoda ve aynı odak noktasıyla yaklaşmaktır. Oysa her metnin yapısı, bize sunduğu bilginin niteliğine göre farklı bir yaklaşım gerektirir. Doğru stratejiyi seçmek, metinle kurduğunuz bağı güçlendirir ve öğrenme veriminizi artırır. Bu bilinçli yaklaşım, metni sadece okumanızı değil, anlam dünyanıza katmanızı sağlar.",
+  "sorular": [
+    {
+      "soru": "Bir öğrenci, vatan sevgisi üzerine yazılmış uzun bir tarihsel makaleyi ödevinde kullanmak için okuyor. Öğrenci sadece 'vatan kavramının tarihsel süreçte nasıl tanımlandığını' bulmak istiyor. Bu durumda öğrencinin hangi okuma tekniğini kullanması en etkilidir?",
+      "secenekler": {
+        "a": "Metni başından sonuna kadar sesli okumak",
+        "b": "Metinde 'vatan' anahtar kelimesini ve ilgili bölümleri taramak",
+        "c": "Metni bir arkadaşıyla birlikte karşılıklı okumak"
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Tüm metni okumak yerine sadece ilgili bilgiyi hızlıca bulmaya odaklanın.",
+      "id": "s08.turkce.u02.k10.orta.1",
+      "kaynak": "YZ taslağı (kazanım: T.O.8.2)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Vatan sevgisini işleyen coşkulu bir şiiri okurken, okuyucunun 'duyguyu hissetme' amacına ulaşması için aşağıdaki yöntemlerden hangisi en doğrudur?",
+      "secenekler": {
+        "a": "Şiiri hızlıca göz gezdirme yöntemiyle okumak",
+        "b": "Şiirdeki yabancı kelimelerin anlamlarına sözlükten bakmak",
+        "c": "Vurgu ve tonlamalara dikkat ederek, duyguya odaklanarak okumak"
+      },
+      "dogru": "c",
+      "median_time_s": 40,
+      "ipucu": "Şiir okunurken amaç bilgi edinmekten ziyade estetik haz almaktır.",
+      "id": "s08.turkce.u02.k10.orta.2",
+      "kaynak": "YZ taslağı (kazanım: T.O.8.2)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir okuyucu, vatan sevgisi temalı bir anı metnini okurken bazı kısımları anlamadığını fark eder. Metnin ana fikrini anlamak için durup geri dönüyor, metni tekrar yavaşça okuyor ve notlar alıyor. Bu davranış için ne söylenebilir?",
+      "secenekler": {
+        "a": "Yanlış bir okuma stratejisi izlemiştir, sadece ilk okuyuş önemlidir",
+        "b": "Metni anlamak için stratejisini yönetmiş ve bilinçli bir yöntem izlemiştir",
+        "c": "Okuma sürecini verimsizleştirmiş, sadece hızlı okumalıydı"
+      },
+      "dogru": "b",
+      "median_time_s": 50,
+      "ipucu": "Anlamayı artırmak için stratejide değişiklik yapmak olumlu bir davranıştır.",
+      "id": "s08.turkce.u02.k10.orta.3",
+      "kaynak": "YZ taslağı (kazanım: T.O.8.2)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Okuma amacımıza göre farklı yöntemler seçmeye ne ad verilir?",
+      "secenekler": {
+        "a": "Okuma stratejilerini yönetme",
+        "b": "Ezberleme yöntemi",
+        "c": "Sessiz okuma alışkanlığı"
+      },
+      "dogru": "a",
+      "median_time_s": 20,
+      "ipucu": "Okuma tekniklerini ihtiyaca göre kullanmaktır.",
+      "id": "s08.turkce.u02.k10.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: T.O.8.2)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Bir metni sadece hızlıca ana başlıklarına ve görsellerine bakarak inceleme yöntemine ne denir?",
+      "secenekler": {
+        "a": "Eleştirel okuma",
+        "b": "Göz gezdirerek okuma",
+        "c": "Sesli okuma"
+      },
+      "dogru": "b",
+      "median_time_s": 20,
+      "ipucu": "Metnin genel yapısı hakkında fikir edinmek için kullanılır.",
+      "id": "s08.turkce.u02.k10.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: T.O.8.2)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.turkce.u02.k10",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:25:12.789595+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: T.O.8.2)",
+  "video": null
+}

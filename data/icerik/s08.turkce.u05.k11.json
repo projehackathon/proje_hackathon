@@ -1,0 +1,84 @@
+{
+  "ozet": "Söz varlığı, bir dilin temel yapı taşlarını oluşturan kelimeler ve deyimler bütünüdür. Bir metni okurken bilmediğiniz bir sözcükle karşılaştığınızda, o kelimenin anlamını metnin genel akışından veya cümlenin yapısından çıkardığınız çıkarımlara tahmin etme denir. Örneğin, 'Deniz kenarındaki hırçın rüzgar yüzümüze çarpıyordu' cümlesinde 'hırçın' kelimesini bilmeseniz bile, rüzgarın yüzümüze çarpma etkisinden yola çıkarak onun sert veya şiddetli bir anlam taşıdığını tahmin edebilirsiniz. Bu süreçte sık yapılan temel bir yanlış, kelimeyi hemen sözlükten aramak yerine cümlenin bütünüyle olan ilişkisini görmezden gelmektir. Tahmin yürütürken kelimenin kullanıldığı bağlamı, yani öncesindeki ve sonrasındaki cümleleri mutlaka dikkate almalısınız. Böylece zihninizdeki kelime hazinesi daha kalıcı ve işlevsel hale gelecektir. Tahmin yeteneğinizi geliştirmek, hem okuma hızınızı artıracak hem de metni daha derinlemesine anlamanızı sağlayacaktır.",
+  "sorular": [
+    {
+      "soru": "Bir yazar, eserinde 'Yaşlı adam, elindeki eski bastonuyla karlı yolda ilerlemeye çalışırken oldukça temkinli adımlar atıyordu.' cümlesini kurmuştur. Buna göre, 'temkinli' kelimesinin anlamı nedir?",
+      "secenekler": {
+        "a": "Hızlı ve aceleci bir şekilde",
+        "b": "Düşüp incinmemek için dikkatli ve tedbirli",
+        "c": "Etrafına neşeyle bakarak"
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Karlı yolda yürüyen yaşlı birinin düşmemek için nasıl davranması gerektiğini düşün.",
+      "id": "s08.turkce.u05.k11.orta.1",
+      "kaynak": "YZ taslağı (kazanım: T.O.8.4)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "'Sınavı kazandığını öğrenen genç, yüzünde beliren mütebessim ifadeyle annesine sarıldı.' cümlesinde altı çizili kelime hangi anlamda kullanılmıştır?",
+      "secenekler": {
+        "a": "Gülümseyen, sevinçli",
+        "b": "Oldukça üzgün ve durgun",
+        "c": "Şaşkın ve ne yapacağını bilmez"
+      },
+      "dogru": "a",
+      "median_time_s": 40,
+      "ipucu": "Annesine sarılan başarılı bir gencin duygusal durumunu hayal et.",
+      "id": "s08.turkce.u05.k11.orta.2",
+      "kaynak": "YZ taslağı (kazanım: T.O.8.4)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "'Denizden esen esinti, yorgun ruhunu bir nebze olsun ferahlatmıştı.' cümlesindeki 'bir nebze' ifadesi yerine aşağıdakilerden hangisi getirilebilir?",
+      "secenekler": {
+        "a": "Tamamen",
+        "b": "Hiçbir şekilde",
+        "c": "Az da olsa"
+      },
+      "dogru": "c",
+      "median_time_s": 35,
+      "ipucu": "Ferahlamak eyleminin miktarıyla ilgili bir ipucu aramalısın.",
+      "id": "s08.turkce.u05.k11.orta.3",
+      "kaynak": "YZ taslağı (kazanım: T.O.8.4)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "'Kitabı okurken sayfalar arasında kaybolmuştu.' cümlesinde 'kaybolmak' sözcüğü gerçek anlamda mı yoksa mecaz anlamda mı kullanılmıştır?",
+      "secenekler": {
+        "a": "Gerçek anlamda",
+        "b": "Mecaz anlamda",
+        "c": "Terim anlamda"
+      },
+      "dogru": "b",
+      "median_time_s": 20,
+      "ipucu": "Kişi gerçekten bir yere mi gizlenmiştir yoksa kitaba mı odaklanmıştır?",
+      "id": "s08.turkce.u05.k11.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: T.O.8.4)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "'Sıcak bir karşılama ile misafirlerini ağırladı.' cümlesinde 'sıcak' kelimesi hangi anlamda kullanılmıştır?",
+      "secenekler": {
+        "a": "Yakıcı bir ısıda",
+        "b": "Samimi ve dostça",
+        "c": "Yüksek derecede"
+      },
+      "dogru": "b",
+      "median_time_s": 20,
+      "ipucu": "Birini karşılamanın dostlukla olan ilişkisini düşün.",
+      "id": "s08.turkce.u05.k11.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: T.O.8.4)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.turkce.u05.k11",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:35:14.163730+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: T.O.8.4)",
+  "video": null
+}

@@ -1,0 +1,84 @@
+{
+  "ozet": "Birinci Dünya Savaşı, Osmanlı Devleti'nin stratejik konumunu kullanarak birçok farklı cephede mücadele ettiği geniş çaplı bir savaştır. Cepheler; saldırı, savunma ve yardım amacıyla kurulmuş olup her biri savaşın süresini ve sonucunu etkileyen farklı görevler üstlenmiştir. Örneğin, Çanakkale Cephesi'ndeki savunma başarısı, savaşın uzamasını sağlayan kritik bir dönüm noktası oluşturmuştur. Ancak öğrenciler genellikle tüm cephelerin Osmanlı Devleti tarafından kazanıldığını düşünürler, oysa çoğu cephede savunma yapmak durumunda kalınmıştır. Cephelerin başarısını sadece askeri güçle değil, coğrafi koşullar ve lojistik destek gibi unsurlarla birlikte değerlendirmek gerekir. Bu tarihi olaylar, devletin ayakta kalma mücadelesinin en somut kanıtlarıdır.",
+  "sorular": [
+    {
+      "soru": "Osmanlı Devleti'nin Kanal Cephesi'ni açmasındaki temel amaç Mısır'ı İngilizlerden geri alarak İngiltere'nin sömürge yolunu kesmektir. Ancak lojistik yetersizlik ve çöl iklimi nedeniyle başarısız olunmuştur. Bu durumun savaşın genel gidişatı üzerindeki temel etkisi nedir?",
+      "secenekler": {
+        "a": "İngiltere'nin sömürgeleriyle bağlantısının tamamen kopması",
+        "b": "Osmanlı ordusunun Orta Doğu'daki savunma gücünün zayıflaması",
+        "c": "Almanya'nın Osmanlı'ya olan desteğinin tamamen kesilmesi"
+      },
+      "dogru": "b",
+      "median_time_s": 60,
+      "ipucu": "Başarısız bir saldırı girişimi, savunma hattını nasıl etkilemiş olabilir?",
+      "id": "s08.inkilap.u02.k03.orta.1",
+      "kaynak": "YZ taslağı (kazanım: İTA.8.2.3)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Sarıkamış Harekatı'nda yaşanan büyük kayıplar, Osmanlı Devleti'nin Kafkas Cephesi'ndeki savunma stratejisini doğrudan etkilemiştir. Buna göre, harekatın başarısızlığının savaşın seyrine yansıması ne olmuştur?",
+      "secenekler": {
+        "a": "Rusya'nın Doğu Anadolu'daki ilerleyişinin kolaylaşması",
+        "b": "İngilizlerin Kafkasya üzerinden yardıma gelmesi",
+        "c": "Kanal Cephesi'nin önemini yitirmesi"
+      },
+      "dogru": "a",
+      "median_time_s": 55,
+      "ipucu": "Kaybedilen bir toprak parçası savunmayı nasıl zayıflatır?",
+      "id": "s08.inkilap.u02.k03.orta.2",
+      "kaynak": "YZ taslağı (kazanım: İTA.8.2.3)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Çanakkale Cephesi'nde kazanılan zafer, savaşın süresini iki yıl uzatmış ve Rusya'ya yardım gitmesini engellemiştir. Bu sonuç dikkate alındığında, Çanakkale zaferinin uluslararası alandaki en önemli etkisi nedir?",
+      "secenekler": {
+        "a": "Rusya'da yaşanan ekonomik istikrarın artması",
+        "b": "İttifak Devletleri'nin savaş alanının daralması",
+        "c": "Savaşın uzayarak dünya çapında etkilerinin artması"
+      },
+      "dogru": "c",
+      "median_time_s": 65,
+      "ipucu": "Savaşın süresinin uzaması neyi değiştirir?",
+      "id": "s08.inkilap.u02.k03.orta.3",
+      "kaynak": "YZ taslağı (kazanım: İTA.8.2.3)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Osmanlı Devleti'nin I. Dünya Savaşı'nda savunduğu cephelerden biri olan Çanakkale Cephesi'nin temel amacı nedir?",
+      "secenekler": {
+        "a": "Boğazlar yoluyla Rusya'ya yardım gitmesini önlemek",
+        "b": "Mısır'ı işgal ederek Süveyş Kanalı'nı kontrol etmek",
+        "c": "Sina Yarımadası üzerinden Hindistan'a ulaşmak"
+      },
+      "dogru": "a",
+      "median_time_s": 30,
+      "ipucu": "Boğazların stratejik önemi ile Rusya'nın ihtiyaçları arasındaki bağı düşün.",
+      "id": "s08.inkilap.u02.k03.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: İTA.8.2.3)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Osmanlı Devleti'nin I. Dünya Savaşı'nda sınırları dışında müttefiklerine yardım etmek için savaştığı cepheler hangileridir?",
+      "secenekler": {
+        "a": "Çanakkale - Kafkas",
+        "b": "Galiçya - Makedonya - Romanya",
+        "c": "Kanal - Filistin - Suriye"
+      },
+      "dogru": "b",
+      "median_time_s": 30,
+      "ipucu": "Sınırlar dışı yardım cephelerini hatırlamaya çalış.",
+      "id": "s08.inkilap.u02.k03.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: İTA.8.2.3)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.inkilap.u02.k03",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:12:04.116622+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: İTA.8.2.3)",
+  "video": null
+}

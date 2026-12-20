@@ -1,0 +1,84 @@
+{
+  "ozet": "Müzik eserlerine bedensel hareketlerle eşlik etmek, işitilen ritim, melodi ve yapısal öğeleri fiziksel bir dışavurumla sergilemektir. Bu etkinlik, vücudumuzu bir enstrüman gibi kullanarak müziğin akışına uyum sağlamamıza olanak tanır. Örneğin, hızlı bir tempoda alkış tutmak veya daha ağır bir ritimde ayaklarınızla yerinize hafifçe vurmak, müziğin enerjisini hissetmenizi sağlar. Ancak birçok öğrenci müziğin ritmini takip etmek yerine sadece yüksek sesle hareket etmeye odaklanarak eserin temposunun dışına çıkmaktadır. Oysa gerçek eşlik, müziğin duygu ve ritim yapısıyla bütünleşerek gerçekleşir. Hareketlerinizi müziğin vurgularına göre planlamak, ritim duygunuzun gelişmesine katkıda bulunur. Kendi bedeninizle oluşturduğunuz bu eşlik, dinleme deneyimini daha aktif ve eğlenceli bir hale getirir.",
+  "sorular": [
+    {
+      "soru": "Bir müzik eserini dinlerken elleriyle dizlerine vurarak ritim tutan Ayşe, şarkının hızlandığı bölümlerde hareketlerini de hızlandırıyor. Ayşe'nin bu yaklaşımı için ne söylenebilir?",
+      "secenekler": {
+        "a": "Sadece yüksek sesli hareketler ritim duygusunu geliştirir.",
+        "b": "Müziğin ritmik yapısına uygun bedensel eşlik sergilemektedir.",
+        "c": "Şarkının sözlerini ezberlemesi gerektiği için hareketleri yanlıştır."
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Müziğin temposu değiştikçe buna uyum sağlayan hareketler doğru bir eşliktir.",
+      "id": "s08.muzik.u02.k09.orta.1",
+      "kaynak": "YZ taslağı (kazanım: MÜZ.8.2.9)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir ritim grubu çalışmasında, arkadaşları zıplayarak eşlik ederken Mehmet sadece alkış tutarak müziğin temel vuruşlarını vurguluyor. Mehmet'in yaklaşımını nasıl yorumlarsınız?",
+      "secenekler": {
+        "a": "Mehmet müzikten kopuk olduğu için yanlış davranmaktadır.",
+        "b": "Mehmet daha basit ama müziğin temel akışını temsil eden bir eşlik yöntemi seçmiştir.",
+        "c": "Sadece zıplamak müziksel olarak doğru bir eşlik yöntemidir."
+      },
+      "dogru": "b",
+      "median_time_s": 50,
+      "ipucu": "Ritim duygusu sadece karmaşık hareketlerle değil, doğru vurgularla da gösterilir.",
+      "id": "s08.muzik.u02.k09.orta.2",
+      "kaynak": "YZ taslağı (kazanım: MÜZ.8.2.9)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir arkadaşınızdan, duyduğu 4/4'lük bir esere bedeniyle eşlik etmesini istediniz. Arkadaşınız müziğin vuruşlarına değil de kendi kafasına göre farklı zamanlarda el çırpıyor. Bu durumu düzeltmek için hangi tavsiyeyi verirdiniz?",
+      "secenekler": {
+        "a": "Daha fazla el çırpmak için hareketlerini çeşitlendirmelisin.",
+        "b": "Sadece ritim değil, melodinin notalarını da söylemelisin.",
+        "c": "Önce müziğin düzenli vuruşlarını içinden sayarak hareketlerini vuruşlarla birleştirmelisin."
+      },
+      "dogru": "c",
+      "median_time_s": 55,
+      "ipucu": "Ritimle eşlik ederken müziğin ana vuruşlarını (nabız) duymak esastır.",
+      "id": "s08.muzik.u02.k09.orta.3",
+      "kaynak": "YZ taslağı (kazanım: MÜZ.8.2.9)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Müzik eserlerine bedensel hareketlerle eşlik ederken temel amacımız nedir?",
+      "secenekler": {
+        "a": "Şarkının sözlerini unutturmak.",
+        "b": "Müziğin ritmini ve yapısını fiziksel olarak yansıtmak.",
+        "c": "Sınıfta en yüksek sesi çıkarmak."
+      },
+      "dogru": "b",
+      "median_time_s": 20,
+      "ipucu": "Eşlik etmek, duymakla değil bedenle katılmaktır.",
+      "id": "s08.muzik.u02.k09.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: MÜZ.8.2.9)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Müzik dinlerken aşağıdakilerden hangisi bir 'bedensel eşlik' örneği sayılabilir?",
+      "secenekler": {
+        "a": "Ayakla tempo tutmak.",
+        "b": "Kitap okumak.",
+        "c": "Sessizce oturup beklemek."
+      },
+      "dogru": "a",
+      "median_time_s": 15,
+      "ipucu": "Müziğin zamanlamasına göre yapılan hareketlere bakınız.",
+      "id": "s08.muzik.u02.k09.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: MÜZ.8.2.9)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.muzik.u02.k09",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:16:13.953021+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: MÜZ.8.2.9)",
+  "video": null
+}

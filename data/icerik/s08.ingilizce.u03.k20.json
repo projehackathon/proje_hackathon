@@ -1,0 +1,84 @@
+{
+  "ozet": "Kişisel yaşam ve esenlik kavramı, dijital alışkanlıklarımızın fiziksel ve zihinsel sağlığımız üzerindeki etkilerini yönetmeyi ifade eder. Günlük hayatımızda cep telefonlarını bilinçli kullanmak, uyku düzenimizi korumak ve sosyal etkileşimlerimizi güçlendirmek için kritik bir öneme sahiptir. Örneğin, yatmadan önce ekran süresini azaltmak uyku kalitesini artırarak ertesi günkü enerjimizi yükseltir. Görsel sanatlar ve filmler ise kişisel tercihlerimizi yansıtarak sosyal bağlarımızı güçlendiren keyifli aktivitelerdir. Sık yapılan en büyük yanlış ise, telefon bildirimlerinin sürekli kontrol edilmesinin sosyalleşmeye katkı sağladığını düşünmektir. Oysa gerçek sosyallik, ekran başında geçirilen süreden ziyade yüz yüze kurulan kaliteli iletişimlerle gelişir. Bu dengeyi kurmak, genel esenlik halimizi iyileştiren anahtar bir beceridir.",
+  "sorular": [
+    {
+      "soru": "Ayşe her gece yatmadan hemen önce yarım saat sosyal medyada geziniyor ve ardından sabahları çok yorgun uyandığını fark ediyor. Ayşe'nin esenliğini korumak için aşağıdakilerden hangisini yapması en uygun olur?",
+      "secenekler": {
+        "a": "Daha fazla içerik izleyerek uykusunu getirmeli.",
+        "b": "Ekran süresini kısıtlayıp uyku öncesi kitap okumalı.",
+        "c": "Telefon bildirimlerini her an açık tutmalı."
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Mavi ışık ve zihinsel uyarılma uyku kalitesini olumsuz etkiler.",
+      "id": "s08.ingilizce.u03.k20.orta.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.3.S2)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Arkadaş grubuyla dışarı çıkan Kerem, sürekli telefondan videolar izlediği için arkadaşlarının söylediklerini duymuyor. Bu durumun sosyal yaşam üzerindeki temel olumsuz etkisi nedir?",
+      "secenekler": {
+        "a": "Dijital içerikler hakkında daha fazla bilgi sahibi olur.",
+        "b": "Yüz yüze iletişimin kalitesi düşer ve kopukluk yaşanır.",
+        "c": "Telefonu sayesinde arkadaşlarıyla daha modern bir bağ kurar."
+      },
+      "dogru": "b",
+      "median_time_s": 40,
+      "ipucu": "Dijital araçlar bazen gerçek dünyadaki bağlarımızı zayıflatabilir.",
+      "id": "s08.ingilizce.u03.k20.orta.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.3.S2)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Can, dijital sanat filmlerine karşı büyük bir tutku duyuyor ve bunu arkadaşlarıyla tartışmaktan keyif alıyor. Can'ın bu davranışı hakkında hangisi söylenebilir?",
+      "secenekler": {
+        "a": "Kişisel ilgi alanlarını paylaşmak sosyal esenliğini artırır.",
+        "b": "Sadece popüler filmleri izlemeli, sanat filmleri vakit kaybıdır.",
+        "c": "Sanatla ilgilenmek telefon kullanım süresini artırır."
+      },
+      "dogru": "a",
+      "median_time_s": 35,
+      "ipucu": "İlgi alanlarını paylaşmak kişisel esenliği ve sosyal bağı güçlendirir.",
+      "id": "s08.ingilizce.u03.k20.orta.3",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.3.S2)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Cep telefonlarını yatmadan hemen önce kullanmak sağlığımızı genellikle nasıl etkiler?",
+      "secenekler": {
+        "a": "Uykuya dalmamızı çok daha kolaylaştırır.",
+        "b": "Uyku kalitesini ve süresini olumsuz etkiler.",
+        "c": "Sağlığımız üzerinde hiçbir etkisi yoktur."
+      },
+      "dogru": "b",
+      "median_time_s": 20,
+      "ipucu": "Ekranlardaki ışık zihnimizi canlı tutar.",
+      "id": "s08.ingilizce.u03.k20.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.3.S2)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Kişisel tercihlerimiz (sevdiğimiz filmler veya hobiler) ile ilgili aşağıdakilerden hangisi doğrudur?",
+      "secenekler": {
+        "a": "Sadece başkalarının beğendiği şeyleri tercih etmeliyiz.",
+        "b": "Herkesin aynı filmleri izlemesi zorunludur.",
+        "c": "Kişisel tercihlerimiz karakterimizi ve sosyal esenliğimizi yansıtır."
+      },
+      "dogru": "c",
+      "median_time_s": 25,
+      "ipucu": "Hobilerimiz bizi biz yapan unsurlardır.",
+      "id": "s08.ingilizce.u03.k20.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.3.S2)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.ingilizce.u03.k20",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T01:58:10.656069+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: ENG.8.3.S2)",
+  "video": null
+}

@@ -1,0 +1,84 @@
+{
+  "ozet": "Doğrusal fonksiyonlar, bağımsız değişkendeki değişimin bağımlı değişkende sabit bir oranla sonuçlandığı gerçek yaşam durumlarını modellememizi sağlar. Genellikle f(x) = ax + b biçiminde gösterilirler; burada 'a' değişim oranını, 'b' ise başlangıç değerini ifade eder. Örneğin, taksimetre açılış ücreti 20 TL olan ve her kilometre için 10 TL eklenen bir ulaşım hizmeti f(x) = 10x + 20 şeklinde modellenir. Burada 'x' gidilen yolu, 'f(x)' ise toplam ödenecek ücreti temsil eder. Sık yapılan bir hata, bağımlı ve bağımsız değişkenleri karıştırarak denklemi yanlış kurmaktır. Değişkenlerin birbirine nasıl etki ettiğini belirlemek, fonksiyonun doğru kurulması için en kritik adımdır.",
+  "sorular": [
+    {
+      "soru": "Bir kırtasiyeci, tanesi 5 TL olan kalemlerden satın alan bir müşterisine 10 TL'lik hediye çeki tanımlıyor. Toplam ödenen tutarı temsil eden fonksiyon hangisidir?",
+      "secenekler": {
+        "a": "f(x) = 5x + 10",
+        "b": "f(x) = 10x + 5",
+        "c": "f(x) = 5x - 10"
+      },
+      "dogru": "c",
+      "median_time_s": 45,
+      "ipucu": "Hediye çeki ödenen toplam tutardan çıkarılmalıdır.",
+      "id": "s08.matematik.u02.k02.orta.1",
+      "kaynak": "YZ taslağı (kazanım: MAT.8.2.2)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir bitki fidanı dikildiğinde boyu 15 cm'dir ve her hafta 3 cm uzamaktadır. 8. haftanın sonunda fidanın boyu kaç cm olur?",
+      "secenekler": {
+        "a": "30",
+        "b": "39",
+        "c": "45"
+      },
+      "dogru": "b",
+      "median_time_s": 60,
+      "ipucu": "Fonksiyonu f(x) = 3x + 15 olarak kurup x yerine 8 yazın.",
+      "id": "s08.matematik.u02.k02.orta.2",
+      "kaynak": "YZ taslağı (kazanım: MAT.8.2.2)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir internet paketi için aylık 80 TL sabit ücret ve kullanılan her 1 GB veri için 2 TL ek ücret ödenmektedir. Ayda 40 GB veri kullanan birinin faturası kaç TL gelir?",
+      "secenekler": {
+        "a": "120",
+        "b": "160",
+        "c": "200"
+      },
+      "dogru": "b",
+      "median_time_s": 50,
+      "ipucu": "Değişken ücreti GB miktarıyla çarpıp sabit ücreti ekleyin.",
+      "id": "s08.matematik.u02.k02.orta.3",
+      "kaynak": "YZ taslağı (kazanım: MAT.8.2.2)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Bir doğrusal fonksiyonun 'a' katsayısı neyi temsil eder?",
+      "secenekler": {
+        "a": "Başlangıç değerini",
+        "b": "Değişim oranını",
+        "c": "Toplam değeri"
+      },
+      "dogru": "b",
+      "median_time_s": 20,
+      "ipucu": "Artış veya azalış miktarını düşünün.",
+      "id": "s08.matematik.u02.k02.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: MAT.8.2.2)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "f(x) = 4x + 10 fonksiyonunda x = 0 değeri için sonuç kaçtır?",
+      "secenekler": {
+        "a": "0",
+        "b": "4",
+        "c": "10"
+      },
+      "dogru": "c",
+      "median_time_s": 15,
+      "ipucu": "x yerine 0 yazarak işlemi yapın.",
+      "id": "s08.matematik.u02.k02.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: MAT.8.2.2)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.matematik.u02.k02",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:13:27.084231+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: MAT.8.2.2)",
+  "video": null
+}

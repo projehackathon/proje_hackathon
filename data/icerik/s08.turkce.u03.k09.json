@@ -1,0 +1,84 @@
+{
+  "ozet": "Metinlerde anlamını bilmediğimiz kelimelerle karşılaştığımızda, bu kelimelerin anlamını bağlamdan yola çıkarak tahmin etme becerisi okuduğumuzu anlamanın temel taşıdır. Bir kelimenin anlamını çözmek için o kelimenin geçtiği cümlenin bütününe bakmalı ve çevresindeki kelimelerin ipuçlarını kullanmalıyız. Örneğin, 'Bugün hava o kadar pusluydu ki karşıdaki ağaçlar silüet gibi görünüyordu.' cümlesinde puslu kelimesini bilmiyorsak, cümlenin devamındaki net olmayan görüntü bilgisinden yola çıkarak bu kelimenin bulanık bir hava durumunu temsil ettiğini tahmin edebiliriz. Birçok öğrenci, anlamını bilmediği bir kelimeyi hemen sözlüğe bakarak çözmeye çalışır ancak bu durum okuma hızını ve akışını kesintiye uğratır. Sözlük kullanmadan önce cümlenin genel anlamından çıkarım yapmak, dil becerimizi daha çok geliştirir. Unutmayın, yazarın seçtiği kelimeler o cümlenin ana duygusuyla bir uyum içindedir. Bu uyumu yakalamak, tahminlerinizin doğruluğunu artıracaktır.",
+  "sorular": [
+    {
+      "soru": "'Deniz kenarındaki sarp kayalıklara tırmanırken nefes nefese kalmıştık.' cümlesindeki sarp kelimesinin anlamını cümleden yola çıkarak nasıl tahmin edebilirsiniz?",
+      "secenekler": {
+        "a": "Düz ve geniş alanlar",
+        "b": "Dik ve çıkılması zor yerler",
+        "c": "Yumuşak ve kumlu yapılar"
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Kayalıklara tırmanırken nefes nefese kalmak nasıl bir yer olduğunu hissettirir?",
+      "id": "s08.turkce.u03.k09.orta.1",
+      "kaynak": "YZ taslağı (kazanım: T.O.8.4)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "'Kitaplar, insan zihninin köhneleşmiş köşelerini aydınlatan birer meşale gibidir.' cümlesinde köhneleşmiş kelimesiyle yazar neyi kastetmiş olabilir?",
+      "secenekler": {
+        "a": "Bakımsız, eskimiş veya yıpranmış",
+        "b": "Modern, yenilikçi ve parlak",
+        "c": "Çok hareketli ve neşeli"
+      },
+      "dogru": "a",
+      "median_time_s": 50,
+      "ipucu": "Aydınlatılması gereken bir köşe nasıl bir yerdir?",
+      "id": "s08.turkce.u03.k09.orta.2",
+      "kaynak": "YZ taslağı (kazanım: T.O.8.4)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "'Gezgin, vardığı kasabadaki herkesin yüzündeki memnuniyetsiz ifadeyi görünce, buradaki insanların mahzun bir ruh hali içinde olduğunu hemen anladı.' cümlesindeki mahzun kelimesinin karşılığı aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "a": "Neşeli ve coşkulu",
+        "b": "Öfkeli ve saldırgan",
+        "c": "Üzgün ve boynu bükük"
+      },
+      "dogru": "c",
+      "median_time_s": 50,
+      "ipucu": "Memnuniyetsiz bir ifade ile nasıl bir ruh hali örtüşür?",
+      "id": "s08.turkce.u03.k09.orta.3",
+      "kaynak": "YZ taslağı (kazanım: T.O.8.4)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "'Yolun iki yanındaki ihtiyar ağaçlar, yıllara meydan okuyarak yükseliyordu.' cümlesinde ihtiyar kelimesi ne anlama gelir?",
+      "secenekler": {
+        "a": "Genç",
+        "b": "Yaşlı",
+        "c": "Yeni"
+      },
+      "dogru": "b",
+      "median_time_s": 20,
+      "ipucu": "Yıllara meydan okumak kimler için kullanılır?",
+      "id": "s08.turkce.u03.k09.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: T.O.8.4)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "'Tüm hazırlıklar tamamlanınca nihayet yola koyulduk.' cümlesindeki nihayet kelimesi hangisinin yerine kullanılabilir?",
+      "secenekler": {
+        "a": "Sonunda",
+        "b": "Aniden",
+        "c": "Yavaşça"
+      },
+      "dogru": "a",
+      "median_time_s": 20,
+      "ipucu": "Hazırlıklar tamamlandıktan sonra ne olur?",
+      "id": "s08.turkce.u03.k09.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: T.O.8.4)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.turkce.u03.k09",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:28:13.552600+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: T.O.8.4)",
+  "video": null
+}

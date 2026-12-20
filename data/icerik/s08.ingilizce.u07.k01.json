@@ -1,0 +1,84 @@
+{
+  "ozet": "Doğadaki yaşam, ekosistemimizin dengeli ve sağlıklı bir şekilde devam etmesini sağlayan canlılar ve süreçlerdir. Küresel problemler ise bu dengeyi bozan doğal afetler ve insan kaynaklı zararlardır; örneğin, şiddetli bir orman yangını sadece ağaçlara zarar vermekle kalmaz, aynı zamanda birçok hayvanın yaşam alanını yok eder. Doğal afetlerin etkilerini anlamak, dünyamızı korumak için attığımız ilk adımdır. Birçok öğrenci doğal afetlerin sadece insanların evlerine zarar verdiğini düşünerek hataya düşer, ancak bu olaylar tüm canlı türlerinin yaşam döngüsünü derinden etkiler. Bu yüzden doğayı bir bütün olarak korumak oldukça önemlidir. Bilinçli bireyler olarak çevremize karşı duyarlı olmalıyız.",
+  "sorular": [
+    {
+      "soru": "Bir haber bülteninde orman yangınlarının habitat kaybına yol açtığı anlatılıyor. Haberi dinlemeden önce, orman yangınlarının en doğrudan sonucu olarak aşağıdakilerden hangisini beklemeliyiz?",
+      "secenekler": {
+        "a": "Hava sıcaklığının artması",
+        "b": "Yaban hayvanlarının barınaklarını kaybetmesi",
+        "c": "Daha fazla ağaç dikilmesi"
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Metinde 'habitat' kelimesi 'canlıların yaşadığı yer' anlamında kullanılmıştır.",
+      "id": "s08.ingilizce.u07.k01.orta.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.7.L1)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Küresel ısınmanın deniz seviyesini yükseltmesi ve bazı adaların sular altında kalmasıyla ilgili bir video izleyeceksin. Bu izleme öncesinde hangi ön hazırlığı yapman en mantıklıdır?",
+      "secenekler": {
+        "a": "Kıyı bölgelerindeki ekosistemlerin nasıl etkileneceğini düşünmek",
+        "b": "Denizlerdeki suyun tuz oranını hesaplamak",
+        "c": "Sadece karadaki hayvanların göç yollarını incelemek"
+      },
+      "dogru": "a",
+      "median_time_s": 50,
+      "ipucu": "Deniz seviyesi yükseliyorsa kıyı ekosistemi doğrudan tehdit altındadır.",
+      "id": "s08.ingilizce.u07.k01.orta.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.7.L1)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir doğal afet raporunu dinlemeden önce içerikle ilgili şu yorumlardan hangisi 'doğal afetlerin insan yaşamına olan etkisini' en iyi özetler?",
+      "secenekler": {
+        "a": "Doğal afetler sadece maddi hasara yol açar",
+        "b": "İnsanlar afetlerden sonra doğayı daha az önemser",
+        "c": "Doğal afetler insanların günlük rutinlerini ve barınma ihtiyaçlarını bozar"
+      },
+      "dogru": "c",
+      "median_time_s": 40,
+      "ipucu": "İnsan yaşamı denildiğinde barınma ve günlük rutinlerin aksaması akla gelir.",
+      "id": "s08.ingilizce.u07.k01.orta.3",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.7.L1)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Orman yangınları ve seller gibi olaylara genel olarak ne ad verilir?",
+      "secenekler": {
+        "a": "Natural disasters",
+        "b": "Global warming",
+        "c": "Animal rights"
+      },
+      "dogru": "a",
+      "median_time_s": 20,
+      "ipucu": "Bu olaylar doğanın kendi gücüyle ortaya çıkar.",
+      "id": "s08.ingilizce.u07.k01.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.7.L1)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Doğal afetler doğaya zarar verdiğinde, hayvanlar için ne tür bir tehlike oluşur?",
+      "secenekler": {
+        "a": "Daha çok yemek bulurlar",
+        "b": "Yaşam alanlarını kaybederler",
+        "c": "Daha hızlı çoğalırlar"
+      },
+      "dogru": "b",
+      "median_time_s": 20,
+      "ipucu": "Doğal afetler hayvanların yuvalarını yok edebilir.",
+      "id": "s08.ingilizce.u07.k01.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.7.L1)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.ingilizce.u07.k01",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:06:11.557628+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: ENG.8.7.L1)",
+  "video": null
+}

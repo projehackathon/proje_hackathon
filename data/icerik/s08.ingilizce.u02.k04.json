@@ -1,0 +1,84 @@
+{
+  "ozet": "Sınıf içi öğrenme hayatı, öğrencilerin ders çalışma süreçlerinde hangi yöntemleri ve teknolojileri tercih ettiklerini anlamalarını ifade eder. Örneğin, bazı öğrenciler görsel materyallerle veya videolarla çalışmaktan keyif alırken, diğerleri grup tartışmaları veya interaktif uygulamaları daha verimli bulabilir. Bu süreçte kendi öğrenme tarzını fark etmek, derslerdeki başarını artırmanın ilk adımıdır. Sık yapılan bir yanlış ise, herkesin aynı yöntemle aynı hızda öğreneceğini varsayarak kendine uygun olmayan tekniklerde ısrar etmektir. Kendi öğrenme tercihlerini belirleyerek, teknolojiyi bir araç olarak nasıl daha verimli kullanabileceğini planlayabilirsin. Başarılı bir öğrenme deneyimi, bireysel ihtiyaçlarını keşfetmenle başlar.",
+  "sorular": [
+    {
+      "soru": "Ayşe görsel hafızasının güçlü olduğunu ve videolarla daha iyi anladığını fark etmiştir. Buna göre, Ayşe'nin sınıf içi öğrenme tercihi için aşağıdakilerden hangisi en uygun yorum olur?",
+      "secenekler": {
+        "a": "Sadece grup tartışmalarına katılarak öğrenmelidir.",
+        "b": "Dijital videolar ve grafikler içeren öğrenme araçlarını tercih etmelidir.",
+        "c": "Sadece sessiz kütüphanede yazarak çalışmayı seçmelidir."
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Görsel hafıza ve video kullanımı arasındaki ilişkiyi düşün.",
+      "id": "s08.ingilizce.u02.k04.orta.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.2.L4)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir grup öğrenciden bir proje hakkında fikir yürütmeleri istendiğinde, Ali 'Ben etkileşimli tahtada oyunlar oynamayı seviyorum', Ayşe ise 'Ben herkesle konuşarak fikir alışverişi yapmayı seviyorum' demiştir. Bu durum neyi gösterir?",
+      "secenekler": {
+        "a": "Ali'nin teknoloji odaklı, Ayşe'nin ise sosyal etkileşim odaklı olduğunu.",
+        "b": "Her ikisinin de öğrenme tercihlerinin aynı olduğunu.",
+        "c": "Sınıftaki tüm teknolojilerin gereksiz olduğunu."
+      },
+      "dogru": "a",
+      "median_time_s": 50,
+      "ipucu": "Kişilerin kendi tercihlerini yansıtma süreçlerine odaklan.",
+      "id": "s08.ingilizce.u02.k04.orta.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.2.L4)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Teknoloji kullanımında 'kişisel öğrenme tercihi' bağlamında aşağıdakilerden hangisi yanlıştır?",
+      "secenekler": {
+        "a": "Her teknoloji aracı her öğrenci için en iyi sonucu vermeyebilir.",
+        "b": "Kendi öğrenme hızına ve tarzına göre dijital araçlar seçmek verimliliği artırır.",
+        "c": "En yeni çıkan her uygulama, tüm öğrenciler için zorunlu ve en verimli yöntemdir."
+      },
+      "dogru": "c",
+      "median_time_s": 40,
+      "ipucu": "Kişisel tercihler ve evrensellik arasındaki farkı değerlendir.",
+      "id": "s08.ingilizce.u02.k04.orta.3",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.2.L4)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "İnteraktif bir öğrenme platformunda çalışmayı tercih eden bir öğrenci için aşağıdakilerden hangisi doğrudur?",
+      "secenekler": {
+        "a": "Teknolojiyi öğrenme sürecinin bir parçası olarak görür.",
+        "b": "Teknolojiyi sadece oyun oynamak için kullanır.",
+        "c": "Hiçbir dijital aracı kullanmak istemez."
+      },
+      "dogru": "a",
+      "median_time_s": 20,
+      "ipucu": "Tercih edilen araç ile öğrenme amacı arasındaki ilişkiye bak.",
+      "id": "s08.ingilizce.u02.k04.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.2.L4)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Sınıfta arkadaşlarıyla grup çalışması yapmayı seven bir öğrencinin öncelikli tercihi hangisidir?",
+      "secenekler": {
+        "a": "Yalnız başına sessizce kitap okumak.",
+        "b": "Diğer öğrencilerle fikir alışverişinde bulunmak.",
+        "c": "Sadece bilgisayar başında tek başına çalışmak."
+      },
+      "dogru": "b",
+      "median_time_s": 25,
+      "ipucu": "Grup çalışması kavramının tanımını hatırla.",
+      "id": "s08.ingilizce.u02.k04.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.2.L4)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.ingilizce.u02.k04",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T01:54:08.744889+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: ENG.8.2.L4)",
+  "video": null
+}

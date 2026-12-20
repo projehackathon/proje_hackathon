@@ -1,0 +1,84 @@
+{
+  "ozet": "Dünya üzerindeki yaşam ve kültür, farklı toplumların sahip olduğu benzersiz gelenekleri ve yemek alışkanlıklarını kapsar. Yemek kültürü, insanların yerel ürünleri nasıl pişirdiğini ve hangi malzemeleri tercih ettiğini belirleyen temel bir yaşam tarzıdır. Örneğin, Uzak Doğu'da pirinç ve deniz ürünleri temel gıda maddesi iken, Akdeniz mutfağında zeytinyağı ve sebzeler ön plandadır. Bu farklılıklar insanların kültürünü yansıtan en önemli unsurlardan biridir. Bir kültürün yemek tarzını anlamak, o toplumun yaşam biçimini ve coğrafi koşullarını anlamak demektir. Ancak sık yapılan bir hata, kendi yemek alışkanlıklarımızı tek doğru kabul ederek diğer kültürlerin farklı tatlarını yargılamaktır. Oysa her toplumun mutfağı, kendi hikayesine ve doğasına göre şekillenmiş değerli bir mirastır.",
+  "sorular": [
+    {
+      "soru": "Ayşe, arkadaşı için bir yemek planı hazırlıyor. Arkadaşı baharatlı yemekleri sevmediğini ancak taze sebzeler ve zeytinyağlıları çok sevdiğini söylüyor. Ayşe hangi mutfak tarzını tercih etmelidir?",
+      "secenekler": {
+        "a": "Uzak Doğu Mutfağı",
+        "b": "Akdeniz Mutfağı",
+        "c": "Meksika Mutfağı"
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Baharatlı olmayan ve zeytinyağlı sebze yemekleri hangi bölgenin karakteristik özelliğidir?",
+      "id": "s08.ingilizce.u06.k12.orta.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.6.W1)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Farklı ülkelerden gelen öğrenciler okul kantininde yemeklerini yiyor. Japon öğrenci çubuk kullanarak yemek yerken, İngiliz öğrenci çatal bıçak kullanıyor. Bu durum bizlere neyi gösterir?",
+      "secenekler": {
+        "a": "Yemek yeme araçlarının kültürel bir kimlik parçası olduğunu",
+        "b": "Çubukla yemenin sadece sağlık için yapıldığını",
+        "c": "Çatal bıçağın her kültürde en eski araç olduğunu"
+      },
+      "dogru": "a",
+      "median_time_s": 50,
+      "ipucu": "Yemek yeme şekilleri toplumların geleneksel alışkanlıklarıyla doğrudan bağlantılıdır.",
+      "id": "s08.ingilizce.u06.k12.orta.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.6.W1)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir festivalde stant açan bir kişi, kendi ülkesindeki yemeklerin pişirilme yöntemini 'kızartma yerine buharda pişirme' olarak tanımlıyor. Bu kişi muhtemelen hangi yemek kültüründen gelmektedir?",
+      "secenekler": {
+        "a": "Geleneksel Asya mutfağı",
+        "b": "Güney Avrupa mutfağı",
+        "c": "Kuzey Amerika mutfağı"
+      },
+      "dogru": "a",
+      "median_time_s": 40,
+      "ipucu": "Buharda pişirme yöntemi özellikle hangi bölge mutfağının temel tekniğidir?",
+      "id": "s08.ingilizce.u06.k12.orta.3",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.6.W1)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Bir ülkenin kendine özgü yemek pişirme yöntemlerine ve malzeme tercihlerine ne ad verilir?",
+      "secenekler": {
+        "a": "Teknoloji",
+        "b": "Mutfak kültürü",
+        "c": "Coğrafi işaret"
+      },
+      "dogru": "b",
+      "median_time_s": 20,
+      "ipucu": "Yemek ve kültür kelimelerinin birleşimiyle oluşan terimi düşün.",
+      "id": "s08.ingilizce.u06.k12.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.6.W1)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "İtalya denince akla gelen en temel yemek türü aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "a": "Sushi",
+        "b": "Pizza ve makarna",
+        "c": "Kebap"
+      },
+      "dogru": "b",
+      "median_time_s": 15,
+      "ipucu": "İtalya'nın dünya çapında ünlü olan hamur işi yemekleri nelerdir?",
+      "id": "s08.ingilizce.u06.k12.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.6.W1)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.ingilizce.u06.k12",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:05:05.001476+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: ENG.8.6.W1)",
+  "video": null
+}

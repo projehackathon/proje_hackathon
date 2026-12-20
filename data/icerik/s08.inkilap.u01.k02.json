@@ -1,0 +1,84 @@
+{
+  "ozet": "Mustafa Kemal Atatürk, çocukluk yıllarından itibaren disiplinli ve öğrenmeye meraklı bir kişilik geliştirmiştir. Çocuk, komutan ve devlet adamı olarak sergilediği tutum, onun bir bütün olarak karakterini şekillendirmiştir. Örneğin, çocukken arkadaşları arasında gösterdiği liderlik özelliği, ileride bir komutan olarak Çanakkale veya Kurtuluş Savaşı'ndaki kararlı duruşuna temel oluşturmuştur. Devlet adamı olduğunda ise yenilikçi ve barışçı politikalarla modern Türkiye Cumhuriyeti'ni kurmuştur. Birçok kişi onun sadece savaş kahramanı olduğunu düşünür, ancak o aynı zamanda eğitime ve demokrasiye derin önem veren çok yönlü bir liderdir. Hayatını sadece savaşlara sığdırmak, onun inkılapçı ve ileri görüşlü kişiliğini göz ardı etmek olur. Onun hayatı, bir bireyin azimle milletinin kaderini nasıl değiştirebileceğinin en güzel örneğidir.",
+  "sorular": [
+    {
+      "soru": "Mustafa Kemal'in Selanik'teki çocukluk yıllarında mahalle mektebine başlaması ve ardından Şemsi Efendi Mektebi'ne geçmesi, onun eğitim hayatına nasıl bir perspektif kazandırmıştır?",
+      "secenekler": {
+        "a": "Sadece askeri eğitim alması gerektiğini anlamıştır.",
+        "b": "Modern ve geleneksel yöntemleri karşılaştırarak eğitimde yenilikçiliği benimsemiştir.",
+        "c": "Eğitim sürecinde ailesinin fikirlerine tamamen karşı çıkmıştır."
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Farklı okullarda bulunması, eğitim yöntemlerini kıyaslamasını sağlamıştır.",
+      "id": "s08.inkilap.u01.k02.orta.1",
+      "kaynak": "YZ taslağı (kazanım: İTA.8.1.2)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Atatürk'ün Birinci Dünya Savaşı'nda Çanakkale'deki başarısı ile Cumhuriyet'in ilk yıllarında ekonomi alanında yaptığı çalışmalar karşılaştırıldığında, hangi ortak özellik öne çıkmaktadır?",
+      "secenekler": {
+        "a": "Her iki alanda da tam bağımsızlığı hedeflemesi.",
+        "b": "İki dönemde de sadece yabancı uzmanlardan destek alması.",
+        "c": "Askeri stratejilerin ekonomik planlarla tamamen aynı olması."
+      },
+      "dogru": "a",
+      "median_time_s": 50,
+      "ipucu": "Atatürk, her alanda ulusal egemenliğe ve tam bağımsızlığa önem vermiştir.",
+      "id": "s08.inkilap.u01.k02.orta.2",
+      "kaynak": "YZ taslağı (kazanım: İTA.8.1.2)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Atatürk'ün 'Yurtta sulh, cihanda sulh' sözü, onun komutanlık vasıfları ile birleştirildiğinde devlet adamlığı hakkında hangisi çıkarılabilir?",
+      "secenekler": {
+        "a": "Savaşı hayatının her döneminde amaç edindiği.",
+        "b": "Komutan olarak savaşı bilmesine rağmen devlet adamı olarak barışı önceliklendirdiği.",
+        "c": "Diplomasiyi askeri gücün tamamen altında tuttuğu."
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Savaşı zorunlu hallerde yapılması gereken bir eylem olarak görmüştür.",
+      "id": "s08.inkilap.u01.k02.orta.3",
+      "kaynak": "YZ taslağı (kazanım: İTA.8.1.2)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Mustafa Kemal Atatürk'ün doğduğu ve çocukluğunun geçtiği şehir aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "a": "Selanik",
+        "b": "Manastır",
+        "c": "Ankara"
+      },
+      "dogru": "a",
+      "median_time_s": 15,
+      "ipucu": "Atatürk 1881 yılında bu şehirde dünyaya gelmiştir.",
+      "id": "s08.inkilap.u01.k02.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: İTA.8.1.2)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Atatürk'ün askeri eğitim aldığı ve fikir dünyasının şekillendiği okul türü aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "a": "İlkokul",
+        "b": "Harbiye ve Harp Akademisi",
+        "c": "Sadece medrese"
+      },
+      "dogru": "b",
+      "median_time_s": 20,
+      "ipucu": "Subay olmak için gittiği okullardır.",
+      "id": "s08.inkilap.u01.k02.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: İTA.8.1.2)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.inkilap.u01.k02",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:11:12.152518+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: İTA.8.1.2)",
+  "video": null
+}

@@ -1,0 +1,84 @@
+{
+  "ozet": "Dünya kültürü, farklı milletlerin yemek pişirme alışkanlıkları ve damak tatları sayesinde çeşitlenen zengin bir yapıdır. Bir mutfak kültürü, toplumların iklimi, gelenekleri ve coğrafi koşulları ile şekillenir. Örneğin, Uzak Doğu'da yemekler genellikle buharda pişirilirken, Akdeniz mutfağında zeytinyağı ve sebze odaklı bir yaklaşım ön plandadır. Bu farklılıklar, dünyayı keşfetmek için harika birer kapıdır. Yemek kültürlerini öğrenmek, başkalarına karşı daha anlayışlı ve saygılı olmamızı sağlar. Sık yapılan bir yanlış, başka kültürlerin yemeklerini sadece damak tadımıza uymadığı için yargılamaktır. Oysa önemli olan, bu farklılıkların nasıl geliştiğini anlamaya çalışmaktır.",
+  "sorular": [
+    {
+      "soru": "Ayşe, Japon arkadaşı Kenji'nin evine yemeğe gitmiştir. Kenji, öğle yemeğinde buharda pişirilmiş sebze ve taze deniz ürünleri ikram etmiştir. Ayşe, Türk mutfağındaki gibi ağır soslar ve yoğun kızartmalar beklediği için şaşırmıştır. Bu duruma göre aşağıdakilerden hangisi doğrudur?",
+      "secenekler": {
+        "a": "Kenji, misafiri için bilerek kötü yemek yapmıştır.",
+        "b": "Mutfak kültürleri coğrafi ve geleneksel etmenlere göre farklılaşır.",
+        "c": "Ayşe, her ülkede Türk yemeklerinin pişirilmesini beklemelidir."
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Yemek alışkanlıklarının ülkeden ülkeye değişmesinin nedenini düşün.",
+      "id": "s08.ingilizce.u06.k14.orta.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.6.W3)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir okul projesi için 'Farklı Mutfaklar' adlı bir sunum hazırlıyorsun. Sunumunda İtalyanların pizza ve makarna çeşitlerine, Meksikalıların ise baharatlı ve acı soslu 'taco'larına yer veriyorsun. Bu çalışmanla hangi mesajı vermeye çalışıyorsun?",
+      "secenekler": {
+        "a": "Sadece acı yemeklerin dünya çapında kabul gördüğünü.",
+        "b": "İtalyan yemeklerinin Meksika yemeklerinden daha sağlıklı olduğunu.",
+        "c": "Dünya üzerindeki yemek çeşitliliğinin kültürel bir zenginlik olduğunu."
+      },
+      "dogru": "c",
+      "median_time_s": 40,
+      "ipucu": "Farklı yemekleri bir araya getirmenin temel amacını yorumla.",
+      "id": "s08.ingilizce.u06.k14.orta.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.6.W3)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Hangi ifade, farklı bir yemek kültürüyle karşılaşıldığında gösterilmesi gereken saygılı bir tutumdur?",
+      "secenekler": {
+        "a": "Yemeğin tadına bakıp, kendi kültürümüzden farklı teknikleri öğrenmeye çalışmak.",
+        "b": "Sadece kendi kültürümüze ait yemeklerin doğru yöntemle pişirildiğini iddia etmek.",
+        "c": "Farklı yemek teknikleri kullanan kişileri eleştirerek yemekleri reddetmek."
+      },
+      "dogru": "a",
+      "median_time_s": 35,
+      "ipucu": "Kültürlerarası iletişimde açık görüşlü olmak neden önemlidir?",
+      "id": "s08.ingilizce.u06.k14.orta.3",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.6.W3)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "İtalya denince akla gelen en ünlü yemeklerden biri aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "a": "Pizza",
+        "b": "Sushi",
+        "c": "Kuru fasulye"
+      },
+      "dogru": "a",
+      "median_time_s": 15,
+      "ipucu": "İtalyan mutfağı ile özdeşleşmiş hamur işi yemeğini hatırla.",
+      "id": "s08.ingilizce.u06.k14.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.6.W3)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Buharda pişirme (steaming) yöntemi, genellikle hangi kültürün yemek alışkanlıklarında daha yaygın olarak görülür?",
+      "secenekler": {
+        "a": "Uzak Doğu",
+        "b": "İskandinav",
+        "c": "Orta Doğu"
+      },
+      "dogru": "a",
+      "median_time_s": 20,
+      "ipucu": "Özet metindeki Uzak Doğu örneğini tekrar gözden geçir.",
+      "id": "s08.ingilizce.u06.k14.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.6.W3)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.ingilizce.u06.k14",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:05:04.109673+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: ENG.8.6.W3)",
+  "video": null
+}

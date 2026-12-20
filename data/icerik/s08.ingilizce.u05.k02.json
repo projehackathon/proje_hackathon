@@ -1,0 +1,84 @@
+{
+  "ozet": "Şehir ve mahalle hayatı, bireylerin günlük rutinlerini ve sosyalleşme biçimlerini doğrudan etkileyen iki farklı yaşam alanıdır. Şehirler; iş imkanları, kültürel etkinlikler ve çeşitli spor olanakları sunarken, kırsal bölgeler ise daha sakin, temiz hava dolu ve doğayla iç içe bir yaşam vadeder. Örneğin; bir büyükşehirde hafta sonu büyük bir stadyumda maça gitmek kolayken, köyde ise arkadaşlarınızla açık havada top oynamak daha yaygındır. Şehir hayatının karmaşası ve trafik gibi dezavantajları olabileceği gibi, kırsal yaşamın da sosyal olanaklarının kısıtlı olması bir eksiklik olarak görülebilir. Pek çok öğrenci, şehir hayatını sadece alışveriş merkezlerinden ibaret sanarak hata yapar. Oysa gerçek sosyal yaşam, komşuluk ilişkileri ve yerel toplulukların sunduğu deneyimlerle zenginleşir. Bu iki yaşam tarzı arasındaki farkı anlamak, gelecekte nasıl bir çevrede yaşamak istediğimize karar vermemize yardımcı olur.",
+  "sorular": [
+    {
+      "soru": "Ayşe, büyük bir şehirde yaşamaktan bıkmış ve sessizlik arıyor. Kırsal bölgeye taşınırsa hangi sosyal değişiklikle karşılaşması en muhtemeldir?",
+      "secenekler": {
+        "a": "Sosyal etkinliklere ve büyük spor müsabakalarına erişimin artması.",
+        "b": "Düzenli bir toplu taşıma ağına ve çok çeşitli kafe seçeneklerine sahip olması.",
+        "c": "Daha az kalabalık ortamda, doğa odaklı aktivitelerle vaktini geçirmesi."
+      },
+      "dogru": "c",
+      "median_time_s": 45,
+      "ipucu": "Şehirdeki hareketlilik ile köydeki dinginlik farkına odaklan.",
+      "id": "s08.ingilizce.u05.k02.orta.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.5.L2)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir dergide şu yazı yer almaktadır: 'Şehirdeki stadyumlar ve modern spor tesisleri gençlere büyük avantaj sağlıyor.' Bu bilgi ışığında, kırsal bölgede yaşayan birinin spor yapma konusunda en büyük zorluğu ne olabilir?",
+      "secenekler": {
+        "a": "Spor yapacak açık alanın hiç bulunmaması.",
+        "b": "Profesyonel eğitim veren modern spor tesislerine erişimin zor olması.",
+        "c": "Kırsal alanda spor yapmanın şehirdekine göre daha pahalı olması."
+      },
+      "dogru": "b",
+      "median_time_s": 50,
+      "ipucu": "Kırsal bölgelerde olanaklar sınırlı, şehirlerde ise çeşitlilik daha fazladır.",
+      "id": "s08.ingilizce.u05.k02.orta.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.5.L2)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Metropol bir şehirde yaşayan birinin, kırsal bir kasabayı ziyaret ettiğinde hissettiği 'pros and cons' (artı ve eksiler) dengesi aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "a": "Artısı temiz hava ve huzur, eksisi ulaşım ve eğlence kısıtlılığıdır.",
+        "b": "Artısı hızlı ulaşım, eksisi gürültü ve hava kirliliğidir.",
+        "c": "Artısı sosyal etkinlik çeşitliliği, eksisi ise yaşamın çok pahalı olmasıdır."
+      },
+      "dogru": "a",
+      "median_time_s": 55,
+      "ipucu": "Metropolde yaşayan biri için şehir zaten hızlıdır; kasaba onun için başka bir dünyadır.",
+      "id": "s08.ingilizce.u05.k02.orta.3",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.5.L2)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Aşağıdakilerden hangisi genellikle 'şehir' hayatının sunduğu bir sosyal imkandır?",
+      "secenekler": {
+        "a": "Ekin ekmek ve tarımla uğraşmak.",
+        "b": "Büyük stadyumlarda futbol maçı izlemek.",
+        "c": "Her sabah sadece kuş sesleriyle uyanmak."
+      },
+      "dogru": "b",
+      "median_time_s": 25,
+      "ipucu": "Modern şehirlerdeki büyük tesisleri düşün.",
+      "id": "s08.ingilizce.u05.k02.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.5.L2)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Kırsal bölgelerde yaşamanın en yaygın bilinen avantajı hangisidir?",
+      "secenekler": {
+        "a": "Trafiğin çok yoğun olması.",
+        "b": "Daha az gürültü ve temiz hava.",
+        "c": "Alışveriş merkezlerinin yan yana dizilmesi."
+      },
+      "dogru": "b",
+      "median_time_s": 20,
+      "ipucu": "Doğa ve sakinlik kırsalın en önemli özelliğidir.",
+      "id": "s08.ingilizce.u05.k02.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.5.L2)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.ingilizce.u05.k02",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:01:11.942319+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: ENG.8.5.L2)",
+  "video": null
+}

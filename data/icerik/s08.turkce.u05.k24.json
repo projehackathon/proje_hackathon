@@ -1,0 +1,84 @@
+{
+  "ozet": "Bağlantı ifadeleri, cümleleri birbirine anlamlı bir şekilde bağlayarak düşünce akışını düzenleyen köprülerdir. 'Çünkü', 'ama', 'oysaki' veya 'bu yüzden' gibi ifadeler, cümleler arasındaki sebep-sonuç veya karşıtlık ilişkilerini belirginleştirir. Örneğin, 'Resim yapmayı çok seviyorum çünkü hayal dünyamı kağıda dökmek beni rahatlatıyor' cümlesinde 'çünkü' ifadesi, sevme nedenini açıklamak için kullanılmıştır. Bu ifadeleri kullanırken yapılan en yaygın hata, zıtlık bildiren cümlelerde yanlış bağlacı seçmektir. Örneğin, 'Çok çalıştım ama başardım' cümlesinde 'ama' bağlacı yanlış kullanılmıştır; çünkü çalışmak başarıyı getirir, burada 'bu yüzden' ifadesi daha uygundur. Doğru bağlaç seçimi, metnin akıcılığını ve anlatmak istediğimiz duygunun netliğini doğrudan etkiler. Bu yüzden, yazdığımız bir metni okurken bağlaçların mantıksal akışa uygunluğunu mutlaka kontrol etmeliyiz.",
+  "sorular": [
+    {
+      "soru": "Bir sanat atölyesinde öğrencilerin yaptığı çalışmalarda 'renklerin uyumu konusunda çok çaba sarf etti, -------- kompozisyonun genelinde bir kopukluk hissediliyordu.' cümlesindeki boşluğa hangi ifade getirilmelidir?",
+      "secenekler": {
+        "a": "çünkü",
+        "b": "oysaki",
+        "c": "aynı zamanda"
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Cümlenin birinci kısmı olumlu çaba, ikinci kısmı olumsuz sonucu anlatıyor; zıtlık bildiren bir bağlaç seçmelisin.",
+      "id": "s08.turkce.u05.k24.orta.1",
+      "kaynak": "YZ taslağı (kazanım: T.K.8.24)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Estetik bir bakış açısına sahip olan bir sanatçı için 'Gördüğü her nesnede farklı bir anlam bulur; -------- etrafındaki herkes ona hayranlıkla bakar.' cümlesini tamamlayan en uygun ifade hangisidir?",
+      "secenekler": {
+        "a": "bu nedenle",
+        "b": "ama",
+        "c": "fakat"
+      },
+      "dogru": "a",
+      "median_time_s": 40,
+      "ipucu": "Birinci bölümdeki özelliğin sonuç doğurduğunu ifade eden bir bağlaç seçmelisin.",
+      "id": "s08.turkce.u05.k24.orta.2",
+      "kaynak": "YZ taslağı (kazanım: T.K.8.24)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir sergi eleştirisi yazan öğrenci, 'Müze gezisini çok keyifli buldum, -------- tabloların ışıklandırması sergiyi yeterince ön plana çıkarmamıştı.' cümlesindeki boşluğa 'ne var ki' ifadesini getirmiştir. Bu kullanım cümlenin anlamını nasıl etkilemiştir?",
+      "secenekler": {
+        "a": "Düşüncenin yönünü olumludan olumsuza çevirmiştir.",
+        "b": "İki olumlu yargıyı pekiştirmiştir.",
+        "c": "Sebebi açıklayan bir yargı eklemiştir."
+      },
+      "dogru": "a",
+      "median_time_s": 50,
+      "ipucu": "Ne var ki bağlacı, öncesindeki olumlu durumu takip eden bir eleştiri veya olumsuz durumu bildirmek için kullanılır.",
+      "id": "s08.turkce.u05.k24.orta.3",
+      "kaynak": "YZ taslağı (kazanım: T.K.8.24)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Aşağıdaki cümlelerin hangisinde 'sebep-sonuç' ilişkisi kuran bir bağlantı ifadesi vardır?",
+      "secenekler": {
+        "a": "Fırçayı eline aldı ama boya seçemedi.",
+        "b": "Hava çok güzel olduğu için dışarıda resim yaptı.",
+        "c": "Sergiye gelmek istediğini söyledi."
+      },
+      "dogru": "b",
+      "median_time_s": 25,
+      "ipucu": "Cümlede 'neden' sorusunun cevabını arayan bağlacı bulmalısın.",
+      "id": "s08.turkce.u05.k24.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: T.K.8.24)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "'Sergideki eserleri çok beğendim -------- sergiyi gezmekten büyük zevk aldım.' cümlesinde boşluğa hangi ifade getirilirse anlam bütünlüğü sağlanır?",
+      "secenekler": {
+        "a": "çünkü",
+        "b": "fakat",
+        "c": "bu yüzden"
+      },
+      "dogru": "c",
+      "median_time_s": 20,
+      "ipucu": "Beğenmek bir sebep, zevk almak ise bir sonuçtur.",
+      "id": "s08.turkce.u05.k24.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: T.K.8.24)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.turkce.u05.k24",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:36:14.553584+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: T.K.8.24)",
+  "video": null
+}

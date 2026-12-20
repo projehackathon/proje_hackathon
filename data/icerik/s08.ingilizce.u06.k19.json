@@ -1,0 +1,84 @@
+{
+  "ozet": "Dünya üzerindeki yaşam ve kültür ünitesi, farklı milletlerin beslenme alışkanlıklarını ve mutfak geleneklerini keşfetmemizi sağlar. Her kültürün kendine has yemek pişirme teknikleri, temel malzemeleri ve özel sunum biçimleri bulunur. Örneğin, İtalyan mutfağında pizza ve makarna hamur işleri ön planda iken, Japon mutfağında deniz ürünleri ve pirinç temel yer tutar. Bu çeşitliliği anlamak, başka insanların yaşam tarzlarına saygı duymamıza yardımcı olur. Sık yapılan bir yanlış, tüm yemek kültürlerinin birbirine benzediğini düşünerek her ülkede aynı malzemenin benzer şekilde pişirildiğini varsaymaktır. Oysa her toplum, coğrafi şartlarına göre kendi eşsiz lezzetlerini geliştirmiştir. Farklı kültürlerin damak tatlarını öğrenmek, dünyayı bir bütün olarak daha yakından tanımamızı sağlar.",
+  "sorular": [
+    {
+      "soru": "Ayşe, yabancı bir ülkeye seyahat ettiğinde yerel lezzetleri denemek istiyor. Deniz ürünlerini çok seviyor ancak çiğ balık tüketmekten hoşlanmıyor. Buna göre Ayşe'nin Japonya'da hangi yemek türüne karşı mesafeli olması beklenir?",
+      "secenekler": {
+        "a": "Tempura",
+        "b": "Sashimi",
+        "c": "Miso çorbası"
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Sashimi, taze çiğ balık dilimlerinden oluşan geleneksel bir Japon yemeğidir.",
+      "id": "s08.ingilizce.u06.k19.orta.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.6.S1)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Meksika mutfağında genellikle acı biber, mısır ve fasulye kullanılırken, Fransız mutfağında soslar, hamur işleri ve peynirler öne çıkar. Bu iki kültür arasındaki temel farkı en iyi hangi ifade açıklar?",
+      "secenekler": {
+        "a": "Coğrafi özellikler mutfak kültürünü doğrudan etkilemiştir.",
+        "b": "Her iki mutfak da sadece baharat kullanımına odaklanmıştır.",
+        "c": "Meksika yemekleri Fransız yemeklerinden daha sağlıklıdır."
+      },
+      "dogru": "a",
+      "median_time_s": 50,
+      "ipucu": "Mutfak kültürü, ülkelerin iklimine ve yetişen ürünlere göre şekillenir.",
+      "id": "s08.ingilizce.u06.k19.orta.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.6.S1)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir arkadaşınız size, 'Ben çok seçiciyim, sadece haşlama ve buharda pişmiş sebze yerim, yağlı kızartmalardan kaçınırım' diyor. Bu arkadaşınızın beslenme tercihine göre hangi mutfak kültürü ona daha uygundur?",
+      "secenekler": {
+        "a": "Çin mutfağı (buharda pişirme)",
+        "b": "İspanyol mutfağı (derin yağda kızartma)",
+        "c": "Amerikan mutfağı (fast food)"
+      },
+      "dogru": "a",
+      "median_time_s": 40,
+      "ipucu": "Çin kültüründe yemeklerin çoğu buharda pişirme yöntemiyle hazırlanır.",
+      "id": "s08.ingilizce.u06.k19.orta.3",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.6.S1)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "İtalyan mutfağı denince akla gelen en temel hamur işi ürünü hangisidir?",
+      "secenekler": {
+        "a": "Sushi",
+        "b": "Pizza",
+        "c": "Kebab"
+      },
+      "dogru": "b",
+      "median_time_s": 20,
+      "ipucu": "İtalya kökenli, hamur ve sos ile yapılan dünyaca ünlü bir yemektir.",
+      "id": "s08.ingilizce.u06.k19.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.6.S1)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Bir yemeğin 'geleneksel' olarak adlandırılması için ne gereklidir?",
+      "secenekler": {
+        "a": "Sadece çok pahalı malzemeler içermesi",
+        "b": "Bir toplumda nesiller boyu uygulanması",
+        "c": "Dünyanın her yerinde aynı anda icat edilmesi"
+      },
+      "dogru": "b",
+      "median_time_s": 25,
+      "ipucu": "Gelenek, kuşaktan kuşağa aktarılan değerler bütünüdür.",
+      "id": "s08.ingilizce.u06.k19.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.6.S1)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.ingilizce.u06.k19",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:05:15.550163+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: ENG.8.6.S1)",
+  "video": null
+}

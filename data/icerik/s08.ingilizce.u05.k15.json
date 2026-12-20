@@ -1,0 +1,84 @@
+{
+  "ozet": "Şehir ve mahalle hayatı, bireylerin sosyal etkileşim kurduğu ve günlük rutinlerini gerçekleştirdiği yaşam alanlarını ifade eder. Şehirler genellikle ulaşım, iş ve sosyal imkanlar açısından çeşitlilik sunarken, kırsal bölgeler doğayla iç içe ve daha sakin bir yaşam deneyimi sağlar. Örneğin, büyük bir şehirde hafta sonu bir spor etkinliğine katılmak çok kolayken, kırsal bir bölgede doğa yürüyüşü yapmak daha yaygındır. Şehir hayatının sunduğu imkanlar çekici görünse de gürültü ve kalabalık gibi dezavantajları olabilir. Kırsal yaşam ise huzurlu olmasına rağmen sosyal olanakların kısıtlı olması gibi zorluklar barındırabilir. Öğrencilerin yaptığı sık yapılan bir yanlış ise, şehir ve kırsal karşılaştırması yaparken sadece kendi yaşam tarzlarını esas alıp objektif değerlendirme yapmamalarıdır. Her iki yaşam tarzının da kendine özgü avantajları ve dezavantajları olduğunu unutmamak önemlidir.",
+  "sorular": [
+    {
+      "soru": "Ayşe şehri, gürültülü ve kalabalık olduğu için sevmiyor ancak sosyal aktivite çeşitliliğini özlüyor. Ayşe için hangisi en uygun öneri olabilir?",
+      "secenekler": {
+        "a": "Küçük ve sosyal imkanları kısıtlı bir köyde yaşamalı.",
+        "b": "Şehrin merkezinden uzak ama metro bağlantısı olan, sakin bir yerleşim yerini tercih etmeli.",
+        "c": "Sadece spor etkinliklerinin olduğu büyük bir metropole taşınmalı."
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Şehirdeki imkanlar ile huzur arasındaki dengeyi bulmaya odaklan.",
+      "id": "s08.ingilizce.u05.k15.orta.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.5.W4)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir metin yazarken 'Living in the city is more stressful than living in a rural area' cümlesini kullanan bir öğrenci neyi ifade etmektedir?",
+      "secenekler": {
+        "a": "Kırsal hayatın şehirden daha hareketli olduğunu savunmaktadır.",
+        "b": "Şehir hayatının zorluklarına karşı kırsalın daha dingin olduğunu belirtmektedir.",
+        "c": "Şehirde yaşamanın kırsaldan daha eğlenceli olduğunu anlatmaktadır."
+      },
+      "dogru": "b",
+      "median_time_s": 40,
+      "ipucu": "Stressful kelimesinin zıttı olan dingin (peaceful) kavramına dikkat et.",
+      "id": "s08.ingilizce.u05.k15.orta.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.5.W4)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Deniz kırsal alanda yaşamaktan hoşlanıyor çünkü hava temiz, trafik yok ve herkes birbirini tanıyor. Deniz'in tercihini en iyi açıklayan ifade nedir?",
+      "secenekler": {
+        "a": "Modern şehrin sosyal olanaklarına hayranlık duymaktadır.",
+        "b": "Topluluk hissi ve doğal çevrenin öncelikli olduğu bir yaşam tarzı seçmektedir.",
+        "c": "Yoğun trafik ve kalabalık etkinlikleri desteklemektedir."
+      },
+      "dogru": "b",
+      "median_time_s": 40,
+      "ipucu": "Deniz'in sevdiği özelliklerin kırsal yaşama mı yoksa şehir yaşamına mı ait olduğuna bak.",
+      "id": "s08.ingilizce.u05.k15.orta.3",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.5.W4)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Aşağıdakilerden hangisi 'rural area' yani kırsal bölge ile eşleşen bir özelliktir?",
+      "secenekler": {
+        "a": "Gökdelenler ve yoğun trafik",
+        "b": "Sessiz, sakin ve doğal ortam",
+        "c": "Büyük alışveriş merkezleri"
+      },
+      "dogru": "b",
+      "median_time_s": 20,
+      "ipucu": "Kırsal ve şehir kelimelerinin anlamlarını düşün.",
+      "id": "s08.ingilizce.u05.k15.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.5.W4)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Hangisi bir şehirde yapabileceğiniz bir 'social activity' değildir?",
+      "secenekler": {
+        "a": "Sinemaya gitmek",
+        "b": "Bir spor müsabakasına katılmak",
+        "c": "Evde tek başına uyumak"
+      },
+      "dogru": "c",
+      "median_time_s": 20,
+      "ipucu": "Sosyal etkinlikler başkalarıyla etkileşim içerir.",
+      "id": "s08.ingilizce.u05.k15.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.5.W4)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.ingilizce.u05.k15",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:02:14.526046+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: ENG.8.5.W4)",
+  "video": null
+}

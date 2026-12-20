@@ -1,0 +1,84 @@
+{
+  "ozet": "Doğa yaşamı ve küresel problemler, dünyamızın dengesini korumak için anlamamız gereken kritik konulardır. Küresel ısınma, orman yangınları ve sel gibi felaketler hem hayvanların yaşam alanlarına hem de insanların günlük hayatına büyük zararlar vermektedir. Örneğin, buzulların erimesi kutup ayılarının besin bulmasını zorlaştırırken, aşırı yağışlar şehirlerdeki evlerin zarar görmesine neden olabilir. Bu sorunları çözmek için geri dönüşüme önem vermeli ve doğal kaynakları tasarruflu kullanmalıyız. Sık yapılan bir yanlış ise, doğa felaketlerinin sadece uzak bölgeleri etkilediğini düşünmektir, oysa her bireyin eylemi küresel etkiye sahiptir. Doğayla uyum içinde yaşamak, gelecek nesillere daha güvenli bir dünya bırakmak için hepimizin ortak sorumluluğudur.",
+  "sorular": [
+    {
+      "soru": "Global warming causes extreme weather conditions like droughts and floods. What should we do to minimize these negative effects?",
+      "secenekler": {
+        "a": "Cut down more trees to build new houses.",
+        "b": "Use public transportation and reduce carbon footprints.",
+        "c": "Throw plastic waste into the oceans."
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Think about eco-friendly habits that help decrease air pollution.",
+      "id": "s08.ingilizce.u07.k22.orta.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.7.S4)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Natural disasters destroy habitats. Which of the following is a direct consequence for wild animals?",
+      "secenekler": {
+        "a": "Animals find more food sources in urban areas.",
+        "b": "They easily adapt to polluted water resources.",
+        "c": "They lose their shelters and face extinction."
+      },
+      "dogru": "c",
+      "median_time_s": 40,
+      "ipucu": "Consider what happens to an animal when its forest home burns down.",
+      "id": "s08.ingilizce.u07.k22.orta.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.7.S4)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "When an earthquake happens, people's lives change dramatically. What is the most important thing to do during a disaster?",
+      "secenekler": {
+        "a": "Stay calm and follow safety instructions.",
+        "b": "Run outside immediately without thinking.",
+        "c": "Try to save all your personal belongings first."
+      },
+      "dogru": "a",
+      "median_time_s": 35,
+      "ipucu": "Prioritize your safety and follow official guidelines during emergencies.",
+      "id": "s08.ingilizce.u07.k22.orta.3",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.7.S4)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Which of the following is an example of a natural disaster?",
+      "secenekler": {
+        "a": "Reading a book.",
+        "b": "An earthquake.",
+        "c": "Planting trees."
+      },
+      "dogru": "b",
+      "median_time_s": 15,
+      "ipucu": "Look for a phenomenon caused by nature, not by humans.",
+      "id": "s08.ingilizce.u07.k22.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.7.S4)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "What does 'global warming' mean?",
+      "secenekler": {
+        "a": "The increase in the Earth's average temperature.",
+        "b": "The beauty of colorful flowers in spring.",
+        "c": "The migration of birds in winter."
+      },
+      "dogru": "a",
+      "median_time_s": 20,
+      "ipucu": "It is related to the temperature of our planet.",
+      "id": "s08.ingilizce.u07.k22.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.7.S4)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.ingilizce.u07.k22",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:08:11.344049+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: ENG.8.7.S4)",
+  "video": null
+}

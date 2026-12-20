@@ -1,0 +1,84 @@
+{
+  "ozet": "Kişisel yaşam ve esenlik konusu, günlük alışkanlıklarımızın sağlığımız ve sosyal ilişkilerimiz üzerindeki etkilerini anlamamızı sağlar. Örneğin, telefonlarımızı sadece bilgi edinmek için kullanmak zihinsel sağlığımızı korumamıza yardımcı olurken, onları aşırı kullanmak sosyal izolasyona yol açabilir. Bu ünite, dijital araçları bilinçli kullanmayı ve film veya sanat tercihlerimizle kendimizi ifade etmeyi öğretir. Yaygın bir yanlış ise dijital cihazların uyku öncesi yoğun kullanımıdır; bu durum uyku kalitesini düşürerek ertesi günkü enerjimizi olumsuz etkiler. Sağlıklı bir yaşam dengesi kurmak, ekran süresini sınırlayıp sosyal etkileşime vakit ayırmakla başlar. Film ve sanat gibi görsel tercihlerimiz ise hem kişisel zevklerimizi yansıtır hem de zihinsel dünyamızı zenginleştirir. Bu dengeyi korumak, akademik başarımızı ve genel mutluluğumuzu doğrudan artırır.",
+  "sorular": [
+    {
+      "soru": "Ayşe, her gece yatmadan önce iki saat boyunca sosyal medyada vakit geçiriyor ve sabahları çok yorgun uyandığını fark ediyor. Ayşe'nin yaşam kalitesini artırmak için en etkili adım ne olmalıdır?",
+      "secenekler": {
+        "a": "Daha geç saatte uyumaya çalışmak.",
+        "b": "Ekran süresini yatmadan önce sınırlayıp kaliteli uykuya odaklanmak.",
+        "c": "Sosyal medyada daha fazla içerik paylaşmak."
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Uyku sağlığı ve ekran kullanımı arasındaki ilişkiyi düşünün.",
+      "id": "s08.ingilizce.u03.k19.orta.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.3.S1)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Mert, arkadaşlarıyla dışarı çıktığında sürekli telefonuyla oynuyor ve yapılan sohbetlere katılmıyor. Mert'in bu davranışının sosyal yaşamına en olası etkisi nedir?",
+      "secenekler": {
+        "a": "Daha fazla arkadaş edinmesini sağlar.",
+        "b": "Çevresiyle olan yüz yüze iletişimini zayıflatır.",
+        "c": "Dijital becerilerini geliştirir."
+      },
+      "dogru": "b",
+      "median_time_s": 40,
+      "ipucu": "Sürekli telefona bakmak, yanınızdaki kişilerle bağ kurmanızı zorlaştırır.",
+      "id": "s08.ingilizce.u03.k19.orta.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.3.S1)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir arkadaşınız size sürekli telefon oyunları oynamanın gerçek hayattaki hobilerden daha önemli olduğunu söylüyor. Bu görüşe karşı en mantıklı gerekçe hangisidir?",
+      "secenekler": {
+        "a": "Dijital oyunlar her zaman daha eğlencelidir.",
+        "b": "Gerçek hobiler fiziksel ve sosyal becerileri daha çok geliştirir.",
+        "c": "Telefon oyunları hiçbir zaman yorgunluk yapmaz."
+      },
+      "dogru": "b",
+      "median_time_s": 50,
+      "ipucu": "Gerçek hayat aktivitelerinin insan gelişimi üzerindeki katkılarına odaklanın.",
+      "id": "s08.ingilizce.u03.k19.orta.3",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.3.S1)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Aşağıdakilerden hangisi sağlıklı bir kişisel yaşam için yapılması gereken iyi bir alışkanlıktır?",
+      "secenekler": {
+        "a": "Günde 8 saat telefonda oyun oynamak.",
+        "b": "Dengeli beslenmek ve düzenli uyumak.",
+        "c": "Ders çalışırken sürekli bildirimleri kontrol etmek."
+      },
+      "dogru": "b",
+      "median_time_s": 20,
+      "ipucu": "Sağlıklı yaşamın temelini fiziksel ihtiyaçlar oluşturur.",
+      "id": "s08.ingilizce.u03.k19.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.3.S1)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Film türleri arasında 'Science-fiction' (Bilim Kurgu) tercih eden birinin, genellikle hangi konulardan hoşlandığı söylenebilir?",
+      "secenekler": {
+        "a": "Uzay, teknoloji ve gelecek temaları.",
+        "b": "Sadece yemek pişirme programları.",
+        "c": "Tarihi belgeseller."
+      },
+      "dogru": "a",
+      "median_time_s": 15,
+      "ipucu": "Bilim kurgu kelimesinin İngilizce karşılığı olan türü düşünün.",
+      "id": "s08.ingilizce.u03.k19.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.3.S1)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.ingilizce.u03.k19",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T01:58:04.441712+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: ENG.8.3.S1)",
+  "video": null
+}

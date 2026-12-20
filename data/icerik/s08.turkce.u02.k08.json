@@ -1,0 +1,84 @@
+{
+  "ozet": "Vatan sevgisi kavramı, üzerinde yaşadığımız toprakları benimsemeyi, korumayı ve ona değer katmayı ifade eder. Dinlediğimiz bir metinde geçen 'bayraklaşmak' gibi ifadeler, vatan uğruna fedakarlık yapmayı somutlaştıran zengin bir dil kullanım örneğidir. Kelimelerin gerçek anlamlarının ötesindeki duygusal tonu kavramak, kelime dağarcığımızı ve ifade gücümüzü geliştirir. Örneğin, bir konuşmacının 'toprak' derken sadece bir maddeyi değil, atalarımızın mirasını kastettiğini anlamak metni derinlemesine çözümlemektir. Birçok öğrenci sadece sözlükteki ilk anlama odaklanarak metnin altında yatan derin anlamı gözden kaçırır. Kelimelerin bağlam içindeki kullanımını incelemek, dili daha etkili kullanmamızı sağlar. Bu beceriyi geliştirmek için dinlediğiniz konuşmalardaki anahtar kelimeleri not alıp neden seçildiklerini sorgulayabilirsiniz.",
+  "sorular": [
+    {
+      "soru": "Bir konuşmacı vatan için 'O, bizim ortak çatımızdır.' ifadesini kullanıyor. Konuşmacı bu benzetme ile neyi vurgulamak istemiştir?",
+      "secenekler": {
+        "a": "Vatanın fiziksel bir bina olduğunu",
+        "b": "Vatanın tüm milleti kuşatan, koruyan ve birleştiren bir yapı olduğunu",
+        "c": "Ülkedeki binaların çok sağlam yapıldığını"
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Çatının görevi altında yaşayanları dış etkenlerden korumak ve bir araya getirmektir.",
+      "id": "s08.turkce.u02.k08.orta.1",
+      "kaynak": "YZ taslağı (kazanım: T.D.8.18)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Dinlediğiniz bir kahramanlık hikayesinde 'Vatan için yola düşmek' ifadesi geçmektedir. Bu ifade cümleye hangi anlamı katmaktadır?",
+      "secenekler": {
+        "a": "Uzun bir yolculuğa çıkma planını",
+        "b": "Vatan savunması için harekete geçmeyi ve görev bilincini",
+        "c": "Sadece fiziksel olarak yürüyerek bir yere gitmeyi"
+      },
+      "dogru": "b",
+      "median_time_s": 40,
+      "ipucu": "Buradaki 'yola düşmek' deyimi bir amaç uğruna atılan adımları temsil eder.",
+      "id": "s08.turkce.u02.k08.orta.2",
+      "kaynak": "YZ taslağı (kazanım: T.D.8.18)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir şair vatan sevgisini anlatırken 'toprağın nabzını tutmak' söz öbeğini kullanıyor. Bu kullanım ile şair neyi anlatmaya çalışıyor olabilir?",
+      "secenekler": {
+        "a": "Toprağın sıcaklığını ölçmeyi",
+        "b": "Vatanın ihtiyaçlarını, ruhunu ve canlılığını hissetmeyi",
+        "c": "Toprağı kazarak tarım yapmayı"
+      },
+      "dogru": "b",
+      "median_time_s": 50,
+      "ipucu": "Nabız bir canlının yaşam belirtisidir; toprağın nabzı ise onun tarihini ve duygusunu hissetmektir.",
+      "id": "s08.turkce.u02.k08.orta.3",
+      "kaynak": "YZ taslağı (kazanım: T.D.8.18)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Dinlediğimiz metinlerde vatan sevgisini ifade etmek için kullanılan, eş anlamlısı 'yurt' olan kelime hangisidir?",
+      "secenekler": {
+        "a": "Vatan",
+        "b": "Şehir",
+        "c": "Sokak"
+      },
+      "dogru": "a",
+      "median_time_s": 15,
+      "ipucu": "Üzerinde yaşadığımız, uğruna fedakarlık yaptığımız yer.",
+      "id": "s08.turkce.u02.k08.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: T.D.8.18)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Vatan sevgisi konulu bir konuşmada 'istiklal' kelimesi geçmektedir. İstiklal kelimesinin anlamı nedir?",
+      "secenekler": {
+        "a": "Fedakarlık",
+        "b": "Bağımsızlık",
+        "c": "Çalışkanlık"
+      },
+      "dogru": "b",
+      "median_time_s": 15,
+      "ipucu": "Bir milletin kendi kararlarını kendisinin vermesi durumudur.",
+      "id": "s08.turkce.u02.k08.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: T.D.8.18)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.turkce.u02.k08",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:25:14.041156+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: T.D.8.18)",
+  "video": null
+}

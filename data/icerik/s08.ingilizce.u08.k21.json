@@ -1,0 +1,84 @@
+{
+  "ozet": "Gelecekte yaşam ve teknoloji, ulaşım araçlarını kökten değiştirecektir. Otonom araçlar ve uçan taşıtlar, ulaşımı daha hızlı ve güvenli hale getirecektir. Örneğin, bir öğrenci kendi kendine giden bir araçla okula giderek zaman kazanabilir. Bu gelecekte uçan otomobiller trafik sorununu çözmek için kullanılacaktır. Bu konuda sıkça yapılan bir hata, 'will' yardımcı fiilini sadece geçmiş zaman için kullanmaktır; ancak 'will' gelecek tahminlerinde kullanılır. Geleceği hayal ederken 'believe', 'expect' veya 'hope' gibi kelimeleri kullanarak düşüncelerimizi ifade ederiz. Teknolojinin gelişimi, günlük hayatımızı büyük ölçüde kolaylaştırmaya devam edecektir.",
+  "sorular": [
+    {
+      "soru": "Ali has a meeting in a city that is 500 kilometers away. He wants to read a book during his travel and arrive quickly. Which futuristic vehicle is the most logical choice for him?",
+      "secenekler": {
+        "a": "A traditional bicycle",
+        "b": "A high-speed flying vehicle",
+        "c": "A heavy walking robot"
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Think about speed and comfort for long distances.",
+      "id": "s08.ingilizce.u08.k21.orta.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.8.S3)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Selma thinks that self-driving cars will make our lives safer. If she explains this to her friend, which sentence should she use to express her opinion?",
+      "secenekler": {
+        "a": "I believe self-driving cars will decrease accidents.",
+        "b": "Self-driving cars were very dangerous in the past.",
+        "c": "I do not think technology helps us."
+      },
+      "dogru": "a",
+      "median_time_s": 40,
+      "ipucu": "Look for a phrase that expresses a positive future prediction.",
+      "id": "s08.ingilizce.u08.k21.orta.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.8.S3)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Imagine a city with no traffic jams. People use flying taxis to travel between skyscrapers. How will this change their daily lives according to the context?",
+      "secenekler": {
+        "a": "They will spend more time in traffic.",
+        "b": "They will reach their destinations much faster.",
+        "c": "They will stop using any kind of technology."
+      },
+      "dogru": "b",
+      "median_time_s": 50,
+      "ipucu": "Consider the benefit of flying over the streets instead of driving on them.",
+      "id": "s08.ingilizce.u08.k21.orta.3",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.8.S3)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "What is the English term for cars that can drive themselves without a human driver?",
+      "secenekler": {
+        "a": "Self-driving cars",
+        "b": "Old buses",
+        "c": "Walking shoes"
+      },
+      "dogru": "a",
+      "median_time_s": 20,
+      "ipucu": "The name contains the word 'driving' itself.",
+      "id": "s08.ingilizce.u08.k21.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.8.S3)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Which of the following is a type of transport we expect to see more in the future?",
+      "secenekler": {
+        "a": "Horse carriages",
+        "b": "Flying vehicles",
+        "c": "Steam trains"
+      },
+      "dogru": "b",
+      "median_time_s": 20,
+      "ipucu": "It is an aerial vehicle.",
+      "id": "s08.ingilizce.u08.k21.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.8.S3)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.ingilizce.u08.k21",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:11:12.154649+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: ENG.8.8.S3)",
+  "video": null
+}

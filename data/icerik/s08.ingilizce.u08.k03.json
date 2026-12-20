@@ -1,0 +1,84 @@
+{
+  "ozet": "Gelecekte yaşam ve uzay teknolojileri, ulaşım araçlarının evrimleşeceği heyecan verici bir dönemi temsil eder. Kendi kendine giden arabalar ve uçan taşıtlar, sadece birer hayal değil, mühendislik çalışmalarının odak noktasıdır. Örneğin, otonom sürüş teknolojisi sayesinde trafik kazalarının azalması ve ulaşımın çok daha güvenli hale gelmesi hedeflenmektedir. Bu teknolojiler hayatımızı kolaylaştırsa da henüz kusursuz değildir. Öğrenciler genellikle uçan araçların çok yakın zamanda sıradan bir taksi gibi kullanılacağını düşünürler, ancak bu teknoloji hala ciddi güvenlik ve enerji testlerinden geçmektedir. Geleceği tasarlarken sürdürülebilir enerji kaynaklarını kullanmak, yaşam kalitemizi artırmanın anahtarıdır. Bu yeni ulaşım dünyası, hem dünyada hem de uzay kolonilerinde yolculuk yapma biçimimizi tamamen değiştirecektir.",
+  "sorular": [
+    {
+      "soru": "Ayşe, gelecekteki ulaşım araçları hakkında bir proje hazırlıyor. 'Uçan araçların trafiği azaltacağını, ancak enerji tüketimi konusunda dikkatli olunması gerektiğini' söylüyor. Ayşe'nin bu yorumuna göre hangisi en mantıklı sonuçtur?",
+      "secenekler": {
+        "a": "Uçan araçlar enerji tasarrufu yapma konusunda çok verimlidir.",
+        "b": "Teknolojik ilerleme çevresel etkilerle birlikte değerlendirilmelidir.",
+        "c": "Trafik sorunu sadece uçan araçlarla çözülebilecek kadar küçüktür."
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Cümledeki enerji tüketimi uyarısına dikkat et.",
+      "id": "s08.ingilizce.u08.k03.orta.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.8.L3)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir teknoloji dergisinde 'Otonom araçlar sayesinde insanlar artık araba sürmek yerine boş zamanlarında kitap okuyabilecek veya dinlenebilecek' ifadesi yer alıyor. Bu durum hangi sonucu doğrudan destekler?",
+      "secenekler": {
+        "a": "Gelecekte insanlar araba kullanma becerilerini tamamen unutacaktır.",
+        "b": "Otonom araçlar insanın sürüş yükünü azaltarak konforu artıracaktır.",
+        "c": "Araba kullanmak gelecekte yasaklanacak bir aktivite haline gelecektir."
+      },
+      "dogru": "b",
+      "median_time_s": 40,
+      "ipucu": "Cümledeki sürüş eyleminin yerini alan aktivitelere odaklan.",
+      "id": "s08.ingilizce.u08.k03.orta.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.8.L3)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Gelecekteki ulaşım araçları ile ilgili 'Kendi kendine giden araçlar hata payını düşürse de teknik arızalar her zaman mümkündür' bilgisi verilmiştir. Buna göre aşağıdaki çıkarımlardan hangisi doğrudur?",
+      "secenekler": {
+        "a": "Otonom araçlar her zaman insanlardan daha kusursuzdur.",
+        "b": "Teknoloji mükemmel olsa da her zaman bakım ihtiyacı vardır.",
+        "c": "Hata payı sıfıra indirilirse araçlara ihtiyaç kalmayacaktır."
+      },
+      "dogru": "b",
+      "median_time_s": 50,
+      "ipucu": "Hata payı ve teknik arıza kelimelerini karşılaştır.",
+      "id": "s08.ingilizce.u08.k03.orta.3",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.8.L3)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Kendi kendine giden, yani insan müdahalesi olmadan ilerleyen araçlara ne denir?",
+      "secenekler": {
+        "a": "Autonomous vehicles",
+        "b": "Traditional cars",
+        "c": "Walking paths"
+      },
+      "dogru": "a",
+      "median_time_s": 15,
+      "ipucu": "Autonomous kelimesi kendi kendine hareket eden anlamındadır.",
+      "id": "s08.ingilizce.u08.k03.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.8.L3)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Aşağıdakilerden hangisi geleceğin ulaşım araçları arasında gösterilen, havada hareket eden taşıt türüdür?",
+      "secenekler": {
+        "a": "Flying vehicles",
+        "b": "Bicycles",
+        "c": "Old steam trains"
+      },
+      "dogru": "a",
+      "median_time_s": 10,
+      "ipucu": "Havada süzülmek anlamına gelen İngilizce kelimeyi hatırla.",
+      "id": "s08.ingilizce.u08.k03.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.8.L3)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.ingilizce.u08.k03",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:09:04.516463+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: ENG.8.8.L3)",
+  "video": null
+}

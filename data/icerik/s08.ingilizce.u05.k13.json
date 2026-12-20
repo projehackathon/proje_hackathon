@@ -1,0 +1,84 @@
+{
+  "ozet": "Şehir ve mahalle hayatı, insanların yaşadıkları çevreye göre günlük rutinlerini ve sosyal olanaklarını tanımlayan bir kavramdır. Şehir hayatı sinema, alışveriş merkezleri ve spor etkinlikleri gibi hızlı olanaklar sunarken, kırsal yaşam sakinlik ve doğa ile iç içe olma avantajı sağlar. Örneğin, arkadaşlarınızla bir futbol maçına gitmek şehirdeki sosyal hayatın bir parçasıyken, köyde bahçeyle ilgilenmek kırsal yaşamın huzurlu bir aktivitesidir. Bir karşılaştırma metni yazarken en sık yapılan yanlış, sadece avantajlardan bahsedip dezavantajları tamamen göz ardı etmektir. Dengeli bir analiz için her iki yaşam biçiminin de artılarını ve eksilerini bir arada değerlendirmek gerekir. Bu tür yazılar, okuyucuya bir bölgenin sosyal dokusunu anlaması için rehberlik eder.",
+  "sorular": [
+    {
+      "soru": "Ayşe, şehirde yaşamanın gürültülü olduğunu ancak her zaman tiyatro ve müzelere kolayca ulaşabildiğini söylüyor. Ayşe'nin bu ifadesi için aşağıdakilerden hangisi doğrudur?",
+      "secenekler": {
+        "a": "Sadece şehrin dezavantajlarına odaklanmaktadır.",
+        "b": "Şehir hayatının hem avantajını hem de zorluğunu belirtmektedir.",
+        "c": "Kırsal yaşamın şehir hayatından daha iyi olduğunu savunmaktadır."
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Metinde Ayşe'nin hem olumsuz (gürültülü) hem de olumlu (ulaşılabilirlik) yönlere değinip değinmediğini kontrol edin.",
+      "id": "s08.ingilizce.u05.k13.orta.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.5.W2)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Köyde yaşayan biri, 'Burada akşamları çok sessiz ve temiz hava var, ancak arkadaşlarımla akşamları sinemaya gitmek imkansız' diyor. Bu kişinin vurguladığı temel fikir nedir?",
+      "secenekler": {
+        "a": "Kırsal bölgelerde sosyal aktivite çeşitliliğinin kısıtlı olması.",
+        "b": "Şehir hayatının kırsal yaşamdan her zaman daha güvenli olması.",
+        "c": "İnsanların köyde yaşamayı tercih etmemesi gerektiği."
+      },
+      "dogru": "a",
+      "median_time_s": 40,
+      "ipucu": "Cümlede sinema eksikliğinin bir 'yoksunluk' olarak belirtildiğine dikkat edin.",
+      "id": "s08.ingilizce.u05.k13.orta.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.5.W2)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir kompozisyonda şehir yaşamının pros ve cons kısımlarını yazarken hangi ifade yapısı kullanımı daha uygundur?",
+      "secenekler": {
+        "a": "CITIES ARE THE BEST AND NOBODY SHOULD LIVE IN VILLAGES.",
+        "b": "CITIES OFFER MANY SOCIAL EVENTS, BUT THEY ARE CROWDED.",
+        "c": "I NEVER GO OUT IN THE CITY BECAUSE IT IS DANGEROUS."
+      },
+      "dogru": "b",
+      "median_time_s": 35,
+      "ipucu": "Pros (artılar) ve cons (eksiler) dengesini kuran, objektif bir ifade arayın.",
+      "id": "s08.ingilizce.u05.k13.orta.3",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.5.W2)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Aşağıdakilerden hangisi şehir hayatındaki bir sosyal aktivite örneğidir?",
+      "secenekler": {
+        "a": "Watching a play at the theater",
+        "b": "Planting trees in a big forest",
+        "c": "Walking alone in a quiet valley"
+      },
+      "dogru": "a",
+      "median_time_s": 20,
+      "ipucu": "Hangi aktivite daha çok şehir merkezlerinde bulunur?",
+      "id": "s08.ingilizce.u05.k13.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.5.W2)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Kırsal yaşamın (rural area) en belirgin özelliği aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "a": "Lots of traffic jams",
+        "b": "Being very crowded",
+        "c": "Peaceful and quiet environment"
+      },
+      "dogru": "c",
+      "median_time_s": 20,
+      "ipucu": "Köy hayatı gürültülü mü yoksa sakin mi olur?",
+      "id": "s08.ingilizce.u05.k13.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.5.W2)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.ingilizce.u05.k13",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:02:10.435502+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: ENG.8.5.W2)",
+  "video": null
+}

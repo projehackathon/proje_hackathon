@@ -1,0 +1,84 @@
+{
+  "ozet": "Kişisel yaşam ve esenlik ünitesi, günlük alışkanlıklarımızın sağlığımız ve sosyal ilişkilerimiz üzerindeki etkilerini ele alır. Özellikle cep telefonu kullanımı, film tercihlerimiz ve sanatla kurduğumuz bağ, yaşam kalitemizi belirleyen önemli faktörlerdir. Örneğin, her gün uyumadan önce telefon ekranına uzun süre bakmak, uyku düzenimizi bozabilir ve ertesi gün daha yorgun hissetmemize neden olabilir. Bilinçli bir kullanıcı olmak için ekran süresini sınırlamak ve hobilerimize vakit ayırmak esenliğimizi artırır. Birçok öğrenci, sosyal medyada sürekli vakit geçirmenin gerçek dünya ile bağ kurmaktan daha önemli olduğunu düşünür, ancak bu durum sosyalleşmeyi olumsuz etkileyebilir. Dijital dünyadaki tercihlerimizle fiziksel dünyadaki aktivitelerimiz arasında sağlıklı bir denge kurmalıyız.",
+  "sorular": [
+    {
+      "soru": "Ayşe, son zamanlarda uyku sorunları yaşadığını fark ediyor. Gece yatağa girmeden önce yarım saat sosyal medyada dolaşmanın buna etkisi olabilir mi?",
+      "secenekler": {
+        "a": "Evet, ekran ışığı uykuyu düzenleyen hormonları olumsuz etkiler.",
+        "b": "Hayır, dijital aktivitelerin uyku ile hiçbir bağlantısı yoktur.",
+        "c": "Sadece kitap okumak uykuyu etkiler, telefon etkilemez."
+      },
+      "dogru": "a",
+      "median_time_s": 45,
+      "ipucu": "Ekranlardan yayılan mavi ışığın biyolojik saat üzerindeki etkisini düşün.",
+      "id": "s08.ingilizce.u03.k02.orta.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.3.L2)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir arkadaşınız film tercihlerinde sürekli şiddet içerikli yapımları seçiyor ve gerçek hayatında daha sabırsız davranmaya başladığını belirtiyor. Bu durumu nasıl değerlendirirsiniz?",
+      "secenekler": {
+        "a": "İzlediği içerikler ruh halini ve günlük davranışlarını etkiliyor olabilir.",
+        "b": "Film tercihlerinin kişinin sosyal tavırları üzerinde hiçbir etkisi yoktur.",
+        "c": "Kişi sadece vakit geçirmek için izlediği için etkisi olmaz."
+      },
+      "dogru": "a",
+      "median_time_s": 50,
+      "ipucu": "Tükettiğimiz sanat ve medya içeriklerinin empati ve karakter üzerindeki etkisini hatırla.",
+      "id": "s08.ingilizce.u03.k02.orta.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.3.L2)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Arkadaş grubuyla dışarıda yemek yerken herkesin kendi telefonuna bakması, sosyal yaşamı nasıl etkiler?",
+      "secenekler": {
+        "a": "Sosyal etkileşimi artırır çünkü herkes yeni bilgiler edinir.",
+        "b": "Yüz yüze iletişimi kopararak aradaki bağı zayıflatır.",
+        "c": "Sadece yemek süresini kısaltır, hiçbir olumsuz yanı yoktur."
+      },
+      "dogru": "b",
+      "median_time_s": 40,
+      "ipucu": "Gerçek sosyal etkileşimde göz teması ve dinlemenin önemini düşün.",
+      "id": "s08.ingilizce.u03.k02.orta.3",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.3.L2)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Kişisel esenlik (well-being) terimi aşağıdakilerden hangisini ifade eder?",
+      "secenekler": {
+        "a": "Sadece fiziksel olarak sağlıklı olmayı.",
+        "b": "Fiziksel, zihinsel ve sosyal olarak iyi olma halini.",
+        "c": "Sadece çok kitap okumayı."
+      },
+      "dogru": "b",
+      "median_time_s": 20,
+      "ipucu": "Esenlik, sadece hastalıksız olmak değil, yaşamın her alanında iyi hissetmektir.",
+      "id": "s08.ingilizce.u03.k02.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.3.L2)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Aşağıdakilerden hangisi teknoloji kullanımında sağlıklı bir alışkanlıktır?",
+      "secenekler": {
+        "a": "Günde 8 saatten fazla telefonda oyun oynamak.",
+        "b": "Uyku saatinden önce ekranı bırakmak.",
+        "c": "Yemek yerken sürekli telefona bakmak."
+      },
+      "dogru": "b",
+      "median_time_s": 20,
+      "ipucu": "Sağlıklı alışkanlıklar, vücudumuzu ve zihnimizi dinlendiren aktivitelerdir.",
+      "id": "s08.ingilizce.u03.k02.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.3.L2)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.ingilizce.u03.k02",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T01:56:12.966952+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: ENG.8.3.L2)",
+  "video": null
+}

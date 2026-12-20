@@ -1,0 +1,84 @@
+{
+  "ozet": "Yazımızda kullandığımız ifadeler, düşünceyi aktarma biçimine göre açık veya örtük olarak ikiye ayrılır. Açık ifadeler, bir cümlenin herkes tarafından aynı şekilde anlaşılan ve doğrudan söylenen anlamıdır. Örtük ifadeler ise cümlenin içinde doğrudan söylenmeyen ancak bağlamdan veya dilin inceliklerinden çıkarılabilen gizli anlamlardır. Örneğin 'Bugün hava biraz kapalı' cümlesi açık bir durum bildirirken, 'Gökyüzü biraz dertli görünüyor' cümlesi örtük bir ifadeyle bulutlu ve yağmurlu havaya işaret eder. Öğrencilerin yaptığı en yaygın hata, metinlerdeki her şeyi kelime anlamıyla sınırlı tutmaya çalışıp yazarın hissettirdiği yan anlamları gözden kaçırmaktır. İyi bir yazar, metnini zenginleştirmek için bu iki anlatım biçimini dengeli bir şekilde kullanmalıdır. Bu yeteneği geliştirmek için kelimelerin sadece sözlük anlamlarına değil, cümleye kattığı duyguya da odaklanmak gerekir.",
+  "sorular": [
+    {
+      "soru": "Bir yazarın 'Bu kitapta karakterlerin üzerindeki palto, aslında bir dönemin vicdan yükünü temsil ediyor.' cümlesindeki örtük ifade aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "a": "Paltonun kış mevsiminde giyilen bir kıyafet olduğu",
+        "b": "Karakterlerin zor şartlarda hayatta kalmaya çalıştığı",
+        "c": "Paltonun maddi bir eşyadan öte toplumsal bir soruna işaret ettiği"
+      },
+      "dogru": "c",
+      "median_time_s": 45,
+      "ipucu": "Cümledeki temsil ediyor kelimesine odaklanın.",
+      "id": "s08.turkce.u05.k30.orta.1",
+      "kaynak": "YZ taslağı (kazanım: T.Y.8.17)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Aşağıdaki metinlerin hangisinde 'örtük' bir anlatım daha baskındır?",
+      "secenekler": {
+        "a": "Bahçemizdeki çiçekler bu sabah güneşin ilk ışıklarıyla uyandı.",
+        "b": "Dün akşam eve yorgun geldim ve hemen uyudum.",
+        "c": "Ders çalışmak için masaya geçtim ve kitabımı açtım."
+      },
+      "dogru": "a",
+      "median_time_s": 40,
+      "ipucu": "Doğa olaylarını insan özelliğiyle anlatmak bir örtük ifadedir.",
+      "id": "s08.turkce.u05.k30.orta.2",
+      "kaynak": "YZ taslağı (kazanım: T.Y.8.17)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "'Sözlerinde hep bir yokuş var.' diyen biri için aşağıdakilerden hangisi söylenebilir?",
+      "secenekler": {
+        "a": "Kişinin fiziksel olarak tırmanış yaptığı",
+        "b": "Kişinin konuşmalarının zorlayıcı ve dolaylı olduğu",
+        "c": "Kişinin çok dik bir yolda yürüdüğü"
+      },
+      "dogru": "b",
+      "median_time_s": 35,
+      "ipucu": "Yokuş burada zorluğu temsil eden bir metafor olarak kullanılmıştır!",
+      "id": "s08.turkce.u05.k30.orta.3",
+      "kaynak": "YZ taslağı (kazanım: T.Y.8.17)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Aşağıdakilerden hangisi 'açık' bir anlatıma örnektir?",
+      "secenekler": {
+        "a": "Bugün hava çok soğuk.",
+        "b": "Güneş bize bugün küsmüş.",
+        "c": "Kalbim bir kuş gibi çarpıyor."
+      },
+      "dogru": "a",
+      "median_time_s": 20,
+      "ipucu": "Doğrudan söyleneni seçin.",
+      "id": "s08.turkce.u05.k30.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: T.Y.8.17)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Örtük ifade ne demektir?",
+      "secenekler": {
+        "a": "Sadece sözlükteki ilk anlamdır.",
+        "b": "Cümle içinde gizli olan, tahmin edilen anlamdır.",
+        "c": "Okunduğu an herkesin aynı şeyi anladığı anlamdır."
+      },
+      "dogru": "b",
+      "median_time_s": 20,
+      "ipucu": "Örtük, gizli olanı bulmaya çalışın.",
+      "id": "s08.turkce.u05.k30.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: T.Y.8.17)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.turkce.u05.k30",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:37:03.911789+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: T.Y.8.17)",
+  "video": null
+}

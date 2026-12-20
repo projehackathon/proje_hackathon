@@ -1,0 +1,84 @@
+{
+  "ozet": "Sözlü ifade becerisi, bir konu hakkındaki düşüncelerimizi, duygularımızı ve gözlemlerimizi başkalarına net bir şekilde aktarma sürecidir. Temel bir kavram olarak bu beceri, sadece kelimeleri sıralamak değil, karşımızdaki kişiye kendi mantıklı yorumumuzu sunabilmektir. Örneğin, okuduğunuz bir destan hakkında 'Bu hikaye çok güzeldi' demek yerine 'Destandaki kahramanın cesareti, toplumun zorluklara karşı birliğini temsil ettiği için beni çok etkiledi' demek, özgün bir yorumdur. Birçok öğrenci, kendi yorumunu yapmak yerine sadece metindeki bilgileri tekrar etme hatasına düşer. Oysa yorum yapmak, metni kendi zihninizde süzgeçten geçirip yeni bir anlam çıkarmaktır. Doğru bir ifade tarzı, dinleyiciyle göz teması kurmayı ve düşüncelerinizi sırasıyla anlatmayı gerektirir. Sözlü anlatımda heyecanlanmak çok doğaldır ancak hazırlıklı olmak, bu süreci çok daha keyifli hale getirecektir.",
+  "sorular": [
+    {
+      "soru": "Bir arkadaşınız size bir destan karakterinin neden hata yaptığını sordu. Sizin cevabınız hangisi, yorum ifade etme becerisine en uygundur?",
+      "secenekler": {
+        "a": "Destanda karakterin hata yaptığına dair bir bilgi geçmiyor.",
+        "b": "Bence karakter aceleci davrandığı için hata yaptı, çünkü sabırlı olsaydı planı başarılı olabilirdi.",
+        "c": "Kitapta karakterin yaptığı hatanın sonuçları 5. sayfada yazıyor."
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Kendi düşünceni belirten 'Bence' gibi ifadelerle neden-sonuç bağı kuran seçeneği seç.",
+      "id": "s08.turkce.u04.k24.orta.1",
+      "kaynak": "YZ taslağı (kazanım: T.K.8.13)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Sınıfta 'Türk destanlarındaki kahramanların temel özelliği nedir?' sorusuna verilen aşağıdaki yanıtlardan hangisi, sadece bilgi aktarımı değil bir yorumdur?",
+      "secenekler": {
+        "a": "Destan kahramanları genellikle olağanüstü güçlere sahip kişilerdir.",
+        "b": "Kahramanlar, halkın yaşadığı zorlukları aşmada bir umut kaynağı oldukları için değerlidir.",
+        "c": "Türk destanlarında anlatılan kahramanların çoğu at biner ve ok atar."
+      },
+      "dogru": "b",
+      "median_time_s": 50,
+      "ipucu": "Sadece tanım yapan değil, durumu değerlendiren cümleyi bul.",
+      "id": "s08.turkce.u04.k24.orta.2",
+      "kaynak": "YZ taslağı (kazanım: T.K.8.13)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir arkadaşınızın yaptığı konuşmayı eleştirirken hangi cümle, yapıcı bir yorum ifade etme becerisine örnek oluşturur?",
+      "secenekler": {
+        "a": "Konuşman çok kısa oldu, hiçbir şey anlamadım.",
+        "b": "Bence anlattığın olayların sırasını değiştirirsen dinleyicinin konuyu kavraması daha kolay olur.",
+        "c": "Konuşman çok sıkıcıydı, daha eğlenceli şeyler anlatabilirdin."
+      },
+      "dogru": "b",
+      "median_time_s": 40,
+      "ipucu": "Eleştiriyi kişiye değil, yönteme yap ve çözüm önerisi sun.",
+      "id": "s08.turkce.u04.k24.orta.3",
+      "kaynak": "YZ taslağı (kazanım: T.K.8.13)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Aşağıdakilerden hangisi bir 'yorum' cümlesidir?",
+      "secenekler": {
+        "a": "Destanlar genellikle uzun metinlerdir.",
+        "b": "Bence destanlar, geçmişi anlamamıza yardımcı olan harika birer rehberdir.",
+        "c": "Türk destanları pek çok farklı türde incelenir."
+      },
+      "dogru": "b",
+      "median_time_s": 20,
+      "ipucu": "Kişisel görüş ve duygu içeren cümleyi ara.",
+      "id": "s08.turkce.u04.k24.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: T.K.8.13)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Sözlü olarak yorum ifade ederken aşağıdakilerden hangisini yapmak en doğrudur?",
+      "secenekler": {
+        "a": "Sadece kitaptaki cümleleri ezberden okumak.",
+        "b": "Kendi fikirlerini nedenleriyle birlikte nazikçe açıklamak.",
+        "c": "Hiç konuşmadan sadece dinleyici olmak."
+      },
+      "dogru": "b",
+      "median_time_s": 15,
+      "ipucu": "İfade becerisinin tanımını hatırla.",
+      "id": "s08.turkce.u04.k24.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: T.K.8.13)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.turkce.u04.k24",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:33:05.269494+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: T.K.8.13)",
+  "video": null
+}

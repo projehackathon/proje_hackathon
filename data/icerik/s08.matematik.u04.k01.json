@@ -1,0 +1,84 @@
+{
+  "ozet": "Geometrik cisimlerin yüzey açınımları, üç boyutlu bir şeklin tüm dış yüzeylerinin düz bir zemine yayılmış halidir. Bir karton kutuyu köşelerinden kesip tamamen açtığınızda elde ettiğiniz düzlemsel şekil, o prizmanın açınımıdır. Örneğin bir dik dairesel silindiri açtığımızda, yan yüzeyin bir dikdörtgen, alt ve üst tabanların ise iki daire olduğunu görürüz. Dikdörtgen prizmanın açınımında ise karşılıklı yüzeylerin eş olduğu görülür. Sık yapılan bir hata, silindirin yan yüzeyinin bir daire olduğunu düşünmektir, oysa silindirin yan yüzeyi açıldığında bir dikdörtgen oluşturur. Bu açınımları doğru hayal edebilmek, cisimlerin yüzey alanlarını hesaplamada bize büyük kolaylık sağlar. Geometrik cisimleri zihnimizde açıp kapatmak, uzamsal düşünme becerimizi geliştirir.",
+  "sorular": [
+    {
+      "soru": "Bir konserve kutusu düşünün. Bu kutunun yan yüzeyini oluşturan dikdörtgenin uzun kenarı, taban dairesinin hangi parçasına eşittir?",
+      "secenekler": {
+        "a": "Yarıçapına",
+        "b": "Çevre uzunluğuna",
+        "c": "Alanına"
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Kutu yuvarlandığında çevresi kadar yol alır.",
+      "id": "s08.matematik.u04.k01.orta.1",
+      "kaynak": "YZ taslağı (kazanım: MAT.8.4.1)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Kare dik piramidin açınımında 1 adet kare taban ve 4 adet üçgen yan yüzey bulunur. Bu piramidin yan yüzeylerindeki üçgenlerin tepe noktaları birleştiğinde ne oluşur?",
+      "secenekler": {
+        "a": "Piramidin tepe noktası",
+        "b": "Taban kenarı",
+        "c": "Piramidin taban merkezi"
+      },
+      "dogru": "a",
+      "median_time_s": 50,
+      "ipucu": "Yan yüzeyleri bir noktada birleştirmeyi hayal edin.",
+      "id": "s08.matematik.u04.k01.orta.2",
+      "kaynak": "YZ taslağı (kazanım: MAT.8.4.1)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Taban yarıçapı 3 cm olan bir dik dairesel koni açıldığında, yan yüzeyin yayı bir daire dilimi şeklindedir. Bu yay uzunluğu neye eşittir?",
+      "secenekler": {
+        "a": "Koninin yüksekliğine",
+        "b": "Taban dairesinin çevresine",
+        "c": "Koninin ana doğrusuna"
+      },
+      "dogru": "b",
+      "median_time_s": 60,
+      "ipucu": "Koni taban ile birleştiğinde yay, dairenin çevresini sarar.",
+      "id": "s08.matematik.u04.k01.orta.3",
+      "kaynak": "YZ taslağı (kazanım: MAT.8.4.1)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Aşağıdaki geometrik cisimlerden hangisinin açınımında yan yüzeyler üçgen şeklindedir?",
+      "secenekler": {
+        "a": "Dikdörtgen prizma",
+        "b": "Dik dairesel silindir",
+        "c": "Dikdörtgen dik piramit"
+      },
+      "dogru": "c",
+      "median_time_s": 20,
+      "ipucu": "Piramitlerin sivri uçlu olduklarını hatırlayın.",
+      "id": "s08.matematik.u04.k01.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: MAT.8.4.1)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Dik dairesel silindirin açınımında kaç tane daire bulunur?",
+      "secenekler": {
+        "a": "1",
+        "b": "2",
+        "c": "3"
+      },
+      "dogru": "b",
+      "median_time_s": 15,
+      "ipucu": "Bir alt taban, bir de üst taban vardır.",
+      "id": "s08.matematik.u04.k01.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: MAT.8.4.1)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.matematik.u04.k01",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:14:09.610272+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: MAT.8.4.1)",
+  "video": null
+}

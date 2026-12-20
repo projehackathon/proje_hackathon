@@ -1,0 +1,84 @@
+{
+  "ozet": "Bilgilendirici metinlerde düşünceyi geliştirme yolları, yazarın ileri sürdüğü fikirleri kanıtlamak veya daha anlaşılır kılmak için başvurduğu tekniklerdir. Tanımlama, karşılaştırma, örnekleme ve tanık gösterme gibi bu yöntemler sayesinde metnin anlatımı güçlenir ve okuyucunun konuyu zihninde somutlaştırması sağlanır. Örneğin bir metinde 'biyomimikri nedir' sorusuna yanıt verildiğinde tanımlama, doğadaki örnekler verildiğinde örnekleme yapılmış olur. Sık yapılan en büyük yanlış ise, metindeki tüm cümleleri birer düşünceyi geliştirme yolu olarak görmeye çalışmaktır; ancak sadece yazarın iddiasını destekleyen kısımlar bu başlığa girer. İyi bir okur, metindeki her ifadeyi değil, yazarın okuyucuyu ikna etmek için özellikle kullandığı yöntemi ayırt edebilmelidir. Bu teknikleri belirlemek, metni derinlemesine anlamamıza ve akademik düşünme becerimizi geliştirmemize yardımcı olur.",
+  "sorular": [
+    {
+      "soru": "Bir metinde 'Eski binalar zamanın ruhunu taşırken, yeni yapılar modernliğin soğukluğunu yansıtır.' cümlesi yer almaktadır. Yazarın bu metinde düşünceyi geliştirme yolunu belirlemek için aşağıdakilerden hangisi söylenebilir?",
+      "secenekler": {
+        "a": "Tanımlama yapılmıştır çünkü kavram açıklanmıştır.",
+        "b": "Karşılaştırma yapılmıştır çünkü iki yapı türü özellikleriyle kıyaslanmıştır.",
+        "c": "Tanık gösterme kullanılmıştır çünkü ünlü birinin sözüne yer verilmiştir."
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Cümledeki '-ken' ekine ve iki farklı unsurun özelliklerinin nasıl kıyaslandığına dikkat et.",
+      "id": "s08.turkce.u06.k06.orta.1",
+      "kaynak": "YZ taslağı (kazanım: T.D.8.15)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Okuduğunuz bir metinde yazar, bir kavramı 'Zeka, insanın çevresine uyum sağlama ve sorun çözme becerisidir.' şeklinde açıklamıştır. Bu parçada yazarın düşünceyi geliştirmek için kullandığı yol hangisidir ve neden?",
+      "secenekler": {
+        "a": "Tanımlama; çünkü kavramın ne olduğu net bir şekilde ifade edilmiştir.",
+        "b": "Örnekleme; çünkü zekanın görüldüğü alanlar sıralanmıştır.",
+        "c": "Sayısal veri; çünkü nesnel değerlerden yararlanılmıştır."
+      },
+      "dogru": "a",
+      "median_time_s": 40,
+      "ipucu": "Bu cümlede bir nesnenin veya kavramın 'nedir' sorusuna yanıt veriliyor mu?",
+      "id": "s08.turkce.u06.k06.orta.2",
+      "kaynak": "YZ taslağı (kazanım: T.D.8.15)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir metinde yazar, 'Kütüphaneler sadece kitap dolu yerler değildir; örneğin, sessizce ders çalışılan, yeni bilgiler keşfedilen birer eğitim yuvasıdır.' demiştir. Bu metindeki düşünceyi geliştirme yolu aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "a": "Tanık gösterme; çünkü bir yazarın fikrine başvurulmuştur.",
+        "b": "Karşılaştırma; çünkü geçmiş ve gelecek kıyaslanmıştır.",
+        "c": "Örnekleme; çünkü kütüphanenin işlevine dair somut durumlardan bahsedilmiştir."
+      },
+      "dogru": "c",
+      "median_time_s": 35,
+      "ipucu": "'Örneğin' bağlacı, yazarın neyi kullanacağını işaret eden güçlü bir ipucudur.",
+      "id": "s08.turkce.u06.k06.orta.3",
+      "kaynak": "YZ taslağı (kazanım: T.D.8.15)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Yazarın kendi düşüncesini desteklemek için ünlü bir düşünürün sözünü tırnak içinde metne almasına ne ad verilir?",
+      "secenekler": {
+        "a": "Tanık gösterme",
+        "b": "Örnekleme",
+        "c": "Sayısal veri"
+      },
+      "dogru": "a",
+      "median_time_s": 20,
+      "ipucu": "Başkasının düşüncesine başvurmak, o kişiyi 'tanık' tutmak gibidir.",
+      "id": "s08.turkce.u06.k06.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: T.D.8.15)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Bir metinde iki farklı şeyin benzer veya farklı yönlerini ortaya koyan düşünceyi geliştirme yolu hangisidir?",
+      "secenekler": {
+        "a": "Tanımlama",
+        "b": "Karşılaştırma",
+        "c": "Örnekleme"
+      },
+      "dogru": "b",
+      "median_time_s": 20,
+      "ipucu": "Kelime anlamı 'karşılıklı olarak eşleştirme ve ölçme' olan kavramı düşün.",
+      "id": "s08.turkce.u06.k06.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: T.D.8.15)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.turkce.u06.k06",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:38:05.242526+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: T.D.8.15)",
+  "video": null
+}

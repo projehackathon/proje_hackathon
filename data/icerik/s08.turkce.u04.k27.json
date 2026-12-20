@@ -1,0 +1,84 @@
+{
+  "ozet": "Bağlantı ifadeleri, cümleleri birbirine bağlayarak düşüncelerimiz arasında mantıklı bir köprü kurmamızı sağlayan sözcüklerdir. 'Çünkü', 'buna rağmen', 'fakat' ve 'üstelik' gibi ifadeler, cümlenin akışını belirginleştirir. Örneğin, 'Dışarı çıkmak istiyordum fakat hava çok yağmurluydu' cümlesinde 'fakat' sözcüğü, iki farklı durumu birbirine bağlayarak neden-sonuç dengesini açıklar. Ancak birçok öğrenci bu ifadeleri cümlenin anlamına dikkat etmeden rastgele kullanır. Bu durum, anlatılmak istenen düşüncenin karışmasına ve yazının bütünlüğünün bozulmasına yol açar. Bağlantı ifadelerini doğru kullanmak, kendini daha etkili ve düzgün ifade etmenin anahtarıdır.",
+  "sorular": [
+    {
+      "soru": "Ders çalışırken çok yoruldum, --- akşam yemeğinden sonra konuyu tekrar etmeye karar verdim. Cümlesinde boş bırakılan yere aşağıdakilerden hangisi getirilemez?",
+      "secenekler": {
+        "a": "bu yüzden",
+        "b": "dolayısıyla",
+        "c": "üstelik"
+      },
+      "dogru": "c",
+      "median_time_s": 45,
+      "ipucu": "Cümledeki yorgunluk ve çalışma kararı arasında bir neden-sonuç ilişkisi kurulmaktadır, 'üstelik' ise ekleme bildirir.",
+      "id": "s08.turkce.u04.k27.orta.1",
+      "kaynak": "YZ taslağı (kazanım: T.K.8.24)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Kitap okumayı çok seviyorum. --- kütüphaneden her hafta yeni bir macera kitabı ödünç alıyorum. Bu cümleyi en anlamlı kılan ifade hangisidir?",
+      "secenekler": {
+        "a": "Hatta",
+        "b": "Buna karşın",
+        "c": "Oysa"
+      },
+      "dogru": "a",
+      "median_time_s": 40,
+      "ipucu": "Kitap sevgisi ile kütüphaneye gidilmesi arasında destekleyici bir bağ kurulması gerekir.",
+      "id": "s08.turkce.u04.k27.orta.2",
+      "kaynak": "YZ taslağı (kazanım: T.K.8.24)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Yarışmaya çok iyi hazırlanmıştım, --- beklediğim sonucu alamadım. Boşluğu hangisi ile doldurmak, cümleye 'beklenmedik bir durum' anlamı katar?",
+      "secenekler": {
+        "a": "çünkü",
+        "b": "ne var ki",
+        "c": "böylece"
+      },
+      "dogru": "b",
+      "median_time_s": 50,
+      "ipucu": "Başarı beklentisi ile olumsuz sonuç arasındaki zıtlığı en iyi hangisi ifade eder?",
+      "id": "s08.turkce.u04.k27.orta.3",
+      "kaynak": "YZ taslağı (kazanım: T.K.8.24)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Aşağıdaki kelimelerden hangisi cümleleri birbirine bağlayan bir ifade değildir?",
+      "secenekler": {
+        "a": "çünkü",
+        "b": "ancak",
+        "c": "kitap"
+      },
+      "dogru": "c",
+      "median_time_s": 20,
+      "ipucu": "Hangisi bir nesne ismidir?",
+      "id": "s08.turkce.u04.k27.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: T.K.8.24)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Cümleleri birbirine bağlayan sözcüklere ne ad verilir?",
+      "secenekler": {
+        "a": "bağlantı ifadesi",
+        "b": "fiil",
+        "c": "sıfat"
+      },
+      "dogru": "a",
+      "median_time_s": 15,
+      "ipucu": "Bağlama görevini yerine getiren ifadelere ne denir?",
+      "id": "s08.turkce.u04.k27.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: T.K.8.24)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.turkce.u04.k27",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:33:11.952221+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: T.K.8.24)",
+  "video": null
+}

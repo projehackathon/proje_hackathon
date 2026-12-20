@@ -1,0 +1,84 @@
+{
+  "ozet": "Okul hayatı ve eğitim, öğrencilerin sadece akademik başarılarını değil, aynı zamanda sosyal becerilerini geliştirdikleri önemli bir süreçtir. Bu süreç; okul spor etkinlikleri, müzik yarışmaları, drama gösterileri ve milli bayram kutlamaları gibi çeşitli sosyal faaliyetleri kapsar. Örneğin, 29 Ekim Cumhuriyet Bayramı'nı okulda bir törenle kutlamak, hem okul ortamını geliştirir hem de öğrencilerin aidiyet duygusunu güçlendirir. İyi bir yazı hazırlığı yapmak için öncelikle konunun ana fikrini belirlemeli ve ardından ilgili kelimeleri bir taslakta toplamalısınız. Öğrencilerin sık yaptığı temel bir yanlış, planlama aşamasını atlayıp doğrudan detaylı cümleler yazmaya başlamaktır. Oysa önce zihin haritası oluşturmak, anlatımı daha düzenli ve anlaşılır kılar. Unutmayın ki, yazma süreci etkili bir planlama ile başlar ve ancak o zaman hedeflenen içeriğe ulaşılır.",
+  "sorular": [
+    {
+      "soru": "Ayşe, okulundaki bahar şenliği için bir davetiye hazırlayacaktır. Davetiyede tarih, yer ve yapılacak etkinliklerden bahsetmesi gerekir. Ayşe'nin metni hazırlarken izleyeceği en iyi yol nedir?",
+      "secenekler": {
+        "a": "Hemen aklına gelen tüm kelimeleri rastgele kağıda yazmak",
+        "b": "Kullanacağı anahtar kelimeleri belirleyip bir taslak planı oluşturmak",
+        "c": "Sadece başkalarının yazdığı davetiyeleri kopyalayıp isimleri değiştirmek"
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Düzenli bir yazı için önce planlama yapmak her zaman daha iyi sonuç verir.",
+      "id": "s08.ingilizce.u01.k12.orta.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.1.W1)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Okul gazetesi için 'Milli Bayramlar ve Okul Kutlamaları' başlıklı bir yazı yazan Ali, yazısını daha etkili kılmak için hangi bilgiyi eklemelidir?",
+      "secenekler": {
+        "a": "Kutlamaların okul topluluğunu nasıl birleştirdiğine dair kişisel gözlemlerini",
+        "b": "Sadece okulun açılış tarihini ve genel kurallarını",
+        "c": "Ders çalışırken en çok zorlandığı matematik konularını"
+      },
+      "dogru": "a",
+      "median_time_s": 50,
+      "ipucu": "Yazının başlığı ile içeriğinin birbiriyle tutarlı olması gerekir.",
+      "id": "s08.ingilizce.u01.k12.orta.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.1.W1)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir tiyatro etkinliği hakkında yazı yazan bir öğrenci, okuyucuları heyecanlandırmak için metninde hangi tür ifadeleri tercih etmelidir?",
+      "secenekler": {
+        "a": "Oyunun bilet fiyatlarının listesini ve salonun adresini",
+        "b": "Tiyatro ekibinin kostüm hazırlıkları ve prova heyecanı gibi detayları",
+        "c": "Okulun genel disiplin kurallarını ve ödev saatlerini"
+      },
+      "dogru": "b",
+      "median_time_s": 40,
+      "ipucu": "Okuyucunun duygularına hitap etmek metni daha ilgi çekici kılar.",
+      "id": "s08.ingilizce.u01.k12.orta.3",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.1.W1)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Bir yazı hazırlarken, düşünceleri organize etmek için kullanılan görsel araca ne ad verilir?",
+      "secenekler": {
+        "a": "Zihin haritası",
+        "b": "Matematik formülü",
+        "c": "Spor skoru"
+      },
+      "dogru": "a",
+      "median_time_s": 20,
+      "ipucu": "Düşünceleri dallandırarak görselleştirmeyi ifade eder.",
+      "id": "s08.ingilizce.u01.k12.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.1.W1)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Aşağıdakilerden hangisi okulda düzenlenen bir etkinlik örneği olarak kabul edilir?",
+      "secenekler": {
+        "a": "Diş hekimi randevusu",
+        "b": "Müzik dinletisi",
+        "c": "Market alışverişi"
+      },
+      "dogru": "b",
+      "median_time_s": 15,
+      "ipucu": "Okul hayatı ve eğitim ünitesi kapsamında sosyal bir aktivite arayın.",
+      "id": "s08.ingilizce.u01.k12.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.1.W1)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.ingilizce.u01.k12",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T01:52:09.021591+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: ENG.8.1.W1)",
+  "video": null
+}

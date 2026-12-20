@@ -1,0 +1,84 @@
+{
+  "ozet": "Derin anlamı belirlemek, bir metin veya konuşmanın satır aralarındaki mesajları ve yazarın niyetini kavramak demektir. Temel bir ifadeyi duyunca sadece söylenen kelimelere odaklanmak yerine, o sözlerin neden söylendiğini ve altında yatan duyguyu analiz ederiz. Örneğin, bir arkadaşınızın 'Bugün gökyüzü çok gri' demesi, sadece hava durumu bilgisi değil, belki de içsel bir huzursuzluğun dışavurumu olabilir. En sık yapılan yanlış ise sadece yüzeysel ifadelere takılıp metnin gerçek niyetini gözden kaçırmaktır. Bu beceriyi geliştirmek için 'Bu sözle bana ne anlatılmak isteniyor?' sorusunu sormak gerekir. Böylece metnin derinliğini ve yazarın vermek istediği örtük mesajı doğru şekilde çözeriz.",
+  "sorular": [
+    {
+      "soru": "Bir doğa belgeselinde, ormanların yok oluşunun anlatıldığı sahnede dış sesin 'Yeşil örtümüzün sessiz çığlıkları her geçen gün daha da artıyor' demesiyle ne kastedilmektedir?",
+      "secenekler": {
+        "a": "Ormanlardaki ağaçların sesli bir şekilde bağırabildiği.",
+        "b": "Doğanın tahribatının ciddi boyutlara ulaştığı ve acil önlem alınması gerektiği.",
+        "c": "Ormanların renk değiştirdiği ve artık yeşil olmadığı."
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Cümledeki 'çığlık' ifadesi doğanın hangi durumunu temsil ediyor olabilir?",
+      "id": "s08.turkce.u03.k04.orta.1",
+      "kaynak": "YZ taslağı (kazanım: T.D.8.7)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir yazar, 'Dağlar, insanlığın sabrını sınayan devasa öğretmenlerdir' diyorsa, bu ifadeyle hangi derin anlama vurgu yapmaktadır?",
+      "secenekler": {
+        "a": "Dağların okullarda öğrencilere ders verdiğine.",
+        "b": "İnsanın doğa karşısındaki çabasının sabır ve direnç gerektirdiğine.",
+        "c": "Dağların boyunun çok yüksek olması sebebiyle ulaşılmasının zor olduğuna."
+      },
+      "dogru": "b",
+      "median_time_s": 50,
+      "ipucu": "Dağların büyüklüğü ile insanın duygusal dayanıklılığı arasında bir bağ kurun.",
+      "id": "s08.turkce.u03.k04.orta.2",
+      "kaynak": "YZ taslağı (kazanım: T.D.8.7)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir ekolog konuşmasında, 'Buzullar eridiğinde sadece sular yükselmez, aynı zamanda insanlığın gelecekteki aynası bulanır' ifadesini kullanmıştır. Bu cümlenin alt metni nedir?",
+      "secenekler": {
+        "a": "Küresel ısınmanın hem fiziksel yıkıma hem de toplumsal belirsizliklere yol açtığı.",
+        "b": "Suların yükselmesinin insanlığın fiziksel görünüşünü değiştirdiği.",
+        "c": "Aynaların buzulların erimesiyle beraber işlevini yitirdiği."
+      },
+      "dogru": "a",
+      "median_time_s": 55,
+      "ipucu": "Ayna kelimesinin 'gelecekten yansımalar' anlamında kullanıldığını düşünün.",
+      "id": "s08.turkce.u03.k04.orta.3",
+      "kaynak": "YZ taslağı (kazanım: T.D.8.7)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Bir konuşmacı 'Doğa bizim evimizdir' derken, ev benzetmesiyle neyi vurgulamaktadır?",
+      "secenekler": {
+        "a": "Doğanın içinde eşyalar olduğu.",
+        "b": "Doğayı korumamız ve ona iyi bakmamız gerektiği.",
+        "c": "Doğada evler inşa etmemiz gerektiği."
+      },
+      "dogru": "b",
+      "median_time_s": 20,
+      "ipucu": "Evimize nasıl davranırız?",
+      "id": "s08.turkce.u03.k04.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: T.D.8.7)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Okuduğunuz bir metinde 'Ağaçlar susuzluktan boyunlarını büktü' cümlesi geçiyorsa bu ne anlama gelir?",
+      "secenekler": {
+        "a": "Ağaçların oyun oynamak için eğildiği.",
+        "b": "Ağaçların kuruduğu ve bakıma ihtiyaç duyduğu.",
+        "c": "Ağaçların rüzgardan dolayı şekil değiştirdiği."
+      },
+      "dogru": "b",
+      "median_time_s": 20,
+      "ipucu": "Canlılar susuz kaldığında ne olur?",
+      "id": "s08.turkce.u03.k04.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: T.D.8.7)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.turkce.u03.k04",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:28:04.235024+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: T.D.8.7)",
+  "video": null
+}

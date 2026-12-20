@@ -1,0 +1,84 @@
+{
+  "ozet": "Okumada strateji yönetimi, bir metni amacımıza uygun şekilde anlamak için farklı okuma tekniklerini bilinçli seçme becerisidir. Örneğin, bir hikaye kitabını zevk için okurken 'akıcı okuma' tercih edilirken, bir ders notunu anlamak için 'özetleme ve not alma' gibi analitik yöntemler kullanılır. Hangi yöntemin seçileceği, metnin zorluk derecesine ve okuma amacına göre değişkenlik gösterir. Birçok öğrenci, her metni aynı hızla ve aynı yöntemle okumaya çalışarak büyük bir hata yapar. Oysa her metnin yapısı farklıdır; bazı metinler hızlıca göz atılmalı, bazıları ise derinlemesine analiz edilmelidir. Okuma stratejilerini yöneten bir okur, zamanını verimli kullanır ve metinle daha derin bir bağ kurar.",
+  "sorular": [
+    {
+      "soru": "Bir öğrenci, biyoloji sınavına çalışırken önce konunun başlıklarına göz gezdirmekte, ardından zorlandığı kavramların altını çizerek kendi cümleleriyle notlar almaktadır. Bu öğrencinin izlediği yol ile ilgili aşağıdakilerden hangisi söylenebilir?",
+      "secenekler": {
+        "a": "Metnin tamamını aynı hızla okuyarak zaman kazanmayı amaçlamıştır.",
+        "b": "Okuma amacına uygun olarak metni analiz etme ve yapılandırma stratejisi uygulamıştır.",
+        "c": "Sadece görsel unsurlara odaklanarak hızlı okuma tekniğini benimsemiştir."
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Öğrencinin not alması ve zorlandığı yerlere odaklanması hangi beceriyi gösterir?",
+      "id": "s08.turkce.u05.k10.orta.1",
+      "kaynak": "YZ taslağı (kazanım: T.O.8.2)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Edebiyat dersinde öğretmeni, bir şiirin hem yapısını hem de duygusunu analiz etmesini ister. Öğrenci sadece şiiri hızlıca okuyup konusunu belirlediğinde, öğretmen 'yetersiz bir çalışma' geri bildirimini verir. Bu durumda öğrencinin stratejisinde neyi eksik bıraktığı söylenebilir?",
+      "secenekler": {
+        "a": "Hızlı okuma tekniğini doğru uygulayamadığı için eksik kalmıştır.",
+        "b": "Metnin türüne göre eleştirel okuma ve analiz etme tekniklerini kullanmamıştır.",
+        "c": "Şiiri sesli okumayı tercih etmediği için anlam bütünlüğünü yakalayamamıştır."
+      },
+      "dogru": "b",
+      "median_time_s": 50,
+      "ipucu": "Analiz etmek, sadece konuyu anlamaktan daha derin bir inceleme gerektirir.",
+      "id": "s08.turkce.u05.k10.orta.2",
+      "kaynak": "YZ taslağı (kazanım: T.O.8.2)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir gazete köşe yazısını okuyan birey, yazarın savunduğu fikri çürütmek veya desteklemek için metni okurken sürekli durup yazarın kanıtlarını sorguluyor. Okuyucunun bu davranışı, aşağıdakilerden hangisiyle en iyi açıklanır?",
+      "secenekler": {
+        "a": "Metni yüzeysel bir şekilde tarayarak vaktini korumaktadır.",
+        "b": "Sorgulayıcı okuma stratejisini kullanarak metinle etkileşime geçmektedir.",
+        "c": "Metindeki bilinmeyen kelimelerin anlamını tahmin etmeye çalışmaktadır."
+      },
+      "dogru": "b",
+      "median_time_s": 40,
+      "ipucu": "Yazarın fikirlerini sorgulamak aktif bir okuma stratejisidir.",
+      "id": "s08.turkce.u05.k10.orta.3",
+      "kaynak": "YZ taslağı (kazanım: T.O.8.2)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Bir metni amacımıza uygun şekilde okumak için farklı teknikler belirleyip uygulamaya ne ad verilir?",
+      "secenekler": {
+        "a": "Okuma stratejisi yönetimi",
+        "b": "Sadece hızlı okuma",
+        "c": "Ezbere dayalı okuma"
+      },
+      "dogru": "a",
+      "median_time_s": 15,
+      "ipucu": "Metni daha iyi anlamak için uygulanan planlı yaklaşımdır.",
+      "id": "s08.turkce.u05.k10.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: T.O.8.2)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Aşağıdakilerden hangisi bir 'okuma stratejisi' örneğidir?",
+      "secenekler": {
+        "a": "Metni sadece uzaktan incelemek",
+        "b": "Okumadan önce metnin başlığına ve görsellerine göz atmak",
+        "c": "Metni hiçbir şey düşünmeden hızlıca geçmek"
+      },
+      "dogru": "b",
+      "median_time_s": 20,
+      "ipucu": "Okumaya başlamadan önce yapılan hazırlık bir tekniktir.",
+      "id": "s08.turkce.u05.k10.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: T.O.8.2)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.turkce.u05.k10",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:35:04.693661+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: T.O.8.2)",
+  "video": null
+}

@@ -1,0 +1,84 @@
+{
+  "ozet": "İkna edici konuşma, dinleyicilerin bir konu hakkındaki düşüncelerini değiştirmek veya onları belli bir eylemde bulunmaya teşvik etmek için kullanılan etkili bir hitabet biçimidir. Bu yöntemde sadece duygulara değil, mantıksal temellere ve kanıtlara da dayanmak gerekir; örneğin, okuldaki bir kulüp etkinliğini artırmak için arkadaşlarınızın o etkinliğe katıldığında hangi becerileri kazanacaklarını somut verilerle açıklamanız ikna edici bir adımdır. Bir konuşmayı yaparken en sık yapılan yanlışlardan biri, karşı tarafı dinlemeden sadece kendi görüşünüzü dikte etmeye çalışmaktır. Oysa ikna, ortak bir paydada buluşmayı gerektirir ve karşılıklı saygı temelinde ilerler. Bu yüzden etkili bir konuşmacı, önce dinleyicinin beklentisini anlar ve argümanlarını bu yönde şekillendirir. Unutmayın, gerçek bir ikna süreci baskıyla değil, güvenle inşa edilir.",
+  "sorular": [
+    {
+      "soru": "Bir arkadaşınızın okul bahçesine ağaç dikme kampanyasına katılması için konuşma yapıyorsunuz. 'Ağaç dikmek herkesin görevidir, dikmezseniz çevre kirlenir.' cümlesi yerine hangisini kurarsanız daha ikna edici olursunuz?",
+      "secenekler": {
+        "a": "Ağaç dikersek bahçemiz daha gölgeli olur ve dinlenme alanlarımız güzelleşir, böylece hepimiz daha huzurlu vakit geçiririz.",
+        "b": "Okul idaresi ağaç dikmemizi emrettiği için bunu yapmak zorundayız, hemen gelmelisin.",
+        "c": "Ağaç dikmek sadece çevre için değil, senin de ödevlerini daha iyi yapman için gereklidir."
+      },
+      "dogru": "a",
+      "median_time_s": 60,
+      "ipucu": "İkna edici konuşmalarda zorunluluktan ziyade, dinleyiciye sağlayacağı faydaya odaklanılmalıdır.",
+      "id": "s08.turkce.u01.k24.orta.1",
+      "kaynak": "YZ taslağı (kazanım: T.K.8.23)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Okul temsilcisi olmak isteyen bir öğrenci, 'Sınıfımızdaki sorunları çözmek için bir öneri kutusu kuracağım ve her hafta yönetimle bu önerileri görüşeceğim.' demiştir. Bu öğrencinin konuşmasındaki ikna edici temel unsur nedir?",
+      "secenekler": {
+        "a": "Sadece dinleyicilerin duygularına hitap etmesi.",
+        "b": "Sorunlara somut ve uygulanabilir bir çözüm yöntemi sunması.",
+        "c": "Diğer adaylardan daha yüksek sesle konuşarak kendini ön plana çıkarması."
+      },
+      "dogru": "b",
+      "median_time_s": 55,
+      "ipucu": "Etkili bir iknada somut bir plan veya kanıt sunmak, soyut vaatlerden daha değerlidir.",
+      "id": "s08.turkce.u01.k24.orta.2",
+      "kaynak": "YZ taslağı (kazanım: T.K.8.23)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir grup arkadaşınızı sinemaya gitmek yerine kitap okuma etkinliğine ikna etmeye çalışıyorsunuz. Hangi yaklaşım, iletişimi koparmadan ikna etmenizi sağlar?",
+      "secenekler": {
+        "a": "Sinemanın çok boş bir aktivite olduğunu ve kimsenin gitmemesi gerektiğini söylemek.",
+        "b": "Kitap okumanın sinemadan çok daha eğlenceli ve zorunlu olduğunu iddia etmek.",
+        "c": "Sinema yerine bugün kitap okuyup üzerine sohbet edip güzel bir vakit geçirsek, haftaya hep birlikte sinemaya gitsek nasıl olur demek?"
+      },
+      "dogru": "c",
+      "median_time_s": 50,
+      "ipucu": "Karşı tarafın isteklerini de önemseyen uzlaşmacı bir dil kullanmak ikna sürecini kolaylaştırır.",
+      "id": "s08.turkce.u01.k24.orta.3",
+      "kaynak": "YZ taslağı (kazanım: T.K.8.23)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "İkna edici bir konuşmada aşağıdakilerden hangisi en etkili yöntemdir?",
+      "secenekler": {
+        "a": "Dinleyiciye emir vermek.",
+        "b": "Mantıklı ve tutarlı kanıtlar sunmak.",
+        "c": "Sadece kendi düşüncelerini tekrar etmek."
+      },
+      "dogru": "b",
+      "median_time_s": 25,
+      "ipucu": "İkna, bir düşünceyi karşı tarafa kabul ettirmek için kanıtlardan faydalanma sürecidir.",
+      "id": "s08.turkce.u01.k24.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: T.K.8.23)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Aşağıdaki cümlelerden hangisi ikna edici bir konuşmanın başlangıcı olmaya en uygundur?",
+      "secenekler": {
+        "a": "Düşüncelerimi size kabul ettirmem lazım.",
+        "b": "Neden daha sağlıklı beslenmemiz gerektiğini birlikte inceleyelim.",
+        "c": "Siz hiçbir şey bilmiyorsunuz, beni dinleyin."
+      },
+      "dogru": "b",
+      "median_time_s": 25,
+      "ipucu": "İkna edici konuşmalar, dinleyiciyi kapsayan ve sürece dahil eden bir dille başlar.",
+      "id": "s08.turkce.u01.k24.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: T.K.8.23)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.turkce.u01.k24",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:23:18.372353+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: T.K.8.23)",
+  "video": null
+}

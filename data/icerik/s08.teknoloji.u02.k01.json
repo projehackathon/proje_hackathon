@@ -1,0 +1,84 @@
+{
+  "ozet": "Tanıtım ve pazarlama, bir ürün veya hizmetin hedef kitleye ulaştırılması ve tercih edilmesinin sağlanması için yürütülen tüm stratejik faaliyetlerdir. Bu süreçte dikkat çekici sloganlar, etkileyici görseller ve doğru kanallar kullanılarak markanın değeri artırılmaya çalışılır. Örneğin, yeni üretilen çevre dostu bir okul çantasını tanıtmak isteyen bir firma, sosyal medya platformlarında eğlenceli videolar paylaşarak öğrencilerin ilgisini çekmeyi hedefler. Temel amaç, ürünün özelliklerini anlatırken aynı zamanda kullanıcıda bir ihtiyaç duygusu uyandırmaktır. Ancak, pazarlama yaparken en sık düşülen hata, sadece ürünün özelliklerine odaklanıp tüketicinin gerçek ihtiyacını veya duygusal bağını göz ardı etmektir. Etkili bir strateji, daima kullanıcıyla güvene dayalı bir iletişim kurmayı ve dürüst bir yaklaşım sergilemeyi gerektirir.",
+  "sorular": [
+    {
+      "soru": "Bir teknoloji firması, geliştirdiği yeni tableti tanıtırken teknik özelliklerinden ziyade öğrencilerin bu tabletle nasıl daha başarılı olabileceğini vurgulayan videolar yayınlıyor. Bu stratejiyle firma neyi hedeflemiş olabilir?",
+      "secenekler": {
+        "a": "Ürünün üretim maliyetini gizlemeyi",
+        "b": "Tüketicide duygusal bir bağ kurarak ihtiyaç algısı yaratmayı",
+        "c": "Sadece ürünün fiziksel özelliklerini ön plana çıkarmayı"
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Pazarlamada ürünün ne yaptığı kadar, kullanıcıya ne hissettirdiği de önemlidir.",
+      "id": "s08.teknoloji.u02.k01.orta.1",
+      "kaynak": "YZ taslağı (kazanım: TT.8.2.1)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Yerel bir çiftçi, kendi ürettiği organik ürünleri pazarlarken 'köyden evinize, en taze haliyle' sloganını kullanıyor. Bu sloganın temel pazarlama işlevi aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "a": "Ürünün fiyatını belirlemek",
+        "b": "Lojistik süreçlerini planlamak",
+        "c": "Tüketiciye güven vererek tercih edilmesini sağlamak"
+      },
+      "dogru": "c",
+      "median_time_s": 40,
+      "ipucu": "Slogan, ürünün kaynağına ve tazeliğine vurgu yaparak tüketiciye ne vaat ediyor?",
+      "id": "s08.teknoloji.u02.k01.orta.2",
+      "kaynak": "YZ taslağı (kazanım: TT.8.2.1)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir marka, popüler bir sosyal medya fenomenine ürününü kullandırarak takipçilerine tavsiye ettiriyor. Bu stratejinin temel amacı nedir?",
+      "secenekler": {
+        "a": "Ürünün kalite kontrolünü yapmak",
+        "b": "İnsanların güvenini kullanarak ürünün tanınırlığını artırmak",
+        "c": "Üretim sürecini değiştirmek"
+      },
+      "dogru": "b",
+      "median_time_s": 35,
+      "ipucu": "Fenomenler, kitlelerin güven duyduğu kişiler olarak pazarlamada köprü görevi görür.",
+      "id": "s08.teknoloji.u02.k01.orta.3",
+      "kaynak": "YZ taslağı (kazanım: TT.8.2.1)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Bir ürünün tüketicilere tanıtılması ve satılması için yapılan tüm planlı çalışmalara ne ad verilir?",
+      "secenekler": {
+        "a": "Pazarlama",
+        "b": "Üretim",
+        "c": "Stoklama"
+      },
+      "dogru": "a",
+      "median_time_s": 20,
+      "ipucu": "Tanıtım faaliyetlerini kapsayan genel terim.",
+      "id": "s08.teknoloji.u02.k01.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: TT.8.2.1)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Aşağıdakilerden hangisi bir ürünün tanıtımında kullanılan araçlardan biri değildir?",
+      "secenekler": {
+        "a": "Sosyal medya ilanları",
+        "b": "Televizyon reklamları",
+        "c": "Fabrika makine ayarları"
+      },
+      "dogru": "c",
+      "median_time_s": 20,
+      "ipucu": "Tanıtım, tüketiciye ulaşmayı hedefler; makine ayarları üretimle ilgilidir.",
+      "id": "s08.teknoloji.u02.k01.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: TT.8.2.1)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.teknoloji.u02.k01",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:20:03.836123+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: TT.8.2.1)",
+  "video": null
+}

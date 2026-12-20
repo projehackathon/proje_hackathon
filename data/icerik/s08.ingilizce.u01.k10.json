@@ -1,0 +1,84 @@
+{
+  "ozet": "Okul hayatı, günümüzün önemli bir parçasıdır ve çeşitli etkinliklerle zenginleşir. Okulda sadece ders çalışmayız, aynı zamanda spor, müzik ve tiyatro gibi sosyal aktivitelerle kendimizi geliştiririz. Örneğin, bir okul kermesi düzenlemek hem eğlencelidir hem de yardımlaşma duygusunu artırır. Ayrıca milli bayramlarımızı okulumuzda coşkuyla kutlamak, kültürümüzü daha iyi anlamamızı sağlar. Bu kelimeleri öğrenirken en sık yapılan hata, sadece Türkçe karşılıklarını ezberleyip cümle içinde nasıl kullanıldıklarını ihmal etmektir. Kelimelerin gerçek anlamını kavramak için onları kendi günlük konuşmalarınızda veya kısa yazılar yazarken kullanmaya çalışmalısınız. Unutmayın ki İngilizce bir bütün olarak öğrenildiğinde çok daha kalıcı ve keyifli olur.",
+  "sorular": [
+    {
+      "soru": "Ayşe okulda drama kulübü üyesidir. Gelecek hafta bir oyun sergileyeceklerdir. Ayşe prova yaparken sahne dekorlarını hazırlamaktadır. Ayşe'nin bu durumu hangi okul etkinliği ile en iyi ifade edilir?",
+      "secenekler": {
+        "a": "School picnic",
+        "b": "School play",
+        "c": "Science project"
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Drama ve sahne kelimeleri doğrudan tiyatro ile ilgilidir.",
+      "id": "s08.ingilizce.u01.k10.orta.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.1.V1)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Okul bahçemizi daha yeşil hale getirmek için ağaç dikme etkinliği düzenledik. Bu etkinlik hem çevre bilincini artırdı hem de okulumuzu güzelleştirdi. Bu durumu hangi kavram tanımlar?",
+      "secenekler": {
+        "a": "Developing the environment",
+        "b": "Sports competition",
+        "c": "National celebration"
+      },
+      "dogru": "a",
+      "median_time_s": 40,
+      "ipucu": "Environment kelimesi çevre anlamına gelir.",
+      "id": "s08.ingilizce.u01.k10.orta.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.1.V1)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Okulumuzun spor salonunda voleybol turnuvası düzenlendi. Tüm öğrenciler takımlarını desteklemek için tribünlerde yerini aldı. Bu etkinlik için en uygun ifade nedir?",
+      "secenekler": {
+        "a": "Music club",
+        "b": "Sports event",
+        "c": "School meeting"
+      },
+      "dogru": "b",
+      "median_time_s": 35,
+      "ipucu": "Voleybol bir spor dalıdır.",
+      "id": "s08.ingilizce.u01.k10.orta.3",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.1.V1)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "29 Ekim Cumhuriyet Bayramı okullarda nasıl tanımlanır?",
+      "secenekler": {
+        "a": "National day",
+        "b": "School fair",
+        "c": "Science fair"
+      },
+      "dogru": "a",
+      "median_time_s": 20,
+      "ipucu": "National, ulusal demektir.",
+      "id": "s08.ingilizce.u01.k10.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.1.V1)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Okul kermesi için İngilizce karşılığı hangisidir?",
+      "secenekler": {
+        "a": "School play",
+        "b": "School concert",
+        "c": "School fair"
+      },
+      "dogru": "c",
+      "median_time_s": 20,
+      "ipucu": "Fair, sergi veya kermes anlamında kullanılır.",
+      "id": "s08.ingilizce.u01.k10.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.1.V1)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.ingilizce.u01.k10",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T01:52:04.462724+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: ENG.8.1.V1)",
+  "video": null
+}

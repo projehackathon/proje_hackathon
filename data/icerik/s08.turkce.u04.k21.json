@@ -1,0 +1,84 @@
+{
+  "ozet": "Konuşmada çoklu ortam ögeleri kullanmak, sunumunuzu ses, video, grafik veya görsel materyallerle zenginleştirerek dinleyicinin ilgisini canlı tutma sürecidir. Örneğin Türk destanlarını anlatırken sadece konuşmak yerine, destandaki kahramanı temsil eden bir illüstrasyonu yansıtmak veya arka planda uygun bir epik müzik çalmak sunumun etkisini artırır. Bu yöntem sayesinde, karmaşık bilgileri daha anlaşılır ve unutulmaz hale getirebilirsiniz. Çoklu ortam ögeleri sadece yardımcı araçlardır; bu yüzden asıl unsurun her zaman sizin anlatımınız olduğunu unutmamalısınız. Sık yapılan temel bir yanlış, içerikten bağımsız veya çok karmaşık görseller kullanarak dinleyicinin dikkatini ana konudan uzaklaştırmaktır. Görsellerin, konuşmanızı destekleyen ve vurgulamak istediğiniz noktaları pekiştiren bir nitelikte olması gerekir. Bu beceriyi geliştirmek, dijital dünyada kendinizi daha özgün ifade etmenizi sağlar.",
+  "sorular": [
+    {
+      "soru": "Bir arkadaşınız Türk destanları üzerine yaptığı sunumda, destanın kahramanı Oğuz Kağan'ın özelliklerini anlatırken arkada o dönemin yaşam tarzını yansıtan kısa bir belgesel kesiti oynatıyor. Arkadaşınızın bu yöntemi kullanmasının temel amacı aşağıdakilerden hangisi olabilir?",
+      "secenekler": {
+        "a": "Dinleyicilerin metni okumasına gerek bırakmamak.",
+        "b": "Anlatılan bilgiyi görselleştirerek kalıcılığı sağlamak.",
+        "c": "Sunum süresini uzatmak için zaman kazanmak."
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Çoklu ortam ögeleri bilgiyi somutlaştırmaya yarar.",
+      "id": "s08.turkce.u04.k21.orta.1",
+      "kaynak": "YZ taslağı (kazanım: T.K.8.5)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Dede Korkut Hikâyeleri ile ilgili bir konuşma hazırlıyorsunuz. Sunumunuza ekleyeceğiniz ögelerden hangisi, 'çoklu ortam' tanımına uygun bir destekleyici olmaz?",
+      "secenekler": {
+        "a": "Hikâyedeki karakterlerin fiziksel özelliklerini anlatan bir tablo.",
+        "b": "Konuşma metnini tüm detaylarıyla içeren 5 sayfalık bir doküman.",
+        "c": "Hikâyenin geçtiği coğrafyayı gösteren interaktif bir harita."
+      },
+      "dogru": "b",
+      "median_time_s": 50,
+      "ipucu": "Çoklu ortam ögeleri, metni okutmak yerine desteklemeyi amaçlar.",
+      "id": "s08.turkce.u04.k21.orta.2",
+      "kaynak": "YZ taslağı (kazanım: T.K.8.5)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Sunum sırasında çoklu ortam ögeleri kullanırken yapılan 'sunumu görsel boğulmasına uğratmak' hatasını önlemek için aşağıdakilerden hangisi daha uygundur?",
+      "secenekler": {
+        "a": "Her slayta mümkün olduğunca çok resim ve grafik eklemek.",
+        "b": "Görselleri sadece anlattığınız ana fikri desteklediği yerlerde kullanmak.",
+        "c": "Sunumdaki metinleri daha küçük puntolarla yazarak yer açmak."
+      },
+      "dogru": "b",
+      "median_time_s": 40,
+      "ipucu": "Az ama öz kullanım, etkinliği artırır.",
+      "id": "s08.turkce.u04.k21.orta.3",
+      "kaynak": "YZ taslağı (kazanım: T.K.8.5)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Aşağıdakilerden hangisi bir konuşmada kullanılabilecek çoklu ortam ögelerinden biridir?",
+      "secenekler": {
+        "a": "Sadece el yazısı ile yazılmış notlar.",
+        "b": "Konuyla ilgili kısa bir ses kaydı veya video.",
+        "c": "Konuşmacının tek başına konuşması."
+      },
+      "dogru": "b",
+      "median_time_s": 20,
+      "ipucu": "Dijital veya işitsel destekleyici ögeleri düşünün.",
+      "id": "s08.turkce.u04.k21.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: T.K.8.5)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Çoklu ortam ögeleriyle içerik oluşturmanın temel faydası nedir?",
+      "secenekler": {
+        "a": "Konuşmayı daha karmaşık hale getirmek.",
+        "b": "Dinleyicilerin ilgisini çekmek ve anlamayı kolaylaştırmak.",
+        "c": "Konuşmacının kendi fikrini söylemesini engellemek."
+      },
+      "dogru": "b",
+      "median_time_s": 25,
+      "ipucu": "İletişimi güçlendirmekten bahsediyoruz.",
+      "id": "s08.turkce.u04.k21.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: T.K.8.5)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.turkce.u04.k21",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:32:18.277496+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: T.K.8.5)",
+  "video": null
+}

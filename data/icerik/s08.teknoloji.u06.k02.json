@@ -1,0 +1,84 @@
+{
+  "ozet": "Ulaşım teknolojileri, insanların veya yüklerin bir noktadan diğerine daha hızlı ve güvenli taşınmasını sağlayan araçlar bütünüdür. Bu araçlar kullanıldıkları ortama göre kara, hava, deniz ve raylı sistemler olarak temel gruplara ayrılır. Örneğin, gemiler suyun kaldırma kuvvetinden yararlanarak hareket ederken, uçaklar hava direncini aşacak aerodinamik bir yapıya sahiptir. Ulaşım araçlarını sınıflandırırken sadece motor gücüne bakmak yaygın bir hatadır, bunun yerine hareket ettikleri ortamın fiziksel özelliklerini esas almalıyız. Her ulaşım türü, çevresel koşullara uygun özel mühendislik tasarımları gerektirir. Bu sistemleri doğru kavramak, geleceğin ulaşım teknolojilerini geliştirmek adına ilk adımdır.",
+  "sorular": [
+    {
+      "soru": "Bir mühendis ekibi, bataklık ve sığ su bölgelerinde yolcu taşıyacak bir araç tasarlamaktadır. Bu aracın hem su yüzeyinde kayması hem de karaya çıkabilmesi için hangi prensibe odaklanması gerekir?",
+      "secenekler": {
+        "a": "Aracı ray üzerinde hareket ettirecek elektromanyetik sistemler",
+        "b": "Yüzeyde hava yastığı oluşturarak sürtünmeyi en aza indiren aerodinamik yapı",
+        "c": "Sadece yüksek torklu tekerlek kullanımı"
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Araç hem su hem kara için tasarlandığına göre iki ortamda da sürtünmeyi azaltan hava yastığı teknolojisi en mantıklı seçenektir.",
+      "id": "s08.teknoloji.u06.k02.orta.1",
+      "kaynak": "YZ taslağı (kazanım: TT.8.6.2)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Modern yüksek hızlı trenler, geleneksel tekerlekli trenlerden farklı olarak raylara temas etmeden havada ilerlemektedir. Bu durum ulaşım teknolojisindeki hangi temel gelişmeyi kanıtlar?",
+      "secenekler": {
+        "a": "Sürtünme kuvvetinin ortadan kaldırılmasıyla enerji verimliliğinin artırıldığını",
+        "b": "Raylı sistemlerin hava araçlarıyla aynı prensipte çalıştığını",
+        "c": "Daha ağır yük taşıyabilmek için motor hacminin büyütüldüğünü"
+      },
+      "dogru": "a",
+      "median_time_s": 50,
+      "ipucu": "Tekerleğin rayla temasının kesilmesi sürtünmeyi doğrudan yok ederek hız ve enerji tasarrufu sağlar.",
+      "id": "s08.teknoloji.u06.k02.orta.2",
+      "kaynak": "YZ taslağı (kazanım: TT.8.6.2)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir lojistik şirketi, okyanus aşırı yük taşımacılığında hızı artırmak istiyor. Bu hedefe ulaşmak için geliştirilecek yeni nesil bir aracın temel tasarım prensibi aşağıdakilerden hangisi olmalıdır?",
+      "secenekler": {
+        "a": "Su direncini azaltan hidrodinamik gövde yapısı",
+        "b": "Kara araçlarındaki gibi lastik çapının genişletilmesi",
+        "c": "Hava taşıtlarındaki gibi jet motorlarının kullanılması"
+      },
+      "dogru": "a",
+      "median_time_s": 40,
+      "ipucu": "Su içindeki ulaşım araçlarında en büyük engel suyun oluşturduğu dirençtir.",
+      "id": "s08.teknoloji.u06.k02.orta.3",
+      "kaynak": "YZ taslağı (kazanım: TT.8.6.2)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Aşağıdaki araçlardan hangisi temel ulaşım sınıflandırmasına göre 'deniz yolu' ulaşım teknolojisi kategorisinde yer alır?",
+      "secenekler": {
+        "a": "Helikopter",
+        "b": "Feribot",
+        "c": "Metro"
+      },
+      "dogru": "b",
+      "median_time_s": 20,
+      "ipucu": "Su üzerinde hareket eden araçlara odaklanın.",
+      "id": "s08.teknoloji.u06.k02.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: TT.8.6.2)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Ulaşım araçları sınıflandırılırken temel alınan en önemli kriter aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "a": "Aracın rengi",
+        "b": "Aracın kullanıldığı ortam",
+        "c": "Aracın fiyatı"
+      },
+      "dogru": "b",
+      "median_time_s": 20,
+      "ipucu": "Araçların kara, hava veya su yolunda olup olmadığına bakın.",
+      "id": "s08.teknoloji.u06.k02.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: TT.8.6.2)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.teknoloji.u06.k02",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:21:04.619382+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: TT.8.6.2)",
+  "video": null
+}

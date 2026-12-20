@@ -1,0 +1,84 @@
+{
+  "ozet": "Gelecekte ulaşım teknolojileri, hayatımızı kökten değiştirecek heyecan verici yenilikleri beraberinde getirecektir. Kendi kendine giden araçlar ve uçan taşıtlar, sadece zamandan tasarruf sağlamakla kalmayıp aynı zamanda trafik sorunlarını azaltmayı hedefleyen fütüristik çözümlerdir. Örneğin, uçan arabalar sayesinde yoğun şehir merkezlerinde trafik ışıklarına takılmadan gökyüzünden hızlıca seyahat edebileceğiz. Bu teknolojileri düşünürken, sadece aracın nasıl çalıştığına değil, günlük rutinlerimizi nasıl kolaylaştıracağına odaklanmak önemlidir. Öğrenciler sıkça bu tür teknolojilerin hemen yarın gerçek olacağını düşünerek hata yaparlar; oysa bu gelişmeler uzun vadeli AR-GE süreçleri gerektirir. Hayal gücümüzü kullanırken bilimsel verilerle günlük yaşamın pratik ihtiyaçlarını birleştirmek en doğru yaklaşımdır.",
+  "sorular": [
+    {
+      "soru": "Ahmet, gelecekteki ulaşım araçları hakkında bir kompozisyon yazarken 'Self-driving cars will save time because they can optimize routes without human error' ifadesini kullanıyor. Ahmet'in bu düşüncesi hangi çıkarıma dayanmaktadır?",
+      "secenekler": {
+        "a": "İnsan hatalarının trafiği yavaşlattığı ve otonom sistemlerin daha verimli olduğu düşüncesi.",
+        "b": "Tüm uçan araçların çok yakında ucuzlayacağı ve herkesin satın alabileceği gerçeği.",
+        "c": "Gelecekte araba kullanmanın tamamen yasaklanacağı ve yürüyerek seyahat edileceği bilgisi."
+      },
+      "dogru": "a",
+      "median_time_s": 45,
+      "ipucu": "Cümledeki 'optimize routes' ve 'human error' ifadelerine odaklan.",
+      "id": "s08.ingilizce.u08.k18.orta.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.8.W7)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Uçan araçların gelecekteki şehir yaşamına etkisini değerlendiren bir öğrenci, 'Flying vehicles might reduce ground traffic but will require complex air traffic control systems' diyorsa, bu öğrencinin vurguladığı ana fikir nedir?",
+      "secenekler": {
+        "a": "Uçan araçların sadece zenginler tarafından kullanılacağı.",
+        "b": "Yeni teknolojilerin hayatı kolaylaştırırken beraberinde yeni yönetimsel sorumluluklar da getireceği.",
+        "c": "Sürücüsüz arabaların uçan araçlardan daha güvenli olduğu."
+      },
+      "dogru": "b",
+      "median_time_s": 50,
+      "ipucu": "Cümledeki 'reduce traffic' faydası ile 'complex control' zorluğunu karşılaştır.",
+      "id": "s08.ingilizce.u08.k18.orta.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.8.W7)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Gelecekte ulaşım üzerine bir yazı yazan Ayşe, kendi kendine giden araçları anlatırken 'If cars become fully automated, I will be able to read a book while commuting' demektedir. Ayşe bu cümlesiyle hangi kişisel deneyimini yansıtmaktadır?",
+      "secenekler": {
+        "a": "Araba kullanmanın çok sıkıcı ve yorucu olduğu.",
+        "b": "Teknolojinin, zamanı daha verimli kullanma özgürlüğü sunabileceği beklentisi.",
+        "c": "Gelecekte artık kitap okumanın gereksiz olacağı."
+      },
+      "dogru": "b",
+      "median_time_s": 40,
+      "ipucu": "Ayşe'nin 'read a book' derken ulaşım sırasında boşa geçen süreyi nasıl değerlendirdiğini düşün.",
+      "id": "s08.ingilizce.u08.k18.orta.3",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.8.W7)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "İnsan müdahalesi olmadan kendi kendine hareket edebilen araçlara ne ad verilir?",
+      "secenekler": {
+        "a": "Flying vehicles",
+        "b": "Self-driving cars",
+        "c": "Space shuttles"
+      },
+      "dogru": "b",
+      "median_time_s": 20,
+      "ipucu": "Kendi kendine giden ifadesinin İngilizce karşılığını düşün.",
+      "id": "s08.ingilizce.u08.k18.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.8.W7)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Gelecekte gökyüzünde hareket edeceği öngörülen taşıtlar için kullanılan terim aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "a": "Flying vehicles",
+        "b": "Bicycles",
+        "c": "Submarines"
+      },
+      "dogru": "a",
+      "median_time_s": 15,
+      "ipucu": "Gökyüzü ile ilgili olan seçeneği işaretle.",
+      "id": "s08.ingilizce.u08.k18.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.8.W7)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.ingilizce.u08.k18",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:10:12.149640+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: ENG.8.8.W7)",
+  "video": null
+}

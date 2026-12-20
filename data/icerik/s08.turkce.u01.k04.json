@@ -1,0 +1,84 @@
+{
+  "ozet": "İletişim sırasında bir kişinin söylediklerinin ötesindeki gerçek mesajı anlamaya derin anlam belirleme denir. Sadece kelimelerin sözlük anlamlarına değil, konuşmacının vurgusuna ve durumuna odaklanarak örtük mesajları fark edebiliriz. Örneğin, yağmurlu bir havada birinin \"Hava bugün harika görünüyor.\" demesi, aslında dışarı çıkmanın zorluğuyla ilgili bir sitem olabilir. Bu süreçte en sık yapılan yanlış, konuşmacının sadece kelimelerine odaklanıp kullandığı tonlamayı veya durumu görmezden gelmektir. Derin anlamı çözümlemek için hem söylenene hem de söyleniş biçimine bakmak gerekir. Bu yetenek, sosyal ilişkilerimizde karşımızdaki kişiyi çok daha iyi anlamamızı sağlar. İletişim, yalnızca duyulan sesler değil, o seslerin ardındaki niyettir.",
+  "sorular": [
+    {
+      "soru": "Bir arkadaşınızın projesini bitiremediğini gördükten sonra ona \"Yine harika bir iş çıkardın, tam beklendiği gibi!\" dediğinizi düşünün. Arkadaşınızın yüzü asılıyor ve cevap vermiyor. Bu durumda arkadaşınız sizin hangi derin anlamınızı hissetmiş olabilir?",
+      "secenekler": {
+        "a": "Onu gerçekten başarılı bulduğunuzu ve desteklediğinizi.",
+        "b": "İmalı bir dille onun başarısızlığına vurgu yaptığınızı.",
+        "c": "Projesini çok beğendiğiniz için onu tebrik ettiğinizi."
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Cümlenin kurulan olumlu sözcüklerine değil, arkadaşınızın tepkisine ve söylenen durumun gerçekliğine odaklanın.",
+      "id": "s08.turkce.u01.k04.orta.1",
+      "kaynak": "YZ taslağı (kazanım: T.D.8.6)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Evde annesi mutfağı dağınık görünce \"Mutfak bugün bir sanat galerisi gibi olmuş!\" dediğinde, aslında aşağıdakilerden hangisini kastetmiş olması muhtemeldir?",
+      "secenekler": {
+        "a": "Mutfağın estetik açıdan çok güzel göründüğünü.",
+        "b": "Mutfağın çok temiz ve düzenli olduğunu.",
+        "c": "Mutfağın çok dağınık olduğunu ve toplanması gerektiğini."
+      },
+      "dogru": "c",
+      "median_time_s": 40,
+      "ipucu": "Dağınık bir mutfağın sanat galerisiyle karşılaştırılması mecazi ve imalı bir anlatımdır.",
+      "id": "s08.turkce.u01.k04.orta.2",
+      "kaynak": "YZ taslağı (kazanım: T.D.8.6)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir öğretmenin sınav kağıtlarını dağıtırken \"Görüyorum ki herkes bu sınav için çok çalışmış!\" demesi ancak sınıfın genel ortalamasının düşük olması durumunda, öğretmenin tutumu için ne söylenebilir?",
+      "secenekler": {
+        "a": "Öğretmenin hayal kırıklığını iğneleyici bir dille ifade ettiği.",
+        "b": "Öğretmenin öğrencilerin başarısıyla gurur duyduğu.",
+        "c": "Öğretmenin sınavı oldukça kolay hazırladığını düşündüğü."
+      },
+      "dogru": "a",
+      "median_time_s": 50,
+      "ipucu": "Gerçek sonuç ile söylenen söz arasındaki çelişkiye dikkat edin.",
+      "id": "s08.turkce.u01.k04.orta.3",
+      "kaynak": "YZ taslağı (kazanım: T.D.8.6)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Söylenen bir sözün altında yatan, doğrudan söylenmeyen asıl mesaja ne denir?",
+      "secenekler": {
+        "a": "Yüzey anlam",
+        "b": "Derin anlam",
+        "c": "Gerçek anlam"
+      },
+      "dogru": "b",
+      "median_time_s": 15,
+      "ipucu": "Metnin ana konusu olan kavramı hatırlayın.",
+      "id": "s08.turkce.u01.k04.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: T.D.8.6)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Bir kişinin \"Bugün de çok şanslıyım!\" derken ayağının taşa takılıp düşmesi durumunda, kişinin sözcükleri hangi anlamda kullanması beklenir?",
+      "secenekler": {
+        "a": "Gerçek anlamda",
+        "b": "Terim anlamda",
+        "c": "İmalı (tersini kasteden) anlamda"
+      },
+      "dogru": "c",
+      "median_time_s": 20,
+      "ipucu": "Yaşanan olay ile söylenen söz arasındaki uyuma bakın.",
+      "id": "s08.turkce.u01.k04.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: T.D.8.6)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.turkce.u01.k04",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:21:18.295285+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: T.D.8.6)",
+  "video": null
+}

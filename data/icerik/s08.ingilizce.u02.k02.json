@@ -1,0 +1,84 @@
+{
+  "ozet": "Sınıf içi yaşam ve öğrenme süreci, öğrencilerin okul ortamındaki aktivitelerden nelerden hoşlandığını ve hangi teknolojik araçları daha verimli bulduğunu keşfetme sürecidir. Örneğin; bazı öğrenciler dijital oyunlarla yabancı dil pratiği yapmayı severken, diğerleri geleneksel not tutma yöntemlerini tercih edebilir. Kendi öğrenme tercihlerini bilmek, akademik başarını artırmanın ilk adımıdır. Ancak öğrencilerin yaptığı yaygın bir hata, sadece popüler olan veya arkadaşlarının tercih ettiği öğrenme yöntemlerini denemeden, kendi bireysel ihtiyaçlarına en uygun olanı belirleyememeleridir. Herkesin öğrenme stili farklıdır ve teknoloji, senin öğrenme hızını kişiselleştirebileceğin güçlü bir araçtır. Unutma, en iyi öğrenme yöntemi sana en keyif veren ve konuyu en iyi anlatan yöntemdir.",
+  "sorular": [
+    {
+      "soru": "Ayşe, yabancı dildeki kelimeleri ezberlemek için telefonundaki kelime uygulamalarını kullanırken; Ahmet, kelimeleri kartonlara yazarak görsellerle birleştirmeyi tercih ediyor. Bu durum aşağıdakilerden hangisini en iyi açıklar?",
+      "secenekler": {
+        "a": "Ayşe teknolojiyi kullanmakta zorlanıyor.",
+        "b": "İki öğrencinin öğrenme tercihlerinin ve kullandıkları araçların farklı olduğu.",
+        "c": "Geleneksel yöntemlerin her zaman daha etkili olduğu."
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "İki öğrencinin farklı araçlara yönelmesine odaklan.",
+      "id": "s08.ingilizce.u02.k02.orta.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.2.L2)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Canan, sınıf içi tartışmalara katılmaktan çekiniyor ancak internetteki etkileşimli eğitim videolarını izlerken konuları çok daha hızlı kavradığını fark ediyor. Canan için aşağıdakilerden hangisi en uygun öğrenme stratejisidir?",
+      "secenekler": {
+        "a": "Sadece sınıf içi tartışmalara zorunlu olarak katılması.",
+        "b": "Okul dışındaki öğrenme zamanlarını dijital eğitim içerikleriyle desteklemesi.",
+        "c": "Kendi yöntemini tamamen bırakıp arkadaş grubunun yöntemine uyması."
+      },
+      "dogru": "b",
+      "median_time_s": 50,
+      "ipucu": "Canan'ın kendini en başarılı hissettiği öğrenme şeklini düşün.",
+      "id": "s08.ingilizce.u02.k02.orta.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.2.L2)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir grup öğrenci, sınıf projesi için hem tablet bilgisayarları kullanmayı hem de kütüphanedeki ansiklopedilerden araştırma yapmayı planlıyor. Bu yaklaşım için en doğru çıkarım hangisidir?",
+      "secenekler": {
+        "a": "Sadece dijital teknoloji kullanmak her zaman en iyisidir.",
+        "b": "Kitaplar ve dijital teknolojiler bir arada kullanılarak öğrenme zenginleştirilebilir.",
+        "c": "Farklı araçlar kullanmak öğrenmeyi yavaşlatır ve karmaşıklığa yol açar."
+      },
+      "dogru": "b",
+      "median_time_s": 40,
+      "ipucu": "Farklı araçların bir arada kullanılmasının getirdiği faydaya bak.",
+      "id": "s08.ingilizce.u02.k02.orta.3",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.2.L2)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Aşağıdakilerden hangisi bir öğrenme teknolojisi aracı olarak kabul edilebilir?",
+      "secenekler": {
+        "a": "Kütüphanedeki bilgisayarlar",
+        "b": "Okul bahçesindeki çiçekler",
+        "c": "Sınıfın kapı kolu"
+      },
+      "dogru": "a",
+      "median_time_s": 20,
+      "ipucu": "Hangisi bilgiye ulaşmak için kullanılır?",
+      "id": "s08.ingilizce.u02.k02.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.2.L2)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Kendi öğrenme tercihini bilmek ne anlama gelir?",
+      "secenekler": {
+        "a": "Arkadaşlarının ne sevdiğini bilmek",
+        "b": "Hangi yöntemle daha kolay öğrendiğinin farkında olmak",
+        "c": "Okul kurallarını ezberlemek"
+      },
+      "dogru": "b",
+      "median_time_s": 20,
+      "ipucu": "Kendi öğrenme yolculuğuna odaklan.",
+      "id": "s08.ingilizce.u02.k02.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.2.L2)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.ingilizce.u02.k02",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T01:54:04.515880+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: ENG.8.2.L2)",
+  "video": null
+}

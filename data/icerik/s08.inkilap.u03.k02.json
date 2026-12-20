@@ -1,0 +1,84 @@
+{
+  "ozet": "Millî Mücadele’nin hazırlık dönemi, vatanın bağımsızlığını korumak adına atılan örgütlenme adımlarını kapsar. Bu süreç, sadece askeri bir direniş değil, aynı zamanda halkın iradesini birleştiren kongreler ve genelgeler bütünüdür. Örneğin, Amasya Genelgesi ile milletin geleceğini yine milletin azim ve kararının kurtaracağı vurgulanarak bağımsızlık bilinci uyandırılmıştır. Bu çalışmalar, dağınık haldeki yerel direniş güçlerini tek bir çatı altında toplayarak ulusal bir otorite oluşturmayı amaçlamıştır. Birçok kişi, bu süreci sadece savaş dönemi sanarak diplomatik ve siyasi girişimlerin önemini göz ardı edebilmektedir. Ancak unutulmamalıdır ki, meşruiyetini halktan alan kararlar, ordunun başarısı kadar kritik bir öneme sahiptir.",
+  "sorular": [
+    {
+      "soru": "Erzurum Kongresi'nde alınan 'Kuvayi Milliye'yi etkin, milli iradeyi hakim kılmak esastır' kararı ile aşağıdakilerden hangisi amaçlanmıştır?",
+      "secenekler": {
+        "a": "Saltanat makamının korunması",
+        "b": "Halkın katılımıyla yönetime yön verilmesi",
+        "c": "Dış yardımların doğrudan kabul edilmesi"
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Milli irade ifadesi, demokratik süreçleri ve halkın karar mekanizmasına dahil olmasını temsil eder.",
+      "id": "s08.inkilap.u03.k02.orta.1",
+      "kaynak": "YZ taslağı (kazanım: İTA.8.3.2)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Sivas Kongresi'nde tüm cemiyetlerin 'Anadolu ve Rumeli Müdafaa-i Hukuk Cemiyeti' adı altında birleştirilmesi ne anlama gelir?",
+      "secenekler": {
+        "a": "Direnişin bölgesel olmaktan çıkarılıp bütünleştirilmesi",
+        "b": "Kendi kendini yöneten küçük yerel grupların desteklenmesi",
+        "c": "Siyasi partilerin faaliyetlerinin tamamen yasaklanması"
+      },
+      "dogru": "a",
+      "median_time_s": 50,
+      "ipucu": "Dağınık yapıdaki güçlerin birleşmesi, merkezi bir komuta ve daha güçlü bir direnç sağlar.",
+      "id": "s08.inkilap.u03.k02.orta.2",
+      "kaynak": "YZ taslağı (kazanım: İTA.8.3.2)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Amasya Genelgesi'ndeki 'Milletin istiklalini, yine milletin azim ve kararı kurtaracaktır' ilkesi, Milli Mücadele'nin hangi yönünü ortaya koyar?",
+      "secenekler": {
+        "a": "Savaşın sadece dış destekle kazanılabileceğini",
+        "b": "Mücadelede halkın iradesine dayanılacağını",
+        "c": "Kararların sadece komutanlar tarafından verileceğini"
+      },
+      "dogru": "b",
+      "median_time_s": 40,
+      "ipucu": "İstiklal (bağımsızlık) için kime güvenilmesi gerektiğine odaklanın.",
+      "id": "s08.inkilap.u03.k02.orta.3",
+      "kaynak": "YZ taslağı (kazanım: İTA.8.3.2)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Milli Mücadele'nin hazırlık döneminde yapılan çalışmaların temel amacı nedir?",
+      "secenekler": {
+        "a": "Ülkeyi hızla dış borç altına sokmak",
+        "b": "Vatanın bağımsızlığını korumak ve halkı örgütlemek",
+        "c": "Sadece kültürel faaliyetlerle ilgilenmek"
+      },
+      "dogru": "b",
+      "median_time_s": 25,
+      "ipucu": "Dönemin ana hedefi vatanın kurtuluşudur.",
+      "id": "s08.inkilap.u03.k02.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: İTA.8.3.2)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Milli Mücadele sürecinde halkı bilgilendirmek ve birleştirmek amacıyla düzenlenen toplantılara ne ad verilir?",
+      "secenekler": {
+        "a": "Kongre",
+        "b": "İmtiyaz",
+        "c": "Muhtıra"
+      },
+      "dogru": "a",
+      "median_time_s": 20,
+      "ipucu": "Erzurum ve Sivas'ta yapılan büyük çaplı kararların alındığı toplantılardır.",
+      "id": "s08.inkilap.u03.k02.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: İTA.8.3.2)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.inkilap.u03.k02",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:12:11.800062+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: İTA.8.3.2)",
+  "video": null
+}

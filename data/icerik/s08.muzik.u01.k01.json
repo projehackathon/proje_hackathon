@@ -1,0 +1,84 @@
+{
+  "ozet": "İstiklâl Marşı, milletimizin bağımsızlık aşkını ve kararlılığını ifade eden millî marşımızdır. Bir marşı icra ederken en önemli unsur, ritim, tonlama ve vurgulara sadık kalarak duyguyu doğru aktarabilmektir. Örneğin, 'Korkma' kelimesi büyük bir güven ve cesaretle, marşın coşkusuna uygun bir tempoda söylenmelidir. Sesin gürlüğü, bestelenmiş olan ezgi yapısını bozmayacak düzeyde ve net olmalıdır. Birçok öğrenci marşı söylerken tempoyu gereğinden fazla hızlandırarak sözlerin anlaşılırlığını kaybetmektedir. Oysa marşımız, her kelimesinin anlamı hissedilerek ve vakarla seslendirilmelidir. Doğru bir icra için dik duruş ve derin nefes kontrolü esastır.",
+  "sorular": [
+    {
+      "soru": "İstiklâl Marşı'nı okuyan bir öğrencinin marşın ritmini bozmadan, coşkusunu yansıtarak seslendirmesi için aşağıdakilerden hangisine dikkat etmesi en doğrudur?",
+      "secenekler": {
+        "a": "Marşın melodisini kendi istediği şekilde değiştirmek",
+        "b": "Bestenin öngördüğü tempo ve vurgulara uygun nefes almak",
+        "c": "Sözleri hızlandırarak marşı bir an önce bitirmek"
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Marşın ezgisi ve temposu bir bütündür, değiştirilmemelidir.",
+      "id": "s08.muzik.u01.k01.orta.1",
+      "kaynak": "YZ taslağı (kazanım: MÜZ.8.1.1)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir törende İstiklâl Marşı okunurken herkesin aynı tempoda hareket etmesi, marşın hangi müzikal bileşeni ile doğrudan ilişkilidir?",
+      "secenekler": {
+        "a": "Ritim ve ölçü birliği",
+        "b": "Şarkının yüksek sesle söylenmesi",
+        "c": "Kişisel yorum katılması"
+      },
+      "dogru": "a",
+      "median_time_s": 40,
+      "ipucu": "Toplu söylenen eserlerde birliğin sağlanması ritimle ilgilidir.",
+      "id": "s08.muzik.u01.k01.orta.2",
+      "kaynak": "YZ taslağı (kazanım: MÜZ.8.1.1)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "İstiklâl Marşı'nın girişindeki 'Korkma!' ifadesini söylerken, cümlenin anlamına uygun bir tonlama seçmek isteyen bir öğrenci nasıl davranmalıdır?",
+      "secenekler": {
+        "a": "Daha içe dönük ve kısık bir sesle söylemelidir",
+        "b": "Marşın geri kalanından bağımsız, çok hızlı okumalıdır",
+        "c": "Vakar ve kararlılık içeren bir tonda seslendirmelidir"
+      },
+      "dogru": "c",
+      "median_time_s": 50,
+      "ipucu": "Marşın başlangıcındaki duygu cesaret ve güveni yansıtır.",
+      "id": "s08.muzik.u01.k01.orta.3",
+      "kaynak": "YZ taslağı (kazanım: MÜZ.8.1.1)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "İstiklâl Marşı'nı söylerken uyulması gereken temel kural aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "a": "Sözleri değiştirmek",
+        "b": "Doğru ton ve ritimle söylemek",
+        "c": "Kendi melodini eklemek"
+      },
+      "dogru": "b",
+      "median_time_s": 20,
+      "ipucu": "Marşlar belirli bir besteye göre okunur.",
+      "id": "s08.muzik.u01.k01.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: MÜZ.8.1.1)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "İstiklâl Marşı söylenirken vücut duruşumuz nasıl olmalıdır?",
+      "secenekler": {
+        "a": "Hareketli ve esnek",
+        "b": "Dik ve saygılı",
+        "c": "Düzensiz ve serbest"
+      },
+      "dogru": "b",
+      "median_time_s": 15,
+      "ipucu": "Marşımıza saygımızı duruşumuzla gösteririz.",
+      "id": "s08.muzik.u01.k01.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: MÜZ.8.1.1)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.muzik.u01.k01",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:15:04.212061+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: MÜZ.8.1.1)",
+  "video": null
+}

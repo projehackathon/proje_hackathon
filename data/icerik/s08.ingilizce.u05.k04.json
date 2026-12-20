@@ -1,0 +1,84 @@
+{
+  "ozet": "Şehir ve kırsal yaşam, bireylerin günlük deneyimlerini ve sosyal etkileşimlerini doğrudan etkileyen iki farklı ortamdır. Şehir hayatı; gelişmiş ulaşım imkanları, çeşitli spor etkinlikleri ve iş olanakları sayesinde canlı ve dinamiktir. Buna karşılık, kırsal bölgeler daha sakin, doğa ile iç içe ve huzurlu bir yaşam sunar. Örneğin, bir öğrenci şehirde hafta sonu büyük bir stadyumda basketbol maçı izleyebilirken, kırsalda bisikletiyle doğa yürüyüşü yapmayı tercih edebilir. Bu tercihler kişisel zevklerimize ve ihtiyaçlarımıza göre şekillenir. En sık yapılan hata ise şehir yaşamını her zaman kırsaldan daha iyi kabul etmek veya kırsal yaşamı sıkıcı olarak yaftalamaktır; oysa her iki ortamın da kendine göre avantajları ve zorlukları vardır. Önemli olan, hangi çevrenin kişinin sosyal yaşam beklentilerine daha çok hitap ettiğini anlamaktır.",
+  "sorular": [
+    {
+      "soru": "Ayşe, şehirde yaşamanın sosyal etkinlik açısından daha verimli olduğunu ancak gürültünün rahatsız edici olabileceğini düşünüyor. Ayşe'nin bu yorumu aşağıdakilerden hangisini en iyi açıklar?",
+      "secenekler": {
+        "a": "Şehir yaşamının sadece avantajlarını vurgulamaktadır.",
+        "b": "Şehir yaşamının hem olumlu hem de olumsuz yanlarını değerlendirmektedir.",
+        "c": "Kırsal yaşamın şehir hayatından daha çekici olduğunu iddia etmektedir."
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Cümlede hem olumlu (verimli etkinlikler) hem de olumsuz (gürültü) unsurlar bir arada verilmiştir.",
+      "id": "s08.ingilizce.u05.k04.orta.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.5.L4)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir kırsal bölgeyi ziyaret eden turist, 'Buradaki sakinlik ve doğal ortam sayesinde stresimi atabiliyorum, ancak akşamları arkadaşlarımla gidebileceğim bir kafe bulamıyorum' diyor. Turistin vurguladığı temel fikir nedir?",
+      "secenekler": {
+        "a": "Kırsal yaşamın huzurlu olduğunu fakat sosyal olanakların kısıtlı olduğunu belirtmektedir.",
+        "b": "Kırsal bölgelerde ulaşımın şehir merkezlerinden daha zor olduğunu savunmaktadır.",
+        "c": "Şehir merkezlerinin stresli olduğunu ve asla gidilmemesi gerektiğini ifade etmektedir."
+      },
+      "dogru": "a",
+      "median_time_s": 50,
+      "ipucu": "Turistin 'huzur' ve 'sosyal olanak eksikliği' arasındaki kıyaslamasına odaklan.",
+      "id": "s08.ingilizce.u05.k04.orta.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.5.L4)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Arkadaşı Ali'ye 'Neden şehirde yaşamayı tercih ediyorsun?' diye sorduğunda Ali, 'Kütüphanelere, spor salonlarına ve arkadaşlarımla buluşabileceğim çeşitli mekanlara yakın olmak istiyorum' cevabını veriyor. Ali'nin cevabına göre şehir yaşamının onun için en büyük artısı nedir?",
+      "secenekler": {
+        "a": "Doğayla daha fazla vakit geçirebilmek.",
+        "b": "Sosyal yaşamını kolaylaştıracak olanaklara erişim sağlamak.",
+        "c": "Kırsal yaşamdaki huzuru şehirde de yakalayabilmek."
+      },
+      "dogru": "b",
+      "median_time_s": 40,
+      "ipucu": "Ali'nin saydığı mekanların (kütüphane, spor salonu, kafe) hayatını nasıl etkilediğini düşün.",
+      "id": "s08.ingilizce.u05.k04.orta.3",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.5.L4)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Şehir yaşamında yaygın olarak bulunan, insanların birlikte spor yaptığı alan hangisidir?",
+      "secenekler": {
+        "a": "Stadyum veya spor salonu",
+        "b": "Issız bir ormanlık alan",
+        "c": "Küçük bir çiftlik evi"
+      },
+      "dogru": "a",
+      "median_time_s": 20,
+      "ipucu": "Spor etkinlikleri genellikle nerede düzenlenir?",
+      "id": "s08.ingilizce.u05.k04.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.5.L4)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Kırsal yaşam için aşağıdakilerden hangisi bir 'avantaj' olarak kabul edilir?",
+      "secenekler": {
+        "a": "Çok yoğun trafik",
+        "b": "Doğa ile iç içe, sessiz ortam",
+        "c": "Sürekli gürültü ve kalabalık"
+      },
+      "dogru": "b",
+      "median_time_s": 20,
+      "ipucu": "Kırsal bölgeler şehirlerin aksine nasıl bir yapıya sahiptir?",
+      "id": "s08.ingilizce.u05.k04.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.5.L4)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.ingilizce.u05.k04",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:01:18.297182+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: ENG.8.5.L4)",
+  "video": null
+}

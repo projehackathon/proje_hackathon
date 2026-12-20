@@ -1,0 +1,84 @@
+{
+  "ozet": "Bağlantı ifadeleri, cümle içinde farklı duygu ve düşünceleri birbirine mantıklı bir şekilde bağlayan sözcüklerdir. Örneğin 'Dışarı çıkmak istiyordum fakat hava çok yağmurluydu' cümlesinde 'fakat' kelimesi zıt iki durumu birleştirir. Bu ifadeler sayesinde konuşmalarımız ve yazılarımız daha akıcı, anlaşılır bir bütünlük kazanır. Ancak birçok öğrenci bu ifadeleri rastgele seçerek cümlenin anlamını bozmaktadır. Örneğin, sebep belirtilmesi gereken bir yere sonuç bağlacı koymak anlatımı tamamen hatalı kılar. Bu yüzden cümlenin başı ile sonu arasındaki anlam ilişkisini doğru analiz etmek çok önemlidir. Doğru bağlantı ifadelerini kullanmak, kendimizi ifade etme gücümüzü artırır.",
+  "sorular": [
+    {
+      "soru": "Resim sergisini çok beğenmiştim, --- eve dönünce gördüklerimi hemen defterime çizdim. Bu cümlede boşluğa hangisi gelirse anlam bütünlüğü sağlanır?",
+      "secenekler": {
+        "a": "çünkü",
+        "b": "bu yüzden",
+        "c": "ama"
+      },
+      "dogru": "b",
+      "median_time_s": 35,
+      "ipucu": "Cümlenin ilk kısmı bir neden, ikinci kısmı ise bunun sonucudur.",
+      "id": "s08.turkce.u05.k31.orta.1",
+      "kaynak": "YZ taslağı (kazanım: T.Y.8.19)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Tiyatro oyununa gitmek için tüm hazırlıkları yaptık, --- biletler tükendiği için evde oturmak zorunda kaldık. Cümledeki boşluğa hangisi gelmelidir?",
+      "secenekler": {
+        "a": "ancak",
+        "b": "üstelik",
+        "c": "başka bir deyişle"
+      },
+      "dogru": "a",
+      "median_time_s": 40,
+      "ipucu": "Hazırlık yapılmasına rağmen gerçekleşmeyen bir durumdan bahsediliyor.",
+      "id": "s08.turkce.u05.k31.orta.2",
+      "kaynak": "YZ taslağı (kazanım: T.Y.8.19)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Heykel tıraş, eserinde doğal taşları kullandı; --- bu malzemelerden çok etkileyici dokular ortaya çıkardı. Boşluk için en uygun ifade hangisidir?",
+      "secenekler": {
+        "a": "fakat",
+        "b": "buna karşılık",
+        "c": "dolayısıyla"
+      },
+      "dogru": "c",
+      "median_time_s": 45,
+      "ipucu": "İkinci cümle, ilk cümledeki eylemin bir sonucunu açıklamaktadır.",
+      "id": "s08.turkce.u05.k31.orta.3",
+      "kaynak": "YZ taslağı (kazanım: T.Y.8.19)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Cümleleri birbirine bağlayan, anlam akışını sağlayan kelimelere ne denir?",
+      "secenekler": {
+        "a": "Bağlantı ifadesi",
+        "b": "Eş anlamlı kelime",
+        "c": "Ünlem"
+      },
+      "dogru": "a",
+      "median_time_s": 15,
+      "ipucu": "Konumuzun temel tanımını hatırlayınız.",
+      "id": "s08.turkce.u05.k31.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: T.Y.8.19)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Aşağıdakilerden hangisi bir düşünceyi karşıtlığıyla belirten bir bağlaçtır?",
+      "secenekler": {
+        "a": "ve",
+        "b": "fakat",
+        "c": "ayrıca"
+      },
+      "dogru": "b",
+      "median_time_s": 20,
+      "ipucu": "İki zıt durumu birbirine bağlayan kelimeye bakınız.",
+      "id": "s08.turkce.u05.k31.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: T.Y.8.19)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.turkce.u05.k31",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:37:13.898850+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: T.Y.8.19)",
+  "video": null
+}

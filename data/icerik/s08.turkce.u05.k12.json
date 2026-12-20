@@ -1,0 +1,84 @@
+{
+  "ozet": "Metnin yüzey anlamı, bir metni okuduğumuzda ilk bakışta zihnimizde canlanan, doğrudan aktarılan bilgilerdir. Bir başka ifadeyle, yazarın satır aralarına gizlemediği, herkesin aynı şekilde anlayabileceği yüzeysel ve somut mesajlardır. Örneğin, bir metinde 'Çiçekler bu sabah çok canlı görünüyordu' cümlesi geçiyorsa, bu cümle doğrudan çiçeklerin o anki durumunu anlatır ve yüzey anlamı budur. Yüzey anlamını belirlerken metnin dışına çıkmadan sadece yazılan kelimelere odaklanmak gerekir. En sık yapılan yanlış ise metnin yüzeyinde yazmayan bilgileri kendi düşüncelerimizle metne dahil etmektir. Okuduğumuzu olduğu gibi kabul etmek, derinleşmeden önce anlamı kavramamızı sağlar. Bu beceri, karmaşık yorumlar yapmadan önce temel gerçekleri saptamamıza yardımcı olur.",
+  "sorular": [
+    {
+      "soru": "Bir kütüphane metninde 'Kitaplıkların rafları toz içindeydi ve içeride kimse yoktu' cümlesi yer almaktadır. Bu cümlenin yüzey anlamı aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "a": "Kütüphanenin bakımsız olduğu için kapatıldığı.",
+        "b": "Kitaplık raflarının kirlendiği ve içeride kimsenin bulunmadığı.",
+        "c": "İnsanların artık kitap okumaya ilgi göstermediği."
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Metnin dışına çıkma, sadece cümlede yazan bilgiyi işaretle.",
+      "id": "s08.turkce.u05.k12.orta.1",
+      "kaynak": "YZ taslağı (kazanım: T.O.8.5)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir haber metninde 'Sokaktaki konser için saat on ikide sahne kuruldu' ifadesi geçiyor. Bu cümleden çıkarılabilecek yüzey anlamı nedir?",
+      "secenekler": {
+        "a": "Konserin gece geç saatlerde başladığı.",
+        "b": "Konser hazırlıklarının öğle vaktinde yapıldığı.",
+        "c": "Sokak konserlerine ilginin çok yüksek olduğu."
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Saat on iki, günün öğle vakti olduğunu ifade eder.",
+      "id": "s08.turkce.u05.k12.orta.2",
+      "kaynak": "YZ taslağı (kazanım: T.O.8.5)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "'Serginin girişinde bulunan kırmızı biletler, ziyaretçilere ücretsiz dağıtılıyordu' cümlesinden hareketle hangisi yüzey anlamıdır?",
+      "secenekler": {
+        "a": "Sergiye girmek için biletin zorunlu olduğu.",
+        "b": "Kırmızı biletlerin bir hediye olduğu.",
+        "c": "Biletlerin girişte bedelsiz olarak verildiği."
+      },
+      "dogru": "c",
+      "median_time_s": 45,
+      "ipucu": "Ücretsiz kelimesinin eş anlamlısını düşün.",
+      "id": "s08.turkce.u05.k12.orta.3",
+      "kaynak": "YZ taslağı (kazanım: T.O.8.5)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Metnin yüzey anlamı nedir?",
+      "secenekler": {
+        "a": "Metnin altında yatan gizli mesajlardır.",
+        "b": "Okunduğunda doğrudan anlaşılan somut bilgilerdir.",
+        "c": "Kişinin metne dair öznel yorumlarıdır."
+      },
+      "dogru": "b",
+      "median_time_s": 20,
+      "ipucu": "Yüzey anlamı, yazılanın kendisidir.",
+      "id": "s08.turkce.u05.k12.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: T.O.8.5)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "'Bugün hava yağmurlu olduğu için dışarı çıkmadım' cümlesinin yüzey anlamı nedir?",
+      "secenekler": {
+        "a": "Dışarı çıkmamanın sebebi yağmurdur.",
+        "b": "Yağmurlu havalar çok sıkıcıdır.",
+        "c": "Evde kalmak dışarıda kalmaktan iyidir."
+      },
+      "dogru": "a",
+      "median_time_s": 20,
+      "ipucu": "Sadece cümlede verilen olguya odaklan.",
+      "id": "s08.turkce.u05.k12.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: T.O.8.5)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.turkce.u05.k12",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:35:12.544798+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: T.O.8.5)",
+  "video": null
+}

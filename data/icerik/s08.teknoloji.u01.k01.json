@@ -1,0 +1,84 @@
+{
+  "ozet": "İnovasyon, bir ürünü ya da hizmeti daha verimli, kullanışlı veya ekonomik hale getirmek için yapılan yenilikçi değişimler bütünüdür. AR-GE ise Araştırma ve Geliştirme kelimelerinin kısaltması olup, bu yeniliklerin temelini oluşturan bilimsel ve teknik bilgiyi üretme sürecidir. Örneğin, akıllı telefonların sadece arama yapmaktan çıkıp, fotoğraf çekebilen ve internete bağlanan küçük bilgisayarlara dönüşmesi bir inovasyon örneğidir. Bu süreci desteklemek için yapılan çalışmalar ise AR-GE merkezlerinde yürütülür. Sık yapılan bir yanlış ise inovasyonu sadece yeni bir icat bulmakla eş değer görmektir. Oysa mevcut bir ürünün kullanıcı dostu hale getirilmesi de inovasyon kapsamına girer. İnovasyon, hayatımızı kolaylaştıran yaratıcı fikirlerin somut birer başarıya dönüşme yolculuğudur.",
+  "sorular": [
+    {
+      "soru": "Bir teknoloji firması, pillerin daha hızlı şarj olması için laboratuvar ortamında yeni bir alaşım keşfetmiştir. Bu durum inovasyon ve AR-GE süreci için neyi ifade eder?",
+      "secenekler": {
+        "a": "Sadece ürünün reklamının yapıldığını gösterir.",
+        "b": "AR-GE ile elde edilen bilginin inovasyona dönüştüğünü gösterir.",
+        "c": "Ürünün artık geliştirilmesine gerek kalmadığını kanıtlar."
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Yeni bilgi üretimi (AR-GE) ve bunun ürüne yansıması (inovasyon) arasındaki bağı düşün.",
+      "id": "s08.teknoloji.u01.k01.orta.1",
+      "kaynak": "YZ taslağı (kazanım: TT.8.1.1)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Ahmet, mahallesindeki ulaşım sorununu çözmek için bir uygulama tasarlamıştır. Uygulama sayesinde otobüs saatleri daha doğru takip edilmektedir. Bu süreçte Ahmet'in hangi kavramları uyguladığı söylenebilir?",
+      "secenekler": {
+        "a": "Sadece AR-GE çalışmalarını yürütmüştür.",
+        "b": "İnovatif bir fikir geliştirmiş ve onu uygulanabilir kılmıştır.",
+        "c": "Eski yöntemlerin mükemmel olduğunu savunmuştur."
+      },
+      "dogru": "b",
+      "median_time_s": 40,
+      "ipucu": "Sorunda mevcut bir duruma getirilen yenilikçi çözüm vurgulanmaktadır.",
+      "id": "s08.teknoloji.u01.k01.orta.2",
+      "kaynak": "YZ taslağı (kazanım: TT.8.1.1)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir şirketin AR-GE bütçesini artırmasının uzun vadeli temel amacı aşağıdakilerden hangisi olabilir?",
+      "secenekler": {
+        "a": "Çalışanların maaşlarını azaltmak.",
+        "b": "Rakiplerinden daha yaratıcı ve verimli ürünler geliştirmek.",
+        "c": "Şirketin üretim makinelerini daha eski modellerle değiştirmek."
+      },
+      "dogru": "b",
+      "median_time_s": 50,
+      "ipucu": "AR-GE'nin yenilik üretmedeki rolüne odaklan.",
+      "id": "s08.teknoloji.u01.k01.orta.3",
+      "kaynak": "YZ taslağı (kazanım: TT.8.1.1)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Araştırma ve Geliştirme faaliyetlerinin kısaltması aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "a": "AR-GE",
+        "b": "İnovasyon",
+        "c": "Tasarım"
+      },
+      "dogru": "a",
+      "median_time_s": 15,
+      "ipucu": "Cevap, terimin baş harflerinden oluşmaktadır.",
+      "id": "s08.teknoloji.u01.k01.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: TT.8.1.1)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Mevcut bir üründe yapılan faydalı yeniliklere ne ad verilir?",
+      "secenekler": {
+        "a": "Kopyalama",
+        "b": "İnovasyon",
+        "c": "İhmal"
+      },
+      "dogru": "b",
+      "median_time_s": 20,
+      "ipucu": "Bu kavram, yenilik yapmakla ilgilidir.",
+      "id": "s08.teknoloji.u01.k01.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: TT.8.1.1)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.teknoloji.u01.k01",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:19:13.421525+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: TT.8.1.1)",
+  "video": null
+}

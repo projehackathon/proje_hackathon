@@ -1,0 +1,84 @@
+{
+  "ozet": "Metnin derin anlamını belirlemek, yazarın satır aralarında gizlediği temel iletiyi ve duyguyu üst düzey çıkarımlar yaparak keşfetmektir. Bu süreçte sadece kelimelerin gerçek anlamıyla yetinmeyip, kavramlar arasındaki bağlantıları ve yazarın bakış açısını analiz ederiz. Örneğin, bir metinde ağaçların kesilmesinden şikayet eden bir karakterin aslında değişen dünyadan duyduğu yalnızlığı hissetmek, derin anlamı kavramaktır. Sık yapılan en büyük yanlış ise, metni sadece yüzeydeki olay örgüsüne bakarak okumaktır. Yüzey anlamı sadece 'ne olduğu' sorusuna yanıt verirken, derin anlam 'neden ve nasıl' sorularının izini sürer. İyi bir okuyucu, metnin ötesine geçerek yazarın vermek istediği mesajı kendi süzgecinden geçirir. Böylece okuma eylemi, pasif bir bilgi alımından aktif bir keşif sürecine dönüşür.",
+  "sorular": [
+    {
+      "soru": "Bir yazarın 'Eski penceremden baktığımda gördüğüm tek şey, beton yığınlarının arasından uzanmaya çalışan cılız bir papatyaydı.' cümlesinde vurgulamak istediği asıl düşünce nedir?",
+      "secenekler": {
+        "a": "Şehrin mimarisinin yetersizliğini eleştirmek.",
+        "b": "Doğanın tüm olumsuzluklara rağmen yaşam mücadelesini ve umudu yansıtmak.",
+        "c": "Papatyaların beton zeminlerde daha iyi yetiştiğini savunmak."
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Papatyanın betonun arasından çıkması, zorlu şartlarda yaşama tutunma çabasıdır.",
+      "id": "s08.turkce.u03.k12.orta.1",
+      "kaynak": "YZ taslağı (kazanım: T.O.8.8)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Metinlerdeki 'doğa' tasvirleri genellikle karakterin iç dünyasını yansıtan bir ayna görevi görür. Buna göre, sürekli fırtınalı ve karanlık bir ormanı anlatan bir yazarın, karakteri için hangisini hissettirmek istediği söylenebilir?",
+      "secenekler": {
+        "a": "Karakterin iç huzurunu ve dinginliğini.",
+        "b": "Karakterin geçmişteki güzel anılarına duyduğu özlemi.",
+        "c": "Karakterin zihnindeki karmaşayı ve belirsizliği."
+      },
+      "dogru": "c",
+      "median_time_s": 50,
+      "ipucu": "Doğadaki kargaşa, karakterin ruhsal durumuyla doğrudan bir bağ kurmaktadır.",
+      "id": "s08.turkce.u03.k12.orta.2",
+      "kaynak": "YZ taslağı (kazanım: T.O.8.8)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir metinde 'Eskiden kuşların şarkısıyla uyanırdık, şimdi ise metal yığınlarının gürültüsüyle.' denilmesiyle yazar neyi savunmaktadır?",
+      "secenekler": {
+        "a": "Teknolojik gelişmenin doğayı yok ederek huzuru bozduğunu.",
+        "b": "Eski kuşların yeni kuşlardan daha güzel öttüğünü.",
+        "c": "Modern ulaşım araçlarının estetik değerinin olmadığını."
+      },
+      "dogru": "a",
+      "median_time_s": 40,
+      "ipucu": "Metindeki 'metal yığınları' teknolojiye, kuşlar ise doğal yaşamdaki huzura bir göndermedir.",
+      "id": "s08.turkce.u03.k12.orta.3",
+      "kaynak": "YZ taslağı (kazanım: T.O.8.8)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Metindeki 'derin anlam' kavramı aşağıdakilerden hangisini ifade eder?",
+      "secenekler": {
+        "a": "Cümledeki kelimelerin sözlük anlamını.",
+        "b": "Yazarın satır aralarında gizlediği temel iletiyi.",
+        "c": "Metnin yazım kurallarına uygunluğunu."
+      },
+      "dogru": "b",
+      "median_time_s": 20,
+      "ipucu": "Derin anlam, yüzeyin altında yatan asıl mesajdır.",
+      "id": "s08.turkce.u03.k12.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: T.O.8.8)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Aşağıdaki ifadelerden hangisi 'üst düzey çıkarım' yapmaya örnek olabilir?",
+      "secenekler": {
+        "a": "Metindeki karakterin fiziksel özelliklerini okuyarak söylemek.",
+        "b": "Metnin yazarının hangi şehirde doğduğunu tahmin etmek.",
+        "c": "Karakterin yaptığı davranıştan onun kişilik özelliklerine dair tahminde bulunmak."
+      },
+      "dogru": "c",
+      "median_time_s": 30,
+      "ipucu": "Çıkarım yapmak, olan bitenden yola çıkarak gizli bilgiyi keşfetmektir.",
+      "id": "s08.turkce.u03.k12.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: T.O.8.8)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.turkce.u03.k12",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:29:04.970735+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: T.O.8.8)",
+  "video": null
+}

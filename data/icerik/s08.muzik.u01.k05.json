@@ -1,0 +1,84 @@
+{
+  "ozet": "Müzik eserlerine bedensel hareketlerle eşlik etmek, duyulan ritmi vücudumuzun farklı bölümleriyle yansıtma sanatıdır. Bu süreç, sadece elleri çırpmak değil; ayakları yere vurmak, parmak şıklatmak veya göğse hafifçe dokunmak gibi çeşitli yöntemleri içerir. Örneğin, hızlı tempolu bir halk oyununda ayakların ritme tam uyum sağlaması, o eserin ruhunu anlamamıza yardımcı olur. Aynı şekilde, yavaş bir melodide kolların yumuşak hareketlerle sağa sola sallanması duygu geçişlerini güçlendirir. Müzik eserlerine eşlik ederken sık yapılan en büyük yanlış, ritmi kaçırma korkusuyla sadece sabit bir şekilde el çırpmaktır. Oysa önemli olan, müziğin akışıyla bir bütünleşip vücudu doğal bir şekilde kullanabilmektir. Bu beceri, müziksel işitme yeteneğinizi geliştirirken aynı zamanda beden koordinasyonunuzu da destekler.",
+  "sorular": [
+    {
+      "soru": "Bir konserde ağır tempolu bir parça çalınırken, izleyicilerin sadece elleriyle sürekli ve çok hızlı ritim tutması eserin estetiğini nasıl etkiler?",
+      "secenekler": {
+        "a": "Eserin duygusunu güçlendirir ve daha coşkulu yapar.",
+        "b": "Müziğin yavaş ve sakin yapısıyla uyumsuz bir karmaşa yaratarak estetiği bozar.",
+        "c": "Sadece el kullanmak profesyonel bir müzikal eşlik yöntemidir."
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Müziğin temposu ile hareketin hızı arasındaki uyuma dikkat et.",
+      "id": "s08.muzik.u01.k05.orta.1",
+      "kaynak": "YZ taslağı (kazanım: MÜZ.8.1.5)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Öğretmeninizden bir dans parçasına eşlik etmeniz istendiğinde, müziğin aksanlarını (vurgulu kısımlarını) vurgulamak için nasıl bir yöntem izlemelisiniz?",
+      "secenekler": {
+        "a": "Tüm parça boyunca sadece parmaklarınızla aynı tempoda tıklamak.",
+        "b": "Sadece çok sevdiğiniz bölümlerde hareket etmek.",
+        "c": "Vurgulu vuruşlarda daha belirgin, diğer kısımlarda daha hafif vücut hareketleri yapmak."
+      },
+      "dogru": "c",
+      "median_time_s": 40,
+      "ipucu": "Müziğin dinamiklerini ve vurgularını hareketlerine yansıtmayı düşün.",
+      "id": "s08.muzik.u01.k05.orta.2",
+      "kaynak": "YZ taslağı (kazanım: MÜZ.8.1.5)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Ritmi bedeniyle hisseden bir öğrenci için aşağıdakilerden hangisi müziği daha derinlemesine deneyimlemesini sağlar?",
+      "secenekler": {
+        "a": "Sadece ritim takibi yapmak, duygusal ifadeye odaklanmamak.",
+        "b": "Müziğin akışına göre farklı vücut bölgelerini kullanarak ritim ve melodiye eşlik etmek.",
+        "c": "Kendi hareketlerini müziğin temposundan bağımsız bir hızda gerçekleştirmek."
+      },
+      "dogru": "b",
+      "median_time_s": 40,
+      "ipucu": "Bedensel eşlik, müziğin hem ritmini hem de duygusunu kapsamalıdır.",
+      "id": "s08.muzik.u01.k05.orta.3",
+      "kaynak": "YZ taslağı (kazanım: MÜZ.8.1.5)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Müzik eserlerine bedensel hareketlerle eşlik etmek için en basit ve temel vücut kullanım şekli nedir?",
+      "secenekler": {
+        "a": "Şarkı söylemek.",
+        "b": "El çırpmak veya ayaklarla yere ritmik vurmak.",
+        "c": "Enstrüman çalmak."
+      },
+      "dogru": "b",
+      "median_time_s": 20,
+      "ipucu": "Vücudunla ritim tutarken genelde hangi bölgelerini kullanırsın?",
+      "id": "s08.muzik.u01.k05.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: MÜZ.8.1.5)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Müziğe bedensel olarak eşlik ederken en temel kural aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "a": "Müziğin ritmine uygun hareket etmek.",
+        "b": "Sadece yüksek sesli müziklerde hareket etmek.",
+        "c": "Her zaman çok hızlı hareketler yapmak."
+      },
+      "dogru": "a",
+      "median_time_s": 20,
+      "ipucu": "Eşlik etmek, müziği takip etmeyi gerektirir.",
+      "id": "s08.muzik.u01.k05.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: MÜZ.8.1.5)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.muzik.u01.k05",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:15:14.790374+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: MÜZ.8.1.5)",
+  "video": null
+}

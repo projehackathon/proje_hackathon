@@ -1,0 +1,84 @@
+{
+  "ozet": "Bağlantı ifadeleri, cümleler arasında anlam bütünlüğünü sağlayan köprülerdir. 'Çünkü', 'buna karşın', 'ayrıca' veya 'öyle ki' gibi sözcükler, düşüncelerimizi birbirine bağlayarak anlatımımızı güçlendirir. Örneğin, 'Dışarı çıkacaktım fakat hava karardığı için vazgeçtim' cümlesinde 'fakat' ifadesi bir karşıtlık kurar. Ancak bazen bu ifadeler yanlış yerlerde kullanılarak anlatım bozukluğuna yol açar. En yaygın hata, zıt anlamlı cümleleri 've' bağlacıyla birleştirmektir. Bu durum, düşünce akışını zayıflatarak okuyucunun konuyu anlamasını güçleştirir. Doğru bağlantı ifadelerini seçmek, hem yazılı hem de sözlü iletişimde kendimizi daha net ifade etmemizi sağlar.",
+  "sorular": [
+    {
+      "soru": "Sınavı kazanmak için çok çalıştı ... beklediği sonucu alamadı. Cümlede boş bırakılan yere aşağıdakilerden hangisi getirilebilir?",
+      "secenekler": {
+        "a": "ayrıca",
+        "b": "buna rağmen",
+        "c": "ve"
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Cümlenin başında çalışmak gibi olumlu, devamında ise sonuç alamamak gibi olumsuz bir durumdan bahsediliyor.",
+      "id": "s08.turkce.u06.k21.orta.1",
+      "kaynak": "YZ taslağı (kazanım: T.K.8.24)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Kitap okumayı çok seviyorum ... kütüphaneden her hafta yeni bir eser alıyorum. Boşluğa gelmesi gereken en uygun bağlaç hangisidir?",
+      "secenekler": {
+        "a": "çünkü",
+        "b": "ama",
+        "c": "aksi takdirde"
+      },
+      "dogru": "a",
+      "median_time_s": 40,
+      "ipucu": "Cümlenin ikinci kısmı, ilk kısımda belirtilen durumun nedenini açıklamaktadır.",
+      "id": "s08.turkce.u06.k21.orta.2",
+      "kaynak": "YZ taslağı (kazanım: T.K.8.24)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Spor yapmak sağlığımızı korur, ... düzenli uyku da vücudun yenilenmesini sağlar. Bu cümlede noktalı yere ne gelmelidir?",
+      "secenekler": {
+        "a": "nitekim",
+        "b": "oysa",
+        "c": "ayrıca"
+      },
+      "dogru": "c",
+      "median_time_s": 35,
+      "ipucu": "Cümlede birbirini destekleyen, benzer nitelikte iki farklı durum birleştirilmektedir.",
+      "id": "s08.turkce.u06.k21.orta.3",
+      "kaynak": "YZ taslağı (kazanım: T.K.8.24)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Aşağıdaki kelimelerden hangisi cümleyi başka bir düşünceye bağlamak için kullanılır?",
+      "secenekler": {
+        "a": "mavi",
+        "b": "çünkü",
+        "c": "koşmak"
+      },
+      "dogru": "b",
+      "median_time_s": 20,
+      "ipucu": "Hangi seçenek bir neden-sonuç ilişkisi kurmaya yarar?",
+      "id": "s08.turkce.u06.k21.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: T.K.8.24)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Birbiriyle çelişen iki cümleyi bağlamak için hangisi kullanılmalıdır?",
+      "secenekler": {
+        "a": "fakat",
+        "b": "ve",
+        "c": "hem"
+      },
+      "dogru": "a",
+      "median_time_s": 25,
+      "ipucu": "Karşıtlık ifade eden bağlacı bulun.",
+      "id": "s08.turkce.u06.k21.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: T.K.8.24)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.turkce.u06.k21",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:39:13.719130+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: T.K.8.24)",
+  "video": null
+}

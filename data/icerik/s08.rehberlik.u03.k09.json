@@ -1,0 +1,84 @@
+{
+  "ozet": "Öğrenme, sadece okul yıllarıyla sınırlı olmayan ve yaşamın her anında devam eden dinamik bir süreçtir. Merak ettiğimiz her yeni bilgi, kazandığımız her yeni beceri, zihnimizin gelişmesine ve dünyayı daha iyi anlamamıza yardımcı olur. Örneğin, bir hobi edinmek, yeni bir dil öğrenmek veya teknolojik bir yeniliği keşfetmek yaşam boyu öğrenmenin birer parçasıdır. Pek çok kişi eğitimin sadece diplomayı almakla bittiğini düşünerek yanılır. Oysa hayat boyu öğrenme, değişen dünya koşullarına uyum sağlamak ve potansiyelimizi en üst seviyeye çıkarmak için vazgeçilmezdir. Bugün öğrendiğiniz küçücük bir bilgi bile yarın farklı bir alanda karşınıza çıkarak size yol gösterebilir. Bu nedenle merakınızı her daim diri tutmak en değerli yeteneğinizdir.",
+  "sorular": [
+    {
+      "soru": "Emekli olduktan sonra torunundan bilgisayar kullanmayı öğrenen bir dede ve bu sayede dünyadaki gelişmeleri takip etmeye başlayan bir birey için aşağıdakilerden hangisi söylenebilir?",
+      "secenekler": {
+        "a": "Öğrenme sürecini okul dönemiyle sınırlı tuttuğu.",
+        "b": "Yaşam boyu öğrenme bilincine sahip olduğu.",
+        "c": "Sadece hobi amaçlı faaliyetlerde bulunduğu."
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Öğrenmenin yaşı yoktur ve her yeni bilgi gelişimin bir parçasıdır.",
+      "id": "s08.rehberlik.u03.k09.orta.1",
+      "kaynak": "YZ taslağı (kazanım: kod yok)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir şirketin, değişen piyasa koşullarına uyum sağlamak için çalışanlarına düzenli olarak seminerler vermesi hangi kavramla en doğrudan ilişkilidir?",
+      "secenekler": {
+        "a": "İş disiplini",
+        "b": "Yaşam boyu öğrenme",
+        "c": "Akademik başarı düzeyi"
+      },
+      "dogru": "b",
+      "median_time_s": 40,
+      "ipucu": "Sürekli kendini yenileyen ve geliştiren bir yapıdan bahsediliyor.",
+      "id": "s08.rehberlik.u03.k09.orta.2",
+      "kaynak": "YZ taslağı (kazanım: kod yok)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Ayşe okulunu bitirdikten sonra bir daha kitap okumaya gerek duymamaktadır. Ayşe'nin bu tutumu ile ilgili hangisi doğrudur?",
+      "secenekler": {
+        "a": "Öğrenmenin sürekli olduğu gerçeğini göz ardı etmektedir.",
+        "b": "Sadece okul dönemi boyunca öğrenilmesi gerekenleri tamamlamıştır.",
+        "c": "Yaşam boyu öğrenme sürecini başarıyla sonlandırmıştır."
+      },
+      "dogru": "a",
+      "median_time_s": 50,
+      "ipucu": "Öğrenme diploma ile biten bir süreç değil, yaşam boyu süren bir yolculuktur.",
+      "id": "s08.rehberlik.u03.k09.orta.3",
+      "kaynak": "YZ taslağı (kazanım: kod yok)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Öğrenme süreci ne zaman sona erer?",
+      "secenekler": {
+        "a": "İlkokul bitince",
+        "b": "Üniversite mezuniyetinde",
+        "c": "Yaşam boyunca devam eder"
+      },
+      "dogru": "c",
+      "median_time_s": 15,
+      "ipucu": "Öğrenme, hayatın sonuna kadar süren bir yolculuktur.",
+      "id": "s08.rehberlik.u03.k09.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: kod yok)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Yeni bir yabancı dil öğrenmeye karar veren birinin davranışı aşağıdakilerden hangisini gösterir?",
+      "secenekler": {
+        "a": "Yaşam boyu öğrenmeye açık olduğunu",
+        "b": "Okul eğitimini sevmediğini",
+        "c": "Sadece zorunlu olduğu için öğrendiğini"
+      },
+      "dogru": "a",
+      "median_time_s": 20,
+      "ipucu": "Kendi isteğiyle yeni bir yetenek kazanmak bir gelişim göstergesidir.",
+      "id": "s08.rehberlik.u03.k09.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: kod yok)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.rehberlik.u03.k09",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:19:14.249976+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: kod yok)",
+  "video": null
+}

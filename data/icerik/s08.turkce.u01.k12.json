@@ -1,0 +1,84 @@
+{
+  "ozet": "Metnin yüzey anlamı, bir metni okuduğumuzda ilk bakışta doğrudan anladığımız, açık ve net ifadelerden oluşan temel anlamdır. Bu anlam, yazarın okuyucuya doğrudan verdiği bilgilerdir ve herhangi bir derin analiz yapmadan sadece metne bakarak ulaşılabilir. Örneğin bir metinde 'Bugün hava çok güneşliydi ve dışarıda yürüyüş yaptım' cümlesi yer alıyorsa, yüzey anlamı havanın güneşli olduğu ve kişinin yürüdüğüdür. Birçok öğrenci metinleri okurken doğrudan bilgi yerine hemen 'yazar burada ne demek istedi' diye sorgulayarak metnin derin anlamını aramaya başlar. Bu, metnin üzerinde yazan açık bilgileri gözden kaçırmamıza neden olabilir. Yüzey anlamı belirlemek için metindeki 5N1K sorularına doğrudan cevap verebilen ifadeleri bulmak yeterlidir. Bu temel beceri, daha derin analizler yapabilmemiz için gerekli olan en önemli basamaktır.",
+  "sorular": [
+    {
+      "soru": "Ayşe, arkadaşına gönderdiği notta 'Yarın okuldan çıkınca kütüphaneye gideceğim, oradan da kitapları alıp eve döneceğim' demiştir. Bu metne göre Ayşe'nin kütüphaneye gitme amacı nedir?",
+      "secenekler": {
+        "a": "Ders çalışmak için",
+        "b": "Kitapları almak için",
+        "c": "Arkadaşıyla buluşmak için"
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Cümledeki 'oradan da kitapları alıp' ifadesine odaklanın.",
+      "id": "s08.turkce.u01.k12.orta.1",
+      "kaynak": "YZ taslağı (kazanım: T.O.8.5)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Metin: 'Hafta sonu düzenlenen satranç turnuvası, parkın içindeki sosyal tesislerde saat 10.00'da başlayacak.' Bu metinden turnuvanın nerede yapılacağı bilgisine nasıl ulaşılır?",
+      "secenekler": {
+        "a": "Parkın içindeki sosyal tesislerde ifadesiyle",
+        "b": "Hafta sonu yapıldığı belirtilerek",
+        "c": "Başlama saatinin 10.00 olduğu söylenerek"
+      },
+      "dogru": "a",
+      "median_time_s": 50,
+      "ipucu": "Mekan bildiren kelime grubunu bulun.",
+      "id": "s08.turkce.u01.k12.orta.2",
+      "kaynak": "YZ taslağı (kazanım: T.O.8.5)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir haber bülteninde 'Belediye ekipleri, şiddetli yağışlar sonrası tıkanan rögarları açmak için şehrin merkezinde çalışma başlattı' denilmiştir. Bu haberin yüzey anlamına göre çalışma başlatılma sebebi nedir?",
+      "secenekler": {
+        "a": "Şehrin merkezini güzelleştirmek",
+        "b": "Yağışlar sonrası tıkanan rögarları açmak",
+        "c": "Belediyenin rutin temizlik işlerini yapmak"
+      },
+      "dogru": "b",
+      "median_time_s": 55,
+      "ipucu": "Metinde geçen 'için' bağlacından önceki kısım sebeptir.",
+      "id": "s08.turkce.u01.k12.orta.3",
+      "kaynak": "YZ taslağı (kazanım: T.O.8.5)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Metin: 'Bugün annem mutfakta kurabiye pişiriyor.' cümlesinde annenin nerede olduğu belirtilmiştir?",
+      "secenekler": {
+        "a": "Balkonda",
+        "b": "Salonda",
+        "c": "Mutfakta"
+      },
+      "dogru": "c",
+      "median_time_s": 20,
+      "ipucu": "Yer bildiren kelimeye bakın.",
+      "id": "s08.turkce.u01.k12.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: T.O.8.5)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Metin: 'Öğrenciler teneffüs zili çaldığında bahçeye çıktı.' ifadesine göre öğrenciler ne zaman dışarı çıkmıştır?",
+      "secenekler": {
+        "a": "Ders başladıktan sonra",
+        "b": "Teneffüs zili çaldığında",
+        "c": "Okuldan çıkarken"
+      },
+      "dogru": "b",
+      "median_time_s": 25,
+      "ipucu": "Zaman belirten ifadeyi arayın.",
+      "id": "s08.turkce.u01.k12.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: T.O.8.5)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.turkce.u01.k12",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:22:13.433247+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: T.O.8.5)",
+  "video": null
+}

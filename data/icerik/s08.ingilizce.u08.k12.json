@@ -1,0 +1,84 @@
+{
+  "ozet": "Gelecekte ulaşım teknolojileri, bilim kurgu filmlerinden çıkıp günlük yaşamımızın bir parçası haline gelecek. Kendi kendine giden araçlar ve uçan taşıtlar, trafik sorunlarını azaltıp seyahat süremizi kısaltmayı amaçlar. Örneğin, işe giderken aracınızın trafiği analiz ederek en hızlı rotayı kendi seçmesi büyük bir kolaylıktır. Bu teknolojileri yazarken 'will' ve 'will not' yapılarını kullanarak gelecek tahminleri yaparız. Sık yapılan bir yanlış, gelecekteki bir durumdan bahsederken zaman eki almamış fiilleri yanlış formda kullanmaktır. Gelecek için cümle kurarken özneye bakılmaksızın sadece 'will' yardımcı fiili tercih edilmelidir. Bu ulaşım araçları hayatımızı daha verimli kılacaktır.",
+  "sorular": [
+    {
+      "soru": "Which of the following sentences best describes a future in which transportation is entirely automated, avoiding the common mistake of human error?",
+      "secenekler": {
+        "a": "People will continue to drive manually in heavy traffic.",
+        "b": "Self-driving cars will handle all the traffic flow and reduce accidents.",
+        "c": "Flying vehicles will be forbidden in the city centers next year."
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Think about the safety benefits of autonomous vehicles compared to manual driving.",
+      "id": "s08.ingilizce.u08.k12.orta.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.8.W1)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Imagine a world with flying vehicles. If traffic density is extremely high in the city, what is the most logical outcome?",
+      "secenekler": {
+        "a": "Flying vehicles will use the sky to bypass road congestion.",
+        "b": "The city will force everyone to walk instead of using vehicles.",
+        "c": "All flying vehicles will land on the ground to wait for traffic."
+      },
+      "dogru": "a",
+      "median_time_s": 50,
+      "ipucu": "Flying vehicles move above the ground, so they do not face road-level obstacles.",
+      "id": "s08.ingilizce.u08.k12.orta.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.8.W1)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "When predicting the future of transportation, which statement is grammatically correct and logically sound regarding technological progress?",
+      "secenekler": {
+        "a": "Cars will not need drivers in the future because of advanced AI.",
+        "b": "The future of transport will stay exactly the same as today.",
+        "c": "Technological improvements will make transport slower than ever."
+      },
+      "dogru": "a",
+      "median_time_s": 40,
+      "ipucu": "Consider the term 'self-driving' and how AI assists in decision-making.",
+      "id": "s08.ingilizce.u08.k12.orta.3",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.8.W1)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "What is the primary function of a 'self-driving' car?",
+      "secenekler": {
+        "a": "It needs a driver to steer constantly.",
+        "b": "It drives itself without human control.",
+        "c": "It can only be used in very small gardens."
+      },
+      "dogru": "b",
+      "median_time_s": 20,
+      "ipucu": "Look at the prefix 'self-' which means it operates by itself.",
+      "id": "s08.ingilizce.u08.k12.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.8.W1)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Which of these is a vehicle that we expect to see in the sky in the future?",
+      "secenekler": {
+        "a": "Flying cars",
+        "b": "Traditional wooden bicycles",
+        "c": "Old steam trains"
+      },
+      "dogru": "a",
+      "median_time_s": 15,
+      "ipucu": "Think about transportation that does not use roads.",
+      "id": "s08.ingilizce.u08.k12.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.8.W1)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.ingilizce.u08.k12",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:10:03.531996+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: ENG.8.8.W1)",
+  "video": null
+}

@@ -1,0 +1,84 @@
+{
+  "ozet": "Dinlediğinin veya izlediğinin yüzey anlamını belirlemek, anlatılan metinde doğrudan verilen, yorum gerektirmeyen bilgileri tespit etmektir. Bir metnin yüzey anlamı; kim, ne, nerede, ne zaman ve nasıl sorularının yanıtlarını doğrudan içeren ifadelerden oluşur. Örneğin bir belgeselde 'Arılar, çiçeklerden polen toplar' cümlesi duyduğunuzda, bu doğrudan bir gözlemi anlatan yüzey anlamlı bir bilgidir. Bu beceriyi kullanırken metnin içine gizlenmiş duyguları veya alt metinleri değil, sadece dile dökülen açık bilgileri odak noktasına almalıyız. Sık yapılan en büyük yanlış ise, dinlenen bir ifadeye hemen kişisel yorum katmak veya metinde söylenmeyen çıkarımları metnin parçasıymış gibi kabul etmektir. Doğru bir analiz için önce açık olanı anlamalı, ardından yorum aşamasına geçmelisiniz.",
+  "sorular": [
+    {
+      "soru": "Bir doğa belgeselinde şu ifadeler geçmektedir: 'Şehrin merkezindeki parkta, ağaçların kuruması sebebiyle kuşlar göç etmek zorunda kaldı.' Bu metinden hareketle kuşların göç etme sebebi nedir?",
+      "secenekler": {
+        "a": "Parkın sessiz olması",
+        "b": "Ağaçların kuruması",
+        "c": "Şehrin çok kalabalık olması"
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Metnin yüzeyinde geçen açık nedene odaklan.",
+      "id": "s08.turkce.u03.k02.orta.1",
+      "kaynak": "YZ taslağı (kazanım: T.D.8.5)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir röportajda bir çevre mühendisi şöyle demiştir: 'Geri dönüşüm kutuları cadde başlarına yerleştirilirse atık miktarı yarı yarıya azalacaktır.' Bu ifadenin yüzey anlamı hangisidir?",
+      "secenekler": {
+        "a": "Geri dönüşüm bir zorunluluktur",
+        "b": "Atık miktarını azaltmak için kutuların yerleşimi önemlidir",
+        "c": "Caddelerdeki atıklar temizlenmelidir"
+      },
+      "dogru": "b",
+      "median_time_s": 50,
+      "ipucu": "Cümlenin doğrudan belirttiği çözüm önerisini bul.",
+      "id": "s08.turkce.u03.k02.orta.2",
+      "kaynak": "YZ taslağı (kazanım: T.D.8.5)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Haber metni: 'Akdeniz'de su sıcaklığının 2 derece artmasıyla birlikte bazı balık türleri kuzeye doğru yer değiştirdi.' Habere göre su sıcaklığındaki artışın sonucu nedir?",
+      "secenekler": {
+        "a": "Denizlerin kirlenmesi",
+        "b": "Balık türlerinin göç etmesi",
+        "c": "Balıkların neslinin tükenmesi"
+      },
+      "dogru": "b",
+      "median_time_s": 40,
+      "ipucu": "Sıcaklık artışından hemen sonra gerçekleşen eylemi ara.",
+      "id": "s08.turkce.u03.k02.orta.3",
+      "kaynak": "YZ taslağı (kazanım: T.D.8.5)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Bir videoda 'Bugün hava sıcaklığı 30 derece' deniliyorsa, yüzey anlam olarak ulaşılan bilgi nedir?",
+      "secenekler": {
+        "a": "Hava çok güzeldir",
+        "b": "Sıcaklık değeri 30'dur",
+        "c": "Dışarı çıkılmalıdır"
+      },
+      "dogru": "b",
+      "median_time_s": 20,
+      "ipucu": "Doğrudan verilen sayısal veriye bak.",
+      "id": "s08.turkce.u03.k02.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: T.D.8.5)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "'Denizlerimizi temiz tutmak için plastik kullanmamalıyız.' cümlesinin yüzey anlamı nedir?",
+      "secenekler": {
+        "a": "Plastik kullanımı deniz kirliliğini etkileyebilir",
+        "b": "Plastik her zaman sağlıklıdır",
+        "c": "Denizlerde sadece plastik vardır"
+      },
+      "dogru": "a",
+      "median_time_s": 25,
+      "ipucu": "Cümlenin içinde yer alan açık yargıyı seç.",
+      "id": "s08.turkce.u03.k02.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: T.D.8.5)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.turkce.u03.k02",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:27:17.144592+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: T.D.8.5)",
+  "video": null
+}

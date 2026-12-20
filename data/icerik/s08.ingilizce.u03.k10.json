@@ -1,0 +1,84 @@
+{
+  "ozet": "Kişisel yaşam ve iyi oluş, hem fiziksel hem de zihinsel sağlığımızı dengede tutmayı ifade eden geniş bir kavramdır. Günümüzde mobil telefon kullanımı, sosyal yaşamımızı ve sağlığımızı doğrudan etkileyen en önemli unsurlardan biridir. Örneğin, ekran başında çok uzun vakit geçirmek yerine düzenli kitap okumak veya kısa yürüyüşler yapmak, dijital iyi oluşu destekleyen olumlu tercihlerdir. Bu ünitede, film türleri ve görsel sanatlar gibi kişisel ilgi alanlarımızın ruh halimiz üzerindeki etkilerini öğreniyoruz. Sık yapılan bir yanlış, internette geçirilen sürenin sınırsız olduğunu düşünerek gerçek hayattaki sorumlulukları aksatmaktır. Dijital alışkanlıklarımız ile kişisel tercihlerimiz arasında sağlıklı bir denge kurmak, hayat kalitemizi artırmanın temel anahtarıdır.",
+  "sorular": [
+    {
+      "soru": "Ayşe, gün boyu telefonunda sadece sosyal medya akışını izlediği için arkadaşlarıyla olan yüz yüze sohbetlerinden keyif almamaya başlamıştır. Ayşe'nin yaşadığı bu durum için hangi ifade en uygundur?",
+      "secenekler": {
+        "a": "She has a healthy digital habit.",
+        "b": "She is addicted to her phone.",
+        "c": "She prefers social activities."
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Sosyal ilişkilerde kopukluk genellikle aşırı dijital kullanımın bir sonucudur.",
+      "id": "s08.ingilizce.u03.k10.orta.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.3.V1)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Mehmet, gözlerini dinlendirmek ve stresini azaltmak için belgesel izlemeyi tercih ediyor. Mehmet'in bu tercihi için ne söylenebilir?",
+      "secenekler": {
+        "a": "He prefers watching films for relaxation.",
+        "b": "He spends too much time on mobile games.",
+        "c": "He is avoiding his personal responsibilities."
+      },
+      "dogru": "a",
+      "median_time_s": 40,
+      "ipucu": "Belgesel bir film türüdür ve rahatlatıcı bir etkinlik olabilir.",
+      "id": "s08.ingilizce.u03.k10.orta.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.3.V1)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir arkadaşınız 'I think visual arts improve my well-being' diyor. Bu arkadaşınız için aşağıdakilerden hangisi doğrudur?",
+      "secenekler": {
+        "a": "He only uses his phone all day long.",
+        "b": "He likes painting or visiting art galleries.",
+        "c": "He hates any kind of social activity."
+      },
+      "dogru": "b",
+      "median_time_s": 35,
+      "ipucu": "Visual arts terimi resim, heykel ve sergi gibi görsel sanatları kapsar.",
+      "id": "s08.ingilizce.u03.k10.orta.3",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.3.V1)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Which of the following is a mobile phone activity?",
+      "secenekler": {
+        "a": "Sending instant messages",
+        "b": "Swimming in the pool",
+        "c": "Reading a paper book"
+      },
+      "dogru": "a",
+      "median_time_s": 20,
+      "ipucu": "Mobil cihazlar üzerinden iletişim kurmayı düşün.",
+      "id": "s08.ingilizce.u03.k10.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.3.V1)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Which one is a type of film?",
+      "secenekler": {
+        "a": "Physical exercise",
+        "b": "Documentary",
+        "c": "Healthy diet"
+      },
+      "dogru": "b",
+      "median_time_s": 15,
+      "ipucu": "Belgesel (Documentary) bir film türüdür.",
+      "id": "s08.ingilizce.u03.k10.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.3.V1)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.ingilizce.u03.k10",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T01:57:08.774871+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: ENG.8.3.V1)",
+  "video": null
+}

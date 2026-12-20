@@ -1,0 +1,84 @@
+{
+  "ozet": "Aile hayatı, bireylerin birbirleriyle olan ilişkilerini, ev içindeki sorumluluklarını ve yaşam biçimlerini kapsayan temel bir toplumsal yapı birimidir. Evdeki huzuru sağlamak için bireylerin birbirine saygı duyması, iş bölümü yapması ve karşılaşılan sorunları dürüstçe konuşarak çözmesi gerekir. Örneğin, akşam yemeğinden sonra mutfak işlerinde yardımlaşmak, aile içi bağları güçlendiren ve sorumluluk bilincini geliştiren harika bir uygulamadır. Birçok öğrenci aile içi sorunları çözerken suçlayıcı bir dil kullanma hatasına düşer; ancak bunun yerine 'ben' diliyle duyguları ifade etmek iletişimi kolaylaştırır. Farklı ev tipleri ve yaşam tarzları, her ailenin kendine has bir kültürünün olduğunu gösterir. Aile bireyleri arasındaki etkili iletişim, sorunların büyümeden çözülmesini sağlar. Sağlıklı bir ev ortamı, birbirini dinleyen ve anlayan bireylerden oluşur.",
+  "sorular": [
+    {
+      "soru": "Ayşe, ailesiyle ev işlerini paylaştığını belirtiyor ve 'I always help my mother with the dishes, but my brother never helps,' diyor. Ayşe'nin bu ifadesinden onun aile içindeki rolü hakkında ne söyleyebiliriz?",
+      "secenekler": {
+        "a": "Ayşe, ev işleri konusunda sorumluluk sahibi bir aile üyesidir.",
+        "b": "Ayşe, kardeşinden daha fazla iş yapmaktan memnun değildir.",
+        "c": "Ayşe ve kardeşi iş bölümü konusunda mükemmel bir uyum içerisindedir."
+      },
+      "dogru": "a",
+      "median_time_s": 45,
+      "ipucu": "Ayşe'nin 'I always help' ifadesine ve sorumluluk kavramına odaklan.",
+      "id": "s08.ingilizce.u04.k19.orta.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.4.S1)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Mehmet, 'We usually have arguments about who will watch TV at night,' diyor. Mehmet'in yaşadığı bu durumu çözmek için en uygun öneri hangisidir?",
+      "secenekler": {
+        "a": "Televizyonu tamamen evden kaldırmak gerekir.",
+        "b": "İzlenecek programlar için bir çizelge hazırlayıp sırayla karar vermek daha iyidir.",
+        "c": "Kim daha yüksek sesle konuşursa onun istediği program açılmalıdır."
+      },
+      "dogru": "b",
+      "median_time_s": 50,
+      "ipucu": "Sorun çözme yöntemlerinde uzlaşma ve planlama ilkelerini hatırla.",
+      "id": "s08.ingilizce.u04.k19.orta.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.4.S1)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Farklı ev tipleri ve yaşam tarzları hakkında konuşan bir öğrenci hangisini söylemesi beklenmez?",
+      "secenekler": {
+        "a": "My grandparents live in a traditional detached house in the village.",
+        "b": "We live in a modern apartment building in the city center.",
+        "c": "I do not think people should live in different types of houses."
+      },
+      "dogru": "c",
+      "median_time_s": 40,
+      "ipucu": "Kişisel tercihlere ve yaşam tarzı çeşitliliğine saygı duyulan bir cümleyi seç.",
+      "id": "s08.ingilizce.u04.k19.orta.3",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.4.S1)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Hangi aktivite bir ev işi (chore) olarak adlandırılır?",
+      "secenekler": {
+        "a": "Watching a movie",
+        "b": "Vacuuming the floor",
+        "c": "Playing computer games"
+      },
+      "dogru": "b",
+      "median_time_s": 15,
+      "ipucu": "Evdeki temizlik veya düzenle ilgili sorumlulukları düşün.",
+      "id": "s08.ingilizce.u04.k19.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.4.S1)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Aile üyeleri arasında sevgi ve saygının korunması için hangisi yapılmalıdır?",
+      "secenekler": {
+        "a": "Always ignoring each other",
+        "b": "Shouting at each other",
+        "c": "Listening to each other"
+      },
+      "dogru": "c",
+      "median_time_s": 20,
+      "ipucu": "İletişimin temel kuralı olan dinleme eylemini bul.",
+      "id": "s08.ingilizce.u04.k19.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.4.S1)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.ingilizce.u04.k19",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:01:07.552753+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: ENG.8.4.S1)",
+  "video": null
+}

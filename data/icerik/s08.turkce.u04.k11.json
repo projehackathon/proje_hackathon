@@ -1,0 +1,84 @@
+{
+  "ozet": "Okuduğumuz bir metinde anlamını bilmediğimiz sözcüklerle karşılaştığımızda, bu kelimelerin anlamlarını metnin genel akışına bakarak tahmin etmek, okuma becerimizi güçlendirir. Temel kavram olarak bağlam, bir sözcüğün içinde bulunduğu cümledeki diğer kelimelerle kurduğu ilişkidir. Örneğin, 'Durgun göl, rüzgar esince çalkalanmaya başladı' cümlesinde çalkalanmak kelimesinin anlamını bilmiyorsanız, gölün rüzgarla hareketlendiğini düşünerek anlamı çözebilirsiniz. Sık yapılan en büyük yanlış ise her bilinmeyen kelime için hemen sözlüğe bakmaktır. Oysa önce bağlamdan tahmin yürütmek, kelimenin anlamını zihnimize daha kalıcı şekilde yerleştirir. Bağlam ipuçları, cümlenin öncesinde veya sonrasında gizlidir. Bu yöntemle sadece yeni kelimeler öğrenmez, aynı zamanda metni okurken kesintiye uğramadan akıcılığımızı koruruz.",
+  "sorular": [
+    {
+      "soru": "Dede Korkut hikayelerinde geçen 'alp' kelimesiyle ilgili bir metin okuyan öğrenci, cümle içinde 'O, düşmana karşı korkusuzca duran bir alptı.' ifadesini görmüştür. Buradaki 'alp' kelimesinin anlamı nedir?",
+      "secenekler": {
+        "a": "Korkak kişi",
+        "b": "Yiğit veya kahraman",
+        "c": "Yardımcı arkadaş"
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Cümledeki korkusuzca duran ifadesi bir kahramanlık belirtisidir.",
+      "id": "s08.turkce.u04.k11.orta.1",
+      "kaynak": "YZ taslağı (kazanım: T.O.8.4)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir destan metninde geçen 'Hakan, ordusunu toplayıp vatanını müdafaa etmek için yola çıktı.' cümlesinde altı çizili kelimenin yerine hangisi getirilirse anlam bozulmaz?",
+      "secenekler": {
+        "a": "Savunmak",
+        "b": "Saldırmak",
+        "c": "İncelemek"
+      },
+      "dogru": "a",
+      "median_time_s": 50,
+      "ipucu": "Vatan tehlikede olduğunda insanlar onu nasıl korur?",
+      "id": "s08.turkce.u04.k11.orta.2",
+      "kaynak": "YZ taslağı (kazanım: T.O.8.4)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Eski bir hikayede 'Yaşlı bilge, köydeki herkesin derdine deva bulmak için çalışırdı.' cümlesi geçmektedir. Buna göre 'deva' kelimesi metinde hangi anlama gelmektedir?",
+      "secenekler": {
+        "a": "Dert",
+        "b": "Çare",
+        "c": "Soru"
+      },
+      "dogru": "b",
+      "median_time_s": 40,
+      "ipucu": "Derdin zıddı veya çözümüne ne denir?",
+      "id": "s08.turkce.u04.k11.orta.3",
+      "kaynak": "YZ taslağı (kazanım: T.O.8.4)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Bir metinde geçen 'anlamını bilmediğim kelime' ne anlama gelmektedir?",
+      "secenekler": {
+        "a": "Anlamı daha önce hiç duyulmamış kelime",
+        "b": "Anlamını bildiğim kelime",
+        "c": "Okuduğum bir metinde ilk defa karşılaştığım anlamını bilmediğim kelime"
+      },
+      "dogru": "c",
+      "median_time_s": 20,
+      "ipucu": "Sorunun cevabı zaten tanımın içindedir.",
+      "id": "s08.turkce.u04.k11.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: T.O.8.4)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Okurken anlamını bilmediğimiz kelimeleri tahmin etmek için en etkili yol hangisidir?",
+      "secenekler": {
+        "a": "Metni okumayı bırakmak",
+        "b": "Cümledeki diğer kelimelerin anlamlarına bakmak",
+        "c": "Cümleyi silmek"
+      },
+      "dogru": "b",
+      "median_time_s": 25,
+      "ipucu": "Bağlamdan faydalanmak kelimesini hatırlayınız.",
+      "id": "s08.turkce.u04.k11.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: T.O.8.4)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.turkce.u04.k11",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:32:04.526024+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: T.O.8.4)",
+  "video": null
+}

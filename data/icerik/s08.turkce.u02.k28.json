@@ -1,0 +1,84 @@
+{
+  "ozet": "Bağlantı ifadeleri, cümle içindeki düşüncelerin mantıksal bir akışla birbirine bağlanmasını sağlayan kelime gruplarıdır. Bu ifadeler; 'çünkü', 'oysa', 'bununla birlikte', 'örneğin' gibi çeşitlilik göstererek metnin anlam bütünlüğünü güçlendirir. Vatan sevgisini anlatan bir metinde, 'Vatanımızı sevmeliyiz çünkü o bizim yuvamızdır.' cümlesinde olduğu gibi, ifade düşünceler arası köprü kurar. Sık yapılan bir yanlış ise, anlamca birbirine zıt olan cümlelerin arasında 've' gibi etkisiz bir bağlaç kullanmaktır. Doğru ifadeyi seçmek, anlatılmak istenen duygunun karşı tarafa net bir şekilde geçmesini sağlar. Böylece dilimiz daha akıcı ve etkileyici bir yapıya kavuşur.",
+  "sorular": [
+    {
+      "soru": "Vatan sevgisiyle dolu bir genç, topluma katkı sağlamak ister; ----------, bazen imkanlarının yetersizliği nedeniyle kendini çaresiz hissedebilir. Boşluğa hangi ifade getirilmelidir?",
+      "secenekler": {
+        "a": "dolayısıyla",
+        "b": "ancak",
+        "c": "ayrıca"
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Cümlede bir çelişki veya karşıtlık durumu seziliyor.",
+      "id": "s08.turkce.u02.k28.orta.1",
+      "kaynak": "YZ taslağı (kazanım: T.Y.8.19)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir milletin bağımsızlığı uğruna yaptığı fedakarlıklar unutulmamalıdır; ----------, gelecek nesillere bu kahramanlıklar en doğru şekilde aktarılmalıdır. Boşluğa hangi ifade gelirse anlam bütünlüğü sağlanır?",
+      "secenekler": {
+        "a": "tersine",
+        "b": "nitekim",
+        "c": "aksine"
+      },
+      "dogru": "b",
+      "median_time_s": 40,
+      "ipucu": "Cümle, bir durumun sonucunu destekleyerek devam ediyor.",
+      "id": "s08.turkce.u02.k28.orta.2",
+      "kaynak": "YZ taslağı (kazanım: T.Y.8.19)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Ülkemiz çok geniş bir coğrafyaya sahiptir, ---------- zengin bir kültürel mirası da içinde barındırır. Cümlenin akışına göre boşluğa ne gelmelidir?",
+      "secenekler": {
+        "a": "üstelik",
+        "b": "kısacası",
+        "c": "yoksa"
+      },
+      "dogru": "a",
+      "median_time_s": 35,
+      "ipucu": "İkinci kısım ilk kısmı destekleyen ek bir bilgidir.",
+      "id": "s08.turkce.u02.k28.orta.3",
+      "kaynak": "YZ taslağı (kazanım: T.Y.8.19)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Aşağıdaki cümlelerin hangisinde düşüncenin yönünü değiştiren bir bağlantı ifadesi kullanılmıştır?",
+      "secenekler": {
+        "a": "Vatanını seviyor ve çok çalışıyordu.",
+        "b": "Çok çabaladı fakat istediği sonucu alamadı.",
+        "c": "Hem nazik hem de çok yardımseverdi."
+      },
+      "dogru": "b",
+      "median_time_s": 25,
+      "ipucu": "Cümlede zıtlık bildiren ifadeyi ara.",
+      "id": "s08.turkce.u02.k28.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: T.Y.8.19)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "'Çünkü' ifadesi cümle içinde genellikle neyi belirtmek için kullanılır?",
+      "secenekler": {
+        "a": "Bir durumu örneklendirmek için",
+        "b": "Bir sonucun nedenini açıklamak için",
+        "c": "Düşünceyi özetlemek için"
+      },
+      "dogru": "b",
+      "median_time_s": 20,
+      "ipucu": "Bu ifade bir sebebe işaret eder.",
+      "id": "s08.turkce.u02.k28.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: T.Y.8.19)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.turkce.u02.k28",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:27:13.113200+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: T.Y.8.19)",
+  "video": null
+}

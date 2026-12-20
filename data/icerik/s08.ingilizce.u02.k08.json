@@ -1,0 +1,84 @@
+{
+  "ozet": "Sınıf içi öğrenme süreçleri, öğrencilerin en iyi nasıl öğrendiğini keşfettiği kişisel bir yolculuktur. Bazı öğrenciler görsel materyallerle veya renkli grafiklerle çalışırken, diğerleri dijital uygulamalar veya işbirlikçi grup projeleri ile daha başarılı olur. Örneğin, bir öğrenci dil bilgisini öğrenmek için kelime kartları kullanmayı tercih edebilirken, diğeri çevrimiçi etkileşimli oyunları eğlenceli bulabilir. Bu süreçte öğrencilerin öğrenme teknolojilerine olan ilgisi, derse katılım motivasyonlarını doğrudan artırır. Sık yapılan bir hata, herkesin aynı yöntemle aynı sürede öğrenmesi gerektiğini düşünmektir. Oysa her öğrenci farklı hızda ve farklı ilgi alanlarıyla bilgi edinir. Kendi öğrenme tercihlerini anlamak, okul hayatını daha verimli ve keyifli bir hale getirir.",
+  "sorular": [
+    {
+      "soru": "Ayse likes watching online tutorials to learn English, but she finds reading long articles boring. Which statement describes Ayse?",
+      "secenekler": {
+        "a": "She prefers visual learning technologies.",
+        "b": "She enjoys reading historical books.",
+        "c": "She likes listening to long lectures."
+      },
+      "dogru": "a",
+      "median_time_s": 45,
+      "ipucu": "Odak noktası Ayşe'nin dijital içeriklere (online tutorials) olan tercihidir.",
+      "id": "s08.ingilizce.u02.k08.orta.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.2.R3)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Teacher: 'We will use a mobile app to practice our vocabulary today.' Selin: 'That is great! I learn faster when there is an interactive activity.' What is Selin's preference?",
+      "secenekler": {
+        "a": "She prefers passive learning.",
+        "b": "She prefers traditional lecture methods.",
+        "c": "She enjoys technology-based learning."
+      },
+      "dogru": "c",
+      "median_time_s": 40,
+      "ipucu": "Selin'in bir mobil uygulamayı (technology) tercih etme nedenine odaklan.",
+      "id": "s08.ingilizce.u02.k08.orta.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.2.R3)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Ali: 'I love group projects where we create posters because I can express my ideas visually.' What can we say about Ali?",
+      "secenekler": {
+        "a": "He prefers working alone.",
+        "b": "He is a visual learner who likes collaborative tasks.",
+        "c": "He dislikes artistic activities."
+      },
+      "dogru": "b",
+      "median_time_s": 50,
+      "ipucu": "Ali'nin poster yapma (görsel) ve grup projesi (işbirlikçi) tercihlerini analiz et.",
+      "id": "s08.ingilizce.u02.k08.orta.3",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.2.R3)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Which activity is an example of a digital learning technology?",
+      "secenekler": {
+        "a": "Using an interactive language app.",
+        "b": "Sitting in the library.",
+        "c": "Running in the garden."
+      },
+      "dogru": "a",
+      "median_time_s": 20,
+      "ipucu": "Teknoloji terimini hangi seçenek karşılar?",
+      "id": "s08.ingilizce.u02.k08.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.2.R3)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "If a student likes drawing pictures to remember new words, what is their learning preference?",
+      "secenekler": {
+        "a": "Auditory learning.",
+        "b": "Visual learning.",
+        "c": "Kinesthetic learning."
+      },
+      "dogru": "b",
+      "median_time_s": 25,
+      "ipucu": "Resim çizmek gözle görülen (visual) bir süreçtir.",
+      "id": "s08.ingilizce.u02.k08.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.2.R3)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.ingilizce.u02.k08",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T01:54:13.235828+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: ENG.8.2.R3)",
+  "video": null
+}

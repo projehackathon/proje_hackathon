@@ -1,0 +1,84 @@
+{
+  "ozet": "Üslü ifadeler, bir sayının kendisiyle kaç defa çarpılacağını gösteren matematiksel bir kısaltmadır. Taban, tekrarlanan sayıyı; üs ise bu sayının kaç kez yan yana yazılıp çarpılacağını belirtir. Örneğin 2 üzeri 3 ifadesi, 2x2x2 şeklinde üç adet ikinin çarpımı olarak yazılır ve sonuç 8'dir. İşlem yaparken tabanlar aynıysa üsler toplanır veya çıkarılır, ancak üslerin çarpılması gibi hatalar sıklıkla yapılmaktadır. Negatif sayıların çift kuvvetlerinin pozitif, tek kuvvetlerinin ise negatif olduğu unutulmamalıdır. Doğru bir sonuç için işaret kurallarına ve işlem önceliğine dikkat etmek gerekir.",
+  "sorular": [
+    {
+      "soru": "Bir kütüphanede her rafta 3 üzeri 4 tane kitap bulunmaktadır. Bu kütüphanede 3 üzeri 3 raf olduğuna göre, toplam kitap sayısını veren ifade nedir?",
+      "secenekler": {
+        "a": "3 üzeri 7",
+        "b": "3 üzeri 12",
+        "c": "9 üzeri 7"
+      },
+      "dogru": "a",
+      "median_time_s": 45,
+      "ipucu": "Tabanlar aynıyken çarpma işleminde üsler toplanır.",
+      "id": "s08.matematik.u01.k01.orta.1",
+      "kaynak": "YZ taslağı (kazanım: MAT.8.1.1)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir mikroskop altında incelenen bakteri sayısı her saat 2 katına çıkmaktadır. Başlangıçta 2 üzeri 5 tane bakteri olduğuna göre, 4 saat sonraki bakteri sayısı kaçtır?",
+      "secenekler": {
+        "a": "2 üzeri 7",
+        "b": "2 üzeri 8",
+        "c": "2 üzeri 9"
+      },
+      "dogru": "c",
+      "median_time_s": 60,
+      "ipucu": "Her saat 2 ile çarpmak, 2 üzeri 1 ile çarpmak demektir.",
+      "id": "s08.matematik.u01.k01.orta.2",
+      "kaynak": "YZ taslağı (kazanım: MAT.8.1.1)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "5 üzeri 6 metre uzunluğundaki bir kumaş, 5 üzeri 3 metrelik parçalara ayrılırsa toplam kaç parça elde edilir?",
+      "secenekler": {
+        "a": "5 üzeri 2",
+        "b": "5 üzeri 3",
+        "c": "5 üzeri 9"
+      },
+      "dogru": "b",
+      "median_time_s": 50,
+      "ipucu": "Bölme işleminde tabanlar aynıysa üsler birbirinden çıkarılır.",
+      "id": "s08.matematik.u01.k01.orta.3",
+      "kaynak": "YZ taslağı (kazanım: MAT.8.1.1)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "4 üzeri 2 ifadesinin değeri kaçtır?",
+      "secenekler": {
+        "a": "8",
+        "b": "16",
+        "c": "24"
+      },
+      "dogru": "b",
+      "median_time_s": 20,
+      "ipucu": "4 sayısını kendisiyle bir kez daha çarp.",
+      "id": "s08.matematik.u01.k01.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: MAT.8.1.1)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "10 üzeri 3 ifadesi hangi sayıya eşittir?",
+      "secenekler": {
+        "a": "30",
+        "b": "100",
+        "c": "1000"
+      },
+      "dogru": "c",
+      "median_time_s": 15,
+      "ipucu": "1'in yanına üs kadar sıfır ekle.",
+      "id": "s08.matematik.u01.k01.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: MAT.8.1.1)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.matematik.u01.k01",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:13:04.428659+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: MAT.8.1.1)",
+  "video": null
+}

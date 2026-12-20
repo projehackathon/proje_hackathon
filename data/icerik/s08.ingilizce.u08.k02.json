@@ -1,0 +1,84 @@
+{
+  "ozet": "Gelecekteki ulaşım sistemleri, teknolojinin gelişimiyle birlikte dünyamızı tamamen değiştirmeye hazırlanıyor. Bu süreçte en dikkat çeken gelişmeler, sürücüsüz arabalar ve uçan araçlar gibi hayatımızı kolaylaştıracak yeniliklerdir. Örneğin, trafikte beklemek yerine otonom araçlar sayesinde gitmek istediğimiz yere daha hızlı ve güvenli ulaşabileceğiz. Uçan arabalar ise artık sadece bilim kurgu filmlerinde değil, yakın gelecekte şehir hayatının bir parçası haline gelebilir. Ancak unutulmamalıdır ki, tüm bu araçlar geliştirilirken çevreye duyarlı enerji kaynakları kullanmak temel önceliğimiz olmalıdır. Birçok kişi ulaşımın tamamen yok olacağını düşünse de, aslında ulaşım yöntemlerimiz sadece daha akıllı ve verimli hale dönüşmektedir. Bu teknolojileri anlamak, gelecekteki yaşam tarzımıza şimdiden uyum sağlamamıza yardımcı olacaktır.",
+  "sorular": [
+    {
+      "soru": "Gelecekte sürücüsüz araçların şehir içi ulaşımda yaygınlaşmasıyla birlikte insanlar için hangi değişimlerin gerçekleşmesi beklenir?",
+      "secenekler": {
+        "a": "İnsanlar ulaşım için daha fazla zaman harcamak zorunda kalır.",
+        "b": "Trafik kazaları azalır ve yollardaki verimlilik artar.",
+        "c": "Bireysel otomobillerin kullanımı tamamen yasaklanır."
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Sürücüsüz araçların hatasız sürüş prensibine ve trafik akışına katkısını düşün.",
+      "id": "s08.ingilizce.u08.k02.orta.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.8.L2)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Uçan araçların günlük hayata entegrasyonu hakkında aşağıdakilerden hangisi en mantıklı sonuçtur?",
+      "secenekler": {
+        "a": "Şehirler arası yolların önemi tamamen ortadan kalkar.",
+        "b": "İnsanlar işe gitmek için artık yürüyüş yapmayı bırakır.",
+        "c": "Dikey ulaşım sayesinde şehir trafiği havaya taşınarak rahatlar."
+      },
+      "dogru": "c",
+      "median_time_s": 40,
+      "ipucu": "Uçan araçların zemindeki trafiği nasıl azaltabileceğini hayal et.",
+      "id": "s08.ingilizce.u08.k02.orta.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.8.L2)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Gelecekteki ulaşım teknolojileri ile ilgili hangisi doğru bir çıkarımdır?",
+      "secenekler": {
+        "a": "Sadece yüksek hızlı trenler gelişmiş ulaşım kabul edilir.",
+        "b": "Teknoloji, ulaşım süresini kısaltırken enerji verimliliğine odaklanır.",
+        "c": "Gelecekteki araçların hiçbirinde yapay zeka kullanılmayacaktır."
+      },
+      "dogru": "b",
+      "median_time_s": 35,
+      "ipucu": "Gelecek vizyonunda hem hız hem de çevreci sürdürülebilirlik önemlidir.",
+      "id": "s08.ingilizce.u08.k02.orta.3",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.8.L2)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Kendi kendini sürebilen araçlara İngilizce olarak ne denir?",
+      "secenekler": {
+        "a": "Self-driving cars",
+        "b": "Flying vehicles",
+        "c": "Traditional bikes"
+      },
+      "dogru": "a",
+      "median_time_s": 15,
+      "ipucu": "Kendi kendine giden anlamındaki ifadeye odaklan.",
+      "id": "s08.ingilizce.u08.k02.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.8.L2)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Gelecekte ulaşımı hızlandırması beklenen, gökyüzünde hareket eden araçlara ne denir?",
+      "secenekler": {
+        "a": "Autonomous buses",
+        "b": "Flying vehicles",
+        "c": "Smart ships"
+      },
+      "dogru": "b",
+      "median_time_s": 15,
+      "ipucu": "Uçan kelimesinin karşılığını düşün.",
+      "id": "s08.ingilizce.u08.k02.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.8.L2)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.ingilizce.u08.k02",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:08:15.813951+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: ENG.8.8.L2)",
+  "video": null
+}

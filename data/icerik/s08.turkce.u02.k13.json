@@ -1,0 +1,84 @@
+{
+  "ozet": "Vatan sevgisi, bir insanın üzerinde doğup büyüdüğü, kültürel değerlerini paylaştığı ve aidiyet hissettiği topraklara duyduğu derin bağlılıktır. Metinlerde vatan sevgisi konusu işlenirken, yazarın doğrudan kurduğu cümlelerin ötesine geçerek duyguları anlamlandırmak gerekir. Örneğin, bir yazarın 'bayrağın gölgesinde huzur bulmak' ifadesini kullanması, sadece fiziksel bir durumu değil, ulusal birlik ve güven duygusunu temsil eder. Basit çıkarım yaparken, yazarın örtülü anlamlarını günlük hayattaki gözlemlerimizle harmanlamalıyız. Çoğu öğrenci metni yüzeysel okuyarak sadece metinde geçen sözcükleri tekrarlar. Oysa derin anlam, satır aralarındaki 'neden ve sonuç' ilişkilerini kavrayarak ortaya çıkar. Metnin bütününe odaklanarak yazarın vermek istediği mesajı kendi kelimelerimizle yorumlamak en sağlıklı yöntemdir.",
+  "sorular": [
+    {
+      "soru": "Bir şair, 'Vatanı sevmek, toprağına bir fidan dikip onun gölgesinde gelecek nesilleri hayal etmektir' diyor. Bu cümleyle vurgulanmak istenen temel düşünce nedir?",
+      "secenekler": {
+        "a": "Sadece bitki yetiştirmenin önemi",
+        "b": "Vatan sevgisinin süreklilik ve sorumluluk gerektirmesi",
+        "c": "Fidan dikmenin fiziksel bir aktivite olması"
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Cümledeki 'gelecek nesiller' ifadesi, vatan sevgisinin zamana yayılan bir görev olduğunu gösterir.",
+      "id": "s08.turkce.u02.k13.orta.1",
+      "kaynak": "YZ taslağı (kazanım: T.O.8.7)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Yazar, 'Tarih, bu toprakların tapusudur' derken neyi kastetmiş olabilir?",
+      "secenekler": {
+        "a": "Tarihi belgelerin çok değerli olduğunu",
+        "b": "Geçmişin, bugünkü toprakların kime ait olduğunu kanıtladığını",
+        "c": "Eski binaların tapu dairesinde kayıtlı olduğunu"
+      },
+      "dogru": "b",
+      "median_time_s": 50,
+      "ipucu": "Tapu, bir yerin yasal sahibi olduğumuzu gösteren belgedir; tarih ise bu sahipliğin kökenini anlatır.",
+      "id": "s08.turkce.u02.k13.orta.2",
+      "kaynak": "YZ taslağı (kazanım: T.O.8.7)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir metinde 'Vatanı sevmek için devasa işler yapmak gerekmez, bazen bir sokağı temiz tutmak yeterlidir' deniliyor. Bu görüşten yola çıkarak hangisi söylenebilir?",
+      "secenekler": {
+        "a": "Küçük ve samimi davranışlar vatan sevgisinin bir parçasıdır",
+        "b": "Sadece büyük başarılar vatan sevgisini kanıtlar",
+        "c": "Temizlik yapmak devletin görevidir"
+      },
+      "dogru": "a",
+      "median_time_s": 40,
+      "ipucu": "Yazar, büyük eylemler yerine günlük yaşamdaki küçük davranışların önemine dikkat çekiyor.",
+      "id": "s08.turkce.u02.k13.orta.3",
+      "kaynak": "YZ taslağı (kazanım: T.O.8.7)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Vatan sevgisini en iyi anlatan kavram hangisidir?",
+      "secenekler": {
+        "a": "Aidiyet",
+        "b": "Yabancılık",
+        "c": "Bireysellik"
+      },
+      "dogru": "a",
+      "median_time_s": 20,
+      "ipucu": "Aidiyet, bir yere ait hissetmektir.",
+      "id": "s08.turkce.u02.k13.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: T.O.8.7)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Vatan sevgisi olan biri aşağıdakilerden hangisini yapmaz?",
+      "secenekler": {
+        "a": "Çevresini güzelleştirmeyi",
+        "b": "Ortak değerlere zarar vermeyi",
+        "c": "Bayrağına saygı duymayı"
+      },
+      "dogru": "b",
+      "median_time_s": 20,
+      "ipucu": "Vatanını seven kişi, ona zarar verecek davranışlardan kaçınır.",
+      "id": "s08.turkce.u02.k13.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: T.O.8.7)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.turkce.u02.k13",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:26:04.776782+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: T.O.8.7)",
+  "video": null
+}

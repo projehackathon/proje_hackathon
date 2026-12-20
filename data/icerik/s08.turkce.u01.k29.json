@@ -1,0 +1,84 @@
+{
+  "ozet": "Yazılı üretimde tahminleme, bir metni okurken veya yazarken olayların akışını, karakterlerin davranışlarını ya da sonuçları önceden sezme yeteneğidir. Örneğin, arkadaşınıza yazdığınız bir mektupta, onun bir sonraki cümlede nasıl tepki vereceğini düşünerek yazıya yön vermek etkileşim kalitesini artırır. Bu yöntem sayesinde, metnin bütünüyle uyumlu, akıcı ve anlamlı bir kurgu oluşturmanız kolaylaşır. Birçok öğrenci, tahminleme yaparken sadece kendi hayal gücüne odaklanıp metnin ipuçlarını görmezden gelir. Oysa başarılı bir tahmin, metinde verilen olay örgüsü ve karakter özellikleri gibi somut verilere dayanmalıdır. Tahminlerinizi kontrol ederek yazıyı düzenlemek, hem kendinizi ifade etmenizi güçlendirir hem de okuyucuyla aranızdaki bağı kuvvetlendirir.",
+  "sorular": [
+    {
+      "soru": "Bir arkadaşınızın size gönderdiği mesajda 'Bugün çok garip şeyler oldu, kimseyle konuşmak istemiyorum' yazdığını varsayalım. Sizce arkadaşınızın mesajına yazacağınız hangisi, tahminleme becerisini kullanarak yazılmış en empatik yanıt olur?",
+      "secenekler": {
+        "a": "Neden böyle olduğunu anlamadım, bana detaylıca anlatır mısın?",
+        "b": "Anlaşılan kötü bir gün geçirmişsin, biraz yalnız kalman gerekirse ben buradayım.",
+        "c": "Dün çok mutluydun, bugün ne değişti de böyle oldun?"
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Arkadaşınızın o anki ruh halini ve beklentisini önceden tahmin etmeye çalışın.",
+      "id": "s08.turkce.u01.k29.orta.1",
+      "kaynak": "YZ taslağı (kazanım: T.Y.8.6)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Hikaye yazarken 'Kahramanımız odasından çıktı ve gökyüzüne bakarak derin bir iç çekti' cümlesini kullandınız. Bu cümlenin devamında metnin akışı için en mantıklı tahmin hangisidir?",
+      "secenekler": {
+        "a": "Karnı çok aç olduğu için hızla yemek yemeye gitti.",
+        "b": "Hava kararmaya başladığı ve yapılacak işi yetişmeyeceği için endişelendi.",
+        "c": "Yeni aldığı ayakkabılarının rengini çok beğendi."
+      },
+      "dogru": "b",
+      "median_time_s": 40,
+      "ipucu": "Kahramanın iç çekme eylemi genellikle bir sıkıntı veya hüzün belirtisidir.",
+      "id": "s08.turkce.u01.k29.orta.2",
+      "kaynak": "YZ taslağı (kazanım: T.Y.8.6)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir mektup yazarken, karşı tarafın vereceği olası tepkileri tahmin etmek yazım dilimizi nasıl etkiler?",
+      "secenekler": {
+        "a": "Yazıyı daha karmaşık ve anlaşılmaz kılar.",
+        "b": "Sadece mektubun uzunluğunu artırır.",
+        "c": "Okuyucunun duygularına hitap etmeyi ve iletişimi güçlendirmeyi sağlar."
+      },
+      "dogru": "c",
+      "median_time_s": 35,
+      "ipucu": "Etkili iletişim, karşı tarafın ne hissedeceğini öngörmekle başlar.",
+      "id": "s08.turkce.u01.k29.orta.3",
+      "kaynak": "YZ taslağı (kazanım: T.Y.8.6)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Yazılı üretimde 'tahminleme' nedir?",
+      "secenekler": {
+        "a": "Okunan metindeki bilgileri aynen ezberlemektir.",
+        "b": "Metin içerisindeki ipuçlarını kullanarak olayların nasıl gelişeceğini sezmektir.",
+        "c": "Sadece yazım kurallarına uygun cümleler kurmaktır."
+      },
+      "dogru": "b",
+      "median_time_s": 20,
+      "ipucu": "Gelecek hakkında bir fikir yürütmeyi düşünün.",
+      "id": "s08.turkce.u01.k29.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: T.Y.8.6)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Aşağıdakilerden hangisi bir tahminleme örneğidir?",
+      "secenekler": {
+        "a": "Hava bulutlu olduğu için yağmur yağacağını düşünmek.",
+        "b": "Dün ne yediğini bir arkadaşına anlatmak.",
+        "c": "Ders kitabındaki metni sesli bir şekilde okumak."
+      },
+      "dogru": "a",
+      "median_time_s": 20,
+      "ipucu": "Bir durumun sonucunu önceden öngörmek.",
+      "id": "s08.turkce.u01.k29.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: T.Y.8.6)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.turkce.u01.k29",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:24:13.113196+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: T.Y.8.6)",
+  "video": null
+}

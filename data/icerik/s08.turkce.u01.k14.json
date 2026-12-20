@@ -1,0 +1,84 @@
+{
+  "ozet": "Metnin derin anlamını belirlemek, yazarın doğrudan söylemediği ancak okuyucunun ipuçlarını birleştirerek fark etmesini beklediği gizli mesajları çözmektir. Bu süreçte sadece kelimelerin gerçek anlamlarına değil, satır aralarında saklı olan duygulara ve niyetlere odaklanırız. Örneğin, \"Ayşe çantasını alıp hızlıca kapıya yöneldi.\" cümlesinden Ayşe'nin acelesi olduğunu veya bir yerden ayrılmak istediğini çıkarabiliriz. Sık yapılan en büyük yanlış ise, metindeki tüm detayları göz ardı edip sadece ilk cümleden büyük bir sonuca varmaya çalışmaktır. Gerçek anlamı bulmak için metnin bütünündeki tutarlı kanıtları bir araya getirmeliyiz. Böylece yazarın anlatmak istediği asıl düşünceye ulaşabiliriz.",
+  "sorular": [
+    {
+      "soru": "Bir arkadaşınızın size \"Bugün dışarı çıkmasak daha iyi olacak, hava oldukça gri görünüyor.\" demesi, aslında neyi ifade etmektedir?",
+      "secenekler": {
+        "a": "Havanın çok parlak olduğunu.",
+        "b": "Arkadaşının dışarı çıkmak istemediğini.",
+        "c": "Hava durumunu rapor ettiğini."
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Gri hava vurgusu, dışarı çıkmamak için öne sürülen bir bahanedir.",
+      "id": "s08.turkce.u01.k14.orta.1",
+      "kaynak": "YZ taslağı (kazanım: T.O.8.7)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Yazar bir karakter için \"Sınav sonuçları açıklandığında kağıdına bakıp sessizce pencereye doğru yürüdü.\" diyorsa bu karakter hakkında ne söylenebilir?",
+      "secenekler": {
+        "a": "Sonucun onu hayal kırıklığına uğrattığı.",
+        "b": "Pencereden dışarıyı izlemeyi sevdiği.",
+        "c": "Sınav sonucundan çok memnun kaldığı."
+      },
+      "dogru": "a",
+      "median_time_s": 50,
+      "ipucu": "Sessizce uzaklaşmak, genelde üzüntü veya düşünceli bir ruh halini yansıtır.",
+      "id": "s08.turkce.u01.k14.orta.2",
+      "kaynak": "YZ taslağı (kazanım: T.O.8.7)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Okul koridorunda arkadaşına selam veren birinin, arkadaşı görmezden gelince omuz silkip yoluna devam etmesi neyi gösterir?",
+      "secenekler": {
+        "a": "Kişinin arkadaşına çok kızdığını.",
+        "b": "Kişinin durumu önemsemediğini veya olgunlukla karşıladığını.",
+        "c": "Kişinin arkadaşının onu görmediğini bildiğini."
+      },
+      "dogru": "b",
+      "median_time_s": 60,
+      "ipucu": "Omuz silkme hareketi genellikle bir durumu önemsememek veya geçiştirmek için kullanılır.",
+      "id": "s08.turkce.u01.k14.orta.3",
+      "kaynak": "YZ taslağı (kazanım: T.O.8.7)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Metnin satır aralarındaki gizli mesajları bulmaya ne denir?",
+      "secenekler": {
+        "a": "Derin anlamı belirleme.",
+        "b": "Kelime ezberleme.",
+        "c": "Metni kopyalama."
+      },
+      "dogru": "a",
+      "median_time_s": 20,
+      "ipucu": "Metnin yüzeysel değil, alt katmanındaki anlamı bulmaktan bahsediyoruz.",
+      "id": "s08.turkce.u01.k14.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: T.O.8.7)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Birinin \"Gözleri parlıyordu.\" demesi, o kişinin hangi duyguyu yaşadığının bir kanıtı olabilir?",
+      "secenekler": {
+        "a": "Üzüntü.",
+        "b": "Mutluluk.",
+        "c": "Korku."
+      },
+      "dogru": "b",
+      "median_time_s": 25,
+      "ipucu": "Parlayan gözler genellikle sevinçli anlarda betimlenir.",
+      "id": "s08.turkce.u01.k14.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: T.O.8.7)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.turkce.u01.k14",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:22:17.136476+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: T.O.8.7)",
+  "video": null
+}

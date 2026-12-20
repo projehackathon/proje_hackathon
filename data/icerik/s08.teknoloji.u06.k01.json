@@ -1,0 +1,84 @@
+{
+  "ozet": "Ulaşım teknolojileri, insanların ve yüklerin bir yerden bir yere en hızlı ve güvenli şekilde taşınmasını sağlayan araçların geliştirilmesidir. Bir ulaşım aracı tasarlanırken aerodinamik yapı, yakıt verimliliği, güvenlik sistemleri ve çevre dostu malzemelerin seçimi gibi temel prensipler esas alınır. Örneğin, yüksek hızlı trenler hava direncini azaltmak için sivri burunlu ve pürüzsüz yüzeyli tasarlanır, bu da daha az enerji harcanmasını sağlar. Tasarım sürecinde sadece dış görünüme odaklanıp teknik gereksinimleri ihmal etmek en sık yapılan yanlışlardan biridir. İyi bir tasarım; hız, konfor ve güvenliği bir arada sunan mühendislik çözümleri bütünüdür. Bu ilkeleri doğru uygulamak, ulaşım teknolojilerinin gelecekte daha sürdürülebilir olmasına imkan tanır.",
+  "sorular": [
+    {
+      "soru": "Bir mühendis, sürtünmeyi en aza indirmek için aracın gövdesini damla şekline yakın bir formda tasarlamıştır. Bu tasarımın temel amacı nedir?",
+      "secenekler": {
+        "a": "Aracın daha şık görünmesini sağlamak",
+        "b": "Hava direncini düşürerek enerji tasarrufu yapmak",
+        "c": "Aracın iç hacmini genişletmek"
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Aerodinamik yapı hız ve enerji verimliliğiyle doğrudan ilgilidir.",
+      "id": "s08.teknoloji.u06.k01.orta.1",
+      "kaynak": "YZ taslağı (kazanım: TT.8.6.1)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Gelişmiş bir şehir içi otobüs tasarımında engelli rampası ve alçak taban özelliği bulunması, ulaşım teknolojilerinin hangi temel prensibiyle doğrudan ilişkilidir?",
+      "secenekler": {
+        "a": "Kullanıcı odaklı erişilebilirlik",
+        "b": "Maksimum hız kapasitesi",
+        "c": "Motor gücünün artırılması"
+      },
+      "dogru": "a",
+      "median_time_s": 40,
+      "ipucu": "Tasarım herkes için uygun olmalıdır.",
+      "id": "s08.teknoloji.u06.k01.orta.2",
+      "kaynak": "YZ taslağı (kazanım: TT.8.6.1)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Elektrikli araçlarda bataryaların aracın tabanına yerleştirilmesi, hem ağırlık merkezini düşürerek dengeyi sağlar hem de bagaj hacmini artırır. Bu durum tasarımın hangi yönünü gösterir?",
+      "secenekler": {
+        "a": "Sadece estetik kaygıların gözetildiğini",
+        "b": "Fonksiyonellik ve mühendislik uyumunu",
+        "c": "Üretim maliyetlerinin düşük tutulduğunu"
+      },
+      "dogru": "b",
+      "median_time_s": 50,
+      "ipucu": "Bu yerleşim hem güvenlik hem de kullanım alanı açısından bir çözümdür.",
+      "id": "s08.teknoloji.u06.k01.orta.3",
+      "kaynak": "YZ taslağı (kazanım: TT.8.6.1)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Ulaşım araçları tasarlanırken aşağıdakilerden hangisi dikkate alınması gereken temel prensiplerden biridir?",
+      "secenekler": {
+        "a": "Sadece aracın rengi",
+        "b": "Güvenlik ve verimlilik",
+        "c": "Üretim hızı"
+      },
+      "dogru": "b",
+      "median_time_s": 20,
+      "ipucu": "Bir taşıtın yolda güvenli olması en önemli kriterdir.",
+      "id": "s08.teknoloji.u06.k01.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: TT.8.6.1)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Ulaşım teknolojilerinde aracın hava akışına karşı gösterdiği direnci en aza indiren tasarıma ne denir?",
+      "secenekler": {
+        "a": "Aerodinamik",
+        "b": "Hibrit",
+        "c": "Mekanik"
+      },
+      "dogru": "a",
+      "median_time_s": 15,
+      "ipucu": "Hava direncini azaltmakla ilgili teknik bir terimdir.",
+      "id": "s08.teknoloji.u06.k01.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: TT.8.6.1)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.teknoloji.u06.k01",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:21:03.736196+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: TT.8.6.1)",
+  "video": null
+}

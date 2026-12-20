@@ -1,0 +1,84 @@
+{
+  "ozet": "Sınav kaygısı, bir sınava hazırlanırken veya sınav anında yaşanabilen, kişinin performansını etkileyebilecek yoğun duygusal tepkilerdir. Örneğin, bir öğrencinin sınav yaklaştıkça kalbinin hızla çarpması veya bildiklerini unutacakmış gibi hissetmesi bu duruma örnektir. Bu duygular aslında vücudumuzun bizi uyarma şeklidir. Ancak en sık yapılan yanlış, bu duyguları tamamen yok etmeye çalışmak veya onları başarısızlığın bir işareti olarak görmektir. Oysa önemli olan bu duyguları tanımak ve onları yönetmeyi öğrenmektir. Duygularını kabul eden öğrenciler, sınav esnasında daha odaklanmış kalabilirler. Bu süreçte kendine güven duymak ve duygularını ifade etmek, sınav başarısını olumlu yönde etkiler.",
+  "sorular": [
+    {
+      "soru": "Sınav sabahı elindeki kalemi düşüren bir öğrenci, 'Her şey ters gidiyor, kesin başarısız olacağım' diye düşünerek paniğe kapılmıştır. Bu öğrencinin yaşadığı duygusal durumu en iyi ne tanımlar?",
+      "secenekler": {
+        "a": "Sınavın içeriğine dair akademik bir eksiklik.",
+        "b": "Olaylara yönelik felaketleştirici bir yorumlama ve sınav kaygısı.",
+        "c": "Sınav ortamının fiziksel koşullarına uyum sağlama çabası."
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Öğrencinin küçük bir aksilikten büyük bir olumsuzluk sonucu çıkarmasına odaklan.",
+      "id": "s08.rehberlik.u03.k04.orta.1",
+      "kaynak": "YZ taslağı (kazanım: kod yok)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir deneme sınavında arka arkaya çözemediği sorularla karşılaşan Ayşe, derin bir nefes alıp 'Şu an kendimi stresli hissediyorum ama bu soruları geçip yapabildiklerime odaklanmalıyım' der. Ayşe'nin bu tutumu hakkında ne söylenebilir?",
+      "secenekler": {
+        "a": "Duygularını fark edip yönetmek için yapıcı bir yaklaşım sergilemiştir.",
+        "b": "Sınavdaki başarısızlığını kabullenerek süreci tamamen bırakmıştır.",
+        "c": "Stresini göz ardı ederek sınav sonuçlarını önemsemediğini göstermiştir."
+      },
+      "dogru": "a",
+      "median_time_s": 40,
+      "ipucu": "Duyguyu bastırmak yerine onu anlamlandırıp harekete geçmeye dikkat et.",
+      "id": "s08.rehberlik.u03.k04.orta.2",
+      "kaynak": "YZ taslağı (kazanım: kod yok)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Ali, LGS'ye hazırlanırken sınavın kendisini çok korkuttuğunu fark eder ve öğretmenine 'Sınavı düşündükçe geleceğimle ilgili endişelerim artıyor' der. Ali'nin yaşadığı bu duygu durumuyla başa çıkması için atması gereken ilk adım nedir?",
+      "secenekler": {
+        "a": "Korku duygusunu tamamen bastırarak hiç stres yapmamaya çalışmak.",
+        "b": "Duygularını açıkça ifade ederek bu durumun doğal olduğunu kabullenmek.",
+        "c": "Sınavı tamamen hayatının merkezine alarak çalışmayı asla bırakmamak."
+      },
+      "dogru": "b",
+      "median_time_s": 35,
+      "ipucu": "Duyguları yönetmenin ilk adımı onları tanımlamak ve kabul etmektir.",
+      "id": "s08.rehberlik.u03.k04.orta.3",
+      "kaynak": "YZ taslağı (kazanım: kod yok)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Sınav anında hissedilen heyecan, çarpıntı ve endişe gibi duyguların genel adı nedir?",
+      "secenekler": {
+        "a": "Sınav kaygısı",
+        "b": "Başarı motivasyonu",
+        "c": "Akademik özgüven"
+      },
+      "dogru": "a",
+      "median_time_s": 20,
+      "ipucu": "Sınavla ilgili yaşanan stresli durumlara ne denir?",
+      "id": "s08.rehberlik.u03.k04.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: kod yok)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Sınavdan önce 'Elimden geleni yaptım, heyecanlanmam çok doğal' diye düşünen bir öğrenci hangi duygu yönetimi becerisini kullanmaktadır?",
+      "secenekler": {
+        "a": "Duygularını görmezden gelme",
+        "b": "Duygularını tanıma ve olumlu kabul etme",
+        "c": "Duygularını başkalarına yansıtma"
+      },
+      "dogru": "b",
+      "median_time_s": 25,
+      "ipucu": "Öğrenci yaşadığı durumun doğal olduğunu kabul ediyor.",
+      "id": "s08.rehberlik.u03.k04.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: kod yok)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.rehberlik.u03.k04",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:18:17.227712+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: kod yok)",
+  "video": null
+}

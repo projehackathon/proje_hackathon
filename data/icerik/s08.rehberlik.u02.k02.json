@@ -1,0 +1,84 @@
+{
+  "ozet": "Kariyer gelişimi sürecinde ilgi ve yetenekler, bireyin gelecekteki başarısını belirleyen temel pusulalardır. İlgi, yaparken keyif aldığınız ve merak duyduğunuz alanları temsil ederken; yetenek, bir işi yapmadaki doğal becerinizdir. Örneğin; resim çizmeyi çok seviyorsanız ilginizi, renkleri ve formları hızlıca kurgulayıp ortaya güzel bir iş çıkarıyorsanız yeteneğinizi kullanıyorsunuz demektir. Okul içi veya dışı etkinliklere katılırken, sadece arkadaşlarınızın seçtiği veya popüler olan alanlara yönelmek yerine kendinizi tanımaya vakit ayırmalısınız. En sık yapılan yanlışlardan biri, başkalarını mutlu etmek veya modaya uymak için aslında hiç hoşlanmadığınız veya zorlandığınız alanlarda ısrar etmektir. Kendi potansiyelinizin farkına vararak seçim yapmak, kariyer yolculuğunuzun en sağlıklı başlangıcıdır.",
+  "sorular": [
+    {
+      "soru": "Ayşe okul tiyatrosuna yazılmak istiyor ancak utangaç olduğu için reddedilmekten korkuyor. Sahne arkasındaki dekor tasarımında ise çok daha huzurlu ve başarılı olacağını biliyor. Ayşe'nin bu süreçte karar verirken önceliği ne olmalıdır?",
+      "secenekler": {
+        "a": "Arkadaşlarının en çok tercih ettiği alanı seçmek.",
+        "b": "İlgi ve yeteneklerinin örtüştüğü alanı belirlemek.",
+        "c": "En popüler olan etkinliğe katılarak çevre edinmek."
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Kişinin hem nerede mutlu olduğunu hem de nerede başarılı olduğunu bilmesi önemlidir.",
+      "id": "s08.rehberlik.u02.k02.orta.1",
+      "kaynak": "YZ taslağı (kazanım: kod yok)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir öğrenci, matematik yeteneğinin çok yüksek olmasına rağmen arkadaşları futbol takımında diye kendi isteği dışında takıma giriyor. Bir süre sonra hem derslerinde hem de antrenmanlarda mutsuz oluyor. Bu öğrenci nerede hata yapmıştır?",
+      "secenekler": {
+        "a": "Futbol takımının antrenman saatleri çok yoğun olduğu için.",
+        "b": "Yetenek ve ilgi alanlarını sosyal baskıya kurban ettiği için.",
+        "c": "Matematik çalışmaya yeterince vakit ayırmadığı için."
+      },
+      "dogru": "b",
+      "median_time_s": 50,
+      "ipucu": "Kariyer seçimlerinde başkalarının isteği değil, kendi potansiyeliniz temel alınmalıdır.",
+      "id": "s08.rehberlik.u02.k02.orta.2",
+      "kaynak": "YZ taslağı (kazanım: kod yok)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Kerem kodlama yapmayı çok seviyor ancak ailesi onun sporla ilgilenmesini istiyor. Kerem, okul sonrası bir kursa gidecekse hangisini tercih ederse kariyer gelişimi açısından daha tutarlı bir adım atmış olur?",
+      "secenekler": {
+        "a": "İlgi duyduğu yazılım ve teknoloji kulübünü.",
+        "b": "Ailesinin popüler bulduğu basketbol kursunu.",
+        "c": "Okulun en çok başvuru alan müzik topluluğunu."
+      },
+      "dogru": "a",
+      "median_time_s": 40,
+      "ipucu": "Birey kendi ilgi alanlarına yönelik çalışmalar yaparsa, o alandaki yetkinliğini daha hızlı artırır.",
+      "id": "s08.rehberlik.u02.k02.orta.3",
+      "kaynak": "YZ taslağı (kazanım: kod yok)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Bir insanın yaparken en çok keyif aldığı ve merak duyduğu alana ne denir?",
+      "secenekler": {
+        "a": "Yetenek",
+        "b": "İlgi",
+        "c": "Sosyal çevre"
+      },
+      "dogru": "b",
+      "median_time_s": 20,
+      "ipucu": "Keyif almak ve merak etmek kelimeleri bu kavramla doğrudan ilişkilidir.",
+      "id": "s08.rehberlik.u02.k02.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: kod yok)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Etkinlik seçimi yaparken öncelikle aşağıdakilerden hangisini dikkate almalıyız?",
+      "secenekler": {
+        "a": "Kendi ilgi ve yeteneklerimizi",
+        "b": "En yakın arkadaşımızın tercihini",
+        "c": "Okulun popüler olan etkinliklerini"
+      },
+      "dogru": "a",
+      "median_time_s": 20,
+      "ipucu": "Kendini tanımak kariyer basamaklarının ilkidir.",
+      "id": "s08.rehberlik.u02.k02.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: kod yok)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.rehberlik.u02.k02",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:17:16.546895+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: kod yok)",
+  "video": null
+}

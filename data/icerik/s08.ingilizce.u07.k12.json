@@ -1,0 +1,84 @@
+{
+  "ozet": "Doğa yaşamı ve küresel sorunlar, çevremizdeki dengelerin nasıl değiştiğini anlamamızı sağlar. Doğal afetler, sadece çevremizi değil hayvanların yaşam alanlarını ve insanların düzenini de derinden etkileyen süreçlerdir. Örneğin, şiddetli bir orman yangını hem ağaçların yok olmasına hem de birçok canlının yuvasını kaybetmesine yol açar. Bu süreçleri anlatırken pasif yapılar ve sebep-sonuç bağlaçları kullanmak yazımızı daha profesyonel kılar. Birçok öğrenci doğal afetleri anlatırken sadece olayın kendisine odaklanır ve uzun vadeli sonuçlarını göz ardı eder. Yazma aşamasında, 'çevre kirliliği' ve 'doğal afet' arasındaki farkı netleştirmek, anlatımınızı güçlendirecektir. Doğayı korumak için attığımız her küçük adım, küresel sorunların çözümüne büyük katkı sağlar.",
+  "sorular": [
+    {
+      "soru": "Read the text: 'Global warming causes icebergs to melt, which leads to a significant loss of habitat for polar bears.' Based on this, which of the following is a direct consequence of global warming on nature?",
+      "secenekler": {
+        "a": "Polar bears find more places to live.",
+        "b": "The natural living areas of animals are shrinking.",
+        "c": "Icebergs start to grow faster than before."
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Think about the relationship between 'melting ice' and 'living space'.",
+      "id": "s08.ingilizce.u07.k12.orta.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.7.W1)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "A report says: 'Deforestation leads to soil erosion and ruins the natural balance.' If we stop cutting down trees, what will be the most likely result according to the text?",
+      "secenekler": {
+        "a": "Soil erosion will increase rapidly.",
+        "b": "The natural balance will be protected.",
+        "c": "Animals will have fewer resources."
+      },
+      "dogru": "b",
+      "median_time_s": 50,
+      "ipucu": "If deforestation ruins balance, then stopping it should fix it.",
+      "id": "s08.ingilizce.u07.k12.orta.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.7.W1)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Look at this scenario: 'Heavy rains caused a flood in the city, and many people lost their homes.' Which statement best summarizes the negative impact of this natural disaster?",
+      "secenekler": {
+        "a": "The flood provided water for the city.",
+        "b": "People's lives and properties were harmed.",
+        "c": "The city became a safer place to live."
+      },
+      "dogru": "b",
+      "median_time_s": 40,
+      "ipucu": "Focus on the phrase 'lost their homes'.",
+      "id": "s08.ingilizce.u07.k12.orta.3",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.7.W1)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Which of the following is a type of natural disaster?",
+      "secenekler": {
+        "a": "Recycling",
+        "b": "Earthquake",
+        "c": "Painting"
+      },
+      "dogru": "b",
+      "median_time_s": 15,
+      "ipucu": "Look for a term that refers to a sudden destructive event.",
+      "id": "s08.ingilizce.u07.k12.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.7.W1)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "What is the primary cause of global warming mentioned in many science lessons?",
+      "secenekler": {
+        "a": "Planting trees",
+        "b": "Using less electricity",
+        "c": "Greenhouse gases"
+      },
+      "dogru": "c",
+      "median_time_s": 20,
+      "ipucu": "It is related to the gases trapping heat in the atmosphere.",
+      "id": "s08.ingilizce.u07.k12.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.7.W1)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.ingilizce.u07.k12",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:07:11.828871+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: ENG.8.7.W1)",
+  "video": null
+}

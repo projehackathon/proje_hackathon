@@ -1,0 +1,84 @@
+{
+  "ozet": "Hazırlıklı konuşma yapmak, bir konu hakkında önceden araştırma yaparak düşünceleri mantıklı bir sırayla sunma becerisidir. İyi bir konuşma; etkili bir giriş, gelişme ve sonuç bölümleriyle yapılandırılmalıdır. Örneğin; çevre kirliliğini anlatacağınız bir konuşmada önce genel bir sorun cümlesiyle başlayıp, ardından nedenleri sıralayıp çözüm önerileriyle bitirebilirsiniz. Sık yapılan en büyük yanlış ise konuşmaya hiçbir taslak oluşturmadan, rastgele bilgilerle ve hazırlıksız bir şekilde başlamaktır. Planlı bir konuşma, dinleyicinin konuyu daha kolay anlamasını ve konuşmacının kendine olan güvenini pekiştirir. Etkili bir yapı, hem zamanı verimli kullanmanızı hem de mesajınızın akılda kalıcı olmasını sağlar.",
+  "sorular": [
+    {
+      "soru": "Bir öğrenci 'Sağlıklı Beslenme' konulu hazırlıklı konuşmasında, giriş bölümünde günlük beslenme alışkanlıklarından bahsetmiş, gelişme bölümünde besin gruplarının önemine değinmiş, sonuç kısmında ise bir teşekkür ederek konuşmayı bitirmiştir. Bu yapılandırmada eksik olan temel parça aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "a": "Giriş bölümünde konunun öneminin vurgulanması",
+        "b": "Sonuç bölümünde konuşmanın genel bir özetinin yapılması",
+        "c": "Gelişme bölümünde farklı bir konuya geçiş yapılması"
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Sonuç bölümü, tüm konuşmanın ana fikrini özetleyen bir yargı içermelidir.",
+      "id": "s08.turkce.u06.k19.orta.1",
+      "kaynak": "YZ taslağı (kazanım: T.K.8.19)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Hazırlıklı bir konuşma sırasında dinleyici kitlesinin dikkatini sürekli canlı tutmak isteyen bir konuşmacı, konuşma planında hangi yöntemi uygulamalıdır?",
+      "secenekler": {
+        "a": "Sadece elindeki not kağıdına bakarak konuşmak",
+        "b": "Konuyu ana başlıklar ve destekleyici bilgilerle mantıksal bir düzene koymak",
+        "c": "Konuşma süresini olabildiğince kısa tutmak için önemli kısımları atlamak"
+      },
+      "dogru": "b",
+      "median_time_s": 50,
+      "ipucu": "Düzenli bir akış, dinleyicinin konudan kopmasını engeller.",
+      "id": "s08.turkce.u06.k19.orta.2",
+      "kaynak": "YZ taslağı (kazanım: T.K.8.19)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir okul kulüp etkinliği için hazırlanan öğrenci, konuşma metnini şu sırayla oluşturmuştur: 1. Konunun ana fikrini açıklama, 2. Geçmişteki kişisel bir anısını anlatma, 3. Konuyla ilgili çözüm önerileri sunma. Bu yapının daha etkili olması için hangi değişikliği yapmalıdır?",
+      "secenekler": {
+        "a": "Kişisel anıyı en sona eklemelidir",
+        "b": "Konunun ana fikrini en sona bırakmalıdır",
+        "c": "Anıyı, ana fikri destekleyecek bir örnek olarak gelişme kısmına almalıdır"
+      },
+      "dogru": "c",
+      "median_time_s": 55,
+      "ipucu": "Anılar veya örnekler, ana fikri destekleyen kanıtlar olarak gelişme bölümünde kullanılmalıdır.",
+      "id": "s08.turkce.u06.k19.orta.3",
+      "kaynak": "YZ taslağı (kazanım: T.K.8.19)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Hazırlıklı bir konuşmanın giriş bölümünde aşağıdakilerden hangisi genellikle yapılmaz?",
+      "secenekler": {
+        "a": "Dinleyicileri selamlamak",
+        "b": "Konuyu tanıtmak",
+        "c": "Konuşmayı bitirmek için veda etmek"
+      },
+      "dogru": "c",
+      "median_time_s": 20,
+      "ipucu": "Veda etmek konuşmanın sonunda yer alır.",
+      "id": "s08.turkce.u06.k19.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: T.K.8.19)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Konuşmanın bölümleri hangi sırayla dizilmelidir?",
+      "secenekler": {
+        "a": "Giriş - Gelişme - Sonuç",
+        "b": "Gelişme - Giriş - Sonuç",
+        "c": "Sonuç - Gelişme - Giriş"
+      },
+      "dogru": "a",
+      "median_time_s": 15,
+      "ipucu": "Konuşmanın en başındaki aşama giriştir.",
+      "id": "s08.turkce.u06.k19.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: T.K.8.19)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.turkce.u06.k19",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:39:13.266012+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: T.K.8.19)",
+  "video": null
+}

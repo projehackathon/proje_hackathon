@@ -1,0 +1,84 @@
+{
+  "ozet": "Doğada yaşam ve küresel sorunlar ünitesinde, dünyamızı etkileyen doğal afetleri ve bunların çevreye, hayvanlara ve insanlara olan olumsuz etkilerini İngilizce olarak ifade etmeyi öğreniyoruz. Bu konuda genellikle 'should', 'must' gibi modal yapıları veya 'if' cümlelerini kullanarak çözüm önerileri sunarız. Örneğin, 'If we cut down too many trees, we cause deforestation' diyerek bir eylemin sonucunu belirtebiliriz. Dikkat edilmesi gereken en önemli nokta, doğal afet türlerini (deprem, sel, kuraklık gibi) doğru bağlamda kullanmaktır. Öğrencilerin sık yaptığı bir hata, 'global warming' ile 'climate change' terimlerini her zaman aynı anlamda kullanmaktır; ancak ikincisi daha geniş bir süreci kapsar. İngilizceyi bu konularda kullanırken, dünyayı korumak için öneriler geliştirmek dil becerimizi ve çevre bilincimizi aynı anda geliştirir.",
+  "sorular": [
+    {
+      "soru": "Drought leads to water shortages and harms our crops. If we want to prevent this, what should we do according to environmental experts?",
+      "secenekler": {
+        "a": "We should waste more water in our daily lives.",
+        "b": "We should build more dams and use water resources more efficiently.",
+        "c": "We should plant fewer trees to keep the ground dry."
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Kuraklık (drought) ile mücadele etmek için su kaynaklarını korumak gerekir.",
+      "id": "s08.ingilizce.u07.k11.orta.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.7.G1)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Deforestation causes many animals to lose their natural habitats. Which sentence best expresses a solution to this global problem?",
+      "secenekler": {
+        "a": "We must cut down more forests to build new industrial factories.",
+        "b": "Animals should find other places to live by themselves.",
+        "c": "We should stop illegal logging and support reforestation projects."
+      },
+      "dogru": "c",
+      "median_time_s": 40,
+      "ipucu": "Reforestation (ağaçlandırma) ormanları geri kazandırmakla ilgilidir.",
+      "id": "s08.ingilizce.u07.k11.orta.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.7.G1)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Natural disasters like floods often happen because of heavy rains and destroyed ecosystems. If the ecosystem is damaged, what is the most likely consequence?",
+      "secenekler": {
+        "a": "The nature balances itself and the floods disappear immediately.",
+        "b": "The environment becomes more vulnerable to natural disasters.",
+        "c": "Animals start to live better lives in the cities."
+      },
+      "dogru": "b",
+      "median_time_s": 50,
+      "ipucu": "Ekosistemin zarar görmesi doğal felaketlere karşı dayanıklılığı azaltır.",
+      "id": "s08.ingilizce.u07.k11.orta.3",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.7.G1)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Which of the following is a natural disaster that involves the shaking of the ground?",
+      "secenekler": {
+        "a": "Earthquake",
+        "b": "Pollution",
+        "c": "Deforestation"
+      },
+      "dogru": "a",
+      "median_time_s": 20,
+      "ipucu": "Sallanma anlamına gelen 'quake' köküne odaklan.",
+      "id": "s08.ingilizce.u07.k11.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.7.G1)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "What do we call the increase in the Earth's average temperature?",
+      "secenekler": {
+        "a": "Global warming",
+        "b": "Landslide",
+        "c": "Recycling"
+      },
+      "dogru": "a",
+      "median_time_s": 15,
+      "ipucu": "Isınma (warming) kelimesine dikkat et.",
+      "id": "s08.ingilizce.u07.k11.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.7.G1)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.ingilizce.u07.k11",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:07:11.529208+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: ENG.8.7.G1)",
+  "video": null
+}

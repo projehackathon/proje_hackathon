@@ -1,0 +1,84 @@
+{
+  "ozet": "Okul hayatı, sadece derslerden değil aynı zamanda sosyal etkinlikler, kutlamalar ve toplumsal dayanışma projelerinden oluşan zengin bir süreçtir. Okul etkinlikleri; spor turnuvaları, müzik gösterileri, tiyatro oyunları ve ulusal bayram kutlamaları gibi başlıklar altında toplanır. Örneğin, 23 Nisan Ulusal Egemenlik ve Çocuk Bayramı'nı okulda bir törenle kutlamak, toplumsal değerlerimizi öğrenmemize ve bir arada olmamıza yardımcı olur. Aynı zamanda okul çevresini geliştirmek adına yapılan ağaç dikme veya atık yönetimi projeleri de eğitim hayatımızın bir parçasıdır. Öğrenciler genellikle sadece akademik başarıya odaklanıp okulun sosyal kısmını ihmal etme eğilimindedirler. Oysa okul, sosyal becerilerimizi geliştirdiğimiz en önemli yaşam alanlarından biridir. Okul etkinliklerine aktif katılım sağlamak, hem özgüvenimizi artırır hem de okul aidiyetimizi güçlendirir.",
+  "sorular": [
+    {
+      "soru": "Ayşe okul kulüpleri hakkında bir yazı yazmaktadır. 'We organize a tree planting day to make our school greener.' cümlesi hangi okul etkinliği kategorisine en uygundur?",
+      "secenekler": {
+        "a": "Sportif yarışmalar",
+        "b": "Çevresel geliştirme projeleri",
+        "c": "Tiyatro ve gösteriler"
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Cümledeki 'greener' kelimesi çevre ile ilgili bir iyileştirmeyi çağrıştırır.",
+      "id": "s08.ingilizce.u01.k15.orta.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.1.W4)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir okul arkadaşınız 'I am excited because we are preparing a play for the school festival next week.' diyor. Bu aktivite hangi beceriyi desteklemek için en uygundur?",
+      "secenekler": {
+        "a": "Sanatsal ve drama ifade yeteneği",
+        "b": "Sadece matematiksel problem çözme",
+        "c": "Sınavlara hazırlık çalışmaları"
+      },
+      "dogru": "a",
+      "median_time_s": 50,
+      "ipucu": "Play (oyun) kelimesi drama ve sanatla doğrudan ilişkilidir.",
+      "id": "s08.ingilizce.u01.k15.orta.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.1.W4)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Mehmet okulun 'Ulusal Günler' takvimini inceliyor. Hangi aktivite bu kategoriye dahil edilemez?",
+      "secenekler": {
+        "a": "Cumhuriyet Bayramı törenleri",
+        "b": "Okul bahçesinde düzenlenen kermes",
+        "c": "Bireysel tenis antrenmanı"
+      },
+      "dogru": "c",
+      "median_time_s": 40,
+      "ipucu": "Ulusal gün kutlamaları toplumsal ve kolektif bir etkinliktir.",
+      "id": "s08.ingilizce.u01.k15.orta.3",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.1.W4)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Okuldaki futbol turnuvası hangi ana başlık altında sınıflandırılır?",
+      "secenekler": {
+        "a": "Sports (Spor)",
+        "b": "Environment (Çevre)",
+        "c": "National Days (Ulusal Günler)"
+      },
+      "dogru": "a",
+      "median_time_s": 20,
+      "ipucu": "Futbol bir fiziksel aktivite ve spordur.",
+      "id": "s08.ingilizce.u01.k15.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.1.W4)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Okul bahçesine çiçek dikme etkinliği ne ile ilgilidir?",
+      "secenekler": {
+        "a": "Music",
+        "b": "Environment",
+        "c": "Drama"
+      },
+      "dogru": "b",
+      "median_time_s": 20,
+      "ipucu": "Çiçekler ve bahçe düzenlemesi doğa ile ilgilidir.",
+      "id": "s08.ingilizce.u01.k15.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.1.W4)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.ingilizce.u01.k15",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T01:53:04.246936+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: ENG.8.1.W4)",
+  "video": null
+}

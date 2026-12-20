@@ -1,0 +1,84 @@
+{
+  "ozet": "Birinci Dünya Savaşı, 20. yüzyılın başında devletlerin sömürge elde etme yarışı, aşırı milliyetçilik akımı ve bloklaşmalar sonucu ortaya çıkan küresel bir çatışmadır. Tıpkı bir mahalledeki iki farklı grubun birbirlerinin sınırlarını ihlal etmesi gibi, büyük devletler de topraklarını genişletmek için rekabete girmiştir. Sanayi İnkılabı ile güçlenen ülkeler, ham madde ihtiyacını karşılamak için diğer bölgeleri yönetmek istemiştir. Savaşın temelinde ekonomik çıkarların çatışması ve devletlerin birbirine duyduğu güvensizlik yatmaktadır. Birçok kişi savaşın sadece tek bir olayın, örneğin bir suikastın sonucu başladığını sanır, oysa bu olay sadece patlamaya hazır bir barut fıçısının fitilini ateşleyen küçük bir kıvılcımdır. Asıl neden, yıllardır biriken gerginlik ve devletlerin birbirini tehdit olarak görmesidir.",
+  "sorular": [
+    {
+      "soru": "Sanayi İnkılabı sonrasında devletlerin ham madde ve pazar arayışına girmesi, Birinci Dünya Savaşı'nın çıkmasında nasıl bir rol oynamıştır?",
+      "secenekler": {
+        "a": "Devletlerin birbirlerinin topraklarına olan ilgisini artırmıştır",
+        "b": "Uluslararası barışın korunması için örgütler kurulmasını sağlamıştır",
+        "c": "Sömürgeci devletlerin bağımsızlık hareketlerini desteklemesine yol açmıştır"
+      },
+      "dogru": "a",
+      "median_time_s": 45,
+      "ipucu": "Ham madde ihtiyacı, ekonomik üstünlük kurma isteğini körüklemiştir.",
+      "id": "s08.inkilap.u02.k01.orta.1",
+      "kaynak": "YZ taslağı (kazanım: İTA.8.2.1)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Milliyetçilik akımının imparatorluklar üzerindeki etkisi düşünüldüğünde, bu akım savaşın çıkışını nasıl etkilemiş olabilir?",
+      "secenekler": {
+        "a": "Çok uluslu devletlerde huzuru artırarak birliği güçlendirmiştir",
+        "b": "Toplulukların kendi devletlerini kurma isteğiyle merkezi otoriteleri zorlamıştır",
+        "c": "Sömürgecilik faaliyetlerini tamamen durdurarak barışı sağlamıştır"
+      },
+      "dogru": "b",
+      "median_time_s": 50,
+      "ipucu": "Milliyetçilik, imparatorlukların içindeki azınlıkları isyana teşvik eden bir fikirdir.",
+      "id": "s08.inkilap.u02.k01.orta.2",
+      "kaynak": "YZ taslağı (kazanım: İTA.8.2.1)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bloklaşma politikası izleyen devletlerin, küçük bir gerginlikte birbirlerine destek olma zorunluluğu hissetmelerinin sonuçları ne olmuştur?",
+      "secenekler": {
+        "a": "Uyuşmazlıkların diplomatik yollarla çözülmesine katkı sağlamıştır",
+        "b": "Yerel bir sorunun kısa sürede tüm dünyaya yayılmasına neden olmuştur",
+        "c": "Silahlanma yarışının durmasına ve barış ortamının gelişmesine zemin hazırlamıştır"
+      },
+      "dogru": "b",
+      "median_time_s": 40,
+      "ipucu": "Bloklar, devletleri birbirine karşı koruma vaadiyle bağlanmıştır.",
+      "id": "s08.inkilap.u02.k01.orta.3",
+      "kaynak": "YZ taslağı (kazanım: İTA.8.2.1)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Birinci Dünya Savaşı öncesinde devletlerin daha güçlü görünmek için sürekli silah üretmesi hangi kavramla açıklanır?",
+      "secenekler": {
+        "a": "Silahlanma yarışı",
+        "b": "Barış antlaşması",
+        "c": "Siyasi birlik"
+      },
+      "dogru": "a",
+      "median_time_s": 20,
+      "ipucu": "Ülkelerin ordularını sürekli güçlendirme çabasıdır.",
+      "id": "s08.inkilap.u02.k01.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: İTA.8.2.1)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Bir devletin kendi sınırları dışındaki başka bir bölgeyi ekonomik amaçlarla yönetmesi ne olarak adlandırılır?",
+      "secenekler": {
+        "a": "Demokrasi",
+        "b": "Sömürgecilik",
+        "c": "Cumhuriyet"
+      },
+      "dogru": "b",
+      "median_time_s": 15,
+      "ipucu": "Ülkelerin zenginleşmek için diğer ülkelerin kaynaklarını kullanmasıdır.",
+      "id": "s08.inkilap.u02.k01.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: İTA.8.2.1)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.inkilap.u02.k01",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:12:12.917633+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: İTA.8.2.1)",
+  "video": null
+}

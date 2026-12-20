@@ -1,0 +1,84 @@
+{
+  "ozet": "Aile yaşamı ve ev düzeni, bireylerin birbirleriyle olan ilişkilerini ve günlük sorumluluklarını paylaştığı en temel yaşam alanıdır. Evdeki ilişkiler, açık iletişim kurarak ve görev paylaşımı yaparak daha huzurlu bir hale getirilebilir. Örneğin, bir akşam yemeğinden sonra mutfak işlerini yardımlaşarak bitirmek, aile üyeleri arasındaki bağı güçlendiren somut bir adımdır. Farklı ev türleri ve yaşam tarzları ise kişisel tercihlere veya kültürel alışkanlıklara göre çeşitlilik gösterebilir. Birçok öğrencinin yaptığı temel yanlış, evdeki problemleri sadece yetişkinlerin çözmesi gereken bir konu olarak görmektir. Oysa herkesin küçük de olsa bir sorumluluk alması, aile içindeki çözüm sürecine büyük katkı sağlar. Bu süreçteki duygularınızı ve fikirlerinizi yazıya dökmek, aile bağlarınızdaki gelişimi fark etmenizi sağlar.",
+  "sorular": [
+    {
+      "soru": "Ayşe ailesiyle birlikte ev işlerini nasıl paylaşacaklarını planlıyor. Annesi bulaşıkları yıkarken, Ayşe'nin masayı toplaması bekleniyor ancak o gün Ayşe çok yorgun hissediyor. Ayşe'nin bu durumu nezaketle ifade edip iş birliğini sürdürmesi için en uygun yaklaşım hangisidir?",
+      "secenekler": {
+        "a": "Hemen odasına gidip kapıyı kapatmak.",
+        "b": "Annesine yorgun olduğunu söyleyip biraz dinlendikten sonra masayı toplamayı teklif etmek.",
+        "c": "Sorumluluğu tamamen annesine bırakıp televizyon izlemek."
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "İletişimde dürüst olmak ve alternatif bir çözüm sunmak ilişkiyi güçlendirir.",
+      "id": "s08.ingilizce.u04.k18.orta.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.4.W7)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Kardeşi sürekli eşyalarını odasında bırakan bir öğrenci, bu durumdan dolayı tartışmak yerine nasıl bir 'çözüm yolu' izlemelidir?",
+      "secenekler": {
+        "a": "Kardeşinin eşyalarını çöpe atarak ona ders vermek.",
+        "b": "Kardeşiyle konuşup ortak alanlara eşya bırakmama kuralı koymak.",
+        "c": "Kardeşiyle bir daha hiç konuşmamak."
+      },
+      "dogru": "b",
+      "median_time_s": 40,
+      "ipucu": "Problem çözmede uzlaşma, çatışmadan daha etkilidir.",
+      "id": "s08.ingilizce.u04.k18.orta.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.4.W7)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Modern bir apartman dairesinde yaşayan bir aile ile büyük bir bahçeli evde yaşayan bir aile arasındaki temel fark aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "a": "Modern evlerde aile bireyleri hiç iletişim kurmaz.",
+        "b": "Yaşam tarzı ve alan kullanımı ev tipine göre değişebilir ancak sevgi her yerde aynıdır.",
+        "c": "Bahçeli evde yaşayanların ev işi yapmasına gerek yoktur."
+      },
+      "dogru": "b",
+      "median_time_s": 35,
+      "ipucu": "Ev yapısı değişse de aile içi değerler değişmez.",
+      "id": "s08.ingilizce.u04.k18.orta.3",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.4.W7)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Aile içinde huzuru sağlamak için en etkili davranış aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "a": "Sadece kendi isteklerimize odaklanmak.",
+        "b": "Birbirimize saygılı olmak ve yardımlaşmak.",
+        "c": "Ev işlerini sadece bir kişinin yapmasını istemek."
+      },
+      "dogru": "b",
+      "median_time_s": 20,
+      "ipucu": "Aile içi yardımlaşma kelimesini düşün.",
+      "id": "s08.ingilizce.u04.k18.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.4.W7)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Evde bir sorun yaşandığında kullanılması gereken en sağlıklı yöntem hangisidir?",
+      "secenekler": {
+        "a": "Kavga etmek.",
+        "b": "Susup küsmek.",
+        "c": "Açık iletişim kurarak konuşmak."
+      },
+      "dogru": "c",
+      "median_time_s": 15,
+      "ipucu": "Sorunları çözmek için karşılıklı konuşmak gerekir.",
+      "id": "s08.ingilizce.u04.k18.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.4.W7)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.ingilizce.u04.k18",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:00:14.162627+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: ENG.8.4.W7)",
+  "video": null
+}

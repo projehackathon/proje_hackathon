@@ -1,0 +1,84 @@
+{
+  "ozet": "Okul hayatı ve eğitim ünitesi, öğrencilerimizin günlük okul rutinlerini, katıldıkları etkinlikleri ve kutlamaları İngilizce olarak ifade etmelerine yardımcı olur. Bu ünitede spor turnuvaları, müzik dinletileri, drama kulüpleri ve milli bayram kutlamaları gibi okul etkinliklerini anlatmak için uygun zaman dilimleri ve sıfatlar kullanılır. Örneğin, 'We are organizing a charity event next week' cümlesi, bir okul etkinliği planlama sürecini doğru zaman yapısı ile açıklar. Sık yapılan bir yanlış ise, geniş zaman (simple present) ile şimdiki zamanı (present continuous) karıştırarak rutinler ile o an yapılan eylemleri birbirinin yerine kullanmaktır. Bu ünite sayesinde öğrenciler, okul ortamındaki sosyal etkileşimlerini daha akıcı bir şekilde anlatmayı öğrenirler. Ayrıca, 'must' ve 'have to' gibi zorunluluk bildiren yapıları okul kurallarına göre doğru kullanmak da bu sürecin temel bir parçasıdır.",
+  "sorular": [
+    {
+      "soru": "Ayşe okul tiyatro kulübünde görevlidir ve gelecek hafta gerçekleşecek gösteri için hazırlık yapmaktadır. Arkadaşına bu durumu 'We ............... a grand play next Friday to support our school's environment project' şeklinde anlatmak ister. Boşluğa en uygun ifade hangisidir?",
+      "secenekler": {
+        "a": "are preparing",
+        "b": "prepare",
+        "c": "is preparing"
+      },
+      "dogru": "a",
+      "median_time_s": 45,
+      "ipucu": "Cümledeki 'next Friday' ifadesi geleceğe yönelik planlanmış bir eylemi belirtir, özne ise 'We'dir.",
+      "id": "s08.ingilizce.u01.k11.orta.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.1.G1)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Okulun spor haftasında voleybol turnuvası düzenlenmektedir. Öğretmeniniz size turnuvanın kurallarını anlatırken 'Students ............... wear their sports uniforms during the match' diyor. Boşluğa hangisi gelmelidir?",
+      "secenekler": {
+        "a": "don't have to",
+        "b": "must",
+        "c": "doesn't have to"
+      },
+      "dogru": "b",
+      "median_time_s": 40,
+      "ipucu": "Spor müsabakalarında üniforma giymek bir kural ve zorunluluktur.",
+      "id": "s08.ingilizce.u01.k11.orta.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.1.G1)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Okul müdürü 29 Ekim Cumhuriyet Bayramı kutlamaları hakkında duyuru yapmaktadır: 'We ............... decorate our school garden with Turkish flags today'. Cümledeki zaman ifadesine göre boşluğa hangisi getirilmelidir?",
+      "secenekler": {
+        "a": "are going to",
+        "b": "is going to",
+        "c": "have"
+      },
+      "dogru": "a",
+      "median_time_s": 50,
+      "ipucu": "Özne 'We' çoğul bir yapıdır ve 'today' eylemin planlandığını gösterir.",
+      "id": "s08.ingilizce.u01.k11.orta.3",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.1.G1)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Okulda düzenlenen konser etkinliğini ifade etmek için hangi kelime kullanılır?",
+      "secenekler": {
+        "a": "school music concert",
+        "b": "math exam",
+        "c": "cleaning the classroom"
+      },
+      "dogru": "a",
+      "median_time_s": 20,
+      "ipucu": "Konser kelimesinin İngilizce karşılığını düşün.",
+      "id": "s08.ingilizce.u01.k11.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.1.G1)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Aşağıdakilerden hangisi okul kutlamaları (celebrations) arasında yer alır?",
+      "secenekler": {
+        "a": "washing the dishes",
+        "b": "national days",
+        "c": "sleeping early"
+      },
+      "dogru": "b",
+      "median_time_s": 20,
+      "ipucu": "Milli günler kutlama kapsamındadır.",
+      "id": "s08.ingilizce.u01.k11.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.1.G1)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.ingilizce.u01.k11",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T01:52:05.361891+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: ENG.8.1.G1)",
+  "video": null
+}

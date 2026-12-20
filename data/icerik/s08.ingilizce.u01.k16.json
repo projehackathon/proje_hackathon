@@ -1,0 +1,84 @@
+{
+  "ozet": "Okul hayatı ve eğitim, öğrencilerin sadece akademik derslere odaklandığı değil, aynı zamanda sosyal etkinliklerle kendilerini geliştirdikleri dinamik bir süreçtir. Okul etkinlikleri; müzik dinletileri, spor müsabakaları ve tiyatro gösterileri gibi organizasyonlar aracılığıyla öğrencilerin sosyal becerilerini pekiştirir. Örneğin, bir öğrenci okulun bahçesini güzelleştirme projesine katılarak toplumsal sorumluluk ve yardımlaşma bilinci kazanır. Milli bayram kutlamaları ise okul toplumundaki birlik ve beraberlik duygusunu güçlendiren önemli etkinliklerdir. Yazma sürecinde bu tür etkinlikleri anlatırken, sadece faaliyetin adını vermek yerine duyguları ve elde edilen kazanımları betimlemek metni daha etkileyici kılar. Sık yapılan bir yanlış ise, öğrencilerin okul etkinliklerini anlatırken yalnızca 'eğlenceliydi' gibi genel ifadeler kullanıp, etkinliğin detaylarına ve kişisel katkılarına hiç değinmemesidir. İyi bir yazı, etkinliğin hem ne olduğunu hem de öğrenci üzerindeki olumlu etkisini net bir şekilde yansıtmalıdır.",
+  "sorular": [
+    {
+      "soru": "Ahmet, 'Our school organized a tree-planting day last Friday to make our campus greener. Everyone worked together and I felt proud to help nature.' What is the primary purpose of Ahmet's writing?",
+      "secenekler": {
+        "a": "To invite his friends to a music concert.",
+        "b": "To inform about a school event and share his feelings.",
+        "c": "To complain about the dirty school garden."
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Metnin ana fikrinin okul etkinliği ve öğrencinin duygusu olduğuna odaklan.",
+      "id": "s08.ingilizce.u01.k16.orta.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.1.W5)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Imagine you are writing about the National Sovereignty and Children's Day celebration. Which sentence would be the best to express the atmosphere of the day?",
+      "secenekler": {
+        "a": "The school garden was decorated with flags and everyone was cheerful during the performances.",
+        "b": "I usually prefer studying history books in the library during lunch breaks.",
+        "c": "We had a long math exam that made us feel very tired all day."
+      },
+      "dogru": "a",
+      "median_time_s": 50,
+      "ipucu": "Cümlelerin kutlama temasıyla uyumuna dikkat et.",
+      "id": "s08.ingilizce.u01.k16.orta.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.1.W5)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "If you are writing a paragraph about a school drama play, which sequence of ideas is most logical?",
+      "secenekler": {
+        "a": "The actors performed well, the tickets were expensive, and I ate a sandwich.",
+        "b": "The play was about friendship, the costumes were colorful, and the audience loved the ending.",
+        "c": "I like sports, drama is boring, and the school building is very old."
+      },
+      "dogru": "b",
+      "median_time_s": 40,
+      "ipucu": "Konu bütünlüğünü bozmayan seçeneği bul.",
+      "id": "s08.ingilizce.u01.k16.orta.3",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.1.W5)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Which of the following is a school event related to sports?",
+      "secenekler": {
+        "a": "A swimming competition",
+        "b": "A math quiz",
+        "c": "A geography lesson"
+      },
+      "dogru": "a",
+      "median_time_s": 20,
+      "ipucu": "Spor ile ilgili olanı seç.",
+      "id": "s08.ingilizce.u01.k16.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.1.W5)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Choose the activity that belongs to the 'school celebrations' category.",
+      "secenekler": {
+        "a": "Doing homework alone",
+        "b": "National Day ceremonies",
+        "c": "Waiting for the bus"
+      },
+      "dogru": "b",
+      "median_time_s": 20,
+      "ipucu": "Kutlama kelimesinin karşılığını ara.",
+      "id": "s08.ingilizce.u01.k16.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.1.W5)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.ingilizce.u01.k16",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T01:53:04.615224+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: ENG.8.1.W5)",
+  "video": null
+}

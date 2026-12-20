@@ -1,0 +1,84 @@
+{
+  "ozet": "Türkçede yazım ve noktalama işaretleri, duygu ve düşüncelerimizi daha anlaşılır bir şekilde ifade etmemizi sağlayan temel kurallar bütünüdür. Noktalama işaretleri cümledeki anlamı belirginleştirirken, yazım kuralları sözcüklerin doğru biçimlerini belirler. Örneğin, 'Yarın Ankara'ya gideceğim.' cümlesinde özel isim olan Ankara'nın ilk harfinin büyük yazılması ve gelen ekin kesme işaretiyle ayrılması bir yazım kuralıdır. Noktalı virgül ise genellikle cümle içinde virgüllerle ayrılmış tür veya takımları birbirinden ayırmak için kullanılır. Sık yapılan bir yanlış ise soru eki olan 'mi'nin her durumda kelimeye bitişik yazılmasıdır; oysa bu ek, kendinden önceki kelimeden her zaman ayrı yazılır. Bu kuralları doğru uygulamak, yazılı iletişimin kalitesini ve etkileyiciliğini artırır.",
+  "sorular": [
+    {
+      "soru": "Bir arkadaşınızın yazdığı, 'Yarınki ödevleri bitirdiysen bizde'ki kitapları inceleyelim, dedi.' cümlesinde geçen yazım hatalarını belirleyerek doğru kullanımı bulunuz.",
+      "secenekler": {
+        "a": "Yarın ki, biz de ki",
+        "b": "Yarınki, bizdeki",
+        "c": "Yarınki, biz de ki"
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Sıfat yapan -ki ektir ve bitişik yazılır, bulunma durum eki olan -de ise cümleden çıkarıldığında anlam bozulmuyorsa ayrı yazılır.",
+      "id": "s08.turkce.u06.k27.orta.1",
+      "kaynak": "YZ taslağı (kazanım: T.Y.8.20)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Öğretmeniniz 'TDK'nin kılavuzuna göre hareket etmeliyiz.' cümlesini kurduğunda, kesme işaretinin kullanım gerekçesi aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "a": "Özel isimlere gelen çekim eklerini ayırmak.",
+        "b": "Kısaltmalara gelen ekleri ayırmak.",
+        "c": "Cümle içinde vurgulanmak istenen kelimeyi belirtmek."
+      },
+      "dogru": "b",
+      "median_time_s": 40,
+      "ipucu": "TDK bir kısaltmadır ve büyük harflerle yapılan kısaltmalara gelen ekler, kısaltmanın son harfinin okunuşuna göre getirilir.",
+      "id": "s08.turkce.u06.k27.orta.2",
+      "kaynak": "YZ taslağı (kazanım: T.Y.8.20)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Hangi cümlede noktalı virgülün kullanımı işlevi bakımından diğerlerinden farklıdır?",
+      "secenekler": {
+        "a": "Manavdan elma, armut, muz; sebze reyonundan ise domates, biber aldık.",
+        "b": "İyi bir öğrenci; çalışkan, disiplinli ve meraklı olmalıdır.",
+        "c": "Erkek çocuklarına Doğan, Tuğrul, Aslan; kız çocuklarına ise İnci, Çiçek, Gönül adları verildi."
+      },
+      "dogru": "b",
+      "median_time_s": 50,
+      "ipucu": "Noktalı virgül; genellikle tür veya takımları ayırmak için kullanılır, ancak b seçeneğinde özneyi ayırmak için kullanılmıştır.",
+      "id": "s08.turkce.u06.k27.orta.3",
+      "kaynak": "YZ taslağı (kazanım: T.Y.8.20)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Aşağıdaki cümlelerin hangisinde büyük harflerin kullanımı ile ilgili bir yazım yanlışı yapılmıştır?",
+      "secenekler": {
+        "a": "Yarın sabah Ankara'ya doğru yola çıkacağız.",
+        "b": "Annem, 'Akşam erken gel.' dedi.",
+        "c": "Dün okulda tarih dersinde Osmanlı imparatorluğu'nu işledik."
+      },
+      "dogru": "c",
+      "median_time_s": 25,
+      "ipucu": "Devlet, imparatorluk gibi kelimeler özel isimle kullanıldığında büyük harfle başlar.",
+      "id": "s08.turkce.u06.k27.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: T.Y.8.20)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Hangi cümlede soru eki 'mi'nin yazımı doğrudur?",
+      "secenekler": {
+        "a": "Bugün ders çalışacak mısın?",
+        "b": "Bugün ders çalışacakmısın?",
+        "c": "Bugün ders çalışacak mı sın?"
+      },
+      "dogru": "a",
+      "median_time_s": 20,
+      "ipucu": "Soru eki olan 'mi' kendinden önceki kelimeden ayrı yazılır.",
+      "id": "s08.turkce.u06.k27.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: T.Y.8.20)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.turkce.u06.k27",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:40:04.606500+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: T.Y.8.20)",
+  "video": null
+}

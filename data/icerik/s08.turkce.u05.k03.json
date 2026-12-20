@@ -1,0 +1,84 @@
+{
+  "ozet": "Dinlediğimiz veya izlediğimiz içeriklerde doğrudan söylenenlerin ötesinde yatan gizli anlamları keşfetmeye çıkarım yapma denir. Bir metnin derin anlamını belirlemek için yazarın veya konuşmacının kelime seçimlerine ve vurgularına dikkat etmemiz gerekir. Örneğin, bir animasyon filminde karakterin sürekli saatine bakması, aslında zamanın kısıtlı olduğu veya aceleci bir ruh halinde olduğu anlamına gelebilir. Sadece söylenene odaklanıp alt metni göz ardı etmek, çoğu zaman yanlış anlamalara yol açar. Çıkarım yaparken ipuçlarını bir dedektif gibi birleştirerek bütünü görmeye çalışmalıyız. Bu beceri, sanat eserlerini ve günlük iletişimi daha derinlemesine kavramamıza yardımcı olur. Her ayrıntı, bize verilmek istenen mesajın bir parçasıdır.",
+  "sorular": [
+    {
+      "soru": "Bir sanat belgeselinde ressamın, eserindeki gökyüzünü neden gri ve puslu tonlarda boyadığını anlatırken ses tonunun düştüğünü izledik. Ressamın bu davranışından yola çıkarak aşağıdaki çıkarımlardan hangisi yapılabilir?",
+      "secenekler": {
+        "a": "Ressamın sadece mavi tonları sevmediği",
+        "b": "Eserindeki karamsar ruh halini boya ve sesle pekiştirdiği",
+        "c": "Belgesel çekiminin teknik bir sorunla yapıldığı"
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Ses tonu ve renk seçimi arasındaki duygusal bağlantıya odaklanın.",
+      "id": "s08.turkce.u05.k03.orta.1",
+      "kaynak": "YZ taslağı (kazanım: T.D.8.6)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir tiyatro oyununda baş karakterin, sürekli eski bir anahtarı cebinde çevirmesi ve her sahnede bu anahtara bakıp derin bir iç çekmesi izleyiciye neyi düşündürür?",
+      "secenekler": {
+        "a": "Karakterin anahtarı yeni bulduğu ve kaybettiği için üzüldüğü",
+        "b": "Karakterin geçmişteki bir anıya veya mekana olan özlemini",
+        "c": "Anahtarın aslında sadece bir aksesuar olduğunu"
+      },
+      "dogru": "b",
+      "median_time_s": 40,
+      "ipucu": "Karakterin tekrarlanan eylemi ile duygusu arasındaki ilişkiyi sorgulayın.",
+      "id": "s08.turkce.u05.k03.orta.2",
+      "kaynak": "YZ taslağı (kazanım: T.D.8.6)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir animasyon filminde, kahramanın elindeki pusulanın kuzeyi göstermediğini fark edip gülümsemesi, izleyiciye hangi derin mesajı verir?",
+      "secenekler": {
+        "a": "Kahramanın artık yön bulma ihtiyacı duymadığı",
+        "b": "Pusulanın bozuk olduğu ve tamir edilmesi gerektiği",
+        "c": "Kahramanın kendi içsel yolculuğuna ve sezgilerine güvendiği"
+      },
+      "dogru": "c",
+      "median_time_s": 50,
+      "ipucu": "Karakterin gülümsemesi, fiziksel bir bozukluktan çok kişisel bir tavra işaret eder.",
+      "id": "s08.turkce.u05.k03.orta.3",
+      "kaynak": "YZ taslağı (kazanım: T.D.8.6)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Dinlediğimiz veya izlediğimiz bir içerikte doğrudan söylenmeyen ama ipuçlarıyla anlaşılan anlamı bulma becerisine ne denir?",
+      "secenekler": {
+        "a": "Çıkarım yapma",
+        "b": "Ezberleme",
+        "c": "Eleştirme"
+      },
+      "dogru": "a",
+      "median_time_s": 20,
+      "ipucu": "Söylenenlerden yola çıkarak saklı olanı bulmakla ilgilidir.",
+      "id": "s08.turkce.u05.k03.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: T.D.8.6)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Bir filmde yağmurlu ve kasvetli bir gün sahnesi izliyorsak, yönetmen genellikle izleyiciye hangi duyguyu geçirmek istiyordur?",
+      "secenekler": {
+        "a": "Neşe ve coşku",
+        "b": "Hüzün veya yalnızlık",
+        "c": "Şaşkınlık ve merak"
+      },
+      "dogru": "b",
+      "median_time_s": 25,
+      "ipucu": "Doğa olaylarının insanlar üzerindeki genel etkisi nedir?",
+      "id": "s08.turkce.u05.k03.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: T.D.8.6)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.turkce.u05.k03",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:34:14.095389+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: T.D.8.6)",
+  "video": null
+}

@@ -1,0 +1,84 @@
+{
+  "ozet": "İletişim kurarken kullandığımız kelimeler, düşüncelerimizi ifade etme gücümüzü belirleyen en temel söz varlığı unsurlarıdır. Dinlediğimiz veya izlediğimiz içeriklerde geçen yeni sözcükleri not almak, bu kelimelerin bağlam içindeki anlamlarını tahmin etmek söz dağarcığımızı zenginleştirir. Örneğin, bir belgeselde 'ekosistem' terimini duyduğunuzda, cümlenin gelişinden bunun canlıların çevresiyle ilişkisi olduğunu anlamak, kelimeyi öğrenme sürecinizdir. Sadece kelime listesi ezberlemek ise söz varlığını geliştirmek yerine kalıcı öğrenmeyi engeller. Dinlediğiniz metindeki kelimelerin köklerine ve eklerine dikkat ederek analiz yapmanız, dil bilginizi de güçlendirir. Söz varlığı gelişmiş bir birey, kendini daha doğru ve etkili ifade eder. Kelimeleri gelişi güzel seçmek yerine, metnin duygusuna uygun olanları tercih etmek iletişimi kuvvetlendirir.",
+  "sorular": [
+    {
+      "soru": "Bir arkadaşınızın anlattığı hikayede 'gözlemci' kelimesini kullandığını ancak hikayenin devamında karakterin olaylara müdahale ettiğini fark ettiniz. Bu durum söz varlığı açısından neyi gösterir?",
+      "secenekler": {
+        "a": "Kelimelerin anlamlarının bağlama göre değişebileceğini",
+        "b": "Arkadaşınızın kelimeyi yanlış anlamda kullandığını",
+        "c": "Hikayenin sadece hayal ürünü olduğunu"
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Gözlemci olan kişi sadece izler, müdahale etmez.",
+      "id": "s08.turkce.u01.k08.orta.1",
+      "kaynak": "YZ taslağı (kazanım: T.D.8.18)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "İzlediğiniz bir haber bülteninde 'tasarruf' kelimesinin sıkça geçtiğini ve bunun faturalar üzerinden anlatıldığını gördünüz. Bu analizle kelimenin hangi özelliğini çözmüş olursunuz?",
+      "secenekler": {
+        "a": "Kelimenin zıt anlamlısını",
+        "b": "Kelimenin gerçek ve mecaz kullanımını",
+        "c": "Kelimenin günlük yaşamdaki işlevsel anlamını"
+      },
+      "dogru": "c",
+      "median_time_s": 40,
+      "ipucu": "Haber bültenleri kelimeleri kullanım alanlarıyla öğretir.",
+      "id": "s08.turkce.u01.k08.orta.2",
+      "kaynak": "YZ taslağı (kazanım: T.D.8.18)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir podcast yayınında sunucu 'şeffaflık' kavramını 'herkesin görebileceği kadar net' şeklinde açıklamıştır. Bu yöntem söz varlığı geliştirmek için nasıl bir katkı sağlar?",
+      "secenekler": {
+        "a": "Kelimeyi tanımlayıcı bağlam içinde sunarak kalıcılığı artırır",
+        "b": "Kelimenin eş anlamlısını bulmaya zorlar",
+        "c": "Kelimenin kökenine inerek tarihsel bilgisini verir"
+      },
+      "dogru": "a",
+      "median_time_s": 50,
+      "ipucu": "Açıklama, kelimenin zihinde yer etmesini kolaylaştırır.",
+      "id": "s08.turkce.u01.k08.orta.3",
+      "kaynak": "YZ taslağı (kazanım: T.D.8.18)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Dinlediğimiz bir metinde geçen ve daha önce hiç duymadığımız bir kelimenin anlamını çözmek için ilk olarak ne yapmalıyız?",
+      "secenekler": {
+        "a": "Kelimeyi görmezden gelmeliyiz",
+        "b": "Cümle içindeki diğer kelimelerden anlamını tahmin etmeliyiz",
+        "c": "Sadece kelimenin yazılışına bakmalıyız"
+      },
+      "dogru": "b",
+      "median_time_s": 20,
+      "ipucu": "Bağlam (kelimenin etrafındaki sözcükler) ipucudur.",
+      "id": "s08.turkce.u01.k08.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: T.D.8.18)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Söz varlığımızı geliştirmek için aşağıdaki alışkanlıklardan hangisi en yararlıdır?",
+      "secenekler": {
+        "a": "Aynı tür metinleri her zaman dinlemek",
+        "b": "Bilmediğimiz kelimeleri bağlamıyla not alıp araştırmak",
+        "c": "Duyduğumuz kelimeleri hiç kullanmamak"
+      },
+      "dogru": "b",
+      "median_time_s": 25,
+      "ipucu": "Not almak öğrenmeyi destekler.",
+      "id": "s08.turkce.u01.k08.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: T.D.8.18)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.turkce.u01.k08",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:22:05.912332+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: T.D.8.18)",
+  "video": null
+}

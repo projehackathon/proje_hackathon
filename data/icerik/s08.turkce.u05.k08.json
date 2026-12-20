@@ -1,0 +1,84 @@
+{
+  "ozet": "Dinleme ve izleme sürecini değerlendirmek, bir içeriği sadece tüketmek değil, onun üzerine düşünerek daha bilinçli bir alıcı olmayı hedefler. Bu süreç, duyduklarımızın veya gördüklerimizin amacını, ana fikrini ve verilen mesajın tutarlılığını sorgulamamızı gerektirir. Örneğin bir belgeseli izledikten sonra, anlatıcının tarafsız kalıp kalmadığını veya videonun sizi hangi duygulara yönlendirdiğini analiz etmek bir değerlendirme adımıdır. Ancak birçok kişi, izlediği bir içeriği değerlendirirken sadece 'beğendim' veya 'beğenmedim' gibi yüzeysel tepkiler verir. Oysa nitelikli bir izleyici, içeriğin teknik kalitesine ve sunulan bilgilerin güvenilirliğine de dikkat eder. Dinleme sürecini bu şekilde eleştirel bir gözle analiz etmek, sizin medya okuryazarlığı becerilerinizi de güçlendirir.",
+  "sorular": [
+    {
+      "soru": "Bir arkadaşınızın izlediğiniz kısa bir film hakkında 'Karakterlerin davranışları mantıksızdı' dediğini duydunuz. Bu eleştiriyi, dinleme sürecini değerlendirme ilkelerine göre nasıl yorumlarsınız?",
+      "secenekler": {
+        "a": "Arkadaşınızın sadece kişisel zevkine dayalı bir çıkarım yaptığını söyleyebiliriz.",
+        "b": "Karakterlerin tutarlılığını analiz ederek somut gerekçeler sunup sunmadığına bakmalıyız.",
+        "c": "Filmin teknik çekim hatalarını görmezden geldiği için eleştirisini reddetmeliyiz."
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Eleştiri yaparken kişisel beğeniden ziyade, içeriğin sunduğu kanıtlar ve tutarlılık göz önüne alınmalıdır.",
+      "id": "s08.turkce.u05.k08.orta.1",
+      "kaynak": "YZ taslağı (kazanım: T.D.8.25)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir konferansı izlerken konuşmacının kullandığı anahtar kelimelerin, konuşmanın ana fikrini destekleyip desteklemediğini kontrol etmeniz hangi süreci ifade eder?",
+      "secenekler": {
+        "a": "Sadece konuşmayı ezberleme sürecini.",
+        "b": "Dinleme ve izleme sürecini bilinçli olarak değerlendirme sürecini.",
+        "c": "Konuşmacının ses tonunu taklit etme sürecini."
+      },
+      "dogru": "b",
+      "median_time_s": 40,
+      "ipucu": "İçerik ile mesaj arasındaki ilişkiyi sorgulamak, etkin bir değerlendirmenin parçasıdır.",
+      "id": "s08.turkce.u05.k08.orta.2",
+      "kaynak": "YZ taslağı (kazanım: T.D.8.25)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "İzlediğiniz bir haber programında verilen bilgilerin başka kaynaklarla doğrulanmadığını fark ettiniz. Bu gözleminiz, izleme sürecini değerlendirmenize nasıl katkı sağlar?",
+      "secenekler": {
+        "a": "Haberin güvenilirliği konusunda şüpheci ve eleştirel bir yaklaşım geliştirmenizi sağlar.",
+        "b": "Programın izlenmemesi gerektiği sonucuna varmanıza neden olur.",
+        "c": "Sunucunun diksiyonunun hatalı olduğunu düşünmenize neden olur."
+      },
+      "dogru": "a",
+      "median_time_s": 50,
+      "ipucu": "Bilginin doğrulanabilirliği, bir eseri değerlendirirken en önemli kriterlerden biridir.",
+      "id": "s08.turkce.u05.k08.orta.3",
+      "kaynak": "YZ taslağı (kazanım: T.D.8.25)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Bir programı izlerken verilen mesajların amacını sorgulamak, aşağıdaki süreçlerden hangisinin bir parçasıdır?",
+      "secenekler": {
+        "a": "Dinleme ve izleme sürecini değerlendirme.",
+        "b": "Eseri sadece ezberleme.",
+        "c": "Görsel efektleri uygulama."
+      },
+      "dogru": "a",
+      "median_time_s": 20,
+      "ipucu": "Değerlendirme süreci, mesajı ve amacı çözümlemeyi kapsar.",
+      "id": "s08.turkce.u05.k08.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: T.D.8.25)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Aşağıdakilerden hangisi bir dinleme ve izleme süreci değerlendirmesi yaparken sorulması gereken sorulardan biridir?",
+      "secenekler": {
+        "a": "İzlediğim eserin bende uyandırdığı düşünceler nelerdir?",
+        "b": "Bu eseri kimin çektiği benim için önemsizdir.",
+        "c": "İzleme süreci sadece eğlence için yapılmalıdır."
+      },
+      "dogru": "a",
+      "median_time_s": 25,
+      "ipucu": "Etkin değerlendirme, içerik ile kurulan etkileşimi analiz etmeyi gerektirir.",
+      "id": "s08.turkce.u05.k08.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: T.D.8.25)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.turkce.u05.k08",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:35:04.949620+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: T.D.8.25)",
+  "video": null
+}

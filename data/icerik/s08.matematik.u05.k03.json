@@ -1,0 +1,84 @@
+{
+  "ozet": "Dönüşüm geometrisi, düzlemdeki şekillerin konumlarını veya yönlerini değiştiren hareketleri ifade eder. Öteleme, bir şeklin tüm noktalarının aynı yönde ve aynı miktarda kaydırılmasıdır; yansıma ise bir şeklin bir doğruya göre ayna görüntüsünün oluşturulmasıdır. Örneğin, bir oyun karakterini sağa hareket ettirmek öteleme, karakterin gölgesini su birikintisinde görmek ise yansımadır. Ötelemede şeklin büyüklüğü ve yönü değişmez, yansımada ise şekil ters döner. Öğrencilerin sık yaptığı bir hata, yansıma yaparken şeklin boyutlarını değiştirmektir. Oysa yansıma ve ötelemede şekil eş kalır, sadece konumu veya bakış yönü değişir. Bu iki hareketi birleştirerek karmaşık desenler oluşturabiliriz.",
+  "sorular": [
+    {
+      "soru": "Bir oyun karakteri koordinat düzleminde (2, 3) noktasında durmaktadır. Karakter önce 3 birim sağa öteleniyor, ardından y-eksenine göre yansıması alınıyor. Karakterin son konumu neresidir?",
+      "secenekler": {
+        "a": "(-5, 3)",
+        "b": "(5, -3)",
+        "c": "(-2, 3)"
+      },
+      "dogru": "a",
+      "median_time_s": 45,
+      "ipucu": "Önce (2+3, 3) işlemini yap, sonra çıkan sonucun x değerini negatif yap.",
+      "id": "s08.matematik.u05.k03.orta.1",
+      "kaynak": "YZ taslağı (kazanım: MAT.8.5.3)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Koordinat sistemindeki bir üçgenin köşe noktaları (1, 2), (3, 2) ve (2, 5)'tir. Bu üçgen x ekseni boyunca 2 birim sola ötelenip, ardından x eksenine göre yansıtılırsa elde edilen yeni görüntünün bir köşesi hangisi olur?",
+      "secenekler": {
+        "a": "(-1, -2)",
+        "b": "(1, 2)",
+        "c": "(0, 5)"
+      },
+      "dogru": "a",
+      "median_time_s": 60,
+      "ipucu": "Tüm köşe noktalarından önce 2 çıkar, sonra y koordinatlarının işaretini değiştir.",
+      "id": "s08.matematik.u05.k03.orta.2",
+      "kaynak": "YZ taslağı (kazanım: MAT.8.5.3)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir şekil önce y eksenine göre yansıtılıyor, ardından 4 birim yukarı öteleniyor. Şeklin üzerindeki (2, 1) noktası bu işlemler sonucunda hangi koordinata ulaşır?",
+      "secenekler": {
+        "a": "(2, 5)",
+        "b": "(-2, 5)",
+        "c": "(-2, -3)"
+      },
+      "dogru": "b",
+      "median_time_s": 50,
+      "ipucu": "Yansımada x değeri işaret değiştirir, ötelemede y değerine ekleme yapılır.",
+      "id": "s08.matematik.u05.k03.orta.3",
+      "kaynak": "YZ taslağı (kazanım: MAT.8.5.3)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "(4, 5) noktasını 3 birim sağa ötelediğimizde oluşan yeni noktanın koordinatları nedir?",
+      "secenekler": {
+        "a": "(7, 5)",
+        "b": "(4, 8)",
+        "c": "(1, 5)"
+      },
+      "dogru": "a",
+      "median_time_s": 20,
+      "ipucu": "Sağa öteleme işlemi x koordinatına ekleme yapar.",
+      "id": "s08.matematik.u05.k03.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: MAT.8.5.3)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "(2, -3) noktasının x eksenine göre yansıması alındığında oluşan noktanın y koordinatı ne olur?",
+      "secenekler": {
+        "a": "2",
+        "b": "3",
+        "c": "-3"
+      },
+      "dogru": "b",
+      "median_time_s": 20,
+      "ipucu": "X eksenine göre yansımada y değeri işaret değiştirir.",
+      "id": "s08.matematik.u05.k03.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: MAT.8.5.3)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.matematik.u05.k03",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:14:16.442468+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: MAT.8.5.3)",
+  "video": null
+}

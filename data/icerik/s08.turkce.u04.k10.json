@@ -1,0 +1,84 @@
+{
+  "ozet": "Türk hikaye geleneği ve destanlar, toplumumuzun değerlerini ve kültürünü nesilden nesile aktaran en önemli sözlü mirasımızdır. Söz varlığını geliştirmek, dinlediğimiz metinlerdeki kelimelerin anlamlarını bağlam içinde keşfederek onları kendi cümlelerimizde akıcı bir şekilde kullanabilmektir. Örneğin bir destanda 'yiğit' kelimesini duyduğumuzda, bunun sadece cesur değil, aynı zamanda güvenilir ve yardımsever anlamlarını da zihnimizde eşleştirmeliyiz. Günlük hayatta ise sadece 'çok güzel' demek yerine 'etkileyici' veya 'eşsiz' gibi kelimeleri seçmek dil zenginliğimizi artırır. Sık yapılan en büyük yanlış, yeni öğrendiğimiz bir sözcüğü bağlama uygun olmayan, anlamsız cümleler içinde gelişigüzel kullanmaktır. Kelimelerin kullanım alanlarını bilmeden cümle kurmak, anlatılmak istenen duyguyu zayıflatır. Bu yüzden metinleri izlerken kelimelerin bizi hangi hayal dünyasına taşıdığına dikkat etmeliyiz.",
+  "sorular": [
+    {
+      "soru": "Bir destan metnini izlerken kahramanın 'gönlü zengin' biri olduğu ifade ediliyor. Bu ifade ile yazarın anlatmak istediği nedir ve bu kelime grubu günlük hayatta nasıl kullanılmalıdır?",
+      "secenekler": {
+        "a": "Sadece maddi varlığı çok olan kişileri belirtmek için kullanılmalıdır.",
+        "b": "Cömert, hoşgörülü ve iyi niyetli insanları tanımlamak için kullanılmalıdır.",
+        "c": "Sadece destan kahramanları için kullanılan tarihi bir kalıptır."
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Gönül, sevgi ve duyguların merkezidir; zenginlik ise burada sahip olunan iyi huyları temsil eder.",
+      "id": "s08.turkce.u04.k10.orta.1",
+      "kaynak": "YZ taslağı (kazanım: T.D.8.18)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Dinlediğiniz bir hikayede 'Gözleri yollarda kalmıştı' cümlesi geçiyor. Bu sözün anlamı ile aşağıdaki cümlelerden hangisi aynı doğrultuda kullanılmıştır?",
+      "secenekler": {
+        "a": "Kardeşini bekleyen Ayşe, pencerenin önünden bir an olsun ayrılmıyordu.",
+        "b": "Sınava girmeden önce tüm konuları tekrar etmeyi ihmal etmedi.",
+        "c": "Yolculuk sırasında çevredeki ağaçları hayranlıkla izledi."
+      },
+      "dogru": "a",
+      "median_time_s": 40,
+      "ipucu": "Cümledeki ifade, birini özlemle veya merakla beklemek anlamına gelmektedir.",
+      "id": "s08.turkce.u04.k10.orta.2",
+      "kaynak": "YZ taslağı (kazanım: T.D.8.18)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir metinde 'sözü havada kapmak' deyimi kullanılmıştır. Bu deyimle ilgili yapılan aşağıdaki yorumlardan hangisi doğrudur?",
+      "secenekler": {
+        "a": "Söylenen sözleri fiziksel olarak yakalamak ve saklamak demektir.",
+        "b": "Söylenenleri çabucak anlayıp ona göre hareket etmek anlamına gelir.",
+        "c": "Duyulan sözlerin doğruluğuna inanmamak gerektiğini vurgular."
+      },
+      "dogru": "b",
+      "median_time_s": 35,
+      "ipucu": "Birinin demek istediğini tahmin edip hemen tepki vermeyi veya uyanık olmayı ifade eder.",
+      "id": "s08.turkce.u04.k10.orta.3",
+      "kaynak": "YZ taslağı (kazanım: T.D.8.18)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Bir destanda 'yiğit' kelimesinin yerine hangisi getirilirse cümlenin anlamı korunmuş olur?",
+      "secenekler": {
+        "a": "Cesur",
+        "b": "Yaşlı",
+        "c": "Tembel"
+      },
+      "dogru": "a",
+      "median_time_s": 20,
+      "ipucu": "Destan kahramanlarının temel özelliğini düşünün.",
+      "id": "s08.turkce.u04.k10.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: T.D.8.18)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Dinlediğimiz bir metinde geçen 'vakit nakittir' sözü ne anlama gelir?",
+      "secenekler": {
+        "a": "Zamanın çok değerli olduğunu ve boşa harcanmaması gerektiğini belirtir.",
+        "b": "Sadece para kazanmak için çalışmamız gerektiğini anlatır.",
+        "c": "Vaktin alışveriş yapmak için çok önemli bir zaman olduğunu söyler."
+      },
+      "dogru": "a",
+      "median_time_s": 25,
+      "ipucu": "Nakittir ifadesi değerliliği temsil eder.",
+      "id": "s08.turkce.u04.k10.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: T.D.8.18)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.turkce.u04.k10",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:31:17.469358+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: T.D.8.18)",
+  "video": null
+}

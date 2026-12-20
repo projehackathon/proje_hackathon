@@ -1,0 +1,84 @@
+{
+  "ozet": "İletişim sırasında bilmediğimiz kelimelerle karşılaştığımızda, cümlenin genel anlamından veya kelimenin kökünden yararlanarak bir tahmin yürütmek dil becerimizi geliştirir. Örneğin bir arkadaşınız 'Bu proje oldukça meşakkatli görünüyor' dediğinde, cümlenin devamında projenin ne kadar uzun sürdüğünden bahsediyorsa, meşakkatli sözcüğünün zor veya uğraştırıcı anlamını taşıdığını çıkarabilirsiniz. Bu süreçte kelimeyi sadece tek başına değerlendirmek yerine, içinde geçtiği cümlede hangi görevi üstlendiğine bakmak en doğru yöntemdir. Sık yapılan temel bir yanlış ise kelimenin sadece sesine veya yazılışına odaklanarak tahmin yürütmek yerine, o an sözlük kullanmayı tamamen bırakmaktır. Tahmin yürütmek bir başlangıçtır, ancak tahmininizi sözlükten kontrol etmek öğrenmeyi kalıcı kılar. Dinlediğiniz içeriklerde bağlamı doğru okumak, kelime dağarcığınızı zenginleştirir.",
+  "sorular": [
+    {
+      "soru": "Bir belgeselde izlediğiniz spiker 'Şehrin mimarisindeki bu girift yapı, aslında geçmiş medeniyetlerin izlerini taşıyor' diyor. Spikerin konuşmasının devamında binadaki karmaşık desenlerden ve iç içe geçmiş taş oymalarından bahsettiğine göre, 'girift' kelimesinin anlamı nedir?",
+      "secenekler": {
+        "a": "Eski ve yıkık dökük",
+        "b": "Karmaşık ve iç içe geçmiş",
+        "c": "Sade ve kolay anlaşılır"
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Cümlede bahsedilen desenlerin durumu kelimenin anlamını ele veriyor.",
+      "id": "s08.turkce.u01.k02.orta.1",
+      "kaynak": "YZ taslağı (kazanım: T.D.8.4)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir arkadaşınızın 'Onun bu tarz münasebetsiz davranışları gruptaki herkesi rahatsız etmeye başladı' dediğini duyuyorsunuz. Arkadaşınız hemen ardından 'Bir daha toplantıya geç gelip herkesin sözünü kesmemelisin' dediğine göre, 'münasebetsiz' sözcüğü için hangisi söylenebilir?",
+      "secenekler": {
+        "a": "Yersiz ve kaba",
+        "b": "Çok neşeli ve hızlı",
+        "c": "Bilgi verici ve ciddi"
+      },
+      "dogru": "a",
+      "median_time_s": 40,
+      "ipucu": "Toplantıda söz kesmek nasıl bir davranıştır?",
+      "id": "s08.turkce.u01.k02.orta.2",
+      "kaynak": "YZ taslağı (kazanım: T.D.8.4)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir tiyatro oyununda karakter 'Tüm servetini bu muğlak yatırıma harcadı, sonuçta ne kazanacağını kimse bilmiyor' diyor. Karakterin belirsizlikten bahsettiği göz önüne alınırsa, 'muğlak' kelimesinin anlamı hangisidir?",
+      "secenekler": {
+        "a": "Çok kazançlı ve parlak",
+        "b": "Kesin ve net",
+        "c": "Anlaşılması güç, belirsiz"
+      },
+      "dogru": "c",
+      "median_time_s": 35,
+      "ipucu": "Sonucun bilinmemesi durumu durumu açıklar.",
+      "id": "s08.turkce.u01.k02.orta.3",
+      "kaynak": "YZ taslağı (kazanım: T.D.8.4)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Bir konuşmada geçen 'anlamını bilmediğimiz sözcüklerin anlamını tahmin etme' sürecinde en çok hangi unsurdan faydalanılır?",
+      "secenekler": {
+        "a": "Cümlenin bağlamından",
+        "b": "Kelimenin renginden",
+        "c": "Sadece kelimenin yazılışından"
+      },
+      "dogru": "a",
+      "median_time_s": 20,
+      "ipucu": "Cümledeki diğer kelimeler ipucu verir.",
+      "id": "s08.turkce.u01.k02.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: T.D.8.4)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Tahmin edilen bir kelimenin gerçek anlamını kesin olarak öğrenmek için izlenmesi gereken en doğru yöntem nedir?",
+      "secenekler": {
+        "a": "Arkadaşa sormak",
+        "b": "Sözlüğe bakmak",
+        "c": "Kendi kendine yeni bir anlam uydurmak"
+      },
+      "dogru": "b",
+      "median_time_s": 15,
+      "ipucu": "Kelime anlamları için temel başvuru kaynağımızdır.",
+      "id": "s08.turkce.u01.k02.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: T.D.8.4)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.turkce.u01.k02",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:21:14.579034+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: T.D.8.4)",
+  "video": null
+}

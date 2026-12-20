@@ -1,0 +1,84 @@
+{
+  "ozet": "Vatan sevgisi, kişinin doğup büyüdüğü, kimlik kazandığı topraklara duyduğu derin bağlılık ve sorumluluk duygusudur. Yüzey anlam ise bir metni dinlerken veya izlerken konuşmacının doğrudan dile getirdiği, özel bir çıkarım yapmaksızın anlaşılan ilk ve zahiri mesajdır. Örneğin; bir konuşmacı 'Vatanımızı temiz tutmak en büyük görevimizdir' dediğinde, buradaki yüzey anlam vatanın çevre temizliğine özen göstermemiz gerektiğidir. Sık yapılan en büyük yanlış, yüzey anlamı belirlemek yerine metnin altına gizlenmiş olması muhtemel derin anlamları veya sembolik yargıları arayarak ilk eldeki somut ifadeyi gözden kaçırmaktır. Oysa bir metnin neyi savunduğunu anlamak için önce konuşmacının doğrudan söylediği açık cümlelere odaklanılmalıdır. Bu temel seviyedeki okuma, sağlıklı bir iletişim için atılacak ilk ve en kritik adımdır.",
+  "sorular": [
+    {
+      "soru": "Bir okul toplantısında konuşan okul müdürü, 'Okulumuzun bahçesindeki her bir fidanı dikmek ve onları sulayarak büyütmek, bizim için bu topraklara karşı bir vefa borcudur.' demiştir. Bu konuşmanın yüzey anlamı nedir?",
+      "secenekler": {
+        "a": "Bahçedeki ağaçların tarihi önemi büyüktür.",
+        "b": "Okul bahçesindeki fidanların bakımı bir sorumluluktur.",
+        "c": "Doğa sevgisi vatan sevgisinden üstündür."
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Konuşmacının doğrudan ağaç bakımı ve görev bilinciyle ilgili söylediklerine odaklan.",
+      "id": "s08.turkce.u02.k03.orta.1",
+      "kaynak": "YZ taslağı (kazanım: T.D.8.5)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir belgeselde vatan sevgisini anlatan kişi, 'Şehitlerimizin mirasına sahip çıkmak, bugün görevlerimizi en iyi şekilde yerine getirerek ülkemizi kalkındırmaktır.' ifadesini kullanmıştır. Bu ifadenin doğrudan yüzey anlamı nedir?",
+      "secenekler": {
+        "a": "Geçmişe duyulan saygı, günümüzdeki başarılı çalışmalarla gösterilir.",
+        "b": "Şehitler sadece kalkınma sayesinde anılabilir.",
+        "c": "Sadece iş sahipleri vatansever sayılır."
+      },
+      "dogru": "a",
+      "median_time_s": 50,
+      "ipucu": "Cümledeki 'mirasa sahip çıkmak' ile 'kalkınmak' arasındaki ilişkiyi kelimelere sadık kalarak oku.",
+      "id": "s08.turkce.u02.k03.orta.2",
+      "kaynak": "YZ taslağı (kazanım: T.D.8.5)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir şair, 'Bu vatanın toprağını her sabah selamlamak ve onun taşına bile zarar vermemek, her vatandaşın en temel kuralıdır.' dizelerini okumuştur. Bu dizelerde savunulan yüzey anlam aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "a": "Vatan toprağına her sabah dua edilmelidir.",
+        "b": "Vatana zarar vermemek temel bir sorumluluktur.",
+        "c": "Vatan sevgisi sadece taşları korumakla oluşur."
+      },
+      "dogru": "b",
+      "median_time_s": 40,
+      "ipucu": "Şairin doğrudan belirttiği 'zarar vermeme' vurgusunu göz önünde bulundur.",
+      "id": "s08.turkce.u02.k03.orta.3",
+      "kaynak": "YZ taslağı (kazanım: T.D.8.5)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Bir haber bülteninde 'Vatan sevgisi, sınırları korumakla başlar' dendiğinde, bu cümlenin yüzey anlamı nedir?",
+      "secenekler": {
+        "a": "Sınırların korunması bir vatanseverlik göstergesidir.",
+        "b": "Vatan sadece sınırlardan ibarettir.",
+        "c": "Sınırları korumayan kimse vatansever değildir."
+      },
+      "dogru": "a",
+      "median_time_s": 25,
+      "ipucu": "Cümlenin en yalın, doğrudan ifade ettiği yargıyı bul.",
+      "id": "s08.turkce.u02.k03.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: T.D.8.5)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Yüzey anlamı belirlemek için aşağıdakilerden hangisi bir yöntemdir?",
+      "secenekler": {
+        "a": "Metindeki kelimelerin gizli anlamlarını tahmin etmek.",
+        "b": "Konuşmacının doğrudan söylediklerini olduğu gibi anlamak.",
+        "c": "Metinde bahsedilmeyen olayları kurgulamak."
+      },
+      "dogru": "b",
+      "median_time_s": 20,
+      "ipucu": "Yüzey anlam 'görünür olan' demektir.",
+      "id": "s08.turkce.u02.k03.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: T.D.8.5)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.turkce.u02.k03",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:25:05.634812+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: T.D.8.5)",
+  "video": null
+}

@@ -1,0 +1,84 @@
+{
+  "ozet": "Dünya üzerindeki farklı kültürler, insanların yemek pişirme biçimlerini ve damak zevklerini belirleyen en temel unsurlardır. Coğrafi konum, iklim ve gelenekler, bir toplumun mutfak kültürünü şekillendirerek ona özgünlük kazandırır. Örneğin, Uzak Doğu'da pirinç temel besin maddesiyken, Akdeniz mutfağında zeytinyağı ve sebzeler ön plandadır. Bu farklılıklar, insanların dünyaya bakış açısını zenginleştirir ve birbirlerini anlamalarına katkı sağlar. Kendi yeme alışkanlıklarımızı düşünürken diğer kültürlere saygı duymak, kültürel farkındalık için çok değerlidir. Sık yapılan bir yanlış, yabancı yemekleri denemeden yargılamaktır; oysa her yeni lezzet keşfedilmeyi bekleyen bir kültür parçasıdır.",
+  "sorular": [
+    {
+      "soru": "Ayşe, arkadaşının getirdiği egzotik yemeği kokusu farklı olduğu için reddetmiştir. Bu durum kültürel farkındalık açısından nasıl değerlendirilebilir?",
+      "secenekler": {
+        "a": "Ayşe kültürel çeşitliliğe açık bir tutum sergilemektedir.",
+        "b": "Ayşe farklı mutfak kültürlerini deneme konusunda ön yargılı davranmaktadır.",
+        "c": "Ayşe sadece sağlıklı beslenme kurallarına uygun hareket etmektedir."
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Yeni bir lezzeti sadece kokusu üzerinden yargılamak keşfetmeyi engeller.",
+      "id": "s08.ingilizce.u06.k18.orta.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.6.W7)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir İtalyan için makarna vazgeçilmez bir öğünken, bir Japon için suşi kültürel bir kimliktir. Bu iki farklılığın temel sebebi nedir?",
+      "secenekler": {
+        "a": "Sadece insanların damak zevklerinin tamamen birbirinden bağımsız olması.",
+        "b": "Coğrafi konum, iklim ve tarihsel süreçlerin mutfak kültürünü şekillendirmesi.",
+        "c": "Dünyadaki tüm insanların aynı malzemelere ulaşımının mümkün olması."
+      },
+      "dogru": "b",
+      "median_time_s": 50,
+      "ipucu": "Mutfak kültürü, bir toplumun yaşadığı yerin imkanları ile doğrudan ilişkilidir.",
+      "id": "s08.ingilizce.u06.k18.orta.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.6.W7)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Farklı ülkelerden gelen öğrencilerin katıldığı bir etkinlikte, herkesin kendi geleneksel yemeğini tanıtması isteniyor. Bu etkinliğin en önemli amacı ne olabilir?",
+      "secenekler": {
+        "a": "Hangi ülkenin yemeğinin daha lezzetli olduğunu kanıtlamak.",
+        "b": "Sadece insanların ne kadar yemek yediğini ölçmek.",
+        "c": "Farklı kültürlerin yemek geleneklerini anlayarak karşılıklı saygı geliştirmek."
+      },
+      "dogru": "c",
+      "median_time_s": 40,
+      "ipucu": "Kültürel paylaşım etkinlikleri, farklılıklara saygı duymayı öğretir.",
+      "id": "s08.ingilizce.u06.k18.orta.3",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.6.W7)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Aşağıdakilerden hangisi bir toplumun mutfak kültürünü oluşturan etkenlerden biri değildir?",
+      "secenekler": {
+        "a": "O bölgenin iklimi ve yetiştirdiği ürünler.",
+        "b": "Yemekleri hazırlama biçimleri.",
+        "c": "Sadece bir ülkenin kullandığı teknolojik aletler."
+      },
+      "dogru": "c",
+      "median_time_s": 20,
+      "ipucu": "Mutfak kültürü yiyeceklerle ilgilidir, teknolojik cihazlarla değil.",
+      "id": "s08.ingilizce.u06.k18.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.6.W7)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Farklı yemek kültürlerine karşı nasıl bir tutum sergilemeliyiz?",
+      "secenekler": {
+        "a": "Her zaman kendi yemeğimizin en iyisi olduğunu savunmalıyız.",
+        "b": "Farklı lezzetlere karşı meraklı ve saygılı olmalıyız.",
+        "c": "Yabancı yemekleri asla tatmamalıyız."
+      },
+      "dogru": "b",
+      "median_time_s": 15,
+      "ipucu": "Farklılıklar bizi zenginleştirir.",
+      "id": "s08.ingilizce.u06.k18.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.6.W7)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.ingilizce.u06.k18",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:05:12.116843+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: ENG.8.6.W7)",
+  "video": null
+}

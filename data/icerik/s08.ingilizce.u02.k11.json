@@ -1,0 +1,84 @@
+{
+  "ozet": "Sınıf içi yaşam ve öğrenme sürecinde tercihlerimizi ifade etmek için belirli kalıplar kullanırız. Özellikle bir şeyi yapmayı tercih ettiğimizi belirtmek için 'prefer', 'would rather' veya 'like' gibi ifadelerden faydalanırız. Örneğin; 'I prefer listening to music while studying' cümlesi, ders çalışırken müzik dinlemeyi tercih ettiğinizi gösterir. Bu ifadeleri kullanırken fiillerin 'ing' takısı alması veya yalın kalması gibi dil bilgisi kurallarına dikkat etmeniz gerekir. Sık yapılan bir yanlış, 'prefer' kelimesinden sonra gelen fiili yanlış biçimlendirmektir. Örneğin, 'I prefer to study' yerine 'I prefer study' demek dil bilgisi açısından hatalı bir kullanımdır. Bu yapıları doğru kullanmak, kendi öğrenme tarzınızı İngilizce olarak akıcı bir şekilde anlatmanızı sağlar.",
+  "sorular": [
+    {
+      "soru": "Ayse says, 'I enjoy using digital tools, but I find watching educational videos more helpful than reading long texts.' Which of the following is true about Ayse's preference?",
+      "secenekler": {
+        "a": "She prefers reading to watching videos.",
+        "b": "She would rather watch videos than read texts.",
+        "c": "She prefers reading texts to watching videos."
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Cümlede 'more helpful than' ifadesi hangi aktivitenin daha çok tercih edildiğini gösterir?",
+      "id": "s08.ingilizce.u02.k11.orta.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.2.G1)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Mete: 'I think working in pairs is boring. I like studying alone.' According to this, which option describes Mete's preference?",
+      "secenekler": {
+        "a": "He prefers studying alone to working in pairs.",
+        "b": "He would rather work in pairs than study alone.",
+        "c": "He likes working in pairs more than studying alone."
+      },
+      "dogru": "a",
+      "median_time_s": 40,
+      "ipucu": "Mete'nin sevdiği ve sevmediği yöntemleri karşılaştırarak 'prefer' kalıbına yerleştir.",
+      "id": "s08.ingilizce.u02.k11.orta.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.2.G1)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Which sentence is grammatically correct for expressing a preference for learning activities?",
+      "secenekler": {
+        "a": "I prefer to play games than doing worksheets.",
+        "b": "I would rather play games than do worksheets.",
+        "c": "I prefer playing games rather than do worksheets."
+      },
+      "dogru": "b",
+      "median_time_s": 35,
+      "ipucu": "'Would rather' yapısından sonra gelen fiil nasıl olmalıdır?",
+      "id": "s08.ingilizce.u02.k11.orta.3",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.2.G1)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Which word is commonly used to express a personal choice or preference?",
+      "secenekler": {
+        "a": "Prefer",
+        "b": "Always",
+        "c": "Yesterday"
+      },
+      "dogru": "a",
+      "median_time_s": 15,
+      "ipucu": "Ünitemizin ana konusu olan 'tercih etmek' fiilini hatırla.",
+      "id": "s08.ingilizce.u02.k11.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.2.G1)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Complete the sentence: 'I ________ studying science to history.'",
+      "secenekler": {
+        "a": "like",
+        "b": "prefer",
+        "c": "would"
+      },
+      "dogru": "b",
+      "median_time_s": 20,
+      "ipucu": "İki dersi kıyaslarken kullandığımız temel kelimeyi seç.",
+      "id": "s08.ingilizce.u02.k11.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.2.G1)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.ingilizce.u02.k11",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T01:55:03.821059+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: ENG.8.2.G1)",
+  "video": null
+}

@@ -1,0 +1,84 @@
+{
+  "ozet": "Yaşadığımız yerler; şehirler veya kırsal bölgeler olarak iki ana kategoriye ayrılır ve her birinin kendine has özellikleri vardır. Şehir yaşamı iş imkanları, sosyal aktiviteler ve alışveriş merkezleri açısından zengindir ancak gürültülü ve kalabalık olabilir. Kırsal yaşam ise genellikle sakin, doğa ile iç içe ve huzurludur; ancak toplu taşıma veya sosyal etkinliklere erişim kısıtlıdır. Örneğin, arkadaşlarınızla bir futbol maçına gitmek şehirde çok kolaysa, köyde kendi oyununuzu kurmak daha keyifli olabilir. Sık yapılan bir yanlış ise, şehir hayatının her zaman kırsal hayattan daha iyi olduğunu düşünmektir; aslında önemli olan kişinin ihtiyaçlarıdır. Doğru olan, hem şehrin hem de kırsalın avantajlarını ve dezavantajlarını tartarak bize hangisinin daha uygun olduğuna karar vermektir.",
+  "sorular": [
+    {
+      "soru": "Ayşe şehirden kırsala taşınmıştır. Eskiden her hafta sinemaya gidebiliyorken, şimdi sadece doğa yürüyüşleri yapabiliyor. Ayşe'nin bu deneyimi hakkında ne söylenebilir?",
+      "secenekler": {
+        "a": "Sosyal etkinliklere erişimi artmıştır.",
+        "b": "Kırsal yaşamın sakinliğini deneyimlemektedir.",
+        "c": "Şehir yaşamının tüm imkanlarına hala sahiptir."
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Sinemadan doğa yürüyüşüne geçiş, sosyal olanakların azalması ancak sakinliğin artmasıdır.",
+      "id": "s08.ingilizce.u05.k03.orta.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.5.L3)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Mehmet, 'Şehirlerde trafik çok yoğun, bu yüzden işe geç kalıyorum' diyor. Bu ifadeye göre şehrin hangi dezavantajından bahsetmektedir?",
+      "secenekler": {
+        "a": "Toplu taşıma çeşitliliğinin azlığı.",
+        "b": "Sosyal alanların eksikliği.",
+        "c": "Ulaşım ve kalabalık kaynaklı stres faktörü."
+      },
+      "dogru": "c",
+      "median_time_s": 40,
+      "ipucu": "Trafik yoğunluğu şehirlerin en yaygın ulaşım sorunudur.",
+      "id": "s08.ingilizce.u05.k03.orta.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.5.L3)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir grup öğrenci hafta sonu için plan yapıyor. Biri 'Müzeye gidelim', diğeri 'Parkta bisiklete binelim' diyor. Bu durum sosyal hayatı nasıl etkiler?",
+      "secenekler": {
+        "a": "Sadece kırsal bölgelerde sosyal etkinlik yapılabilir.",
+        "b": "Şehirdeki çeşitlilik, farklı ilgi alanlarına hitap eder.",
+        "c": "İki seçenek de sadece köy yaşamında mümkündür."
+      },
+      "dogru": "b",
+      "median_time_s": 50,
+      "ipucu": "Müze gibi kültürel mekanlar genellikle şehir merkezlerinde bulunur.",
+      "id": "s08.ingilizce.u05.k03.orta.3",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.5.L3)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Aşağıdakilerden hangisi genellikle bir şehirde bulunan sosyal bir aktivitedir?",
+      "secenekler": {
+        "a": "Sessizce tarlada kitap okumak.",
+        "b": "Modern bir alışveriş merkezinde gezmek.",
+        "c": "Çok küçük bir köyde yürüyüş yapmak."
+      },
+      "dogru": "b",
+      "median_time_s": 20,
+      "ipucu": "Alışveriş merkezleri (shopping malls) genellikle büyük şehirlerde olur.",
+      "id": "s08.ingilizce.u05.k03.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.5.L3)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Kırsal yaşamın en belirgin özelliği nedir?",
+      "secenekler": {
+        "a": "Gürültü ve yoğun trafik.",
+        "b": "Çok yüksek binalar ve oteller.",
+        "c": "Sakinlik ve doğa ile iç içe olmak."
+      },
+      "dogru": "c",
+      "median_time_s": 20,
+      "ipucu": "Kırsal alanlar şehirlerin gürültüsünden uzak yerlerdir.",
+      "id": "s08.ingilizce.u05.k03.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.5.L3)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.ingilizce.u05.k03",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:01:13.091158+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: ENG.8.5.L3)",
+  "video": null
+}

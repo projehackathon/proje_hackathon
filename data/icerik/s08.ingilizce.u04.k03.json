@@ -1,0 +1,84 @@
+{
+  "ozet": "Aile hayatı, bireylerin birbirleriyle olan etkileşimleri, ev içindeki sorumlulukların paylaşımı ve yaşam tarzlarının bütünüdür. Sağlıklı bir aile yapısı; sevgi, saygı, açık iletişim ve karşılıklı yardımlaşma üzerine kurulur. Örneğin, akşam yemeği hazırlığı sırasında herkesin küçük bir görev üstlenmesi hem iş yükünü hafifletir hem de aile içi bağları güçlendirir. Birçok kişi, ev işlerinin sadece bir kişiye ait olduğunu düşünerek yanlış bir tutum sergiler; ancak sorumluluk paylaşımı huzurlu bir yuvanın temel anahtarıdır. Farklı ev türlerinde yaşasak da, önemli olan evin fiziksel özelliklerinden ziyade orada kurulan sevgi dolu ilişkilerdir. Sorunlarla karşılaşıldığında dürüstçe konuşmak, olası çatışmaları kolayca çözmemizi sağlar.",
+  "sorular": [
+    {
+      "soru": "Ayşe, ailesinin evde kurallara uymadığını ve iş bölümü yapılmadığını düşünerek üzülüyor. Bu sorunu çözmek için en etkili yol hangisidir?",
+      "secenekler": {
+        "a": "Kimseyle konuşmadan kendi odasına çekilmek",
+        "b": "Aile toplantısı yapıp iş bölümü için ortak kararlar almak",
+        "c": "Sadece annesinin kurallarına uymak"
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Problem çözmek için iletişim kurmak ve işbirliği yapmak en iyisidir.",
+      "id": "s08.ingilizce.u04.k03.orta.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.4.L3)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Modern bir ailede babanın mutfakta yemek yapması ve çocuğun masayı toplaması neyi ifade eder?",
+      "secenekler": {
+        "a": "Evdeki kuralların karmaşık olduğunu",
+        "b": "Sorumlulukların aile üyeleri arasında paylaşıldığını",
+        "c": "Kimsenin kendi görevini bilmediğini"
+      },
+      "dogru": "b",
+      "median_time_s": 40,
+      "ipucu": "İş bölümü, yükü hafifletir ve huzuru artırır.",
+      "id": "s08.ingilizce.u04.k03.orta.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.4.L3)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Küçük bir apartman dairesi ile geniş bir bahçeli ev karşılaştırıldığında, hangisi aile hayatı için her zaman geçerli bir kuraldır?",
+      "secenekler": {
+        "a": "Geniş evler her zaman daha mutlu aileler barındırır",
+        "b": "Küçük evler aile içi iletişimi imkansız kılar",
+        "c": "Mutluluğun temel kaynağı evin boyutu değil, aile içindeki sevgi ve saygıdır"
+      },
+      "dogru": "c",
+      "median_time_s": 50,
+      "ipucu": "Evin fiziksel yapısı, kurulan duygusal bağdan daha az önemlidir.",
+      "id": "s08.ingilizce.u04.k03.orta.3",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.4.L3)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Aile üyelerinin evdeki günlük işlere yardım etmesine ne ad verilir?",
+      "secenekler": {
+        "a": "İş bölümü",
+        "b": "Yalnızlık",
+        "c": "Kavga"
+      },
+      "dogru": "a",
+      "median_time_s": 20,
+      "ipucu": "Herkesin bir görev alması sürecine iş bölümü denir.",
+      "id": "s08.ingilizce.u04.k03.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.4.L3)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Aşağıdakilerden hangisi ev içindeki huzuru olumlu etkiler?",
+      "secenekler": {
+        "a": "Kaba konuşmak",
+        "b": "Nezaket kurallarına uymak",
+        "c": "Kuralları görmezden gelmek"
+      },
+      "dogru": "b",
+      "median_time_s": 20,
+      "ipucu": "Nezaket, iletişimin anahtarıdır.",
+      "id": "s08.ingilizce.u04.k03.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.4.L3)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.ingilizce.u04.k03",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T01:59:04.871007+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: ENG.8.4.L3)",
+  "video": null
+}

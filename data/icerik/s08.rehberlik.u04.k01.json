@@ -1,0 +1,84 @@
+{
+  "ozet": "Sınıf rehberlik programı etkinliklerine yönelik duygu ve düşünceleri yansıtmak, kişinin yaşadığı tecrübeyi analiz ederek kendine has bir anlam çıkarmasıdır. Bu süreç, sadece etkinliklere katılmakla kalmayıp, bu etkinliklerin size neler hissettirdiğini ve öğrendiklerinizi nasıl kullandığınızı fark etmenizi sağlar. Örneğin bir grup çalışması sonrasında 'Kendimi ifade ederken zorlandım ama dinlendiğimi hissetmek beni mutlu etti' demek, sağlıklı bir duygu yansıtmaktır. Sık yapılan bir yanlış ise, etkinlikleri sadece 'güzeldi' veya 'sıkıcıydı' gibi yüzeysel ifadelerle geçiştirmektir. İçselleştirilmeyen deneyimler gelişim sağlamaz. Kendi iç dünyanıza dürüstçe bakmak, akademik ve sosyal başarılarınızı artıracak en güçlü becerilerdendir.",
+  "sorular": [
+    {
+      "soru": "Bir rehberlik etkinliği sırasında arkadaşlarınızın sizi dinlemediğini fark ettiniz. Bu durum sonrası 'Etkinlik verimsizdi, kimse beni dinlemedi.' yerine 'Fikirlerimi paylaşırken sesimi daha etkili kullanmadığım için zorlandım.' şeklinde düşünmek aşağıdakilerden hangisini sağlar?",
+      "secenekler": {
+        "a": "Kendi sorumluluğunu alarak kişisel gelişimine odaklanmayı",
+        "b": "Arkadaşlarınla tartışmaya girmeyi",
+        "c": "Etkinlikleri tamamen bırakmayı"
+      },
+      "dogru": "a",
+      "median_time_s": 45,
+      "ipucu": "Kendi davranışlarının sonuçlarını değerlendirmek gelişimi hızlandırır.",
+      "id": "s08.rehberlik.u04.k01.orta.1",
+      "kaynak": "YZ taslağı (kazanım: kod yok)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Dönem başında katıldığınız bir rehberlik çalışmasında çok çekingen hissederken, dönem sonunda benzer bir çalışmada söz aldınız. Bu değişiminizi not ederken aşağıdaki ifadelerden hangisi daha anlamlı bir yansıtmadır?",
+      "secenekler": {
+        "a": "Dönem sonunda kendimi daha rahat hissettim çünkü hata yapma korkumun yersiz olduğunu anladım.",
+        "b": "Dönem başında çekingen olmam öğretmenimin hatasıydı.",
+        "c": "Sınıftaki arkadaşlarımla daha fazla oyun oynadığım için konuşmaya başladım."
+      },
+      "dogru": "a",
+      "median_time_s": 50,
+      "ipucu": "Duyguların altında yatan nedeni ve gelişimi fark etmeye çalış.",
+      "id": "s08.rehberlik.u04.k01.orta.2",
+      "kaynak": "YZ taslağı (kazanım: kod yok)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Sınıf rehberlik programında 'İletişim' konulu bir çalışma yaptınız. Çalışma sonunda duygularınızı kağıda yazarken 'Sadece diğerlerinin ne dediğine değil, kendi içimde ne hissettiğime baktım' ifadesini kullandınız. Bu durumun faydası nedir?",
+      "secenekler": {
+        "a": "Sadece başkalarının düşüncelerini kopyalamak",
+        "b": "Kendi duygu ve düşüncelerinin farkındalığını artırmak",
+        "c": "Etkinliği en kısa sürede bitirmek"
+      },
+      "dogru": "b",
+      "median_time_s": 40,
+      "ipucu": "Öz farkındalık, kendi iç sesini duymakla başlar.",
+      "id": "s08.rehberlik.u04.k01.orta.3",
+      "kaynak": "YZ taslağı (kazanım: kod yok)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Sınıf rehberlik etkinliklerine katıldıktan sonra hissettiklerini düşünmek ve ifade etmek süreci aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "a": "Duygu ve düşünce yansıtma",
+        "b": "Sınıf kurallarını belirleme",
+        "c": "Ders çalışmayı bırakma"
+      },
+      "dogru": "a",
+      "median_time_s": 20,
+      "ipucu": "Etkinliklerden sonra yaptığımız değerlendirme sürecidir.",
+      "id": "s08.rehberlik.u04.k01.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: kod yok)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Bir rehberlik etkinliğinden sonra 'Bugün neler öğrendim ve kendimle ilgili neyi fark ettim?' sorusunu sormak neden önemlidir?",
+      "secenekler": {
+        "a": "Sadece zaman geçirmek için",
+        "b": "Kendini daha iyi tanımak ve öğrenmeyi desteklemek için",
+        "c": "Öğretmeni memnun etmek için"
+      },
+      "dogru": "b",
+      "median_time_s": 25,
+      "ipucu": "Kişisel farkındalık, kendini tanımakla başlar.",
+      "id": "s08.rehberlik.u04.k01.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: kod yok)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.rehberlik.u04.k01",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:19:13.416378+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: kod yok)",
+  "video": null
+}

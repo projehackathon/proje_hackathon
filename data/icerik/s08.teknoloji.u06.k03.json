@@ -1,0 +1,84 @@
+{
+  "ozet": "Ulaşım teknolojileri, insanların ve yüklerin bir yerden başka bir yere daha hızlı, güvenli ve verimli taşınmasını sağlayan araçların geliştirilmesidir. Farklı ortamlarda çalışabilen ulaşım araçları, hem karada hem denizde veya hem havada hem karada hareket edebilen hibrit sistemlerdir. Örneğin, amfibi araçlar hem karada tekerlekleri üzerinde hem de suda gövde yapıları sayesinde yüzerek gidebilirler. Bu araçların tasarımında çevresel koşullara uyum sağlayacak esnek malzemeler kullanılması hayati önem taşır. Tasarım sürecinde sık yapılan bir yanlış ise sadece aracın estetik görünümüne odaklanıp, hareket mekanizmasının farklı zeminlerdeki fiziksel tepkilerini göz ardı etmektir. Başarılı bir ulaşım aracı tasarımı, hem işlevselliği hem de zorlu ortam şartlarına dayanıklılığı bir arada sunmalıdır.",
+  "sorular": [
+    {
+      "soru": "Bir mühendis, hem sığ sularda hem de engebeli orman arazilerinde gidebilecek bir araç tasarlıyor. Tasarımın verimli olması için aracın hangi temel özelliği ön planda tutulmalıdır?",
+      "secenekler": {
+        "a": "Aracın sadece elektrik enerjisiyle çalışması",
+        "b": "Su ve kara şartlarına uygun, yüksek tutuş sağlayan gövde tasarımı",
+        "c": "Aracın mümkün olan en yüksek hıza ulaşması"
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Farklı ortamlar dediği için aracın hem suda hem karada dengeli olması gerekir.",
+      "id": "s08.teknoloji.u06.k03.orta.1",
+      "kaynak": "YZ taslağı (kazanım: TT.8.6.3)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Denizden karaya çıkan bir aracın tekerlekleri, deniz suyundan ve kumdan etkilenmemesi için nasıl geliştirilmelidir?",
+      "secenekler": {
+        "a": "Korozyona dayanıklı malzemeler ve özel kaplamalarla güçlendirilmelidir",
+        "b": "Sadece karada kullanılacak şekilde sabitlenmelidir",
+        "c": "Daha ağır metaller kullanılarak ağırlığı artırılmalıdır"
+      },
+      "dogru": "a",
+      "median_time_s": 40,
+      "ipucu": "Tuzlu su ve kum malzemelere zarar verir.",
+      "id": "s08.teknoloji.u06.k03.orta.2",
+      "kaynak": "YZ taslağı (kazanım: TT.8.6.3)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir ulaşım aracını tasarlarken prototip oluşturmanın temel amacı aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "a": "Aracın rengini belirleyerek pazarlama yapmak",
+        "b": "Tasarımın farklı ortamlarda nasıl çalıştığını test edip eksikleri görmek",
+        "c": "Aracın üretim maliyetini artırarak daha kaliteli görünmesini sağlamak"
+      },
+      "dogru": "b",
+      "median_time_s": 35,
+      "ipucu": "Prototip, ürünün gerçek dünyadaki performansını anlamamızı sağlar.",
+      "id": "s08.teknoloji.u06.k03.orta.3",
+      "kaynak": "YZ taslağı (kazanım: TT.8.6.3)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Hem karada hem de suda hareket edebilen ulaşım araçlarına ne ad verilir?",
+      "secenekler": {
+        "a": "Amfibi araçlar",
+        "b": "Hava taşıtları",
+        "c": "Raylı sistemler"
+      },
+      "dogru": "a",
+      "median_time_s": 15,
+      "ipucu": "İki ortamda yaşayabilen canlılar için kullanılan kelimeye benzer.",
+      "id": "s08.teknoloji.u06.k03.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: TT.8.6.3)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Farklı ortamlarda çalışan ulaşım aracı tasarlarken ilk adım nedir?",
+      "secenekler": {
+        "a": "Aracı seri üretime geçirmek",
+        "b": "İhtiyacı belirlemek ve fikir geliştirmek",
+        "c": "Aracı mağazada satmak"
+      },
+      "dogru": "b",
+      "median_time_s": 15,
+      "ipucu": "Tasarım süreci her zaman bir problem tespiti ve fikirle başlar.",
+      "id": "s08.teknoloji.u06.k03.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: TT.8.6.3)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.teknoloji.u06.k03",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:21:04.326780+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: TT.8.6.3)",
+  "video": null
+}

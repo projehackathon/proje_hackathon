@@ -1,0 +1,84 @@
+{
+  "ozet": "Dünya üzerindeki kültürler, yemek hazırlama tarzları ve damak tatları bakımından büyük bir çeşitlilik gösterir. Her toplumun coğrafi koşulları ve gelenekleri, kendine has bir mutfak kültürü oluşturmuştur. Örneğin, bazı kültürler taze sebzeleri buharda pişirmeyi tercih ederken, diğerleri baharatlı et yemeklerini kızartarak tüketmeyi sever. Bu farklılıkları anlamak, dünyayı keşfetmemize ve başkalarına saygı duymamıza yardımcı olur. Yemek kültürü sadece beslenmek değil, aynı zamanda o toplumun tarihini ve sosyal hayatını yansıtan bir aynadır. Sık yapılan bir yanlış ise, kendi mutfağımızın dışındaki yemek tarzlarını 'tuhaf' olarak nitelendirmektir; oysa her mutfak kendi içinde dengeli ve değerlidir.",
+  "sorular": [
+    {
+      "soru": "Ayşe bir değişim öğrencisi olarak Japonya'ya gitmiştir ve burada yemeklerin çok az yağlı olduğunu, genelde taze balık ve sebze kullanıldığını fark etmiştir. Ayşe'nin bu gözlemi aşağıdaki hangi ifadeyi destekler?",
+      "secenekler": {
+        "a": "Japon mutfağı genelde kızartma ağırlıklıdır.",
+        "b": "Dünyadaki her kültür aynı pişirme tekniklerini kullanır.",
+        "c": "Farklı coğrafyaların yemek hazırlama stilleri birbirinden ayrılır."
+      },
+      "dogru": "c",
+      "median_time_s": 45,
+      "ipucu": "Japon mutfağının temel özelliklerini, genel dünya mutfaklarıyla kıyaslayın.",
+      "id": "s08.ingilizce.u06.k20.orta.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.6.S2)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir arkadaşınız 'Ben Meksika yemeklerini seviyorum çünkü acı ve baharatlılar' dediğinde, ona ne tür bir cevap vermeniz mutfak kültürüne dair hoşgörünüzü gösterir?",
+      "secenekler": {
+        "a": "Neden sadece baharatlı yemekleri tercih ediyorsun?",
+        "b": "Anlıyorum, farklı mutfakların kendine has lezzet profilleri olması çok ilgi çekici.",
+        "c": "Baharatlı yemekler sağlıklı değil, bence başka mutfakları denemelisin."
+      },
+      "dogru": "b",
+      "median_time_s": 40,
+      "ipucu": "Kültürel farklılıklara saygılı ve kapsayıcı bir dil kullanmaya odaklanın.",
+      "id": "s08.ingilizce.u06.k20.orta.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.6.S2)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "İtalyan mutfağında makarnanın 'al dente' (dişe gelir kıvamda) pişirilmesi bir gelenektir. Bu durum için hangisi doğrudur?",
+      "secenekler": {
+        "a": "Bu sadece İtalya'ya özgü bir damak tadı ve pişirme yöntemidir.",
+        "b": "Bütün dünya mutfaklarında makarna aynı şekilde pişirilir.",
+        "c": "Al dente pişirmek tüm yemeklerin temel kuralıdır."
+      },
+      "dogru": "a",
+      "median_time_s": 35,
+      "ipucu": "Her kültürün kendine has pişirme standartları olduğunu hatırlayın.",
+      "id": "s08.ingilizce.u06.k20.orta.3",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.6.S2)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Bir ülkenin kendine özgü yemek tarzına, malzemelerine ve pişirme yöntemlerine ne ad verilir?",
+      "secenekler": {
+        "a": "Mutfak kültürü",
+        "b": "İklim değişikliği",
+        "c": "Teknoloji"
+      },
+      "dogru": "a",
+      "median_time_s": 20,
+      "ipucu": "Yemeklerle ilgili olan kültürel kavramı seçin.",
+      "id": "s08.ingilizce.u06.k20.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.6.S2)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Farklı ülkelerin yemeklerini tanımak ve denemek bize ne kazandırır?",
+      "secenekler": {
+        "a": "Kültürel farkındalık ve empati",
+        "b": "Sadece karnımızın doyması",
+        "c": "Her şeyi aynı şekilde pişirmeyi"
+      },
+      "dogru": "a",
+      "median_time_s": 20,
+      "ipucu": "Farklılıklara açık olmanın sosyal faydasını düşünün.",
+      "id": "s08.ingilizce.u06.k20.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.6.S2)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.ingilizce.u06.k20",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:05:16.882983+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: ENG.8.6.S2)",
+  "video": null
+}

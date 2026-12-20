@@ -1,0 +1,84 @@
+{
+  "ozet": "Yazım ve noktalama işaretleri, duygu ve düşüncelerimizi daha net ifade etmemizi sağlayan yazılı iletişim kurallarıdır. Noktalama işaretleri cümledeki durakları belirleyerek anlam karışıklığını önler, yazım kuralları ise kelimelerin doğru yazılışını düzenler. Örneğin, 'oku da baban gibi eşek olma' cümlesinde virgülün yeri anlamı tamamen değiştirir. Özel isimlerin büyük harfle başlaması ve soru ekinin ayrı yazılması ise en temel yazım kuralları arasındadır. En sık yapılan yanlışlardan biri ise 'de/da' bağlacı ile bulunma durum eki olan '-de/-da'nın birbirine karıştırılmasıdır. Bağlaç olan 'de' ayrı yazılır ve cümleden çıkarıldığında anlam çok bozulmaz. Bu kurallara dikkat etmek, yazdığımız metinlerin herkes tarafından kolayca anlaşılmasını sağlar.",
+  "sorular": [
+    {
+      "soru": "Bir arkadaşınızın gönderdiği mesajda 'Bugün annemler de bize geliyor' ifadesi yer almaktadır. Arkadaşınız bu cümlede bağlaç olan de'yi yanlış yazmış olabilir mi ve cümleden çıkarırsak anlam nasıl değişir?",
+      "secenekler": {
+        "a": "Yanlıştır, 'de' birleşik yazılmalıydı ve cümleden çıkarılınca anlam bozulmaz.",
+        "b": "Doğrudur, 'de' bağlaçtır ve cümleden çıkarılınca anlam belirgin şekilde değişmez.",
+        "c": "Yanlıştır, 'de' ayrı yazılmalıydı ancak çıkarılınca cümle tamamen anlamsızlaşır."
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Bağlaç olan de ayrı yazılır ve cümleden atıldığında anlam sadece biraz daralır, bozulmaz.",
+      "id": "s08.turkce.u04.k33.orta.1",
+      "kaynak": "YZ taslağı (kazanım: T.Y.8.20)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir ödev metninde 'Okulun bahçesindeki çınar ağacını 19 mayıs günü diktik.' cümlesi yer alıyor. Bu cümlede yapılan yazım hataları nelerdir ve nasıl düzeltilmelidir?",
+      "secenekler": {
+        "a": "Bahçesindeki sözcüğü birleşik yazılmalı ve 19 Mayıs büyük harfle başlamalıdır.",
+        "b": "Okulun kelimesi küçük harfle başlamalı, 19 Mayıs özel isim olduğu için büyük yazılmalıdır.",
+        "c": "19 mayıs bir tarih bildirdiği için 'Mayıs' kelimesi büyük harfle başlamalıdır."
+      },
+      "dogru": "c",
+      "median_time_s": 50,
+      "ipucu": "Belirli bir tarih bildiren ay ve gün adları her zaman büyük harfle başlar.",
+      "id": "s08.turkce.u04.k33.orta.2",
+      "kaynak": "YZ taslağı (kazanım: T.Y.8.20)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Yazar, cümlesinde 'Eyvah! Geç kaldım diye bağırdı.' ifadesini kullanmıştır. Bu cümlede noktalama işaretlerinin kullanımı hakkında ne söylenebilir?",
+      "secenekler": {
+        "a": "Ünlem işareti yanlış yerde kullanılmıştır, cümlenin sonunda olmalıdır.",
+        "b": "Eyvah ifadesinden sonra ünlem kullanılarak duygusal vurgu yapılmış ve doğru kullanılmıştır.",
+        "c": "Virgül eksikliği vardır, Eyvah kelimesinden sonra virgül gelmelidir."
+      },
+      "dogru": "b",
+      "median_time_s": 40,
+      "ipucu": "Ünlem işareti, seslenme ve duygu belirten kelimelerden hemen sonra kullanılabilir.",
+      "id": "s08.turkce.u04.k33.orta.3",
+      "kaynak": "YZ taslağı (kazanım: T.Y.8.20)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Soru eki olan 'mi' hangi seçenekte doğru yazılmıştır?",
+      "secenekler": {
+        "a": "Ödevin bittimi?",
+        "b": "Ödevin bitti mi?",
+        "c": "Ödevinbitti mi?"
+      },
+      "dogru": "b",
+      "median_time_s": 15,
+      "ipucu": "Soru eki olan mi her zaman ayrı yazılır.",
+      "id": "s08.turkce.u04.k33.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: T.Y.8.20)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Aşağıdaki cümlelerin hangisinde özel isim büyük harfle başlatılmayarak yazım yanlışı yapılmıştır?",
+      "secenekler": {
+        "a": "Dün ali ile kütüphaneye gittik.",
+        "b": "Dün Ahmet ile kütüphaneye gittik.",
+        "c": "Dün kardeşimle kütüphaneye gittik."
+      },
+      "dogru": "a",
+      "median_time_s": 20,
+      "ipucu": "Kişi isimleri özel isimdir ve her zaman büyük harfle başlar.",
+      "id": "s08.turkce.u04.k33.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: T.Y.8.20)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.turkce.u04.k33",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:34:05.076604+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: T.Y.8.20)",
+  "video": null
+}

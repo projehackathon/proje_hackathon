@@ -1,0 +1,84 @@
+{
+  "ozet": "Sınıf içi öğrenme ve yaşam, okulda ders işlerken veya ödev yaparken hangi yöntemleri tercih ettiğimizi ifade etmeyi kapsayan bir süreçtir. Örneğin, bazı öğrenciler görsellerle desteklenen videoları izlemeyi severken, diğerleri pratik yaparak öğrenmekten hoşlanır. Tercihlerimizi ifade ederken 'prefer', 'would rather' veya 'like' gibi ifadelerle neleri daha çok sevdiğimizi açıklarız. Teknolojik araçlar, dijital uygulamalar ve geleneksel defter-kitap kullanımı bu ünitenin temel taşlarını oluşturur. En sık yapılan yanlış ise, 'prefer' kelimesinden sonra gelen eylemlere 'ing' takısı getirmeyi unutmak veya 'prefer' ile 'to' yerine yanlış bağlaçlar kullanmaktır. Kendi öğrenme tarzınızı bilmek, okul başarınızı doğrudan etkileyen önemli bir adımdır. İngilizce olarak bu tercihleri doğru kalıplarla ifade etmek, hem sınıf arkadaşlarınızla hem de öğretmeninizle iletişiminizi güçlendirir.",
+  "sorular": [
+    {
+      "soru": "Ayşe, öğretmeninin akıllı tahtada dijital oyunlar oynatmasını çok seviyor ancak kitap okuma saatlerinde sıkılıyor. Ayşe'nin öğrenme tercihi ile ilgili hangisi doğrudur?",
+      "secenekler": {
+        "a": "She prefers playing educational games to reading books.",
+        "b": "She would rather read books than use smart boards.",
+        "c": "She prefers reading books to playing digital games."
+      },
+      "dogru": "a",
+      "median_time_s": 45,
+      "ipucu": "Cümledeki 'seviyor' ve 'sıkılıyor' kelimelerine odaklanarak tercihi belirle.",
+      "id": "s08.ingilizce.u02.k15.orta.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.2.W4)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Ahmet, 'I prefer using online dictionaries because they are faster than printed ones.' diyor. Bu cümleye dayanarak Ahmet için hangisi söylenebilir?",
+      "secenekler": {
+        "a": "He prefers traditional learning tools.",
+        "b": "He prefers using technology over paper books.",
+        "c": "He thinks printed dictionaries are better."
+      },
+      "dogru": "b",
+      "median_time_s": 40,
+      "ipucu": "Online sözlükler teknolojik bir araçtır, bunu göz önünde bulundur.",
+      "id": "s08.ingilizce.u02.k15.orta.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.2.W4)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir grup öğrenciden hangisi 'I would rather work in pairs than study alone.' diyen birinin çalışma tarzını en iyi tanımlar?",
+      "secenekler": {
+        "a": "A student who avoids social interaction.",
+        "b": "A student who enjoys independent study.",
+        "c": "A student who likes collaborating with classmates."
+      },
+      "dogru": "c",
+      "median_time_s": 35,
+      "ipucu": "'Pairs' kelimesi ikili çalışma, yani başkalarıyla etkileşimi ifade eder.",
+      "id": "s08.ingilizce.u02.k15.orta.3",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.2.W4)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "I ______ playing puzzles to solving math problems. Boşluğa hangisi gelmelidir?",
+      "secenekler": {
+        "a": "prefer",
+        "b": "would",
+        "c": "want"
+      },
+      "dogru": "a",
+      "median_time_s": 15,
+      "ipucu": "Cümlede 'to' bağlacı olduğu için tercih ifade eden fiili seç.",
+      "id": "s08.ingilizce.u02.k15.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.2.W4)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Hangisi bir teknolojik öğrenme aracıdır?",
+      "secenekler": {
+        "a": "Pencil",
+        "b": "Tablet",
+        "c": "Eraser"
+      },
+      "dogru": "b",
+      "median_time_s": 10,
+      "ipucu": "Dijital ortamda kullanılan cihaza odaklan.",
+      "id": "s08.ingilizce.u02.k15.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.2.W4)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.ingilizce.u02.k15",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T01:55:07.423429+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: ENG.8.2.W4)",
+  "video": null
+}

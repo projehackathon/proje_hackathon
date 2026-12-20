@@ -1,0 +1,84 @@
+{
+  "ozet": "Günlük yaşamda kişisel tercihlerimiz ve teknoloji kullanımı sağlığımız ile sosyal ilişkilerimizi doğrudan etkiler. Akıllı telefonlar, dünyayla iletişim kurmamızı kolaylaştırsa da uzun süreli ve amaçsız kullanımları odaklanma sorunlarına veya uyku düzenimizin bozulmasına yol açabilir. Örneğin, bir film seçerken sadece popüler olanı izlemek yerine kendi ilgi alanlarımıza göre karar vermek kişisel gelişimimizi destekler. Sağlıklı bir yaşam için dijital araçlarla geçirdiğimiz süreyi bilinçli bir şekilde sınırlamalıyız. Genellikle yapılan en büyük yanlış, gerçek dünyadaki sosyal etkileşimleri dijital etkileşimlerden daha az değerli görmektir. Oysa yüz yüze kurulan arkadaşlıklar, sağlıklı bir zihinsel yaşam için çok daha önemlidir. Dengeli bir yaşam tarzı, dijital dünyayı yönetebilme yetisiyle başlar.",
+  "sorular": [
+    {
+      "soru": "Ayşe, arkadaşlarıyla buluştuğunda telefonuna bakmak yerine onlarla göz teması kurup sohbet etmeyi tercih ediyor. Ayşe'nin bu davranışı hakkında ne söylenebilir?",
+      "secenekler": {
+        "a": "Teknolojinin sosyal hayatı geliştirdiğini düşünüyor.",
+        "b": "Yüz yüze iletişimin kalitesine önem veriyor.",
+        "c": "Sanal dünyada daha aktif olmayı seçiyor."
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Ayşe telefon yerine gerçek etkileşimi seçiyor.",
+      "id": "s08.ingilizce.u03.k08.orta.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.3.R3)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Eğer biri günde 6 saatini telefon başında oyun oynayarak geçiriyorsa, bu kişinin sağlığı ve sosyal hayatı nasıl etkilenebilir?",
+      "secenekler": {
+        "a": "Daha sosyal ve hareketli bir yaşam sürer.",
+        "b": "Fiziksel aktiviteleri azalır ve sosyal izolasyon yaşayabilir.",
+        "c": "Zihinsel gelişimi en üst düzeye ulaşır."
+      },
+      "dogru": "b",
+      "median_time_s": 50,
+      "ipucu": "Aşırı ekran süresi hareketsizliğe yol açar.",
+      "id": "s08.ingilizce.u03.k08.orta.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.3.R3)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Deniz her gün uyumadan önce bir saat boyunca telefonunda dizi izliyor ve sabahları çok yorgun uyanıyor. Deniz için en sağlıklı öneri hangisidir?",
+      "secenekler": {
+        "a": "Dizi izleme süresini daha kaliteli ekranlarla artırmalı.",
+        "b": "Gece saatlerinde ekran kullanımını kısıtlayıp uyku düzenine odaklanmalı.",
+        "c": "Daha heyecanlı filmler seçerek uyanık kalmaya çalışmalı."
+      },
+      "dogru": "b",
+      "median_time_s": 55,
+      "ipucu": "Ekran ışığı uyku kalitesini olumsuz etkiler.",
+      "id": "s08.ingilizce.u03.k08.orta.3",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.3.R3)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Aşağıdakilerden hangisi dijital bir cihazı bilinçli kullanmak için iyi bir örnektir?",
+      "secenekler": {
+        "a": "Telefonu ders çalışırken sürekli elinde tutmak.",
+        "b": "Ders çalışırken telefonun bildirimlerini kapatmak.",
+        "c": "Yemek yerken sürekli internette gezinmek."
+      },
+      "dogru": "b",
+      "median_time_s": 30,
+      "ipucu": "Odaklanmak için dikkat dağıtıcıları kaldırın.",
+      "id": "s08.ingilizce.u03.k08.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.3.R3)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Sağlıklı bir sosyal yaşam için aşağıdakilerden hangisi doğrudur?",
+      "secenekler": {
+        "a": "Tüm gün çevrimiçi oyunlar oynamak.",
+        "b": "Arkadaşlarla parkta vakit geçirmek.",
+        "c": "Sadece sosyal medya üzerinden yazışmak."
+      },
+      "dogru": "b",
+      "median_time_s": 25,
+      "ipucu": "Gerçek dünya etkileşimleri fizikseldir.",
+      "id": "s08.ingilizce.u03.k08.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.3.R3)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.ingilizce.u03.k08",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T01:57:04.616942+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: ENG.8.3.R3)",
+  "video": null
+}

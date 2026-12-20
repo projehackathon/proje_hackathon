@@ -1,0 +1,84 @@
+{
+  "ozet": "Dinlemede veya izlemede strateji yönetimi, bir içeriği amacınıza uygun şekilde anlamak için izleyeceğiniz yolu önceden planlamaktır. Dinlemeye başlamadan önce neden dinlediğinizi belirlemek, anlamanızı kolaylaştıran temel bir adımdır. Örneğin bir destan dinlerken kahramanların özelliklerini not almayı planlamak, içeriği daha derinlemesine analiz etmenizi sağlar. Eğer bir belgesel izliyorsanız sadece genel fikre odaklanmak yerine detayları yakalamak için not tutma tekniğini seçebilirsiniz. Birçok öğrencinin yaptığı temel yanlış, hiçbir plan yapmadan sadece pasif bir şekilde içeriği dinlemeye çalışmaktır. Pasif dinleme, zihnin odaklanmasını zorlaştırır ve bilginin kalıcılığını azaltır. Oysa yöntemli bir dinleyici, içeriğin türüne göre seçici odaklanma veya eleştirel dinleme gibi stratejileri bilinçli olarak uygular. Etkili bir öğrenme süreci, dinleme stratejisini içeriğin doğasına göre esnetebilen öğrencilerle gerçekleşir.",
+  "sorular": [
+    {
+      "soru": "Bir tarih belgeseli izleyen Elif, belgeselin sonunda anlatılan olayların kronolojik sıralamasını sorması beklenen bir sınava hazırlanmaktadır. Elif'in izleme sırasında 'zaman çizelgesi oluşturma' tekniğini seçmesinin temel sebebi aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "a": "Belgeseldeki karakterlerin duygularını analiz etmek istemesi",
+        "b": "Olayların birbirini takip eden sürekliliğini görselleştirerek akılda tutma isteği",
+        "c": "Belgeselin çekim kalitesini ve görsel estetiğini değerlendirme çabası"
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Sıralama ve zaman kavramı arasındaki ilişkiye odaklanın.",
+      "id": "s08.turkce.u04.k02.orta.1",
+      "kaynak": "YZ taslağı (kazanım: T.D.8.2)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Sınıfta Türk destanları üzerine bir sunum dinleyen bir öğrencinin, 'destanlardaki olağanüstü unsurları ayırt etme' stratejisini uygulaması istendiğinde, aşağıdakilerden hangisini yapması beklenir?",
+      "secenekler": {
+        "a": "Konuşmacının ses tonunu ve jestlerini değerlendirmek",
+        "b": "Sunumda geçen tüm tarihsel tarihleri not alarak ezberlemek",
+        "c": "Destandaki gerçek hayatla bağdaşmayan olayları gerçek olaylardan ayırarak kategorize etmek"
+      },
+      "dogru": "c",
+      "median_time_s": 50,
+      "ipucu": "Olağanüstü unsurların mantık dışı veya fantastik ögeler olduğunu hatırlayın.",
+      "id": "s08.turkce.u04.k02.orta.2",
+      "kaynak": "YZ taslağı (kazanım: T.D.8.2)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir edebiyat profesörünün destanlar üzerine yaptığı karmaşık bir konuşmayı dinleyen öğrenci, 'eleştirel dinleme' stratejisini kullanmaya karar verir. Bu stratejiye göre öğrencinin yaklaşımı nasıl olmalıdır?",
+      "secenekler": {
+        "a": "Duyduğu her bilgiyi olduğu gibi not defterine aynen geçirmek",
+        "b": "Konuşmacının sunduğu bilgileri kendi mantık süzgecinden geçirerek tutarlılığını sorgulamak",
+        "c": "Dinlemeyi tamamen bırakıp konuşmacının konuşma hızına odaklanmak"
+      },
+      "dogru": "b",
+      "median_time_s": 40,
+      "ipucu": "Eleştirel yaklaşım, bilgiyi sorgulamayı ve analiz etmeyi gerektirir.",
+      "id": "s08.turkce.u04.k02.orta.3",
+      "kaynak": "YZ taslağı (kazanım: T.D.8.2)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Dinlemede veya izlemede, içeriği anlamak için izlenen yola ne denir?",
+      "secenekler": {
+        "a": "Strateji",
+        "b": "Tahmin",
+        "c": "Ezber"
+      },
+      "dogru": "a",
+      "median_time_s": 15,
+      "ipucu": "Cevap, metnin ilk cümlesinde geçmektedir.",
+      "id": "s08.turkce.u04.k02.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: T.D.8.2)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Bir destanı dinlemeden önce 'neden dinliyorum?' sorusunu sormak hangi dinleme sürecinin bir parçasıdır?",
+      "secenekler": {
+        "a": "Dinleme sonrası değerlendirme",
+        "b": "Dinleme stratejisi belirleme",
+        "c": "Dinlemeyi reddetme"
+      },
+      "dogru": "b",
+      "median_time_s": 20,
+      "ipucu": "Planlama aşaması ile ilgilidir.",
+      "id": "s08.turkce.u04.k02.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: T.D.8.2)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.turkce.u04.k02",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:31:04.735908+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: T.D.8.2)",
+  "video": null
+}

@@ -1,0 +1,84 @@
+{
+  "ozet": "Mesleki değerler, bir işte çalışırken bizi mutlu eden, motive eden ve karar almamızı kolaylaştıran temel ilkelerimizdir. Örneğin, bir kişi işinde yaratıcılığını kullanmak istiyorsa, özgürlük onun temel bir mesleki değeri olabilir. Bir başkası için ise yüksek kazanç veya insanlara yardım etmek ön planda gelebilir. Kendi değerlerimizin farkında olmak, gelecekteki kariyer planlarımızda doğru seçimler yapmamızı sağlar. Ancak birçok öğrenci, meslek seçiminde sadece yüksek maaşlı işlere odaklanarak kendi içsel beklentilerini göz ardı eder. Bu durum, ilerleyen yıllarda bireyin yaptığı işten memnun kalmamasına yol açabilir. Bu yüzden en doğru yol, yeteneklerimizle birlikte bu değerlerimizi de uyumlu hale getirmektir.",
+  "sorular": [
+    {
+      "soru": "Ahmet, bir meslekte çalışırken her zaman başkalarına yardım etmeyi ve toplumdaki sorunları çözmeyi hayati bir öncelik olarak görmektedir. Ahmet'in bu tutumu hangi mesleki değerin ön planda olduğunu gösterir?",
+      "secenekler": {
+        "a": "Bireysel kazanç sağlama",
+        "b": "Sosyal fayda üretme",
+        "c": "Sadece fiziksel güç kullanma"
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Topluma katkı sağlamak, sosyal fayda odaklı bir yaklaşımdır.",
+      "id": "s08.rehberlik.u02.k03.orta.1",
+      "kaynak": "YZ taslağı (kazanım: kod yok)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Sürekli yeni şeyler icat etmeyi, farklı tasarımlar yapmayı ve rutin işlerden kaçınmayı isteyen biri için en uygun mesleki değer aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "a": "Yaratıcılık",
+        "b": "İtaatkarlık",
+        "c": "Standart çalışma düzeni"
+      },
+      "dogru": "a",
+      "median_time_s": 40,
+      "ipucu": "Değişim ve özgünlük üretmek, yaratıcılıkla ilgilidir.",
+      "id": "s08.rehberlik.u02.k03.orta.2",
+      "kaynak": "YZ taslağı (kazanım: kod yok)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir şirkette yönetici olan Elif Hanım, iş ortamında herkesin birbirine dürüst olmasını ve kararların şeffaf bir şekilde alınmasını savunmaktadır. Elif Hanım'ın bu tutumu hangi mesleki değer ile açıklanır?",
+      "secenekler": {
+        "a": "Güven ve dürüstlük",
+        "b": "Sadece rekabet odaklılık",
+        "c": "Hızlı kararlar alma"
+      },
+      "dogru": "a",
+      "median_time_s": 50,
+      "ipucu": "Açıklık ve şeffaflık, iş etiğinin en önemli unsurlarındandır.",
+      "id": "s08.rehberlik.u02.k03.orta.3",
+      "kaynak": "YZ taslağı (kazanım: kod yok)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Bir insanın meslek seçerken önem verdiği, ona rehberlik eden ilkelere ne ad verilir?",
+      "secenekler": {
+        "a": "Mesleki değerler",
+        "b": "Meslek dışı hobiler",
+        "c": "Okul kuralları"
+      },
+      "dogru": "a",
+      "median_time_s": 20,
+      "ipucu": "Kariyer seçiminde yönümüzü belirleyen temel kavramdır.",
+      "id": "s08.rehberlik.u02.k03.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: kod yok)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Mesleki değerlerin farkında olan bir öğrenci için aşağıdakilerden hangisi söylenebilir?",
+      "secenekler": {
+        "a": "İlgi ve beklentilerine uygun iş seçer",
+        "b": "Sadece arkadaşlarının seçtiği mesleği seçer",
+        "c": "Kendi değerlerini önemsemez"
+      },
+      "dogru": "a",
+      "median_time_s": 25,
+      "ipucu": "Farkındalık, kişinin kendini tanımasını sağlar.",
+      "id": "s08.rehberlik.u02.k03.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: kod yok)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.rehberlik.u02.k03",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:18:03.855917+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: kod yok)",
+  "video": null
+}

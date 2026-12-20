@@ -1,0 +1,84 @@
+{
+  "ozet": "Üst öğretim kurumuna geçiş süreci, öğrencilerin ortaokuldan liseye adım atarken yaşadıkları akademik ve kişisel bir değişim dönemidir. Bu süreçte LGS gibi sınavlar aracılığıyla hedeflenen okullara yerleşmek, gelecekteki kariyer planlarınızın ilk temelini oluşturur. Örneğin, fen lisesini hedefleyen bir öğrenci, düzenli çalışma planları yaparak ve ilgi alanlarına göre seçimlerini belirleyerek bu sürece hazırlanır. Ancak birçok öğrencinin yaptığı en büyük yanlış, tüm odağını sadece sınav netlerine verip kendi yeteneklerini ve mutluluğunu göz ardı etmektir. Oysa bu süreç, sadece bir puan alma yarışı değil, kendinizi tanıma ve potansiyelinizi keşfetme yolculuğudur. Duygu ve düşüncelerinizi öğretmenlerinizle veya ailenizle paylaşmak, kaygınızı yönetmenize büyük katkı sağlar. Unutmayın ki, her lise tercihi aslında kendi geleceğinize yazacağınız yeni bir hikâyedir.",
+  "sorular": [
+    {
+      "soru": "Ahmet, sınav stresinden dolayı uyku düzeninin bozulduğunu ve kendini sürekli kaygılı hissettiğini fark ediyor. Rehber öğretmeninin tavsiyesiyle yaşadığı bu yoğun duyguları bir günlükte yazmaya başlıyor. Ahmet'in bu davranışı ile ilgili hangisi söylenebilir?",
+      "secenekler": {
+        "a": "Sınav başarısını tamamen tesadüflere bırakmıştır.",
+        "b": "Duygularını ifade ederek içsel rahatlama sağlamayı hedeflemektedir.",
+        "c": "Sınava çalışmaktan tamamen vazgeçmiştir."
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Duyguları yazarak ifade etmek, kaygı yönetimi için bir baş etme yöntemidir.",
+      "id": "s08.rehberlik.u03.k10.orta.1",
+      "kaynak": "YZ taslağı (kazanım: kod yok)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir öğrencinin sınav sürecinde sadece puan odaklı düşünmesi ve 'eğer kazanamazsam her şey biter' şeklinde katı bir yargıya sahip olması, hangisine neden olur?",
+      "secenekler": {
+        "a": "Daha sağlıklı ve verimli bir çalışma disiplini kurmasına.",
+        "b": "Okul başarısının yükselmesiyle sınav kaygısının azalmasına.",
+        "c": "Sınav kaygısının artarak performansın olumsuz etkilenmesine."
+      },
+      "dogru": "c",
+      "median_time_s": 50,
+      "ipucu": "Olumsuz düşünce kalıpları, sınav anındaki odaklanmayı zorlaştırabilir.",
+      "id": "s08.rehberlik.u03.k10.orta.2",
+      "kaynak": "YZ taslağı (kazanım: kod yok)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Zeynep, lise tercihlerini yaparken ailesinin baskısıyla istemediği bir okul türünü seçmek zorunda kalıyor. Zeynep bu durumu ifade ederken hangisini yaparsa akademik gelişimini desteklemiş olur?",
+      "secenekler": {
+        "a": "Sessiz kalarak tüm kararları ailesine bırakmak.",
+        "b": "Kendi ilgi ve yeteneklerini açıklayarak ortak bir karara varılması için aileyle iletişim kurmak.",
+        "c": "Okul seçimini tamamen görmezden gelerek sınava çalışmaya ara vermek."
+      },
+      "dogru": "b",
+      "median_time_s": 40,
+      "ipucu": "İletişim kurmak ve beklentileri dile getirmek, doğru tercih sürecinin bir parçasıdır.",
+      "id": "s08.rehberlik.u03.k10.orta.3",
+      "kaynak": "YZ taslağı (kazanım: kod yok)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Bir üst öğretim kurumuna geçerken yaşanan kaygı ve heyecan gibi duyguların ifade edilmesi sürecine ne ad verilir?",
+      "secenekler": {
+        "a": "Akademik uyum ve duygu yönetimi",
+        "b": "Tamamen akademik başarıyı reddetme",
+        "c": "Ders çalışmayı tamamen bırakma"
+      },
+      "dogru": "a",
+      "median_time_s": 20,
+      "ipucu": "Süreci yönetmek için hislerini anlamak ilk adımdır.",
+      "id": "s08.rehberlik.u03.k10.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: kod yok)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Sınav sürecinde yaşanan stresle başa çıkmak için aşağıdakilerden hangisi sağlıklı bir yöntemdir?",
+      "secenekler": {
+        "a": "Sorunları kimseyle paylaşmadan içine atmak",
+        "b": "Duygu ve düşüncelerini güvendiği bir yetişkinle paylaşmak",
+        "c": "Sınavı hayatın tek ve son amacı olarak görmek"
+      },
+      "dogru": "b",
+      "median_time_s": 25,
+      "ipucu": "Sosyal destek, stresle mücadelede en etkili yoldur.",
+      "id": "s08.rehberlik.u03.k10.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: kod yok)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.rehberlik.u03.k10",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:19:13.220257+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: kod yok)",
+  "video": null
+}

@@ -1,0 +1,84 @@
+{
+  "ozet": "Dünya kültürü ve mutfakları ünitesinde, farklı ülkelerin yemek alışkanlıklarını ve pişirme tekniklerini keşfederiz. Bu konuda yemek tercihlerini anlatırken sıfatlar ve karşılaştırma yapılarını doğru kullanmak çok önemlidir. Örneğin, 'İtalyan pizzası, yerel bir atıştırmalıktan daha ünlüdür' derken karşılaştırma sıfatı olan 'more famous than' kalıbını tercih ederiz. Sık yapılan temel bir hata, düzensiz sıfatların karşılaştırılmasında 'gooder' gibi hatalı ekler getirmektir; oysa doğrusu 'better' olmalıdır. Farklı kültürlere ait lezzetleri öğrenmek, dünya üzerindeki çeşitliliği anlamamıza yardımcı olur. Bu sayede hem dil bilgisi becerilerimiz gelişir hem de global mutfak kültürü hakkında fikir sahibi oluruz.",
+  "sorular": [
+    {
+      "soru": "Ayşe, İtalyan makarnasının Türk mantısından daha lezzetli olduğunu düşünüyor ancak sağlıklı olması konusunda kararsız. Buna göre Ayşe'nin cümlesi aşağıdakilerden hangisi olabilir?",
+      "secenekler": {
+        "a": "Italian pasta is more delicious than Turkish manti, but I think manti is healthier.",
+        "b": "Turkish manti is more delicious than Italian pasta so I prefer eating pasta.",
+        "c": "I do not think Italian pasta is delicious because Turkish manti is less healthy."
+      },
+      "dogru": "a",
+      "median_time_s": 45,
+      "ipucu": "Cümledeki 'lezzetli' (delicious) ve 'sağlıklı' (healthy) kıyaslamalarına dikkat et.",
+      "id": "s08.ingilizce.u06.k11.orta.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.6.G1)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir arkadaşın sana Japon mutfağındaki çiğ balık tüketimini sorduğunda cevabın hangisi olmalıdır?",
+      "secenekler": {
+        "a": "I prefer cooking meat because it is more popular than eating raw fish.",
+        "b": "Sushi is a traditional Japanese dish and it is more common than fried food in Japan.",
+        "c": "I don't like Japanese culture because it is less interesting than others."
+      },
+      "dogru": "b",
+      "median_time_s": 40,
+      "ipucu": "Japon kültürü ile ilgili genel bir bilgi ve karşılaştırma aramalısın.",
+      "id": "s08.ingilizce.u06.k11.orta.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.6.G1)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Menüde 'Spicy Chicken' için 'more spicy than the salad' ifadesi kullanılmıştır. Bu ifadeyi nasıl yorumlamalıyız?",
+      "secenekler": {
+        "a": "Tavuk, salatadan daha az acıdır.",
+        "b": "Salata, tavuktan daha acıdır.",
+        "c": "Tavuk, salatadan daha acıdır."
+      },
+      "dogru": "c",
+      "median_time_s": 35,
+      "ipucu": "'More... than' yapısı karşılaştırmada üstünlüğü belirtir.",
+      "id": "s08.ingilizce.u06.k11.orta.3",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.6.G1)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "'Pizza is __________ than vegetables' cümlesindeki boşluğa aşağıdakilerden hangisi gelmelidir?",
+      "secenekler": {
+        "a": "tastier",
+        "b": "tasty",
+        "c": "the tastiest"
+      },
+      "dogru": "a",
+      "median_time_s": 20,
+      "ipucu": "Cümlede 'than' kullanıldığı için karşılaştırma yapmalısın.",
+      "id": "s08.ingilizce.u06.k11.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.6.G1)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Aşağıdakilerden hangisi yemek tercihini belirten bir cümledir?",
+      "secenekler": {
+        "a": "I prefer eating fish to meat.",
+        "b": "Fish is very expensive in the market.",
+        "c": "Do you like eating fish?"
+      },
+      "dogru": "a",
+      "median_time_s": 25,
+      "ipucu": "'Prefer' fiili tercihleri ifade etmek için kullanılır.",
+      "id": "s08.ingilizce.u06.k11.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.6.G1)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.ingilizce.u06.k11",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:04:15.731951+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: ENG.8.6.G1)",
+  "video": null
+}

@@ -1,0 +1,84 @@
+{
+  "ozet": "Fikrî ve sınai mülkiyet hakları, insanların zihinleriyle ortaya koydukları özgün fikirlerin, tasarımların ve buluşların yasal olarak korunmasıdır. Bir kişi bir icat yaptığında, bir şarkı bestelediğinde veya bir kitap yazdığında, bu eserlerin başkaları tarafından izinsiz kullanılmasını engellemek için tescil veya telif yöntemleri kullanılır. Örneğin, okul projeniz için geliştirdiğiniz özgün bir mobil uygulama tasarımı, sizin fikrî mülkiyetinizdir ve izinsiz kopyalanamaz. Bu haklar, yenilikçi fikirlerin çalınmasını engelleyerek dünyada teknolojinin ve sanatın gelişmesine katkı sağlar. Yaygın bir yanlış, internetten bulunan her resim veya yazının ücretsiz ve herkesin kullanımına açık olduğunu düşünmektir. Oysa bu içeriklerin çoğu telif hakları ile korunmaktadır ve izinsiz kullanılması etik değildir. Yaratıcı çalışmalarımızı korumak, emeğe duyulan saygının en temel göstergesidir.",
+  "sorular": [
+    {
+      "soru": "Eren, internetten bulduğu bir fotoğrafı kullanarak okul ödevinde kendi çizimiymiş gibi göstermiştir. Bu durumun etik açıdan yarattığı sorunu nasıl tanımlayabiliriz?",
+      "secenekler": {
+        "a": "Eser sahibinin emeğine saygısızlık ve izinsiz kullanım",
+        "b": "İnternette paylaşılan her şeyin kamu malı olması",
+        "c": "Görselin kalitesini yükselttiği için faydalı bir kullanım"
+      },
+      "dogru": "a",
+      "median_time_s": 45,
+      "ipucu": "Başkasına ait bir çalışmayı, ona atıfta bulunmadan kullanmak etik midir?",
+      "id": "s08.teknoloji.u01.k03.orta.1",
+      "kaynak": "YZ taslağı (kazanım: TT.8.1.3)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir arkadaşınızın geliştirdiği yeni bir oyun fikrini, onun izni olmadan kendi adınızla bir yarışmaya gönderdiniz. Bu eylemin hukuki sonucu ne olabilir?",
+      "secenekler": {
+        "a": "Yarışma daha popüler olduğu için ödül hak edilebilir",
+        "b": "Fikri mülkiyet hakları ihlal edildiği için yasal yaptırımlarla karşılaşılabilir",
+        "c": "Fikir geliştirildiği için herhangi bir sorun oluşmaz"
+      },
+      "dogru": "b",
+      "median_time_s": 50,
+      "ipucu": "Fikrî mülkiyet hakları ihlallerinde hukuk kuralları kişisel mülkiyeti nasıl korur?",
+      "id": "s08.teknoloji.u01.k03.orta.2",
+      "kaynak": "YZ taslağı (kazanım: TT.8.1.3)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Sınai mülkiyet hakları (patent gibi) ile fikirlerin korunmasının toplumsal faydası aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "a": "Sadece büyük şirketlerin daha fazla para kazanmasını sağlar",
+        "b": "Yeni icatların ve tasarımların teşvik edilerek toplumun kalkınmasını sağlar",
+        "c": "İcatların gizli tutulmasına ve kimseyle paylaşılmamasına yardımcı olur"
+      },
+      "dogru": "b",
+      "median_time_s": 40,
+      "ipucu": "İcatların korunması insanların daha çok üretmesi için bir motivasyon kaynağı mıdır?",
+      "id": "s08.teknoloji.u01.k03.orta.3",
+      "kaynak": "YZ taslağı (kazanım: TT.8.1.3)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Bir kişinin kendi zihinsel çabasıyla ortaya koyduğu özgün eserlerin yasal olarak korunmasına ne ad verilir?",
+      "secenekler": {
+        "a": "Fikrî mülkiyet hakları",
+        "b": "Serbest ticaret",
+        "c": "Kamu malı"
+      },
+      "dogru": "a",
+      "median_time_s": 20,
+      "ipucu": "Kavramımız, aklımızdan çıkan eserlerin haklarını içeriyor.",
+      "id": "s08.teknoloji.u01.k03.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: TT.8.1.3)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Aşağıdakilerden hangisi özgün bir eserin izinsiz kullanılmasını ifade eden yanlış bir davranıştır?",
+      "secenekler": {
+        "a": "Eser sahibinden izin almak",
+        "b": "Eseri kaynak göstererek kullanmak",
+        "c": "Eseri sahibinin izni olmadan kopyalamak"
+      },
+      "dogru": "c",
+      "median_time_s": 20,
+      "ipucu": "İzinsiz kopyalama eylemi etik ve hukuki olarak nasıl adlandırılır?",
+      "id": "s08.teknoloji.u01.k03.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: TT.8.1.3)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.teknoloji.u01.k03",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:19:17.325398+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: TT.8.1.3)",
+  "video": null
+}

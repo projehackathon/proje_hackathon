@@ -1,0 +1,84 @@
+{
+  "ozet": "Yazı yazarken kelime dağarcığımızı zengin kullanmak, anlatımımıza canlılık ve etkileyicilik katar. Bir kavramı ifade etmek için sadece yaygın kullanılan sözcüklerle yetinmeyip, eş anlamlı veya betimleyici kelimelere yer vermek okuyucunun hayal gücünü harekete geçirir. Örneğin 'hava çok güzeldi' yerine 'güneş içimizi ısıtan bir huzurla gökyüzünde parlıyordu' demek, tasvirin etkisini belirgin şekilde artırır. Ancak zenginleşmek adına cümlenin doğal yapısını bozacak kadar ağır ve anlamı belirsiz kelimeler seçmek, anlatımı gereksiz karmaşıklaştırır. Sözcük seçiminde asıl amaç, duygu ve düşünceyi en net ama en estetik biçimde aktarmaktır. Yazımızın kalitesini yükselten temel etken, seçtiğimiz kelimelerin birbirleriyle olan uyumu ve akışıdır.",
+  "sorular": [
+    {
+      "soru": "Bir yazar, 'Köydeki yaşlı çınar ağacı çok eskidir' cümlesi yerine 'Köyün meydanındaki ulu çınar ağacı, zamanın tozlu sayfalarına tanıklık etmiş kadar kadimdir' ifadesini kullanmıştır. Bu değişikliğin temel amacı nedir?",
+      "secenekler": {
+        "a": "Kelime sayısını artırarak metni uzatmak",
+        "b": "Anlatımı daha etkileyici ve betimleyici kılmak",
+        "c": "Sadece yabancı kökenli kelimelere yer vermek"
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Yazarın kelime seçimindeki değişimin okuyucuda uyandırdığı duyguya odaklan.",
+      "id": "s08.turkce.u03.k28.orta.1",
+      "kaynak": "YZ taslağı (kazanım: T.Y.8.16)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Aşağıdaki cümlelerin hangisinde, anlatımı zenginleştirmek için farklı bir anlam derinliği katılmış sözcük seçimi yapılmıştır?",
+      "secenekler": {
+        "a": "Dün okulun bahçesinde arkadaşlarımla uzun süre oynadım.",
+        "b": "Okul bahçesinde arkadaşlarımla eğlenceli saatler geçirdik.",
+        "c": "Okulun bahçesindeki neşeli kahkahalar, günün yorgunluğunu silip süpüren bir melodi gibi yankılanıyordu."
+      },
+      "dogru": "c",
+      "median_time_s": 50,
+      "ipucu": "Hangi cümlede benzetmeler ve daha nitelikli sıfatlar kullanıldığına dikkat et.",
+      "id": "s08.turkce.u03.k28.orta.2",
+      "kaynak": "YZ taslağı (kazanım: T.Y.8.16)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir metin yazarken 'konuşmak' kelimesi yerine duruma göre 'fısıldamak', 'haykırmak' veya 'gevezelik etmek' kelimelerini tercih etmek, yazarın hangi becerisini gösterir?",
+      "secenekler": {
+        "a": "Yazım kurallarını uygulama becerisi",
+        "b": "Söz varlığını zenginleştirerek anlatımı özelleştirme",
+        "c": "Metin içerisindeki noktalama işaretlerini doğru kullanma"
+      },
+      "dogru": "b",
+      "median_time_s": 40,
+      "ipucu": "Kelimenin eylemi karşılayış biçimindeki farklılığa bak.",
+      "id": "s08.turkce.u03.k28.orta.3",
+      "kaynak": "YZ taslağı (kazanım: T.Y.8.16)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Bir yazıyı zenginleştirmek için kullanılan, birbiriyle aynı veya yakın anlamlı kelimelere ne denir?",
+      "secenekler": {
+        "a": "Eş anlamlı sözcükler",
+        "b": "Zıt anlamlı sözcükler",
+        "c": "Terim anlamlı sözcükler"
+      },
+      "dogru": "a",
+      "median_time_s": 20,
+      "ipucu": "Anlamdaş kelime kavramını hatırlamaya çalış.",
+      "id": "s08.turkce.u03.k28.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: T.Y.8.16)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Aşağıdaki kelimelerden hangisi 'iyi' kelimesinin yerini tutarak metni daha betimleyici kılabilir?",
+      "secenekler": {
+        "a": "Yavaş",
+        "b": "Nitelikli",
+        "c": "Eski"
+      },
+      "dogru": "b",
+      "median_time_s": 25,
+      "ipucu": "Cümle içinde 'iyi' yerine hangisini koyarsan anlam daha belirginleşir?",
+      "id": "s08.turkce.u03.k28.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: T.Y.8.16)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.turkce.u03.k28",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:30:12.921038+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: T.Y.8.16)",
+  "video": null
+}

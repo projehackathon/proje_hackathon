@@ -1,0 +1,84 @@
+{
+  "ozet": "Anahtar kelimeler, bir metnin ne hakkında olduğunu en kısa ve öz şekilde yansıtan temel sözcüklerdir. Bir metni okurken yazarın üzerinde durduğu, sıklıkla tekrar ettiği ve vurguladığı kavramlar anahtar kelime adayıdır. Örneğin, doğayı koruma ile ilgili bir metinde 'çevre', 'geri dönüşüm' ve 'atık' sözcükleri anahtar kelimeler olabilir. Anahtar kelimeleri belirlemek için metnin başlığına ve paragraf başlarındaki ilk cümlelere bakmak oldukça faydalıdır. Birçok öğrenci, metnin her geçtiği kelimeyi anahtar kelime sanarak büyük bir yanılgıya düşmektedir. Oysa anahtar kelimeler, konunun özünü oluşturan belirleyici kelimelerdir. Bu nedenle metinde bir kez geçen detay bilgileri değil, metnin ana fikrini taşıyan kavramları seçmelisiniz.",
+  "sorular": [
+    {
+      "soru": "Bir okul dergisindeki 'Dijital dünyada arkadaşlık' başlıklı yazıda; sosyal medya etkileşimlerinden, internet üzerinden kurulan iletişimlerin samimiyetinden ve çevrim içi oyunlarda kurulan dostluklardan bahsedilmiştir. Buna göre, bu metnin içeriğini en iyi yansıtan anahtar kelimeler hangileridir?",
+      "secenekler": {
+        "a": "Okul, dergi, kağıt",
+        "b": "Dijital, iletişim, arkadaşlık",
+        "c": "Oyun, internet, donanım"
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Metnin başlığına ve vurgulanan ana kavramlara odaklanın.",
+      "id": "s08.turkce.u01.k16.orta.1",
+      "kaynak": "YZ taslağı (kazanım: T.O.8.14)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir gezi yazısında; Kapadokya'nın peribacaları, eşsiz kaya oluşumları, sıcak hava balonları ve bölgedeki yeraltı şehirlerinin mimarisi anlatılmıştır. Bu metni analiz eden bir öğrenci hangisini anahtar kelime olarak seçerse hata yapmış olur?",
+      "secenekler": {
+        "a": "Kapadokya",
+        "b": "Peribacaları",
+        "c": "Matematik"
+      },
+      "dogru": "c",
+      "median_time_s": 40,
+      "ipucu": "Metnin konusuyla ilgisi olmayan kelimeyi bulun.",
+      "id": "s08.turkce.u01.k16.orta.2",
+      "kaynak": "YZ taslağı (kazanım: T.O.8.14)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Sağlıklı yaşam hakkında bir konuşma metni hazırlayan bir öğrenci, metninin merkezine 'dengeli beslenme', 'uyku düzeni' ve 'hareketli yaşam' kavramlarını yerleştiriyor. Öğrencinin konuşma metni için en uygun başlık ve anahtar kelime eşleştirmesi hangisidir?",
+      "secenekler": {
+        "a": "Başlık: Spor ve Yararları - Anahtar: Maç, Skor, Antrenman",
+        "b": "Başlık: Zinde Bir Beden - Anahtar: Beslenme, Uyku, Egzersiz",
+        "c": "Başlık: Okul Başarısı - Anahtar: Kitap, Defter, Sınav"
+      },
+      "dogru": "b",
+      "median_time_s": 50,
+      "ipucu": "Konu ile doğrudan bağlantılı olan kavram grubunu belirleyin.",
+      "id": "s08.turkce.u01.k16.orta.3",
+      "kaynak": "YZ taslağı (kazanım: T.O.8.14)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Bir metnin içeriğini yansıtan, metni özetleyen en önemli kelimelere ne ad verilir?",
+      "secenekler": {
+        "a": "Anahtar kelime",
+        "b": "Yan kelime",
+        "c": "Deyim"
+      },
+      "dogru": "a",
+      "median_time_s": 20,
+      "ipucu": "Tanım sorusudur, konunun ismini hatırlayın.",
+      "id": "s08.turkce.u01.k16.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: T.O.8.14)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Bir metinde anahtar kelimeyi bulurken aşağıdakilerden hangisi ipucu olarak kullanılabilir?",
+      "secenekler": {
+        "a": "Metnin başlığı",
+        "b": "Sayfa numarası",
+        "c": "Kağıdın rengi"
+      },
+      "dogru": "a",
+      "median_time_s": 20,
+      "ipucu": "Başlık, metnin konusu hakkında bize ne söyler?",
+      "id": "s08.turkce.u01.k16.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: T.O.8.14)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.turkce.u01.k16",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:23:04.137736+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: T.O.8.14)",
+  "video": null
+}

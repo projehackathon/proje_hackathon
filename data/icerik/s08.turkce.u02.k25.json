@@ -1,0 +1,84 @@
+{
+  "ozet": "Vatan sevgisi, bir insanın üzerinde doğup büyüdüğü, hatıralarının olduğu toprak parçasına duyduğu derin bağlılık ve sorumluluk duygusudur. Bu kavram, sadece o toprakları sevmekle kalmayıp onu korumayı, kalkındırmayı ve yüceltmeyi de kapsayan geniş bir gönül bağıdır. Örneğin, bir öğrencinin vatanını sevmesi, okulunda başarılı olması, çevresini temiz tutması ve toplumsal kurallara saygı göstermesiyle kendini belli eder. Bu tutum, günlük hayattaki küçük ama erdemli davranışların vatanın geleceğine katkı sağlamasıdır. Özetleme becerisi ise, bir metni veya durumu kendi cümlelerinizle, en önemli noktaları vurgulayarak kısaca ifade etmektir. Özet yaparken sıkça yapılan en büyük yanlış, metindeki her cümleyi tek tek alıp sadece kısaltmaya çalışmaktır. Oysa iyi bir özet, ana fikri yakalayıp gereksiz detaylardan arındırılmış, orijinal metne sadık bir anlam taşıyan yeni bir metin kurmaktır.",
+  "sorular": [
+    {
+      "soru": "Bir metni özetlerken metnin ana fikrini korumak için aşağıdakilerden hangisi en etkili yöntemdir?",
+      "secenekler": {
+        "a": "Metindeki tüm sıfatları ve zarfları çıkararak metni kısaltmak.",
+        "b": "Metnin ana mesajını belirleyen temel cümleleri tespit edip onları anlamca birleştirmek.",
+        "c": "Yazarın kullandığı örnekleri metnin sonuna ekleyerek listelemek."
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Tüm detaylardan ziyade, metnin temel taşı olan ana mesajı odak noktasına al.",
+      "id": "s08.turkce.u02.k25.orta.1",
+      "kaynak": "YZ taslağı (kazanım: T.Y.8.10)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Vatan sevgisini anlatan bir metni özetleyen öğrenci aşağıdakilerden hangisini yaparsa 'yetersiz' bir özet hazırlamış olur?",
+      "secenekler": {
+        "a": "Metindeki ana karakterin vatanı için yaptığı fedakarlıkları es geçip sadece genel duygulara değinirse.",
+        "b": "Metindeki gereksiz detayları ve tekrarlanan ifadeleri metinden tamamen çıkarırsa.",
+        "c": "Kendi cümlelerini kullanarak metnin temel düşüncesini daha kısa bir şekilde ifade ederse."
+      },
+      "dogru": "a",
+      "median_time_s": 50,
+      "ipucu": "Metnin en önemli olaylarını ve karakterin ana eylemini dışarıda bırakmak, anlamı eksik bırakır.",
+      "id": "s08.turkce.u02.k25.orta.2",
+      "kaynak": "YZ taslağı (kazanım: T.Y.8.10)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Vatan sevgisi hakkında yazılan uzun bir makaleden, vatanın birliğini savunan bir bölümü özetleyeceksiniz. Hangi yaklaşım metnin özüne daha sadık kalmanızı sağlar?",
+      "secenekler": {
+        "a": "Yazarın makalede kullandığı bütün alıntıları aynen kopyalayarak birleştirmek.",
+        "b": "Yazarın vatan sevgisi üzerine olan temel argümanlarını kendi ifadelerinizle yeniden kurgulamak.",
+        "c": "Makalenin sadece giriş ve sonuç cümlelerini bir araya getirerek bir metin oluşturmak."
+      },
+      "dogru": "b",
+      "median_time_s": 55,
+      "ipucu": "Özetleme yapmak, metni yeniden yorumlayarak özünü damıtma sürecidir.",
+      "id": "s08.turkce.u02.k25.orta.3",
+      "kaynak": "YZ taslağı (kazanım: T.Y.8.10)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Bir metni özetlemek ne anlama gelir?",
+      "secenekler": {
+        "a": "Metindeki bilgileri değiştirmeden, ana fikri koruyarak kısaltmak.",
+        "b": "Metni okumadan sadece başlığına bakarak yorumlamak.",
+        "c": "Metindeki cümlelerin yerini rastgele değiştirmek."
+      },
+      "dogru": "a",
+      "median_time_s": 20,
+      "ipucu": "Özetleme bir şeyi kısaltma işlemidir ama anlamı korumalıdır.",
+      "id": "s08.turkce.u02.k25.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: T.Y.8.10)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Aşağıdakilerden hangisi iyi bir özetin özelliklerinden biridir?",
+      "secenekler": {
+        "a": "Orijinal metinden daha uzun olması.",
+        "b": "Sadece metindeki yan fikirleri içermesi.",
+        "c": "Metnin ana fikrini ve en önemli noktalarını içermesi."
+      },
+      "dogru": "c",
+      "median_time_s": 25,
+      "ipucu": "Bir özette ana düşünce mutlaka yer almalıdır.",
+      "id": "s08.turkce.u02.k25.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: T.Y.8.10)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.turkce.u02.k25",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:27:07.982355+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: T.Y.8.10)",
+  "video": null
+}

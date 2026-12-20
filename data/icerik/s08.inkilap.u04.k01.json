@@ -1,0 +1,84 @@
+{
+  "ozet": "Cumhuriyetin ilanı, Türk milletinin egemenlik hakkını doğrudan kullanmasını sağlayan en önemli siyasi adımdır. Saltanatın kaldırılmasıyla başlayan süreçte, 1921 Anayasası'nın uygulanması ve Lozan Barış Antlaşması ile bağımsızlığın tescillenmesi bu gelişmenin temelini oluşturmuştur. Örneğin; devlet başkanlığı sorununun çözülmesi için 29 Ekim 1923 tarihinde yapılan düzenleme, devletin adını ve yönetim biçimini netleştirmiştir. Bu dönemde TBMM'nin hem yasama hem de yürütme gücünü elinde bulundurması, hızlı karar alma zorunluluğundan kaynaklanıyordu. Yapılan en büyük yanlış, Cumhuriyetin ilanının sadece bir isim değişikliği olduğunu düşünmektir; oysa bu durum, millet iradesinin tam anlamıyla devlet yönetimine yansımasıdır. Egemenliğin kaynağı, padişahlıktan halkın seçtiği temsilcilere geçmiştir.",
+  "sorular": [
+    {
+      "soru": "Saltanatın kaldırılması ve Lozan Barış Antlaşması'nın imzalanması süreci değerlendirildiğinde, Cumhuriyetin ilanına giden yolda temel amacın ne olduğu söylenebilir?",
+      "secenekler": {
+        "a": "Dış ticareti geliştirmek",
+        "b": "Ulusal egemenliği hukuki bir zemine oturtmak",
+        "c": "Yeni askeri ittifaklar kurmak"
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Egemenlik kime aittir sorusunu yönetimin biçimiyle ilişkilendir.",
+      "id": "s08.inkilap.u04.k01.orta.1",
+      "kaynak": "YZ taslağı (kazanım: İTA.8.4.1)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "TBMM'nin Cumhuriyetin ilanı öncesinde hem yasama hem de yürütme yetkisini kullanması, hangi kavramsal gereklilikle açıklanabilir?",
+      "secenekler": {
+        "a": "Güçler birliği ilkesinin zorunluluktan uygulanması",
+        "b": "Dış politikanın tamamen terk edilmesi",
+        "c": "Saltanatın yeniden geri getirilme çabası"
+      },
+      "dogru": "a",
+      "median_time_s": 40,
+      "ipucu": "Olağanüstü dönemlerde kararların hızla alınması için güçlerin tek elde toplanması.",
+      "id": "s08.inkilap.u04.k01.orta.2",
+      "kaynak": "YZ taslağı (kazanım: İTA.8.4.1)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Lozan Barış Antlaşması ile sağlanan diplomatik başarının, Cumhuriyetin ilanı üzerindeki etkisi en doğru nasıl ifade edilir?",
+      "secenekler": {
+        "a": "Dış dünyada kazanılan itibarın devletin kurumsallaşmasına zemin hazırlaması",
+        "b": "Yeni devletin sadece ekonomik yükümlülükler üstlenmesi",
+        "c": "Sınırların kapatılarak iç politikaya odaklanılması"
+      },
+      "dogru": "a",
+      "median_time_s": 50,
+      "ipucu": "Diplomatik bağımsızlık, iç politikadaki yapısal reformları kolaylaştırır.",
+      "id": "s08.inkilap.u04.k01.orta.3",
+      "kaynak": "YZ taslağı (kazanım: İTA.8.4.1)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Türkiye Cumhuriyeti'nin yönetim biçimi aşağıdakilerden hangisi ile ilan edilmiştir?",
+      "secenekler": {
+        "a": "Cumhuriyetin ilanı",
+        "b": "Saltanatın kaldırılması",
+        "c": "Lozan Antlaşması"
+      },
+      "dogru": "a",
+      "median_time_s": 20,
+      "ipucu": "29 Ekim 1923 tarihine odaklan.",
+      "id": "s08.inkilap.u04.k01.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: İTA.8.4.1)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Devlet başkanlığı sorununu çözmek amacıyla yapılan köklü siyasi değişim aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "a": "Eğitim reformu",
+        "b": "Cumhuriyetin ilanı",
+        "c": "Yeni yol yapımı"
+      },
+      "dogru": "b",
+      "median_time_s": 20,
+      "ipucu": "Devleti yönetecek kişi ve yönetim biçimi sorusu.",
+      "id": "s08.inkilap.u04.k01.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: İTA.8.4.1)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.inkilap.u04.k01",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:12:16.343198+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: İTA.8.4.1)",
+  "video": null
+}

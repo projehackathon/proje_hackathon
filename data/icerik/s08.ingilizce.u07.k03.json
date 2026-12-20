@@ -1,0 +1,84 @@
+{
+  "ozet": "Doğa yaşamı ve küresel sorunlar, dünyamızın dengesini korumak için anlamamız gereken kritik konulardır. Doğal afetler; deprem, sel veya orman yangınları gibi yeryüzünün doğal süreçlerinin yaşamı zorlaştıran etkileridir. Örneğin, şiddetli bir orman yangını sadece ağaçlara zarar vermekle kalmaz, aynı zamanda vahşi hayvanların yuvalarını yok ederek ekosistemi bozar. Doğal felaketler insanların evlerine ve ekonomik düzenlerine de büyük hasarlar verir. İnsanlar genellikle doğal afetleri sadece şanssızlık olarak görürler, oysa çoğu afet insan kaynaklı çevre kirliliği ve iklim değişikliğiyle tetiklenebilir. Doğayı korumak için bilinçli adımlar atmak, olası felaketlerin etkilerini azaltmada en etkili yöntemdir. Geleceğimizi korumak için doğaya karşı daha duyarlı ve önlem odaklı bir tutum geliştirmeliyiz.",
+  "sorular": [
+    {
+      "soru": "Which of the following explains why natural disasters like forest fires are dangerous for wild animals?",
+      "secenekler": {
+        "a": "Because it creates new areas for animals to build nests.",
+        "b": "Because it destroys their habitats and limits their food sources.",
+        "c": "Because it helps animals to find new water resources easily."
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Think about what a forest fire takes away from an animal living in that area.",
+      "id": "s08.ingilizce.u07.k03.orta.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.7.L3)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "If people build houses on river banks and a flood happens, what is the main consequence for human lives?",
+      "secenekler": {
+        "a": "It makes the transportation faster in the city center.",
+        "b": "It helps the soil become more productive for agriculture.",
+        "c": "It causes loss of property and puts people's lives at risk."
+      },
+      "dogru": "c",
+      "median_time_s": 50,
+      "ipucu": "Consider the impact of water overflow on buildings and safety.",
+      "id": "s08.ingilizce.u07.k03.orta.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.7.L3)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "What is the most effective way to protect nature and reduce the impact of global problems?",
+      "secenekler": {
+        "a": "Ignoring the pollution and hoping nature repairs itself.",
+        "b": "Taking conscious actions to reduce climate change and waste.",
+        "c": "Building more factories in forest areas for better economy."
+      },
+      "dogru": "b",
+      "median_time_s": 40,
+      "ipucu": "Look for the option that emphasizes preventive and responsible behavior.",
+      "id": "s08.ingilizce.u07.k03.orta.3",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.7.L3)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Which one is an example of a natural disaster?",
+      "secenekler": {
+        "a": "Planting trees",
+        "b": "Earthquake",
+        "c": "Recycling paper"
+      },
+      "dogru": "b",
+      "median_time_s": 15,
+      "ipucu": "Look for a sudden, destructive event caused by nature.",
+      "id": "s08.ingilizce.u07.k03.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.7.L3)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "What does 'global problems' generally refer to in our lesson?",
+      "secenekler": {
+        "a": "Daily shopping habits",
+        "b": "School class schedule",
+        "c": "Environmental threats affecting the whole world"
+      },
+      "dogru": "c",
+      "median_time_s": 20,
+      "ipucu": "Focus on the word 'global' meaning worldwide.",
+      "id": "s08.ingilizce.u07.k03.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.7.L3)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.ingilizce.u07.k03",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:06:11.506241+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: ENG.8.7.L3)",
+  "video": null
+}

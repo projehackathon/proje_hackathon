@@ -1,0 +1,84 @@
+{
+  "ozet": "Problem çözümüne yönelik yazma, karşılaşılan bir aksaklığı mantıklı adımlarla gidermek için geliştirilen metin türüdür. Bu süreçte öncelikle sorunun kökeni net bir şekilde belirlenmeli ve ardından uygulanabilir çözüm önerileri sunulmalıdır. Örneğin, okul kantinindeki uzun kuyruklar için sıraya girme düzenini değiştiren bir dilekçe yazmak bu sürece örnektir. Yazınızda mutlaka sorunun nedenini açıklayan bir giriş ve çözümün aşamalarını gösteren bir gelişme bölümü bulunmalıdır. Birçok öğrenci çözüm önerilerini belirtirken neden sonuç ilişkisi kurmayı ihmal eder ve sadece sorundan yakınır. Oysa etkili bir yazıda sorunun nasıl çözüleceği, somut adımlarla ifade edilmelidir. Etkili bir çözüm metni hem ikna edicidir hem de uygulanabilir öneriler içerir.",
+  "sorular": [
+    {
+      "soru": "Okul bahçesindeki atıkların artması üzerine bir rapor hazırlıyorsunuz. Raporunuzda 'Çöp kutularını daha sık boşaltmalıyız' demek yerine hangi ifade, problem çözümüne yönelik daha etkili bir yazım dilidir?",
+      "secenekler": {
+        "a": "Çöp kutuları çok kötü kokuyor ve etraf kirleniyor.",
+        "b": "Çöp kutularının kapasitesi yetersiz olduğu için, bahçenin farklı noktalarına daha geniş hacimli geri dönüşüm üniteleri yerleştirilmelidir.",
+        "c": "Kimse yerlere çöp atmamalı çünkü bu çok yanlış bir davranıştır."
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Çözümün, sorunu kaynağında giderecek somut bir öneri içermesine dikkat et.",
+      "id": "s08.turkce.u05.k28.orta.1",
+      "kaynak": "YZ taslağı (kazanım: T.Y.8.14)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir arkadaşınız kütüphanedeki gürültü seviyesinin kitap okumayı zorlaştırdığını belirtmiştir. Problem çözümüne yönelik bir yazı yazarken hangi yaklaşım en doğru olur?",
+      "secenekler": {
+        "a": "Gürültü yapanları şikayet eden bir mektup yazmak.",
+        "b": "Kütüphanenin sessizliği için uyarı levhaları asılmasını talep etmek.",
+        "c": "Sorunun nedenlerini sıralayıp, çözüm olarak sessiz alanlar oluşturulması için yönetimle görüşme planı sunmak."
+      },
+      "dogru": "c",
+      "median_time_s": 50,
+      "ipucu": "Kapsamlı bir çözüm, sorunun analizini ve uygulanabilir bir eylem planını içerir.",
+      "id": "s08.turkce.u05.k28.orta.2",
+      "kaynak": "YZ taslağı (kazanım: T.Y.8.14)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Belediyeye, mahallenizdeki parkın ışıklandırmasının yetersiz olduğunu anlatan bir yazı yazıyorsunuz. Hangi cümle yapısı sorunun çözümüne daha profesyonel bir yaklaşım sunar?",
+      "secenekler": {
+        "a": "Parkımız karanlık olduğu için korkuyoruz, lütfen ışık takın.",
+        "b": "Parkın akşam saatlerinde kullanımı, mevcut aydınlatma yetersizliği nedeniyle güvenlik riskleri oluşturmaktadır; bu nedenle LED projektörlerle güçlendirme yapılması önerilmektedir.",
+        "c": "Parkta akşamları yürümek istiyoruz ama aydınlatma eksikliği yüzünden vakit geçiremiyoruz."
+      },
+      "dogru": "b",
+      "median_time_s": 40,
+      "ipucu": "Sorunu teknik gerekçeyle açıklayıp somut bir yöntem öneren seçeneği bul.",
+      "id": "s08.turkce.u05.k28.orta.3",
+      "kaynak": "YZ taslağı (kazanım: T.Y.8.14)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Problem çözümüne yönelik bir yazıda en temel hedef nedir?",
+      "secenekler": {
+        "a": "Sadece sorunu dile getirip şikayet etmek.",
+        "b": "Soruna mantıklı ve uygulanabilir bir çözüm yolu sunmak.",
+        "c": "Yazıyı çok uzun tutarak okuyucuyu etkilemek."
+      },
+      "dogru": "b",
+      "median_time_s": 20,
+      "ipucu": "Problem çözme metinleri, bir sorunu ortadan kaldırmayı amaçlar.",
+      "id": "s08.turkce.u05.k28.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: T.Y.8.14)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Aşağıdakilerden hangisi 'problem çözümüne yönelik yazma' süreci için ilk adım olmalıdır?",
+      "secenekler": {
+        "a": "Sorunun ne olduğunu net bir şekilde tanımlamak.",
+        "b": "Herkesi eleştiren bir yazı yazmak.",
+        "c": "Sadece sorunun kimin yüzünden çıktığını bulmak."
+      },
+      "dogru": "a",
+      "median_time_s": 20,
+      "ipucu": "Bir sorunu çözmeden önce onun tam olarak ne olduğunu anlamalısın.",
+      "id": "s08.turkce.u05.k28.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: T.Y.8.14)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.turkce.u05.k28",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:37:04.977913+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: T.Y.8.14)",
+  "video": null
+}

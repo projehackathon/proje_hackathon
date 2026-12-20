@@ -1,0 +1,84 @@
+{
+  "ozet": "Aile yaşamı ve ev hayatı, bireylerin bir arada olduğu ortak bir yaşam alanını paylaşmasıdır. Bu ünite, evdeki sorumluluklarımızı ve aile üyeleriyle olan sağlıklı iletişimimizi kapsar. Örneğin, yatağını toplamak veya bulaşık makinesini boşaltmak gibi küçük yardımlar aile bağlarını güçlendirir. Farklı ev tipleri ve yaşam tarzları, her ailenin kendine özgü bir düzeni olduğunu gösterir. Aile içindeki çatışmaları çözmek için dürüstçe konuşmak en etkili yöntemdir. Sık yapılan bir yanlış ise ev işlerinin sadece bir kişi tarafından yapılması gerektiğini düşünmektir. Oysa sağlıklı bir ev ortamı, tüm üyelerin yardımlaşması ile kurulur.",
+  "sorular": [
+    {
+      "soru": "Ayşe annesine ev işlerinde yardım etmeyi sever ancak kardeşi odasını hiç toplamaz. Ayşe bu sorunu çözmek için ne yapmalıdır?",
+      "secenekler": {
+        "a": "Kardeşine kızarak odasını hemen toplamasını emretmelidir.",
+        "b": "Kardeşiyle konuşup ev işlerini paylaşmak için bir liste hazırlamayı teklif etmelidir.",
+        "c": "Annesine söyleyip kardeşinin tüm televizyon haklarını elinden almalıdır."
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "İletişim ve iş birliği sorunları çözmede en etkili yoldur.",
+      "id": "s08.ingilizce.u04.k14.orta.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.4.W3)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Modern bir apartman dairesi ile köydeki müstakil bir evi karşılaştıran bir öğrenci aşağıdakilerden hangisini söyleyemez?",
+      "secenekler": {
+        "a": "Her iki ev tipi de aile üyelerinin barınma ihtiyacını karşılar.",
+        "b": "Apartmanlarda geniş bahçeler her zaman mevcuttur.",
+        "c": "Yaşam tarzı ve ev tipi aile içi düzeni etkileyebilir."
+      },
+      "dogru": "b",
+      "median_time_s": 40,
+      "ipucu": "Apartmanların ortak kullanım alanlarına ve bahçelerine odaklanın.",
+      "id": "s08.ingilizce.u04.k14.orta.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.4.W3)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Babası çok yorgun olduğu için akşam yemeği hazırlayamadığında, ailenin 'sorun çözme' yaklaşımı hangisi olmalıdır?",
+      "secenekler": {
+        "a": "Herkesin kendi yemeğini dışarıdan söylemesi.",
+        "b": "Kimsenin yemek yemeyip uyuması.",
+        "c": "Aile üyelerinin iş bölümü yaparak birlikte pratik bir yemek hazırlaması."
+      },
+      "dogru": "c",
+      "median_time_s": 35,
+      "ipucu": "Aile içi dayanışma ve ortak sorumluluk kavramlarını düşünün.",
+      "id": "s08.ingilizce.u04.k14.orta.3",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.4.W3)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Aşağıdakilerden hangisi evde yapılabilecek sorumluluklardan biridir?",
+      "secenekler": {
+        "a": "Ödevlerini düzenli yapmak.",
+        "b": "Masayı kurmaya yardım etmek.",
+        "c": "Okul servisini beklemek."
+      },
+      "dogru": "b",
+      "median_time_s": 20,
+      "ipucu": "Ev içindeki düzen ve yardımlaşma ile ilgili olanı bulun.",
+      "id": "s08.ingilizce.u04.k14.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.4.W3)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Ailesiyle birlikte yaşayan bir bireyin evdeki temel amacı ne olmalıdır?",
+      "secenekler": {
+        "a": "Sadece kendi odasında vakit geçirmek.",
+        "b": "Ev işlerini görmezden gelmek.",
+        "c": "Aile üyeleriyle huzurlu ve paylaşımcı bir ortam kurmak."
+      },
+      "dogru": "c",
+      "median_time_s": 25,
+      "ipucu": "Aile yaşamının olumlu yönlerine odaklanın.",
+      "id": "s08.ingilizce.u04.k14.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.4.W3)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.ingilizce.u04.k14",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:00:07.356559+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: ENG.8.4.W3)",
+  "video": null
+}

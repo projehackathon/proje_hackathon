@@ -1,0 +1,84 @@
+{
+  "ozet": "Konuşmalarda tahmin yürütme, elimizdeki sınırlı ipuçlarını kullanarak gelebilecek bilgileri veya sonuçları sezgisel olarak öngörme becerisidir. Örneğin, bir arkadaşınızın elinde basketbol topu ve terli bir kıyafetle kapıda belirdiğini gördüğünüzde, onun az önce maç yaptığını tahmin edebilirsiniz. Bu süreçte sadece duyduklarınıza değil, gözlemlediğiniz fiziksel durumlara da odaklanırsınız. Tahmin yürütmek, dinleyiciyi konuşmaya daha aktif bağlar ve anlatılanları daha hızlı anlamamıza yardımcı olur. Ancak, tahmin yaparken aceleci davranıp karşıdakinin sözünü kesmek sık yapılan bir iletişim hatasıdır. Tahminlerinizi doğrulamak için her zaman konuşmacının cümlesini bitirmesini beklemelisiniz. Bu yöntem, sağlıklı bir diyalog kurmanın anahtarıdır.",
+  "sorular": [
+    {
+      "soru": "Bir arkadaşınızın 'Bugün sınavda çok zorlandım, özellikle son soru...' dediğini duyduğunuzda, cümlenin devamını '...beni çok uğraştırdı' şeklinde tahmin etmeniz hangi tür bir akıl yürütmedir?",
+      "secenekler": {
+        "a": "Duygusal bir çıkarım yapma",
+        "b": "Mantıksal bağlamla içeriği öngörme",
+        "c": "Konuşmacıyı yanıltma girişimi"
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Konuşmanın gidişatını analiz ederek boşluğu doldurmaya çalışıyorsunuz.",
+      "id": "s08.turkce.u04.k22.orta.1",
+      "kaynak": "YZ taslağı (kazanım: T.K.8.10)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Birisi 'Hava kararmaya başladı, şemsiyeni yanına alsan iyi olur' dediğinde, bu kişinin yaptığı tahminin temel dayanağı nedir?",
+      "secenekler": {
+        "a": "Gözlemlenen fiziksel belirtiler",
+        "b": "Kişisel bir şaka yapma arzusu",
+        "c": "Geçmişteki rastgele bir anı"
+      },
+      "dogru": "a",
+      "median_time_s": 40,
+      "ipucu": "Havanın kararması dış dünyadan gelen somut bir ipucudur.",
+      "id": "s08.turkce.u04.k22.orta.2",
+      "kaynak": "YZ taslağı (kazanım: T.K.8.10)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Konuşurken tahmin yürütmek neden bazen yanlış anlaşılmalara yol açabilir?",
+      "secenekler": {
+        "a": "Konuşmacının niyetini yanlış anlamak yerine sadece kelimelere odaklanıldığı için",
+        "b": "Tahmin edilen bilginin, konuşmacının gerçekte anlatmak istediğiyle çelişmesi durumunda",
+        "c": "Tahminler her zaman doğru çıktığı için"
+      },
+      "dogru": "b",
+      "median_time_s": 50,
+      "ipucu": "Sizin aklınızdan geçen ile konuşmacının zihnindekinin aynı olması gerekmez.",
+      "id": "s08.turkce.u04.k22.orta.3",
+      "kaynak": "YZ taslağı (kazanım: T.K.8.10)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Konuşmada 'tahmin yürütme' ne anlama gelir?",
+      "secenekler": {
+        "a": "Konuşmacının sözünü keserek kendi fikrini söylemek",
+        "b": "İpuçlarını kullanarak konuşmanın devamı hakkında fikir sahibi olmak",
+        "c": "Konuşulan konuyu tamamen değiştirmek"
+      },
+      "dogru": "b",
+      "median_time_s": 25,
+      "ipucu": "Gelecek bilgiyi önceden sezmek üzerine kuruludur.",
+      "id": "s08.turkce.u04.k22.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: T.K.8.10)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Birisi 'Bugün okulda yine...' diye cümleye başladığında, devamının 'ders işledik' veya 'sınav olduk' şeklinde tahmin edilmesi nasıl bir beceridir?",
+      "secenekler": {
+        "a": "Tahmin yürütme",
+        "b": "Eleştirme",
+        "c": "Tartışma"
+      },
+      "dogru": "a",
+      "median_time_s": 20,
+      "ipucu": "Okul ortamında yaşanan tipik olaylara dair bir sezgidir.",
+      "id": "s08.turkce.u04.k22.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: T.K.8.10)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.turkce.u04.k22",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:33:04.308106+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: T.K.8.10)",
+  "video": null
+}

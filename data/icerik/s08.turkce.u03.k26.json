@@ -1,0 +1,84 @@
+{
+  "ozet": "Sınıflandırma, benzer özellikleri paylaşan varlıkların veya kavramların belirli bir mantık çerçevesinde gruplandırılması işlemidir. Bu yöntem, karmaşık bilgileri daha anlaşılır ve düzenli bir hale getirmemizi sağlar. Örneğin, mutfağımızdaki yiyecekleri; sebzeler, meyveler ve süt ürünleri olarak ayırmak bir sınıflandırmadır. Bir metin yazarken sınıflandırma yapmak, okuyucunun konuyu zihninde daha kolay yapılandırmasına yardımcı olur. Ancak dikkat edilmesi gereken en önemli nokta, sınıfların birbirine karışmaması ve mantıksal bir temelinin olmasıdır. Sık yapılan en büyük yanlış ise bir varlığı birden fazla gruba aynı anda veya mantıksız gerekçelerle dahil ederek ayrımı belirsizleştirmektir.",
+  "sorular": [
+    {
+      "soru": "Bir okul kütüphanesinde kitapları düzenleyen görevli, rafları 'Bilim', 'Edebiyat' ve 'Tarih' olarak ayırmıştır. Aşağıdaki eserlerden hangisi, bu sınıflandırmanın 'Bilim' kategorisine dahil edilmesi en uygundur?",
+      "secenekler": {
+        "a": "Güneş Sisteminin Oluşumu",
+        "b": "Kurtuluş Savaşı Anıları",
+        "c": "Klasik Roman İncelemeleri"
+      },
+      "dogru": "a",
+      "median_time_s": 45,
+      "ipucu": "Bilim, gözlem ve deneye dayalı teknik bilgileri kapsar.",
+      "id": "s08.turkce.u03.k26.orta.1",
+      "kaynak": "YZ taslağı (kazanım: T.Y.8.8)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir metinde 'Çevresel sorunları; hava kirliliği, su kirliliği ve toprak kirliliği' şeklinde sıralayan bir yazar, hangi yöntemle anlatımını güçlendirmiştir?",
+      "secenekler": {
+        "a": "Örneklendirme yaparak merak uyandırmıştır.",
+        "b": "Kirlilik türlerini ortak bir çatıda sınıflandırmıştır.",
+        "c": "Kavramlar arasında neden-sonuç ilişkisi kurmuştur."
+      },
+      "dogru": "b",
+      "median_time_s": 50,
+      "ipucu": "Gruplara ayırma işlemine odaklan.",
+      "id": "s08.turkce.u03.k26.orta.2",
+      "kaynak": "YZ taslağı (kazanım: T.Y.8.8)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir metinde ulaşım araçlarını 'Hava yolu, Kara yolu ve Deniz yolu' şeklinde sınıflandırırken, 'Hızlı tren' ifadesini 'Hava yolu' grubuna dahil etmek hangi hataya örnektir?",
+      "secenekler": {
+        "a": "Mantıksal çerçeveye aykırı, yanlış sınıflandırma yapılmıştır.",
+        "b": "Sınıflandırma yetersiz olduğu için kapsam genişletilmiştir.",
+        "c": "Bilgi eksikliğinden dolayı terimler yer değiştirmiştir."
+      },
+      "dogru": "a",
+      "median_time_s": 55,
+      "ipucu": "Sınıflandırma mantıksal ve tutarlı olmalıdır.",
+      "id": "s08.turkce.u03.k26.orta.3",
+      "kaynak": "YZ taslağı (kazanım: T.Y.8.8)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Aşağıdakilerden hangisi bir sınıflandırma örneği olarak kabul edilebilir?",
+      "secenekler": {
+        "a": "Haftanın günlerini; hafta içi ve hafta sonu olarak ayırmak.",
+        "b": "Sevdiğimiz yemeklerin tariflerini yazmak.",
+        "c": "Okul gezisinde yaşananları kronolojik anlatmak."
+      },
+      "dogru": "a",
+      "median_time_s": 25,
+      "ipucu": "Hangi seçenek bir gruplama işlemi içermektedir?",
+      "id": "s08.turkce.u03.k26.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: T.Y.8.8)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Sınıflandırma yaparken dikkat edilmesi gereken temel kural nedir?",
+      "secenekler": {
+        "a": "Her grupta mutlaka eşit sayıda öğe olmalıdır.",
+        "b": "Gruplar mantıksal bir temele göre ayrılmalıdır.",
+        "c": "Sadece nesneler sınıflandırılabilir."
+      },
+      "dogru": "b",
+      "median_time_s": 20,
+      "ipucu": "Sınıflandırmanın amacı düzen sağlamaktır.",
+      "id": "s08.turkce.u03.k26.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: T.Y.8.8)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.turkce.u03.k26",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:30:13.268812+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: T.Y.8.8)",
+  "video": null
+}

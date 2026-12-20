@@ -1,0 +1,84 @@
+{
+  "ozet": "Dinlediğimiz veya izlediğimiz içeriklerdeki problemleri çözmek, bilgiyi analiz etme yeteneğidir. Öncelikle sorunun kaynağını anlamalı ve sunulan kanıtları dikkatle değerlendirmeliyiz. Örneğin, bir belgeselde doğadaki bir atık sorunundan bahsediliyorsa, geri dönüşümün etkisini sorgulayarak çözüm önerileri geliştirebiliriz. En büyük yanlış ise içerikte anlatılan sorunu dinlemeden doğrudan kendi ön yargılarımızla bir sonuca varmaktır. Problemi çözmek için önce tüm parçaların birbiriyle nasıl ilişkilendiğini görmeli ve ardından mantıklı adımlar atmalıyız. Böylece eleştirel bir bakış açısı kazanarak doğru kararlar verebiliriz.",
+  "sorular": [
+    {
+      "soru": "Bir haber bülteninde şehirdeki trafik yoğunluğunun artış sebebi anlatılıyor. Haberi dinleyen bir öğrenci, sorunun sadece yol yapımıyla çözülemeyeceğini fark ediyor. Buna göre öğrencinin izlediği en sağlıklı çözüm yolu hangisidir?",
+      "secenekler": {
+        "a": "Haberdeki tüm önerileri reddedip kendi fikrini savunmak.",
+        "b": "Toplu taşıma kullanımını artıracak alternatifleri analiz edip bir öneri sunmak.",
+        "c": "Trafik yoğunluğuna sadece yeni yollar yapılarak çözüm bulunacağına inanmak."
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Sadece fiziksel yapı değil, kullanım alışkanlıklarını değiştiren seçenekleri düşünün.",
+      "id": "s08.turkce.u06.k07.orta.1",
+      "kaynak": "YZ taslağı (kazanım: T.D.8.24)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "İzlediğiniz bir videoda okul kütüphanesindeki kitapların eskidiğinden ve okunmadığından şikayet ediliyor. Videodaki ana sorunu çözmek için aşağıdakilerden hangisi en etkili yaklaşım olur?",
+      "secenekler": {
+        "a": "Sadece eski kitapları çöpe atarak kütüphaneyi boşaltmak.",
+        "b": "Okul çapında bir okuma etkinliği düzenleyip güncel kitapları sisteme dahil etmek.",
+        "c": "Kütüphaneyi tamamen kapatıp sadece dijital kaynak kullanmak."
+      },
+      "dogru": "b",
+      "median_time_s": 40,
+      "ipucu": "Çözüm, sorunun kaynağına (okunmama durumu) inerek kalıcı bir iyileştirme sağlamalıdır.",
+      "id": "s08.turkce.u06.k07.orta.2",
+      "kaynak": "YZ taslağı (kazanım: T.D.8.24)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir çevre belgeselinde denizlerin kirlenmesi üzerine konuşan uzmanlar, sorunun bireysel değil, endüstriyel olduğunu belirtiyor. Belgeseli izleyen birinin geliştireceği hangi çözüm önerisi 'akademik düşünme' çerçevesine uygundur?",
+      "secenekler": {
+        "a": "Bireysel olarak deniz kenarlarını temizleyip konuyu kapatmak.",
+        "b": "Sorumlu kuruluşları ve yasaları inceleyerek denetim süreçleri için öneri hazırlamak.",
+        "c": "Sadece bu sorunu görmezden gelerek başka projelere odaklanmak."
+      },
+      "dogru": "b",
+      "median_time_s": 50,
+      "ipucu": "Problem endüstriyel ise, çözümün de kurumsal ve yasal bir boyutu olmalıdır.",
+      "id": "s08.turkce.u06.k07.orta.3",
+      "kaynak": "YZ taslağı (kazanım: T.D.8.24)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Bir konuşmayı dinlerken ortaya çıkan problemi anlamak için öncelikle ne yapılmalıdır?",
+      "secenekler": {
+        "a": "Konuşmacının ses tonuna bakmak.",
+        "b": "Problemin temel nedenlerini tespit etmek.",
+        "c": "Sadece sonucu dinleyip not almak."
+      },
+      "dogru": "b",
+      "median_time_s": 20,
+      "ipucu": "Sorunu çözmeden önce kaynağını bulmalıyız.",
+      "id": "s08.turkce.u06.k07.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: T.D.8.24)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Problemlere çözüm üretme sürecinde yapılan en yaygın hata nedir?",
+      "secenekler": {
+        "a": "Bilgiyi dikkatle dinlemeden hemen karar vermek.",
+        "b": "Çözüm üretmek için farklı kaynaklara bakmak.",
+        "c": "Konuyu başkalarıyla tartışmak."
+      },
+      "dogru": "a",
+      "median_time_s": 20,
+      "ipucu": "Ön yargılı davranmak analizi bozar.",
+      "id": "s08.turkce.u06.k07.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: T.D.8.24)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.turkce.u06.k07",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:38:04.277881+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: T.D.8.24)",
+  "video": null
+}

@@ -1,0 +1,84 @@
+{
+  "ozet": "Doğa ve çevre, yaşamımızın temelini oluşturan en değerli unsurdur. Küresel sorunlar ise maalesef bu dengeyi bozarak doğal afetlerin şiddetini artırmaktadır. Örneğin, ormanların bilinçsizce yok edilmesi hem hayvanların yuvasını elinden alır hem de küresel ısınmayı tetikleyerek sel ve kuraklık gibi afetleri davet eder. İnsanlar genellikle doğal afetlerin sadece anlık zararlarına odaklanır ancak bu olayların uzun vadeli ekolojik etkileri çok daha yıkıcıdır. Doğayı korumak için attığımız her küçük adım, aslında kendi geleceğimizi güvence altına almaktır. Bu konuda yapılacak en büyük yanlış ise çevresel krizlerin sadece devletlerin sorumluluğunda olduğunu düşünmektir. Oysa bireysel farkındalık, atık yönetimi ve su tasarrufu gibi alışkanlıklar toplumsal değişimi başlatır.",
+  "sorular": [
+    {
+      "soru": "Bir metinde 'Deforestation leads to loss of habitats and triggers climate change.' cümlesi yer almaktadır. Bu duruma göre, ağaçların kesilmesinin doğal hayata etkisi hakkında ne söylenebilir?",
+      "secenekler": {
+        "a": "Hayvanlar için daha fazla yaşam alanı yaratır.",
+        "b": "Ekosistemdeki dengeyi bozarak felaketleri artırır.",
+        "c": "Sadece ormanların güzelliğini azaltır, başka etkisi yoktur."
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Habitat kaybı ve iklim değişikliği arasındaki bağlantıya odaklanın.",
+      "id": "s08.ingilizce.u07.k07.orta.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.7.R2)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Küresel ısınma nedeniyle buzulların erimesi ve deniz seviyesinin yükselmesi sonucu kıyı bölgelerinde sel baskınları artmaktadır. Bu bilgiden yola çıkarak hangisi doğrudur?",
+      "secenekler": {
+        "a": "Küresel ısınma sadece soğuk bölgeleri etkileyen bir durumdur.",
+        "b": "İklim değişikliği ve doğal afetler birbirini besleyen süreçlerdir.",
+        "c": "Deniz seviyesindeki artış tarımsal verimi otomatik olarak yükseltir."
+      },
+      "dogru": "b",
+      "median_time_s": 50,
+      "ipucu": "Buzul erimesinin dolaylı sonuçlarını düşünün.",
+      "id": "s08.ingilizce.u07.k07.orta.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.7.R2)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Metinlerde 'Nature provides us with everything, but we overuse resources.' ifadesi geçiyorsa, ana mesaj ne olmalıdır?",
+      "secenekler": {
+        "a": "Doğal kaynakları sonsuza kadar tüketebiliriz.",
+        "b": "İnsanlar doğaya zarar vermeden ihtiyaçlarını karşılamalıdır.",
+        "c": "Doğa kendi kendini her koşulda onarabilir."
+      },
+      "dogru": "b",
+      "median_time_s": 40,
+      "ipucu": "Aşırı kullanım (overuse) ve sürdürülebilirlik kavramlarını karşılaştırın.",
+      "id": "s08.ingilizce.u07.k07.orta.3",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.7.R2)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Hangisi bir 'natural disaster' yani doğal afet örneğidir?",
+      "secenekler": {
+        "a": "Earthquake",
+        "b": "Traffic jam",
+        "c": "Building a house"
+      },
+      "dogru": "a",
+      "median_time_s": 20,
+      "ipucu": "Doğanın kendi kendine gerçekleşen olaylarını düşünün.",
+      "id": "s08.ingilizce.u07.k07.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.7.R2)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Çevreyi korumak için hangisini yapmalıyız?",
+      "secenekler": {
+        "a": "Leave the lights on.",
+        "b": "Pollute the rivers.",
+        "c": "Plant more trees."
+      },
+      "dogru": "c",
+      "median_time_s": 20,
+      "ipucu": "Hangi seçenek doğaya olumlu bir katkı sağlar?",
+      "id": "s08.ingilizce.u07.k07.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.7.R2)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.ingilizce.u07.k07",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:06:15.603596+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: ENG.8.7.R2)",
+  "video": null
+}

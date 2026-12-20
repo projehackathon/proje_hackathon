@@ -1,0 +1,84 @@
+{
+  "ozet": "Değerlerimiz, yaşamımız boyunca kararlarımızı yönlendiren içsel pusulamızdır ve davranışlarımız da bu değerlerin dış dünyaya yansıyan somut halidir. Örneğin dürüstlüğü bir değer olarak benimsediyseniz, bir sınavda hata yaptığınızı fark ettiğinizde bunu öğretmeninizle paylaşmanız değeriniz ve davranışınız arasındaki uyumu gösterir. Ancak bazen isteklerimiz, anlık duygularımız veya çevresel baskılar değerlerimizle çelişen davranışlarda bulunmamıza neden olabilir. Birçok insan dürüstlüğe önem verdiğini söylerken, işine gelmediği durumlarda doğruyu söylemekten kaçınabilir. Bu durum, değerler ile davranışlar arasındaki bağın zayıfladığını gösterir. Gerçekten tutarlı bir birey olmak, zor anlarda bile değerlerine sadık kalmayı gerektirir. Kendini tanımak, hangi değerlere sahip olduğunu fark etmekle başlar. Değerlerinizle uyumlu yaşamak, kendinize olan saygınızı ve güveninizi artırır.",
+  "sorular": [
+    {
+      "soru": "Ahmet, arkadaşının kütüphanede unuttuğu değerli bir kalemi bulur. İçinden bir ses kalemi alabileceğini söylerken, diğer taraftan dürüstlüğün çok önemli bir değer olduğunu hatırlar. Ahmet'in kalemi sahibine teslim etmesi hangi durumu en iyi açıklar?",
+      "secenekler": {
+        "a": "Kişisel çıkarını değerlerinin önünde tutmuştur.",
+        "b": "Değerleri ile davranışlarını tutarlı bir hale getirmiştir.",
+        "c": "Toplumsal baskı sonucu zorunlu bir davranış sergilemiştir."
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Ahmet içselleştirdiği dürüstlük değerini eyleme dökmüştür.",
+      "id": "s08.rehberlik.u01.k04.orta.1",
+      "kaynak": "YZ taslağı (kazanım: kod yok)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir grup öğrenci, 'Yardımlaşma' değerini çok önemsediklerini belirtirler. Ancak sınıfa yeni gelen ve zorlanan bir arkadaşlarına ödev konusunda yardım etmeleri istendiğinde herkes 'çok meşgul olduğunu' söyleyerek uzaklaşır. Bu durum hakkında ne söylenebilir?",
+      "secenekler": {
+        "a": "Öğrencilerin değerleri ile davranışları arasında kopukluk vardır.",
+        "b": "Yardımlaşma değeri sadece zorunlu durumlarda geçerlidir.",
+        "c": "Öğrenciler dürüstlük değerini başarıyla uygulamışlardır."
+      },
+      "dogru": "a",
+      "median_time_s": 50,
+      "ipucu": "Sözler ile eylemlerin uyuşmadığı bir durumu düşünün.",
+      "id": "s08.rehberlik.u01.k04.orta.2",
+      "kaynak": "YZ taslağı (kazanım: kod yok)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Ayşe, çevreyi koruma değerini benimsemiştir. Okul çıkışında yerdeki boş şişeyi görüp çöpe atması, sonrasında ise arkadaşlarının 'boş ver, başkası atar' demesine rağmen bu kararından vazgeçmemesi neyi ifade eder?",
+      "secenekler": {
+        "a": "Kişinin sosyal kabul görme isteğini yansıtır.",
+        "b": "Değerlerin, dış etkilere rağmen davranışa yön verdiğini gösterir.",
+        "c": "Davranışın değere göre değil, rastlantısal geliştiğini kanıtlar."
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Ayşe dışarıdaki eleştirilere rağmen kendi içsel pusulasını dinlemiştir.",
+      "id": "s08.rehberlik.u01.k04.orta.3",
+      "kaynak": "YZ taslağı (kazanım: kod yok)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Kendi içimizde inandığımız ve bizi doğru olana yönlendiren rehberlere ne ad verilir?",
+      "secenekler": {
+        "a": "Değerler",
+        "b": "Alışkanlıklar",
+        "c": "Anlık duygular"
+      },
+      "dogru": "a",
+      "median_time_s": 20,
+      "ipucu": "Hayatımızdaki pusulalardır.",
+      "id": "s08.rehberlik.u01.k04.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: kod yok)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Adaletli olmayı bir değer olarak gören bir öğrencinin, haksızlık gördüğünde sessiz kalmayıp öğretmenine haber vermesi nedir?",
+      "secenekler": {
+        "a": "Değer ile davranış uyumu",
+        "b": "Kişisel bir öfke",
+        "c": "Sadece kurallara itaat"
+      },
+      "dogru": "a",
+      "median_time_s": 25,
+      "ipucu": "İnandığı şeyi eyleme dökmüştür.",
+      "id": "s08.rehberlik.u01.k04.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: kod yok)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.rehberlik.u01.k04",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:17:06.911974+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: kod yok)",
+  "video": null
+}

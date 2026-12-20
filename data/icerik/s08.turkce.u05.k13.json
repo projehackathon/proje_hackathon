@@ -1,0 +1,84 @@
+{
+  "ozet": "Basit çıkarımlar yoluyla metnin derin anlamını belirlemek, bir metnin satır aralarında gizli kalmış asıl mesajı anlamaktır. Metnin sadece yüzeysel kelimelerine değil, yazarın neden bu kelimeleri seçtiğine ve vermek istediği dolaylı mesaja odaklanmalıyız. Örneğin; bir metinde sadece yağmurlu havadan bahsedilmesi, yazarın karakterin üzgün ruh halini yansıtmak istemesi olabilir. Bu süreçte metin dışı bilgilerle kendi hayal gücümüzü birleştirmek yerine, yalnızca yazarın ipuçlarını takip etmeliyiz. En sık yapılan yanlış, metne kendi kişisel görüşlerimizi veya metinde bulunmayan bilgileri ekleyerek gereğinden fazla yorumlamaktır. Derin anlam, yazarın metinde inşa ettiği gizli kapının anahtarını bulmaya benzer. Bu yeteneği geliştirmek, sadece sınav başarısını değil, çevremizdeki olayları daha dikkatli yorumlamamızı da sağlar.",
+  "sorular": [
+    {
+      "soru": "Bir yazar, öyküsünde karakterin her zaman aynaya bakıp gülümsediğini ancak odasından çıktığında omuzlarının çöktüğünü yazmıştır. Bu betimlemeden karakterle ilgili hangi çıkarım yapılabilir?",
+      "secenekler": {
+        "a": "Karakter, evinde çok mutlu ve neşeli biridir.",
+        "b": "Karakter, dış dünyada karşılaştığı zorlukları saklamaktadır.",
+        "c": "Karakter, fiziksel olarak çok yorgun biridir."
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Ayna karşısındaki durum ile dış dünyadaki durum arasındaki zıtlığa dikkat et.",
+      "id": "s08.turkce.u05.k13.orta.1",
+      "kaynak": "YZ taslağı (kazanım: T.O.8.7)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir metinde 'Eski çınar ağacı, dallarındaki yaprakları bir bir dökerken sanki çocukluğunun hatıralarını toprağa bırakıyordu.' cümlesi geçmektedir. Yazar burada ne anlatmak istiyor?",
+      "secenekler": {
+        "a": "Ağacın kuruması, doğanın döngüsünü anlatmaktadır.",
+        "b": "Yaprakların dökülmesi, ağacın yaşlandığını göstermektedir.",
+        "c": "Yaprak dökümü, geçmişle olan bağın zayıflamasını veya değişimi simgeler."
+      },
+      "dogru": "c",
+      "median_time_s": 40,
+      "ipucu": "Cümledeki 'hatıralar' ve 'bırakmak' kelimelerinin çağrıştırdığı duyguya odaklan.",
+      "id": "s08.turkce.u05.k13.orta.2",
+      "kaynak": "YZ taslağı (kazanım: T.O.8.7)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir sanat eleştirmeni bir resim için 'Fırça darbeleri o kadar kararsız ki, sanki ressam bir şeyi seçmekle seçmemek arasında sıkışmış' diyor. Bu çıkarım sanatçının hangi durumuyla örtüşür?",
+      "secenekler": {
+        "a": "Ressamın yetenekli bir teknik kullanmadığıyla.",
+        "b": "Eserin içsel bir çatışmayı yansıttığıyla.",
+        "c": "Ressamın sadece renklerin uyumuna odaklandığıyla."
+      },
+      "dogru": "b",
+      "median_time_s": 50,
+      "ipucu": "Fırça darbeleri ile ruh hali arasında kurulan analojiye bak.",
+      "id": "s08.turkce.u05.k13.orta.3",
+      "kaynak": "YZ taslağı (kazanım: T.O.8.7)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Metnin 'derin anlamını' bulmak ne anlama gelir?",
+      "secenekler": {
+        "a": "Metindeki kelimelerin sözlük anlamını ezberlemek.",
+        "b": "Yazarın satır aralarında gizlediği asıl düşünceyi fark etmek.",
+        "c": "Metni yüksek sesle okuyup vurgu yapmak."
+      },
+      "dogru": "b",
+      "median_time_s": 20,
+      "ipucu": "Derin kelimesi, yüzeyin altındaki katmana işaret eder.",
+      "id": "s08.turkce.u05.k13.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: T.O.8.7)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Bir metin incelenirken yapılan en yaygın hata nedir?",
+      "secenekler": {
+        "a": "Metinle ilgisi olmayan bilgileri yorumlara katmak.",
+        "b": "Metni birkaç kez okumak.",
+        "c": "Metindeki anahtar kelimeleri belirlemek."
+      },
+      "dogru": "a",
+      "median_time_s": 25,
+      "ipucu": "Metne sadık kalmak ve metin dışına çıkmamak gerektiğini hatırla.",
+      "id": "s08.turkce.u05.k13.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: T.O.8.7)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.turkce.u05.k13",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:35:12.583037+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: T.O.8.7)",
+  "video": null
+}

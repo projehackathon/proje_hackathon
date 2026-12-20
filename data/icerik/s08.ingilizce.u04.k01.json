@@ -1,0 +1,84 @@
+{
+  "ozet": "Aile hayatı, evdeki sorumluluklarımızı ve birbirimizle kurduğumuz sağlıklı iletişimi kapsayan temel bir kavramdır. Evde aile üyeleriyle iş bölümü yapmak, düzenli bir yaşam sürmek ve sorunlar karşısında konuşarak çözüm üretmek aileyi bir arada tutar. Örneğin, yemeği hazırlarken kardeşinizle masayı kurmak hem işleri hızlandırır hem de birlikte vakit geçirmenizi sağlar. Ancak birçok kişi sorunları içine atıp konuşmaktan kaçınır, bu da yanlış anlaşılmalara yol açar. Sorunları ertelemek yerine nazikçe dile getirmek en sağlıklı yaklaşımdır. Her aile üyesinin ev içinde sorumluluk alması huzurlu bir ortam için gereklidir.",
+  "sorular": [
+    {
+      "soru": "Ayşe ev işlerini yaparken annesiyle yaşadığı bir anlaşmazlığı çözmek için nasıl bir yol izlemelidir?",
+      "secenekler": {
+        "a": "Odasına kapanıp tüm gün kimseyle konuşmamalıdır.",
+        "b": "Sorumlulukları hakkında sakince konuşup bir plan yapmayı teklif etmelidir.",
+        "c": "Annesinin söylediklerini görmezden gelerek işleri yarım bırakmalıdır."
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Sorunları çözmek için en etkili yol etkili iletişim kurmaktır.",
+      "id": "s08.ingilizce.u04.k01.orta.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.4.L1)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Farklı yaşam tarzlarına sahip iki arkadaş ev düzeni hakkında konuşmaktadır. Bir arkadaşı sürekli dağınık bir odanın yaratıcılığı artırdığını söylerken, diğeri düzenli olmanın stresi azalttığını savunur. Bu durumu aile içerisinde nasıl dengeleyebilirler?",
+      "secenekler": {
+        "a": "Kendi doğrularını birbirlerine dayatarak tartışmalıdırlar.",
+        "b": "Farklılıkları kabul edip ortak bir düzen için orta yol bulmalıdırlar.",
+        "c": "Hiçbir şekilde fikir alışverişi yapmadan kendi odalarında yaşamalıdırlar."
+      },
+      "dogru": "b",
+      "median_time_s": 50,
+      "ipucu": "Aile içinde huzur için karşılıklı saygı ve uzlaşma gerekir.",
+      "id": "s08.ingilizce.u04.k01.orta.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.4.L1)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Mehmet okuldan döndüğünde kardeşinin onun eşyalarını izinsiz kullandığını fark eder. Mehmet'in çözümcü yaklaşımı aşağıdakilerden hangisi olmalıdır?",
+      "secenekler": {
+        "a": "Kardeşinin eşyalarını da gizlice alıp saklamalıdır.",
+        "b": "Olayı hemen aile büyüklerine şikayet edip bağırmalıdır.",
+        "c": "Kardeşiyle oturup kişisel alanlara saygı göstermesi üzerine konuşmalıdır."
+      },
+      "dogru": "c",
+      "median_time_s": 40,
+      "ipucu": "Problem çözmede doğrudan iletişim kurmak güveni artırır.",
+      "id": "s08.ingilizce.u04.k01.orta.3",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.4.L1)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Evde herkesin görev aldığı iş bölümüne ne denir?",
+      "secenekler": {
+        "a": "Sorumluluk",
+        "b": "Eğlence",
+        "c": "Tatil"
+      },
+      "dogru": "a",
+      "median_time_s": 20,
+      "ipucu": "Bir işin yapılması için kişiye düşen paydır.",
+      "id": "s08.ingilizce.u04.k01.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.4.L1)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Aile içi bir sorunu çözmek için en önemli adım nedir?",
+      "secenekler": {
+        "a": "Kavga etmek",
+        "b": "Konuşmak",
+        "c": "Kaçmak"
+      },
+      "dogru": "b",
+      "median_time_s": 15,
+      "ipucu": "İnsanlar birbirini anlamak için ne yapar?",
+      "id": "s08.ingilizce.u04.k01.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.4.L1)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.ingilizce.u04.k01",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T01:58:15.752277+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: ENG.8.4.L1)",
+  "video": null
+}

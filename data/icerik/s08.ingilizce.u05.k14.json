@@ -1,0 +1,84 @@
+{
+  "ozet": "Yaşadığımız yerler; şehirler veya kırsal bölgeler, sosyal hayatımızı doğrudan etkileyen faktörlerdir. Şehirler; sinema, tiyatro ve spor müsabakaları gibi sosyal olanaklar sunarken, kırsal yaşam daha huzurlu ve doğal bir ortam vaat eder. Şehirde yaşamanın avantajı ulaşım kolaylığı iken, dezavantajı gürültü ve trafik olabilir. Kırsal yaşamda ise doğayla iç içe olmak bir avantajdır, ancak sosyal aktivitelere erişim bazen kısıtlı kalabilir. Örnek olarak, bir şehirde arkadaşlarınızla futbol maçına gitmek kolayken, kırsal bir bölgede doğa yürüyüşü yapmak daha yaygındır. Sık yapılan bir yanlış ise şehir yaşamını sadece olumlu, kırsal yaşamı ise sadece sıkıcı olarak nitelendirmektir; oysa her iki ortamın da kendine has güzellikleri ve zorlukları bulunmaktadır.",
+  "sorular": [
+    {
+      "soru": "Ayşe şehre taşındıktan sonra sosyal aktivitelerinin arttığını, ancak trafik gürültüsünden rahatsız olduğunu söylüyor. Ayşe'nin bu durumu için hangisi en doğru çıkarımdır?",
+      "secenekler": {
+        "a": "Şehir yaşamının sadece sosyal faydalarından yararlanıyor.",
+        "b": "Şehirde yaşamanın hem avantajlarını hem de dezavantajlarını deneyimliyor.",
+        "c": "Kırsal hayata göre daha huzurlu bir ortam bulduğunu düşünüyor."
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Sosyal aktivite artışı bir avantaj, trafik gürültüsü ise bir dezavantajdır.",
+      "id": "s08.ingilizce.u05.k14.orta.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.5.W3)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir arkadaşınız köyde yaşamayı 'doğa ile iç içe, sessiz ve sakin' olarak tanımlıyor. Bu tanımlamaya göre köy yaşamının en belirgin özelliği nedir?",
+      "secenekler": {
+        "a": "Sosyal etkinliklerin fazlalığı.",
+        "b": "Ulaşımın çok kolay olması.",
+        "c": "Doğal ve sakin bir yaşam tarzı."
+      },
+      "dogru": "c",
+      "median_time_s": 35,
+      "ipucu": "Cümledeki sıfatların yaşam tarzı üzerindeki etkisine odaklanın.",
+      "id": "s08.ingilizce.u05.k14.orta.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.5.W3)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Metropol bir şehirde yaşayan Ali, hafta sonu spor etkinliklerine katılmayı seviyor. Ali'nin yaşam tarzı için hangisi söylenebilir?",
+      "secenekler": {
+        "a": "Sosyal imkanları yüksek bir bölgede yaşıyor.",
+        "b": "Kırsal yaşamın sakinliğini tercih ediyor.",
+        "c": "Şehir yaşamının sadece ulaşım avantajını kullanıyor."
+      },
+      "dogru": "a",
+      "median_time_s": 40,
+      "ipucu": "Şehirlerdeki spor etkinlikleri sosyal imkanlar kategorisindedir.",
+      "id": "s08.ingilizce.u05.k14.orta.3",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.5.W3)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Hangisi şehirde yaşamın tipik bir dezavantajı olabilir?",
+      "secenekler": {
+        "a": "Trafik sıkışıklığı.",
+        "b": "Doğa ile iç içe olmak.",
+        "c": "Temiz hava."
+      },
+      "dogru": "a",
+      "median_time_s": 20,
+      "ipucu": "Şehirlerde araç sayısı fazladır, bu neye sebep olur?",
+      "id": "s08.ingilizce.u05.k14.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.5.W3)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Hangisi kırsal bölgede (countryside) yapılması daha muhtemel bir aktivitedir?",
+      "secenekler": {
+        "a": "Devasa bir alışveriş merkezine gitmek.",
+        "b": "Doğa yürüyüşü yapmak.",
+        "c": "Trafikte vakit geçirmek."
+      },
+      "dogru": "b",
+      "median_time_s": 20,
+      "ipucu": "Kırsal bölgelerin doğasıyla ilgili bir aktivite seçin.",
+      "id": "s08.ingilizce.u05.k14.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.5.W3)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.ingilizce.u05.k14",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:02:14.524283+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: ENG.8.5.W3)",
+  "video": null
+}

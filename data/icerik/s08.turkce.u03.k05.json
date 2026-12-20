@@ -1,0 +1,84 @@
+{
+  "ozet": "Söz varlığını geliştirmek, bir metni veya videoyu dinlerken karşılaştığımız yeni kelimeleri, deyimleri ve atasözlerini fark edip bunların zihnimizdeki sözlükte yerini almasını sağlamaktır. Örneğin, bir belgeselde 'doğa tahribatı' ifadesini duyduğumuzda, bunun sadece ağaç kesmek değil, genel bir ekolojik bozulma olduğunu kavramak söz varlığımızı zenginleştirir. Kelimeleri bağlamından kopuk şekilde sadece sözlük anlamıyla öğrenmeye çalışmak ise sık yapılan bir hatadır, çünkü kelimelerin anlamı içinde bulundukları cümleye göre değişebilir. Dinleme yaparken yalnızca ana fikri değil, kullanılan dilin zenginliğini de analiz etmek gerekir. Bu süreç, duyduğumuz bir benzetmenin neden seçildiğini sorgulamamızla başlar. Düzenli olarak farklı kaynaklardan içerik dinleyip yeni kelimeleri not etmek, kendimizi ifade etme yeteneğimizi güçlendirir.",
+  "sorular": [
+    {
+      "soru": "Bir arkadaşınızın izlediği belgeselde 'Doğa ana, cömertliğini bizden esirgemedi' cümlesini duyduğunu ve 'cömertlik' kelimesinin insanlara has bir özellik olduğunu söyleyerek bu kullanımı hatalı bulduğunu belirttiğini varsayalım. Arkadaşınızın bu çözümlemesi hakkında ne söylenebilir?",
+      "secenekler": {
+        "a": "Kelimenin yan anlamını veya kişileştirme sanatını göz ardı etmiştir.",
+        "b": "Kelimenin gerçek anlamını yanlış bildiği için eleştirisi doğrudur.",
+        "c": "Söz varlığını geliştirmek için kelimelerin sadece ilk anlamını esas almalıdır."
+      },
+      "dogru": "a",
+      "median_time_s": 45,
+      "ipucu": "Cümlede doğa kişileştirilmiş ve mecaz bir anlam kullanılmıştır.",
+      "id": "s08.turkce.u03.k05.orta.1",
+      "kaynak": "YZ taslağı (kazanım: T.D.8.18)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir doğa programında geçen 'Denizlerin kirlenmesi, su altındaki yaşamı sessiz bir çığlık gibi boğuyor' ifadesindeki 'sessiz bir çığlık' söz öbeğiyle anlatılmak istenen nedir?",
+      "secenekler": {
+        "a": "Deniz canlılarının ses çıkaramadığı için bağırması.",
+        "b": "Çevresel sorunların görünür olsa da yardım çığlıklarının duyulmaması.",
+        "c": "Doğa olaylarının sadece bilim insanları tarafından anlaşılması."
+      },
+      "dogru": "b",
+      "median_time_s": 40,
+      "ipucu": "Buradaki ifade bir çelişkiyi ve görülmeyen bir acıyı temsil eder.",
+      "id": "s08.turkce.u03.k05.orta.2",
+      "kaynak": "YZ taslağı (kazanım: T.D.8.18)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "İzlediğiniz bir haberde 'ormanların betonlaşması' ifadesi kullanılıyor. Bu ifadenin yerine aşağıdakilerden hangisi getirildiğinde cümlenin anlamı aynı kalır?",
+      "secenekler": {
+        "a": "Ormanların ağaç dikilerek genişletilmesi.",
+        "b": "Doğal alanların yapılaşmaya açılarak yok edilmesi.",
+        "c": "Ormanlık alanların park ve bahçeye dönüştürülmesi."
+      },
+      "dogru": "b",
+      "median_time_s": 35,
+      "ipucu": "Betonlaşma, doğanın yapısının bozulup yerine binaların yapılmasıdır.",
+      "id": "s08.turkce.u03.k05.orta.3",
+      "kaynak": "YZ taslağı (kazanım: T.D.8.18)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Bir konuşmacı doğayı korumak için 'fidan dikmenin bir erdem' olduğunu söylediğinde, 'erdem' kelimesi hangi anlama gelmektedir?",
+      "secenekler": {
+        "a": "Güzel bir alışkanlık veya iyi ahlak.",
+        "b": "Sadece bahçeyle ilgili bir iş.",
+        "c": "Zorunlu olan bir görev."
+      },
+      "dogru": "a",
+      "median_time_s": 20,
+      "ipucu": "Erdem, ahlaki olarak iyi olan davranışları ifade eder.",
+      "id": "s08.turkce.u03.k05.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: T.D.8.18)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Dinlediğiniz bir videoda 'Doğa bize karşı çok cömert' cümlesi geçiyorsa 'cömert' kelimesinin zıttı aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "a": "Verimli",
+        "b": "Cimri",
+        "c": "Zengin"
+      },
+      "dogru": "b",
+      "median_time_s": 15,
+      "ipucu": "Cömert olan kişi veren, zıttı olan kişi saklayan veya esirgeyendir.",
+      "id": "s08.turkce.u03.k05.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: T.D.8.18)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.turkce.u03.k05",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:28:04.462134+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: T.D.8.18)",
+  "video": null
+}

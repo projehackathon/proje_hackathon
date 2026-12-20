@@ -1,0 +1,84 @@
+{
+  "ozet": "Düşünceyi geliştirme yolları, bir konuda sunduğumuz görüşleri desteklemek, inandırıcı kılmak ve daha net ifade etmek için başvurduğumuz yöntemlerdir. Tanımlama, karşılaştırma, örnekleme, tanık gösterme, sayısal verilerden yararlanma ve benzetme gibi teknikler konuşmamızın etkisini artırır. Örneğin bir arkadaşınıza sağlıklı beslenmenin önemini anlatırken, 'Kahvaltı yapmak güne zinde başlamamızı sağlar' demek bir düşünceyi ifade etmektir; bunu 'Tıpkı bir arabanın yakıtsız çalışmaması gibi, vücudumuz da kahvaltı olmadan güne verimli başlayamaz' diyerek benzetmeyle desteklemek ise düşünceyi geliştirme yoludur. Konuşma yaparken bu teknikleri kullanmamak, fikirlerimizin havada kalmasına ve dinleyicinin bizi tam anlayamamasına neden olur. Sık yapılan en büyük hata ise, birbiriyle ilgisi olmayan çok sayıda örneği arka arkaya sıralayıp ana fikri belirsizleştirmektir. Etkili bir konuşma, seçilen tek bir yöntemin konuyu zenginleştirmesiyle oluşur.",
+  "sorular": [
+    {
+      "soru": "Bir öğrenci 'Okumak, insanın zihnini parlatan bir lambadır' cümlesiyle konuşmasına başlamıştır. Öğrencinin konuşmasının devamında hangisini kullanması, aynı düşünceyi geliştirme yolunu tutarlılıkla sürdürdüğünü gösterir?",
+      "secenekler": {
+        "a": "Karanlık bir odaya giren ışığın her köşeyi aydınlatması gibi, kitaplar da bilgiyle zihnimizi berraklaştırır.",
+        "b": "Dünya genelinde yapılan araştırmalar, kitap okuyan insanların daha başarılı olduğunu kanıtlıyor.",
+        "c": "Okuma alışkanlığı kazanmak için her gün en az yirmi sayfa kitap okumalıyız."
+      },
+      "dogru": "a",
+      "median_time_s": 45,
+      "ipucu": "Cümlede kullanılan 'gibi' bağlacı, yapılan söz sanatına ve düşünceyi geliştirme yoluna dair ipucudur.",
+      "id": "s08.turkce.u05.k22.orta.1",
+      "kaynak": "YZ taslağı (kazanım: T.K.8.20)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir arkadaşınız 'Doğa yürüyüşü yapmak ruhu dinlendirir' iddiasını savunuyor. Sizin ise 'Doğa yürüyüşü, bir haftalık okul yorgunluğunu silip süpüren bir temizlik gibidir' demeniz, hangi düşünceyi geliştirme yollarını birleştirerek kullanmanızı sağlar?",
+      "secenekler": {
+        "a": "Tanımlama ve Sayısal Veriler",
+        "b": "Benzetme ve Tanımlama",
+        "c": "Örnekleme ve Karşılaştırma"
+      },
+      "dogru": "b",
+      "median_time_s": 50,
+      "ipucu": "Cümle hem bir kavramın ne olduğunu belirtiyor hem de bir benzerlik kuruyor.",
+      "id": "s08.turkce.u05.k22.orta.2",
+      "kaynak": "YZ taslağı (kazanım: T.K.8.20)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Konuşmacı, 'Sosyal medya kullanımı arttıkça, yüz yüze iletişim kurma becerisi azalıyor' diyor. Ardından 2010 ile 2024 yılları arasındaki iletişim kopukluğu oranlarını kıyaslıyor. Konuşmacı hangi yolu kullanmıştır?",
+      "secenekler": {
+        "a": "Sayısal veriler ve Karşılaştırma",
+        "b": "Tanık gösterme ve Örnekleme",
+        "c": "Benzetme ve Tanımlama"
+      },
+      "dogru": "a",
+      "median_time_s": 40,
+      "ipucu": "Yıllar arası oranların verilmesi ve kıyaslama yapılması hangi yöntemi akla getirir?",
+      "id": "s08.turkce.u05.k22.orta.3",
+      "kaynak": "YZ taslağı (kazanım: T.K.8.20)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Bir kavramın ne olduğunu, kim olduğunu veya ne anlama geldiğini açıklayan düşünceyi geliştirme yolu hangisidir?",
+      "secenekler": {
+        "a": "Tanımlama",
+        "b": "Benzetme",
+        "c": "Örnekleme"
+      },
+      "dogru": "a",
+      "median_time_s": 15,
+      "ipucu": "Bu yol 'Nedir?' sorusuna yanıt verir.",
+      "id": "s08.turkce.u05.k22.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: T.K.8.20)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Söylenen bir düşünceyi daha anlaşılır kılmak için 'örneğin, mesela' gibi ifadelerle desteklemeye ne denir?",
+      "secenekler": {
+        "a": "Tanık gösterme",
+        "b": "Örnekleme",
+        "c": "Sayısal verilerden yararlanma"
+      },
+      "dogru": "b",
+      "median_time_s": 15,
+      "ipucu": "Bir konuyu somutlaştırmak için başvurulan yöntemdir.",
+      "id": "s08.turkce.u05.k22.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: T.K.8.20)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.turkce.u05.k22",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:36:12.280355+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: T.K.8.20)",
+  "video": null
+}

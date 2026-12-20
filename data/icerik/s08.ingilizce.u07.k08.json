@@ -1,0 +1,84 @@
+{
+  "ozet": "Doğa ve çevre, yaşamımızın temel kaynağıdır ancak günümüzde çeşitli küresel sorunlarla karşı karşıyadır. Doğal afetler, hem hayvanların yaşam alanlarını hem de insanların günlük hayatını olumsuz etkileyen önemli olaylardır. Örneğin, orman yangınları ağaçlara zarar verirken ormanlık alanlarda yaşayan canlıların barınaklarını da yok etmektedir. Küresel ısınma gibi sorunlar ise buzulların erimesine ve deniz seviyelerinin yükselmesine neden olmaktadır. Doğayı korumak için geri dönüşüm yapmak ve enerji tasarrufu sağlamak gibi basit adımlar büyük farklar yaratabilir. İnsanların sıkça yaptığı bir yanlış ise çevre kirliliğinin sadece büyük kurumların sorumluluğunda olduğunu düşünmektir; oysa bireysel çabalar çevresel sağlığın korunmasında en temel yapı taşıdır.",
+  "sorular": [
+    {
+      "soru": "Ayşe, orman yangınlarının hayvanlar üzerindeki etkisini anlattığı sunumunda hangi ifadeyi kullanırsa amacına daha uygun olur?",
+      "secenekler": {
+        "a": "Forest fires protect the trees for the animals.",
+        "b": "Forest fires destroy the habitats and endanger wild animals.",
+        "c": "Forest fires help animals find more food in the nature."
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Yangınların canlı yaşamına verdiği zararı anımsa.",
+      "id": "s08.ingilizce.u07.k08.orta.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.7.R3)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Global warming affects the balance of nature. Which one is a direct result of rising temperatures in the polar regions?",
+      "secenekler": {
+        "a": "Icebergs melt and sea levels increase.",
+        "b": "Animals find more space to live happily.",
+        "c": "The air becomes cleaner for everyone."
+      },
+      "dogru": "a",
+      "median_time_s": 50,
+      "ipucu": "Kutuplardaki buzullar sıcaklık artışıyla nasıl bir değişim geçirir?",
+      "id": "s08.ingilizce.u07.k08.orta.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.7.R3)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "A natural disaster hit a village, and many houses were damaged. What should people prioritize doing immediately after the event?",
+      "secenekler": {
+        "a": "Planting trees to cover the empty areas.",
+        "b": "Focusing on rescue operations and providing shelter for victims.",
+        "c": "Analyzing the soil quality for future farming."
+      },
+      "dogru": "b",
+      "median_time_s": 55,
+      "ipucu": "Afet sonrası acil insani ihtiyaçları düşün.",
+      "id": "s08.ingilizce.u07.k08.orta.3",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.7.R3)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Which of the following is an example of a natural disaster?",
+      "secenekler": {
+        "a": "Planting trees",
+        "b": "Earthquake",
+        "c": "Recycling plastic"
+      },
+      "dogru": "b",
+      "median_time_s": 20,
+      "ipucu": "Doğa olaylarını hatırla.",
+      "id": "s08.ingilizce.u07.k08.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.7.R3)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "What does 'protect nature' mean?",
+      "secenekler": {
+        "a": "Keeping the environment clean and safe.",
+        "b": "Polluting the rivers and seas.",
+        "c": "Cutting down all the forests."
+      },
+      "dogru": "a",
+      "median_time_s": 20,
+      "ipucu": "Doğayı korumak faydalı bir eylemdir.",
+      "id": "s08.ingilizce.u07.k08.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.7.R3)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.ingilizce.u07.k08",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:07:03.854136+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: ENG.8.7.R3)",
+  "video": null
+}

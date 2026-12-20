@@ -1,0 +1,84 @@
+{
+  "ozet": "Dinlemede veya izlemede materyal seçimi yönetebilme, izleyeceğimiz içeriğin hedeflerimize ve ilgi alanlarımıza uygunluğunu denetleme becerisidir. Bu süreç, sadece vakit geçirmek için değil, öğrenmek veya anlamak amacıyla bilinçli içerik tercih etmeyi gerektirir. Örneğin bir destan üzerine araştırma yaparken rastgele kısa videolar yerine güvenilir bir edebiyat kanalını tercih etmek doğru bir stratejidir. Ancak sık yapılan en büyük yanlış, her gördüğümüz içeriğin bizim için uygun olduğunu düşünerek seçicilik yapmadan izlemeye başlamaktır. Bu durum hem zaman kaybına hem de yanlış bilgi edinmeye yol açabilir. Materyal seçerken içeriğin kaynağını ve amacını sorgulamak, dijital okuryazarlığımızı güçlendirir. Bu yüzden her zaman bilinçli bir izleyici olarak hareket etmek gerekir.",
+  "sorular": [
+    {
+      "soru": "Bir arkadaşınız size Türk destanları hakkında bir ödev hazırlarken internetteki kaynakları nasıl seçmeniz gerektiğini soruyor. Aşağıdakilerden hangisi bu seçim sürecinde atılması gereken en mantıklı adımdır?",
+      "secenekler": {
+        "a": "İzleyici sayısı en yüksek olan her videoyu izlemek",
+        "b": "İçeriğin akademik veya güvenilir kaynaklara dayalı olup olmadığını sorgulamak",
+        "c": "Sadece en kısa süreli videoları tercih etmek"
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Kaynağın güvenilirliği içerik seçiminde en önemli kriterdir.",
+      "id": "s08.turkce.u04.k01.orta.1",
+      "kaynak": "YZ taslağı (kazanım: T.D.8.1)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Destanlar ünitesi için bir belgesel izleyeceksiniz. 'Yaratılış Destanı' konusunu araştıran biri için hangi materyali izlemek zamanı daha verimli kullanmasını sağlar?",
+      "secenekler": {
+        "a": "Konuyla ilgili uzmanların konuşmalarını içeren bir belgesel",
+        "b": "Destanlar hakkında genel bilgi veren çizgi filmler",
+        "c": "Sosyal medyada popüler olan rastgele oyun videoları"
+      },
+      "dogru": "a",
+      "median_time_s": 40,
+      "ipucu": "Araştırma hedefinize doğrudan hizmet eden içeriklere odaklanın.",
+      "id": "s08.turkce.u04.k01.orta.2",
+      "kaynak": "YZ taslağı (kazanım: T.D.8.1)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Materyal seçimi yönetirken sık yapılan yanlışlardan biri olan 'içerik seçiciliği yapmamak' ne anlama gelir?",
+      "secenekler": {
+        "a": "İzlenilen her videonun doğruluğunu araştırmadan tüketmek",
+        "b": "Sadece kendi sevdiğimiz konulardaki videoları seçmek",
+        "c": "İzleyeceğimiz videoları önceden bir listeye eklemek"
+      },
+      "dogru": "a",
+      "median_time_s": 35,
+      "ipucu": "Seçicilik yapmamak, önüne gelen her şeyi kontrolsüzce tüketmektir.",
+      "id": "s08.turkce.u04.k01.orta.3",
+      "kaynak": "YZ taslağı (kazanım: T.D.8.1)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Dinleyeceğimiz veya izleyeceğimiz içerikleri bilinçli bir şekilde seçmeye ne ad verilir?",
+      "secenekler": {
+        "a": "Materyal seçimi yönetebilme",
+        "b": "Ezberleme yeteneği",
+        "c": "Hızlı okuma"
+      },
+      "dogru": "a",
+      "median_time_s": 20,
+      "ipucu": "Tanımda geçen anahtar kavramı arayın.",
+      "id": "s08.turkce.u04.k01.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: T.D.8.1)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Türk destanları ile ilgili bilgi edinmek isteyen bir öğrencinin, içerik seçerken öncelikle dikkat etmesi gereken nedir?",
+      "secenekler": {
+        "a": "Videonun çok uzun olması",
+        "b": "Konu ile doğrudan ilgili ve güvenilir olması",
+        "c": "Görsellerin çok renkli olması"
+      },
+      "dogru": "b",
+      "median_time_s": 25,
+      "ipucu": "İçerik seçiminde amaç, doğru bilgiye ulaşmaktır.",
+      "id": "s08.turkce.u04.k01.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: T.D.8.1)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.turkce.u04.k01",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:30:17.260973+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: T.D.8.1)",
+  "video": null
+}

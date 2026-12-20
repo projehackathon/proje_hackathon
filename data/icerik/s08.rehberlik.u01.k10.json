@@ -1,0 +1,84 @@
+{
+  "ozet": "Karakter güçleri, zor anlarda doğru kararlar almamızı sağlayan içsel yeteneklerimizdir. Örneğin, sabırlı olmak, zor bir matematik problemini çözerken pes etmemenizi ve farklı yöntemler denemenizi sağlar. Bu güçler, her insanın içinde saklı olan ve geliştirilebilir hazinelerdir. Bir zorlukla karşılaştığınızda, o ana kadar öğrendiğiniz iyimserlik veya azim gibi özellikleri bilinçli olarak devreye sokmak gerekir. Sık yapılan en büyük yanlış ise zorluklar karşısında hemen pes edip, bu güçlerin kendinde olmadığını düşünmektir. Oysa karakter güçleri, bir kas gibi kullanıldıkça güçlenir ve yaşam yolculuğumuzda en büyük destekçimiz olur.",
+  "sorular": [
+    {
+      "soru": "Sınavlara hazırlanırken deneme netleri beklediği gibi artmayan bir öğrenci, 'Emek vermeye devam edersem başarabilirim' diye düşünerek çalışma programını güncelliyor. Bu öğrencinin kullandığı temel karakter gücü hangisidir?",
+      "secenekler": {
+        "a": "Azim",
+        "b": "Mizah",
+        "c": "Sorgulama"
+      },
+      "dogru": "a",
+      "median_time_s": 45,
+      "ipucu": "Pes etmeyip çaba göstermeye devam etmek hangi kavramla ilgilidir?",
+      "id": "s08.rehberlik.u01.k10.orta.1",
+      "kaynak": "YZ taslağı (kazanım: kod yok)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Takım sporlarında arkadaşı hata yaptığında ona kızmak yerine, 'Bir dahaki sefere daha iyisini yapabiliriz' diyerek destek olan bir öğrenci hangi karakter gücünü sergilemektedir?",
+      "secenekler": {
+        "a": "Kurnazlık",
+        "b": "Affedicilik",
+        "c": "Hırslılık"
+      },
+      "dogru": "b",
+      "median_time_s": 40,
+      "ipucu": "Hata yapan birine karşı anlayışlı ve yapıcı olmak hangi erdemdir?",
+      "id": "s08.rehberlik.u01.k10.orta.2",
+      "kaynak": "YZ taslağı (kazanım: kod yok)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir grup çalışmasında arkadaşlarının fikirlerini dinleyen ve tüm grubun ortak bir paydada buluşmasını sağlayan öğrenci zorluğu nasıl aşmıştır?",
+      "secenekler": {
+        "a": "Otorite kurarak",
+        "b": "İş birliği ve empatiyle",
+        "c": "Yalnız başına çalışarak"
+      },
+      "dogru": "b",
+      "median_time_s": 50,
+      "ipucu": "Zorluklar karşısında birlikte hareket etmek çözüm yoludur.",
+      "id": "s08.rehberlik.u01.k10.orta.3",
+      "kaynak": "YZ taslağı (kazanım: kod yok)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Zorluklar karşısında içimizdeki en iyi özelliklerimizi ortaya çıkarmaya ne ad verilir?",
+      "secenekler": {
+        "a": "Karakter güçleri",
+        "b": "Fiziksel özellikler",
+        "c": "Dış görünüş"
+      },
+      "dogru": "a",
+      "median_time_s": 20,
+      "ipucu": "Konu başlığımızda geçen temel ifadeyi hatırlayın.",
+      "id": "s08.rehberlik.u01.k10.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: kod yok)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Bir zorlukla karşılaştığında hemen pes etmek yerine denemeye devam etmek hangi özelliğin göstergesidir?",
+      "secenekler": {
+        "a": "Korkaklık",
+        "b": "Azim",
+        "c": "Dikkatsizlik"
+      },
+      "dogru": "b",
+      "median_time_s": 15,
+      "ipucu": "Başarıya ulaşmak için vazgeçmemek gerekir.",
+      "id": "s08.rehberlik.u01.k10.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: kod yok)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.rehberlik.u01.k10",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:17:13.298497+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: kod yok)",
+  "video": null
+}

@@ -1,0 +1,84 @@
+{
+  "ozet": "Dinlediğini veya izlediğini özetlemek, bir içerikte anlatılan ana fikri ve önemli detayları kendi cümlelerinle kısa bir şekilde yeniden ifade etmektir. Örneğin; izlediğin bir belgeseldeki çevre kirliliğini anlatan kısımları, gereksiz ayrıntılardan arındırarak üç ana başlıkta not alabilirsin. Bu süreçte içeriğin bütününe odaklanmak, sadece hoşuna giden küçük kısımları hatırlamaktan daha etkilidir. Özet yaparken sıkça düşülen yanlış, metindeki her cümleyi sırasıyla aynen aktarmaya çalışmaktır. Oysa iyi bir özet, yazarın veya konuşmacının temel mesajını süzgeçten geçirmeyi gerektirir. Özetleme becerisi gelişen bir öğrenci, dinlediği derslerdeki kritik bilgileri daha kolay hatırlar. Bu teknik, akademik başarının ve bilgiyi kalıcı kılmanın anahtarıdır.",
+  "sorular": [
+    {
+      "soru": "Bir arkadaşın sana bir tiyatro oyununu anlattı. Anlattıklarını özetlerken 'Oyunun dekoru çok renkliydi, oyuncular ise çok şıktı.' dedi. Bu arkadaşının özetiyle ilgili hangisi doğrudur?",
+      "secenekler": {
+        "a": "Oyunun ana fikrini başarılı bir şekilde vermiştir.",
+        "b": "Oyunun estetik detaylarına odaklanıp özünü kaçırmıştır.",
+        "c": "Oyunun akışındaki tüm olayları eksiksiz aktarmıştır."
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Özet, detaylardan çok temel bir mesajı yansıtmalıdır.",
+      "id": "s08.turkce.u05.k06.orta.1",
+      "kaynak": "YZ taslağı (kazanım: T.D.8.20)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir sanat atölyesi videosunu izledin. Videoda kullanılan tekniklerin, sanatın estetik değerine nasıl katkı sağladığını özetlemen isteniyor. Aşağıdakilerden hangisi bu özetin en etkili başlangıcı olur?",
+      "secenekler": {
+        "a": "Videoda kullanılan fırçaların boyutu çok büyüktü.",
+        "b": "Sanatçı, estetik algıyı geliştirmek için ışık oyunlarını temel almıştır.",
+        "c": "Video toplamda on dakika sürdü ve arka planda müzik vardı."
+      },
+      "dogru": "b",
+      "median_time_s": 50,
+      "ipucu": "Sanatın içeriğiyle ilgili olan temel kavramı bulmalısın.",
+      "id": "s08.turkce.u05.k06.orta.2",
+      "kaynak": "YZ taslağı (kazanım: T.D.8.20)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Dinlediğin bir eleştiri metninde sanatçının toplum üzerindeki etkisi vurgulanıyorsa, özette neye yer verilmelidir?",
+      "secenekler": {
+        "a": "Sadece sanatçının biyografisine.",
+        "b": "Eleştirmenin kullandığı kelimelerin sayısına.",
+        "c": "Sanatçının toplumsal mesajının ne olduğuna."
+      },
+      "dogru": "c",
+      "median_time_s": 40,
+      "ipucu": "Metnin anlatmak istediği ana konuyu düşün.",
+      "id": "s08.turkce.u05.k06.orta.3",
+      "kaynak": "YZ taslağı (kazanım: T.D.8.20)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Dinlenen veya izlenen bir metnin, ana düşüncesi korunarak daha kısa şekilde anlatılmasına ne ad verilir?",
+      "secenekler": {
+        "a": "Özetleme",
+        "b": "Ezberleme",
+        "c": "Eleştirme"
+      },
+      "dogru": "a",
+      "median_time_s": 20,
+      "ipucu": "Bir konuyu kısaca ifade etmek ne anlama gelir?",
+      "id": "s08.turkce.u05.k06.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: T.D.8.20)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Aşağıdakilerden hangisi iyi bir özetin özelliği değildir?",
+      "secenekler": {
+        "a": "Ana fikri yansıtması",
+        "b": "Anlatılanların hepsinin kelimesi kelimesine yazılması",
+        "c": "Önemli noktaların vurgulanması"
+      },
+      "dogru": "b",
+      "median_time_s": 25,
+      "ipucu": "Özetleme, bir metni kopyalamak değildir.",
+      "id": "s08.turkce.u05.k06.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: T.D.8.20)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.turkce.u05.k06",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:34:16.993658+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: T.D.8.20)",
+  "video": null
+}

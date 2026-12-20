@@ -1,0 +1,84 @@
+{
+  "ozet": "İstatistiksel araştırmalarda topladığımız bilgileri türlerine göre kategorik ve nicel olarak ikiye ayırırız. Kategorik veriler sayılmayan, nitelik belirten özelliklerdir; örneğin en sevilen renk veya meslekler bu gruba girer. Nicel veriler ise sayısal değerlerle ifade edilir ve kesikli veya sürekli olarak alt dallara ayrılır. Kesikli veriler tam sayılarla ifade edilirken, sürekli veriler ölçüm gerektiren ve ara değerleri de kapsayan değerlerdir. Örneğin bir sınıftaki öğrenci sayısı kesikli, boy uzunluğu ise sürekli veridir. Sık yapılan bir yanlış, sayı içermesine rağmen sadece bir grubu etiketleyen verileri nicel sanmaktır; oysa okul numarası gibi sayısal görünse de sınıflandırma yapan bilgiler kategoriktir.",
+  "sorular": [
+    {
+      "soru": "Bir okulun kantininde gün boyu satılan tost sayısı, içilen meyve suyu miktarı (litre) ve öğrencilerin sınıfları verileri kaydediliyor. Bu verilerin türleri hangi seçenekte doğru verilmiştir?",
+      "secenekler": {
+        "a": "Tost sayısı: Sürekli, Meyve suyu: Kesikli, Sınıf: Kategorik",
+        "b": "Tost sayısı: Kesikli, Meyve suyu: Sürekli, Sınıf: Kategorik",
+        "c": "Tost sayısı: Kategorik, Meyve suyu: Kesikli, Sınıf: Sürekli"
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Sayılarak bulunanlar kesikli, ölçülerek bulunanlar sürekli, sadece gruplandıranlar kategoriktir.",
+      "id": "s08.matematik.u06.k01.orta.1",
+      "kaynak": "YZ taslağı (kazanım: MAT.8.6.1)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Ayşe bir proje için mahallesindeki evlerin oda sayısı, balkonun genişliği (metrekare) ve apartman isimlerini not ediyor. Bu verilerden hangisi 'sürekli nicel veri' sınıfına girer?",
+      "secenekler": {
+        "a": "Balkonun genişliği",
+        "b": "Oda sayısı",
+        "c": "Apartman isimleri"
+      },
+      "dogru": "a",
+      "median_time_s": 40,
+      "ipucu": "Sürekli veriler cetvel veya terazi gibi bir ölçüm aletiyle küsuratlı olarak ifade edilebilir.",
+      "id": "s08.matematik.u06.k01.orta.2",
+      "kaynak": "YZ taslağı (kazanım: MAT.8.6.1)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir araştırmacı, 8. sınıf öğrencilerinin günlük uyku sürelerini (saat), tuttukları takım isimlerini ve evlerinde besledikleri kedi-köpek sayılarını soruyor. Bu verilerden hangisi nicel veri değildir?",
+      "secenekler": {
+        "a": "Uyku süreleri",
+        "b": "Tuttukları takım isimleri",
+        "c": "Evcil hayvan sayıları"
+      },
+      "dogru": "b",
+      "median_time_s": 35,
+      "ipucu": "Nicel veriler sayısal ifade gerektirir, takım isimleri ise bir nitelik bildirir.",
+      "id": "s08.matematik.u06.k01.orta.3",
+      "kaynak": "YZ taslağı (kazanım: MAT.8.6.1)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Aşağıdakilerden hangisi kategorik bir veri örneğidir?",
+      "secenekler": {
+        "a": "Öğrencilerin boy uzunluğu",
+        "b": "Öğrencilerin göz rengi",
+        "c": "Öğrencilerin kardeş sayısı"
+      },
+      "dogru": "b",
+      "median_time_s": 20,
+      "ipucu": "Kategorik veri bir özelliği gruplandırır, sayısal bir işlem (toplama, çıkarma) yapılmaz.",
+      "id": "s08.matematik.u06.k01.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: MAT.8.6.1)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Bir manavdaki elmaların kilogram cinsinden ağırlıkları hangi tür veri grubuna girer?",
+      "secenekler": {
+        "a": "Sürekli nicel veri",
+        "b": "Kesikli nicel veri",
+        "c": "Kategorik veri"
+      },
+      "dogru": "a",
+      "median_time_s": 25,
+      "ipucu": "Ağırlık ölçümü her zaman hassas değerler alabilir.",
+      "id": "s08.matematik.u06.k01.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: MAT.8.6.1)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.matematik.u06.k01",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:14:16.443935+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: MAT.8.6.1)",
+  "video": null
+}

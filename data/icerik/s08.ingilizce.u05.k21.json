@@ -1,0 +1,84 @@
+{
+  "ozet": "Şehir ve mahalle hayatı, sosyal imkanların çeşitliliği ve yaşanılan yerin sunduğu avantajlar ile dezavantajları içerir. Örneğin; şehirler genellikle sinemalar, büyük parklar ve çeşitli kurslar gibi sosyal etkinlikler sunarken, kırsal bölgeler daha sakin ve doğayla iç içe bir yaşam imkanı tanır. Yaşadığımız yerin ulaşım kolaylığı ve gürültü seviyesi gibi faktörler, yaşam kalitemizi doğrudan etkileyen önemli unsurlardır. Sosyal hayatta aktif olmak için bulunduğumuz çevrenin sunduğu imkanları iyi değerlendirmeliyiz. Sık yapılan bir yanlış ise, şehir hayatının her zaman kırsal hayattan daha iyi olduğunu varsaymaktır; oysa huzur arayanlar için köy hayatı daha çekici olabilir. Her bölgenin kendine has güzellikleri ve zorlukları olduğu unutulmamalıdır.",
+  "sorular": [
+    {
+      "soru": "Ayşe şehirde yaşamayı seviyor çünkü her yere yürüyerek gidebiliyor ve arkadaşlarıyla sürekli etkinliklere katılabiliyor. Ancak büyükşehirdeki trafikten ve gürültüden çok şikayetçi. Ayşe'nin durumuna göre aşağıdakilerden hangisi doğrudur?",
+      "secenekler": {
+        "a": "Şehir hayatının avantajlarından yararlanıyor ama dezavantajlarından etkileniyor.",
+        "b": "Köy hayatının sessizliğinden dolayı şehre taşınmak istiyor.",
+        "c": "Şehirdeki tüm imkanları kullanmasına rağmen sosyal hayattan kopuk yaşıyor."
+      },
+      "dogru": "a",
+      "median_time_s": 45,
+      "ipucu": "Metinde Ayşe'nin hem sevdiği hem de zorlandığı noktaları eşleştir.",
+      "id": "s08.ingilizce.u05.k21.orta.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.5.S3)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir arkadaşınız 'Şehirde yaşamak çok maliyetli ve kalabalık, bu yüzden kırsala taşınmalıyız' diyor. Siz ise kırsalın sosyal imkan açısından kısıtlı olduğunu düşünüyorsunuz. Bu durumda hangi seçenek en uygun karşıt görüş olur?",
+      "secenekler": {
+        "a": "Kırsal alanlar spor etkinlikleri açısından şehirlerden daha zengindir.",
+        "b": "Kırsalda yaşamak daha huzurlu olabilir ama sosyal imkanlara ulaşmak zorlaşabilir.",
+        "c": "Şehir hayatı her zaman kırsal hayattan daha ucuz ve ferahtır."
+      },
+      "dogru": "b",
+      "median_time_s": 50,
+      "ipucu": "Cevap, iki yaşam biçiminin arasındaki dengeye odaklanmalı.",
+      "id": "s08.ingilizce.u05.k21.orta.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.5.S3)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Hafta sonu arkadaşlarınızla basketbol maçına gitmek ve ardından bir kafeye gitmek istiyorsunuz. Bu planı gerçekleştirmek için aşağıdaki yerlerden hangisi daha uygundur?",
+      "secenekler": {
+        "a": "Sadece çiftliklerin ve tarlaların olduğu bir köy yolu.",
+        "b": "Sosyal tesisleri ve spor salonları olan gelişmiş bir şehir merkezi.",
+        "c": "Sadece ormanlık alanların bulunduğu ıssız bir bölge."
+      },
+      "dogru": "b",
+      "median_time_s": 35,
+      "ipucu": "Sosyal etkinlik ve spor için gerekli olan altyapıyı düşünün.",
+      "id": "s08.ingilizce.u05.k21.orta.3",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.5.S3)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Aşağıdakilerden hangisi bir şehirde bulunması muhtemel sosyal imkanlardan biridir?",
+      "secenekler": {
+        "a": "Sık ağaçlıklı ve ev bulunmayan ormanlık alan.",
+        "b": "Tiyatro salonu ve büyük alışveriş merkezleri.",
+        "c": "Sadece ekinlerin yetiştirildiği geniş tarlalar."
+      },
+      "dogru": "b",
+      "median_time_s": 20,
+      "ipucu": "Şehirdeki eğlence ve kültür merkezlerini hatırlayın.",
+      "id": "s08.ingilizce.u05.k21.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.5.S3)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Kırsal hayatta yaşamanın en temel özelliği aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "a": "Her gün yoğun trafik ve gürültüye maruz kalmak.",
+        "b": "Hızlı yaşam ve sürekli sosyal etkinlikler.",
+        "c": "Doğayla iç içe, daha sakin ve huzurlu bir ortam."
+      },
+      "dogru": "c",
+      "median_time_s": 20,
+      "ipucu": "Şehir ve köy hayatı arasındaki farklardan sakin olanı bulun.",
+      "id": "s08.ingilizce.u05.k21.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.5.S3)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.ingilizce.u05.k21",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:03:12.513986+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: ENG.8.5.S3)",
+  "video": null
+}

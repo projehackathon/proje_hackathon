@@ -1,0 +1,84 @@
+{
+  "ozet": "İyi oluş, zihinsel ve duygusal olarak huzurlu, dengeli ve mutlu hissetme halidir. Bu durum, bireyin kendisine ve çevresine karşı olumlu bir tutum sergilemesini sağlar. Örneğin, başarısız olduğumuz bir durumda kendimize karşı şefkatli davranmak ve durumu öğrenme fırsatı olarak görmek iyi oluşumuzu doğrudan destekler. Öte yandan, sadece mükemmel sonuçlara odaklanıp hatalarımızı sürekli kendimizi suçlayarak karşılamak iyi oluşumuzu zedeler. İyi oluş sadece fiziksel sağlık değil, iç dünyamızın huzurudur. Günlük alışkanlıklarımızı bilinçli seçmek bu dengeyi korumamıza yardımcı olur. Kendimize iyi gelen etkinliklere vakit ayırmak, duygusal dayanıklılığımızı artırır.",
+  "sorular": [
+    {
+      "soru": "Ahmet girdiği matematik sınavından düşük not alınca 'Ben hiçbir şeyi başaramıyorum' diye düşünerek gün boyu içine kapandı. Ahmet'in bu davranışı ile ilgili hangisi söylenebilir?",
+      "secenekler": {
+        "a": "Duygularını sağlıklı bir şekilde ifade etmiştir.",
+        "b": "Olaylara olumsuz yaklaşarak kendi iyi oluşunu zayıflatmıştır.",
+        "c": "Sınav sonucunu nesnel bir bakış açısıyla değerlendirmiştir."
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Kişinin kendine yüklediği olumsuz anlamlar genellikle duygusal iyilik halini olumsuz etkiler.",
+      "id": "s08.rehberlik.u01.k06.orta.1",
+      "kaynak": "YZ taslağı (kazanım: kod yok)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Zeynep, arkadaşlarıyla yaşadığı bir tartışmanın ardından öfkesinin geçmesini bekleyip sakinleşince durumu konuşmayı tercih etmiştir. Zeynep'in bu davranışı için ne söylenebilir?",
+      "secenekler": {
+        "a": "Duygularını yöneterek kendi iç huzurunu korumaya çalışmıştır.",
+        "b": "Sorunlardan kaçarak sorumluluklarını görmezden gelmiştir.",
+        "c": "Arkadaş ilişkilerini tamamen bitirmeyi hedeflemiştir."
+      },
+      "dogru": "a",
+      "median_time_s": 40,
+      "ipucu": "Duyguların yoğun olduğu anlarda sakin kalmak iyi oluşu destekleyen bir beceridir.",
+      "id": "s08.rehberlik.u01.k06.orta.2",
+      "kaynak": "YZ taslağı (kazanım: kod yok)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir öğrencinin her akşam gününü değerlendirip 'Bugün hangi iyi şeyleri yaptım?' sorusunu sorması, uzun vadede kişiye ne kazandırır?",
+      "secenekler": {
+        "a": "Günlük başarılarını abartma eğilimi kazandırır.",
+        "b": "Sadece hata yapmamaya odaklanmasını sağlar.",
+        "c": "Pozitif odaklı düşünme alışkanlığı geliştirerek iyi oluşunu destekler."
+      },
+      "dogru": "c",
+      "median_time_s": 35,
+      "ipucu": "Neye odaklanırsak, duygusal dünyamız da ona göre şekillenir.",
+      "id": "s08.rehberlik.u01.k06.orta.3",
+      "kaynak": "YZ taslağı (kazanım: kod yok)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Aşağıdaki davranışlardan hangisi bir bireyin iyi oluşunu destekler?",
+      "secenekler": {
+        "a": "Kendine sürekli eleştirel yaklaşmak.",
+        "b": "Düzenli olarak sevdiği bir hobisiyle ilgilenmek.",
+        "c": "Zor durumlarda hiç kimseyle konuşmamak."
+      },
+      "dogru": "b",
+      "median_time_s": 20,
+      "ipucu": "Keyif aldığımız aktiviteler duygusal olarak iyi hissetmemize yardımcı olur.",
+      "id": "s08.rehberlik.u01.k06.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: kod yok)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "İyi oluş kavramı temel olarak neyi ifade eder?",
+      "secenekler": {
+        "a": "Bireyin iç huzurunu ve dengeli bir ruh hali içinde olmasını.",
+        "b": "Sadece okul derslerinde başarılı olmayı.",
+        "c": "Her zaman çok mutlu görünmeyi."
+      },
+      "dogru": "a",
+      "median_time_s": 25,
+      "ipucu": "İyi oluş, genel iyilik halini kapsayan daha geniş bir kavramdır.",
+      "id": "s08.rehberlik.u01.k06.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: kod yok)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.rehberlik.u01.k06",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:17:07.386426+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: kod yok)",
+  "video": null
+}

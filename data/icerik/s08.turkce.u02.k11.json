@@ -1,0 +1,84 @@
+{
+  "ozet": "Bilmediğimiz sözcüklerin anlamını tahmin etmek, okuduğumuz metinleri daha iyi kavramamıza yardımcı olan temel bir beceridir. Bir metinde anlamı bilinmeyen bir sözcükle karşılaşıldığında, cümlenin bütününe ve kelimenin geçtiği bağlama dikkatlice odaklanılmalıdır. Örneğin, 'Vatan toprağı bizler için aziz bir emanettir' cümlesinde 'aziz' kelimesinin anlamını bilmeseniz bile, cümlenin ciddiyetinden ve bir şeye verilen değerden yola çıkarak onun 'kutsal' veya 'çok değerli' anlamına geldiğini tahmin edebilirsiniz. Sık yapılan en büyük yanlışlardan biri, bilmediğimiz kelimeleri sözlüğe bakmadan doğrudan atlayarak okumaya devam etmektir. Oysa yazarın seçtiği kelimeler, o metnin duygusunu ve derinliğini oluşturur. Bağlamı ipucu olarak kullanmak, hem kelime hazinenizi zenginleştirir hem de düşünce dünyanızı genişletir. Okuma yaparken kelimelerin etrafındaki işaretlere, yani yakın kelimelere dikkat etmek bu süreci oldukça kolaylaştırır.",
+  "sorular": [
+    {
+      "soru": "Bir metinde geçen 'Şanlı bayrağımız göklerde nazlı nazlı dalgalanırken, herkesin gönlüne ferahlık doluyordu.' cümlesinde 'nazlı nazlı' ifadesi bağlama göre neyi çağrıştırmaktadır?",
+      "secenekler": {
+        "a": "Hızlı ve telaşlı bir hareketlilik",
+        "b": "Yavaş, kendine has ve çekici bir ritim",
+        "c": "Sert ve korkutucu bir duruş"
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Bayrağın gökyüzündeki salınışının insanda uyandırdığı estetik duyguya odaklan.",
+      "id": "s08.turkce.u02.k11.orta.1",
+      "kaynak": "YZ taslağı (kazanım: T.O.8.4)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "'Vatanın her karış toprağına duyulan o kadim bağlılık, nesilden nesile bir miras gibi aktarılmıştır.' cümlesindeki 'kadim' kelimesinin yerine hangisi getirilirse cümlenin anlamı bozulmaz?",
+      "secenekler": {
+        "a": "Çok eski ve köklü",
+        "b": "Yeni ve taze",
+        "c": "Geçici ve zayıf"
+      },
+      "dogru": "a",
+      "median_time_s": 50,
+      "ipucu": "Miras kavramı ile zaman ilişkisini düşün.",
+      "id": "s08.turkce.u02.k11.orta.2",
+      "kaynak": "YZ taslağı (kazanım: T.O.8.4)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "'O, vatanı uğruna serdengeçti bir tavırla cepheye atıldı.' cümlesinde altı çizili ifadenin anlamı aşağıdakilerden hangisiyle örtüşür?",
+      "secenekler": {
+        "a": "Korkak ve tedbirli bir tutum",
+        "b": "Hiçbir şeyi düşünmeden kendini tehlikeye atan",
+        "c": "Bencil ve planlı bir davranış"
+      },
+      "dogru": "b",
+      "median_time_s": 55,
+      "ipucu": "Ser (baş) ve geçmek kelimelerinin birleşimi olduğunu düşünerek, vatani görevdeki kararlılığı irdele.",
+      "id": "s08.turkce.u02.k11.orta.3",
+      "kaynak": "YZ taslağı (kazanım: T.O.8.4)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Okuduğumuz bir metinde anlamını bilmediğimiz bir sözcükle karşılaştığımızda ilk olarak ne yapmalıyız?",
+      "secenekler": {
+        "a": "Metni okumayı tamamen bırakmalıyız",
+        "b": "Cümle içindeki diğer kelimelere bakarak anlamını tahmin etmeliyiz",
+        "c": "Kelimeyi doğrudan atlayıp geçmeliyiz"
+      },
+      "dogru": "b",
+      "median_time_s": 25,
+      "ipucu": "Tahmin becerimizi geliştirmek için ipuçlarını cümlenin genelinden toplamalıyız.",
+      "id": "s08.turkce.u02.k11.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: T.O.8.4)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "'Vatanımız, üzerindeki tüm güzelliklerle bize kucak açar.' cümlesinde 'kucak açmak' ifadesi ne anlama gelmektedir?",
+      "secenekler": {
+        "a": "Kollarıyla fiziksel olarak sarılmak",
+        "b": "Bir yeri reddetmek",
+        "c": "Sevgiyle karşılamak ve kabul etmek"
+      },
+      "dogru": "c",
+      "median_time_s": 20,
+      "ipucu": "Vatanın bir insan gibi şefkatli yaklaşımını hayal et.",
+      "id": "s08.turkce.u02.k11.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: T.O.8.4)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.turkce.u02.k11",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:25:17.454031+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: T.O.8.4)",
+  "video": null
+}

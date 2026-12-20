@@ -1,0 +1,84 @@
+{
+  "ozet": "Yazılarımızı zenginleştirmek, kelime dağarcığımızı etkin kullanmakla mümkündür. Temel kavram olan söz varlığı, bir dilin sahip olduğu tüm kelimeleri ve anlam katmanlarını ifade eder. Örneğin, 'güzel' demek yerine 'etkileyici', 'büyüleyici' veya 'göz alıcı' kelimelerini tercih etmek anlatımı güçlendirir. Bu durum, okuyucunun zihninde daha canlı imgeler oluşmasını sağlar. Sık yapılan en büyük yanlış ise her durumda aynı basit kelimeleri tekrar etmektir. Bunun yerine eş anlamlı veya bağlama uygun farklı kelimeler seçmek anlatımı parlatır. Yazarken kelime çeşitliliğine dikkat etmek metne derinlik katar.",
+  "sorular": [
+    {
+      "soru": "Bir arkadaşına yazdığın mektupta sadece 'çok iyi bir gün geçirdim' demek yerine hangi seçenek anlatımını daha zengin kılar?",
+      "secenekler": {
+        "a": "Harika bir gün geçirdim.",
+        "b": "Son derece verimli ve keyifli anlarla dolu bir gün yaşadım.",
+        "c": "Günü güzel bitirdim."
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Cümlede sadece durumu değil, günün niteliğini belirten sıfatlara odaklan.",
+      "id": "s08.turkce.u01.k30.orta.1",
+      "kaynak": "YZ taslağı (kazanım: T.Y.8.16)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Yazar bir metninde 'korkunç bir ses' ifadesi yerine 'kulakları tırmalayan, ürperti verici bir seda' yazmıştır. Bu durum yazarın hangi yönünü güçlendirir?",
+      "secenekler": {
+        "a": "Olay örgüsünü karmaşıklaştırma.",
+        "b": "Karakterlerin sayısını artırma.",
+        "c": "Söz varlığını kullanarak anlatımı betimleyici kılma."
+      },
+      "dogru": "c",
+      "median_time_s": 40,
+      "ipucu": "Kelimelerin seçimi okuyucunun hayal gücüne hitap eder.",
+      "id": "s08.turkce.u01.k30.orta.2",
+      "kaynak": "YZ taslağı (kazanım: T.Y.8.16)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir öyküde 'yürümek' eylemini 'adımlamak', 'süzülmek' veya 'arşınlamak' şeklinde değiştirmek okuyucuya ne sağlar?",
+      "secenekler": {
+        "a": "Okuma hızını azaltır.",
+        "b": "Eylemin nasıl gerçekleştiğini daha canlı bir şekilde hissettirir.",
+        "c": "Yazarın sayfayı doldurmasını sağlar."
+      },
+      "dogru": "b",
+      "median_time_s": 35,
+      "ipucu": "Fiillerin farklı çeşitleri, hareketin nasıl yapıldığına dair ayrıntı verir.",
+      "id": "s08.turkce.u01.k30.orta.3",
+      "kaynak": "YZ taslağı (kazanım: T.Y.8.16)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Bir kelimenin yerine kullanılabilecek, anlamca aynı olan kelimeye ne denir?",
+      "secenekler": {
+        "a": "Zıt anlamlı",
+        "b": "Eş anlamlı",
+        "c": "Sesteş"
+      },
+      "dogru": "b",
+      "median_time_s": 15,
+      "ipucu": "Anlamca birbiri yerine kullanılabilen kelimelerdir.",
+      "id": "s08.turkce.u01.k30.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: T.Y.8.16)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Aşağıdaki cümlelerden hangisi daha zengin bir söz varlığına sahiptir?",
+      "secenekler": {
+        "a": "Hava çok güzeldi.",
+        "b": "Hava oldukça iç açıcı ve parlaktı.",
+        "c": "Hava iyi görünüyordu."
+      },
+      "dogru": "b",
+      "median_time_s": 20,
+      "ipucu": "Sıfatların çokluğu anlatımı detaylandırır.",
+      "id": "s08.turkce.u01.k30.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: T.Y.8.16)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.turkce.u01.k30",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:24:13.676611+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: T.Y.8.16)",
+  "video": null
+}

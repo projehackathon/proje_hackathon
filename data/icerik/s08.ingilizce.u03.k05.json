@@ -1,0 +1,84 @@
+{
+  "ozet": "İngilizce konuşurken sesleri doğru çıkarmak ve vurguları yerinde kullanmak, kendimizi daha net ifade etmemizi sağlar. Personal life ve well-being konularını işlerken, kelimelerin doğru telaffuzu hem güvenimizi artırır hem de karşımızdakinin bizi anlamasını kolaylaştırır. Örneğin, 'mobile phone' derken vurguyu 'mo-bile' hecesine doğru yerleştirmek iletişimi akıcı kılar. Birçok öğrenci, kelimeleri Türkçe okuma alışkanlığıyla telaffuz ederek vurgu hataları yapmaktadır. Oysa cümle içindeki duyguyu ve anlamı belirtmek için intonasyon denilen ses tonu değişimlerini kullanmalıyız. Doğru tonlama ile yapılan bir cümle, sadece bilgiyi aktarmakla kalmaz, karşı tarafa duygumuzu da geçirir. Günlük yaşamdaki hobilerimizden bahsederken bu kurallara dikkat etmek, dil gelişimimizi destekleyen en önemli adımdır.",
+  "sorular": [
+    {
+      "soru": "Ayşe, arkadaşına 'Do you prefer watching documentaries or comedies?' diye sorarken 'comedies' kelimesinde sesini yükseltmektedir. Ayşe'nin bu davranışı ile ilgili hangisi söylenebilir?",
+      "secenekler": {
+        "a": "Kelimeyi yanlış anlamda kullanmıştır.",
+        "b": "Soru cümlesinde vurgu yaparak karşı taraftan cevap beklemektedir.",
+        "c": "Cümle yapısını bozarak yanlış gramer kullanmıştır."
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Soru cümlelerinde merak ifade eden kelimelerde vurgu ve tonlama önemlidir.",
+      "id": "s08.ingilizce.u03.k05.orta.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.3.P1)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Mehmet telefonda annesine 'I am feeling a bit tired today because I spent too much time on my phone.' demiştir. Mehmet cümlesini kurarken 'tired' kelimesini yavaş ve vurgulu söylediğine göre amacı nedir?",
+      "secenekler": {
+        "a": "Kendi durumunu ve duygusunu daha net vurgulamak.",
+        "b": "Telefonun neden olduğu sağlık sorununu gizlemek.",
+        "c": "İngilizce kelime bilgisini test etmek."
+      },
+      "dogru": "a",
+      "median_time_s": 40,
+      "ipucu": "Vurgu, kişinin ruh halini karşı tarafa hissettirmek için kullanılır.",
+      "id": "s08.ingilizce.u03.k05.orta.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.3.P1)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir arkadaşınız teknoloji bağımlılığının sağlığa zararlı olduğunu savunurken sesini kalınlaştırıp cümlesinin sonunda tonunu aşağıya çekiyor. Bu arkadaşınızın tutumu için ne denebilir?",
+      "secenekler": {
+        "a": "Konuyla ilgilenmediğini gösteriyor.",
+        "b": "Cümleyi bir soru gibi soruyor.",
+        "c": "Düşüncesini kesin ve ciddi bir tonda belirtiyor."
+      },
+      "dogru": "c",
+      "median_time_s": 50,
+      "ipucu": "Cümle sonundaki ses tonu düşüşü, ifadenin netleştiğini ve bittiğini gösterir.",
+      "id": "s08.ingilizce.u03.k05.orta.3",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.3.P1)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "İngilizcede bir kelimenin doğru seslendirilmesine ne ad verilir?",
+      "secenekler": {
+        "a": "Pronunciation",
+        "b": "Translation",
+        "c": "Definition"
+      },
+      "dogru": "a",
+      "median_time_s": 15,
+      "ipucu": "P harfi ile başlar, sesletim anlamına gelir.",
+      "id": "s08.ingilizce.u03.k05.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.3.P1)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Cümle kurarken sesimizin tonundaki alçalma ve yükselmelere verilen ad hangisidir?",
+      "secenekler": {
+        "a": "Vocabulary",
+        "b": "Intonation",
+        "c": "Grammar"
+      },
+      "dogru": "b",
+      "median_time_s": 15,
+      "ipucu": "Ses tonunun melodisi veya uyumu olarak düşünebilirsin.",
+      "id": "s08.ingilizce.u03.k05.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.3.P1)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.ingilizce.u03.k05",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T01:56:31.632897+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: ENG.8.3.P1)",
+  "video": null
+}

@@ -1,0 +1,84 @@
+{
+  "ozet": "Ergonomi, ürünlerin insan vücudunun özelliklerine, hareketlerine ve konforuna en uygun şekilde tasarlanması bilimidir. Tasarım aşamasında ergonomiyi dikkate almak, kullanıcının hem verimliliğini artırır hem de uzun süreli kullanımda oluşabilecek fiziksel rahatsızlıkları önler. Örneğin, bir öğrencinin boyuna göre ayarlanabilen çalışma masası, vücut duruşunu destekleyerek yorgunluğu azaltan ergonomik bir tasarımdır. Tasarımcılar sadece estetiğe odaklanıp kullanıcı konforunu göz ardı ettiklerinde, ürün dışarıdan çok şık görünse bile kullanımı oldukça zahmetli olabilir. En sık yapılan yanlışlardan biri ise, ürünün görsel güzelliğine odaklanırken insanın biyolojik ihtiyaçlarının geri planda bırakılmasıdır. İyi bir ürün, insanı kendisine uymaya zorlayan değil, insanın yapısına uyum sağlayan tasarımdır.",
+  "sorular": [
+    {
+      "soru": "Bir mobilya tasarımcısı, uzun süre bilgisayar başında çalışan bireyler için bir koltuk tasarlamaktadır. Tasarımcı, koltuğun sırt kısmını kullanıcının bel kıvrımını destekleyecek şekilde kavisli tasarlayıp kolçak yüksekliğini ayarlanabilir yapmıştır. Bu durum tasarım ve ergonomi ilişkisi açısından nasıl yorumlanmalıdır?",
+      "secenekler": {
+        "a": "Tasarım, sadece ürünün estetik görünümüne odaklandığı için ergonomik değildir.",
+        "b": "Ürün, kullanıcının fiziksel yapısıyla uyumlu hale getirilerek konfor ve sağlık odaklı tasarlanmıştır.",
+        "c": "Tasarımcı işlevselliği tamamen ihmal ederek sadece teknolojik donanımlara öncelik vermiştir."
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Tasarımın kullanıcının vücut yapısına uyumu konforu nasıl etkiler?",
+      "id": "s08.teknoloji.u04.k01.orta.1",
+      "kaynak": "YZ taslağı (kazanım: TT.8.4.1)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir okulun yemekhanesindeki sandalyelerin oturma alanları çok dar ve sırt kısımları dik tasarlanmıştır. Öğrenciler kısa süreli oturmalarda bile rahatsızlık hissettiklerini belirtmişlerdir. Bu durumdaki temel tasarım eksikliği nedir?",
+      "secenekler": {
+        "a": "Sandalyelerin üretiminde kullanılan malzeme kalitesinin düşük olması.",
+        "b": "Tasarımın kullanıcıların fiziksel ölçüleri ve biyolojik gereksinimleri ile uyumsuz olması.",
+        "c": "Okul mobilyalarının renk seçimlerinin öğrencilerin dikkatini dağıtması."
+      },
+      "dogru": "b",
+      "median_time_s": 40,
+      "ipucu": "Ergonomi eksikliği, kullanıcının fiziksel yapısı ile ürün arasındaki ilişkiyle ilgilidir.",
+      "id": "s08.teknoloji.u04.k01.orta.2",
+      "kaynak": "YZ taslağı (kazanım: TT.8.4.1)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir tasarım yarışmasında, 'Ergonomik bir çanta nasıl olmalıdır?' sorusuna verilen cevaplardan hangisi ergonomi ilkesine en uygundur?",
+      "secenekler": {
+        "a": "En modern ve göz alıcı renkleri barındıran çanta.",
+        "b": "Kullanıcının omuz yükünü dengeleyen, askıları destekli ve vücudu yormayan çanta.",
+        "c": "Piyasada en çok satan ve popüler olan desenli çanta."
+      },
+      "dogru": "b",
+      "median_time_s": 35,
+      "ipucu": "Ergonomi, kullanıcının sağlığını ve vücudunu korumayı hedefler.",
+      "id": "s08.teknoloji.u04.k01.orta.3",
+      "kaynak": "YZ taslağı (kazanım: TT.8.4.1)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Ürünlerin insan vücuduna ve kullanım konforuna uygun olarak tasarlanması bilimine ne ad verilir?",
+      "secenekler": {
+        "a": "Estetik",
+        "b": "Ergonomi",
+        "c": "İnovasyon"
+      },
+      "dogru": "b",
+      "median_time_s": 15,
+      "ipucu": "Konumuzun anahtar kavramı nedir?",
+      "id": "s08.teknoloji.u04.k01.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: TT.8.4.1)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Aşağıdakilerden hangisi ergonomik bir tasarımın temel hedefidir?",
+      "secenekler": {
+        "a": "Kullanıcıya fiziksel rahatlık sağlamak.",
+        "b": "Ürünü olabildiğince karmaşık hale getirmek.",
+        "c": "Tasarımda sadece parlak renkler kullanmak."
+      },
+      "dogru": "a",
+      "median_time_s": 20,
+      "ipucu": "Ergonomi insanı korur ve kolaylık sağlar.",
+      "id": "s08.teknoloji.u04.k01.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: TT.8.4.1)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.teknoloji.u04.k01",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:20:12.671040+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: TT.8.4.1)",
+  "video": null
+}

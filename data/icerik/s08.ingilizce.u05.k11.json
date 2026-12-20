@@ -1,0 +1,84 @@
+{
+  "ozet": "Şehir ve mahalle hayatı, sosyal yaşamın kalbidir ve hem avantajları hem de dezavantajları ile tanımlanır. Şehirde yaşamak daha fazla sosyal etkinlik ve ulaşım imkânı sunarken, kırsal yaşam daha sakin ve doğayla iç içe bir deneyim sağlar. Örneğin, 'I prefer living in the city because there are many art galleries' ifadesiyle tercihlerinizi kolayca belirtebilirsiniz. Sık yapılan bir yanlış ise karşılaştırmalı cümlelerde 'more good' şeklinde hatalı bir yapı kullanmaktır; bunun yerine 'better' kelimesini tercih etmelisiniz. Bu ünite ile çevrenizi betimleyebilir ve yaşam alanlarını İngilizce olarak kıyaslayabilirsiniz. İngilizce dil bilgisini doğru kullanmak, kendinizi daha akıcı ifade etmenize yardımcı olur.",
+  "sorular": [
+    {
+      "soru": "Ayşe, şehirde yaşamanın gürültülü olduğunu ama her şeye yakın olmayı sevdiğini söylüyor. Burcu ise köy hayatının huzurlu olduğunu ancak sosyal etkinliklerin azlığından şikayet ediyor. Bu bilgilere göre Ayşe ve Burcu için hangi çıkarım doğrudur?",
+      "secenekler": {
+        "a": "Ayşe köydeki sessizliği tercih etmektedir.",
+        "b": "Burcu şehirdeki kalabalık sosyal yaşamı aramaktadır.",
+        "c": "Şehir ve köy yaşamı farklı avantaj ve dezavantajlara sahiptir."
+      },
+      "dogru": "c",
+      "median_time_s": 45,
+      "ipucu": "Metindeki kişilerin yaşam alanlarına yönelik memnuniyetlerini ve şikayetlerini karşılaştırın.",
+      "id": "s08.ingilizce.u05.k11.orta.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.5.G1)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir turist rehberi şehirdeki bir park için şu cümleyi kuruyor: 'Living in this city is better than living in a small village because there are many sports centers.' Cümleyi incelediğimizde rehberin temel amacı nedir?",
+      "secenekler": {
+        "a": "Kırsal alandaki spor imkanlarını övmek.",
+        "b": "Şehir yaşamının sunduğu olanakları kıyaslayarak savunmak.",
+        "c": "Sadece köydeki insanların şehre taşınmasını yasaklamak."
+      },
+      "dogru": "b",
+      "median_time_s": 40,
+      "ipucu": "Cümledeki 'better than' yapısı iki alanı kıyaslamak için kullanılmıştır.",
+      "id": "s08.ingilizce.u05.k11.orta.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.5.G1)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Mehmet: 'I like going to the theatre in the city center.' Ahmet: 'I prefer cycling in the green fields of the village.' Bu diyaloğa göre Ahmet ile ilgili ne söylenebilir?",
+      "secenekler": {
+        "a": "Kentsel sosyal aktivitelerden hoşlanır.",
+        "b": "Doğa ile iç içe olan fiziksel aktiviteleri tercih eder.",
+        "c": "Şehir merkezinde yaşamayı arzulamaktadır."
+      },
+      "dogru": "b",
+      "median_time_s": 35,
+      "ipucu": "Ahmet'in 'green fields' (yeşil alanlar) ve 'cycling' (bisiklete binmek) tercihlerine odaklanın.",
+      "id": "s08.ingilizce.u05.k11.orta.3",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.5.G1)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Aşağıdakilerden hangisi bir şehirde bulunabilecek sosyal bir etkinliktir?",
+      "secenekler": {
+        "a": "Going to a concert",
+        "b": "Planting seeds in a small garden",
+        "c": "Sleeping early in a quiet forest"
+      },
+      "dogru": "a",
+      "median_time_s": 20,
+      "ipucu": "Şehirde sosyal yaşamın parçası olan sanatsal etkinliklere bakın.",
+      "id": "s08.ingilizce.u05.k11.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.5.G1)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Köy yaşamı (rural life) ile ilgili hangisi doğru bir tanımlamadır?",
+      "secenekler": {
+        "a": "It is usually very crowded and noisy.",
+        "b": "There are many shopping malls and skyscrapers.",
+        "c": "It is quiet and peaceful with nature."
+      },
+      "dogru": "c",
+      "median_time_s": 20,
+      "ipucu": "Köy yaşamının genel özelliklerini hatırlayın.",
+      "id": "s08.ingilizce.u05.k11.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.5.G1)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.ingilizce.u05.k11",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:02:08.247856+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: ENG.8.5.G1)",
+  "video": null
+}

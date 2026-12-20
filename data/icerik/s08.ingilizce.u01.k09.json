@@ -1,0 +1,84 @@
+{
+  "ozet": "Okul hayatı, sadece derslerden değil; spor müsabakaları, müzik gösterileri ve tiyatro oyunları gibi sosyal etkinliklerden oluşan zengin bir bütündür. Bu etkinlikler, öğrenciler için hem eğlenceli bir öğrenme süreci hem de kendilerini ifade etme fırsatıdır. Örneğin, 29 Ekim Cumhuriyet Bayramı veya bir okul kermesi gibi organizasyonlar, öğrencilerin iş birliği yaparak toplumsal aidiyet hislerini güçlendirmelerini sağlar. Ancak okul etkinliklerini sadece not almak için yapılan bir zorunluluk olarak görmek, bu sürecin geliştirdiği sosyal becerileri göz ardı etmemize neden olur. Başarı, akademik notların ötesinde bu tür ortak çalışmalara katılarak kendini geliştirmeyi de kapsar. Etkinliklerin içeriğine odaklanmak, okul çevresini daha canlı ve üretken bir yer haline getirmeye yardımcı olur.",
+  "sorular": [
+    {
+      "soru": "Read the text: 'Ali likes performing on the stage at the end-of-year drama club show, but he feels nervous before the performance.' Why might Ali feel this way despite enjoying the activity?",
+      "secenekler": {
+        "a": "He dislikes his teachers and school environment.",
+        "b": "He cares about the audience's reaction to his performance.",
+        "c": "He wants to quit the drama club immediately."
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Think about how public speaking or acting affects people's feelings.",
+      "id": "s08.ingilizce.u01.k09.orta.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.1.R4)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Ayşe says: 'Our school organizes a traditional spring festival every year. I help with the music organization.' What can we conclude about the role of events in education?",
+      "secenekler": {
+        "a": "Events help students improve their social skills and teamwork.",
+        "b": "Events are meant to stop students from studying.",
+        "c": "Events are only for students who are bad at math."
+      },
+      "dogru": "a",
+      "median_time_s": 40,
+      "ipucu": "Consider the benefit of organizing activities with others.",
+      "id": "s08.ingilizce.u01.k09.orta.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.1.R4)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "In a school survey, students chose 'National Day celebrations' as their favorite part of school life. What does this indicate?",
+      "secenekler": {
+        "a": "Students prefer long school hours over events.",
+        "b": "Students find celebrations meaningful and enjoy being part of them.",
+        "c": "Students only attend school to celebrate holidays."
+      },
+      "dogru": "b",
+      "median_time_s": 50,
+      "ipucu": "Think about why people participate in national days.",
+      "id": "s08.ingilizce.u01.k09.orta.3",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.1.R4)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Which of these is a typical school event mentioned in the curriculum?",
+      "secenekler": {
+        "a": "Watching TV at home",
+        "b": "School drama club play",
+        "c": "Grocery shopping"
+      },
+      "dogru": "b",
+      "median_time_s": 20,
+      "ipucu": "Search for school-related social activities.",
+      "id": "s08.ingilizce.u01.k09.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.1.R4)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "What is the main purpose of school celebrations like sports day?",
+      "secenekler": {
+        "a": "To make the school look beautiful",
+        "b": "To have fun and build a better school environment",
+        "c": "To finish all books quickly"
+      },
+      "dogru": "b",
+      "median_time_s": 25,
+      "ipucu": "Think about what students do on sports day.",
+      "id": "s08.ingilizce.u01.k09.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.1.R4)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.ingilizce.u01.k09",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T01:52:04.803176+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: ENG.8.1.R4)",
+  "video": null
+}

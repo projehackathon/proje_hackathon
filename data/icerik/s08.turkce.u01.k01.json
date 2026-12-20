@@ -1,0 +1,99 @@
+{
+  "ozet": "İçerik tahmini, bireyin dinleyeceği veya izleyeceği bir metnin konusunu, başlığından, görsellerinden ya da giriş ipuçlarından hareketle önceden kestirmesi becerisidir. Günlük hayatta örneğin, izleyeceğimiz bir filmin fragmanını gördüğümüzde \"Acaba sonunda ana karakter ne karar verecek?\" diye düşünmemiz bu beceriyi kullanmamızı sağlar. Sık yapılan en büyük hata ise, fragmandaki ya da başlıktaki tüm ipuçlarını göz ardı ederek tamamen rastgele ve metinle ilgisiz tahminlerde bulunmaktır.",
+  "sorular": [
+    {
+      "soru": "Bir konferans salonunda \"Geleceğin Şehirlerinde Akıllı Ulaşım Sistemleri\" başlıklı bir konuşma dinleyeceksiniz. Konuşmacı kürsüye çıkmadan hemen önce slayt gösterisinde elektrikli otobüsler, bisiklet yolları ve havadan giden raylı sistem görselleri yer almaktadır. Bu bilgilere göre, konuşmanın içeriğine yönelik yapılacak en doğru tahmin aşağıdakilerden hangisidir?",
+      "median_time_s": 45,
+      "ipucu": "Slayttaki görsellerin ortak noktası ulaşım araçları ile ilgilidir.",
+      "aciklama": "Doğru cevap a şıkkıdır çünkü başlık ve görseller doğrudan şehir içi ulaşım teknolojilerine odaklanmaktadır. Yanlış şıklar ise uzay teknolojileri veya tarihi yapılar gibi metin dışı alanlara odaklandığı için elenir.",
+      "bilissel": "uygulama",
+      "secenekler": {
+        "a": "Modern şehirlerde trafiği azaltmak için kullanılan yeni ulaşım teknolojileri anlatılacaktır.",
+        "b": "Geçmişten günümüze kadar insanların seyahat etmek için kullandığı hayvanlar tanıtılacaktır.",
+        "c": "Uzay araştırmalarında kullanılan roketlerin yakıt tasarrufu sistemleri ele alınacaktır.",
+        "d": "Eski dönemlerde inşa edilen tarihi köprülerin mimari özellikleri açıklanacaktır."
+      },
+      "dogru": "a",
+      "id": "s08.turkce.u01.k01.orta.1",
+      "kaynak": "YZ taslağı (kazanım: T.D.8.3)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir radyo programında \"Doğanın Gizli Mimarisi\" adlı bir belgesel serisi yayınlanacaktır. Programın tanıtım metninde arıların altıgen petek örgüleri, karıncaların kendilerinden ağır yükleri taşıma yöntemleri ve kuşların göç rotalarındaki kusursuz uyumdan bahsedilmektedir. Buna göre, bu belgeselde dinleyicileri en çok hangi konunun beklediği söylenebilir?",
+      "median_time_s": 50,
+      "ipucu": "Metinde geçen canlıların ortak yönü hayatta kalma ve yapı kurma becerileridir.",
+      "aciklama": "Doğru cevap c şıkkıdır; çünkü tanıtım metninde hayvanların yapısal ve davranışsal özellikleri vurgulanmıştır. Diğer seçenekler metnin ana odağı olan canlılar dünyası ile uyuşmamaktadır.",
+      "bilissel": "analiz",
+      "secenekler": {
+        "a": "Büyük şehirlerin nüfus artış hızının doğaya verdiği zararlar",
+        "b": "Dünyanın oluşum sürecindeki jeolojik katmanlar ve depremler",
+        "c": "Hayvanlar aleminin şaşırtıcı mühendislik harikaları ve yaşam stratejileri",
+        "d": "İnsanlığın ilk çağlardan beri kullandığı tarım aletlerinin gelişimi"
+      },
+      "dogru": "c",
+      "id": "s08.turkce.u01.k01.orta.2",
+      "kaynak": "YZ taslağı (kazanım: T.D.8.3)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir podcast yayıncısı, yeni yayınlayacağı bölüm için hazırladığı ses kayıt tablosunu paylaşmıştır. Tablodaki veriler incelendiğinde, bu bölümün içeriği hakkında en mantıklı tahmin hangisi olur? Tablo verileri: 1. Dakika ses efekti olarak okyanus dalgaları, 2. Dakika derin deniz dalış cihazlarının sesleri, 3. Dakika mercan resiflerindeki canlı çeşitliliği hakkında konuşma.",
+      "median_time_s": 55,
+      "ipucu": "Tablodaki tüm sesler ve konular su altı dünyası ile ilgilidir.",
+      "aciklama": "Doğru cevap b şıkkıdır çünkü tablodaki veriler tamamen okyanus ve deniz altı yaşamını işaret etmektedir. Dağcılık veya uzay gibi çeldiriciler tabloda verilen ses ve konu verileriyle çelişmektedir.",
+      "bilissel": "analiz",
+      "secenekler": {
+        "a": "Yüksek dağ zirvelerine tırmanan sporcuların zorlu hava koşullarındaki mücadelesi",
+        "b": "Okyanusların derinliklerinde saklı kalan gizemli ekosistemler ve canlılar",
+        "c": "Kırsal kesimde yaşayan çiftçilerin geleneksel toprak işleme yöntemleri",
+        "d": "Uzay boşluğunda araştırma yapan astronotların günlük yaşam rutinleri"
+      },
+      "dogru": "b",
+      "id": "s08.turkce.u01.k01.orta.3",
+      "kaynak": "YZ taslağı (kazanım: T.D.8.3)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Bir dinleme metninin başlığı \"Ormanlar Kralı Aslanın Günlüğü\" ise, bu metnin içeriği hakkında aşağıdakilerden hangisini söylemek en doğru olur?",
+      "median_time_s": 25,
+      "ipucu": "Başlıktaki ana karakter ve mekan doğrudan konuyu ele verir.",
+      "aciklama": "Doğru cevap d şıkkıdır çünkü başlıkta adı geçen aslan ve orman ortamı bize metnin içeriği hakkında doğrudan bilgi verir. Diğer şıklar konuyla alakasızdır.",
+      "bilissel": "anlama",
+      "secenekler": {
+        "a": "Metin tamamen deniz altı canlılarının yaşamını anlatmaktadır.",
+        "b": "Metinde uzay gemilerinin yapım aşamaları detaylandırılmaktadır.",
+        "c": "Metin büyük şehirlerdeki trafik sorunlarına çözüm aramaktadır.",
+        "d": "Metin vahşi doğada yaşayan bir hayvanın maceralarını konu almaktadır."
+      },
+      "dogru": "d",
+      "id": "s08.turkce.u01.k01.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: T.D.8.3)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "İçerik tahmini yaparken aşağıdakilerden hangisinden yararlanmak yanlış bir yaklaşım olur?",
+      "median_time_s": 25,
+      "ipucu": "Tahmin yaparken metinle ilgili ipuçlarını kullanmalıyız, metin dışı şeyleri değil.",
+      "aciklama": "Doğru cevap a şıkkıdır çünkü içerik tahmini metnin başlığı, görselleri veya anahtar kelimeleri kullanılarak yapılır; yazarın doğum yeri tahmin için kullanılmaz.",
+      "bilissel": "hatirlama",
+      "secenekler": {
+        "a": "Yazarın doğum yeri ve kişisel hayatının detayları",
+        "b": "Metnin başlığı ve alt başlıkları",
+        "c": "Metinle birlikte verilen görseller ve çizimler",
+        "d": "Metnin giriş bölümündeki anahtar kelimeler"
+      },
+      "dogru": "a",
+      "id": "s08.turkce.u01.k01.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: T.D.8.3)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.turkce.u01.k01",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.5-flash-lite",
+  "olusturma": "2026-12-19T20:17:23.127606+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: T.D.8.3)",
+  "video": null
+}

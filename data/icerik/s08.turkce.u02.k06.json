@@ -1,0 +1,84 @@
+{
+  "ozet": "Dinlediğimiz veya izlediğimiz bir metnin bölümlere ayrılması, içeriği daha iyi anlamamıza ve olayların mantıksal akışını takip etmemize yardımcı olan temel bir çözümleme becerisidir. Genellikle her metin; bir giriş, gelişme ve sonuç bölümünden oluşur. Örneğin bir vatan sevgisi belgeseli izlerken, giriş bölümünde vatanın coğrafi güzelliklerinin tanıtıldığını, gelişme bölümünde vatan sevgisinin öneminin vurgulandığını, sonuç bölümünde ise vatandaşlık görevlerine dair bir çağrı yapıldığını ayırt edebiliriz. Bu bölümleri birbirinden ayırmak için genellikle duygu geçişlerine, mekan veya zaman değişimlerine ya da konuşmacının vurgularına dikkat etmemiz gerekir. Bir metni analiz ederken en sık yapılan yanlış, tüm içeriği tek bir bütün olarak görmek ve bölümler arasındaki geçiş noktalarını kaçırmaktır. Bölümleri doğru belirlemek, metnin ana fikrine ulaşmamızı kolaylaştırır.",
+  "sorular": [
+    {
+      "soru": "Bir vatan sevgisi üzerine yapılan konuşmayı izlerken, giriş bölümünde 'vatanın sadece toprak parçası olmadığını' söyleyen konuşmacı, gelişme bölümünde vatan sevgisinin toplumsal birlik için neden önemli olduğunu anlatmıştır. Bu çözümlemeye göre gelişme bölümünün temel işlevi nedir?",
+      "secenekler": {
+        "a": "Konunun genel tanımını yapmak",
+        "b": "İleri sürülen düşünceyi gerekçelerle derinleştirmek",
+        "c": "Konuşmayı bir sonuca bağlayarak çağrı yapmak"
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Gelişme bölümü genellikle düşüncenin desteklendiği, neden-sonuç ilişkilerinin kurulduğu yerdir.",
+      "id": "s08.turkce.u02.k06.orta.1",
+      "kaynak": "YZ taslağı (kazanım: T.D.8.14)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir vatan sevgisi temalı kısa filmde; ilk sahnede bayrak direğinin dikilmesi, ikinci sahnede insanların bir arada çalışması ve son sahnede ise herkesin huzurla birbirine gülümsemesi yer almaktadır. Bu filmdeki bölümler hangi akışla kurgulanmıştır?",
+      "secenekler": {
+        "a": "Giriş (birlik adımı), Gelişme (dayanışma), Sonuç (huzur)",
+        "b": "Giriş (huzur), Gelişme (ayrılık), Sonuç (birlik)",
+        "c": "Giriş (dayanışma), Gelişme (huzur), Sonuç (birlik adımı)"
+      },
+      "dogru": "a",
+      "median_time_s": 50,
+      "ipucu": "Olayların sırasını takip edin, başlangıçta yapılan eylem genellikle giriş bölümüdür.",
+      "id": "s08.turkce.u02.k06.orta.2",
+      "kaynak": "YZ taslağı (kazanım: T.D.8.14)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Vatan sevgisi hakkında hazırlanan bir sunumun bölümlerini ayırt eden bir öğrenci, hangi ifadeyi 'sonuç' bölümü için kullanırsa hata yapmış olur?",
+      "secenekler": {
+        "a": "Anlattıklarımızı özetlemek gerekirse...",
+        "b": "Vatan sevgisinin tarihimizdeki yeri şöyledir...",
+        "c": "Sonuç olarak, hepimiz vatanımızı korumalıyız."
+      },
+      "dogru": "b",
+      "median_time_s": 40,
+      "ipucu": "Sonuç bölümleri genellikle özetleme veya genel bir öğütle biter, detaylı bilgi genellikle gelişme bölümündedir.",
+      "id": "s08.turkce.u02.k06.orta.3",
+      "kaynak": "YZ taslağı (kazanım: T.D.8.14)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Dinlediğimiz bir metnin 'giriş' bölümünde genellikle ne yapılır?",
+      "secenekler": {
+        "a": "Konu kısaca tanıtılır",
+        "b": "Sonuç açıklanır",
+        "c": "Konuyla ilgili örnekler verilir"
+      },
+      "dogru": "a",
+      "median_time_s": 20,
+      "ipucu": "Giriş, konunun başladığı ve tanıtıldığı yerdir.",
+      "id": "s08.turkce.u02.k06.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: T.D.8.14)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Metin çözümlemesi yaparken 'sonuç' bölümünü diğerlerinden ayıran en belirgin özellik hangisidir?",
+      "secenekler": {
+        "a": "Yeni bir konuya geçiş yapılması",
+        "b": "Olayların en meraklı yerinde olması",
+        "c": "Düşüncenin toparlanıp bitirilmesi"
+      },
+      "dogru": "c",
+      "median_time_s": 25,
+      "ipucu": "Sonuç bölümü, metnin kapanışını yapar.",
+      "id": "s08.turkce.u02.k06.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: T.D.8.14)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.turkce.u02.k06",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:25:04.454627+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: T.D.8.14)",
+  "video": null
+}

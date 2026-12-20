@@ -1,0 +1,84 @@
+{
+  "ozet": "Sınıf içi yaşam ve öğrenme yöntemleri, eğitim hayatımızın en temel parçalarını oluşturur. Bu kavram; hangi teknolojileri kullandığımızı, hangi aktivitelerden hoşlandığımızı ve öğrenme tarzımızı ifade eder. Örneğin, görsel odaklı bir öğrenciyseniz akıllı tahtada video izlemeyi, yaparak öğrenmeyi seviyorsanız grup çalışmalarını tercih edebilirsiniz. Tercihlerimizi ifade ederken 'prefer' veya 'would rather' gibi yapıları kullanmak, kendimizi daha etkili anlatmamızı sağlar. Sık yapılan temel bir yanlış ise 'prefer' fiilinden sonra gelen eylemi yanlış çekimlemektir; örneğin 'I prefer to reading' yerine 'I prefer reading' denilmelidir. Kendi öğrenme tarzınızı bilmek, okul başarınızı artıracak en önemli anahtardır. Bu yöntemler sayesinde derse katılımınız daha verimli hale gelir.",
+  "sorular": [
+    {
+      "soru": "Ayşe, öğretmeninin anlattığı karmaşık konuları daha iyi anlamak için dijital araçları kullanmayı seviyor. Arkadaşı ise not alarak ve tekrar ederek öğrenmeyi tercih ediyor. Buna göre, Ayşe ve arkadaşı için en uygun seçenek hangisidir?",
+      "secenekler": {
+        "a": "Ayşe prefer reading, her friend prefers online games.",
+        "b": "Ayşe prefers using educational apps, her friend prefers note-taking.",
+        "c": "Ayşe prefers watching documentaries, her friend prefers ignoring the lessons."
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Metinde Ayşe'nin dijital araçları, arkadaşının ise not almayı sevdiği belirtiliyor.",
+      "id": "s08.ingilizce.u02.k19.orta.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.2.S1)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Ali: 'I would rather work in a team than study alone because I can share ideas.' Yukarıdaki cümlede Ali'nin öğrenme tercihini nasıl yorumlarız?",
+      "secenekler": {
+        "a": "Ali, tek başına çalışmanın daha verimli olduğunu düşünüyor.",
+        "b": "Ali, sosyal etkileşimi içeren öğrenme yöntemlerinden hoşlanıyor.",
+        "c": "Ali, fikirlerini paylaşmaktan kaçındığı için yalnız çalışmak istiyor."
+      },
+      "dogru": "b",
+      "median_time_s": 40,
+      "ipucu": "Would rather ifadesi tercihi belirtir ve Ali 'birlikte çalışmayı' seçiyor.",
+      "id": "s08.ingilizce.u02.k19.orta.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.2.S1)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir okul projesi hazırlarken teknoloji kullanımında hata yapmamak için hangisi daha verimli bir yaklaşım olur?",
+      "secenekler": {
+        "a": "Sadece hazır videoları izlemek.",
+        "b": "İnternet üzerindeki güvenilir eğitim sitelerini ve araçları aktif olarak kullanmak.",
+        "c": "Teknolojiyi tamamen bırakıp sadece kağıt kalem kullanmak."
+      },
+      "dogru": "b",
+      "median_time_s": 35,
+      "ipucu": "Verimli bir öğrenme süreci, doğru teknoloji kullanımını gerektirir.",
+      "id": "s08.ingilizce.u02.k19.orta.3",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.2.S1)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Which one is an example of a learning technology in the classroom?",
+      "secenekler": {
+        "a": "Smart board",
+        "b": "School garden",
+        "c": "Canteen menu"
+      },
+      "dogru": "a",
+      "median_time_s": 15,
+      "ipucu": "Eğitim teknolojisi denilince akla sınıftaki elektronik cihazlar gelir.",
+      "id": "s08.ingilizce.u02.k19.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.2.S1)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "If you like listening to songs to learn English, what is your preference?",
+      "secenekler": {
+        "a": "I prefer solving math problems.",
+        "b": "I prefer listening to music to learn.",
+        "c": "I prefer sleeping in the class."
+      },
+      "dogru": "b",
+      "median_time_s": 20,
+      "ipucu": "Soru, öğrenme tercihinizi belirten ifadeyi bulmanızı istiyor.",
+      "id": "s08.ingilizce.u02.k19.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.2.S1)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.ingilizce.u02.k19",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T01:56:05.465627+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: ENG.8.2.S1)",
+  "video": null
+}

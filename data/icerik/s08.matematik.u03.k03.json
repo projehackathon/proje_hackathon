@@ -1,0 +1,84 @@
+{
+  "ozet": "İki üçgenin karşılıklı tüm kenar ve açıları eşitse bu üçgenlere eş üçgenler denir. Bir üçgenin eşini çizmek için her zaman altı elemanın da bilinmesine gerek yoktur; kenar-kenar-kenar (KKK), kenar-açı-kenar (KAK) veya açı-kenar-açı (AKA) eşlik kurallarından birini bilmek yeterlidir. Örneğin, kenar uzunlukları 3, 4 ve 5 cm olan bir üçgenin eşini çizmek için yalnızca bu üç kenarı bilmemiz yeterlidir. Ancak sadece üç açının bilinmesi, üçgenlerin eş olduğu anlamına gelmez çünkü sadece şeklin benzerliğini gösterir. Öğrencilerin sık yaptığı bir yanlış, üçgenin sadece iki kenarını bilmenin eş bir üçgen oluşturmak için yeterli olduğunu sanmalarıdır. Üçüncü kenar veya aradaki açıyı bilmeden eş bir üçgen çizilemez. Eş üçgenler, geometri dünyasının birbirinin kopyası olan ikizleri gibidir.",
+  "sorular": [
+    {
+      "soru": "Bir marangoz elindeki üçgen rafın aynısından bir tane daha yapmak istiyor. Marangoz, üçgenin iki kenar uzunluğunu ve bu kenarların arasındaki açıyı ölçtüğüne göre hangi kurala göre eş üçgen oluşturabilir?",
+      "secenekler": {
+        "a": "Kenar-Kenar-Kenar",
+        "b": "Kenar-Açı-Kenar",
+        "c": "Açı-Açı-Açı"
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "İki kenar ve o kenarların birleştiği açıya odaklan.",
+      "id": "s08.matematik.u03.k03.orta.1",
+      "kaynak": "YZ taslağı (kazanım: MAT.8.3.3)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Elif, üç kenar uzunluğu verilen bir üçgenin aynısını çizmek istiyor. Elif'in bu işlemi hatasız yapabilmesi için hangi eşlik kuralını kullanması gerekir?",
+      "secenekler": {
+        "a": "KKK",
+        "b": "KAK",
+        "c": "AKA"
+      },
+      "dogru": "a",
+      "median_time_s": 40,
+      "ipucu": "Sadece kenar uzunluklarını biliyorsa hangi harflerle kısalttığımızı düşün.",
+      "id": "s08.matematik.u03.k03.orta.2",
+      "kaynak": "YZ taslağı (kazanım: MAT.8.3.3)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir üçgenin sadece iki iç açısını ölçen bir öğrenci, bu üçgenle eş bir üçgen çizmek için üçüncü bir bilgiye ihtiyaç duyar mı? Hangi bilgi yeterli olur?",
+      "secenekler": {
+        "a": "Hayır, sadece iki açı yeterlidir",
+        "b": "Evet, kenarlardan biri bilinirse AKA kuralı uygulanabilir",
+        "c": "Evet, üçüncü açıyı bilmek yeterlidir"
+      },
+      "dogru": "b",
+      "median_time_s": 60,
+      "ipucu": "Açı-Kenar-Açı kuralını hatırlayarak bir kenar uzunluğunun gerekliliğini düşün.",
+      "id": "s08.matematik.u03.k03.orta.3",
+      "kaynak": "YZ taslağı (kazanım: MAT.8.3.3)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "İki üçgenin tüm karşılıklı kenar ve açılarının birbirine eşit olması durumuna ne ad verilir?",
+      "secenekler": {
+        "a": "Eşlik",
+        "b": "Benzerlik",
+        "c": "Simetri"
+      },
+      "dogru": "a",
+      "median_time_s": 20,
+      "ipucu": "Aynı olan şekillere ne denir?",
+      "id": "s08.matematik.u03.k03.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: MAT.8.3.3)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Aşağıdakilerden hangisi üçgenlerde eşlik kurallarından biri değildir?",
+      "secenekler": {
+        "a": "KKK",
+        "b": "KAK",
+        "c": "AAA"
+      },
+      "dogru": "c",
+      "median_time_s": 25,
+      "ipucu": "Sadece açıların eşit olması üçgenleri eş yapmaz, sadece benzer yapar.",
+      "id": "s08.matematik.u03.k03.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: MAT.8.3.3)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.matematik.u03.k03",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:14:10.169253+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: MAT.8.3.3)",
+  "video": null
+}

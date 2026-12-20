@@ -1,0 +1,84 @@
+{
+  "ozet": "Doğal yaşam ve küresel sorunlar, gezegenimizin dengesinin korunması için üzerinde düşünmemiz gereken hayati konulardır. Doğal afetler; deprem, sel veya orman yangınları gibi olaylarla hem insanların yaşam alanlarına hem de hayvanların doğal habitatlarına ciddi zararlar verir. Örneğin, bilinçsizce ormana bırakılan bir cam kırığı, kuru otların tutuşarak devasa orman yangınlarına yol açmasına neden olabilir. Bu felaketler, ekosistemi bozar ve birçok canlı türünün yaşam alanını elinden alır. İnsanların doğal afetlere karşı hazırlıklı olması, felaket anında can kaybını ve çevresel zararı azaltmak için atılabilecek en önemli adımdır. Sık yapılan bir yanlış ise, bireysel küçük çabaların bir fark yaratmayacağını düşünerek pasif kalmaktır; oysa herkesin kendi çevresinde aldığı küçük önlemler büyük felaketlerin önlenmesine katkı sağlar.",
+  "sorular": [
+    {
+      "soru": "Read the text: 'The flood destroyed the forest and many animals lost their homes. People had to leave their houses because the water level rose very high.' Which statement reflects the situation correctly?",
+      "secenekler": {
+        "a": "Animals and humans were equally safe during the flood.",
+        "b": "The natural disaster caused significant damage to both wildlife and human settlements.",
+        "c": "The water level decrease helped animals return to their homes quickly."
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Look for a sentence that summarizes the negative impact on both groups.",
+      "id": "s08.ingilizce.u07.k24.orta.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.7.S6)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Situation: You see a friend throwing trash into a river. Based on our unit, what is the best way to reflect on this action and explain the consequence?",
+      "secenekler": {
+        "a": "Water pollution is a global problem that destroys the homes of underwater creatures.",
+        "b": "It is okay because the river carries the trash away to the ocean immediately.",
+        "c": "Littering is only a problem if there are many people in the area."
+      },
+      "dogru": "a",
+      "median_time_s": 40,
+      "ipucu": "Consider the long-term effects of pollution on nature and global ecosystems.",
+      "id": "s08.ingilizce.u07.k24.orta.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.7.S6)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Which of the following describes a proactive approach to protecting nature against potential natural disasters?",
+      "secenekler": {
+        "a": "Waiting for the disaster to happen and then asking for help.",
+        "b": "Building houses in the forest areas and ignoring the fire risks.",
+        "c": "Planting more trees and preparing an emergency bag to be ready for emergencies."
+      },
+      "dogru": "c",
+      "median_time_s": 50,
+      "ipucu": "Think about what people can do before a disaster strikes to minimize harm.",
+      "id": "s08.ingilizce.u07.k24.orta.3",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.7.S6)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Which of the following is considered a natural disaster that harms nature?",
+      "secenekler": {
+        "a": "Planting trees",
+        "b": "Forest fire",
+        "c": "Recycling paper"
+      },
+      "dogru": "b",
+      "median_time_s": 20,
+      "ipucu": "Search for an event in nature that causes destruction.",
+      "id": "s08.ingilizce.u07.k24.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.7.S6)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "What is the main consequence of an earthquake on people's lives?",
+      "secenekler": {
+        "a": "Buildings may collapse and people may lose their homes.",
+        "b": "The air becomes cleaner and fresher.",
+        "c": "More animals move into the city centers."
+      },
+      "dogru": "a",
+      "median_time_s": 25,
+      "ipucu": "Focus on the direct physical damage that earthquakes cause to human settlements.",
+      "id": "s08.ingilizce.u07.k24.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.7.S6)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.ingilizce.u07.k24",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:08:11.833668+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: ENG.8.7.S6)",
+  "video": null
+}

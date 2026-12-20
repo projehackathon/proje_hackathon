@@ -1,0 +1,84 @@
+{
+  "ozet": "Dünya müzikleri, farklı coğrafyaların tarihsel süreçleri, kültürel inançları ve toplumsal yaşam biçimleri ile şekillenmiş özgün ses dünyalarıdır. Bir kültürün müziğini anlamak için o toplumun çalgılarını, makam sistemlerini ve ritim kalıplarını incelemek gerekir. Örneğin, Hindistan müziğinde kullanılan sitar çalgısı o coğrafyaya özgü sesler çıkarırken, Avrupa klasik müziğinde keman veya piyano daha ön plandadır. Her müzik türü, ait olduğu toplumun bir aynası niteliğini taşır. Sık yapılan bir yanlış ise, farklı müzik kültürlerini kendi bildiğimiz tek bir müzik anlayışı üzerinden yargılayarak \"doğru\" veya \"yanlış\" diye kategorize etmeye çalışmaktır. Oysa müzik kültürü, evrensel bir iletişim dili olarak her coğrafyada ayrı bir estetik değer taşır ve karşılaştırma yapılırken bu özgün yapıları göz ardı etmemek önemlidir.",
+  "sorular": [
+    {
+      "soru": "Farklı kıtalara ait müzik kültürlerini karşılaştıran bir araştırmacı, Batı müziğinde çok sesliliğin yoğun olduğunu, Uzak Doğu müziğinde ise beşli gam dizilerinin daha baskın olduğunu gözlemliyor. Bu verilerden yola çıkarak, müziklerin farklılaşmasının temel nedeni aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "a": "Coğrafi sınırların müziği kısıtlaması",
+        "b": "Kültürlerin tarihsel birikimleri ve yaşam tarzları",
+        "c": "Sadece kullanılan çalgıların üretim malzemeleri"
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Müziğin kültürel kimliği, toplumun geçmişiyle bağlantılıdır.",
+      "id": "s08.muzik.u02.k01.orta.1",
+      "kaynak": "YZ taslağı (kazanım: MÜZ.8.2.1)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir okul projesinde öğrenciler Latin Amerika ritimleri ile Türk halk müziğindeki aksak ritimleri karşılaştırıyorlar. Latin Amerika ritimlerinde dans ve enerji ön plandayken, Türk halk müziğinde sözlerin içeriği ve duygusal derinlik öne çıkıyor. Bu durum neyi gösterir?",
+      "secenekler": {
+        "a": "Her kültürün müziğe yüklediği toplumsal işlevin farklı olduğunu",
+        "b": "Türk müziğinde dansa asla yer verilmediğini",
+        "c": "Latin Amerika müziğinin daha modern olduğunu"
+      },
+      "dogru": "a",
+      "median_time_s": 50,
+      "ipucu": "Müziğin toplumsal işlevi, o toplumun değer yargılarına göre değişir.",
+      "id": "s08.muzik.u02.k01.orta.2",
+      "kaynak": "YZ taslağı (kazanım: MÜZ.8.2.1)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Afrika müziğinde vurmalı çalgılar toplumsal birliği sağlamak için yoğun kullanılırken, Avrupa klasik müziğinde orkestra şefi yönetimi altında daha yapılandırılmış bir düzen vardır. Bu iki kültürü kıyaslarken hangi bakış açısı doğrudur?",
+      "secenekler": {
+        "a": "Avrupa müziğinin tek doğru yöntem olduğu",
+        "b": "Afrika müziğinin ilkel olduğu",
+        "c": "Farklı müziklerin kendi yapısal kuralları ve estetik amaçları olduğu"
+      },
+      "dogru": "c",
+      "median_time_s": 40,
+      "ipucu": "Hiçbir müzik kültürü diğerinden üstün değildir.",
+      "id": "s08.muzik.u02.k01.orta.3",
+      "kaynak": "YZ taslağı (kazanım: MÜZ.8.2.1)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Hindistan müziği denilince akla gelen, kendine has ses yapısıyla öne çıkan o meşhur telli çalgı aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "a": "Sitar",
+        "b": "Piyano",
+        "c": "Gitar"
+      },
+      "dogru": "a",
+      "median_time_s": 20,
+      "ipucu": "Hint müziği denince akla gelen en ikonik çalgıdır.",
+      "id": "s08.muzik.u02.k01.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: MÜZ.8.2.1)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Farklı coğrafyaların müziklerini incelerken o topluma ait çalgıların, ritimlerin ve ezgilerin bir araya gelmesiyle oluşan bütüne ne ad verilir?",
+      "secenekler": {
+        "a": "Müzik kültürü",
+        "b": "Matematiksel dizi",
+        "c": "Ticari ürün"
+      },
+      "dogru": "a",
+      "median_time_s": 15,
+      "ipucu": "Konu başlığımızda geçen ifadedir.",
+      "id": "s08.muzik.u02.k01.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: MÜZ.8.2.1)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.muzik.u02.k01",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:15:17.389429+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: MÜZ.8.2.1)",
+  "video": null
+}

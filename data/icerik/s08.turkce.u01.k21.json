@@ -1,0 +1,84 @@
+{
+  "ozet": "Hazırlıksız konuşma, önceden bir metin veya taslak hazırlamadan, o anki duruma göre düşünceleri sözlü olarak ifade etme becerisidir. Bu tür konuşmalarda kişinin genel kültür birikimi ve öz güveni çok önemlidir. Örneğin, sınıfın önünde bir arkadaşınızın doğum gününü kutlamak veya izlediğiniz bir film hakkında ani bir soruya yanıt vermek hazırlıksız konuşmadır. Bu beceriyi geliştirmek için konuya odaklanmak ve kısa, net cümleler kurmak gerekir. En sık yapılan yanlış ise konuşurken uzun sessizlikler vererek düşünmek yerine gereksiz dolgu sesleri olan 'eee, hımm' gibi kelimeleri çok fazla kullanmaktır. İyi bir hazırlıksız konuşmacı, derin bir nefes alarak kendine zaman kazandırır ve düşüncelerini mantıklı bir sıraya koyar. Bol bol kitap okumak ve günlük hayatta fikirlerini dile getirmek, bu yeteneği zamanla mükemmelleştirir.",
+  "sorular": [
+    {
+      "soru": "Bir arkadaşınız sınıf önünde aniden 'Gelecek yıl okulda hangi kulübü seçmelisin?' diye sordu. Konuşmanıza başlarken hangi yöntem, tutarlı bir akış sağlamanıza daha çok yardımcı olur?",
+      "secenekler": {
+        "a": "Kafanızdaki tüm fikirleri aynı anda hızlıca söylemek",
+        "b": "Önce kulübü seçip, ardından neden bu seçimi yaptığınıza dair iki temel neden sunmak",
+        "c": "Konuyla doğrudan ilgili olmayan ancak ilginç olan anılarınızı anlatmak"
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Konuşmanın başında net bir yapı kurmak, dinleyicinin sizi takip etmesini kolaylaştırır.",
+      "id": "s08.turkce.u01.k21.orta.1",
+      "kaynak": "YZ taslağı (kazanım: T.K.8.7)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Öğretmeniniz hazırlıksız bir şekilde 'Okuduğun son kitap sana ne kattı?' diye sorduğunda, konuşmanız sırasında 'eee, yani, şey' gibi ifadelerden kaçınmak için ne yapmalısınız?",
+      "secenekler": {
+        "a": "Soru sorulduğu an hızlıca konuşmaya başlamak",
+        "b": "Cevap vermeden önce durup derin bir nefes alarak cümleyi zihninizde planlamak",
+        "c": "Cevabı daha uzun tutmak için bildiğiniz her şeyi anlatmak"
+      },
+      "dogru": "b",
+      "median_time_s": 40,
+      "ipucu": "Duraksamalar, 'eee' demekten çok daha profesyonel bir yöntemdir.",
+      "id": "s08.turkce.u01.k21.orta.2",
+      "kaynak": "YZ taslağı (kazanım: T.K.8.7)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Katıldığınız bir tartışmada size 'En sevdiğiniz mevsim hangisi?' diye sorulduğunda, hazırlıksız konuşma becerisini göstermek için hangi yol izlenmelidir?",
+      "secenekler": {
+        "a": "Sadece mevsimin adını söyleyip susmak",
+        "b": "Mevsimi belirtip, nedenini günlük hayattan bir örnekle destekleyerek kısaca açıklamak",
+        "c": "Diğer mevsimlerin neden kötü olduğunu uzun uzun anlatmak"
+      },
+      "dogru": "b",
+      "median_time_s": 35,
+      "ipucu": "Bir fikri destekleyici bir örnekle sunmak, konuşmanızı daha ikna edici kılar.",
+      "id": "s08.turkce.u01.k21.orta.3",
+      "kaynak": "YZ taslağı (kazanım: T.K.8.7)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Hazırlıksız konuşma nedir?",
+      "secenekler": {
+        "a": "Evde uzun süre çalışılarak yapılan konuşmadır",
+        "b": "Önceden bir metin hazırlamadan, o anki duruma göre konuşmaktır",
+        "c": "Sadece başkalarının yazdığı metinleri okumaktır"
+      },
+      "dogru": "b",
+      "median_time_s": 20,
+      "ipucu": "Hazırlıksız kelimesinin kelime anlamına odaklanın.",
+      "id": "s08.turkce.u01.k21.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: T.K.8.7)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Hazırlıksız konuşan birinde hangi özellik bulunmalıdır?",
+      "secenekler": {
+        "a": "Başkalarının yerine konuşma",
+        "b": "Özgüven ve hızlı düşünme becerisi",
+        "c": "Hiçbir şey konuşmama"
+      },
+      "dogru": "b",
+      "median_time_s": 20,
+      "ipucu": "İletişimi yönetmek için gerekli olan temel kişilik özelliğidir.",
+      "id": "s08.turkce.u01.k21.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: T.K.8.7)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.turkce.u01.k21",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:23:14.118465+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: T.K.8.7)",
+  "video": null
+}

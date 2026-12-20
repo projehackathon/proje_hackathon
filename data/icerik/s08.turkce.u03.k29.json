@@ -1,0 +1,84 @@
+{
+  "ozet": "İkna edici yazı, bir konu hakkındaki düşüncelerinizi kanıtlar ve güçlü ifadeler kullanarak okuyucuyu kendi görüşünüze çekmeyi amaçlayan bir türdür. Örneğin, okul bahçesinde daha fazla ağaç olması gerektiğini savunurken, yeşil alanların hem havayı temizlediğini hem de ruhsal olarak öğrencileri rahatlattığını verilerle anlatmanız bu türün başarılı bir örneğidir. Sadece kendi duygularınızı ifade etmek ikna edici olmaz, aksine sağlam dayanaklara ihtiyacınız vardır. Sık yapılan en büyük yanlış, okuyucuyu mantıklı gerekçelerle değil, sadece 'ben öyle istiyorum' gibi öznel ve kanıtsız ifadelerle ikna etmeye çalışmaktır. Unutmayın ki, ikna edici bir metin karşı tarafın zihninde soru işareti bırakmayacak kadar tutarlı olmalıdır. Bu yazılarda gerçekleri kanıt olarak sunmak, sizi çok daha inandırıcı kılar.",
+  "sorular": [
+    {
+      "soru": "Bir arkadaşınız okulda haftada bir gün 'kıyafet serbestliği' olması gerektiğini savunuyor. Arkadaşınızın metnini daha ikna edici hale getirmesi için hangisini eklemesi daha doğru olur?",
+      "secenekler": {
+        "a": "Kendi favori kıyafetlerinin listesini yazması",
+        "b": "Dünyadaki diğer okullarda yapılan uygulamaların başarı oranlarını ve öğrenci memnuniyet anketlerini sunması",
+        "c": "Kıyafet serbestliğinin okul yönetiminin ne kadar çok hoşuna gideceğini tahmin etmesi"
+      },
+      "dogru": "b",
+      "median_time_s": 60,
+      "ipucu": "İkna edici bir yazıda kişisel tahminler yerine somut veriler ve istatistikler kullanılmalıdır.",
+      "id": "s08.turkce.u03.k29.orta.1",
+      "kaynak": "YZ taslağı (kazanım: T.Y.8.18)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Doğayı korumak üzerine yazılan bir metinde, 'İnsanlar ağaç kesmeyi bırakmalı çünkü doğa çok güzel görünüyor' cümlesi zayıf bir argümandır. Bu argümanı hangisi ile güçlendirebiliriz?",
+      "secenekler": {
+        "a": "Ağaçların kesilmesinin iklim değişikliği ve oksijen üretimi üzerindeki olumsuz etkilerini bilimsel verilerle açıklayarak",
+        "b": "İnsanların ağaç keserken nasıl hissettiklerine dair kısa bir hikaye anlatarak",
+        "c": "Ağaç kesmenin ne kadar kötü bir davranış olduğunu tekrar tekrar ifade ederek"
+      },
+      "dogru": "a",
+      "median_time_s": 50,
+      "ipucu": "Argümanınızı bilimsel bir gerekçeye dayandırmak okuyucuyu ikna etme ihtimalinizi artırır.",
+      "id": "s08.turkce.u03.k29.orta.2",
+      "kaynak": "YZ taslağı (kazanım: T.Y.8.18)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "İkna edici bir yazının giriş bölümünde olması gereken en önemli özellik nedir?",
+      "secenekler": {
+        "a": "Konunun detaylı ve uzun bir geçmişini anlatmak",
+        "b": "Okuyucunun dikkatini çeken net bir tez cümlesi kurarak tartışma konusunu belirlemek",
+        "c": "Tüm karşıt görüşleri tek tek çürüterek yazıya başlamak"
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Metnin en başında, neyi savunduğunuzu net bir şekilde belirtmeniz gerekir.",
+      "id": "s08.turkce.u03.k29.orta.3",
+      "kaynak": "YZ taslağı (kazanım: T.Y.8.18)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "İkna edici yazının temel amacı nedir?",
+      "secenekler": {
+        "a": "Okuyucuya olay örgüsü olan bir hikaye anlatmak",
+        "b": "Bir konuda okuyucuyu kendi düşüncesine inandırmak",
+        "c": "Okuyucuya teknik bilgiler vererek bir cihazın kullanımını öğretmek"
+      },
+      "dogru": "b",
+      "median_time_s": 20,
+      "ipucu": "Yazar, okuyucunun 'evet, bu doğru' demesini bekler.",
+      "id": "s08.turkce.u03.k29.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: T.Y.8.18)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Aşağıdakilerden hangisi ikna edici bir yazıda kullanılması gereken bir yöntemdir?",
+      "secenekler": {
+        "a": "Kanıt ve gerekçeler sunmak",
+        "b": "Sadece hayali karakterler kullanmak",
+        "c": "Olayları kronolojik sırayla anlatmak"
+      },
+      "dogru": "a",
+      "median_time_s": 25,
+      "ipucu": "Okuyucuyu ikna etmek için destekleyici bilgiler gerekir.",
+      "id": "s08.turkce.u03.k29.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: T.Y.8.18)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.turkce.u03.k29",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:30:14.734631+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: T.Y.8.18)",
+  "video": null
+}

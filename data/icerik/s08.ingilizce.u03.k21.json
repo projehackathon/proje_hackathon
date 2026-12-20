@@ -1,0 +1,84 @@
+{
+  "ozet": "Kişisel yaşam ve iyi olma hali, hem fiziksel sağlığımızı hem de sosyal ilişkilerimizi doğrudan etkileyen seçimlerden oluşur. Özellikle mobil cihazların günlük hayatımızdaki yoğun kullanımı, ekran süresi ve dijital alışkanlıklarımız bu dengenin merkezinde yer alır. Örneğin; uyumadan hemen önce telefon kullanmak, uyku kalitemizi düşürerek ertesi günkü ruh halimizi ve enerji düzeyimizi olumsuz etkileyebilir. Benzer şekilde, izlediğimiz filmler veya sanat eserleri tercihlerimiz, boş zamanımızı nasıl değerlendirdiğimizi ve zihinsel dinlenmemizi belirler. Birçok öğrenci, sosyal medyada sadece başkalarının hayatına odaklanarak kendi fiziksel aktivitelerini ihmal etme eğilimindedir. Oysa sağlıklı bir yaşam için dijital dünya ile gerçek dünya arasında sınır koymak şarttır. Bu dengeyi kurmak, kendimize vakit ayırmamızı ve daha mutlu bireyler olmamızı sağlar.",
+  "sorular": [
+    {
+      "soru": "Selin, her gece yatağa girmeden önce bir saat boyunca telefonunda sosyal medya paylaşımlarını incelediğini ve bu yüzden sabahları çok yorgun uyandığını belirtiyor. Selin'in iyi olma halini (well-being) koruması için hangi değişikliği yapması en uygundur?",
+      "secenekler": {
+        "a": "Uyumadan önce daha fazla video izlemek",
+        "b": "Ekran süresini uyku saatinden önce sınırlamak",
+        "c": "Telefonu yastığının altında tutarak uyumak"
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Mavi ışığın uyku üzerindeki olumsuz etkisini düşün.",
+      "id": "s08.ingilizce.u03.k21.orta.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.3.S3)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Arkadaşı Ahmet, sürekli güncel dizi ve filmleri izlediği için arkadaşlarıyla dışarıda oyun oynama fırsatını kaçırdığını söylüyor. Ahmet için en sağlıklı öneri hangisidir?",
+      "secenekler": {
+        "a": "Daha popüler olan tüm filmleri izlemeye çalışmalı",
+        "b": "Fiziksel aktiviteler ile dijital içerikler arasında bir denge kurmalı",
+        "c": "Sosyal arkadaşlıkları tamamen bırakıp film izlemeye devam etmeli"
+      },
+      "dogru": "b",
+      "median_time_s": 40,
+      "ipucu": "Sosyal hayat ve dijital eğlence arasındaki dengeye odaklan.",
+      "id": "s08.ingilizce.u03.k21.orta.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.3.S3)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir arkadaşınız size sürekli telefonundan oyun oynadığını ancak gözlerinin ağrıdığını ve artık arkadaşlarıyla yüz yüze sohbet etmekten keyif almadığını söylüyor. Arkadaşınızın durumu için en doğru yorum nedir?",
+      "secenekler": {
+        "a": "Dijital alışkanlıklar onun fiziksel ve sosyal sağlığını olumsuz etkiliyor",
+        "b": "Telefon kullanımı onun sosyal ilişkilerini güçlendiriyor",
+        "c": "Göz ağrısı sadece ekran kullanımıyla ilgili değildir"
+      },
+      "dogru": "a",
+      "median_time_s": 50,
+      "ipucu": "Kişisel yaşamdaki aşırı ekran kullanımının sonuçlarını düşün.",
+      "id": "s08.ingilizce.u03.k21.orta.3",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.3.S3)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Aşağıdakilerden hangisi fiziksel iyi olma halini (well-being) destekleyen sağlıklı bir alışkanlıktır?",
+      "secenekler": {
+        "a": "Gece geç saatlere kadar telefonla oyun oynamak",
+        "b": "Düzenli olarak açık havada yürüyüş yapmak",
+        "c": "Tüm günü hareketsiz bir şekilde ekran başında geçirmek"
+      },
+      "dogru": "b",
+      "median_time_s": 20,
+      "ipucu": "Hangisi hareket etmeyi içerir?",
+      "id": "s08.ingilizce.u03.k21.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.3.S3)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Dijital cihazları aşırı kullanmanın sosyal yaşam üzerindeki en yaygın etkisi nedir?",
+      "secenekler": {
+        "a": "Arkadaşlarımızla daha sık yüz yüze konuşmak",
+        "b": "Fiziksel aktivitelerden ve arkadaşlardan uzaklaşmak",
+        "c": "Derslerde daha başarılı olmak"
+      },
+      "dogru": "b",
+      "median_time_s": 25,
+      "ipucu": "Ekran başında geçirilen vakit gerçek hayattaki etkileşimi nasıl değiştirir?",
+      "id": "s08.ingilizce.u03.k21.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.3.S3)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.ingilizce.u03.k21",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T01:59:03.923790+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: ENG.8.3.S3)",
+  "video": null
+}

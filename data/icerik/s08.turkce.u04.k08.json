@@ -1,0 +1,84 @@
+{
+  "ozet": "Dinlediğini veya izlediğini yorumlamak, sadece anlatılanları hatırlamak değil, bu bilgileri kendi düşüncelerimizle harmanlayıp anlamlandırmaktır. Bir hikayeyi dinlerken olayların arkasındaki nedenleri sorgulamak, karakterlerin davranışlarını analiz etmek ve metnin verdiği gizli mesajı keşfetmek bu becerinin temelidir. Örneğin, kahramanlık destanlarını izlerken sadece savaş sahnelerine odaklanmak yerine, kahramanın hangi zorluklar karşısında cesaret gösterdiğini ve toplumu için nasıl fedakarlık yaptığını anlamaya çalışmalıyız. Sık yapılan en büyük yanlış ise izlenen bir içeriği sadece 'beğendim' veya 'beğenmedim' şeklinde yüzeysel ifadelerle değerlendirmektir. Gerçek bir yorum, 'Neden bu şekilde hissettim?' veya 'Karakterin bu kararı almasındaki asıl sebep neydi?' gibi derinlikli sorular sormayı gerektirir. Bu beceriyi geliştirmek, izlediğimiz eserlerle kurduğumuz bağı güçlendirerek olaylara bakış açımızı zenginleştirir.",
+  "sorular": [
+    {
+      "soru": "Bir destan okumasını dinleyen Selim, 'Bu destandaki kahraman sadece gücüyle değil, halkını koruma arzusuyla da öne çıkıyor' demiştir. Selim'in bu ifadesi, dinlediğini yorumlama sürecinde hangi aşamayı gerçekleştirdiğini gösterir?",
+      "secenekler": {
+        "a": "Olayların kronolojik sırasını belirleme",
+        "b": "Karakterin davranışlarının altındaki temel motivasyonu çözümleme",
+        "c": "Hikayedeki mekan tasvirlerini betimleme"
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Selim'in 'neden' sorusuna cevap aradığına dikkat et.",
+      "id": "s08.turkce.u04.k08.orta.1",
+      "kaynak": "YZ taslağı (kazanım: T.D.8.10)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir tiyatro oyununda, oyunculardan biri haksızlığa uğradığında sessiz kalmayı tercih etmiştir. İzleyicilerden biri ise 'Bu sessizlik, aslında karakterin pes ettiğini değil, daha büyük bir plan hazırlığında olduğunu gösteriyor' demiştir. Bu yorumu yapan kişi, izlediklerinden yola çıkarak ne yapmıştır?",
+      "secenekler": {
+        "a": "Olayı olduğu gibi özetlemiştir",
+        "b": "Metindeki açık bilgileri tekrar etmiştir",
+        "c": "Görünürdeki durumun ötesinde bir çıkarımda bulunmuştur"
+      },
+      "dogru": "c",
+      "median_time_s": 50,
+      "ipucu": "İzleyici, doğrudan söylenmeyen bir anlamı mı fark etmiştir?",
+      "id": "s08.turkce.u04.k08.orta.2",
+      "kaynak": "YZ taslağı (kazanım: T.D.8.10)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Hikaye geleneğimizde 'ak sakallı bilge' karakteri genellikle kahramana yol gösterir. Bir öğrenci, 'Bilge kişi sadece bilgi verdiği için değil, kahramanın kendi gücünü fark etmesini sağladığı için değerlidir' yorumunu yapmıştır. Bu öğrencinin ulaştığı sonuç hangisidir?",
+      "secenekler": {
+        "a": "Hikaye karakterinin işlevini derinlemesine kavramıştır",
+        "b": "Destanlardaki fiziksel tasvirleri eleştirmiştir",
+        "c": "Hikayenin sadece zamanını değerlendirmiştir"
+      },
+      "dogru": "a",
+      "median_time_s": 40,
+      "ipucu": "Öğrenci, karakterin hikaye içindeki rolünü ve değerini nasıl anlamlandırmış?",
+      "id": "s08.turkce.u04.k08.orta.3",
+      "kaynak": "YZ taslağı (kazanım: T.D.8.10)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Bir metni dinledikten sonra, 'Burada ne anlatılmak isteniyor?' sorusuna kendi cümlelerimizle cevap vermemize ne ad verilir?",
+      "secenekler": {
+        "a": "Yorumlama",
+        "b": "Ezberleme",
+        "c": "Not alma"
+      },
+      "dogru": "a",
+      "median_time_s": 15,
+      "ipucu": "Anlatılanı anlamlandırma sürecinin karşılığıdır.",
+      "id": "s08.turkce.u04.k08.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: T.D.8.10)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Aşağıdakilerden hangisi bir dinleme sonrası yapılan doğru bir yorum örneğidir?",
+      "secenekler": {
+        "a": "Olayın başlangıç ve bitiş saatini söylemek",
+        "b": "Karakterin davranışının nedenlerini tartışmak",
+        "c": "Sadece kahramanın adını ezberden söylemek"
+      },
+      "dogru": "b",
+      "median_time_s": 20,
+      "ipucu": "Yorum, neden-sonuç ilişkisi kurmayı gerektirir.",
+      "id": "s08.turkce.u04.k08.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: T.D.8.10)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.turkce.u04.k08",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:31:13.814383+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: T.D.8.10)",
+  "video": null
+}

@@ -1,0 +1,84 @@
+{
+  "ozet": "Yazıda içerik ve yapı seçimi, bir metnin ana fikrini desteklemek amacıyla hangi bilgilerin kullanılacağını ve bu bilgilerin hangi sırayla sunulacağını belirleme sürecidir. Örneğin, vatan sevgisi konulu bir yazıda önce vatanın doğal güzelliklerini betimleyip ardından bu topraklara karşı sorumluluklarımızı anlatmak, okuyucunun konuyu daha iyi kavramasını sağlayan bir yapı tercihidir. Yazarken en sık yapılan yanlış ise, metnin ana temasıyla doğrudan bağlantılı olmayan gereksiz detaylara yer vererek düşünce akışını bozmaktır. İçerik seçimi yaparken her cümlenin metnin ana amacına hizmet edip etmediğini mutlaka kontrol etmeliyiz. Güçlü bir metin kurgusu, okuyucunun ilgisini yazının başından sonuna kadar canlı tutan tutarlı bir plan gerektirir. Planlı bir yazım süreci hem ifadenin netleşmesini sağlar hem de yazarın anlatmak istediği duyguyu okura daha güçlü bir şekilde ulaştırır.",
+  "sorular": [
+    {
+      "soru": "Vatan sevgisini anlatan bir kompozisyon yazarken 'Şehirlerimizdeki tarihi dokunun korunması' ile ilgili bir paragraf oluşturdunuz. Ancak bir sonraki paragrafta 'En sevdiğiniz meyve türleri' konusuna geçiş yaptınız. Bu durum yazınızda hangi temel eksikliğe işaret eder?",
+      "secenekler": {
+        "a": "Kelime dağarcığı yetersizliği",
+        "b": "İçerik seçiminde bütünlük ilkesine aykırılık",
+        "c": "Dil bilgisi kurallarının ihlal edilmesi"
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Paragraflar arası geçişte konu birliğine odaklanın.",
+      "id": "s08.turkce.u02.k24.orta.1",
+      "kaynak": "YZ taslağı (kazanım: T.Y.8.3)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir okul gazetesi için vatan sevgisi üzerine yazı yazıyorsunuz. Giriş paragrafında vatanı korumanın önemini vurguladınız. Gelişme bölümünde hangisini seçmeniz, yapısal bütünlüğü ve konu akışını en iyi destekler?",
+      "secenekler": {
+        "a": "Vatana karşı vatandaşlık görevlerinden örnekler vermek",
+        "b": "Dünyanın tüm ülkelerinin iklim özelliklerini listelemek",
+        "c": "Okulun yıl sonu etkinliklerinin tarihini açıklamak"
+      },
+      "dogru": "a",
+      "median_time_s": 40,
+      "ipucu": "Metnin ana fikri ile içerik arasındaki doğrudan bağı arayın.",
+      "id": "s08.turkce.u02.k24.orta.2",
+      "kaynak": "YZ taslağı (kazanım: T.Y.8.3)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir metnin yapısını oluştururken paragrafların sıralaması 'Giriş-Gelişme-Sonuç' düzeninde olmalıdır. Vatan sevgisi üzerine yazdığınız bir metinde, somut bir örnek verip bu örneği genel bir yargıya bağlayacaksanız, bu düşünceyi hangi bölümde işlemeniz daha uygundur?",
+      "secenekler": {
+        "a": "Giriş bölümünde",
+        "b": "Sonuç bölümünde",
+        "c": "Gelişme bölümünde"
+      },
+      "dogru": "c",
+      "median_time_s": 35,
+      "ipucu": "Örneklendirme genellikle konunun derinleştirildiği bölümdedir.",
+      "id": "s08.turkce.u02.k24.orta.3",
+      "kaynak": "YZ taslağı (kazanım: T.Y.8.3)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Yazı yazarken metnin ana fikri ile uyumlu olmayan bilgileri metne eklememek neyi sağlar?",
+      "secenekler": {
+        "a": "Konu bütünlüğünü",
+        "b": "Daha fazla sayfa yazılmasını",
+        "c": "Yazının daha karmaşık olmasını"
+      },
+      "dogru": "a",
+      "median_time_s": 20,
+      "ipucu": "Konu dışı bilgiler metni dağıtır.",
+      "id": "s08.turkce.u02.k24.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: T.Y.8.3)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Aşağıdakilerden hangisi bir yazı planı oluştururken dikkat edilmesi gereken yapısal bir özelliktir?",
+      "secenekler": {
+        "a": "Yazının rastgele cümlelerden oluşması",
+        "b": "Paragraflar arasında mantıksal bir bağ olması",
+        "c": "Sadece tek bir cümleden oluşan metinler yazmak"
+      },
+      "dogru": "b",
+      "median_time_s": 20,
+      "ipucu": "Düzenli bir yazıda fikirler birbirini takip eder.",
+      "id": "s08.turkce.u02.k24.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: T.Y.8.3)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.turkce.u02.k24",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:27:04.681270+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: T.Y.8.3)",
+  "video": null
+}

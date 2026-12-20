@@ -1,0 +1,84 @@
+{
+  "ozet": "Dinleme veya izleme sırasında bilmediğimiz kelimelerle karşılaşmak çok doğal ve geliştirici bir durumdur. Anlamını bilmediğiniz bir sözcüğün anlamını tahmin etmek için o kelimenin geçtiği cümlenin tamamına, önceki ve sonraki ifadelerin oluşturduğu bağlama dikkat etmelisiniz. Örneğin bir belgeselde 'yaban hayatın korunması için gösterilen gayretler sonuç verdi' cümlesindeki 'gayret' kelimesinin anlamını, cümlenin genelinden 'çaba' veya 'uğraş' olarak çıkarabiliriz. En sık yapılan yanlış ise bilmediğimiz tek bir kelimeye takılıp kalmak veya anlamı hemen sözlükten bakarak zihinsel çabayı bırakmaktır. Oysa bağlamdan çıkarım yapmak, dil bilgisi becerimizi ve kelime dağarcığımızı güçlendirir. Bu yüzden önce cümlenin bütünündeki mantıksal akışı takip ederek tahminde bulunmalı, emin olamadığınız durumlarda ise araştırmaya başvurmalısınız.",
+  "sorular": [
+    {
+      "soru": "Bir doğa belgeselinde geçen 'Doğadaki ekosistemin sürdürülebilirliği için insanlar bilinçli davranmalı' cümlesinde 'sürdürülebilirlik' kavramı hangi anlama gelmektedir?",
+      "secenekler": {
+        "a": "Kendi kendine yok olabilme",
+        "b": "Varlığını uzun süre devam ettirebilme",
+        "c": "Sadece belirli bir süreyle sınırlı kalma"
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Sürdürmek fiilinin köküne ve cümlenin doğa ile ilgili devamlılık mesajına odaklanın.",
+      "id": "s08.turkce.u03.k01.orta.1",
+      "kaynak": "YZ taslağı (kazanım: T.D.8.4)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir çocuk programında 'Şehirdeki betonlaşma yeşil alanları tahrip ediyor' cümlesinde 'tahrip etmek' ifadesi hangi anlamda kullanılmıştır?",
+      "secenekler": {
+        "a": "Zarar verip bozmak",
+        "b": "Düzenli bir şekilde geliştirmek",
+        "c": "Gözlemleyerek koruma altına almak"
+      },
+      "dogru": "a",
+      "median_time_s": 40,
+      "ipucu": "Betonlaşmanın yeşil alana olan etkisini olumlu mu yoksa olumsuz mu düşünmelisiniz?",
+      "id": "s08.turkce.u03.k01.orta.2",
+      "kaynak": "YZ taslağı (kazanım: T.D.8.4)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir arkadaşınızın doğa yürüyüşü anısını dinlerken 'Yol boyunca karşımıza çıkan maki bitki örtüsü oldukça cılızdı' dediğinde, cılız kelimesi için hangi tahmin doğrudur?",
+      "secenekler": {
+        "a": "Çok güçlü ve gür",
+        "b": "Canlı ve parlak",
+        "c": "Zayıf ve güçsüz"
+      },
+      "dogru": "c",
+      "median_time_s": 35,
+      "ipucu": "Cılız kelimesi, bir bitkinin gelişememiş halini betimlemek için kullanılır.",
+      "id": "s08.turkce.u03.k01.orta.3",
+      "kaynak": "YZ taslağı (kazanım: T.D.8.4)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "'Ağaçlar havayı temizleyerek bizlere fayda sağlar' cümlesinde 'fayda' kelimesinin eş anlamlısı aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "a": "Zarar",
+        "b": "Yarar",
+        "c": "Eksik"
+      },
+      "dogru": "b",
+      "median_time_s": 20,
+      "ipucu": "Faydalı bir şey bize iyi mi yoksa kötü mü gelir?",
+      "id": "s08.turkce.u03.k01.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: T.D.8.4)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "'Deniz kirliliği su altı canlılarını yok ediyor' cümlesindeki 'kirlilik' sözcüğünün zıttı aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "a": "Temizlik",
+        "b": "Düzen",
+        "c": "Bozukluk"
+      },
+      "dogru": "a",
+      "median_time_s": 20,
+      "ipucu": "Kirli olanın tam tersini düşünün.",
+      "id": "s08.turkce.u03.k01.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: T.D.8.4)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.turkce.u03.k01",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:27:17.448503+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: T.D.8.4)",
+  "video": null
+}

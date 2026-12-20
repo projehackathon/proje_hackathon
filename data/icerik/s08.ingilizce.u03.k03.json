@@ -1,0 +1,84 @@
+{
+  "ozet": "Günlük yaşamda kişisel tercihlerimiz ve teknoloji kullanımı sağlığımızı doğrudan etkiler. Kişisel refah, dengeli bir ekran kullanımı ve sosyal etkileşimlerin niteliği ile doğru orantılıdır. Örneğin, telefonunuzu sadece oyun oynamak için değil, yeni bir dil öğrenmek veya yaratıcı görsel sanatlar incelemek için kullanmak sağlığınızı olumlu etkiler. Ancak, uyku saatinden hemen önce uzun süre parlak ekrana maruz kalmak, uyku düzeninizi bozarak ertesi günkü enerjinizi düşürebilir. Birçok kişi teknolojiyi sadece eğlence kaynağı olarak görür, ancak sosyal ilişkilerimizi dijital ekranların ötesine taşımak daha mutlu bir yaşam için şarttır. Sağlıklı bir yaşam, dijital dünya ile gerçek dünya arasında kurduğumuz o hassas dengede gizlidir.",
+  "sorular": [
+    {
+      "soru": "Ayşe, yatmadan önce bir saat boyunca çok parlak ekranda aksiyon filmleri izliyor ve ertesi gün okulda kendini çok yorgun hissediyor. Ayşe'nin bu olumsuz durumu yaşamaması için ne yapması en mantıklıdır?",
+      "secenekler": {
+        "a": "Daha fazla aksiyon filmi izleyip uykuya geçiş yapmalı.",
+        "b": "Ekran ışığını en üst düzeye çıkarıp gözlerini dinlendirmeli.",
+        "c": "Yatmadan en az bir saat önce ekranı bırakıp kitap okumalı."
+      },
+      "dogru": "c",
+      "median_time_s": 45,
+      "ipucu": "Ekran ışığı ve zihin uyarılması uyku kalitesini etkiler.",
+      "id": "s08.ingilizce.u03.k03.orta.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.3.L3)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir teknoloji dergisinde 'Telefonlar sosyal becerilerimizi köreltebilir' başlığı yer alıyor. Bu ifadeyle yazar ne anlatmak istemiş olabilir?",
+      "secenekler": {
+        "a": "İnsanların yüz yüze iletişim yerine sadece dijital cihazlara odaklanması.",
+        "b": "Telefonların yeni sosyal beceriler kazandırmak için çok pahalı olması.",
+        "c": "Sosyal medyanın herkes için en iyi iletişim aracı haline gelmesi."
+      },
+      "dogru": "a",
+      "median_time_s": 50,
+      "ipucu": "Dijital bağımlılık, gerçek dünya etkileşimlerini kısıtlar.",
+      "id": "s08.ingilizce.u03.k03.orta.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.3.L3)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Can sürekli 'Dijital Detoks' yapmanın sağlığına iyi geldiğini söylüyor. Can'ın bu davranışı aşağıdakilerden hangisi ile en iyi tanımlanır?",
+      "secenekler": {
+        "a": "Sürekli olarak en son çıkan akıllı telefon modellerini takip etmek.",
+        "b": "Belirli sürelerde dijital cihazlardan uzak durarak zihnini dinlendirmek.",
+        "c": "Gün boyunca sadece film izleyerek vaktini verimli kullanmak."
+      },
+      "dogru": "b",
+      "median_time_s": 40,
+      "ipucu": "Detoks kelimesi zararlı unsurlardan arınmayı ifade eder.",
+      "id": "s08.ingilizce.u03.k03.orta.3",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.3.L3)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Sağlıklı bir yaşam için teknoloji kullanımı konusunda aşağıdakilerden hangisi bir 'tercih' olarak değerlendirilir?",
+      "secenekler": {
+        "a": "Günde 10 saat zorunlu ders çalışmak.",
+        "b": "Bilgisayar yerine doğa yürüyüşü yapmayı seçmek.",
+        "c": "Şarjı biten bir telefonu prize takmak."
+      },
+      "dogru": "b",
+      "median_time_s": 25,
+      "ipucu": "Tercih, özgürce seçilen bir aktivitedir.",
+      "id": "s08.ingilizce.u03.k03.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.3.L3)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Aşağıdaki aktivitelerden hangisi dijital bir araç (mobil telefon veya tablet) içermez?",
+      "secenekler": {
+        "a": "Bir mobil uygulama üzerinden fotoğraf düzenlemek.",
+        "b": "İnternet üzerinden online bir filme yorum yapmak.",
+        "c": "Parkta arkadaşlarınla voleybol oynamak."
+      },
+      "dogru": "c",
+      "median_time_s": 20,
+      "ipucu": "Hangi seçenek fiziksel bir etkileşimdir?",
+      "id": "s08.ingilizce.u03.k03.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.3.L3)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.ingilizce.u03.k03",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T01:56:10.564824+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: ENG.8.3.L3)",
+  "video": null
+}

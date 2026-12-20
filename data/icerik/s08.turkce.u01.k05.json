@@ -1,0 +1,84 @@
+{
+  "ozet": "Üst düzey çıkarım yapmak, bir metni veya konuşmayı dinlediğimizde sadece söylenenlerin ötesine geçerek yazarın veya konuşmacının satır aralarına gizlediği derin anlamları keşfetme becerisidir. Bu süreç, doğrudan ifade edilmeyen duyguları, amaçları ve alt metinleri mantıksal bir süzgeçten geçirerek analiz etmeyi gerektirir. Örneğin bir arkadaşınızın sınavdan çıktıktan sonra 'Bütün sorular çok kolaydı, zamanım bile arttı' demesi, eğer o arkadaşınızın normalde ders çalışmadığını biliyorsanız, onun aslında bir üzüntü veya kaçış psikolojisi yaşadığı anlamına gelebilir. En sık yapılan yanlışlardan biri ise sadece metnin yüzeyindeki ifadelere odaklanıp, konuşmacının üslubundaki ironiyi veya sözcüklerin seçimiyle verilmek istenen örtük mesajı göz ardı etmektir. Etkili bir çıkarım için konuşmacının tonu, vurgusu ve bağlamı bir bütün olarak değerlendirilmelidir. Bu beceri, sosyal ilişkilerimizde karşımızdakini daha iyi anlamamıza ve sağlıklı iletişim kurmamıza yardımcı olur.",
+  "sorular": [
+    {
+      "soru": "Bir tiyatro oyununda karakterin 'Sonunda evime döndüm, burası ne kadar da tanıdık ve huzurlu!' dedikten sonra gözlerinin dolması ve sesinin titremesi üzerine, seyircinin karakterin durumuyla ilgili yapacağı en tutarlı üst düzey çıkarım nedir?",
+      "secenekler": {
+        "a": "Karakterin evinin dekorasyonunu çok beğendiği ve orada vakit geçirmekten keyif aldığı.",
+        "b": "Karakterin uzun süre dışarıda kalmaktan dolayı büyük bir yorgunluk hissettiği.",
+        "c": "Karakterin yaşadığı yerin ona geçmişteki acı veya özlem dolu anılarını hatırlattığı ve huzurla birlikte duygusal bir karmaşa yaşadığı."
+      },
+      "dogru": "c",
+      "median_time_s": 45,
+      "ipucu": "Sadece kurulan cümleye değil, karakterin beden diline ve ses tonuna dikkat edin.",
+      "id": "s08.turkce.u01.k05.orta.1",
+      "kaynak": "YZ taslağı (kazanım: T.D.8.7)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir öğretmen, sınıftaki gürültüden sonra 'Sınıfımız şu an kütüphaneden daha sessiz, teşekkür ederim.' demiştir. Öğretmenin bu sözüyle ilgili yapılabilecek en doğru çıkarım hangisidir?",
+      "secenekler": {
+        "a": "Öğretmen sınıfın şu an çok sessiz olduğunu belirtmek için gerçek bir karşılaştırma yapmaktadır.",
+        "b": "Öğretmen, sınıfın gürültülü olmasından duyduğu rahatsızlığı ironik bir dille ifade etmektedir.",
+        "c": "Öğretmen, sınıftaki öğrencilerin ders çalışmaya başladığını ve sessizliği sağladıklarını düşünmektedir."
+      },
+      "dogru": "b",
+      "median_time_s": 40,
+      "ipucu": "İroni (tersini söyleme) sanatı, söylenenin tam tersini kastetmek için kullanılır.",
+      "id": "s08.turkce.u01.k05.orta.2",
+      "kaynak": "YZ taslağı (kazanım: T.D.8.7)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir yazar, romanında karakteri anlatırken 'Her sabah aynadaki aksine bakarken gözlerini kaçırıyor ve hızlıca giyinip evden çıkıyordu.' ifadesini kullanıyor. Bu anlatımın alt metninde karakterle ilgili hangi çıkarıma ulaşılabilir?",
+      "secenekler": {
+        "a": "Karakterin kendisiyle barışık olmadığı veya kendi geçmişinden/yaptıklarından utandığı.",
+        "b": "Karakterin işe geç kalma korkusuyla yaşadığı ve zamanı yetiştiremediği.",
+        "c": "Karakterin evinde ayna olmadığını ve bu yüzden kendine bakamadığı."
+      },
+      "dogru": "a",
+      "median_time_s": 50,
+      "ipucu": "Aynadan kaçınmak, kişinin kendi gerçeğiyle yüzleşmek istememesinin bir sembolü olabilir.",
+      "id": "s08.turkce.u01.k05.orta.3",
+      "kaynak": "YZ taslağı (kazanım: T.D.8.7)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Üst düzey çıkarım yapabilmek için dinlediğimiz metinde aşağıdakilerden hangisini göz önünde bulundurmamız gerekir?",
+      "secenekler": {
+        "a": "Metindeki tüm kelimeleri ezberlememiz.",
+        "b": "Söylenenlerin arkasındaki gizli anlamı ve bağlamı.",
+        "c": "Sadece konuşmanın süresini ölçmemiz."
+      },
+      "dogru": "b",
+      "median_time_s": 20,
+      "ipucu": "Yüzeyde olanın ötesine bakmayı hatırlayın.",
+      "id": "s08.turkce.u01.k05.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: T.D.8.7)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Aşağıdaki ifadelerden hangisi, 'derin anlam' kavramını en iyi açıklar?",
+      "secenekler": {
+        "a": "Bir sözün sözlükteki ilk ve en yaygın anlamıdır.",
+        "b": "Cümlenin içinde geçen terimlerin toplamıdır.",
+        "c": "Doğrudan söylenmeyen ancak bağlamdan anlaşılan gizli iletidir."
+      },
+      "dogru": "c",
+      "median_time_s": 20,
+      "ipucu": "Satır aralarına bakmak, derin anlamı keşfetmektir.",
+      "id": "s08.turkce.u01.k05.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: T.D.8.7)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.turkce.u01.k05",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:22:04.916342+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: T.D.8.7)",
+  "video": null
+}

@@ -1,0 +1,84 @@
+{
+  "ozet": "Aile yaşamı ve ev hayatı, bireylerin birbirleriyle olan etkileşimlerini, sorumluluklarını ve yaşadıkları alanların düzenini kapsayan temel bir sosyal yapıdır. Bu ünitede, aile içi görev paylaşımı, evdeki kurallar ve farklı yaşam alanlarının özellikleri gibi konular üzerinde durulmaktadır. Örneğin; akşam yemeğini hazırlamak veya odasını düzenli tutmak, aile içindeki uyumu artıran önemli sorumluluklardır. Farklı ev tipleri ve yaşam stilleri, insanların ihtiyaçlarına göre çeşitlilik gösterir. Bu konuda yapılan en yaygın hata, ev işlerinin sadece bir kişiye ait olduğu düşüncesidir. Oysa sağlıklı bir aile ortamı için her birey, yaşına uygun olarak evdeki görevleri paylaşmalıdır. İyi bir iletişim, aile içindeki problemleri çözmenin anahtarıdır.",
+  "sorular": [
+    {
+      "soru": "Ayşe ve annesi ev işlerini paylaşmak için bir liste hazırlamışlardır. Ayşe, 'I always wash the dishes and take out the trash, but my brother never helps,' demektedir. Buna göre, aile içindeki bu durum hakkında ne söylenebilir?",
+      "secenekler": {
+        "a": "Ayşe tüm işleri tek başına yapmaktan memnundur.",
+        "b": "Ailede görev dağılımı konusunda bir adaletsizlik yaşanmaktadır.",
+        "c": "Ayşe'nin kardeşi evin tüm temizlik sorumluluğunu üstlenmiştir."
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Ayşe'nin 'asla yardım etmiyor' ifadesi sorunu vurgular.",
+      "id": "s08.ingilizce.u04.k21.orta.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.4.S3)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Ali, 'We live in a detached house with a big garden, so I can play football whenever I want,' demiştir. Veli ise 'I live in a flat on the fifth floor, so I cannot play in the garden,' cevabını vermiştir. İki öğrencinin yaşam tarzları arasındaki farkın temel sebebi nedir?",
+      "secenekler": {
+        "a": "Kullandıkları ev tiplerinin farklı olması.",
+        "b": "İkisinin de futbol oynamayı çok sevmesi.",
+        "c": "Evlerinin konumunun aile kurallarına göre değişmesi."
+      },
+      "dogru": "a",
+      "median_time_s": 40,
+      "ipucu": "Detached house ve flat kelimeleri ev tiplerini tanımlar.",
+      "id": "s08.ingilizce.u04.k21.orta.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.4.S3)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir aile toplantısında anne şöyle demiştir: 'To keep our home tidy, we must all follow the rules like making our beds every morning.' Bu durumda, aile üyelerinin ortak hedefi aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "a": "Sadece annenin yatağını düzenli tutmak.",
+        "b": "Evi temiz ve düzenli bir şekilde korumak.",
+        "c": "Sadece hafta sonları ev temizliği yapmak."
+      },
+      "dogru": "b",
+      "median_time_s": 35,
+      "ipucu": "Tidy (düzenli) ve rules (kurallar) kelimelerine dikkat edin.",
+      "id": "s08.ingilizce.u04.k21.orta.3",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.4.S3)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Evde çöpleri dışarı çıkarma eylemi İngilizcede hangi ifade ile karşılanır?",
+      "secenekler": {
+        "a": "Taking out the trash",
+        "b": "Setting the table",
+        "c": "Making the bed"
+      },
+      "dogru": "a",
+      "median_time_s": 20,
+      "ipucu": "Trash çöp demektir.",
+      "id": "s08.ingilizce.u04.k21.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.4.S3)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Aşağıdaki kelimelerden hangisi bir 'ev tipi'ni ifade eder?",
+      "secenekler": {
+        "a": "Homework",
+        "b": "Detached house",
+        "c": "Brother"
+      },
+      "dogru": "b",
+      "median_time_s": 15,
+      "ipucu": "Detached house müstakil ev demektir.",
+      "id": "s08.ingilizce.u04.k21.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.4.S3)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.ingilizce.u04.k21",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:00:14.416377+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: ENG.8.4.S3)",
+  "video": null
+}

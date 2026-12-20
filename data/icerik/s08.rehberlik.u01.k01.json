@@ -1,0 +1,84 @@
+{
+  "ozet": "Öz bakım becerileri, bireyin kendi sağlığını, temizliğini ve günlük ihtiyaçlarını başkasına ihtiyaç duymadan yönetebilmesi sürecidir. Bu süreç, kişisel hijyeni sağlamanın yanı sıra düzenli uyku, dengeli beslenme ve kişisel görünümü koruma gibi rutinleri de kapsar. Örneğin, her sabah dişlerini fırçalamak, okul kıyafetlerini kendin hazırlamak veya çalışma masanı düzenli tutmak birer öz bakım adımıdır. Bu beceriler, zamanla alışkanlık haline gelerek bireyin öz güvenini ve bağımsızlığını artırır. Ancak, öz bakımı sadece dış görünüşü düzeltmekten ibaret sanmak yaygın bir hatadır. Gerçek öz bakım, zihinsel ve fiziksel sağlığımızı koruyacak alışkanlıkları istikrarlı bir şekilde uygulamayı gerektirir. Ergenlik döneminde bu becerileri güçlendirmek, yetişkinlik hayatındaki sorumluluklara uyum sağlamanı kolaylaştırır.",
+  "sorular": [
+    {
+      "soru": "Sınav döneminde stresli hisseden bir öğrenci, hem uyku saatlerini düzenli tutmak hem de günlük kişisel temizlik rutinlerini ihmal etmemek için bir plan yapar. Bu öğrencinin davranışı ile ilgili hangisi söylenebilir?",
+      "secenekler": {
+        "a": "Sadece başkalarının önerilerine uyarak hareket etmiştir.",
+        "b": "Bireysel sorumluluk alarak öz bakım becerilerini yönetmiştir.",
+        "c": "Sınav başarısı için öz bakımdan vazgeçmenin doğru olduğunu savunmuştur."
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Öğrencinin kendi ihtiyaçlarını planlı bir şekilde karşılaması bağımsız bir davranıştır.",
+      "id": "s08.rehberlik.u01.k01.orta.1",
+      "kaynak": "YZ taslağı (kazanım: kod yok)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir arkadaşınızın okulda kişisel temizlik konusunda zorlandığını fark ettiniz. Bu durumu düzeltmesi için ona nasıl bir yaklaşım sergilemek, öz bakım bilincini artırmaya daha yardımcı olur?",
+      "secenekler": {
+        "a": "Onu herkesin içinde sert bir dille uyarmak.",
+        "b": "Kendi öz bakım rutinlerinizden bahsederek onu teşvik etmek.",
+        "c": "Konuyu görmezden gelerek arkadaşlığı bitirmek."
+      },
+      "dogru": "b",
+      "median_time_s": 40,
+      "ipucu": "Empati ve destekleyici bir yaklaşım, kişisel gelişim süreçlerinde daha etkilidir.",
+      "id": "s08.rehberlik.u01.k01.orta.2",
+      "kaynak": "YZ taslağı (kazanım: kod yok)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Haftalık bir çalışma planı oluşturan Ayşe, planına her gün mutlaka dinlenmeye, sağlıklı beslenmeye ve düzenli kişisel bakıma zaman ayırıyor. Ayşe'nin bu tutumu ile ilgili hangi yorum doğrudur?",
+      "secenekler": {
+        "a": "Kişisel bakımın fiziksel ve zihinsel sağlıkla bağlantısını anlamıştır.",
+        "b": "Sadece akademik başarıya odaklanarak diğer ihtiyaçlarını ertelemiştir.",
+        "c": "Öz bakımın bir zaman kaybı olduğunu düşünmektedir."
+      },
+      "dogru": "a",
+      "median_time_s": 50,
+      "ipucu": "Düzenli bir yaşam tarzı, öz bakımın genel sağlığa etkisini fark etmekle başlar.",
+      "id": "s08.rehberlik.u01.k01.orta.3",
+      "kaynak": "YZ taslağı (kazanım: kod yok)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Aşağıdakilerden hangisi doğrudan bir öz bakım becerisi örneğidir?",
+      "secenekler": {
+        "a": "Arkadaşlarla oyun oynamak.",
+        "b": "Düzenli olarak el ve yüz temizliği yapmak.",
+        "c": "Derste not tutmak."
+      },
+      "dogru": "b",
+      "median_time_s": 15,
+      "ipucu": "Öz bakım, temel hijyen ihtiyaçlarının karşılanmasını içerir.",
+      "id": "s08.rehberlik.u01.k01.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: kod yok)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Kişisel bakımına dikkat eden bir genç, günlük alışkanlıkları konusunda nasıl davranmalıdır?",
+      "secenekler": {
+        "a": "Temizlik rutinlerini sadece özel günlerde yapmalıdır.",
+        "b": "Kişisel temizlik ve düzen alışkanlıklarını her gün uygulamalıdır.",
+        "c": "Bakım sorumluluğunu tamamen ailesine bırakmalıdır."
+      },
+      "dogru": "b",
+      "median_time_s": 20,
+      "ipucu": "Öz bakım süreklilik gerektiren bir eylemdir.",
+      "id": "s08.rehberlik.u01.k01.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: kod yok)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.rehberlik.u01.k01",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:16:12.682379+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: kod yok)",
+  "video": null
+}

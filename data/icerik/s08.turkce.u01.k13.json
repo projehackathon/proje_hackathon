@@ -1,0 +1,84 @@
+{
+  "ozet": "Görsel okuma, bir resim, fotoğraf veya grafik üzerindeki renk, şekil ve simgelerin bize verdiği mesajları anlamlandırma sürecidir. Örneğin, bir parkın girişinde yer alan üzerinde kırmızı bir çizgi bulunan köpek görseli, o alana evcil hayvan girişinin yasak olduğunu anlatır. Görsellerdeki anlamı doğru çözebilmek için sadece resme değil, arka plandaki detaylara ve renklerin temsil ettiği duygulara da odaklanmak gerekir. Sıkça yapılan bir yanlış ise görseli sadece yüzeysel bir betimleme olarak görüp, resmin iletmek istediği derin anlamı veya uyarıyı göz ardı etmektir. Etkili bir okuma için görselin hangi amaçla hazırlandığını sormak gerekir. Bu beceri, günlük hayatta tabelaları, reklamları ve infografikleri daha doğru yorumlamamıza yardımcı olur.",
+  "sorular": [
+    {
+      "soru": "Bir okul panosunda yer alan, dünya üzerinde eriyen bir buz kütlesi üzerinde duran kutup ayısı görseli ve altında 'Geleceğimiz Erimesin' ifadesi yer almaktadır. Bu görselin temel amacı nedir?",
+      "secenekler": {
+        "a": "Kutup ayılarının yaşam alanlarını tanıtmak",
+        "b": "İklim değişikliği konusunda farkındalık oluşturmak",
+        "c": "Buzulların fiziksel özelliklerini öğretmek"
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Görseldeki erime ve metindeki 'geleceğimiz' ifadesi çevre sorunlarına işaret eder.",
+      "id": "s08.turkce.u01.k13.orta.1",
+      "kaynak": "YZ taslağı (kazanım: T.O.8.6)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir trafik tabelasında bisiklet figürünün üzerinde kırmızı bir daire ve çapraz çizgi bulunmaktadır. Bu görseli gören bir sürücü veya yaya neyi anlamalıdır?",
+      "secenekler": {
+        "a": "Bisiklet yolunun başlangıcı",
+        "b": "Bisiklet sürmenin zorunlu olduğu alan",
+        "c": "Bisiklet girişinin yasak olduğu alan"
+      },
+      "dogru": "c",
+      "median_time_s": 30,
+      "ipucu": "Kırmızı daire içindeki çapraz çizgi genellikle kısıtlama veya yasaklama bildirir.",
+      "id": "s08.turkce.u01.k13.orta.2",
+      "kaynak": "YZ taslağı (kazanım: T.O.8.6)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir reklam afişinde mutlu bir ailenin sağlıklı sebze ve meyvelerle dolu bir masada yemek yediği görülmektedir. Afişin alt köşesinde ise yerel bir pazarın logosu vardır. Bu görsel iletide vurgulanan ana düşünce nedir?",
+      "secenekler": {
+        "a": "Sağlıklı beslenmenin aile bağlarını güçlendirdiği",
+        "b": "Yerel pazarlardan taze ve sağlıklı gıdalara ulaşılabileceği",
+        "c": "Sebze yemenin aile içi tartışmaları bitireceği"
+      },
+      "dogru": "b",
+      "median_time_s": 50,
+      "ipucu": "Logo, ürünün veya hizmetin kaynağına işaret eden önemli bir detaydır.",
+      "id": "s08.turkce.u01.k13.orta.3",
+      "kaynak": "YZ taslağı (kazanım: T.O.8.6)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Bir kapı üzerinde üzerinde el figürü olan ve 'Çekiniz' yazan bir görsel bulunmaktadır. Bu görsel neyi ifade eder?",
+      "secenekler": {
+        "a": "Kapının itilerek açılması gerektiğini",
+        "b": "Kapının kendinize doğru çekilerek açılması gerektiğini",
+        "c": "Kapının kilitli olduğunu"
+      },
+      "dogru": "b",
+      "median_time_s": 15,
+      "ipucu": "Görseldeki el figürü hareketin yönünü gösterir.",
+      "id": "s08.turkce.u01.k13.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: T.O.8.6)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Bir parkta yer alan çöp kutusuna çöp atan bir insan silüeti görseli neyi temsil eder?",
+      "secenekler": {
+        "a": "Çöplerin kutuya atılması gerektiğini",
+        "b": "Çöp kutusunun tasarımını",
+        "c": "Parkın ne kadar büyük olduğunu"
+      },
+      "dogru": "a",
+      "median_time_s": 15,
+      "ipucu": "Görsel, çevre temizliği konusunda bir talimat niteliğindedir.",
+      "id": "s08.turkce.u01.k13.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: T.O.8.6)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.turkce.u01.k13",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:22:16.945098+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: T.O.8.6)",
+  "video": null
+}

@@ -1,0 +1,84 @@
+{
+  "ozet": "Bağlantı ifadeleri, cümleleri anlam akışına göre birbirine bağlayarak düşüncelerimizi daha anlaşılır kılan kelime gruplarıdır. Bu ifadeler; 'çünkü', 'ama', 'fakat', 'bu yüzden', 'oysaki' gibi örneklerle cümle içindeki neden-sonuç veya karşıtlık ilişkilerini kurmamıza yarar. Örneğin, 'Dışarı çıkmak istiyordum fakat hava çok yağmurluydu' cümlesinde 'fakat' kelimesi zıt iki durumu birleştirir. Birçok öğrenci bu ifadeleri kullanırken cümlenin mantık akışını göz ardı ederek yanlış bağlaç seçimi yapmaktadır. Örneğin, olumlu bir durumun arkasından olumsuz bir bağlaç getirmek anlatım bozukluğuna neden olur. Bu nedenle cümledeki anlam ilişkisini doğru analiz etmek çok önemlidir. Bağlantı ifadelerini doğru seçmek, hem yazılı hem de sözlü anlatımda başarımızı artırır.",
+  "sorular": [
+    {
+      "soru": "Ders çalışmayı çok istiyordu _____ bir türlü odaklanamıyordu. Bu cümlede boş bırakılan yere aşağıdakilerden hangisi getirilirse cümlenin anlamı 'beklenmedik durum' ifadesiyle tamamlanır?",
+      "secenekler": {
+        "a": "çünkü",
+        "b": "oysaki",
+        "c": "ve"
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "İsteğin gerçekleşmemesi bir zıtlık veya hayal kırıklığı belirtir.",
+      "id": "s08.turkce.u06.k26.orta.1",
+      "kaynak": "YZ taslağı (kazanım: T.Y.8.19)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bugün okula yürüyerek gittim _____ yollar oldukça kalabalıktı. Bu cümlede boşluğa gelecek ifadeyle ilgili aşağıdakilerden hangisi söylenebilir?",
+      "secenekler": {
+        "a": "Neden-sonuç ilişkisi kuran bir bağlaç gelmelidir.",
+        "b": "Düşüncenin yönünü değiştiren bir ifade gelmelidir.",
+        "c": "Cümleye örnekleme anlamı katan bir kelime gelmelidir."
+      },
+      "dogru": "b",
+      "median_time_s": 50,
+      "ipucu": "Yürümek ile kalabalık yol arasında bir çelişki veya zorluk durumu vardır.",
+      "id": "s08.turkce.u06.k26.orta.2",
+      "kaynak": "YZ taslağı (kazanım: T.Y.8.19)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Projesini zamanında bitirmişti _____ öğretmeni ondan bazı eklemeler yapmasını istedi. Boşluğa gelecek ifade hakkında hangisi doğrudur?",
+      "secenekler": {
+        "a": "Cümledeki işin tamamlanmadığını belirtir.",
+        "b": "İki durumu birbirine bağlayarak karşıtlık yaratır.",
+        "c": "İkinci cümlenin birincinin nedeni olduğunu gösterir."
+      },
+      "dogru": "b",
+      "median_time_s": 55,
+      "ipucu": "Bitirilmiş bir işe rağmen ek istenmesi durumunda 'ama' veya 'fakat' kullanılır.",
+      "id": "s08.turkce.u06.k26.orta.3",
+      "kaynak": "YZ taslağı (kazanım: T.Y.8.19)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Aşağıdaki cümlelerin hangisinde 'çünkü' bağlantı ifadesi doğru kullanılmıştır?",
+      "secenekler": {
+        "a": "Çünkü ödevimi bitirdim, oyun oynayabilirim.",
+        "b": "Dışarı çıkamadım çünkü çok yağmur yağıyordu.",
+        "c": "Çünkü erken kalktım, yorgunum."
+      },
+      "dogru": "b",
+      "median_time_s": 30,
+      "ipucu": "Çünkü bağlacı genellikle bir yargının gerekçesini anlatmak için ortada kullanılır.",
+      "id": "s08.turkce.u06.k26.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: T.Y.8.19)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Aşağıdaki ifadelerden hangisi cümleye 'karşıtlık' anlamı katar?",
+      "secenekler": {
+        "a": "Ancak",
+        "b": "Bu yüzden",
+        "c": "Ayrıca"
+      },
+      "dogru": "a",
+      "median_time_s": 25,
+      "ipucu": "Bir şeyin tam tersini ifade eden bağlacı bulun.",
+      "id": "s08.turkce.u06.k26.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: T.Y.8.19)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.turkce.u06.k26",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:40:04.733273+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: T.Y.8.19)",
+  "video": null
+}

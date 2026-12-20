@@ -1,0 +1,84 @@
+{
+  "ozet": "Stres, hayatımızdaki zorlayıcı durumlara karşı bedenimizin ve zihnimizin verdiği doğal bir tepkidir. Örneğin, yaklaşan bir matematik sınavı öncesinde heyecanlanıp avuç içlerinizin terlemesi, vücudunuzun bu zorluğa hazırlandığını gösteren tipik bir stres belirtisidir. Stresle başa çıkmak için derin nefes egzersizleri yapmak, sevilen bir hobiyle uğraşmak veya planlı çalışmak gibi sağlıklı yöntemler kullanılabilir. Pek çok öğrenci stres anında sadece sorun üzerine odaklanarak durumu daha da büyütme hatasına düşer. Oysa duygularımızı fark edip onları yönetmeye çalışmak stresi azaltmanın anahtarıdır. Unutmayın ki stres, yönetilebilir bir duygudur.",
+  "sorular": [
+    {
+      "soru": "Sınav haftasında çok fazla ders yükü altında olduğunu hisseden Ayşe, önce en zorlandığı konuyu çalışmaya başlayıp sıkılınca bırakıyor ve ardından diğer derslere de odaklanamıyor. Ayşe'nin stresini yönetmek için aşağıdaki yöntemlerden hangisini kullanması daha uygundur?",
+      "secenekler": {
+        "a": "En zor konuyu sürekli çalışarak zihnini yormak",
+        "b": "Dersleri küçük parçalara bölüp planlı bir şekilde çalışmak",
+        "c": "Hiç çalışmayıp sadece sınavın geçmesini beklemek"
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Zaman yönetimi ve parçalara bölme stratejisi belirsizliği azaltır.",
+      "id": "s08.rehberlik.u01.k03.orta.1",
+      "kaynak": "YZ taslağı (kazanım: kod yok)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir sunum yapmadan önce titrediğini fark eden bir öğrenci, stresiyle baş etmek için sadece 'heyecanlanmamalıyım' diye düşünmektedir. Öğrencinin bu yaklaşımı neden yetersiz kalabilir?",
+      "secenekler": {
+        "a": "Duyguları yok saymak, bedensel tepkileri durdurmadığı için stresi yönetmeyi zorlaştırır",
+        "b": "Sunumdan tamamen vazgeçmesi gerektiği için",
+        "c": "Sadece başkalarını dinlemesi gerektiği için"
+      },
+      "dogru": "a",
+      "median_time_s": 50,
+      "ipucu": "Duyguları bastırmak yerine onları tanımak ve nefes gibi yöntemlerle sakinleşmek gerekir.",
+      "id": "s08.rehberlik.u01.k03.orta.2",
+      "kaynak": "YZ taslağı (kazanım: kod yok)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Arkadaşlarıyla olan bir tartışmadan sonra yoğun stres yaşayan Kerem, o an ortamdan uzaklaşarak derin nefes alıp sakinleşmeyi seçmiştir. Kerem'in bu davranışı ile ilgili hangisi söylenebilir?",
+      "secenekler": {
+        "a": "Tartışmadan kaçtığı için hatalı bir yöntem izlemiştir",
+        "b": "Öfkesini bastırdığı için zararlıdır",
+        "c": "Bedensel gevşeme sağlayarak mantıklı düşünmesine yardımcı olmuştur"
+      },
+      "dogru": "c",
+      "median_time_s": 40,
+      "ipucu": "Sakinleşmek, olaylara daha objektif bakmanızı sağlar.",
+      "id": "s08.rehberlik.u01.k03.orta.3",
+      "kaynak": "YZ taslağı (kazanım: kod yok)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Stresli bir durumla karşılaşıldığında aşağıdakilerden hangisi sağlıklı bir baş etme yöntemidir?",
+      "secenekler": {
+        "a": "Düzenli nefes egzersizleri yapmak",
+        "b": "Sorunu kimseyle konuşmadan içine atmak",
+        "c": "Başkalarına karşı kaba davranmak"
+      },
+      "dogru": "a",
+      "median_time_s": 20,
+      "ipucu": "Nefes egzersizi bedeni rahatlatır.",
+      "id": "s08.rehberlik.u01.k03.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: kod yok)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Aşağıdaki durumlardan hangisi vücudun stres tepkilerinden biridir?",
+      "secenekler": {
+        "a": "Kalp atışının hızlanması",
+        "b": "Çok mutlu hissetmek",
+        "c": "Yemek yeme isteğinin artması"
+      },
+      "dogru": "a",
+      "median_time_s": 20,
+      "ipucu": "Stres, vücudu bir mücadeleye hazırlar.",
+      "id": "s08.rehberlik.u01.k03.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: kod yok)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.rehberlik.u01.k03",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:16:17.203583+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: kod yok)",
+  "video": null
+}

@@ -1,0 +1,84 @@
+{
+  "ozet": "Bilgilendirici metin yapısı, yazarın okuyucuya sunduğu bilgileri düzenli ve anlaşılır kılmak için kullandığı kurgusal bir iskelettir. Bu yapılar; neden-sonuç, karşılaştırma, tanımlama ve sıralama gibi farklı biçimlerde karşımıza çıkar. Örneğin, bir metinde küresel ısınmanın nedenleri anlatılıyorsa, burada 'neden-sonuç' yapısı baskındır ve önemli bilgi genellikle sonuç kısmında gizlidir. Bu çözümleme sayesinde metnin ana fikrine ve temel ayrıntılara kolayca ulaşırız. Okuyucuların yaptığı en yaygın hata ise metindeki her cümleyi aynı önem derecesinde tutarak anahtar noktaları gözden kaçırmaktır. Oysa metin yapısını kavramak, yazarın bize hangi bilgiyi 'neden' önemsediğini anlamamızı sağlar. İyi bir okuyucu, metnin mimarisini keşfederek yazarın vermek istediği asıl mesajı hızla seçebilir.",
+  "sorular": [
+    {
+      "soru": "Bir bilim dergisinde yer alan metinde, yenilenebilir enerji kaynakları ile fosil yakıtların çevre üzerindeki etkileri tek tek incelenip aralarındaki farklar belirtilmiştir. Bu metnin yapısı hakkında ne söylenebilir?",
+      "secenekler": {
+        "a": "Neden-sonuç yapısı kullanılarak sorunlar sıralanmıştır.",
+        "b": "Karşılaştırma yapısı ile veriler arasındaki farklar vurgulanmıştır.",
+        "c": "Sıralama yapısı ile kronolojik bir akış sağlanmıştır."
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Metinde iki farklı kavramın etkileri arasında farklar ifade ediliyorsa bu karşılaştırmadır.",
+      "id": "s08.turkce.u06.k13.orta.1",
+      "kaynak": "YZ taslağı (kazanım: T.O.8.13)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir metinde 'Bu sebeple ormanlar azalmaktadır' ifadesi geçiyorsa, bu metnin yapısından hareketle hangi bilgiye ulaşmaya çalışmalıyız?",
+      "secenekler": {
+        "a": "Ormanların azalmasına yol açan önceki eylemlere.",
+        "b": "Ormanların gelecekte ne kadar çoğalacağına.",
+        "c": "Ormanları korumak için neler yapılması gerektiğine."
+      },
+      "dogru": "a",
+      "median_time_s": 50,
+      "ipucu": "'Bu sebeple' ifadesinden önce anlatılan durum, sonucu doğuran nedendir.",
+      "id": "s08.turkce.u06.k13.orta.2",
+      "kaynak": "YZ taslağı (kazanım: T.O.8.13)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Okul bahçesini düzenleme süreci anlatılırken önce fidanların seçimi, sonra çukurların açılması ve en son fidanların dikilmesi anlatılmıştır. Yazarın bu metin yapısını tercih etme nedeni nedir?",
+      "secenekler": {
+        "a": "Olaylar arasında bir zıtlık oluşturmak.",
+        "b": "Bir işlemin aşamalarını mantıksal bir sırayla aktarmak.",
+        "c": "En önemli bilgiyi metnin girişinde sunmak."
+      },
+      "dogru": "b",
+      "median_time_s": 40,
+      "ipucu": "Süreçler basamak basamak anlatılıyorsa bu sıralama yapısıdır.",
+      "id": "s08.turkce.u06.k13.orta.3",
+      "kaynak": "YZ taslağı (kazanım: T.O.8.13)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Metindeki bilgilerin önemini anlamak için kullanılan, yazarın metni kurarken izlediği yönteme ne ad verilir?",
+      "secenekler": {
+        "a": "Metin yapısı",
+        "b": "Anlatım biçimi",
+        "c": "Bakış açısı"
+      },
+      "dogru": "a",
+      "median_time_s": 20,
+      "ipucu": "Metnin iskeletini oluşturan düzene ne denir?",
+      "id": "s08.turkce.u06.k13.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: T.O.8.13)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Eğer bir metin 'birinci adım, ikinci adım ve sonuç olarak' şeklinde ilerliyorsa hangi yapı kullanılmıştır?",
+      "secenekler": {
+        "a": "Karşılaştırma",
+        "b": "Sıralama",
+        "c": "Tanımlama"
+      },
+      "dogru": "b",
+      "median_time_s": 25,
+      "ipucu": "Adımların belirtildiği düzen bir süreç akışıdır.",
+      "id": "s08.turkce.u06.k13.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: T.O.8.13)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.turkce.u06.k13",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:38:17.770833+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: T.O.8.13)",
+  "video": null
+}

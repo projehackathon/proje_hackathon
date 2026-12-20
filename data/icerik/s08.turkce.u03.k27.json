@@ -1,0 +1,84 @@
+{
+  "ozet": "Düşünceyi geliştirme yolları, bir yazarın savunduğu düşünceyi okuyucuya kanıtlamak veya zihinde daha canlı kılmak için başvurduğu tekniklerdir. Tanımlama, karşılaştırma, örnekleme, tanık gösterme, benzetme ve sayısal verilerden yararlanma gibi türleri vardır. Örneğin, 'doğa bir ressam gibidir' cümlesinde benzetme yaparak doğanın sanatsal yönü vurgulanmıştır. Sık yapılan bir yanlış ise, düşünceyi geliştirme yolları ile anlatım biçimlerini birbirine karıştırmaktır. Anlatım biçimleri metnin genel yapısını belirlerken, geliştirme yolları anlatılan düşünceyi desteklemek için başvurulan araçlardır. Bu yolları metne doğru yerleştirmek, yazının inandırıcılığını ve etkileyiciliğini artırır. Etkili bir metin oluşturmak için bu araçları dengeli bir şekilde kullanmalıyız.",
+  "sorular": [
+    {
+      "soru": "Bir doğa yürüyüşçüsü, 'Şehirdeki beton binalar insanı bunaltırken, ormandaki ağaçların kucaklayıcı sessizliği ruhu dinlendirir' dediğinde hangi düşünceyi geliştirme yolunu ağırlıklı olarak kullanmıştır?",
+      "secenekler": {
+        "a": "Tanımlama",
+        "b": "Karşılaştırma",
+        "c": "Sayısal verilerden yararlanma"
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "İki farklı mekanın etkileri kıyaslanmıştır.",
+      "id": "s08.turkce.u03.k27.orta.1",
+      "kaynak": "YZ taslağı (kazanım: T.Y.8.15)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Metin yazarken 'tanık gösterme' yöntemini kullanmak isteyen bir öğrenci, düşüncesini desteklemek için aşağıdakilerden hangisini yapmalıdır?",
+      "secenekler": {
+        "a": "Konuyla ilgili uzman bir kişinin sözüne yer vermelidir.",
+        "b": "İki farklı doğa olayını birbiriyle kıyaslamalıdır.",
+        "c": "Doğadaki bir varlığı başka bir varlığa benzetmelidir."
+      },
+      "dogru": "a",
+      "median_time_s": 40,
+      "ipucu": "Tanık göstermede genellikle bir otoritenin görüşüne başvurulur.",
+      "id": "s08.turkce.u03.k27.orta.2",
+      "kaynak": "YZ taslağı (kazanım: T.Y.8.15)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Yazar, 'Doğa, tıpkı sayfaları hiç bitmeyen dev bir kitap gibidir; her ağaç bir cümle, her çiçek ise bir kelime saklar içinde' derken hangi yönteme başvurmuştur?",
+      "secenekler": {
+        "a": "Tanımlama",
+        "b": "Benzetme",
+        "c": "Sayısal verilerden yararlanma"
+      },
+      "dogru": "b",
+      "median_time_s": 35,
+      "ipucu": "Doğa ile kitap arasında bir benzerlik kurulmuştur.",
+      "id": "s08.turkce.u03.k27.orta.3",
+      "kaynak": "YZ taslağı (kazanım: T.Y.8.15)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Bir kavramın 'nedir?' sorusuna cevap verecek şekilde açıklanmasına ne ad verilir?",
+      "secenekler": {
+        "a": "Tanımlama",
+        "b": "Örnekleme",
+        "c": "Benzetme"
+      },
+      "dogru": "a",
+      "median_time_s": 20,
+      "ipucu": "Tanım, bir şeyin kim olduğunu veya ne olduğunu belirtir.",
+      "id": "s08.turkce.u03.k27.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: T.Y.8.15)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Aşağıdakilerden hangisi düşünceyi geliştirme yollarından biridir?",
+      "secenekler": {
+        "a": "Öyküleme",
+        "b": "Betimleme",
+        "c": "Karşılaştırma"
+      },
+      "dogru": "c",
+      "median_time_s": 20,
+      "ipucu": "Diğer ikisi anlatım biçimidir.",
+      "id": "s08.turkce.u03.k27.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: T.Y.8.15)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.turkce.u03.k27",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:30:11.878120+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: T.Y.8.15)",
+  "video": null
+}

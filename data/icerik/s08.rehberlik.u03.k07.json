@@ -1,0 +1,84 @@
+{
+  "ozet": "Bellek, bilgiyi zihnimizde saklama ve gerektiğinde geri çağırma yeteneğidir. Bilgiyi kalıcı hale getirmek için gruplandırma, görselleştirme ve düzenli tekrar gibi stratejiler kullanmak öğrenme sürecini oldukça kolaylaştırır. Örneğin, karışık bir alışveriş listesini ezberlemek yerine ürünleri sebze ve meyve gibi kategorilere ayırmak bilgiyi zihinde tutmayı sağlar. Bunun aksine sadece metni defalarca okumak, bilginin uzun süreli belleğe geçişini zorlaştıran sık yapılan bir hatadır. Etkili bir çalışma stratejisiyle hem akademik başarını artırabilir hem de zihnini daha verimli kullanabilirsin. Unutma, zihnimiz bir kas gibidir ve doğru yöntemlerle alıştırma yapıldığında kapasitesi her zaman gelişebilir.",
+  "sorular": [
+    {
+      "soru": "Bir öğrenci, tarih dersindeki savaş tarihlerini ezberlerken olaylar ile yaşandığı yerleri zihninde canlandırarak bir hikayeye dönüştürüyor. Bu öğrencinin hangi bellek stratejisini kullandığı söylenebilir?",
+      "secenekler": {
+        "a": "Görselleştirme ve ilişkilendirme",
+        "b": "Sadece sesli tekrar yapma",
+        "c": "Sürekli aynı metni okuma"
+      },
+      "dogru": "a",
+      "median_time_s": 45,
+      "ipucu": "Bilgiyi hayal gücüyle somutlaştırmak hangi stratejiye girer?",
+      "id": "s08.rehberlik.u03.k07.orta.1",
+      "kaynak": "YZ taslağı (kazanım: kod yok)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Sınava hazırlanan Ayşe, öğrendiği fen bilgisi terimlerini birer karta yazıyor ve kartların arkasına tanımlarını ekleyerek kendine sorular soruyor. Ayşe'nin bu yöntemle aşağıdakilerden hangisini amaçladığı söylenebilir?",
+      "secenekler": {
+        "a": "Bilgiyi ezberlemeden görmezden gelmek",
+        "b": "Aktif hatırlama ile belleğini güçlendirmek",
+        "c": "Sadece görsel hafızasına odaklanmak"
+      },
+      "dogru": "b",
+      "median_time_s": 50,
+      "ipucu": "Kendi kendine soru sormak bilginin çağrılmasını kolaylaştırır.",
+      "id": "s08.rehberlik.u03.k07.orta.2",
+      "kaynak": "YZ taslağı (kazanım: kod yok)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Ali, uzun bir ders konusunu küçük parçalara bölerek her gün bir bölümü çalışıyor ve her çalışmanın sonunda kısa notlar alıyor. Bu yaklaşımın temel amacı aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "a": "Öğrenmeyi son ana bırakmak",
+        "b": "Bilgiyi bütünüyle ezberlemek",
+        "c": "Aralıklı tekrar ile kalıcı öğrenme sağlamak"
+      },
+      "dogru": "c",
+      "median_time_s": 40,
+      "ipucu": "Bilgiyi zamana yaymak unutmayı engeller.",
+      "id": "s08.rehberlik.u03.k07.orta.3",
+      "kaynak": "YZ taslağı (kazanım: kod yok)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Birbirinden farklı bilgileri, ortak özelliklerine göre sınıflandırmak hangi bellek stratejisidir?",
+      "secenekler": {
+        "a": "Gruplandırma",
+        "b": "Sessiz okuma",
+        "c": "Unutma"
+      },
+      "dogru": "a",
+      "median_time_s": 20,
+      "ipucu": "Benzer olanları bir araya getirmeyi düşün.",
+      "id": "s08.rehberlik.u03.k07.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: kod yok)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Aşağıdakilerden hangisi belleği güçlendirmek için kullanılan sağlıklı yöntemlerden biridir?",
+      "secenekler": {
+        "a": "Hiç mola vermeden saatlerce çalışmak",
+        "b": "Düzenli tekrar yapmak",
+        "c": "Sadece sınavdan bir gece önce çalışmak"
+      },
+      "dogru": "b",
+      "median_time_s": 25,
+      "ipucu": "Bilgiyi taze tutmak için ne yapmak gerekir?",
+      "id": "s08.rehberlik.u03.k07.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: kod yok)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.rehberlik.u03.k07",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:19:03.647605+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: kod yok)",
+  "video": null
+}

@@ -1,0 +1,84 @@
+{
+  "ozet": "Söz varlığını geliştirmek, bir dildeki kelimelerin anlam inceliklerini kavrayarak onları yerinde ve etkili kullanma becerisidir. Bu süreç, kelimelerin kökenlerini incelemeyi, eş anlamlılarını keşfetmeyi ve bağlam içindeki farklı kullanımlarını analiz etmeyi içerir. Örneğin, 'soğuk' kelimesini sadece hava durumu için değil, 'soğuk tavır' şeklinde bir insanın mesafeli tutumunu ifade etmek için de kullanmak söz varlığının zenginleştiğini gösterir. Birçok öğrenci, kelimelerin sözlük anlamını bilmenin yeterli olduğunu düşünerek yanılır; oysa kelimelerin yan ve mecaz anlamlarını fark etmek ifade gücünü asıl artıran unsurdur. Bolca nitelikli metin okumak ve karşılaşılan bilinmedik kelimelerin anlamlarını cümledeki yerine bakarak tahmin etmek bu gelişimi destekler. Günlük hayatta aynı kelimeyi sürekli tekrar etmek yerine, zihnimizdeki kelime hazinesini aktif kullanmak iletişimi çok daha keyifli hale getirir.",
+  "sorular": [
+    {
+      "soru": "Bir metinde 'sert' kelimesi kullanılmıştır. Ancak yazarın bu kelimeyi 'sert bakışlar' şeklinde ifade ettiği görülmektedir. Yazarın bu kullanımı için aşağıdakilerden hangisi söylenebilir?",
+      "secenekler": {
+        "a": "Kelimelerin temel anlamıyla kullanıldığını kanıtlar.",
+        "b": "Kelimelerin bağlama göre kazandığı yeni anlamların çözümlenmesi gerektiğini gösterir.",
+        "c": "Söz varlığının zenginleşmesi için teknik terimlere ağırlık verildiğini belirtir."
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Kelimenin cümlede nesnel mi yoksa öznel bir niteleme mi yaptığına odaklanın.",
+      "id": "s08.turkce.u01.k18.orta.1",
+      "kaynak": "YZ taslağı (kazanım: T.O.8.20)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Okuduğunuz bir metinde yazarın 'yeni başlayan' yerine 'toy' kelimesini tercih etmesi yazarın amacı hakkında neyi kanıtlar?",
+      "secenekler": {
+        "a": "Dildeki söz varlığını eş anlamlılar üzerinden çeşitlendirdiğini.",
+        "b": "Yazarın sadece bilinen kelimelerle sınırlı kaldığını.",
+        "c": "Metnin anlatımını karmaşık hale getirmek istediğini."
+      },
+      "dogru": "a",
+      "median_time_s": 40,
+      "ipucu": "Eş anlamlı kelimelerin metne kattığı renk ve ton farkına dikkat edin.",
+      "id": "s08.turkce.u01.k18.orta.2",
+      "kaynak": "YZ taslağı (kazanım: T.O.8.20)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir yazar, hikayesinde 'korktu' kelimesi yerine 'yüreği ağzına geldi' ifadesini kullanmıştır. Bu tercih metnin çözümlemesinde hangi sonuca ulaştırır?",
+      "secenekler": {
+        "a": "Deyimlerin söz varlığını zenginleştiren ögeler olduğu.",
+        "b": "Kelime tercihinin sadece metnin uzunluğunu artırdığı.",
+        "c": "Yazarın yanlış kelime seçimi yaptığını."
+      },
+      "dogru": "a",
+      "median_time_s": 35,
+      "ipucu": "Deyimler ve kalıplaşmış sözler anlatıma canlılık katar.",
+      "id": "s08.turkce.u01.k18.orta.3",
+      "kaynak": "YZ taslağı (kazanım: T.O.8.20)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Bir kelimenin cümlede kazandığı farklı anlamları bulmaya ne denir?",
+      "secenekler": {
+        "a": "Sözcük analizi (Çözümleme)",
+        "b": "Sadece imla kuralları",
+        "c": "Sözlük yazımı"
+      },
+      "dogru": "a",
+      "median_time_s": 20,
+      "ipucu": "Cümle içinde kelimenin neyi karşıladığını anlamaya çalışırız.",
+      "id": "s08.turkce.u01.k18.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: T.O.8.20)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Söz varlığını geliştirmek için aşağıdakilerden hangisi en etkili yöntemdir?",
+      "secenekler": {
+        "a": "Sadece resimlere bakmak",
+        "b": "Düzenli okuma yapmak ve kelimeleri incelemek",
+        "c": "Hiçbir şey yapmamak"
+      },
+      "dogru": "b",
+      "median_time_s": 15,
+      "ipucu": "Okumak zihni kelimelerle besler.",
+      "id": "s08.turkce.u01.k18.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: T.O.8.20)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.turkce.u01.k18",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:23:05.593515+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: T.O.8.20)",
+  "video": null
+}

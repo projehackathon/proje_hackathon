@@ -1,0 +1,84 @@
+{
+  "ozet": "Bilgilendirici metinlerde yazarın bilgileri aktarırken kullandığı sistematik düzene metin yapısı denir. Bu yapılar; neden-sonuç, karşılaştırma, tanımlama veya kronolojik sıralama gibi farklı biçimlerde karşımıza çıkar. Örneğin, çevre kirliliğini anlatan bir metinde, önce sorunun kaynağına (neden) değinilip ardından sonuçlarına odaklanılması tipik bir neden-sonuç yapısıdır. Metin yapısını fark etmek, okuduğumuz yazıda hangi bilgilerin temel, hangilerinin destekleyici olduğunu anlamamızı sağlar. Bir metni incelerken ana fikri destekleyen en önemli bilgileri belirlemek için bu kurguyu harita gibi kullanırız. Ancak en sık yapılan hata, metindeki tüm cümleleri aynı değerde kabul etmektir. Oysa yazar her cümleye değil, yapıdaki kilit noktalara odaklanmamızı bekler.",
+  "sorular": [
+    {
+      "soru": "Bir teknoloji dergisindeki metinde akıllı telefonların eski modellerle hız, pil ömrü ve ekran kalitesi bakımından kıyaslandığını görüyoruz. Yazarın bu metin yapısını kullanmasının temel amacı aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "a": "Akıllı telefonların tarihsel gelişimini bir sıraya dizmek",
+        "b": "Ürünler arasındaki farkları ortaya koyarak en iyi seçimi yapmayı kolaylaştırmak",
+        "c": "Yeni modellerin neden arızalandığını açıklamak"
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Kıyaslama yapısı genellikle benzer nesnelerin veya durumların özelliklerini belirlemek için kullanılır.",
+      "id": "s08.turkce.u06.k05.orta.1",
+      "kaynak": "YZ taslağı (kazanım: T.D.8.12)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir metinde 'Küresel ısınma nedeniyle buzullar eriyor, bu erime sonucunda deniz seviyeleri yükseliyor' denilmektedir. Bu metin yapısını çözümleyen bir öğrenci, aşağıdaki çıkarımlardan hangisine ulaşmalıdır?",
+      "secenekler": {
+        "a": "Küresel ısınmanın önlenmesi için buzulların korunması gerektiği",
+        "b": "Deniz seviyesinin yükselmesinin buzulların erimesine sebep olduğu",
+        "c": "Buzulların erimesinin, deniz seviyesindeki artışın doğrudan nedeni olduğu"
+      },
+      "dogru": "c",
+      "median_time_s": 50,
+      "ipucu": "Cümledeki 'nedeniyle' ve 'sonucunda' ifadelerine dikkat ederek neden ve sonuç ilişkisini belirle.",
+      "id": "s08.turkce.u06.k05.orta.2",
+      "kaynak": "YZ taslağı (kazanım: T.D.8.12)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir makalede 'Okumak, zihni geliştiren bir antrenmandır; spor ise vücudu güçlendiren bir etkinliktir.' cümlesi yer almaktadır. Yazarın bu karşılaştırma yapısı ile vurgulamak istediği ana fikir nedir?",
+      "secenekler": {
+        "a": "Okumanın spor yapmaktan daha zahmetli olduğu",
+        "b": "Okumanın ve sporun gelişim süreçleri açısından benzer işlevlere sahip olduğu",
+        "c": "Sadece sporun vücut sağlığı için önemli olduğu"
+      },
+      "dogru": "b",
+      "median_time_s": 40,
+      "ipucu": "Yazarın iki farklı eylemi, benzer bir amaçla (gelişim/güçlenme) bir araya getirdiğine dikkat et.",
+      "id": "s08.turkce.u06.k05.orta.3",
+      "kaynak": "YZ taslağı (kazanım: T.D.8.12)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Metin içerisindeki olayların oluş sırasına göre anlatıldığı metin yapısı hangisidir?",
+      "secenekler": {
+        "a": "Kronolojik yapı",
+        "b": "Karşılaştırma yapısı",
+        "c": "Tanımlama yapısı"
+      },
+      "dogru": "a",
+      "median_time_s": 20,
+      "ipucu": "Kronos kelimesi Yunancada zaman anlamına gelir.",
+      "id": "s08.turkce.u06.k05.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: T.D.8.12)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Bir kavramın ne olduğunu, özelliklerini belirten metin yapısı hangisidir?",
+      "secenekler": {
+        "a": "Neden-sonuç",
+        "b": "Tanımlama",
+        "c": "Örneklendirme"
+      },
+      "dogru": "b",
+      "median_time_s": 20,
+      "ipucu": "Bu metin yapısı genellikle '...nedir?' sorusuna cevap verir.",
+      "id": "s08.turkce.u06.k05.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: T.D.8.12)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.turkce.u06.k05",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:37:17.364564+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: T.D.8.12)",
+  "video": null
+}

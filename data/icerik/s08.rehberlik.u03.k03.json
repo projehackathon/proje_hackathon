@@ -1,0 +1,84 @@
+{
+  "ozet": "LGS, ortaokuldan mezun olan öğrencilerin hedefledikleri liselere yerleşebilmek için girdikleri merkezi bir sınav sistemidir. Bu sistem, öğrencilerin akademik başarılarını belirli branşlar üzerinden ölçerek tercih yapmalarına olanak tanır. Örneğin, bir öğrenci fen lisesine gitmek istiyorsa sınavdaki sayısal ve sözel bölümlerden yüksek netler yapmayı hedefler. Öğrencilerin sadece sınav sonucuna odaklanıp düzenli ders çalışmayı ihmal etmeleri, sık yapılan hataların başında gelir. Oysa başarılı bir yerleştirme süreci, sadece sınav gününe değil, uzun süreli ve verimli bir çalışma disiplinine dayanır. Doğru kaynak seçimi ve zaman yönetimi ise bu yolculukta en büyük yardımcınız olacaktır. Unutmayın, lise tercihi gelecekteki kariyer hedefleriniz için atılan ilk ve en önemli adımdır.",
+  "sorular": [
+    {
+      "soru": "Ahmet, LGS hazırlık sürecinde her gün sadece en sevdiği ders olan matematiğe çalışmış, diğer dersleri ise 'zaten yaparım' diyerek ihmal etmiştir. Ahmet'in yaptığı bu planlama hatası, sınav sonuçları için nasıl bir risk oluşturur?",
+      "secenekler": {
+        "a": "Sınavda her dersten eşit puan alacağı için bir sorun yaşamaz.",
+        "b": "Dengeli bir çalışma yapmadığı için bazı testlerde düşük net yaparak toplam puanını düşürür.",
+        "c": "Sadece matematik netleri yüksek geleceği için istediği her liseye girebilir."
+      },
+      "dogru": "b",
+      "median_time_s": 60,
+      "ipucu": "Sınavda her dersin katsayısı ve toplam puana katkısı önemlidir.",
+      "id": "s08.rehberlik.u03.k03.orta.1",
+      "kaynak": "YZ taslağı (kazanım: kod yok)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir öğrenci LGS puanıyla tercih yaparken, sadece kendi evine en yakın olan liseyi, puanı tutmasa bile listesinin başına yazıyor. Öğrencinin bu yaklaşımıyla ilgili aşağıdakilerden hangisi söylenebilir?",
+      "secenekler": {
+        "a": "Gerçekçi bir tercih listesi oluşturmamıştır.",
+        "b": "Okula yakınlık, sınav puanından daha önemli bir yerleştirme kriteridir.",
+        "c": "Doğru bir strateji izleyerek kendi puanını yükseltmeyi hedeflemiştir."
+      },
+      "dogru": "a",
+      "median_time_s": 50,
+      "ipucu": "Yerleştirmelerde okulun taban puanı ve öğrencinin yüzdelik dilimi esas alınır.",
+      "id": "s08.rehberlik.u03.k03.orta.2",
+      "kaynak": "YZ taslağı (kazanım: kod yok)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Sınava hazırlanan Ayşe, deneme sınavlarında sürekli zaman yönetimi sorunu yaşayarak son bölümlerdeki soruları boş bırakıyor. Ayşe'nin bu durumu aşması için en etkili yöntem hangisidir?",
+      "secenekler": {
+        "a": "Deneme sınavlarını süre tutmadan daha yavaş çözerek konuyu pekiştirmelidir.",
+        "b": "Deneme analizleri yaparak hangi soru türlerinde vakit kaybettiğini belirlemeli ve pratik yapmalıdır.",
+        "c": "Tüm zor soruları en sona bırakarak kolay sorulardan başlamayı tamamen terk etmelidir."
+      },
+      "dogru": "b",
+      "median_time_s": 55,
+      "ipucu": "Zaman yönetimi, sınavda hız kazanmak için sürekli pratik gerektirir.",
+      "id": "s08.rehberlik.u03.k03.orta.3",
+      "kaynak": "YZ taslağı (kazanım: kod yok)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Türkiye'de ortaokuldan sonra liseye geçiş için uygulanan merkezi sınavın adı nedir?",
+      "secenekler": {
+        "a": "LGS",
+        "b": "YKS",
+        "c": "KPSS"
+      },
+      "dogru": "a",
+      "median_time_s": 15,
+      "ipucu": "Liseye Geçiş Sistemi kısaltmasını hatırlayın.",
+      "id": "s08.rehberlik.u03.k03.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: kod yok)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "LGS tercih sürecinde öğrencilerin yerleştirilmesinde en temel ölçüt aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "a": "Öğrencinin en sevdiği dersler",
+        "b": "Merkezi sınav puanı veya yerel yerleştirme kriterleri",
+        "c": "Öğrencinin okul numarasının büyüklüğü"
+      },
+      "dogru": "b",
+      "median_time_s": 20,
+      "ipucu": "Sınav başarısı yerleştirmede belirleyicidir.",
+      "id": "s08.rehberlik.u03.k03.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: kod yok)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.rehberlik.u03.k03",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:18:17.269058+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: kod yok)",
+  "video": null
+}

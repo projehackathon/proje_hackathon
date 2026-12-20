@@ -1,0 +1,84 @@
+{
+  "ozet": "Yaşadığımız çevre, günlük alışkanlıklarımızı ve sosyal hayatımızı doğrudan etkileyen en önemli unsurdur. Şehir hayatı sunduğu sosyal olanaklar, ulaşım kolaylıkları ve zengin spor etkinlikleri ile öne çıkarken, kırsal yaşam sakinliği, temiz havası ve doğayla iç içe olma imkanıyla tercih edilir. Örneğin, tiyatro veya büyük bir stadyuma gitmek için şehirde yaşamak büyük bir avantajdır. Kırsalda ise bahçe işleri ile uğraşmak ve daha huzurlu bir ortamda vakit geçirmek mümkündür. Bir yerin avantajlarını veya dezavantajlarını tartışırken en sık yapılan yanlış, sadece tek bir yöne odaklanıp diğerinin sunduğu değerleri göz ardı etmektir. Dengeli bir bakış açısı, bir çevrenin yaşam kalitesini daha iyi anlamamızı sağlar.",
+  "sorular": [
+    {
+      "soru": "Ayşe şehirde yaşamayı seviyor çünkü kültürel etkinliklere erişimi kolay. Ancak, gürültüden ve trafikten şikayetçi. Ayşe'nin bu durumu için en uygun ifade nedir?",
+      "secenekler": {
+        "a": "She hates social activities in the city.",
+        "b": "Living in the city has both pros and cons for her.",
+        "c": "She wants to move to a village to find more social events."
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Cümle hem olumlu hem olumsuz yanlardan bahsediyor.",
+      "id": "s08.ingilizce.u05.k12.orta.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.5.W1)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Kırsal alanlarda yaşamın şehir merkezine göre daha huzurlu olduğunu savunan birinin, aşağıdaki hangi cümleyi kurması beklenir?",
+      "secenekler": {
+        "a": "I prefer living in the countryside because it is peaceful and quiet.",
+        "b": "There are many crowded shopping malls and busy streets there.",
+        "c": "The traffic is very heavy and annoying in rural areas."
+      },
+      "dogru": "a",
+      "median_time_s": 40,
+      "ipucu": "Huzur kelimesinin İngilizce karşılığına odaklan.",
+      "id": "s08.ingilizce.u05.k12.orta.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.5.W1)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir arkadaşınız 'Why do you prefer living in a big city instead of a village?' diye sorduğunda, aşağıdakilerden hangisi bir 'sosyal yaşam' avantajı değildir?",
+      "secenekler": {
+        "a": "There are many cinemas and sports complexes.",
+        "b": "I can easily reach many concerts and exhibitions.",
+        "c": "The air is cleaner and there is less traffic."
+      },
+      "dogru": "c",
+      "median_time_s": 35,
+      "ipucu": "Soru sosyal yaşamla ilgili seçenekleri eliyor, temiz hava fiziksel çevreyle ilgilidir.",
+      "id": "s08.ingilizce.u05.k12.orta.3",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.5.W1)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Şehirdeki trafik ve gürültü gibi istenmeyen durumlara ne ad verilir?",
+      "secenekler": {
+        "a": "Advantages",
+        "b": "Disadvantages",
+        "c": "Opportunities"
+      },
+      "dogru": "b",
+      "median_time_s": 20,
+      "ipucu": "Olumsuz özellikler için kullanılan kelimeyi hatırla.",
+      "id": "s08.ingilizce.u05.k12.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.5.W1)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Which of the following is a sports event that you can attend in a big city?",
+      "secenekler": {
+        "a": "A professional football match.",
+        "b": "Planting trees in the garden.",
+        "c": "Watching the stars at night."
+      },
+      "dogru": "a",
+      "median_time_s": 20,
+      "ipucu": "Spor etkinliği olan seçeneği bul.",
+      "id": "s08.ingilizce.u05.k12.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.5.W1)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.ingilizce.u05.k12",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:02:10.916203+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: ENG.8.5.W1)",
+  "video": null
+}

@@ -1,0 +1,84 @@
+{
+  "ozet": "Bir metni okurken anlamını bilmediğimiz kelimelerle karşılaşmak çok doğaldır ve bu durum öğrenme sürecinin bir parçasıdır. Kelime tahmini, sözcüğün içinde geçtiği cümlenin bütününe ve bağlamına bakarak o kelimenin metne kattığı anlamı akıl yürüterek belirleme yeteneğidir. Örneğin, 'Gece boyu yağan kar her yeri pürüzsüz bir örtü gibi kaplamıştı' cümlesinde pürüzsüz kelimesinin anlamını bilmiyorsak, karın yüzeyinin düz ve engebesiz olduğu çıkarımını yapabiliriz. Bu süreçte sık yapılan en büyük yanlış, cümlenin tamamını okumadan hemen sözlük açmaya çalışmak veya sadece ilk akla gelen genel anlamı cümleye yerleştirmektir. Oysa yazarın o sözcüğü hangi duyguyu veya durumu anlatmak için seçtiğine odaklanmak, anlama becerimizi güçlendirir. Bolca kitap okumak, bilinmeyen kelimeleri bağlam içinden çözme yeteneğimizi doğal bir şekilde geliştirir. Tahmininizi sağlamlaştırmak için kelimenin yerine eş anlamlısını koyarak cümlenin mantıklı olup olmadığını da kontrol edebilirsiniz.",
+  "sorular": [
+    {
+      "soru": "Bir yazarın 'Onun bu müşkül durum karşısında takındığı tavır takdire şayandı' cümlesinde altı çizili kelime için hangi çıkarım yapılabilir?",
+      "secenekler": {
+        "a": "Eğlenceli ve hareketli bir ortamı tarif etmektedir.",
+        "b": "Çözülmesi güç ve zorlu bir durumu ifade etmektedir.",
+        "c": "Herkesin kolayca üstesinden gelebileceği basit bir konuyu anlatmaktadır."
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Cümledeki tavrın 'takdire şayan' olması, durumun zorluğunu kanıtlar.",
+      "id": "s08.turkce.u01.k11.orta.1",
+      "kaynak": "YZ taslağı (kazanım: T.O.8.4)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "'Deniz kenarındaki terk edilmiş ev, kasvetli havasıyla mahalleliye ürperti veriyordu.' cümlesindeki altı çizili kelime hangi anlamda kullanılmıştır?",
+      "secenekler": {
+        "a": "Neşeli ve cıvıl cıvıl, insanı mutlu eden.",
+        "b": "Güneşli, çok aydınlık ve ferah.",
+        "c": "İç karartıcı, üzüntü veren veya sıkıntılı."
+      },
+      "dogru": "c",
+      "median_time_s": 40,
+      "ipucu": "Ürperti kelimesi genellikle hangi duyguların yanında geçer?",
+      "id": "s08.turkce.u01.k11.orta.2",
+      "kaynak": "YZ taslağı (kazanım: T.O.8.4)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "'Sınav sonuçlarını beklerken yaşadığı heyecan, adeta zamanı durdurmuştu.' ifadesinde 'adeta' kelimesinin yerine hangisi getirilirse cümlenin anlamı bozulmaz?",
+      "secenekler": {
+        "a": "Sanki",
+        "b": "Elbette",
+        "c": "Kuşkusuz"
+      },
+      "dogru": "a",
+      "median_time_s": 35,
+      "ipucu": "Kelime, benzetme yapmadan önce kullanılan bir pekiştirme ifadesidir.",
+      "id": "s08.turkce.u01.k11.orta.3",
+      "kaynak": "YZ taslağı (kazanım: T.O.8.4)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Bir metinde geçen 'eşsiz' kelimesi aşağıdakilerden hangisiyle benzer anlamda kullanılmıştır?",
+      "secenekler": {
+        "a": "Sıradan",
+        "b": "Benzersiz",
+        "c": "Kalabalık"
+      },
+      "dogru": "b",
+      "median_time_s": 20,
+      "ipucu": "Eş-siz kelimesindeki 'siz' eki olumsuzluk katar.",
+      "id": "s08.turkce.u01.k11.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: T.O.8.4)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "'Çok susadığım için bardağı bir dikişte bitirdim.' cümlesinde 'dikişte' kelimesi hangi anlama gelmektedir?",
+      "secenekler": {
+        "a": "Ara vermeden, tek seferde",
+        "b": "Yavaş yavaş, yudumlayarak",
+        "c": "Dökerek, etrafa saçarak"
+      },
+      "dogru": "a",
+      "median_time_s": 20,
+      "ipucu": "Susuzluk giderilirken su nasıl içilir?",
+      "id": "s08.turkce.u01.k11.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: T.O.8.4)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.turkce.u01.k11",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:22:13.751221+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: T.O.8.4)",
+  "video": null
+}

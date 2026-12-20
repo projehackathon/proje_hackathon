@@ -1,0 +1,84 @@
+{
+  "ozet": "İkna etme teknikleri, bir kişinin veya topluluğun duygu ve düşüncelerini kendi istediğimiz yöne çekmek için kullandığımız yöntemlerdir. Bu süreçte genellikle kanıt sunma, duygusal bağ kurma ya da otorite figürlerinden faydalanma gibi yollar izlenir. Örneğin, bir arkadaşınızı sinemaya gitmeye ikna ederken filmin ne kadar ödüllü olduğundan bahsetmek kanıta dayalı bir tekniktir. Reklamlarda ise mutlu insanların kullanıldığı sahneler, sizde o ürüne sahip olursanız mutlu olacağınız algısını yaratmak için tasarlanmıştır. Ancak iletişimde sık yapılan büyük bir yanlış, sadece kişisel fikirlere dayanıp karşı tarafı dinlemeden kendi düşüncenizi dayatmaktır. İyi bir iletişimci, karşısındaki kişinin neden farklı düşündüğünü anlayıp ona uygun, tutarlı ve gerçekçi argümanlar sunabilmelidir.",
+  "sorular": [
+    {
+      "soru": "Bir teknoloji mağazası, 'Bu yılın en çok tercih edilen bilgisayarı, yüz binlerce öğrenci tarafından kullanılıyor' sloganını kullanmaktadır. Bu reklamda kullanılan temel ikna tekniği nedir ve neden etkilidir?",
+      "secenekler": {
+        "a": "Duygusal sömürü yapılmıştır çünkü öğrencilerin başarısı hedef alınmıştır.",
+        "b": "Toplumsal kanıt tekniği kullanılmıştır çünkü çoğunluğun tercihi güven unsuru yapılmıştır.",
+        "c": "Otoriteye başvurulmuştur çünkü bir uzman görüşü paylaşılmıştır."
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Çoğunluğun aynı şeyi yapması, diğer insanlar üzerinde 'herkes alıyorsa iyidir' algısı oluşturur.",
+      "id": "s08.turkce.u01.k07.orta.1",
+      "kaynak": "YZ taslağı (kazanım: T.D.8.17)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir arkadaşınız size bir kitap önerirken 'Dün izlediğim haberlerde ünlü bir profesör, bu kitabın gençlerin zihinsel gelişimine büyük katkı sağladığını anlattı' diyor. Arkadaşınız bu ikna sürecinde hangi yöntemi ön plana çıkarmıştır?",
+      "secenekler": {
+        "a": "Kişisel deneyimini otorite figürünün bilgisiyle desteklemiştir.",
+        "b": "Okul başarısı için bir tehdit oluşturarak sizi ikna etmiştir.",
+        "c": "Kendi fikrini zorla kabul ettirerek özgür iradeyi kısıtlamıştır."
+      },
+      "dogru": "a",
+      "median_time_s": 50,
+      "ipucu": "Uzman veya tanınmış kişilerin görüşlerine atıfta bulunmak ikna sürecinde güveni artırır.",
+      "id": "s08.turkce.u01.k07.orta.2",
+      "kaynak": "YZ taslağı (kazanım: T.D.8.17)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Aşağıdaki cümlelerin hangisinde, dinleyiciyi ikna etmek için 'duygusal çağrışım' tekniği başarıyla kullanılmıştır?",
+      "secenekler": {
+        "a": "Bu ayakkabılar %50 indirimli, hemen mağazamıza uğrayın.",
+        "b": "Evinizdeki huzur ve mutluluğu tazelemek için doğal kokularımızı deneyin.",
+        "c": "Yapılan araştırmalara göre bu ürün, diğerlerinden iki kat daha dayanıklıdır."
+      },
+      "dogru": "b",
+      "median_time_s": 40,
+      "ipucu": "Huzur, mutluluk, sevgi gibi kavramlar insanlarda olumlu duygular uyandırarak ikna gücünü artırır.",
+      "id": "s08.turkce.u01.k07.orta.3",
+      "kaynak": "YZ taslağı (kazanım: T.D.8.17)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Bir kişinin düşüncelerini değiştirmesini sağlamak amacıyla sunulan kanıt, duygu veya sözlü etkileşim yöntemlerine ne ad verilir?",
+      "secenekler": {
+        "a": "İkna tekniği",
+        "b": "Eleştirel düşünme",
+        "c": "Sözlü anlatım"
+      },
+      "dogru": "a",
+      "median_time_s": 15,
+      "ipucu": "Birini bir şeye inandırmak için yapılan yöntemlere ikna etme denir.",
+      "id": "s08.turkce.u01.k07.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: T.D.8.17)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Reklamlarda ünlü bir sporcunun bir içeceği tanıttığını gördüğümüzde, burada başvurulan temel ikna öğesi aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "a": "Sayısal veriler",
+        "b": "Tanınmış kişi/Otorite",
+        "c": "Korku öğesi"
+      },
+      "dogru": "b",
+      "median_time_s": 20,
+      "ipucu": "Tanınmış ve sevilen kişiler, insanlar üzerinde güven duygusu oluşturmak için reklamda kullanılır.",
+      "id": "s08.turkce.u01.k07.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: T.D.8.17)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.turkce.u01.k07",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:22:05.250085+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: T.D.8.17)",
+  "video": null
+}

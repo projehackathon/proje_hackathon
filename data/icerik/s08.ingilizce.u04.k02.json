@@ -1,0 +1,84 @@
+{
+  "ozet": "Aile hayatı, bireylerin birbirine destek olduğu ve sorumlulukları paylaştığı en temel yaşam alanıdır. Evdeki huzur, aile üyeleri arasındaki sağlıklı iletişim ve karşılıklı anlayışa bağlıdır. Örneğin, akşam yemeği hazırlığına herkesin katkıda bulunması veya odaların düzenli tutulması sorumluluk paylaşımını gösterir. Farklı yaşam tarzları, her ailenin kendi kurallarını ve düzenini oluşturabileceği anlamına gelir. Aile içindeki problemleri çözmek için suçlamak yerine duyguları dürüstçe ifade etmek gerekir. En sık yapılan yanlış ise, aile bireylerinin birbirini dinlemeden sadece kendi görüşlerini savunmasıdır. Bu durum, aradaki iletişimi kopararak problemleri derinleştirir.",
+  "sorular": [
+    {
+      "soru": "Ayşe'nin ailesinde herkes akşam yemeğinden sonra bulaşıkları yıkama sırasına uyar. Ancak kardeşi sürekli bahaneler üreterek görevini yapmıyor. Bu durumda aile içi huzuru sağlamak için en iyi çözüm nedir?",
+      "secenekler": {
+        "a": "Kardeşiyle konuşup neden görevini yapmadığını anlamaya çalışmak ve çözüm üretmek.",
+        "b": "Kardeşine görevini yapmadığı için tüm akşam konuşmamak.",
+        "c": "Onun yapmadığı işleri sessizce kendi üstlenmek ve durumu görmezden gelmek."
+      },
+      "dogru": "a",
+      "median_time_s": 45,
+      "ipucu": "Problem çözmede iletişim ve iş birliği anahtardır.",
+      "id": "s08.ingilizce.u04.k02.orta.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.4.L2)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Modern şehir hayatında apartman dairesinde yaşayan bir aile ile çiftlik evinde yaşayan bir ailenin günlük sorumlulukları farklılık gösterir. Buna göre hangisi iki yaşam stili arasındaki temel farklardan biridir?",
+      "secenekler": {
+        "a": "Her iki evde de aile üyelerinin birbirine sevgiyle bağlı olması.",
+        "b": "Çiftlik evindeki üyelerin bahçe bakımı gibi dış mekan işleriyle daha fazla ilgilenmesi.",
+        "c": "Apartman hayatında sorumluluk paylaşımının olmaması."
+      },
+      "dogru": "b",
+      "median_time_s": 40,
+      "ipucu": "Evin konumu, yapılması gereken günlük işlerin niteliğini değiştirir.",
+      "id": "s08.ingilizce.u04.k02.orta.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.4.L2)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir aile toplantısında anne ve baba, evin düzeniyle ilgili kuralları yeniden belirliyor. Kararlar alınırken çocukların da fikrinin sorulması aile hayatı için neyi ifade eder?",
+      "secenekler": {
+        "a": "Sadece ebeveynlerin sözünün geçtiği geleneksel yapının korunduğunu.",
+        "b": "Aile içinde demokratik bir ortamın olduğunu ve sorumluluk bilincinin geliştiğini.",
+        "c": "Kuralların gereksiz olduğunu ve kimsenin sorumluluk almayacağını."
+      },
+      "dogru": "b",
+      "median_time_s": 35,
+      "ipucu": "Katılımcı bir yaklaşım, aidiyet duygusunu artırır.",
+      "id": "s08.ingilizce.u04.k02.orta.3",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.4.L2)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Evde 'ev işlerine yardım etmek' hangi anlama gelir?",
+      "secenekler": {
+        "a": "Kendi odasını dağınık bırakmak.",
+        "b": "Evin temizliği ve düzeni için üzerine düşeni yapmak.",
+        "c": "Sadece hafta sonları oyun oynamak."
+      },
+      "dogru": "b",
+      "median_time_s": 20,
+      "ipucu": "Yardımlaşma, görev paylaşımı ile ilgilidir.",
+      "id": "s08.ingilizce.u04.k02.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.4.L2)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Aile içinde bir problem yaşandığında aşağıdakilerden hangisini yapmak en doğrudur?",
+      "secenekler": {
+        "a": "Bağırarak herkesi susturmak.",
+        "b": "Sakince konuşup birbirini dinlemek.",
+        "c": "Odaya kapanıp kimseyle konuşmamak."
+      },
+      "dogru": "b",
+      "median_time_s": 15,
+      "ipucu": "İletişim, sağlıklı ilişkilerin temelidir.",
+      "id": "s08.ingilizce.u04.k02.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.4.L2)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.ingilizce.u04.k02",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T01:59:04.332757+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: ENG.8.4.L2)",
+  "video": null
+}

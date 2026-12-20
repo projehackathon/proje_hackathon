@@ -1,0 +1,84 @@
+{
+  "ozet": "Dik koordinat sistemi, bir düzlemdeki noktaların konumlarını belirlemek için kullanılan matematiksel bir haritadır. Öteleme dönüşümünde bir şekli kaydırırken apsis (x) veya ordinat (y) değerlerine sabit sayılar eklenir veya çıkarılır. Yansıma dönüşümünde ise şekli eksenlerden birine göre aynaladığımızda, yansıdığı eksene göre işaret değişimi gerçekleşir. Örneğin, (2, 3) noktasını x eksenine göre yansıttığımızda yeni nokta (2, -3) olur. Sık yapılan en büyük hata, yansıma sırasında iki koordinatın da işaretini aynı anda değiştirmektir; oysa yansıma sadece yansıtılan eksene göre yapılır. Bir noktayı sağa ötelemek sadece x değerini büyütürken, yukarı ötelemek sadece y değerini etkiler. Bu dönüşümleri doğru analiz etmek geometrik şekillerin düzlemdeki hareketini anlamamızı sağlar.",
+  "sorular": [
+    {
+      "soru": "Bir oyun karakteri koordinat sisteminde (3, -2) noktasında durmaktadır. Karakter önce 4 birim sola, ardından y eksenine göre yansıdığında son konumu ne olur?",
+      "secenekler": {
+        "a": "(-1, -2)",
+        "b": "(1, 2)",
+        "c": "(1, -2)"
+      },
+      "dogru": "b",
+      "median_time_s": 60,
+      "ipucu": "Önce apsisten 4 çıkar, sonra y eksenine göre yansıtırken x'in işaretini değiştir.",
+      "id": "s08.matematik.u05.k02.orta.1",
+      "kaynak": "YZ taslağı (kazanım: MAT.8.5.2)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir üçgenin köşe noktalarından biri (a, b)'dir. Bu üçgen x ekseni boyunca 3 birim sağa ötelenip sonra x eksenine göre yansıdığında yeni koordinatları (5, -4) olmaktadır. Buna göre a + b kaçtır?",
+      "secenekler": {
+        "a": "6",
+        "b": "8",
+        "c": "10"
+      },
+      "dogru": "a",
+      "median_time_s": 75,
+      "ipucu": "Sondan başa doğru işlemleri tersine çevirerek noktayı bulabilirsin.",
+      "id": "s08.matematik.u05.k02.orta.2",
+      "kaynak": "YZ taslağı (kazanım: MAT.8.5.2)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Dikdörtgen şeklindeki bir parkın köşesi (2, 5) noktasındadır. Park y ekseni üzerinde 3 birim aşağı ötelenip ardından x eksenine göre yansıtılırsa oluşan yeni köşe noktası hangisidir?",
+      "secenekler": {
+        "a": "(2, 2)",
+        "b": "(-2, -2)",
+        "c": "(2, -2)"
+      },
+      "dogru": "c",
+      "median_time_s": 65,
+      "ipucu": "Y ekseni üzerinde öteleme yaparken sadece ordinat değerine müdahale edilir.",
+      "id": "s08.matematik.u05.k02.orta.3",
+      "kaynak": "YZ taslağı (kazanım: MAT.8.5.2)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "(4, 7) noktası x ekseni boyunca 2 birim sola ötelenirse yeni koordinatı ne olur?",
+      "secenekler": {
+        "a": "(2, 7)",
+        "b": "(4, 5)",
+        "c": "(6, 7)"
+      },
+      "dogru": "a",
+      "median_time_s": 30,
+      "ipucu": "Sola öteleme apsis değerini azaltır.",
+      "id": "s08.matematik.u05.k02.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: MAT.8.5.2)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "(5, -3) noktası x eksenine göre yansıtılırsa hangi nokta elde edilir?",
+      "secenekler": {
+        "a": "(-5, -3)",
+        "b": "(5, 3)",
+        "c": "(-5, 3)"
+      },
+      "dogru": "b",
+      "median_time_s": 30,
+      "ipucu": "X eksenine göre yansımada sadece ordinat (y) işaret değiştirir.",
+      "id": "s08.matematik.u05.k02.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: MAT.8.5.2)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.matematik.u05.k02",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:14:13.461562+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: MAT.8.5.2)",
+  "video": null
+}

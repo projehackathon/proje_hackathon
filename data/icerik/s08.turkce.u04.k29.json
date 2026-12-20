@@ -1,0 +1,84 @@
+{
+  "ozet": "Karşılaştırma, en az iki varlık, kavram veya durum arasındaki benzerlik ya da farklılıkları ortaya koyan bir düşünceyi geliştirme yöntemidir. 'En, daha, kadar, ise, gibi' gibi ifadelerle zenginleştirilen bu yöntem, anlatımı güçlendirerek okuyucunun konuyu daha iyi anlamasını sağlar. Örneğin, 'Eski hikâyelerimiz masalsı bir dille yazılmışken, modern hikâyelerimiz daha sade ve günlük bir dil kullanır.' cümlesinde geleneksel ve modern hikâye yapısı kıyaslanmıştır. Karşılaştırma yaparken en sık düşülen hata ise sadece benzerliklere odaklanıp farklılıkları göz ardı etmektir. Etkili bir karşılaştırma, karşılaştırılan öğelerin hem ortak hem de ayrılan yönlerini dengeli bir biçimde sunmayı gerektirir. Bu beceri, yazılı ifadelerde nesnellik kazandırarak anlatılanları daha ikna edici kılar.",
+  "sorular": [
+    {
+      "soru": "Bir yazar, destan dönemi kahramanları ile modern hikâye karakterlerini kıyaslarken 'Destan kahramanları doğaüstü güçlere sahipken, günümüz hikâye karakterleri tamamen gerçekçi olaylarla sınanır.' demiştir. Bu cümlede kullanılan karşılaştırmanın temel odak noktası nedir?",
+      "secenekler": {
+        "a": "Karakterlerin yaşadığı mekân farklılıkları",
+        "b": "Karakterlerin güçleri ve gerçeklik düzeyleri",
+        "c": "Hikâye anlatıcısının üslup tercihleri"
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Cümledeki sıfatların hangi kavramları nitelediğine dikkat et.",
+      "id": "s08.turkce.u04.k29.orta.1",
+      "kaynak": "YZ taslağı (kazanım: T.Y.8.7)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Aşağıdaki metinlerden hangisinde, Türk hikâye geleneğinin geçmişi ile bugünü arasında bir karşılaştırma yapılmıştır?",
+      "secenekler": {
+        "a": "Eski destanlarda olaylar oldukça abartılı anlatılırdı.",
+        "b": "Destanlar toplumun ortak hafızasıdır, hikâyeler ise bireyseldir.",
+        "c": "Eski hikâyelerimiz sözlü gelenekten beslenirken, bugünün hikâyeleri yazılı metinlere dayanır."
+      },
+      "dogru": "c",
+      "median_time_s": 40,
+      "ipucu": "İki farklı zaman diliminin hangi yöntemle (sözlü/yazılı) ifade edildiğini bul.",
+      "id": "s08.turkce.u04.k29.orta.2",
+      "kaynak": "YZ taslağı (kazanım: T.Y.8.7)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": " 'Türk destanları, dünya edebiyatındaki diğer destanlara oranla daha fazla mitolojik öge içerir.' cümlesinde hangi amaçla karşılaştırma yapılmıştır?",
+      "secenekler": {
+        "a": "Türk destanlarını diğer destanlardan nitelik yönünden ayırmak",
+        "b": "Destanların yazılış tarihlerini birbirine yaklaştırmak",
+        "c": "Mitolojik ögelerin önemini tamamen reddetmek"
+      },
+      "dogru": "a",
+      "median_time_s": 35,
+      "ipucu": "Cümlede kullanılan 'daha fazla' ifadesinin neyi vurguladığını düşün.",
+      "id": "s08.turkce.u04.k29.orta.3",
+      "kaynak": "YZ taslağı (kazanım: T.Y.8.7)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Aşağıdaki cümlelerin hangisinde 'kadar' edatı kullanılarak bir karşılaştırma yapılmıştır?",
+      "secenekler": {
+        "a": "Kitabını dünkü kadar hızlı okuyamadın.",
+        "b": "Hikâye okumayı çok seviyorum.",
+        "c": "Destanlar tarihimizin aynasıdır."
+      },
+      "dogru": "a",
+      "median_time_s": 20,
+      "ipucu": "Hız düzeyinin iki farklı zaman dilimi arasında kıyaslandığına dikkat et.",
+      "id": "s08.turkce.u04.k29.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: T.Y.8.7)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Karşılaştırma bildiren cümlelerde genellikle hangi tür sözcüklerden yararlanılır?",
+      "secenekler": {
+        "a": "Ünlemler",
+        "b": "Sıfatlar ve zarflar",
+        "c": "Sayılar"
+      },
+      "dogru": "b",
+      "median_time_s": 15,
+      "ipucu": "Varlıkların özelliklerini belirten veya eylemleri niteleyen kelimeler karşılaştırmada kullanılır.",
+      "id": "s08.turkce.u04.k29.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: T.Y.8.7)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.turkce.u04.k29",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:33:17.249491+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: T.Y.8.7)",
+  "video": null
+}

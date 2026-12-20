@@ -1,0 +1,84 @@
+{
+  "ozet": "Aile hayatı, bireylerin ev ortamında birbirleriyle kurdukları sevgi dolu iletişim ve paylaşılan sorumluluklar bütünüdür. Mutlu bir aile ortamında herkesin üzerine düşen görevleri yerine getirmesi, ortak yaşam alanını daha huzurlu kılar. Örneğin, odasını toplamak veya sofrayı kurarken yardım etmek, aile içi dayanışmanın temelidir. Farklı yaşam stillerine sahip olsak da, evdeki sorunları konuşarak çözmek her zaman en yapıcı yoldur. En sık yapılan yanlış ise, aile bireylerinin birbirlerinin sorumluluklarına yardımcı olmadan sadece kendi ihtiyaçlarına odaklanmasıdır. Oysa uyumlu bir ev hayatı, yardımlaşma ve anlayış ile inşa edilir. Bu kazanım, öğrencilerin aile içindeki rolleri anlamasını ve sağlıklı iletişim yöntemleri geliştirmesini hedefler.",
+  "sorular": [
+    {
+      "soru": "Ayşe okuldan eve geldiğinde annesinin yorgun olduğunu görüyor. Hangi davranış aile içindeki 'yardımlaşma ve dayanışma' ilkesine en uygun örnektir?",
+      "secenekler": {
+        "a": "Kendi odasına çekilip müzik dinlemek.",
+        "b": "Mutfak işlerinde annesine yardım etmek.",
+        "c": "Sadece kendi ödevlerini bitirip televizyon izlemek."
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Aile içi sorunların çözümünde yardımlaşma anahtardır.",
+      "id": "s08.ingilizce.u04.k20.orta.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.4.S2)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Ahmet ve kardeşi ev işlerinin paylaşımı konusunda tartışıyorlar. Bu sorunu en olgun ve sağlıklı şekilde nasıl çözebilirler?",
+      "secenekler": {
+        "a": "Kendi işlerini yapmayı tamamen reddederek.",
+        "b": "Tartışmayı aile büyüklerine yansıtmadan, oturup görev dağılımı yaparak.",
+        "c": "Birbirlerine küserek ve gün boyu konuşmayarak."
+      },
+      "dogru": "b",
+      "median_time_s": 50,
+      "ipucu": "Problem çözme süreçlerinde iletişim kurmak en iyi yoldur.",
+      "id": "s08.ingilizce.u04.k20.orta.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.4.S2)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Farklı aileler, farklı kurallar ve yaşam tarzları benimseyebilir. Başka bir ailenin ev düzeninin kendininkinden farklı olması durumunda nasıl bir tutum sergilenmelidir?",
+      "secenekler": {
+        "a": "Kendi yaşam tarzının en iyisi olduğunu savunmak.",
+        "b": "Farklılıklara saygı duymak ve kuralları anlamaya çalışmak.",
+        "c": "Farklılıkları eleştirmek ve görmezden gelmek."
+      },
+      "dogru": "b",
+      "median_time_s": 40,
+      "ipucu": "Her ailenin kendine özgü bir düzeni ve kuralları vardır.",
+      "id": "s08.ingilizce.u04.k20.orta.3",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.4.S2)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Aile içinde herkesin ortaklaşa kullandığı alan hangisidir?",
+      "secenekler": {
+        "a": "Oturma odası",
+        "b": "Kişisel çalışma masası",
+        "c": "Kişisel kıyafet dolabı"
+      },
+      "dogru": "a",
+      "median_time_s": 20,
+      "ipucu": "Evin ortak yaşam alanını düşün.",
+      "id": "s08.ingilizce.u04.k20.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.4.S2)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Aile bireyleri arasında iyi bir ilişki kurmanın en temel yolu nedir?",
+      "secenekler": {
+        "a": "Sadece isteklerini yaptırmak",
+        "b": "Dürüst ve nazik iletişim kurmak",
+        "c": "Her zaman diğer odalarda vakit geçirmek"
+      },
+      "dogru": "b",
+      "median_time_s": 25,
+      "ipucu": "İletişim, ilişkilerin temel taşıdır.",
+      "id": "s08.ingilizce.u04.k20.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.4.S2)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.ingilizce.u04.k20",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:01:06.758921+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: ENG.8.4.S2)",
+  "video": null
+}

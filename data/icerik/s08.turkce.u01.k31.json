@@ -1,0 +1,84 @@
+{
+  "ozet": "İletişim kurarken cümlelerimizi veya düşüncelerimizi birbirine bağlamak için kullandığımız kelimelere bağlaçlar denir. Örneğin, ödevini bitirdiğin için dışarı çıkabilirsin cümlesinde 'için' kelimesi neden-sonuç ilişkisi kurarak iki durumu birbirine bağlar. Bağlantı ifadeleri sayesinde anlatımımız daha akıcı ve anlaşılır hale gelir. Ancak, birbirine zıt anlam taşıyan cümlelerde yanlış bağlaç kullanmak anlatım bozukluğuna yol açar. Örneğin, çok çalıştı fakat başarılı oldu yerine, çok çalıştı çünkü başarılı oldu demek mantıksal bir hatadır. Cümlenin akışına uygun ifadeyi seçmek, düşüncelerimizi doğru aktarmamızı sağlar.",
+  "sorular": [
+    {
+      "soru": "Sınavda çok başarılı oldum, --- tüm arkadaşlarım beni tebrik etti. cümlesinde boş bırakılan yere aşağıdakilerden hangisi gelirse anlam bütünlüğü sağlanır?",
+      "secenekler": {
+        "a": "çünkü",
+        "b": "bu nedenle",
+        "c": "fakat"
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Cümledeki başarı durumu bir sonuç doğurmuş, neden-sonuç ilişkisine odaklan.",
+      "id": "s08.turkce.u01.k31.orta.1",
+      "kaynak": "YZ taslağı (kazanım: T.Y.8.19)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Dışarı çıkmak istiyordum, --- hava çok soğuk olduğu için evde kalmayı tercih ettim. Bu cümlede boşluğa hangisi getirilmelidir?",
+      "secenekler": {
+        "a": "üstelik",
+        "b": "ayrıca",
+        "c": "ancak"
+      },
+      "dogru": "c",
+      "median_time_s": 40,
+      "ipucu": "İki durum arasında bir zıtlık veya karşıtlık durumu olup olmadığını kontrol et.",
+      "id": "s08.turkce.u01.k31.orta.2",
+      "kaynak": "YZ taslağı (kazanım: T.Y.8.19)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Parka gittim, --- orada hiç arkadaşımı göremedim. cümlesinde anlatımı tamamlayan en uygun bağlantı ifadesi hangisidir?",
+      "secenekler": {
+        "a": "buna rağmen",
+        "b": "üstelik",
+        "c": "yine de"
+      },
+      "dogru": "a",
+      "median_time_s": 50,
+      "ipucu": "Beklenen durumun gerçekleşmemesi durumunda hangi bağlaç tercih edilir?",
+      "id": "s08.turkce.u01.k31.orta.3",
+      "kaynak": "YZ taslağı (kazanım: T.Y.8.19)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Aşağıdakilerden hangisi bir cümleyi diğerine bağlayan bir ifade değildir?",
+      "secenekler": {
+        "a": "ve",
+        "b": "fakat",
+        "c": "okul"
+      },
+      "dogru": "c",
+      "median_time_s": 20,
+      "ipucu": "Sadece eylem bildirmeyen, iki durumu birbirine bağlayan kelimeyi bul.",
+      "id": "s08.turkce.u01.k31.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: T.Y.8.19)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Kitap okumayı severim --- yeni bilgiler öğrenirim. cümlesine en uygun bağlaç hangisidir?",
+      "secenekler": {
+        "a": "çünkü",
+        "b": "ve",
+        "c": "ama"
+      },
+      "dogru": "b",
+      "median_time_s": 25,
+      "ipucu": "İki olumlu yargı arasında hangi bağlaç kullanılır?",
+      "id": "s08.turkce.u01.k31.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: T.Y.8.19)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.turkce.u01.k31",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:24:11.892646+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: T.Y.8.19)",
+  "video": null
+}

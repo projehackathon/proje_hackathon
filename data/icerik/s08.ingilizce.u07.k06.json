@@ -1,0 +1,84 @@
+{
+  "ozet": "Doğada yaşam ve küresel sorunlar ünitesi, çevremizi korumanın ve doğal afetlerin dünyamız üzerindeki etkilerini anlamanın önemini vurgular. Küresel sorunlar; iklim değişikliği, ormansızlaşma ve doğal afetler gibi başlıklar altında incelenir. Örneğin, aşırı ısınma nedeniyle oluşan kuraklık, hayvanların doğal yaşam alanlarını kaybetmesine ve besin bulamamalarına neden olur. Doğal afetler ise sadece insan yapımı evleri değil, ekosistemi de ciddi şekilde tahrip eder. Birçok öğrenci, küresel ısınmanın sadece havanın ısınması olduğunu düşünerek yanılır; ancak bu durum aslında tüm iklim dengesinin bozulmasıdır. Doğayı korumak, sadece ağaç dikmekten ibaret değildir, aynı zamanda kaynakları bilinçli tüketmeyi de içerir. Geleceğimizi korumak için bugün atacağımız küçük adımlar, yarın büyük bir değişim yaratabilir.",
+  "sorular": [
+    {
+      "soru": "If we continue to destroy forests to build new settlements, which of the following is the most likely consequence for animals living there?",
+      "secenekler": {
+        "a": "They will find new and better food sources easily.",
+        "b": "Their habitats will disappear, leading to a decline in their population.",
+        "c": "They will adapt to city life and become house pets."
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Think about what happens to an animal when its home is destroyed.",
+      "id": "s08.ingilizce.u07.k06.orta.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.7.R1)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Global warming causes glaciers to melt and sea levels to rise. How does this trend specifically affect people living in coastal cities?",
+      "secenekler": {
+        "a": "They will have more space to build houses near the shore.",
+        "b": "They will face a higher risk of floods and loss of property.",
+        "c": "They will enjoy warmer winters and safer summer vacations."
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Consider the relationship between rising sea levels and coastal areas.",
+      "id": "s08.ingilizce.u07.k06.orta.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.7.R1)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "When an earthquake hits a region, it disrupts the ecosystem and human lives simultaneously. What is the most vital step to take after such a disaster to protect nature?",
+      "secenekler": {
+        "a": "Cleaning up the chemical wastes and preventing water pollution.",
+        "b": "Building more roads to connect the city to other regions.",
+        "c": "Ignoring the fallen trees and focusing only on human buildings."
+      },
+      "dogru": "a",
+      "median_time_s": 40,
+      "ipucu": "Focus on the environmental impact caused by broken infrastructure.",
+      "id": "s08.ingilizce.u07.k06.orta.3",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.7.R1)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Which of the following is an example of a natural disaster?",
+      "secenekler": {
+        "a": "Planting trees",
+        "b": "Earthquake",
+        "c": "Recycling paper"
+      },
+      "dogru": "b",
+      "median_time_s": 15,
+      "ipucu": "Identify which one happens without human intervention.",
+      "id": "s08.ingilizce.u07.k06.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.7.R1)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "What does 'deforestation' mean in terms of nature and animals?",
+      "secenekler": {
+        "a": "Cutting down many trees in a forest area.",
+        "b": "Protecting animals in a national park.",
+        "c": "Cleaning the ocean from plastic waste."
+      },
+      "dogru": "a",
+      "median_time_s": 20,
+      "ipucu": "Look for the root word 'forest'.",
+      "id": "s08.ingilizce.u07.k06.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.7.R1)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.ingilizce.u07.k06",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:06:14.991103+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: ENG.8.7.R1)",
+  "video": null
+}

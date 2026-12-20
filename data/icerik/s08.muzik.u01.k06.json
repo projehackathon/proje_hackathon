@@ -1,0 +1,84 @@
+{
+  "ozet": "Müzikte ritim, zamanın belirli vuruşlarla bölünerek düzenlenmesi sanatıdır. Ritim kalıpları ise farklı uzunluktaki notaların veya susların bir araya gelerek oluşturduğu ritmik cümlelerdir. Örneğin bir dört dörtlük ölçü içinde iki tane ikilik nota veya dört tane dörtlük nota kullanarak basit bir ritim oluşturabilirsiniz. Ritim çalışırken en sık yapılan yanlış, vuruş hızını sabit tutmadan hızlanıp yavaşlamaktır. Sabit bir vuruş akışı, müziğin temel taşı olan metronom hissine sadık kalmanızı sağlar. Kendi ritim kalıbınızı yazarken önce basit vuruşları birleştirerek başlamak başarınızı artıracaktır. Ritim, sadece notaların değil, aynı zamanda aradaki sessizliklerin de uyumudur.",
+  "sorular": [
+    {
+      "soru": "Bir besteci 4/4'lük bir ölçüde ilk iki vuruşu bir adet ikilik nota ile doldurmuştur. Geriye kalan iki vuruşu, sekizlik notalardan oluşan bir ritim kalıbıyla tamamlamak isterse toplam kaç adet sekizlik nota kullanmalıdır?",
+      "secenekler": {
+        "a": "2 adet",
+        "b": "4 adet",
+        "c": "8 adet"
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "4/4'lük ölçüde bir vuruşa iki adet sekizlik nota sığar; geriye kalan vuruş sayısını iki ile çarpın.",
+      "id": "s08.muzik.u01.k06.orta.1",
+      "kaynak": "YZ taslağı (kazanım: MÜZ.8.1.6)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Ahmet, her vuruşu bir adım olarak düşünerek 'adım-adım-dur-adım' şeklinde bir ritim dizisi oluşturmuştur. Eğer 'dur' ifadesi bir dörtlük susa denk geliyorsa, bu ritim kalıbının toplam süresi kaç dörtlük nota değerindedir?",
+      "secenekler": {
+        "a": "3 vuruş",
+        "b": "4 vuruş",
+        "c": "5 vuruş"
+      },
+      "dogru": "b",
+      "median_time_s": 50,
+      "ipucu": "Her kelimeyi veya sus işaretini bir dörtlük değer olarak toplayın.",
+      "id": "s08.muzik.u01.k06.orta.2",
+      "kaynak": "YZ taslağı (kazanım: MÜZ.8.1.6)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Ritim kalıpları oluştururken 'senkop' etkisi yaratmak isteyen bir öğrenci, güçlü vuruşu değil de zayıf vuruşu vurgulamaya karar vermiştir. Aşağıdakilerden hangisi bu öğrencinin ritimsel akışta yaptığı değişikliği en iyi açıklar?",
+      "secenekler": {
+        "a": "Vuruşları daha yavaş bir tempoda icra etmiştir.",
+        "b": "Ritimdeki vurgu yerlerini kaydırarak dinamik bir yapı kurmuştur.",
+        "c": "Nota değerlerini değiştirerek ölçüyü uzatmıştır."
+      },
+      "dogru": "b",
+      "median_time_s": 60,
+      "ipucu": "Senkop, vurgunun beklenmedik zayıf zaman dilimine kaydırılmasıdır.",
+      "id": "s08.muzik.u01.k06.orta.3",
+      "kaynak": "YZ taslağı (kazanım: MÜZ.8.1.6)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Aşağıdakilerden hangisi bir ritim kalıbı oluştururken kullanılan temel yapı taşlarından biri değildir?",
+      "secenekler": {
+        "a": "Nota değerleri",
+        "b": "Sus işaretleri",
+        "c": "Melodi tınısı"
+      },
+      "dogru": "c",
+      "median_time_s": 20,
+      "ipucu": "Ritim zamanlama ile ilgilidir, sesin rengiyle değil.",
+      "id": "s08.muzik.u01.k06.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: MÜZ.8.1.6)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "4/4'lük bir ölçü içerisinde kaç adet dörtlük nota bulunabilir?",
+      "secenekler": {
+        "a": "2",
+        "b": "4",
+        "c": "8"
+      },
+      "dogru": "b",
+      "median_time_s": 15,
+      "ipucu": "Ölçü sayısı, içindeki nota toplamını belirler.",
+      "id": "s08.muzik.u01.k06.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: MÜZ.8.1.6)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.muzik.u01.k06",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:15:12.654015+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: MÜZ.8.1.6)",
+  "video": null
+}

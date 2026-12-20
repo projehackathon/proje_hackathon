@@ -1,0 +1,84 @@
+{
+  "ozet": "Anahtar kelime, bir metnin ya da konuşmanın temel konusunu ve iletmek istediği asıl düşünceyi temsil eden en önemli kelimelerdir. Bu kelimeleri belirlemek için dinlediğiniz içeriğin ne anlattığını ve hangi kavramların sürekli vurgulandığını anlamaya çalışmalısınız. Örneğin, bir arkadaşınızın doğa yürüyüşü anısını dinlerken 'ağaç', 'patika' ve 'huzur' gibi kelimeler metnin anahtar kavramları olabilir. Bir konuşmayı çözümlemek, o konuşmanın özetini çıkarmak ve mesajı kavramak için oldukça etkili bir yöntemdir. Anahtar kelimeleri seçerken yapılan en sık yanlış, konuyla doğrudan ilgisi olmayan veya metinde bir kez geçen detay bilgileri anahtar kelime sanmaktır. Sadece özel isimleri veya büyük harfli kelimeleri anahtar kelime olarak seçmek de içeriği tam yansıtmayabilir. Bu yüzden içeriğin bütününe odaklanarak en çok tekrar eden kavramları not etmek, dinlediklerinizi anlamlandırmanızı kolaylaştırır.",
+  "sorular": [
+    {
+      "soru": "Bir teknoloji seminerini izlerken konuşmacının sürekli 'veri güvenliği', 'şifreleme' ve 'kişisel gizlilik' kavramlarını kullandığını fark eden bir öğrenci için aşağıdakilerden hangisi en kapsayıcı anahtar kelime grubu olabilir?",
+      "secenekler": {
+        "a": "Seminer, teknoloji, konuşmacı",
+        "b": "Veri güvenliği, gizlilik, şifreleme",
+        "c": "Siber dünya, bilgisayar, internet"
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Konuşmacının üzerinde durduğu temel sorun veya çözüm neydi?",
+      "id": "s08.turkce.u01.k06.orta.1",
+      "kaynak": "YZ taslağı (kazanım: T.D.8.13)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Okul bahçesinde çevre kirliliğini anlatan bir konuşma dinleyen Ali, notlarını alırken 'temizlik', 'çöp' ve 'geri dönüşüm' kelimelerini vurgulamıştır. Ali'nin bu kelimeleri seçmesindeki temel amaç aşağıdakilerden hangisi olabilir?",
+      "secenekler": {
+        "a": "Konuşmanın ana fikrini ve içeriğini özetleyebilmek",
+        "b": "Konuşmacının en çok kullandığı isimleri belirlemek",
+        "c": "Konuşmadaki gereksiz detayları ayıklamak"
+      },
+      "dogru": "a",
+      "median_time_s": 50,
+      "ipucu": "Anahtar kelimeler genellikle dinlenilen metnin özünü temsil eder.",
+      "id": "s08.turkce.u01.k06.orta.2",
+      "kaynak": "YZ taslağı (kazanım: T.D.8.13)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir belgesel izlerken 'fotosentez', 'oksijen' ve 'karbondioksit' kelimelerinin sıkça tekrarlandığını duyan bir öğrenci, belgeselin konusunu çözümlerken hangisini kullanması beklenir?",
+      "secenekler": {
+        "a": "Bitkilerin yaşam döngüsü ve gaz alışverişi",
+        "b": "Dünyanın genel iklim değişikliği sorunları",
+        "c": "Doğa yürüyüşlerinin önemi ve faydaları"
+      },
+      "dogru": "a",
+      "median_time_s": 55,
+      "ipucu": "Kelime grupları sizi doğrudan belgeselin ana konusuna götürür.",
+      "id": "s08.turkce.u01.k06.orta.3",
+      "kaynak": "YZ taslağı (kazanım: T.D.8.13)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Dinlediğimiz bir metindeki en önemli, metnin konusunu en iyi özetleyen kelimelere ne denir?",
+      "secenekler": {
+        "a": "Yardımcı kelimeler",
+        "b": "Anahtar kelimeler",
+        "c": "Kişisel kelimeler"
+      },
+      "dogru": "b",
+      "median_time_s": 20,
+      "ipucu": "Metni 'açan' kelimeler olarak düşünün.",
+      "id": "s08.turkce.u01.k06.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: T.D.8.13)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Bir metni çözümlemek için anahtar kelime belirlerken hangisine dikkat edilmelidir?",
+      "secenekler": {
+        "a": "Metinde en çok vurgulanan kavramlara",
+        "b": "Sadece metnin başlığına",
+        "c": "Yazarın en sevdiği kelimelere"
+      },
+      "dogru": "a",
+      "median_time_s": 25,
+      "ipucu": "Sık tekrar eden kavramlar, konuyu ele verir.",
+      "id": "s08.turkce.u01.k06.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: T.D.8.13)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.turkce.u01.k06",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:22:04.689303+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: T.D.8.13)",
+  "video": null
+}

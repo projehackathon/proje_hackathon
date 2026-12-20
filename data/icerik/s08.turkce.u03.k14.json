@@ -1,0 +1,84 @@
+{
+  "ozet": "Metnin bölümlerini belirleme, bir yazının giriş, gelişme ve sonuç kısımlarını ayırt ederek anlam bütünlüğünü kavramaktır. Giriş bölümü konunun tanıtıldığı yerdir, gelişme bölümü ayrıntıların açıklandığı kısımdır, sonuç ise ana fikrin bağlandığı yerdir. Örneğin bir doğa makalesinde ilk paragrafta ağaçların önemi anlatılırken, gelişmede ormanların faydaları listelenir ve sonuçta ağaç dikme çağrısı yapılır. En sık yapılan hata, metni tek bir blok gibi düşünerek paragraflar arasındaki geçiş bağlaçlarını ve fikir değişimlerini göz ardı etmektir. Metni analiz ederken yazarın düşüncesinin nerede değiştiğine odaklanmak, bölümleri hızlıca görmenizi sağlar. Doğru çözümleme sayesinde karmaşık metinleri bile kısa sürede anlayabilirsiniz.",
+  "sorular": [
+    {
+      "soru": "Bir doğa yazısında; 'Ormanlar, dünyanın ciğerleri olarak kabul edilir ve atmosfer dengesini sağlar' cümlesinden sonra 'Ancak şehirleşme ile birlikte bu yeşil alanlar hızla yok olmaktadır' ifadesine geçiliyor. Bu geçiş metnin hangi bölümüyle doğrudan ilgilidir?",
+      "secenekler": {
+        "a": "Giriş bölümünün tamamlanması",
+        "b": "Gelişme bölümündeki düşünce akışı",
+        "c": "Sonuç bölümündeki yargı"
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Konu girişte tanımlanmış, şimdi ise konunun bir sorunu açıklanıyor.",
+      "id": "s08.turkce.u03.k14.orta.1",
+      "kaynak": "YZ taslağı (kazanım: T.O.8.15)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Doğa sevgisini anlatan bir metinde, son paragrafta 'Sonuç olarak, her birey yılda en az bir fidan dikerek geleceğe nefes olmalıdır' deniliyor. Bu cümle metnin bölümsel yapısı açısından nasıl değerlendirilmeli?",
+      "secenekler": {
+        "a": "Giriş kısmında değinilen temel soruna çözüm önerisi getiren sonuç cümlesidir.",
+        "b": "Gelişme bölümünde detaylandırılan örneklerin sadece bir tekrarıdır.",
+        "c": "Metnin ana fikrini değiştiren yeni bir gelişme paragrafı başlangıcıdır."
+      },
+      "dogru": "a",
+      "median_time_s": 50,
+      "ipucu": "Sonuç bölümü genellikle bir özet veya çağrı içerir.",
+      "id": "s08.turkce.u03.k14.orta.2",
+      "kaynak": "YZ taslağı (kazanım: T.O.8.15)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir metni incelerken 'örneğin, oysa ki, özetle' gibi ifadelerin yer aldığı kısımlara dikkat etmek bize ne kazandırır?",
+      "secenekler": {
+        "a": "Metnin bölümlerini, özellikle düşüncenin yönünü ve akışını kolayca belirlememizi sağlar.",
+        "b": "Metindeki tüm noktalama hatalarını düzelterek yazım kurallarını öğretir.",
+        "c": "Metindeki kelimelerin gerçek ve mecaz anlamlarını bulmamıza yardımcı olur."
+      },
+      "dogru": "a",
+      "median_time_s": 40,
+      "ipucu": "Bu tür ifadeler geçiş ve bağlantı unsurlarıdır.",
+      "id": "s08.turkce.u03.k14.orta.3",
+      "kaynak": "YZ taslağı (kazanım: T.O.8.15)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Metnin giriş bölümünde genellikle ne yapılır?",
+      "secenekler": {
+        "a": "Konu ve ana düşünce kısaca tanıtılır.",
+        "b": "Konuyla ilgili tüm örnekler bitirilir.",
+        "c": "Metin tamamen sonuçlandırılarak özetlenir."
+      },
+      "dogru": "a",
+      "median_time_s": 20,
+      "ipucu": "Giriş, metnin kapısıdır.",
+      "id": "s08.turkce.u03.k14.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: T.O.8.15)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Metinlerde düşünce akışının toplandığı ve yargıya bağlandığı bölüme ne ad verilir?",
+      "secenekler": {
+        "a": "Giriş",
+        "b": "Gelişme",
+        "c": "Sonuç"
+      },
+      "dogru": "c",
+      "median_time_s": 15,
+      "ipucu": "Metnin nihayete erdiği yerdir.",
+      "id": "s08.turkce.u03.k14.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: T.O.8.15)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.turkce.u03.k14",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:29:04.416396+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: T.O.8.15)",
+  "video": null
+}

@@ -1,0 +1,84 @@
+{
+  "ozet": "Classroom life and learning unite, öğrencilerin sınıftaki öğrenme tercihlerini ve kullandıkları teknolojileri ifade etmelerini sağlar. Bu ünite, hangi aktiviteleri yapmaktan hoşlandığımızı veya hangi dijital araçların öğrenmemizi kolaylaştırdığını anlatmamıza yardımcı olur. Örneğin, bir öğrenci 'I prefer doing interactive quizzes because they are fun' diyerek tercihini belirtebilir. Sık yapılan bir yanlış ise tercihleri ifade ederken 'prefer' kelimesinden sonra fiillere yanlış ekler getirmektir. Doğrusu 'I prefer studying with flashcards' şeklinde olmalıdır. Bu ünite sayesinde İngilizce olarak eğitim hayatımızdaki deneyimlerimizi rahatça paylaşabiliriz. Teknolojinin sınıfa kattığı yenilikleri tartışmak, dil becerimizi güçlendirir.",
+  "sorular": [
+    {
+      "soru": "Ayşe prefers using online platforms for vocabulary exercises because she likes interactive games. Which of the following is correct according to her preference?",
+      "secenekler": {
+        "a": "She dislikes playing games during lessons.",
+        "b": "She thinks online games help her learn words better.",
+        "c": "She prefers traditional textbook methods over technology."
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Cümledeki 'because' kısmına dikkat et, Ayşe'nin neden tercih ettiğini açıklıyor.",
+      "id": "s08.ingilizce.u02.k16.orta.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.2.W5)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Which sentence is suitable for a student who likes working in groups rather than studying alone?",
+      "secenekler": {
+        "a": "I prefer working alone to group projects.",
+        "b": "I find group work more motivating than individual study.",
+        "c": "Studying alone is better than collaborating with friends."
+      },
+      "dogru": "b",
+      "median_time_s": 40,
+      "ipucu": "Grup çalışmasını sevdiğini belirten cümleyi seç.",
+      "id": "s08.ingilizce.u02.k16.orta.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.2.W5)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Ali: I love using smart boards in class. Can: I agree, they are great. Which of the following is true?",
+      "secenekler": {
+        "a": "Ali and Can have different opinions about smart boards.",
+        "b": "Ali dislikes using technology in the classroom.",
+        "c": "Can supports Ali's opinion about smart boards."
+      },
+      "dogru": "c",
+      "median_time_s": 35,
+      "ipucu": "Can'in 'I agree' ifadesine odaklan.",
+      "id": "s08.ingilizce.u02.k16.orta.3",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.2.W5)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "I __________ using flashcards to memorize new words.",
+      "secenekler": {
+        "a": "prefer",
+        "b": "hate",
+        "c": "not"
+      },
+      "dogru": "a",
+      "median_time_s": 20,
+      "ipucu": "Tercih belirtmek için kullanılan fiili seç.",
+      "id": "s08.ingilizce.u02.k16.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.2.W5)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Which one is a learning technology?",
+      "secenekler": {
+        "a": "A pencil",
+        "b": "An online quiz app",
+        "c": "A wooden chair"
+      },
+      "dogru": "b",
+      "median_time_s": 15,
+      "ipucu": "Teknoloji içeren seçeneği bul.",
+      "id": "s08.ingilizce.u02.k16.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.2.W5)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.ingilizce.u02.k16",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T01:55:07.622833+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: ENG.8.2.W5)",
+  "video": null
+}

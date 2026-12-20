@@ -1,0 +1,84 @@
+{
+  "ozet": "Dinlediğinin veya izlediğinin yüzey anlamı, konuşmacının veya içeriğin doğrudan ifade ettiği, herhangi bir gizli anlam veya yorum gerektirmeyen açık bilgilerdir. Bu seviye, metindeki temel olay örgüsünü, kişileri, zamanı ve mekanı anlamanızı sağlayan ilk basamaktır. Örneğin, izlediğiniz bir haber bülteninde 'Yarın hava yağmurlu olacak' denildiğinde, bu cümlenin yüzey anlamı doğrudan yarın gerçekleşecek olan hava durumudur. Birçok öğrenci, metni derinlemesine analiz etmeye çalışırken, metinde açıkça yazılı olan bu basit bilgileri gözden kaçırabilmektedir. Yüzey anlamı belirlemek, etkili bir okuma ve dinleme sürecinin temelini oluşturur. Bu yetenek sayesinde olayları daha hızlı kavrayabilir ve analiz aşamasına daha sağlam bir zeminle geçiş yapabilirsiniz.",
+  "sorular": [
+    {
+      "soru": "Bir okul toplantısında müdür, 'Okul bahçesindeki ağaçlar yarın sabah saat dokuzda budanacak, bu yüzden bahçeye çıkılmayacak.' demiştir. Bu konuşmadan çıkarılabilecek yüzey anlamı nedir?",
+      "secenekler": {
+        "a": "Bahçe ağaçları yaşlandığı için kesilmektedir.",
+        "b": "Yarın sabah okul bahçesinde bulunmak yasaktır.",
+        "c": "Okul müdürü ağaç budama konusunda uzmanlaşmıştır."
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Konuşmacının doğrudan verdiği yasaklama veya kısıtlama kararına odaklanın.",
+      "id": "s08.turkce.u06.k02.orta.1",
+      "kaynak": "YZ taslağı (kazanım: T.D.8.5)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Yemek tarifi videosunda sunucu, 'Keki fırına vermeden önce kalıbı mutlaka yağlamalısınız, aksi takdirde kekiniz yapışacaktır.' ifadesini kullanmıştır. Bu cümlenin yüzey anlamı hangisidir?",
+      "secenekler": {
+        "a": "Yağlanmayan kek kalıbında kek yapışabilir.",
+        "b": "Kek yapmak oldukça zor ve dikkat isteyen bir iştir.",
+        "c": "Kek kalıbını yağlamak sadece profesyonel aşçılar için gereklidir."
+      },
+      "dogru": "a",
+      "median_time_s": 40,
+      "ipucu": "Cümledeki 'aksi takdirde' ifadesinden sonra gelen uyarıya dikkat edin.",
+      "id": "s08.turkce.u06.k02.orta.2",
+      "kaynak": "YZ taslağı (kazanım: T.D.8.5)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Hava durumu raporunda, 'Hafta sonu tüm bölgede şiddetli lodos bekleniyor, dışarı çıkarken dikkatli olun.' uyarısı yapılmıştır. Bu izlenimin doğrudan sunduğu bilgi nedir?",
+      "secenekler": {
+        "a": "Lodos, bölgede her mevsim etkili olan bir rüzgardır.",
+        "b": "Hafta sonu hava koşulları nedeniyle dışarıda tedbirli olunmalıdır.",
+        "c": "Bölge halkı, kötü hava koşulları nedeniyle evden çıkmayı sevmemektedir."
+      },
+      "dogru": "b",
+      "median_time_s": 50,
+      "ipucu": "Cümledeki tavsiyeyi ve hava olayının gerçekleşeceği zaman dilimini temel alın.",
+      "id": "s08.turkce.u06.k02.orta.3",
+      "kaynak": "YZ taslağı (kazanım: T.D.8.5)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Öğretmen, 'Yarınki fen bilgisi sınavımız saat 10.00'da başlayacak.' dedi. Bu cümleden ulaşılan yüzey bilgisi nedir?",
+      "secenekler": {
+        "a": "Sınavın hangi dersten yapılacağı.",
+        "b": "Sınavın başlangıç saati.",
+        "c": "Sınavın zorluk derecesi."
+      },
+      "dogru": "b",
+      "median_time_s": 20,
+      "ipucu": "Cümlede net olarak belirtilen zaman verisine bakınız.",
+      "id": "s08.turkce.u06.k02.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: T.D.8.5)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Bir reklam filminde, 'Bu diş macunu dişleri iki ton beyazlatır.' denmektedir. Yüzey anlam nedir?",
+      "secenekler": {
+        "a": "Diş macununun beyazlatma etkisi.",
+        "b": "Ürünün fiyatı ve kalitesi.",
+        "c": "Diş macununun içeriğindeki maddeler."
+      },
+      "dogru": "a",
+      "median_time_s": 25,
+      "ipucu": "Reklamın kullanıcıya doğrudan vaat ettiği faydayı bulun.",
+      "id": "s08.turkce.u06.k02.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: T.D.8.5)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.turkce.u06.k02",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:37:12.567592+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: T.D.8.5)",
+  "video": null
+}

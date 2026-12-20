@@ -1,0 +1,84 @@
+{
+  "ozet": "Sınıf içi yaşam ve öğrenme yöntemleri, eğitim hayatımızın en temel yapı taşlarını oluşturur. Her öğrencinin kendine has bir öğrenme stili vardır; bazıları görsel materyallerle, bazıları ise işitsel aktivitelerle daha kolay öğrenir. Örneğin, bir öğrenci dijital eğitim teknolojilerini kullanarak etkileşimli testler çözmeyi tercih ederken, diğeri geleneksel yöntem olan grup tartışmalarını seçebilir. Kendi öğrenme tarzınızı belirlemek, çalışma veriminizi artırmak için yapabileceğiniz en önemli adımdır. İngilizce konuşurken 'I prefer' veya 'I would rather' kalıplarını kullanarak tercihlerinizi ifade edebilirsiniz. Ancak, sadece bir yönteme bağlı kalıp diğerlerini tamamen reddetmek veya denememek sık yapılan bir hatadır. Farklı öğrenme araçlarını keşfetmek, akademik başarınızı ve sınıf içi katılımınızı güçlendirecektir.",
+  "sorular": [
+    {
+      "soru": "Ayşe okulda dijital tahta kullanımını çok sevmektedir ancak öğretmeninin sessiz bir şekilde kitap okuma saati yapması onu biraz sıkmaktadır. Ayşe'nin öğrenme tercihi hakkında ne söylenebilir?",
+      "secenekler": {
+        "a": "Ayşe sadece geleneksel yöntemlerden hoşlanır.",
+        "b": "Ayşe etkileşimli ve teknolojik öğrenme ortamlarını tercih eder.",
+        "c": "Ayşe grup çalışmalarında her zaman en başarılı öğrencidir."
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Dijital araçları sevmesi, onun teknolojiyle desteklenen eğitimi tercih ettiğini gösterir.",
+      "id": "s08.ingilizce.u02.k21.orta.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.2.S3)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Ali: 'I would rather do a science experiment than listen to a long lecture.' ifadesini kullanıyor. Ali'nin tercihi için hangi yorum doğrudur?",
+      "secenekler": {
+        "a": "Ali uygulamalı öğrenmeyi, teorik dinlemeye tercih etmektedir.",
+        "b": "Ali fen derslerinden nefret eder ve hiç çalışmak istemez.",
+        "c": "Ali öğretmenini dinlemekten keyif alır ancak deneyleri sevmez."
+      },
+      "dogru": "a",
+      "median_time_s": 40,
+      "ipucu": "Cümledeki 'would rather...than' yapısı, iki seçenek arasındaki öncelik farkını belirtir.",
+      "id": "s08.ingilizce.u02.k21.orta.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.2.S3)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Sınıf öğretmeniniz bir proje ödevi için size seçim hakkı veriyor. Eğer görsel öğrenme stilini benimsiyorsanız, hangisini seçmeniz en uygun olur?",
+      "secenekler": {
+        "a": "Uzun bir metin yazıp öğretmenine okumak.",
+        "b": "Sadece ses kaydı alarak bilgileri anlatmak.",
+        "c": "Konu ile ilgili renkli infografikler ve grafikler tasarlamak."
+      },
+      "dogru": "c",
+      "median_time_s": 35,
+      "ipucu": "Görsel öğrenenler renkler, şekiller ve görüntüler üzerinden daha iyi bilgi edinirler.",
+      "id": "s08.ingilizce.u02.k21.orta.3",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.2.S3)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "İngilizcede bir şeyi bir başka şeye tercih ettiğinizi söylerken hangi kalıbı kullanırsınız?",
+      "secenekler": {
+        "a": "I prefer ... to ...",
+        "b": "I like ... very well.",
+        "c": "I am good at ..."
+      },
+      "dogru": "a",
+      "median_time_s": 20,
+      "ipucu": "Tercih etmek fiili 'prefer' kelimesiyle ifade edilir.",
+      "id": "s08.ingilizce.u02.k21.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.2.S3)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Aşağıdakilerden hangisi sınıf içinde öğrenmeyi destekleyen bir teknoloji aracıdır?",
+      "secenekler": {
+        "a": "Bahçe süpürgesi",
+        "b": "Etkileşimli akıllı tahta",
+        "c": "Okul servisi"
+      },
+      "dogru": "b",
+      "median_time_s": 15,
+      "ipucu": "Eğitim teknolojileri genellikle ekran veya yazılım tabanlıdır.",
+      "id": "s08.ingilizce.u02.k21.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.2.S3)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.ingilizce.u02.k21",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T01:55:12.849150+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: ENG.8.2.S3)",
+  "video": null
+}

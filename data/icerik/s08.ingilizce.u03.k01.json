@@ -1,0 +1,84 @@
+{
+  "ozet": "Kişisel yaşam ve esenlik, günlük tercihlerimizin ve dijital alışkanlıklarımızın ruhsal ve fiziksel sağlığımız üzerindeki etkilerini kapsar. Örneğin, telefonla çok uzun süre vakit geçirmek göz yorgunluğuna ve sosyal izolasyona yol açabilir, bu yüzden dengeyi kurmak önemlidir. Sevdiğimiz filmleri izlemek veya görsel sanatlarla ilgilenmek, günün stresini atmamıza yardımcı olan harika kişisel tercihlerdir. Ancak pek çok öğrenci, dijital cihazları sadece eğlence aracı olarak görüp bunların fiziksel aktiviteler üzerindeki kısıtlayıcı etkisini göz ardı etmektedir. Sağlıklı bir yaşam tarzı için hem sanal dünyadaki süremizi yönetmeli hem de gerçek dünyadaki sosyal etkileşimlerimize vakit ayırmalıyız. Dinleme metinlerini takip etmeden önce konuya dair beklentiler oluşturmak, ana fikri daha hızlı kavramamızı sağlar.",
+  "sorular": [
+    {
+      "soru": "Ayşe gün boyunca sürekli telefonunda oyun oynamaktadır ve akşam saatlerinde baş ağrısı ile göz yorgunluğu yaşamaktadır. Bu durum göz önüne alındığında Ayşe'nin sağlığı için hangisini yapması en doğrudur?",
+      "secenekler": {
+        "a": "Oyun süresini artırıp farklı oyunlar denemek.",
+        "b": "Dijital cihaz kullanımını sınırlandırıp sosyal aktivitelerle dengelemek.",
+        "c": "Daha parlak ekranlarda oyun oynamaya devam etmek."
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Dijital cihazlar ve sağlık arasındaki dengeyi düşünün.",
+      "id": "s08.ingilizce.u03.k01.orta.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.3.L1)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir arkadaşınız film tercihlerinden bahsederken 'I prefer watching documentaries to action movies' demiştir. Buna göre arkadaşınızın tercihine yönelik çıkarımımız ne olabilir?",
+      "secenekler": {
+        "a": "Aksiyon filmlerini belgesellere göre daha çok seviyor.",
+        "b": "Belgesel izlemek yerine aksiyon filmi seçiyor.",
+        "c": "Belgesel izlemeyi aksiyon filmi izlemeye tercih ediyor."
+      },
+      "dogru": "c",
+      "median_time_s": 40,
+      "ipucu": "'Prefer ... to ...' yapısının tercih bildirdiğini hatırlayın.",
+      "id": "s08.ingilizce.u03.k01.orta.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.3.L1)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Sosyal medya ve mobil oyunların aşırı kullanımı bireyin sosyal becerilerini nasıl etkileyebilir?",
+      "secenekler": {
+        "a": "Yüz yüze iletişim yeteneklerini zayıflatabilir ve yalnızlığa itebilir.",
+        "b": "İnsanlarla daha kolay arkadaşlık kurmasını sağlar.",
+        "c": "Sadece fiziksel sağlığı etkiler, sosyal yaşamı etkilemez."
+      },
+      "dogru": "a",
+      "median_time_s": 50,
+      "ipucu": "Sanal dünyanın gerçek sosyal ilişkiler üzerindeki etkisini düşünün.",
+      "id": "s08.ingilizce.u03.k01.orta.3",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.3.L1)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Hangisi sağlıklı bir yaşam tarzı alışkanlığı olarak kabul edilir?",
+      "secenekler": {
+        "a": "Günde 8 saat telefonla oyun oynamak.",
+        "b": "Düzenli egzersiz yapmak ve dengeli beslenmek.",
+        "c": "Gece geç saatlere kadar ekran başında kalmak."
+      },
+      "dogru": "b",
+      "median_time_s": 20,
+      "ipucu": "Hangi seçenek vücudumuza iyi gelir?",
+      "id": "s08.ingilizce.u03.k01.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.3.L1)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Görsel sanatlar ile ilgilenmek bir bireyin ruh sağlığını nasıl etkileyebilir?",
+      "secenekler": {
+        "a": "Kişiyi daha stresli ve yorgun yapar.",
+        "b": "Kişinin yaratıcılığını geliştirir ve rahatlatır.",
+        "c": "Görsel sanatların ruh sağlığı üzerinde hiçbir etkisi yoktur."
+      },
+      "dogru": "b",
+      "median_time_s": 25,
+      "ipucu": "Sanatın insan üzerindeki olumlu etkilerini düşünün.",
+      "id": "s08.ingilizce.u03.k01.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.3.L1)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.ingilizce.u03.k01",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T01:56:13.571079+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: ENG.8.3.L1)",
+  "video": null
+}

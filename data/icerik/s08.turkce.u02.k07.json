@@ -1,0 +1,84 @@
+{
+  "ozet": "Söz sanatları, dilin etkileyiciliğini artırmak ve anlatımı güçlendirmek için başvurulan edebi yollardır. Benzetme, kişileştirme ve abartma gibi yöntemler, yazarın duygularını okuyucuya aktarmasını kolaylaştırır. Örneğin, 'Vatan bir anne gibi kucağını açtı' cümlesinde vatan, bir anneye benzetilerek sevgi duygusu pekiştirilmiştir. Söz sanatlarını belirlemek için cümlenin gerçek anlamının dışına çıkıp çıkmadığına dikkat edilmelidir. Sık yapılan bir yanlış ise, her mecazlı anlatımı mutlaka bir söz sanatı sanmaktır; oysa söz sanatı, mantıksal bir karşılaştırma veya duygu aktarımı gerektirir. Dinlediğiniz metinlerde bu sanatları fark etmek, yazarın vermek istediği mesajı daha derinlemesine kavramanıza yardımcı olur. Bu sayede kelimelerin ruhunu hissederek metni anlamlandırabilirsiniz.",
+  "sorular": [
+    {
+      "soru": "Bir konuşmacı vatan için 'O, gökyüzünün altında nazlı bir çiçek gibi açtı.' ifadesini kullanmıştır. Bu cümledeki söz sanatı ve kullanımıyla ilgili hangisi doğrudur?",
+      "secenekler": {
+        "a": "Kişileştirme yapılmış ve doğa ile bütünlük kurulmuştur.",
+        "b": "Benzetme kullanılmış, vatanın güzelliği çiçeğe benzetilmiştir.",
+        "c": "Abartma yapılmış, vatanın boyutu olduğundan büyük gösterilmiştir."
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Cümlede geçen 'gibi' edatı bir karşılaştırma kurulduğunu gösterir.",
+      "id": "s08.turkce.u02.k07.orta.1",
+      "kaynak": "YZ taslağı (kazanım: T.D.8.16)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Dinlediğiniz bir şiirde 'Dağlar vatan sevdasıyla ağladı, ovalar kederiyle sarardı.' deniliyorsa burada hangi sanat ve mantıksal gerekçesi mevcuttur?",
+      "secenekler": {
+        "a": "Kişileştirme; doğa ögelerine insan duygusu yüklenmiştir.",
+        "b": "Benzetme; dağlar ve ovalar birer insana benzetilmiştir.",
+        "c": "Abartma; doğa olayları olduğundan daha büyük anlatılmıştır."
+      },
+      "dogru": "a",
+      "median_time_s": 50,
+      "ipucu": "Ağlamak ve kederlenmek sadece canlılara özgü birer insani özelliktir.",
+      "id": "s08.turkce.u02.k07.orta.2",
+      "kaynak": "YZ taslağı (kazanım: T.D.8.16)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Vatan sevgisini anlatan bir metinde 'Bu sevda, dünyaları içine sığdıracak kadar büyük bir kalptir.' cümlesi geçiyorsa yazar neyi amaçlamıştır?",
+      "secenekler": {
+        "a": "Benzetme yaparak sevgiyi somutlaştırmayı.",
+        "b": "Kişileştirme ile vatanı canlandırmayı.",
+        "c": "Abartma yoluyla duygunun yoğunluğunu vurgulamayı."
+      },
+      "dogru": "c",
+      "median_time_s": 40,
+      "ipucu": "Bir kalbin dünyaları içine alması fiziksel olarak mümkün değildir, bu bir abartıdır.",
+      "id": "s08.turkce.u02.k07.orta.3",
+      "kaynak": "YZ taslağı (kazanım: T.D.8.16)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Bir varlığın başka bir varlığa 'gibi' kelimesiyle benzetilmesine ne ad verilir?",
+      "secenekler": {
+        "a": "Benzetme",
+        "b": "Abartma",
+        "c": "Kişileştirme"
+      },
+      "dogru": "a",
+      "median_time_s": 20,
+      "ipucu": "İki varlık arasında ilgi kurma sanatı.",
+      "id": "s08.turkce.u02.k07.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: T.D.8.16)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "'Bulutlar vatanın özlemiyle dertli dertli bakıyordu.' cümlesinde hangi söz sanatı vardır?",
+      "secenekler": {
+        "a": "Benzetme",
+        "b": "Kişileştirme",
+        "c": "Abartma"
+      },
+      "dogru": "b",
+      "median_time_s": 25,
+      "ipucu": "İnsanlara özgü 'dertli bakma' özelliği bulutlara aktarılmıştır.",
+      "id": "s08.turkce.u02.k07.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: T.D.8.16)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.turkce.u02.k07",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:25:13.604299+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: T.D.8.16)",
+  "video": null
+}

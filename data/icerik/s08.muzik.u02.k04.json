@@ -1,0 +1,84 @@
+{
+  "ozet": "Müzik teknolojisi, dijital ortamda ses üretmek, kaydetmek ve düzenlemek için kullanılan donanım ve yazılımların bir bütünüdür. Donanım fiziksel cihazları ifade ederken, yazılım sesleri işleyen bilgisayar programlarıdır. Örneğin, bir mikrofon sesi dijital veriye dönüştüren donanım iken, bu sesi kesip düzenlediğimiz ses işleme programı yazılımdır. Müzik yaparken bu iki ögenin uyumlu çalışması kaliteli bir kayıt süreci için kritiktir. Sık yapılan bir yanlış, sadece pahalı donanım almanın profesyonel bir sonuç için yeterli olacağını düşünmektir. Oysa yazılımın yetenekleri ve kullanıcının teknik bilgisi en az donanım kadar etkilidir. Dijital müzik üretiminde bu iki unsuru dengeli kullanmak, yaratıcılığımızı teknoloji ile buluşturmamızı sağlar.",
+  "sorular": [
+    {
+      "soru": "Bir okul projesinde ses kaydı yapan Elif, mikrofonuna rağmen sesin bilgisayara çok cızırtılı gittiğini fark eder. Yazılımın ayarlarını kontrol ettiğinde ses kartı sürücüsünün yanlış seçildiğini görür. Bu durum müzik teknolojisi hakkında bize neyi kanıtlar?",
+      "secenekler": {
+        "a": "Donanımın tek başına yeterli olduğunu",
+        "b": "Yazılımın donanımı doğru tanıması gerektiğini",
+        "c": "Mikrofonların yazılımdan bağımsız çalıştığını"
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Cihazlar ve programlar arasındaki iletişim kopukluğu bir yazılım ayarı sorunudur.",
+      "id": "s08.muzik.u02.k04.orta.1",
+      "kaynak": "YZ taslağı (kazanım: MÜZ.8.2.4)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Stüdyoda gitar çalan bir öğrenci, canlı sesini bilgisayara aktarırken gecikme (latency) yaşıyor. Eğer gitarı doğrudan bilgisayarın girişine takmak yerine, dijital ses arabirimi kullanarak yazılıma gönderirse bu sorun çözülür. Bu örnek donanım ve yazılım ilişkisini nasıl açıklar?",
+      "secenekler": {
+        "a": "Donanım değişimi yazılımın işleme hızını doğrudan etkiler",
+        "b": "Yazılım her zaman donanımdan daha önemlidir",
+        "c": "Donanım seçiminin yazılım üzerinde etkisi yoktur"
+      },
+      "dogru": "a",
+      "median_time_s": 50,
+      "ipucu": "Gecikme süresi genellikle kullanılan arayüzün (donanım) kalitesine bağlıdır.",
+      "id": "s08.muzik.u02.k04.orta.2",
+      "kaynak": "YZ taslağı (kazanım: MÜZ.8.2.4)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir arkadaşınız elindeki tabletle müzik yaparken ekran üzerindeki sanal piyano tuşlarına basıyor ve sesler duyuyor. Arkadaşınız bu yöntemi kullanırken fiziksel bir klavye (donanım) yerine sanal bir yazılım kullanıyor. Bu iki durumu karşılaştırdığımızda yazılımın en büyük avantajı nedir?",
+      "secenekler": {
+        "a": "Yazılım, fiziksel donanıma duyulan ihtiyacı azaltır",
+        "b": "Yazılım ses kalitesini her zaman artırır",
+        "c": "Yazılım donanımın yerini alamaz"
+      },
+      "dogru": "a",
+      "median_time_s": 40,
+      "ipucu": "Sanal araçlar, gerçek cihazları taşımadan müzik üretmemize olanak tanır.",
+      "id": "s08.muzik.u02.k04.orta.3",
+      "kaynak": "YZ taslağı (kazanım: MÜZ.8.2.4)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Aşağıdakilerden hangisi bir müzik teknolojisi donanımıdır?",
+      "secenekler": {
+        "a": "Ses kaydetme programı",
+        "b": "Mikrofon",
+        "c": "Ses dosyası formatı"
+      },
+      "dogru": "b",
+      "median_time_s": 20,
+      "ipucu": "Donanım, elle tutulabilen fiziksel bir parçadır.",
+      "id": "s08.muzik.u02.k04.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: MÜZ.8.2.4)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Bilgisayarda sesleri düzenlememizi sağlayan, ekran üzerinde gördüğümüz programlara ne ad verilir?",
+      "secenekler": {
+        "a": "Donanım",
+        "b": "Yazılım",
+        "c": "Hoparlör"
+      },
+      "dogru": "b",
+      "median_time_s": 20,
+      "ipucu": "Bu öge bilgisayarın içinde yüklü olan kodlar bütünüdür.",
+      "id": "s08.muzik.u02.k04.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: MÜZ.8.2.4)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.muzik.u02.k04",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:16:04.379760+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: MÜZ.8.2.4)",
+  "video": null
+}

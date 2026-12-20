@@ -1,0 +1,84 @@
+{
+  "ozet": "Sanat ve estetik, çevremizde gördüğümüz güzellikleri kendi bakış açımızla anlamlandırma sürecidir. Yorumunu yazılı olarak ifade etmek, bir eser veya olay karşısında hissettiklerini mantıksal bir çerçevede yazıya dökmektir. Örneğin, bir resme baktığınızda sadece renkleri betimlemek yerine, o renklerin sizde uyandırdığı huzur veya heyecan duygusunu nedenleriyle açıklamak gerçek bir yorumdur. Sık yapılan en büyük yanlış ise bir sanat eserini değerlendirirken sadece 'güzel' veya 'kötü' gibi genel geçer ifadeler kullanıp, bu düşüncenin altını özgün gerekçelerle doldurmamaktır. Oysa iyi bir yorum, kişisel gözlemi kanıtlarla birleştirerek derinlik kazanır. Kendi düşüncelerimizi ifade ederken süslü kelimelerden ziyade, eserin bizde bıraktığı etkiyi yansıtan samimi cümleler kurmak esastır. Bu yetenek, sadece sanat derslerinde değil, günlük hayatımızdaki tüm iletişim süreçlerinde fikirlerimizi daha etkili anlatmamıza yardımcı olur.",
+  "sorular": [
+    {
+      "soru": "Bir okul sergisinde bir tabloyu incelerken 'Bu resimdeki karanlık tonların, ressamın yalnızlık temasını vurgulamak için seçildiğini düşünüyorum.' diyen bir öğrenci için aşağıdakilerden hangisi söylenebilir?",
+      "secenekler": {
+        "a": "Sadece gördüğü renkleri listelemiştir.",
+        "b": "Eserin duygusu ile görsel ögeler arasında bağ kurarak yorum yapmıştır.",
+        "c": "Resimdeki teknik hataları eleştirmektedir."
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Yorum yaparken eserdeki bir detayı, ortaya çıkan duyguyla ilişkilendiren seçeneği bulun.",
+      "id": "s08.turkce.u05.k27.orta.1",
+      "kaynak": "YZ taslağı (kazanım: T.Y.8.9)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir tiyatro oyunundan sonra arkadaşına 'Oyunun dekoru çok sadeydi, bu da karakterlerin iç dünyasındaki karmaşayı daha iyi anlamamızı sağladı.' diyen biri için hangisi doğrudur?",
+      "secenekler": {
+        "a": "Dekorun sade olmasını bir eksiklik olarak görmektedir.",
+        "b": "Eserin görsel özelliklerini, mesajı iletme yöntemi açısından değerlendirmiştir.",
+        "c": "Sadece dekorun renkleri hakkında bilgi vermiştir."
+      },
+      "dogru": "b",
+      "median_time_s": 50,
+      "ipucu": "Kişi sadece gözlemini söylemiyor, gözlemin bir sonuca (mesaja) nasıl hizmet ettiğini açıklıyor.",
+      "id": "s08.turkce.u05.k27.orta.2",
+      "kaynak": "YZ taslağı (kazanım: T.Y.8.9)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir şiiri yorumlarken 'Şairin doğa tasvirlerinde kullandığı sıfatlar, huzurlu bir atmosfer kurmasına yardımcı olmuş.' cümlesini kuran bir yazar, yorumunda neyi amaçlamıştır?",
+      "secenekler": {
+        "a": "Şairin kullandığı edebi tekniklerin etkisini açıklamayı.",
+        "b": "Şiirde geçen tüm kelimelerin anlamını sözlükten bulmayı.",
+        "c": "Şiiri ezberleyip sadece başkasına anlatmayı."
+      },
+      "dogru": "a",
+      "median_time_s": 40,
+      "ipucu": "Sıfatların etkisi ve atmosfer kurma vurgusuna dikkat edin.",
+      "id": "s08.turkce.u05.k27.orta.3",
+      "kaynak": "YZ taslağı (kazanım: T.Y.8.9)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Sanat ve estetik ile ilgili bir yorumda bulunurken aşağıdakilerden hangisinden kaçınılmalıdır?",
+      "secenekler": {
+        "a": "Kişisel hislerimizi paylaşmaktan.",
+        "b": "Gerekçesiz ve tek kelimelik yargılarla sınırlı kalmaktan.",
+        "c": "Eseri kendi bakış açımızla incelemekten."
+      },
+      "dogru": "b",
+      "median_time_s": 25,
+      "ipucu": "Sadece 'güzel' demek yerine nedenini açıklamak bir yorumdur.",
+      "id": "s08.turkce.u05.k27.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: T.Y.8.9)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Bir heykelin önünde durup 'Bu heykeldeki figürün duruşu insana mücadeleci bir ruh veriyor.' cümlesi bir yorum mudur?",
+      "secenekler": {
+        "a": "Evet, çünkü heykelin bende oluşturduğu etki açıklanmıştır.",
+        "b": "Hayır, sadece heykelin yapıldığı malzemeden bahsedilmiştir.",
+        "c": "Hayır, sadece heykeltıraşın adı verilmiştir."
+      },
+      "dogru": "a",
+      "median_time_s": 20,
+      "ipucu": "Yorum, eserin bizde uyandırdığı duyguyu veya düşünceyi ifade etmektir.",
+      "id": "s08.turkce.u05.k27.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: T.Y.8.9)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.turkce.u05.k27",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:37:05.059707+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: T.Y.8.9)",
+  "video": null
+}

@@ -1,0 +1,84 @@
+{
+  "ozet": "Metnin yüzey anlamı, bir metni okuduğumuzda ilk bakışta zihnimizde oluşan, doğrudan ifade edilen açık bilgilerdir. Yüzey anlamı bulmak için metindeki olayları, kişileri ve durumları olduğu gibi tespit etmek yeterlidir. Örneğin 'Ayşe elindeki kırmızı elmayı bahçede yedi' cümlesinde Ayşe'nin elmayı yediği bilgisi yüzey anlamdır. Öğrenciler bazen metnin yüzeyindeki açık bilgiyi bulmak yerine, kendi tahminlerini kullanarak metnin dışına çıkarlar. Yüzey anlamda yorum yapmadan, yalnızca yazarın bize sunduğu somut verileri esas almalıyız. Bu yöntem, bir metni derinlemesine analiz etmeden önce atılması gereken ilk ve en önemli adımdır. Başarılı bir analiz için öncelikle metnin bize doğrudan ne söylediğini doğru kavramak gerekir.",
+  "sorular": [
+    {
+      "soru": "Bir destan metninde 'Kahraman, atına atlayıp sisli dağlara doğru tek başına yol aldı' cümlesi geçmektedir. Bu cümlenin yüzey anlamı ile ilgili hangisi doğrudur?",
+      "secenekler": {
+        "a": "Kahramanın yalnız olduğu ve dağlara gittiği ifade edilmiştir.",
+        "b": "Kahramanın dağlarda büyük bir korku yaşadığı vurgulanmıştır.",
+        "c": "Kahramanın macera aradığı sembolik olarak anlatılmıştır."
+      },
+      "dogru": "a",
+      "median_time_s": 45,
+      "ipucu": "Yorum yapmadan metinde doğrudan verilen ifadeyi bulmalısın.",
+      "id": "s08.turkce.u04.k12.orta.1",
+      "kaynak": "YZ taslağı (kazanım: T.O.8.5)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Eski bir hikâyede 'Yaşlı bilge, köy meydanındaki çınar ağacının altında oturmuş çocuklara masal anlatıyordu' deniliyor. Metnin yüzey anlamından hareketle hangisine ulaşılır?",
+      "secenekler": {
+        "a": "Bilge, çocukların eğitimine büyük önem vermektedir.",
+        "b": "Olayın geçtiği yer bir köy meydanıdır.",
+        "c": "Çocuklar, bilgeyi dinlerken çok heyecanlanmıştır."
+      },
+      "dogru": "b",
+      "median_time_s": 50,
+      "ipucu": "Metnin bize sunduğu somut mekan bilgisine odaklan.",
+      "id": "s08.turkce.u04.k12.orta.2",
+      "kaynak": "YZ taslağı (kazanım: T.O.8.5)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir destan kesitinde 'Kıtlık başlayınca halk, kralın sarayına gelerek yardım istedi' ifadesi yer almaktadır. Yüzey anlamı dikkate alındığında hangisi söylenebilir?",
+      "secenekler": {
+        "a": "Kral, yardım etmek için halkın gelmesini bekliyordu.",
+        "b": "Halkın yardım istemesinin sebebi kıtlık durumudur.",
+        "c": "Kral ile halk arasındaki ilişkiler eskiden beri kötüdür."
+      },
+      "dogru": "b",
+      "median_time_s": 55,
+      "ipucu": "Metinde ifade edilen olayın doğrudan nedenine bak.",
+      "id": "s08.turkce.u04.k12.orta.3",
+      "kaynak": "YZ taslağı (kazanım: T.O.8.5)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Yüzey anlam nedir?",
+      "secenekler": {
+        "a": "Metnin altında yatan gizli mesajlardır.",
+        "b": "Metinde doğrudan ifade edilen, açık olan bilgilerdir.",
+        "c": "Okuyucunun kendi duygularını metne eklemesidir."
+      },
+      "dogru": "b",
+      "median_time_s": 20,
+      "ipucu": "Metnin dış görünüşü veya ilk bakışta görünen kastedilir.",
+      "id": "s08.turkce.u04.k12.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: T.O.8.5)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "'Pencerenin kenarında yağmuru izleyen çocuk, elindeki kitabı kapattı' cümlesinde çocuğun yaptığı fiziksel hareket nedir?",
+      "secenekler": {
+        "a": "Yağmuru izlemesi.",
+        "b": "Kitabı kapatması.",
+        "c": "Pencere kenarında oturması."
+      },
+      "dogru": "b",
+      "median_time_s": 25,
+      "ipucu": "Cümledeki eylem belirten kelimeye bak.",
+      "id": "s08.turkce.u04.k12.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: T.O.8.5)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.turkce.u04.k12",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:32:04.064536+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: T.O.8.5)",
+  "video": null
+}

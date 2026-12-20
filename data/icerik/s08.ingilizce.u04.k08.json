@@ -1,0 +1,84 @@
+{
+  "ozet": "Aile yaşamı, bireylerin ev ortamında birbirleriyle kurdukları sevgi ve sorumluluk temelli ilişkiler bütünüdür. Her aile üyesinin günlük ev işlerinde görev alması, evdeki düzenin huzurlu bir şekilde sürdürülmesini sağlar. Örneğin, akşam yemeğinden sonra bulaşıkları makineye yerleştirmek veya odasını düzenli tutmak, aile içindeki uyumu güçlendiren olumlu adımlardır. Ancak birçok öğrenci ev işlerini sadece ebeveynlerin görevi olarak görüp hiçbir sorumluluk almamaktadır. Bu durum, aile üyeleri arasında çatışmalara neden olabilir ve evdeki barış ortamını zedeler. Her birey, yaş grubuna uygun küçük görevler üstlenerek hem bağımsızlığını kazanabilir hem de aileye destek olabilir. Ortak yaşam alanlarında sorumluluk paylaşımı, sağlıklı bir aile ilişkisinin temel anahtarıdır.",
+  "sorular": [
+    {
+      "soru": "Ayşe'nin annesi ev işlerinde çok yorulduğunu ve yardıma ihtiyacı olduğunu söylemiştir. Ayşe bu durumu düzeltmek için ne yapmalıdır?",
+      "secenekler": {
+        "a": "Odasından çıkmayıp sadece ödevlerine odaklanmalıdır.",
+        "b": "Annesinden günlük bir ev işi görevi isteyerek ona destek olmalıdır.",
+        "c": "Annesini görmezden gelerek televizyon izlemeye devam etmelidir."
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Aile içi sorunların çözümünde yardımlaşma ve iş paylaşımı kilit rol oynar.",
+      "id": "s08.ingilizce.u04.k08.orta.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.4.R3)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Modern bir ev yaşamında 'House Rules' yani ev kuralları neden önemlidir?",
+      "secenekler": {
+        "a": "Kardeşler arasında rekabeti artırmak için.",
+        "b": "Herkesin evde kendi başına yaşaması gerektiğini kanıtlamak için.",
+        "c": "Aile üyelerinin birbirine olan saygısını korumak ve düzeni sağlamak için."
+      },
+      "dogru": "c",
+      "median_time_s": 40,
+      "ipucu": "Kurallar kısıtlama değil, huzurlu bir ortam için rehber niteliğindedir.",
+      "id": "s08.ingilizce.u04.k08.orta.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.4.R3)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir evde herkesin farklı sorumlulukları olduğu senaryoda, iş birliği yapmayan bir birey aile ilişkilerini nasıl etkiler?",
+      "secenekler": {
+        "a": "Aile bağlarını güçlendirir ve herkesin daha mutlu olmasını sağlar.",
+        "b": "İş yükü diğer aile üyelerine kaldığı için gerginliğe ve anlaşmazlıklara yol açar.",
+        "c": "Evdeki tüm işlerin daha hızlı bitmesine yardımcı olur."
+      },
+      "dogru": "b",
+      "median_time_s": 50,
+      "ipucu": "Sorumluluk almayan biri, diğer üyelerin yükünü haksız yere artırır.",
+      "id": "s08.ingilizce.u04.k08.orta.3",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.4.R3)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Aşağıdaki seçeneklerden hangisi bir 'ev işi' (house chore) örneğidir?",
+      "secenekler": {
+        "a": "Doing the laundry",
+        "b": "Reading a book",
+        "c": "Playing football"
+      },
+      "dogru": "a",
+      "median_time_s": 20,
+      "ipucu": "Laundry kelimesi kıyafetlerin yıkanması ile ilgilidir.",
+      "id": "s08.ingilizce.u04.k08.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.4.R3)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Aile fertleri arasındaki sevgi ve saygıyı belirten İngilizce ifade hangisidir?",
+      "secenekler": {
+        "a": "Being rude",
+        "b": "Sharing responsibilities",
+        "c": "Ignoring the rules"
+      },
+      "dogru": "b",
+      "median_time_s": 25,
+      "ipucu": "Sorumluluk paylaşımı aile içinde olumlu bir davranıştır.",
+      "id": "s08.ingilizce.u04.k08.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.4.R3)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.ingilizce.u04.k08",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T01:59:08.420860+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: ENG.8.4.R3)",
+  "video": null
+}

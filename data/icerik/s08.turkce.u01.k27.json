@@ -1,0 +1,84 @@
+{
+  "ozet": "Yazma süreci; taslak oluşturma, gözden geçirme ve düzenleme aşamalarından oluşan sistematik bir yaratıcı çalışmadır. Bu süreç, sadece bir şeyler yazmak değil, fikirleri düzenli bir kurguyla okuyucuya aktarma disiplinidir. Örneğin, bir arkadaşınıza gezi anınızı anlatırken önce taslak hazırlar, olayları kronolojik dizip hataları ayıklarsınız. Yazma sürecinde sıkça düşülen temel yanlış ise, ilk taslağı hemen nihai metin olarak kabul edip üzerinde düzeltme ve geliştirme yapmamaktır. Oysa iyi bir yazar, metnini defalarca okuyarak anlam akışını güçlendirir. Bu disiplin hem akademik başarınızı hem de kendinizi ifade etme becerinizi geliştirir.",
+  "sorular": [
+    {
+      "soru": "Bir kompozisyon yazarken 'gözden geçirme' aşamasında yapılan hangi hamle, metnin tutarlılığını doğrudan artırır?",
+      "secenekler": {
+        "a": "Sadece yazım kurallarını kontrol etmek",
+        "b": "Anlatım akışını bozan cümlelerin yerini değiştirmek",
+        "c": "Metnin başlığını en son aşamada belirlemek"
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Akışın bozulması mantıksal bir hatadır, düzeltilmesi metni bütünleştirir.",
+      "id": "s08.turkce.u01.k27.orta.1",
+      "kaynak": "YZ taslağı (kazanım: T.Y.8.1)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Yazma sürecini yöneten bir öğrenci, 'düzenleme' aşamasında aşağıdakilerden hangisini yapmalıdır?",
+      "secenekler": {
+        "a": "Kelimelerin anlamlarını sözlükten kontrol etmek",
+        "b": "Metnin ana fikri ile destekleyici ayrıntıların uyumuna bakmak",
+        "c": "Konuyla ilgili yeni bilgiler araştırmak"
+      },
+      "dogru": "b",
+      "median_time_s": 50,
+      "ipucu": "Düzenleme, fikirlerin metin içindeki yerleşimi ve uyumuyla ilgilidir.",
+      "id": "s08.turkce.u01.k27.orta.2",
+      "kaynak": "YZ taslağı (kazanım: T.Y.8.1)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir metni yazmadan önce plan yapmanın, yazma sürecine en büyük katkısı nedir?",
+      "secenekler": {
+        "a": "Yazım süresini tamamen ortadan kaldırması",
+        "b": "Fikirlerin birbirini takip etmesini kolaylaştırıp karmaşayı engellemesi",
+        "c": "Metnin daha uzun olmasını sağlaması"
+      },
+      "dogru": "b",
+      "median_time_s": 40,
+      "ipucu": "Planlama, bir binanın mimari projesini çizmeye benzer; yol haritası sunar.",
+      "id": "s08.turkce.u01.k27.orta.3",
+      "kaynak": "YZ taslağı (kazanım: T.Y.8.1)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Yazma sürecinin en başında yapılması gereken ilk aşama aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "a": "Taslak hazırlama",
+        "b": "Metni yayınlama",
+        "c": "Noktalama işaretlerini koyma"
+      },
+      "dogru": "a",
+      "median_time_s": 20,
+      "ipucu": "İnşaat yapmadan önce plan yapmak gibidir.",
+      "id": "s08.turkce.u01.k27.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: T.Y.8.1)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Yazma sürecinde yapılan hataları gidermek ve metni güzelleştirmek için hangi aşama kullanılır?",
+      "secenekler": {
+        "a": "Konu belirleme",
+        "b": "Düzenleme ve geliştirme",
+        "c": "Dinleme"
+      },
+      "dogru": "b",
+      "median_time_s": 20,
+      "ipucu": "Metnin eksiklerini gidermek üzerine kurulu bir aşamadır.",
+      "id": "s08.turkce.u01.k27.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: T.Y.8.1)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.turkce.u01.k27",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:24:04.020232+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: T.Y.8.1)",
+  "video": null
+}

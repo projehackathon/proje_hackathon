@@ -1,0 +1,84 @@
+{
+  "ozet": "Şehir ve kırsal yaşam, insanların tercih ettiği iki farklı yaşam alanıdır. Şehir yaşamı genellikle hızlı ulaşım, çok sayıda sosyal etkinlik ve iş imkanları sunarken, kırsal yaşam daha sakin, doğa ile iç içe ve huzurlu bir ortam vadeder. Örneğin, büyük bir şehirde tiyatroya gitmek veya alışveriş merkezinde vakit geçirmek kolayken, köyde yürüyüş yapmak veya taze sebze toplamak daha yaygındır. Şehirde trafik gürültüsü ve kalabalık bir dezavantaj olabilirken, kırsal alanda sosyal etkinliklerin azlığı bir kısıtlılık yaratabilir. Öğrencilerin sık yaptığı bir yanlış ise sadece şehrin olumlu taraflarına veya kırsalın sadece olumsuz taraflarına odaklanıp karşılaştırmalı düşünmemektir. Bir yaşam alanını seçerken hem avantajları hem de dezavantajları dengeli bir şekilde tartmak gerekir. Farklı sosyal imkanları ve yaşam tarzlarını anlamak, öğrencilerin İngilizce konuşma pratiği yaparken kendilerini daha iyi ifade etmelerini sağlar.",
+  "sorular": [
+    {
+      "soru": "Ayşe, doğa yürüyüşlerini seviyor ve kalabalıktan kaçınmak istiyor. Buna göre Ayşe için en uygun yaşam alanı hangisidir ve neden?",
+      "secenekler": {
+        "a": "Şehir merkezi çünkü sosyal imkanlar çok.",
+        "b": "Kırsal alan çünkü sakin ve huzurlu.",
+        "c": "Sanayi bölgesi çünkü iş olanakları yüksek."
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Kalabalıktan kaçınmak ve doğayla iç içe olmak kırsal yaşamın temel özellikleridir.",
+      "id": "s08.ingilizce.u05.k20.orta.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.5.S2)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Ahmet, her hafta sonu farklı bir spor etkinliğine katılmak ve müzelere gitmek istiyor. Bu hedeflere ulaşmak için şehir yaşamının hangi özelliği onun için bir avantajdır?",
+      "secenekler": {
+        "a": "Temiz hava ve sessiz ortam.",
+        "b": "Sosyal olanakların ve etkinliklerin çeşitliliği.",
+        "c": "Düşük nüfus yoğunluğu."
+      },
+      "dogru": "b",
+      "median_time_s": 50,
+      "ipucu": "Sosyal etkinlikler ve spor imkanları genellikle büyük şehirlerin merkezi konumlarında daha fazladır.",
+      "id": "s08.ingilizce.u05.k20.orta.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.5.S2)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir arkadaşınız \"Şehirde yaşamak çok stresli çünkü trafik var\" diyor. Bu cümlede arkadaşınız hangi durumu değerlendiriyor?",
+      "secenekler": {
+        "a": "Kırsal yaşamın sağladığı faydaları.",
+        "b": "Şehir yaşamının olumsuz bir yönünü (dezavantajını).",
+        "c": "Sosyal hayatın şehirdeki önemini."
+      },
+      "dogru": "b",
+      "median_time_s": 40,
+      "ipucu": "Trafik gibi unsurlar yaşam kalitesini zorlaştıran olumsuz faktörler olarak tanımlanır.",
+      "id": "s08.ingilizce.u05.k20.orta.3",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.5.S2)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Aşağıdakilerden hangisi genellikle bir şehirde bulunan sosyal bir etkinliktir?",
+      "secenekler": {
+        "a": "Tiyatro gösterisi.",
+        "b": "Tarla sulama.",
+        "c": "Ot toplama."
+      },
+      "dogru": "a",
+      "median_time_s": 20,
+      "ipucu": "Sosyal etkinlikler genellikle eğlence ve sanat merkezlerinde gerçekleşir.",
+      "id": "s08.ingilizce.u05.k20.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.5.S2)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Kırsal yaşam ile ilgili hangisi doğru bir ifadedir?",
+      "secenekler": {
+        "a": "Çok fazla trafik ve gürültü vardır.",
+        "b": "Doğa ile iç içe ve daha sakindir.",
+        "c": "Her zaman büyük gökdelenler bulunur."
+      },
+      "dogru": "b",
+      "median_time_s": 25,
+      "ipucu": "Kırsal bölgeler şehir merkezlerine göre daha az yapılaşmaya sahiptir.",
+      "id": "s08.ingilizce.u05.k20.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.5.S2)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.ingilizce.u05.k20",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:03:11.917548+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: ENG.8.5.S2)",
+  "video": null
+}

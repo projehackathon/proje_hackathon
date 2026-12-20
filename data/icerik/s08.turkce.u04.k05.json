@@ -1,0 +1,84 @@
+{
+  "ozet": "Dinlediğimiz veya izlediğimiz içeriklerde, yüzeysel bilgilerin ötesinde yatan asıl mesaja 'derin anlam' denir. Bir hikayeyi sadece karakterlerin ne yaptığıyla değil, neden yaptığıyla değerlendirmek bu süreci kapsar. Örneğin, bir destanda kahramanın zorlu bir dağı aşması, sadece fiziksel bir engel değil, kişinin içsel olgunlaşmasını simgeler. Derin anlamı kavramak için olayların ardındaki 'niyet' ve 'sembollere' bakmak gerekir. Sık yapılan en büyük yanlış ise, bir metni sadece ilk okunduğu veya duyulduğu kadarıyla anlamlandırıp, karakterin duygu dünyasını göz ardı etmektir. Metinlerdeki alt metinleri yakalamak, yazarın bizlere anlatmak istediği gizli öğütleri keşfetmemizi sağlar. Bu yöntemle dilin inceliklerini ve kültürümüzün taşıdığı değerleri daha derinlemesine anlayabiliriz.",
+  "sorular": [
+    {
+      "soru": "Bir destan anlatıcısı kahramanın büyük bir fırtınada yolunu kaybetmesini ve ardından bir mağaraya sığınarak ışığı beklemesini anlatır. Bu anlatımda 'fırtına' sembolüyle anlatılmak istenen temel derin anlam nedir?",
+      "secenekler": {
+        "a": "Hava koşullarının değişkenliğini vurgulamak",
+        "b": "Kahramanın yaşadığı karmaşık içsel zorluklar",
+        "c": "Doğa olaylarının insanlar üzerindeki fiziksel etkisi"
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Fırtına dış dünya ile değil, insanın iç dünyasındaki karmaşayla eşleştirilir.",
+      "id": "s08.turkce.u04.k05.orta.1",
+      "kaynak": "YZ taslağı (kazanım: T.D.8.6)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Hikayede bir yaşlının, gencin diktiği fidanı sulamasına yardımcı olması olayı anlatılıyor. Yazarın bu basit olayla okuyucuya vermek istediği mesaj hangisidir?",
+      "secenekler": {
+        "a": "Bitki yetiştirmenin sabır isteyen bir iş olduğu",
+        "b": "Yaşlıların bahçecilikle vakit geçirmeyi sevdiği",
+        "c": "Kuşaklar arası bilginin aktarımı ve süreklilik"
+      },
+      "dogru": "c",
+      "median_time_s": 40,
+      "ipucu": "Fidan bir başlangıcı, yaşlı ise tecrübeyi temsil eder.",
+      "id": "s08.turkce.u04.k05.orta.2",
+      "kaynak": "YZ taslağı (kazanım: T.D.8.6)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir animasyonda kahraman tüm eşyalarını geride bırakıp yeni bir şehre gider. Kahramanın tüm eşyalarını bırakması, onun karakter gelişimi hakkında neyi kanıtlar?",
+      "secenekler": {
+        "a": "Geçmişe dair anılarından kurtulma isteği",
+        "b": "Maddi dünyaya olan bağlılığının azaldığı",
+        "c": "Yeni bir hayata başlarken sadeleşme ihtiyacı"
+      },
+      "dogru": "c",
+      "median_time_s": 50,
+      "ipucu": "Eşya bırakmak, zihinsel bir arınma veya değişim sürecini simgeler.",
+      "id": "s08.turkce.u04.k05.orta.3",
+      "kaynak": "YZ taslağı (kazanım: T.D.8.6)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Dinlediğimiz metinlerdeki yüzeyde görünenlerin altında yatan gizli anlama ne ad verilir?",
+      "secenekler": {
+        "a": "Derin anlam",
+        "b": "Olay örgüsü",
+        "c": "Anlatıcı"
+      },
+      "dogru": "a",
+      "median_time_s": 15,
+      "ipucu": "Kelimelerin sadece ilk anlamı değil, kastettiği asıl mesaj.",
+      "id": "s08.turkce.u04.k05.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: T.D.8.6)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Destanlarda kahramanın karşılaştığı zorluklar, sadece fiziksel bir engeli mi temsil eder?",
+      "secenekler": {
+        "a": "Evet, sadece fizikseldir",
+        "b": "Hayır, genellikle karakterin sınavını yansıtır",
+        "c": "Hayır, sadece zamanı doldurmak içindir"
+      },
+      "dogru": "b",
+      "median_time_s": 20,
+      "ipucu": "Zorluklar, kahramanın içsel gelişiminin bir parçasıdır.",
+      "id": "s08.turkce.u04.k05.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: T.D.8.6)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.turkce.u04.k05",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:31:13.385154+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: T.D.8.6)",
+  "video": null
+}

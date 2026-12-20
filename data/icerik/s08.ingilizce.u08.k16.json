@@ -1,0 +1,84 @@
+{
+  "ozet": "Gelecekte ulaşım, teknolojik gelişmeler sayesinde köklü bir değişim yaşayacaktır. Bu süreçte insansız çalışan otonom araçlar ve gökyüzünde hareket eden uçan taşıtlar günlük hayatımızın bir parçası haline gelecektir. Örneğin, trafik sıkışıklığını çözmek için özel hava yolları ve akıllı araç sistemleri kullanılacaktır. Bu değişim, seyahatlerimizi daha hızlı ve güvenli kılmayı hedeflemektedir. Ancak, her yeni teknolojide olduğu gibi güvenlik protokollerine ve trafik kurallarına uymak hayati önem taşır. Sık yapılan bir hata ise, sadece aracın kendi kendine gitmesinin trafik kurallarını göz ardı edebileceğini düşünmektir. Otonom sistemler de trafik işaretlerine ve diğer sürücülere dikkat etmek zorundadır.",
+  "sorular": [
+    {
+      "soru": "If self-driving cars become common in the future, what should passengers do according to the traffic rules?",
+      "secenekler": {
+        "a": "Sleep during the entire journey without checking the road",
+        "b": "Monitor the traffic and be ready to take control if necessary",
+        "c": "Ignore all the traffic signs because the car is smart enough"
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Think about the safety responsibility of a passenger even in a high-tech car.",
+      "id": "s08.ingilizce.u08.k16.orta.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.8.W5)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Why are flying vehicles considered a better solution for future city traffic compared to cars on the ground?",
+      "secenekler": {
+        "a": "They do not need any fuel to operate in the sky",
+        "b": "They can move in three dimensions and avoid ground congestion",
+        "c": "They are cheaper than traditional cars to produce"
+      },
+      "dogru": "b",
+      "median_time_s": 40,
+      "ipucu": "Consider the limitations of moving on a flat surface versus the air.",
+      "id": "s08.ingilizce.u08.k16.orta.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.8.W5)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Imagine you are designing a future city transport system. Which feature would be the most important for safety in self-driving cars?",
+      "secenekler": {
+        "a": "Connecting to a central network for real-time traffic updates",
+        "b": "Changing the color of the car to look more modern",
+        "c": "Reducing the battery usage to save energy"
+      },
+      "dogru": "a",
+      "median_time_s": 50,
+      "ipucu": "How does a car know about accidents or road closures ahead?",
+      "id": "s08.ingilizce.u08.k16.orta.3",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.8.W5)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Which of these is a vehicle that we expect to see more of in the future?",
+      "secenekler": {
+        "a": "Horse carriages",
+        "b": "Self-driving cars",
+        "c": "Steam trains"
+      },
+      "dogru": "b",
+      "median_time_s": 15,
+      "ipucu": "It is a car that moves without a driver.",
+      "id": "s08.ingilizce.u08.k16.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.8.W5)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "What does a flying vehicle do in the future transportation?",
+      "secenekler": {
+        "a": "It stays on the ground to pick up passengers",
+        "b": "It moves through the air to reach destinations",
+        "c": "It only works underwater"
+      },
+      "dogru": "b",
+      "median_time_s": 15,
+      "ipucu": "Think about the word 'flying'.",
+      "id": "s08.ingilizce.u08.k16.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.8.W5)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.ingilizce.u08.k16",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:10:03.448329+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: ENG.8.8.W5)",
+  "video": null
+}

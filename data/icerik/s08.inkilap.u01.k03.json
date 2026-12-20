@@ -1,0 +1,84 @@
+{
+  "ozet": "Mustafa Kemal Atatürk'ün kişilik özellikleri, onun olaylar karşısındaki tutumunu belirleyen temel değerlerdir. Liderlik, ileri görüşlülük ve akılcılık bu özelliklerin başında gelir; örneğin Kurtuluş Savaşı'nı planlarken gerçekçi stratejiler geliştirmesi onun akılcı yönünü gösterir. Çocuklar arasında sık yapılan bir yanlış, Atatürk'ün her kararını sadece cesaretine bağlayıp planlama ve bilimsel düşünme yönünü göz ardı etmektir. Oysa o, attığı her adımı mantık süzgecinden geçirmiş, bilgiyi rehber edinmiştir. İyi bir lider olmanın yolu sadece cesur olmaktan değil, çevreyi doğru analiz edip doğru çözümler üretmekten geçer. Atatürk'ün bu çok yönlü kişiliği, onu bugün bile örnek alınan bir dünya lideri yapmıştır.",
+  "sorular": [
+    {
+      "soru": "Atatürk, Büyük Taarruz öncesinde ordunun eksiklerini tamamlamak için yoğun bir çalışma yürütmüş ve hazırlıkların gizli tutulmasını sağlamıştır. Bu durum onun hangi kişilik özelliğini doğrudan yansıtır?",
+      "secenekler": {
+        "a": "İleri görüşlülük",
+        "b": "Planlı ve disiplinli çalışması",
+        "c": "Sanata olan ilgisi"
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Hazırlık süreci ve gizlilik, bir işin düzenli yürütüldüğünü gösterir.",
+      "id": "s08.inkilap.u01.k03.orta.1",
+      "kaynak": "YZ taslağı (kazanım: İTA.8.1.3)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir gün sınıf arkadaşı 'Mustafa, askerlikten başka bir işle uğraşsan daha iyi olurdu' dediğinde, o 'Askerlik benim görevim ama ben vatanım için her alanda bilgili olmalıyım' cevabını vermiştir. Bu yaklaşımı onun hangi özelliğini gösterir?",
+      "secenekler": {
+        "a": "Çok yönlülüğü",
+        "b": "Merhameti",
+        "c": "Yalnızlığı sevmesi"
+      },
+      "dogru": "a",
+      "median_time_s": 50,
+      "ipucu": "Farklı alanlarda bilgi sahibi olmayı hedeflemek, tek bir işle sınırlı kalmamaktır.",
+      "id": "s08.inkilap.u01.k03.orta.2",
+      "kaynak": "YZ taslağı (kazanım: İTA.8.1.3)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Atatürk'ün 'Yurtta sulh, cihanda sulh' sözü, onun hangi kişilik özelliğinin bir sonucudur?",
+      "secenekler": {
+        "a": "Savaş yanlısı olması",
+        "b": "Barışsever ve akılcı olması",
+        "c": "Yalnızca kendi ülkesini düşünmesi"
+      },
+      "dogru": "b",
+      "median_time_s": 40,
+      "ipucu": "Sulh kelimesi barış anlamına gelir ve tüm dünyada huzuru hedefler.",
+      "id": "s08.inkilap.u01.k03.orta.3",
+      "kaynak": "YZ taslağı (kazanım: İTA.8.1.3)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Mustafa Kemal'in daha Kurtuluş Savaşı başlamadan düşmanın nereden geleceğini tahmin etmesi, onun hangi özelliğidir?",
+      "secenekler": {
+        "a": "İleri görüşlülük",
+        "b": "Sabırsızlık",
+        "c": "İyimserlik"
+      },
+      "dogru": "a",
+      "median_time_s": 20,
+      "ipucu": "Gelecekte olacakları önceden kestirebilmek ne anlama gelir?",
+      "id": "s08.inkilap.u01.k03.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: İTA.8.1.3)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Atatürk'ün okul hayatında hem matematikte başarılı olması hem de edebiyat ve tarihle yakından ilgilenmesi onun nasıl bir kişiliğe sahip olduğunu kanıtlar?",
+      "secenekler": {
+        "a": "Tek bir alana odaklı",
+        "b": "Çok yönlü",
+        "c": "Sadece disiplinli"
+      },
+      "dogru": "b",
+      "median_time_s": 25,
+      "ipucu": "Birçok farklı alanda aynı anda yetenekli olan kişilere ne denir?",
+      "id": "s08.inkilap.u01.k03.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: İTA.8.1.3)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.inkilap.u01.k03",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:11:16.836790+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: İTA.8.1.3)",
+  "video": null
+}

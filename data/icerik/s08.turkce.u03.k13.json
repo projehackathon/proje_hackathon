@@ -1,0 +1,84 @@
+{
+  "ozet": "Metin çözümlemesi yaparken parçadaki unsurları sınıflandırmak, bir metnin iskeletini anlamamıza yardımcı olur. Bu unsurlar genellikle karakterler, olay örgüsü, mekan, zaman ve anlatıcı gibi temel öğelerden oluşur. Örneğin, bir hikayede ormanda geçen bir olayı tanımlarken 'mekan' kavramını kullanırız. Karakterin iç dünyasını anlatan ifadeler ise 'bakış açısı' veya 'anlatıcı' başlığı altında sınıflandırılır. Sık yapılan bir yanlış ise metindeki her detayı önemli sayıp olay örgüsünü kavramlar arasında boğmaktır. Oysa sınıflandırma, metnin ana fikrine ulaşmak için parçaları düzenli bir şekilde ayrıştırma sürecidir. Doğru bir sınıflandırma ile metnin mesajını çok daha net bir biçimde analiz edebiliriz.",
+  "sorular": [
+    {
+      "soru": "Bir doğa yürüyüşünü anlatan metinde, yürüyüşün sabah erken saatlerde başladığının belirtilmesi ve ağaçların arasından sızan güneş ışıklarının tasvir edilmesi metnin hangi unsurlarıyla doğrudan ilişkilidir?",
+      "secenekler": {
+        "a": "Olay örgüsü ve ana fikir",
+        "b": "Zaman ve mekan",
+        "c": "Karakter ve çatışma"
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Sabah vakti zamanı, ağaçların arası ise mekanı temsil eder.",
+      "id": "s08.turkce.u03.k13.orta.1",
+      "kaynak": "YZ taslağı (kazanım: T.O.8.10)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Metin çözümlemesi yaparken 'Olaylar, kahramanın içsel çatışmalarından ziyade dış dünyadaki hava değişimiyle şekilleniyor.' diyen bir okuyucu, metnin hangi unsurunu çözümlemiş olur?",
+      "secenekler": {
+        "a": "Olay örgüsünün kaynağını",
+        "b": "Metnin dil ve anlatımını",
+        "c": "Karakterlerin fiziksel özelliklerini"
+      },
+      "dogru": "a",
+      "median_time_s": 50,
+      "ipucu": "Olayların neye göre şekillendiği, metnin kurgusunu yani olay örgüsünü ilgilendirir.",
+      "id": "s08.turkce.u03.k13.orta.2",
+      "kaynak": "YZ taslağı (kazanım: T.O.8.10)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Aşağıdaki ifadelerden hangisi 'anlatıcı' unsuru ile ilgili bir sınıflandırma cümlesidir?",
+      "secenekler": {
+        "a": "Olaylar karlı bir kış gününde geçmektedir.",
+        "b": "Yazar, karakterin duygularını birinci tekil şahıs ağzından aktarmıştır.",
+        "c": "Doğa insanlara her zaman huzur vermiştir."
+      },
+      "dogru": "b",
+      "median_time_s": 40,
+      "ipucu": "Anlatıcı, olayı kimin gözünden ve hangi kişi ağzından okuduğumuzla ilgilidir.",
+      "id": "s08.turkce.u03.k13.orta.3",
+      "kaynak": "YZ taslağı (kazanım: T.O.8.10)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Hikayenin geçtiği yerin 'sarp bir dağ yamacı' olarak belirtilmesi metnin hangi unsurudur?",
+      "secenekler": {
+        "a": "Mekan",
+        "b": "Zaman",
+        "c": "Olay"
+      },
+      "dogru": "a",
+      "median_time_s": 20,
+      "ipucu": "Yer belirtildiğinde hangi kavramı kullanırız?",
+      "id": "s08.turkce.u03.k13.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: T.O.8.10)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Bir metindeki kişilerin fiziksel ve ruhsal özelliklerini hangi başlık altında sınıflandırırız?",
+      "secenekler": {
+        "a": "Zaman",
+        "b": "Karakterler",
+        "c": "Anlatıcı"
+      },
+      "dogru": "b",
+      "median_time_s": 20,
+      "ipucu": "Kişilerle ilgili olan unsura odaklanın.",
+      "id": "s08.turkce.u03.k13.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: T.O.8.10)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.turkce.u03.k13",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:29:04.140966+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: T.O.8.10)",
+  "video": null
+}

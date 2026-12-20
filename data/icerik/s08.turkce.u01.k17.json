@@ -1,0 +1,84 @@
+{
+  "ozet": "Söz sanatları, anlatımı daha etkili, canlı ve çekici kılmak için kullanılan edebi yöntemlerdir. Benzetme, kişileştirme, konuşturma ve abartma en sık karşılaştığımız sanat türleri arasındadır. Örneğin 'Çiçekler, bugün bizi güneşle selamladı' cümlesinde çiçeklere insani bir özellik verilerek kişileştirme sanatı yapılmıştır. Bir ifadeyi süslerken yapılan en yaygın hata, metnin ana fikrini göz ardı ederek sadece söz sanatlarına odaklanmaktır. Oysa söz sanatları, anlatılmak istenen temel düşünceyi güçlendirmek için birer yardımcı araçtır. İyi bir okur, bu sanatları fark ederek yazarın duygu dünyasını daha derinden hissedebilir. İletişim kurarken de bu sanatları ölçülü kullanmak, mesajımızın daha ilgi çekici olmasını sağlar.",
+  "sorular": [
+    {
+      "soru": "'Sınav haftası yaklaştığında çalışma masamdaki kitaplar bana 'hadi biraz daha gayret et' diye fısıldıyordu.' cümlesinde hangi söz sanatı kullanılmıştır ve yazar bu anlatımla neyi amaçlamıştır?",
+      "secenekler": {
+        "a": "Benzetme sanatı ile sınavın zorluğunu vurgulamıştır.",
+        "b": "Konuşturma sanatı ile ders çalışma isteğini pekiştirmiştir.",
+        "c": "Abartma sanatı ile kitapların sayısını olduğundan fazla göstermiştir."
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Cansız bir varlığın konuşuyormuş gibi gösterilmesi hangi sanattır?",
+      "id": "s08.turkce.u01.k17.orta.1",
+      "kaynak": "YZ taslağı (kazanım: T.O.8.18)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "'Deniz, bugün öfkeli dalgalarıyla kıyıya meydan okuyordu.' ifadesinde geçen söz sanatını bularak bu sanatın metne kattığı anlamı analiz ediniz.",
+      "secenekler": {
+        "a": "Kişileştirme sanatı ile denizin hırçın doğası kişisel bir tavırla anlatılmıştır.",
+        "b": "Karşıtlık sanatı ile deniz ve kıyı arasındaki mesafe vurgulanmıştır.",
+        "c": "Benzetme sanatı ile denizin dalgaları dev bir canlıya benzetilmiştir."
+      },
+      "dogru": "a",
+      "median_time_s": 50,
+      "ipucu": "İnsanlara özgü 'öfkelenmek' ve 'meydan okumak' özellikleri denize verilmiş.",
+      "id": "s08.turkce.u01.k17.orta.2",
+      "kaynak": "YZ taslağı (kazanım: T.O.8.18)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "'Ödevlerini yapmaktan dağlar kadar yorulduğunu söylüyorsun ama aslında sadece on dakikanı ayırman yeterli.' cümlesindeki söz sanatının işlevi aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "a": "Benzetme yoluyla ödevlerin zorluk derecesini kanıtlamak.",
+        "b": "Abartma yoluyla söylenen sözün etkisini ve vurgusunu artırmak.",
+        "c": "Konuşturma yoluyla ödevlerin önemini vurgulamak."
+      },
+      "dogru": "b",
+      "median_time_s": 40,
+      "ipucu": "Dağlar kadar yorulmak, gerçek bir ölçü mü yoksa bir durumun aşırı vurgulanması mı?",
+      "id": "s08.turkce.u01.k17.orta.3",
+      "kaynak": "YZ taslağı (kazanım: T.O.8.18)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Aşağıdaki cümlelerin hangisinde 'kişileştirme' sanatı yapılmıştır?",
+      "secenekler": {
+        "a": "Güneş, altın tepsi gibi parlıyordu.",
+        "b": "Rüzgar, dün gece camımdan içeriye gizlice sızdı.",
+        "c": "Hüzünlü ağaçlar yapraklarını birer birer döktü."
+      },
+      "dogru": "c",
+      "median_time_s": 25,
+      "ipucu": "Hüzünlenmek insana özgü bir duygudur.",
+      "id": "s08.turkce.u01.k17.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: T.O.8.18)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "'Yıldızlar, gökyüzünde birer elmas gibi parlıyor.' cümlesindeki söz sanatı hangisidir?",
+      "secenekler": {
+        "a": "Benzetme",
+        "b": "Abartma",
+        "c": "Konuşturma"
+      },
+      "dogru": "a",
+      "median_time_s": 20,
+      "ipucu": "'Gibi' edatı cümlede karşılaştırma ve benzetme yapmak için kullanılır.",
+      "id": "s08.turkce.u01.k17.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: T.O.8.18)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.turkce.u01.k17",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:23:04.865326+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: T.O.8.18)",
+  "video": null
+}

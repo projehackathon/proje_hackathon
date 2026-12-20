@@ -1,0 +1,84 @@
+{
+  "ozet": "Dünya üzerindeki yemek kültürleri, toplumların coğrafi koşulları ve gelenekleriyle şekillenmiş benzersiz birer mirastır. Bir kültürde temel besin kaynağı olan bir ürün, diğer bir kültürde hiç kullanılmayabilir veya çok farklı şekilde hazırlanabilir. Örneğin Japon mutfağında deniz ürünlerinin çiğ olarak tüketilmesi oldukça yaygınken, Türk mutfağında sebze yemekleri ve etli tencere yemekleri daha ön plandadır. Farklı kültürlerin yemek alışkanlıklarını keşfetmek, dünyayı daha yakından tanımamıza ve insanlarla empati kurmamıza yardımcı olur. Yemekler sadece karın doyurmak için değildir; onlar bir toplumun hikayesini anlatır. Ancak sık yapılan bir hata, kendi alışkın olduğumuz yemek kültürünü standart kabul edip farklı lezzetlere veya hazırlama yöntemlerine karşı yargılayıcı bir tutum sergilemektir. Oysa yemek kültürü görecelidir ve her toplumun kendi damak tadı saygındır.",
+  "sorular": [
+    {
+      "soru": "Bir arkadaşınızın Japonya'da çiğ balık yemeyi çok sevdiğini öğrendiniz. Kendi kültürünüzde yemeklerin genellikle pişirilerek tüketildiğini düşünürsek, bu durumu nasıl karşılamalısınız?",
+      "secenekler": {
+        "a": "Onun tercihlerini tuhaf bulduğumu açıkça belirtmeliyim.",
+        "b": "Kendi yemek tarzımın en doğrusu olduğunu savunmalıyım.",
+        "c": "Farklı kültürlerin beslenme alışkanlıklarına saygı duymalıyım."
+      },
+      "dogru": "c",
+      "median_time_s": 45,
+      "ipucu": "Farklılıklara karşı hoşgörülü ve açık fikirli olmalısınız.",
+      "id": "s08.ingilizce.u06.k09.orta.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.6.R4)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Dünya çapındaki farklı yemek hazırlama yöntemlerini düşündüğümüzde, 'fast food' kültürünün yerel mutfaklar üzerindeki etkisi hakkında ne söylenebilir?",
+      "secenekler": {
+        "a": "Küresel yemek kültürü çeşitliliğini her zaman artırır.",
+        "b": "Geleneksel ve özgün yerel tatların azalmasına sebep olabilir.",
+        "c": "Sadece sağlıklı yiyeceklerin yaygınlaşmasını sağlar."
+      },
+      "dogru": "b",
+      "median_time_s": 50,
+      "ipucu": "Hazır gıdaların yaygınlaşması, insanların yerel tariflerden uzaklaşmasına neden olabilir.",
+      "id": "s08.ingilizce.u06.k09.orta.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.6.R4)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "İtalya'da makarna tüketimi çok yaygınken, bazı Asya ülkelerinde pirinç ana besin maddesidir. Bu farkın temel nedeni aşağıdakilerden hangisi olabilir?",
+      "secenekler": {
+        "a": "İnsanların sadece lezzet tercihlerine göre seçim yapmaları.",
+        "b": "Coğrafi koşulların tarım ürünlerini ve mutfak kültürünü etkilemesi.",
+        "c": "Diğer ülkelerin mutfaklarını hiç tanımamaları."
+      },
+      "dogru": "b",
+      "median_time_s": 40,
+      "ipucu": "Coğrafya, bir toplumun neyi ekeceğini ve neyi yiyeceğini belirleyen en büyük etkendir.",
+      "id": "s08.ingilizce.u06.k09.orta.3",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.6.R4)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Farklı ülkelerin yemeklerini tanımak ve yeni tatlar denemek neyi temsil eder?",
+      "secenekler": {
+        "a": "Kültürel etkileşimi ve açık fikirli olmayı.",
+        "b": "Sadece kendi sevdiğimiz yemekleri yemeği.",
+        "c": "Diğer kültürlerin yemeklerini kötülemeyi."
+      },
+      "dogru": "a",
+      "median_time_s": 25,
+      "ipucu": "Yeni şeyler denemek hoşgörüyü artırır.",
+      "id": "s08.ingilizce.u06.k09.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.6.R4)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Aşağıdakilerden hangisi bir 'mutfak kültürü' örneği olabilir?",
+      "secenekler": {
+        "a": "Her ülkede sadece hamburger tüketilmesi.",
+        "b": "Türkiye'de kebap veya zeytinyağlı yemeklerin pişirilmesi.",
+        "c": "Yemeklerin sadece fabrikalarda üretilmesi."
+      },
+      "dogru": "b",
+      "median_time_s": 25,
+      "ipucu": "Kendi ülkemize özgü geleneksel yemekleri düşünün.",
+      "id": "s08.ingilizce.u06.k09.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.6.R4)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.ingilizce.u06.k09",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:04:16.483334+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: ENG.8.6.R4)",
+  "video": null
+}

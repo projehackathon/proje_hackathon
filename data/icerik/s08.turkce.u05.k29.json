@@ -1,0 +1,84 @@
+{
+  "ozet": "Bir metni zenginleştirmek, kelime dağarcığını etkili kullanarak okuyucunun hayal gücüne hitap etmek demektir. Sözcüklerin yerini benzer anlamlı ama daha çarpıcı ifadelerle değiştirmek, anlatımı tekdüzelikten kurtarır. Örneğin, 'Evi çok güzeldi' yerine 'Evi büyüleyici bir zarafete sahipti' demek, okuyucunun gözünde daha canlı bir resim oluşturur. Ancak bu süreçte anlamı zorlayacak kadar ağır ya da yapay kelimeler seçmek, anlatımı doğallıktan uzaklaştırabilir. Kelimeleri yerli yerinde kullanmak, cümleleri gereksiz süslemelerden arındırıp özgünlüğünü korumak en önemli esastır. Söz varlığı zenginliği, sadece çok kelime bilmek değil, doğru duyguyu en doğru kelimeyle aktarabilme becerisidir.",
+  "sorular": [
+    {
+      "soru": "Bir yazar, 'Köyün etrafındaki dağlar gökyüzüne kadar uzanıyordu' cümlesini 'Köyün etrafındaki dağlar gökyüzünü kucaklıyordu' şeklinde değiştirmiştir. Yazarın bu değişikliği yapmasının temel amacı aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "a": "Cümleyi daha kısa hale getirmek",
+        "b": "Anlatıma kişileştirme yoluyla canlılık katmak",
+        "c": "Cümlenin nesnel bir yargı bildirmesini sağlamak"
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Dağların gökyüzünü kucaklaması bir benzetme ve canlandırmadır.",
+      "id": "s08.turkce.u05.k29.orta.1",
+      "kaynak": "YZ taslağı (kazanım: T.Y.8.16)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir öğrenci yazdığı paragrafta sürekli 'güzel' kelimesini kullanmaktadır. Öğrenci metnini zenginleştirmek için hangisini yapmalıdır?",
+      "secenekler": {
+        "a": "Güzel kelimesini metinden tamamen çıkarmalıdır",
+        "b": "Anlamın akışına göre etkileyici, büyüleyici, hoş gibi kelimeleri tercih etmelidir",
+        "c": "Daha karmaşık ve nadir kullanılan yabancı kökenli kelimeler eklemelidir"
+      },
+      "dogru": "b",
+      "median_time_s": 50,
+      "ipucu": "Aynı kelimeyi tekrar etmek metnin kalitesini düşürür, eş anlamlılar zenginlik katar.",
+      "id": "s08.turkce.u05.k29.orta.2",
+      "kaynak": "YZ taslağı (kazanım: T.Y.8.16)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Aşağıdaki cümlelerden hangisi, sözcük dağarcığı bakımından en zengin anlatıma sahiptir?",
+      "secenekler": {
+        "a": "Sabahleyin güneş parlıyor, hava çok sıcak oluyordu",
+        "b": "Güneş, altın rengi ışıklarıyla yeryüzünü ısıtmaya başlamıştı",
+        "c": "Güneş açtı ve gün herkes için güzel başladı"
+      },
+      "dogru": "b",
+      "median_time_s": 40,
+      "ipucu": "Betimleme yapan ve görsel detay sunan seçenekleri incele.",
+      "id": "s08.turkce.u05.k29.orta.3",
+      "kaynak": "YZ taslağı (kazanım: T.Y.8.16)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Aşağıdaki ifadelerden hangisi 'yazısını zenginleştirmek' isteyen birinin dikkat etmesi gereken bir kuraldır?",
+      "secenekler": {
+        "a": "Sadece tek heceli kelimeler kullanmak",
+        "b": "Kelimelerin farklı anlamlarını kullanarak çeşitlilik sağlamak",
+        "c": "Metinde bolca yazım yanlışı yapmak"
+      },
+      "dogru": "b",
+      "median_time_s": 25,
+      "ipucu": "Zenginlik çeşitlilikten gelir.",
+      "id": "s08.turkce.u05.k29.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: T.Y.8.16)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "'Sıradan' kelimesinin yerini tutabilecek, yazıyı daha zengin kılacak kelime hangisidir?",
+      "secenekler": {
+        "a": "Basit",
+        "b": "Olağan",
+        "c": "Benzersiz"
+      },
+      "dogru": "c",
+      "median_time_s": 20,
+      "ipucu": "Zıt anlamlısı değil, daha etkileyici olanı bul.",
+      "id": "s08.turkce.u05.k29.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: T.Y.8.16)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.turkce.u05.k29",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:37:04.399964+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: T.Y.8.16)",
+  "video": null
+}

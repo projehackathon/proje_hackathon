@@ -1,0 +1,84 @@
+{
+  "ozet": "Dinlenen veya izlenen bir metnin yüzey anlamı, herhangi bir yorum yapmadan doğrudan verilen somut bilgilerin kavranmasıdır. Yüzey anlamı, metindeki olayların kimin tarafından, nerede, ne zaman ve nasıl yapıldığının ilk bakışta görünen halidir. Örneğin, bir haber bülteninde 'Yağmur yağdığı için maç ertelendi' dendiğinde, bunun yüzey anlamı hava durumu nedeniyle maçın oynanmadığı bilgisidir. Öğrenciler genellikle metnin derinindeki ana fikri ararken yüzeydeki net bilgileri gözden kaçırabilirler. Ancak temel mesajı anlamadan daha derin yorumlar yapmak mümkün değildir. Bu nedenle, metni analiz etmeden önce metnin bize doğrudan ne söylediğini netleştirmek gerekir. Yüzey anlamı, bir binanın temeli gibidir ve üzerine inşa edilecek tüm yorumların sağlamlığını sağlar.",
+  "sorular": [
+    {
+      "soru": "Bir arkadaşınızın anlattığı hikayede 'Deniz kıyısında yürürken martı seslerini duyunca çocukluğum aklıma geldi, hemen oradan ayrılıp eve döndüm' diyor. Bu hikayenin yüzey anlamı aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "a": "Kişinin çocukluğuna duyduğu özlem.",
+        "b": "Martı seslerini duyunca deniz kıyısından ayrılıp eve dönmesi.",
+        "c": "Doğanın insan duyguları üzerindeki etkisi."
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Hikaye içinde anlatılan doğrudan eyleme odaklanın.",
+      "id": "s08.turkce.u04.k04.orta.1",
+      "kaynak": "YZ taslağı (kazanım: T.D.8.5)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir animasyon filminde karakterin 'Hava kararmadan önce ormandan çıkmamız gerekiyor, yoksa yolu bulamayız' cümlesini kurması neyi ifade eder?",
+      "secenekler": {
+        "a": "Karakterlerin zaman kısıtlaması nedeniyle ormandan çıkma zorunluluğunu.",
+        "b": "Karakterin macera tutkusunu ve cesaretini.",
+        "c": "Ormanın geceleri korkutucu bir yere dönüştüğünü."
+      },
+      "dogru": "a",
+      "median_time_s": 50,
+      "ipucu": "Karakterin kurduğu cümlenin sadece metin içindeki doğrudan amacına bakın.",
+      "id": "s08.turkce.u04.k04.orta.2",
+      "kaynak": "YZ taslağı (kazanım: T.D.8.5)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir belgeselde 'Bu kaplumbağa türü, kış mevsiminde sıcak bölgelere göç etmeyerek kabuğuna çekilir ve ilkbahara kadar uyur' denilmektedir. Bu metinden doğrudan çıkarılabilecek yüzey bilgisi nedir?",
+      "secenekler": {
+        "a": "Kaplumbağaların oldukça uykucu hayvanlar olduğu.",
+        "b": "Bu türün kışın göç etmediği ve kış uykusuna yattığı.",
+        "c": "Kaplumbağaların sadece ilkbaharda hareketli oldukları."
+      },
+      "dogru": "b",
+      "median_time_s": 40,
+      "ipucu": "Metnin sadece verilen biyolojik bilgiyi hangi eylemlerle tanımladığını bulun.",
+      "id": "s08.turkce.u04.k04.orta.3",
+      "kaynak": "YZ taslağı (kazanım: T.D.8.5)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Dinlediğimiz bir metinde yüzey anlam nedir?",
+      "secenekler": {
+        "a": "Metnin satır aralarında gizlenen mesajlar.",
+        "b": "Metinde doğrudan dile getirilen, görünen bilgiler.",
+        "c": "Kendi düşüncelerimizle metne kattığımız yorumlar."
+      },
+      "dogru": "b",
+      "median_time_s": 20,
+      "ipucu": "Yüzey, bir şeyin dışarıdan görünen en dış katmanıdır.",
+      "id": "s08.turkce.u04.k04.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: T.D.8.5)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "'Ali, sabah erkenden kalkıp çantasını hazırladı ve okula gitmek için evden çıktı.' cümlesinden çıkan yüzey anlam hangisidir?",
+      "secenekler": {
+        "a": "Ali'nin okulunu çok sevdiği.",
+        "b": "Ali'nin çantasını hazırlayıp evden çıktığı.",
+        "c": "Ali'nin sabahları uyanmakta zorlandığı."
+      },
+      "dogru": "b",
+      "median_time_s": 25,
+      "ipucu": "Cümlede gerçekleşen fiziksel eylemlere dikkat edin.",
+      "id": "s08.turkce.u04.k04.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: T.D.8.5)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.turkce.u04.k04",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:31:04.780947+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: T.D.8.5)",
+  "video": null
+}

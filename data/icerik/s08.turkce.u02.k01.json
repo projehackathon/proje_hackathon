@@ -1,0 +1,84 @@
+{
+  "ozet": "Dinlemede strateji yönetimi, bir içeriği en iyi şekilde anlamak için zihinsel hazırlık yapma ve süreci planlama becerisidir. Örneğin, vatan sevgisi üzerine bir belgesel izlerken önemli noktaları not almak veya ana fikri tahmin etmek etkin bir stratejidir. Dinleme öncesinde konuya dair ön bilgileri hatırlamak, anlamayı kolaylaştırır. Dinleme sırasında ise anlatıcının vurgularına dikkat etmek derinlemesine bir kavrayış sağlar. Sık yapılan en büyük yanlış ise hiçbir hazırlık yapmadan veya not almadan, sadece yüzeysel bir şekilde içerik tüketmeye çalışmaktır. Stratejik dinleme, sadece işitmek değil, zihni sürece aktif bir şekilde dahil etmektir.",
+  "sorular": [
+    {
+      "soru": "Bir arkadaşınızın vatan sevgisi üzerine yaptığı etkileyici konuşmayı dinlemeden önce 'Acaba vatanseverlik sadece sınırları korumak mıdır, yoksa vatanı yüceltmek için başka neler yapılabilir?' diye kendine sormak hangi stratejinin parçasıdır?",
+      "secenekler": {
+        "a": "Ön hazırlık ve amaç belirleme",
+        "b": "Dinleme sonrası eleştiri",
+        "c": "Sessiz dinleme yöntemi"
+      },
+      "dogru": "a",
+      "median_time_s": 45,
+      "ipucu": "Dinleme eylemine başlamadan önce yapılan zihinsel süreçlere odaklanın.",
+      "id": "s08.turkce.u02.k01.orta.1",
+      "kaynak": "YZ taslağı (kazanım: T.D.8.2)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Vatan sevgisini anlatan bir şiir dinletisinde, şairin özellikle hangi kelimeleri vurguladığını takip eden ve bu vurguların duygusal etkisini yorumlayan bir öğrenci için aşağıdakilerden hangisi söylenebilir?",
+      "secenekler": {
+        "a": "Sadece fiziksel olarak dinleme yapmaktadır.",
+        "b": "Metnin derinliğini kavramak için stratejik yöntem kullanmaktadır.",
+        "c": "Dinleme stratejisini tamamen göz ardı etmektedir."
+      },
+      "dogru": "b",
+      "median_time_s": 50,
+      "ipucu": "Kelimelerin vurgusuna dikkat etmek, metnin duygusunu anlamada bir yöntemdir.",
+      "id": "s08.turkce.u02.k01.orta.2",
+      "kaynak": "YZ taslağı (kazanım: T.D.8.2)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir tarihçinin vatan sevgisini işleyen konuşmasını dinlerken, anlatılan bilgilerin doğruluğunu sorgulamak yerine sadece her söyleneni kaydetmeye çalışmak neden verimsiz bir dinleme stratejisidir?",
+      "secenekler": {
+        "a": "Not almak, dinleme stratejilerinden biri değildir.",
+        "b": "Sadece yazılanlara odaklanmak, analitik düşünmeyi ve konuyu özümsemeyi engeller.",
+        "c": "Anlatıcılar her zaman vatan sevgisi konusunda objektif değildir."
+      },
+      "dogru": "b",
+      "median_time_s": 60,
+      "ipucu": "Strateji, sadece kaydetmek değil, bilgiyi anlamlandırıp yorumlamayı da içerir.",
+      "id": "s08.turkce.u02.k01.orta.3",
+      "kaynak": "YZ taslağı (kazanım: T.D.8.2)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Dinlemede strateji belirlemek ne anlama gelir?",
+      "secenekler": {
+        "a": "Konuşmacının sesini hiç dinlememektir.",
+        "b": "Konuyu daha iyi anlamak için bilinçli yöntemler seçmektir.",
+        "c": "Sadece kendi düşüncelerine odaklanmaktır."
+      },
+      "dogru": "b",
+      "median_time_s": 25,
+      "ipucu": "Strateji kelimesi plan ve yöntemle ilişkilidir.",
+      "id": "s08.turkce.u02.k01.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: T.D.8.2)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Dinleme öncesi yapılacak en basit ve etkili hazırlık aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "a": "Konu hakkında ön bilgi sahibi olmak ve merak uyandırmak",
+        "b": "Dinleyeceğimiz kişiyi tanımaya çalışmak",
+        "c": "Hiçbir hazırlık yapmadan doğrudan dinlemeye başlamak"
+      },
+      "dogru": "a",
+      "median_time_s": 20,
+      "ipucu": "Hazırlık yapmak, konu hakkında bilgi toplamayı kapsar.",
+      "id": "s08.turkce.u02.k01.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: T.D.8.2)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.turkce.u02.k01",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:24:18.604911+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: T.D.8.2)",
+  "video": null
+}

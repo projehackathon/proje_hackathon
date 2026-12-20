@@ -1,0 +1,84 @@
+{
+  "ozet": "Sınıf içi öğrenme hayatı, öğrencilerin dersleri nasıl daha verimli işlediklerini ve hangi araçları tercih ettiklerini keşfettikleri bir süreçtir. Örneğin, bazı öğrenciler görsellerle desteklenen akıllı tahtaları tercih ederken, bazıları grup çalışmalarında fikir alışverişi yapmayı sever. Kendi öğrenme tarzını bilmek, çalışma verimini doğrudan artırır. Teknolojiyi kullanırken sadece oyun oynamak değil, onu bir öğrenme aracı olarak görmek çok önemlidir. Sık yapılan bir yanlış, herkesin aynı yöntemle başarılı olacağını düşünmektir; oysa herkesin öğrenme hızı ve stili farklıdır. Yazma sürecinde bu kişisel tercihleri ifade etmek, İngilizce dil becerilerimizi geliştirmemize yardımcı olur.",
+  "sorular": [
+    {
+      "soru": "Ayşe akıllı tahtayı kullanmayı çok seviyor ancak arkadaşı Can grup çalışmalarında tartışarak öğrenmeyi tercih ediyor. Bu durum hakkında ne söylenebilir?",
+      "secenekler": {
+        "a": "İkisinin de öğrenme tercihleri birbirinden farklıdır.",
+        "b": "Teknoloji kullanmak her zaman tartışmaktan daha etkilidir.",
+        "c": "Can öğrenmeyi sevmediği için grup çalışmalarını seçiyor."
+      },
+      "dogru": "a",
+      "median_time_s": 45,
+      "ipucu": "Her bireyin öğrenme yöntemi kendine özeldir.",
+      "id": "s08.ingilizce.u02.k18.orta.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.2.W7)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir ödev yazarken 'I prefer working with my tablet instead of notebooks because it is faster' diyen bir öğrenci için aşağıdakilerden hangisi doğrudur?",
+      "secenekler": {
+        "a": "Öğrenci not defterinin daha hızlı olduğunu düşünüyor.",
+        "b": "Öğrenci dijital teknolojileri öğrenme sürecinde tercih ediyor.",
+        "c": "Öğrenci tabletlerin dersler için uygun olmadığını savunuyor."
+      },
+      "dogru": "b",
+      "median_time_s": 40,
+      "ipucu": "Cümlede 'prefer' kelimesinin yanındaki araca dikkat et.",
+      "id": "s08.ingilizce.u02.k18.orta.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.2.W7)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Sınıfta sunum yaparken arkadaşlarının fikirlerini sormayı seven bir öğrenci hangi öğrenme ortamında daha başarılı olur?",
+      "secenekler": {
+        "a": "Sadece tek başına sessizce çalıştığı ortamda.",
+        "b": "Sadece kitap okuyarak vakit geçirdiği süreçlerde.",
+        "c": "İş birliği ve etkileşimin olduğu grup aktivitelerinde."
+      },
+      "dogru": "c",
+      "median_time_s": 35,
+      "ipucu": "Fikir sormak ve paylaşmak etkileşim gerektirir.",
+      "id": "s08.ingilizce.u02.k18.orta.3",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.2.W7)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Hangisi bir öğrenme aracı veya teknolojisi olarak kabul edilir?",
+      "secenekler": {
+        "a": "Akıllı tahta",
+        "b": "Okul bahçesi",
+        "c": "Servis aracı"
+      },
+      "dogru": "a",
+      "median_time_s": 20,
+      "ipucu": "Ders işlerken kullandığımız teknolojik cihazı bul.",
+      "id": "s08.ingilizce.u02.k18.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.2.W7)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "I prefer group work. cümlesinin Türkçe anlamı nedir?",
+      "secenekler": {
+        "a": "Grup çalışmasını tercih ederim.",
+        "b": "Tek başıma çalışmayı severim.",
+        "c": "Grup çalışmasından nefret ederim."
+      },
+      "dogru": "a",
+      "median_time_s": 15,
+      "ipucu": "'Prefer' kelimesi tercih etmek anlamına gelir.",
+      "id": "s08.ingilizce.u02.k18.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.2.W7)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.ingilizce.u02.k18",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T01:56:04.269783+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: ENG.8.2.W7)",
+  "video": null
+}

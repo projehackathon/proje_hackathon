@@ -1,0 +1,84 @@
+{
+  "ozet": "Konuşma sürecini değerlendirmek, sözlü bir iletişimden sonra performansımızı eleştirel bir gözle analiz etmektir. Etkili bir konuşma süreci, sadece hazırlanan içeriği sunmak değil, aynı zamanda beden dili ve ses tonu gibi unsurları da yönetmeyi gerektirir. Örneğin bir sunum sonrasında sesinizin bazı bölümlerde titrediğini fark edip bir dahaki sefere daha yavaş nefes almayı planlamanız, bu süreci değerlendirdiğinizi gösterir. En sık yapılan yanlışlardan biri ise konuşmanın başarısını sadece dinleyicilerin alkışına bağlayıp, kendi hatalarımızdan ders çıkarmamaktır. Öz değerlendirme yapmak, konuşmacının zamanla çok daha ikna edici ve öz güvenli hale gelmesini sağlar. Bu süreç, eksiklerin farkına varılarak gelecekteki iletişim becerilerini geliştirmek için harika bir fırsattır.",
+  "sorular": [
+    {
+      "soru": "Bir okul sunumunda arkadaşınızın sadece kağıttan okumasına rağmen, sizin göz teması kurarak ve vurgular yaparak konuşmanız sunumunuzu nasıl etkiler ve bu süreci nasıl değerlendirmelisiniz?",
+      "secenekler": {
+        "a": "Sadece yüksek not almayı hedefleyerek süreci başarıyla tamamlamış sayarım.",
+        "b": "Beden dilini kullanmamın dinleyici üzerindeki etkisini analiz ederek gelişimimi not ederim.",
+        "c": "Arkadaşımdan daha iyi olduğumu düşünerek değerlendirme yapmaktan kaçınırım."
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "İletişimde sadece sonuç değil, sürece kattığınız tekniklerin etkisi önemlidir.",
+      "id": "s08.turkce.u05.k25.orta.1",
+      "kaynak": "YZ taslağı (kazanım: T.K.8.26)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Konuşma yaparken çok hızlı konuştuğunuz için dinleyicilerin anlamakta zorlandığını fark ettiniz. Bu durum sonrasında yapacağınız en doğru değerlendirme yaklaşımı nedir?",
+      "secenekler": {
+        "a": "Hızımı bir sonraki konuşmamda duraklamalar ekleyerek kontrol etmeliyim.",
+        "b": "Bir dahaki sefere konuyu daha kısa tutarak konuşmayı bitirmeliyim.",
+        "c": "Dinleyicilerin konuya ilgisiz olduğunu düşünerek konuşma tarzımı değiştirmemeliyim."
+      },
+      "dogru": "a",
+      "median_time_s": 40,
+      "ipucu": "Değerlendirme, hatayı kabul edip çözüm yolu üretmeyi içerir.",
+      "id": "s08.turkce.u05.k25.orta.2",
+      "kaynak": "YZ taslağı (kazanım: T.K.8.26)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir grup çalışmasında söz alıp fikirlerinizi ifade ettikten sonra, arkadaşlarınızın soru sormaması üzerine süreci değerlendirirken hangi soruya odaklanmalısınız?",
+      "secenekler": {
+        "a": "Fikirlerimi savunurken yeterince ikna edici kanıt sundum mu?",
+        "b": "Neden kimse beni alkışlamadı diye üzülmeli miyim?",
+        "c": "Gruptaki kişilerin neden benden daha az konuştuğunu sorgulamalı mıyım?"
+      },
+      "dogru": "a",
+      "median_time_s": 50,
+      "ipucu": "İletişimin amacı anlaşılmaktır, bu yüzden kendi anlatım kalitenize odaklanın.",
+      "id": "s08.turkce.u05.k25.orta.3",
+      "kaynak": "YZ taslağı (kazanım: T.K.8.26)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Konuşma sürecini değerlendirmek nedir?",
+      "secenekler": {
+        "a": "Yapılan konuşmanın içeriğini ve sunuş biçimini gözden geçirmektir.",
+        "b": "Dinleyicilerin kıyafetlerini eleştirmektir.",
+        "c": "Sadece konuşma süresini tutmaktır."
+      },
+      "dogru": "a",
+      "median_time_s": 20,
+      "ipucu": "Değerlendirme, kendi performansımızı analiz etme işlemidir.",
+      "id": "s08.turkce.u05.k25.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: T.K.8.26)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Bir konuşma sonrasında \"Göz teması kurmayı unuttum.\" diyen bir öğrenci ne yapmaktadır?",
+      "secenekler": {
+        "a": "Konuşma sürecini değerlendirmektedir.",
+        "b": "Dinleyicilerden özür dilemektedir.",
+        "c": "Konuşmayı tamamen iptal etmektedir."
+      },
+      "dogru": "a",
+      "median_time_s": 20,
+      "ipucu": "Kendi hatalarının farkına varmak bir değerlendirme sürecidir.",
+      "id": "s08.turkce.u05.k25.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: T.K.8.26)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.turkce.u05.k25",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:36:17.488817+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: T.K.8.26)",
+  "video": null
+}

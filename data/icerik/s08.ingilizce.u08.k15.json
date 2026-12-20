@@ -1,0 +1,84 @@
+{
+  "ozet": "Gelecekte teknoloji hayatımızı tamamen değiştirecek ve ulaşım araçları bugünkünden çok farklı olacaktır. İnsan müdahalesi olmadan ilerleyen sürücüsüz arabalar ve trafik sorununu çözen uçan araçlar, bilim kurgudan gerçeğe dönüşmektedir. Örneğin, trafikte beklemek yerine uçan bir araçla gideceğiniz yere çok daha hızlı ulaşabilirsiniz. Gelecek tasvirleri yapılırken genellikle 'will' yardımcı fiili kullanılarak tahminlerde bulunulur. Sık yapılan bir yanlış ise gelecek zaman cümlelerinde fiillere 's' takısı veya '-ing' eki getirmektir; oysa 'will' kelimesinden sonra fiil daima yalın halde kullanılmalıdır. Bu teknolojiler sayesinde dünya daha küçük ve erişilebilir bir yer haline gelecektir.",
+  "sorular": [
+    {
+      "soru": "Ali is worried about traffic jams in the city center. Which of the following transport predictions could solve his problem effectively?",
+      "secenekler": {
+        "a": "People will prefer walking to work every day.",
+        "b": "Flying vehicles will carry passengers above the traffic.",
+        "c": "Buses will be larger and slower than they are today."
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Trafik sıkışıklığından kurtulmak için yerden yükselen bir ulaşım yöntemi düşün.",
+      "id": "s08.ingilizce.u08.k15.orta.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.8.W4)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Self-driving cars are equipped with sensors and cameras. What is the primary advantage of these vehicles for the future?",
+      "secenekler": {
+        "a": "They will use more fuel than traditional cars.",
+        "b": "They will require constant human intervention.",
+        "c": "They will reduce accidents caused by human errors."
+      },
+      "dogru": "c",
+      "median_time_s": 50,
+      "ipucu": "İnsan hatası, trafik kazalarının en büyük nedenidir; sürücüsüz araçlar bunu nasıl değiştirir?",
+      "id": "s08.ingilizce.u08.k15.orta.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.8.W4)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "If you are designing a vehicle for the year 2050, which feature would make it most suitable for 'future life'?",
+      "secenekler": {
+        "a": "Manual gears and old-fashioned fuel engines.",
+        "b": "Environmentally friendly energy and autonomous navigation.",
+        "c": "Heavy iron frames and high carbon emissions."
+      },
+      "dogru": "b",
+      "median_time_s": 40,
+      "ipucu": "Gelecek teknolojileri genellikle çevre dostu ve otomatik sistemlere dayanır.",
+      "id": "s08.ingilizce.u08.k15.orta.3",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.8.W4)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Which of the following is a type of transport technology we expect to see in the future?",
+      "secenekler": {
+        "a": "Flying vehicles",
+        "b": "Wooden ships",
+        "c": "Horse carriages"
+      },
+      "dogru": "a",
+      "median_time_s": 20,
+      "ipucu": "Metinde geçen geleceğe yönelik ulaşım aracını hatırla.",
+      "id": "s08.ingilizce.u08.k15.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.8.W4)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "What does a 'self-driving car' do?",
+      "secenekler": {
+        "a": "It needs a driver all the time.",
+        "b": "It drives itself without a human.",
+        "c": "It only works on water."
+      },
+      "dogru": "b",
+      "median_time_s": 20,
+      "ipucu": "Self (kendi) driving (sürme) kelimelerinin anlamını birleştir.",
+      "id": "s08.ingilizce.u08.k15.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.8.W4)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.ingilizce.u08.k15",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:10:03.771602+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: ENG.8.8.W4)",
+  "video": null
+}

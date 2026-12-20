@@ -1,0 +1,84 @@
+{
+  "ozet": "Metni eleştirebilmek, bir okuma parçasını sadece anlamakla kalmayıp onun içeriğini, yazarın bakış açısını ve mantıksal kurgusunu sorgulamak demektir. Bir hikaye okurken olayların tutarlılığını veya karakterlerin davranışlarının gerçekçi olup olmadığını değerlendiririz. Örneğin, bir dedektif hikayesinde ipuçlarının sonuca nasıl ulaştığını irdelemek bir eleştiridir. Sadece 'okudum ve geçtim' demek eleştiri değildir, metnin bize ne kattığını ve eksik taraflarını değerlendirmek gerekir. En büyük hata, metni okumadan sadece yazarın ismine veya başlığına bakarak ön yargıyla karar vermektir. Eleştirel okuma, yazarla zihnimizde sessiz bir tartışma başlatma sürecidir. Doğru analiz, metindeki detayların birbiriyle olan bağını kurabilmekten geçer.",
+  "sorular": [
+    {
+      "soru": "Bir destan kahramanının, sadece kendi gücüyle binlerce kişilik orduyu yenmesini okuyan bir öğrenci metni eleştirirken öncelikle hangi tutumu sergilemelidir?",
+      "secenekler": {
+        "a": "Olayın geçtiği çağın şartlarını ve destan türünün gerçeklikten uzaklaşabilen doğasını göz önünde bulundurmalıdır.",
+        "b": "Yazarın o topluma ait olmadığını düşünerek metni tamamen reddetmelidir.",
+        "c": "Hikayede geçen tüm olayları günümüz teknolojisiyle kıyaslayıp imkansız bularak not kırmalıdır."
+      },
+      "dogru": "a",
+      "median_time_s": 45,
+      "ipucu": "Destanlar gerçeği abartma eğilimindedir, bu durumu edebi bir sanat olarak değerlendirmek gerekir.",
+      "id": "s08.turkce.u04.k17.orta.1",
+      "kaynak": "YZ taslağı (kazanım: T.O.8.24)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir hikayede karakterin bir saniye içinde üzgünden çok mutlu bir ruh haline geçtiği anlatılıyorsa, okuyucu metni eleştirmek için hangi soruyu sormalıdır?",
+      "secenekler": {
+        "a": "Yazarın bu karakteri oluştururken neden bu kadar çok vakit kaybettiğini sorgulamalıdır.",
+        "b": "Karakterin bu ani duygu değişiminin inandırıcılığı için metinde yeterli bir gerekçe sunulup sunulmadığına bakmalıdır.",
+        "c": "Hikayenin başlığını değiştirip değiştiremeyeceğine odaklanmalıdır."
+      },
+      "dogru": "b",
+      "median_time_s": 40,
+      "ipucu": "İyi bir kurguda karakterlerin değişimleri mantıklı bir temele dayanmalıdır.",
+      "id": "s08.turkce.u04.k17.orta.2",
+      "kaynak": "YZ taslağı (kazanım: T.O.8.24)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Okuduğu hikayeyi eleştiren biri, metindeki hangi unsuru göz ardı etmemelidir?",
+      "secenekler": {
+        "a": "Yazarın özel hayatındaki günlük alışkanlıklarını.",
+        "b": "Hikayenin kağıt kalitesini ve basım yılını.",
+        "c": "Yazarın olayları aktarırken seçtiği bakış açısı ve dilin tutarlılığını."
+      },
+      "dogru": "c",
+      "median_time_s": 35,
+      "ipucu": "Metni eleştirirken metnin kendi içindeki tutarlılık esastır.",
+      "id": "s08.turkce.u04.k17.orta.3",
+      "kaynak": "YZ taslağı (kazanım: T.O.8.24)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Metni eleştirmek ne anlama gelir?",
+      "secenekler": {
+        "a": "Metni sadece hızlıca okuyup bitirmek.",
+        "b": "Metni okurken içerik ve kurgu üzerinde değerlendirme yapmak.",
+        "c": "Metni sadece çok sevmek veya sevmemek."
+      },
+      "dogru": "b",
+      "median_time_s": 20,
+      "ipucu": "Eleştirmek, değerlendirmek demektir.",
+      "id": "s08.turkce.u04.k17.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: T.O.8.24)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Eleştirel okuma yapan bir öğrenci aşağıdakilerden hangisini yapmaz?",
+      "secenekler": {
+        "a": "Yazarın ne anlatmak istediğini sorgular.",
+        "b": "Okuduklarını körü körüne olduğu gibi kabul eder.",
+        "c": "Metnin güçlü ve zayıf yönlerini bulmaya çalışır."
+      },
+      "dogru": "b",
+      "median_time_s": 20,
+      "ipucu": "Eleştirel insan sorgular, kabul etmek yerine düşünür.",
+      "id": "s08.turkce.u04.k17.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: T.O.8.24)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.turkce.u04.k17",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:32:13.454345+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: T.O.8.24)",
+  "video": null
+}

@@ -1,0 +1,84 @@
+{
+  "ozet": "Yazmada strateji, yöntem ve teknik seçimi, bir metni kaleme alırken amacımıza ve hedef kitlemize uygun en etkili yolu belirleme sürecidir. Örneğin bir gezi yazısı yazıyorsanız betimleyici anlatımı, bir ikna yazısı yazıyorsanız tartışmacı anlatımı tercih etmelisiniz. Bu süreç, anlatmak istediklerinizi en doğru şekilde kurgulamanıza yardımcı olur. Her konu her türde aynı etkiyi yaratmaz, bu yüzden stratejik seçim yapmak şarttır. Çok yapılan bir yanlış ise, yazının amacını göz ardı edip sadece bildiğimiz tek bir anlatım türünü her durumda kullanmaya çalışmaktır. Doğru bir yazım süreci, taslak oluşturma ve hedef kitle analizi ile başlar. Böylece okuyucunun ilgisini canlı tutarak metnin etkileyiciliğini artırabilirsiniz.",
+  "sorular": [
+    {
+      "soru": "Bir öğrenci, okul bahçesinin nasıl daha yeşil olabileceği üzerine bir dilekçe hazırlayacaktır. Öğrencinin bu yazıda kullanması gereken temel strateji ne olmalıdır?",
+      "secenekler": {
+        "a": "Olayları hayali kahramanlarla bir masal gibi anlatmak",
+        "b": "Mantıklı gerekçeler sunarak önerileri ikna edici bir dille açıklamak",
+        "c": "Bahçenin geçmişteki halini detaylıca betimleyerek duygusal betimlemeler yapmak"
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Resmi bir talep veya öneride ikna edici ve açıklayıcı dil ön plandadır.",
+      "id": "s08.turkce.u05.k26.orta.1",
+      "kaynak": "YZ taslağı (kazanım: T.Y.8.2)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir dergi için 'Denizlerin Kirliliği' konulu bir makale yazan yazar, okuyucunun dikkatini çekmek için istatistiksel veriler kullanmıştır. Yazarın bu seçimi hangi stratejik amaca hizmet eder?",
+      "secenekler": {
+        "a": "Bilgiyi somutlaştırıp okuyucunun konunun ciddiyetini kavramasını sağlamak",
+        "b": "Okuyucuyu sanatsal betimlemelerle denizin güzelliğine odaklamak",
+        "c": "Konu dışı bilgiler vererek metnin hacmini genişletmek"
+      },
+      "dogru": "a",
+      "median_time_s": 50,
+      "ipucu": "Sayısal veriler, genel iddiaları kanıtlamak ve ciddiyeti vurgulamak için kullanılır.",
+      "id": "s08.turkce.u05.k26.orta.2",
+      "kaynak": "YZ taslağı (kazanım: T.Y.8.2)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Hikaye yazarken 'geriye dönüş' (flashback) tekniğini kullanan bir yazar, bu seçimiyle okuyucu üzerinde hangi etkiyi yaratmayı hedefler?",
+      "secenekler": {
+        "a": "Karakterin geçmişteki bir olayının şimdiki davranışlarını nasıl şekillendirdiğini göstermek",
+        "b": "Hikayenin süresini kısaltarak daha hızlı bir kurgu oluşturmak",
+        "c": "Okuyucunun olay örgüsünü unutmasını sağlamak"
+      },
+      "dogru": "a",
+      "median_time_s": 55,
+      "ipucu": "Bu teknik, karakterin derinleşmesini ve olayların nedenini anlamamızı sağlar.",
+      "id": "s08.turkce.u05.k26.orta.3",
+      "kaynak": "YZ taslağı (kazanım: T.Y.8.2)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Bir konu hakkında bilgi vermek amacıyla yazılan metinlerde hangi anlatım stratejisi ön plandadır?",
+      "secenekler": {
+        "a": "Öyküleme",
+        "b": "Açıklama",
+        "c": "Kişileştirme"
+      },
+      "dogru": "b",
+      "median_time_s": 20,
+      "ipucu": "Bilgi vermek, açıklayıcı anlatımın temelidir.",
+      "id": "s08.turkce.u05.k26.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: T.Y.8.2)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Yazma stratejisi belirlenirken dikkate alınması gereken en önemli faktör nedir?",
+      "secenekler": {
+        "a": "Yazının yazılma amacı",
+        "b": "Kağıdın rengi",
+        "c": "Yazının uzunluğu"
+      },
+      "dogru": "a",
+      "median_time_s": 20,
+      "ipucu": "Neden yazıyorum sorusunun cevabı stratejiyi belirler.",
+      "id": "s08.turkce.u05.k26.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: T.Y.8.2)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.turkce.u05.k26",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:36:17.398629+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: T.Y.8.2)",
+  "video": null
+}

@@ -1,0 +1,84 @@
+{
+  "ozet": "Kişisel yaşam ve esenlik kavramı, bireyin fiziksel sağlığı, ruh hali ve sosyal etkileşimleri arasındaki dengeyi ifade eder. Örneğin, uyumadan önce dijital cihaz kullanımını sınırlandırıp kitap okumak, hem uyku kalitenizi artırır hem de ekran yorgunluğunu azaltır. Birçok öğrenci, arkadaşlarıyla vakit geçirirken sürekli telefona bakmanın sosyal bağları güçlendirdiğini düşünür ancak bu durum aslında iletişimi zayıflatır. Kaliteli bir yaşam, dijital dünya ile gerçek dünya arasındaki sınırın doğru çizilmesiyle başlar. İlgi alanlarınıza uygun film veya sanat etkinlikleri seçmek, zihinsel esenliğinizi destekler. Kendi alışkanlıklarınızı gözden geçirmek, daha mutlu bir yaşam sürmenize yardımcı olacaktır.",
+  "sorular": [
+    {
+      "soru": "Ayşe, son zamanlarda çok fazla mobil oyun oynadığı için uyku düzeninin bozulduğunu ve okulda odaklanma sorunu yaşadığını fark etmiştir. Bu durumu düzeltmek isteyen Ayşe'nin öncelikle yapması gereken en mantıklı hamle nedir?",
+      "secenekler": {
+        "a": "Daha heyecanlı ve aksiyon dolu oyunlar seçmek",
+        "b": "Ekran süresini kademeli olarak kısıtlamak ve uyku öncesi dijital detoks yapmak",
+        "c": "Oyun oynarken aynı zamanda ders çalışmaya çalışmak"
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Eylemin fiziksel sağlığa olan olumsuz etkisini ortadan kaldırmaya odaklanın.",
+      "id": "s08.ingilizce.u03.k18.orta.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.3.W7)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir grup arkadaş hafta sonu bir film gecesi planlamıştır. Ahmet aksiyon filmlerinden hoşlanırken, Zeynep dram türünü sevmektedir. Sosyal esenliği ve karşılıklı anlayışı desteklemek adına grup üyeleri ne yapmalıdır?",
+      "secenekler": {
+        "a": "Herkesin kendi seçtiği filmi tek başına izlemesini sağlamak",
+        "b": "Sadece bir kişinin istediği türü zorla kabul ettirmek",
+        "c": "Herkesin zevkine hitap edecek ortak bir tür seçip film üzerine konuşmak"
+      },
+      "dogru": "c",
+      "median_time_s": 50,
+      "ipucu": "Sosyal ilişkilerde 'uzlaşma' ve 'paylaşım' anahtar kelimelerdir.",
+      "id": "s08.ingilizce.u03.k18.orta.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.3.W7)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Teknolojinin sosyal yaşam üzerindeki etkisini düşündüğümüzde, aşağıdakilerden hangisi bireyin esenliği için daha olumlu bir tercihtir?",
+      "secenekler": {
+        "a": "Yemek yerken sürekli sosyal medya akışını kontrol etmek",
+        "b": "Yüz yüze buluşmalarda dijital cihazları çantaya koyup arkadaşınla göz teması kurmak",
+        "c": "Dışarıdayken gördüğü her anı anlık olarak canlı yayında paylaşmak"
+      },
+      "dogru": "b",
+      "median_time_s": 40,
+      "ipucu": "Gerçek sosyal etkileşimde hangi davranış bağ kurmanızı kolaylaştırır?",
+      "id": "s08.ingilizce.u03.k18.orta.3",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.3.W7)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Zihinsel esenliğimizi korumak için aşağıdakilerden hangisi faydalı bir alışkanlıktır?",
+      "secenekler": {
+        "a": "Günde 8 saatten fazla bilgisayar oyunu oynamak",
+        "b": "Fiziksel aktiviteler yapmak ve hobilerle ilgilenmek",
+        "c": "Geceleri geç saatlere kadar telefon ekranına bakmak"
+      },
+      "dogru": "b",
+      "median_time_s": 20,
+      "ipucu": "Sağlıklı yaşam tarzını hatırlayın.",
+      "id": "s08.ingilizce.u03.k18.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.3.W7)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Aşağıdakilerden hangisi dijital dünyada vakit geçirirken sağlığımızı korumak için yapmamız gereken bir davranıştır?",
+      "secenekler": {
+        "a": "Ekran karşısında mola vermeden saatlerce oturmak",
+        "b": "Ekran süremizi yönetmek ve düzenli molalar vermek",
+        "c": "Odanın ışıklarını kapatıp tamamen karanlıkta ekran izlemek"
+      },
+      "dogru": "b",
+      "median_time_s": 25,
+      "ipucu": "Denge ve mola kavramlarını düşünün.",
+      "id": "s08.ingilizce.u03.k18.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.3.W7)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.ingilizce.u03.k18",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T01:58:04.159584+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: ENG.8.3.W7)",
+  "video": null
+}

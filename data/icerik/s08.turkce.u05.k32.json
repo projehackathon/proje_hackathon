@@ -1,0 +1,84 @@
+{
+  "ozet": "Yazım ve noktalama kuralları, metinlerimizin anlaşılır ve estetik bir görünüme kavuşmasını sağlayan dil bilgisi kurallarıdır. Temel amaç, yazarın vermek istediği mesajın okuyucu tarafından doğru tonlama ve vurguyla algılanmasıdır. Örneğin, cümlenin sonuna konulan nokta, yargının bittiğini kesin bir şekilde belirterek karışıklığı önler. Özel isimlerin baş harflerinin büyük yazılması ise dilimizde saygı ve tür ayrımı açısından kritik bir kuraldır. Ancak, en sık yapılan yanlışlardan biri 'de' bağlacının ve 'ki' ekinin yazımı konusundaki kafa karışıklığıdır. Bağlaç olan 'de' cümleden çıkarıldığında anlamın bozulmaması gerektiğini unutmamalıyız. Doğru kuralları uygulamak, yazdığınız sanatsal metinlerin kalitesini artıracaktır.",
+  "sorular": [
+    {
+      "soru": "Bir sanat atölyesinde arkadaşı Ali'ye 'Sen de sergiye gelecek misin?' diye soran bir öğrencinin yazdığı bu cümlede, 'de' bağlacının ayrı yazılmasının temel nedeni aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "a": "Özel bir isimden sonra geldiği için",
+        "b": "Cümleden çıkarıldığında anlamın bozulmadığı bir bağlaç olduğu için",
+        "c": "Soru ekiyle birlikte kullanıldığı için"
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Cümleyi 'de' olmadan okumayı dene, anlam tam mı?",
+      "id": "s08.turkce.u05.k32.orta.1",
+      "kaynak": "YZ taslağı (kazanım: T.Y.8.20)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir resim defterinin kapağına 'Güzel Sanatlar Fakültesi'nde resim çizmek harika.' yazan bir öğrencinin, kurum adından sonra gelen kesme işaretini kullanmasının sebebi nedir?",
+      "secenekler": {
+        "a": "Özel isimlere getirilen çekim eklerini ayırmak",
+        "b": "Kurum adını vurgulamak",
+        "c": "Cümleyi daha estetik göstermek"
+      },
+      "dogru": "a",
+      "median_time_s": 50,
+      "ipucu": "Fakülte isimleri birer özel isimdir.",
+      "id": "s08.turkce.u05.k32.orta.2",
+      "kaynak": "YZ taslağı (kazanım: T.Y.8.20)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Yazar, metninde sanatçının duygularını şöyle ifade etmiş: 'O; fırçasını eline aldığında, dünya dururdu.' Bu cümlede noktalı virgülün kullanılma amacı aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "a": "Cümleyi bölmek için",
+        "b": "Özne ile yüklem arasındaki mesafeyi belirtmek",
+        "c": "Cümle içinde virgüllerle ayrılmış tür veya takımları birbirinden ayırmak"
+      },
+      "dogru": "c",
+      "median_time_s": 60,
+      "ipucu": "Cümle içinde başka virgüller varsa, grupları ayırmak için kullanılır.",
+      "id": "s08.turkce.u05.k32.orta.3",
+      "kaynak": "YZ taslağı (kazanım: T.Y.8.20)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Cümle sonuna gelen ve yargının tamamlandığını bildiren noktalama işareti hangisidir?",
+      "secenekler": {
+        "a": "Virgül",
+        "b": "Nokta",
+        "c": "Ünlem"
+      },
+      "dogru": "b",
+      "median_time_s": 15,
+      "ipucu": "Cümlenin sonuna konulan en temel işarettir.",
+      "id": "s08.turkce.u05.k32.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: T.Y.8.20)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Aşağıdakilerden hangisi her zaman büyük harfle başlar?",
+      "secenekler": {
+        "a": "Kişi isimleri",
+        "b": "Cins isimler",
+        "c": "Eylemler"
+      },
+      "dogru": "a",
+      "median_time_s": 15,
+      "ipucu": "Özel olan her şey büyük başlar.",
+      "id": "s08.turkce.u05.k32.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: T.Y.8.20)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.turkce.u05.k32",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:37:12.018886+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: T.Y.8.20)",
+  "video": null
+}

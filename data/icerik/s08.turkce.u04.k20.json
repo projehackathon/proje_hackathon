@@ -1,0 +1,84 @@
+{
+  "ozet": "Konuşmada yöntem ve teknik seçimi, hedef kitleye ve içeriğe uygun bir anlatım yolu belirlemek demektir. Örneğin bir arkadaş grubuna masal anlatırken coşkulu bir tonlama kullanmak bir yöntemdir, ancak bir topluluğa destan anlatırken destanın tarihsel önemini vurgulayan daha ciddi bir üslup seçmek gerekir. Yöntem belirlerken dinleyicilerin yaş seviyesini ve konunun ciddiyetini dikkate almalıyız. En sık yapılan hata ise herkese aynı tekdüze ses tonuyla hitap etmektir, bu durum dinleyicilerin ilgisinin dağılmasına yol açar. İyi bir konuşmacı, dinleyicisiyle göz teması kurar ve anlatımını onların tepkilerine göre anlık olarak günceller. Doğru yöntemi seçmek, anlatılmak istenen hikâyenin etkileyiciliğini artırır. Etkili bir konuşma, sadece ne söylediğinizle değil, nasıl söylediğinizle de şekillenir.",
+  "sorular": [
+    {
+      "soru": "Bir okul toplantısında 'Battalgazi Destanı'nı arkadaşlarına anlatan bir öğrenci, dinleyicilerin sıkıldığını fark etmiştir. Bu durumda öğrencinin konuşma yönteminde aşağıdakilerden hangisini yapması en uygun olur?",
+      "secenekler": {
+        "a": "Konuşmayı daha hızlı bitirip oturduğu yere dönmek",
+        "b": "Ses tonunu değiştirip destandaki kahramanlık olaylarını soru-cevap yöntemiyle etkileşimli hale getirmek",
+        "c": "Daha karmaşık ve ağır bir dil kullanarak bilgi seviyesini artırmak"
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Dinleyici katılımını artıracak bir yöntem seçmelisin.",
+      "id": "s08.turkce.u04.k20.orta.1",
+      "kaynak": "YZ taslağı (kazanım: T.K.8.2)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Dede Korkut Hikâyeleri'ni sınıfta anlatan bir öğrenci, arka sıralardaki arkadaşlarına sesini duyurmakta zorlanmaktadır. Öğrencinin konuşma tekniği konusunda öncelikle hangi değişikliği yapması gerekir?",
+      "secenekler": {
+        "a": "Hikâyedeki karakterlerin isimlerini değiştirmek",
+        "b": "Sınıfın geneline hitap eden bir tonlama kullanarak sesini beden diliyle desteklemek",
+        "c": "Sadece ön sıradaki arkadaşlarına bakarak konuşmaya devam etmek"
+      },
+      "dogru": "b",
+      "median_time_s": 40,
+      "ipucu": "Tüm dinleyicileri kapsayan bir hitap tekniği seçilmelidir.",
+      "id": "s08.turkce.u04.k20.orta.2",
+      "kaynak": "YZ taslağı (kazanım: T.K.8.2)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir destan karakterini canlandıran öğrenci, konuşurken jest ve mimiklerini kullanmıyor ve sadece kağıttan okuyor. Bu öğrencinin konuşma becerisini geliştirmek için hangisini yapması önerilir?",
+      "secenekler": {
+        "a": "Anlattığı destanın ruhuna uygun vurgu ve beden dili kullanma pratiği yapmak",
+        "b": "Kağıdı daha hızlı okumaya çalışmak",
+        "c": "Konuşmayı daha uzun cümlelerle sürdürmek"
+      },
+      "dogru": "a",
+      "median_time_s": 35,
+      "ipucu": "Sözlü anlatımda jest ve mimikler içeriği zenginleştirir.",
+      "id": "s08.turkce.u04.k20.orta.3",
+      "kaynak": "YZ taslağı (kazanım: T.K.8.2)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Konuşma yaparken dinleyici kitlesinin yaş seviyesine göre dilimizi ve yöntemimizi değiştirmeye ne ad verilir?",
+      "secenekler": {
+        "a": "Yöntem ve teknik seçimi",
+        "b": "Sessiz okuma",
+        "c": "Hızlı yazma"
+      },
+      "dogru": "a",
+      "median_time_s": 20,
+      "ipucu": "Kişiye ve ortama göre konuşma biçimini ayarlamaktır.",
+      "id": "s08.turkce.u04.k20.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: T.K.8.2)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Aşağıdakilerden hangisi etkili bir konuşma tekniği değildir?",
+      "secenekler": {
+        "a": "Dinleyicilerle göz teması kurmak",
+        "b": "Sadece bir noktaya bakarak robot gibi konuşmak",
+        "c": "Ses tonunu içeriğe göre ayarlamak"
+      },
+      "dogru": "b",
+      "median_time_s": 20,
+      "ipucu": "Doğal ve canlı bir anlatım her zaman daha etkilidir.",
+      "id": "s08.turkce.u04.k20.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: T.K.8.2)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.turkce.u04.k20",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:32:17.894791+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: T.K.8.2)",
+  "video": null
+}

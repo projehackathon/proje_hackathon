@@ -1,0 +1,84 @@
+{
+  "ozet": "Metni yorumlamak, yazarın satır aralarına gizlediği mesajları kendi birikimimizle harmanlayarak anlamlandırma sürecidir. Sadece kelimelerin sözlük anlamına bakmak yetmez, metnin bize ne hissettirdiğini ve neden yazıldığını kavramak gerekir. Örneğin, bir tabloda sadece renkleri değil, ressamın o anki ruh halini keşfetmek de bir yorumlama biçimidir. Birçok kişi metni yorumlarken kendi önyargılarını metnin asıl mesajının önüne geçirme hatasına düşer. Oysa gerçek yorumlama, yazarın amacına sadık kalarak metnin derinliklerine inmeyi gerektirir. Bu beceri, bizi sadece okuyan değil, düşünen ve analiz eden birer birey yapar.",
+  "sorular": [
+    {
+      "soru": "Bir sanat eleştirmeni, 'Sanatçının kullandığı soğuk renkler, eserin huzurdan uzak olduğunu haykırıyor' demiştir. Bu yorumdan hareketle eleştirmen aşağıdakilerden hangisine ulaşmıştır?",
+      "secenekler": {
+        "a": "Eserin teknik hatalarına odaklanmıştır.",
+        "b": "Renklerin taşıdığı duygusal anlamı çözümlemiştir.",
+        "c": "Eserin maddi değerini tahmin etmiştir."
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Renklerin ifade ettiği duyguları arayın.",
+      "id": "s08.turkce.u05.k16.orta.1",
+      "kaynak": "YZ taslağı (kazanım: T.O.8.11)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Okuduğunuz bir metinde yazar, 'Kuşlar artık o eski şarkılarını söylemiyordu' diyorsa, bu ifade metnin bağlamında aşağıdakilerden hangisini yorumlatır?",
+      "secenekler": {
+        "a": "Kuş türlerinin azaldığını.",
+        "b": "Yazarın işitme kaybı yaşadığını.",
+        "c": "Çevresel bir değişimin mutsuzluk yarattığını."
+      },
+      "dogru": "c",
+      "median_time_s": 50,
+      "ipucu": "Kuşların şarkısının bitmesi bir değişimin metaforu olabilir.",
+      "id": "s08.turkce.u05.k16.orta.2",
+      "kaynak": "YZ taslağı (kazanım: T.O.8.11)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir tiyatro oyununu izledikten sonra, 'Oyuncuların sessiz kaldığı anlar, konuşmalarından daha çok şey anlatıyordu' diyen biri için aşağıdakilerden hangisi söylenebilir?",
+      "secenekler": {
+        "a": "Metni yüzeysel bir şekilde değerlendirmiştir.",
+        "b": "Eserdeki sözsüz iletişimin gücünü fark etmiştir.",
+        "c": "Oyunun dekoruyla ilgili eleştiride bulunmuştur."
+      },
+      "dogru": "b",
+      "median_time_s": 55,
+      "ipucu": "Sessizliğin bir anlatım biçimi olduğunu düşünün.",
+      "id": "s08.turkce.u05.k16.orta.3",
+      "kaynak": "YZ taslağı (kazanım: T.O.8.11)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Bir metni yorumlamak ne demektir?",
+      "secenekler": {
+        "a": "Metni yüksek sesle okumak.",
+        "b": "Metindeki bilgilerin derin anlamlarını kavramak.",
+        "c": "Metni aynen kopyalayarak başkasına anlatmak."
+      },
+      "dogru": "b",
+      "median_time_s": 20,
+      "ipucu": "Yorumlamak, sadece okumaktan farklı olarak bir anlam çıkarma işidir.",
+      "id": "s08.turkce.u05.k16.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: T.O.8.11)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Metni yorumlarken aşağıdakilerden hangisi yapılmalıdır?",
+      "secenekler": {
+        "a": "Yazarın ne demek istediği tahmin edilmelidir.",
+        "b": "Metindeki tüm noktalama işaretleri sayılmalıdır.",
+        "c": "Sadece ilk cümleye odaklanılmalıdır."
+      },
+      "dogru": "a",
+      "median_time_s": 20,
+      "ipucu": "Metnin ana fikrini anlamak için çaba gösterilmelidir.",
+      "id": "s08.turkce.u05.k16.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: T.O.8.11)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.turkce.u05.k16",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:35:17.339807+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: T.O.8.11)",
+  "video": null
+}

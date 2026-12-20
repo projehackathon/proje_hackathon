@@ -1,0 +1,84 @@
+{
+  "ozet": "Kişisel yaşam ve iyi olma hali, günlük alışkanlıklarımızın fiziksel ve zihinsel sağlığımızı nasıl etkilediğiyle doğrudan ilgilidir. Özellikle mobil cihaz kullanımı, doğru yönetilmediğinde sosyal bağlarımızı zayıflatabilir ve uyku düzenimizi bozabilir. Örneğin, uyumadan hemen önce ekran başında vakit geçirmek, kaliteli bir uyku almanızı engelleyerek ertesi günkü enerjinizi düşürür. Bunun yerine, kitap okumak veya sanatsal faaliyetlerle ilgilenmek ruh halinizi olumlu yönde destekler. Birçok kişi tüm boş zamanını telefonda geçirmeyi sağlıklı bir dinlenme yöntemi sanır. Oysa gerçek dinlenme, zihnin dijital uyarılardan uzak kalmasıyla mümkündür. Sağlıklı bir yaşam, teknoloji kullanımı ile sosyal yaşam arasında dengeli bir sınır çizmeyi gerektirir.",
+  "sorular": [
+    {
+      "soru": "Ayşe her gece yatmadan önce iki saat boyunca telefonunda sosyal medya videoları izliyor ve sabahları çok yorgun uyandığından şikayet ediyor. Ayşe'nin durumunu iyileştirmek için aşağıdakilerden hangisini yapması en mantıklıdır?",
+      "secenekler": {
+        "a": "Daha geç saatte uyumaya çalışmak.",
+        "b": "Ekran başında geçirdiği süreyi sınırlayıp uyku öncesi rutinini değiştirmek.",
+        "c": "Telefonun ekran parlaklığını en yüksek seviyeye getirmek."
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Uyku kalitesini etkileyen alışkanlıklarını gözden geçir.",
+      "id": "s08.ingilizce.u03.k23.orta.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.3.S5)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir arkadaşınızın sürekli telefonla uğraşması yüzünden sohbet edemediğinizi düşünüyorsunuz. Bu durumu ona nazikçe nasıl ifade edersiniz?",
+      "secenekler": {
+        "a": "Telefonunu kapat ve beni dinle, çok kabasın.",
+        "b": "Sürekli telefona bakman beni üzüyor, biraz yüz yüze sohbet edebilir miyiz?",
+        "c": "Seninle konuşmak istemiyorum çünkü telefonunu daha çok seviyorsun."
+      },
+      "dogru": "b",
+      "median_time_s": 40,
+      "ipucu": "Sosyal ilişkilerde 'ben dili' kullanmak her zaman daha etkilidir.",
+      "id": "s08.ingilizce.u03.k23.orta.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.3.S5)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Dijital bağımlılıkla ilgili yapılan bir araştırmada; öğrencilerin film izlemeyi tercih ettikleri ancak bu sırada sürekli telefon kontrol etme ihtiyacı hissettikleri gözlemlenmiştir. Bu durum filmin keyfini nasıl etkiler?",
+      "secenekler": {
+        "a": "Filmden alınan duygusal ve zihinsel tatmini azaltır.",
+        "b": "İzleyicinin filme daha iyi odaklanmasını sağlar.",
+        "c": "Sosyal paylaşım yapıldığı için filmin etkisini artırır."
+      },
+      "dogru": "a",
+      "median_time_s": 50,
+      "ipucu": "Odaklanma problemi görsel sanatların tadını çıkarmaya engeldir.",
+      "id": "s08.ingilizce.u03.k23.orta.3",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.3.S5)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Aşağıdakilerden hangisi fiziksel sağlığı korumak için yapılması gereken sağlıklı bir tercihtir?",
+      "secenekler": {
+        "a": "Günde birkaç saat hareket etmek.",
+        "b": "Sürekli bilgisayar başında oturmak.",
+        "c": "Gece geç saatlere kadar telefon kullanmak."
+      },
+      "dogru": "a",
+      "median_time_s": 20,
+      "ipucu": "Fiziksel aktivite vücudun hareket etmesidir.",
+      "id": "s08.ingilizce.u03.k23.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.3.S5)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Ekran başında çok uzun süre vakit geçirmek aşağıdakilerden hangisine sebep olabilir?",
+      "secenekler": {
+        "a": "Daha fazla arkadaş edinmeye.",
+        "b": "Zihinsel yorgunluk ve göz ağrısına.",
+        "c": "Daha düzenli ders çalışmaya."
+      },
+      "dogru": "b",
+      "median_time_s": 20,
+      "ipucu": "Ekran ışığına çok bakmanın etkilerini düşün.",
+      "id": "s08.ingilizce.u03.k23.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.3.S5)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.ingilizce.u03.k23",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T01:58:09.493234+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: ENG.8.3.S5)",
+  "video": null
+}

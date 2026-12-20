@@ -1,0 +1,84 @@
+{
+  "ozet": "Gelecekte yaşam ve ulaşım, teknolojinin hızla gelişmesiyle birlikte köklü değişimlere uğrayacaktır. Geleceğin ulaşım dünyasında kendi kendine giden araçlar ve uçan taşıtlar, ulaşımı daha hızlı ve güvenli hale getirmeyi amaçlamaktadır. Örneğin, otonom sürüş teknolojisi sayesinde trafik kazalarının azalması ve sürüş verimliliğinin artması hedeflenmektedir. Bu teknolojileri hayal ederken sadece hız değil, aynı zamanda çevreye olan etkilerini de düşünmek önemlidir. Ulaşımın geleceği üzerine yazarken, yalnızca bilim kurgu unsurlarına odaklanmak yerine mevcut teknolojik gerçekleri de göz önünde bulundurmalısınız. En sık yapılan hata, ulaşım araçlarını sadece fantastik birer nesne gibi görüp, onların günlük hayattaki işlevselliğini ve güvenlik ihtiyaçlarını göz ardı etmektir. Etkili bir anlatım için bu teknolojilerin hayatımızı nasıl kolaylaştıracağını net bir şekilde ifade etmeniz gerekir.",
+  "sorular": [
+    {
+      "soru": "Sürücüsüz arabalar trafik kazalarını azaltmayı nasıl hedefler?",
+      "secenekler": {
+        "a": "İnsan hatalarını ortadan kaldırarak",
+        "b": "Arabaların rengini değiştirerek",
+        "c": "Sadece güneşli havalarda sürerek"
+      },
+      "dogru": "a",
+      "median_time_s": 45,
+      "ipucu": "İnsan sürücülerin yaptığı dikkatsizlikleri düşünün.",
+      "id": "s08.ingilizce.u08.k17.orta.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.8.W6)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Uçan araçların gelecekteki en büyük avantajı ne olabilir?",
+      "secenekler": {
+        "a": "Daha ucuz yakıt tüketimi",
+        "b": "Trafik sıkışıklığını havadan aşmak",
+        "c": "Daha fazla yolcu kapasitesi"
+      },
+      "dogru": "b",
+      "median_time_s": 50,
+      "ipucu": "Yerde oluşan kalabalık trafiği havadan gitmek nasıl etkiler?",
+      "id": "s08.ingilizce.u08.k17.orta.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.8.W6)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Gelecekte ulaşım teknolojileriyle ilgili bir metin yazarken aşağıdakilerden hangisi en doğrudur?",
+      "secenekler": {
+        "a": "Sadece uzay yolculuklarından bahsetmek",
+        "b": "Teknolojinin günlük hayata etkisini vurgulamak",
+        "c": "İcatların teknik detaylarını çizmek"
+      },
+      "dogru": "b",
+      "median_time_s": 55,
+      "ipucu": "Kazanım metni, teknolojinin günlük hayatla ilişkisine odaklanır.",
+      "id": "s08.ingilizce.u08.k17.orta.3",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.8.W6)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Kendi kendine giden araçlar için İngilizce'de hangi terim kullanılır?",
+      "secenekler": {
+        "a": "Self-driving cars",
+        "b": "Flying buses",
+        "c": "Traditional trains"
+      },
+      "dogru": "a",
+      "median_time_s": 20,
+      "ipucu": "Kendi kendine sürüş ifadesinin karşılığına bakın.",
+      "id": "s08.ingilizce.u08.k17.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.8.W6)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Gelecekte trafik sorununu çözmek için aşağıdakilerden hangisi bir ulaşım çözümüdür?",
+      "secenekler": {
+        "a": "Sadece yürüyerek gitmek",
+        "b": "Flying vehicles",
+        "c": "Büyük otobüsler"
+      },
+      "dogru": "b",
+      "median_time_s": 20,
+      "ipucu": "Uçan taşıtlar havadan ulaşım sağlar.",
+      "id": "s08.ingilizce.u08.k17.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.8.W6)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.ingilizce.u08.k17",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:10:11.229313+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: ENG.8.8.W6)",
+  "video": null
+}

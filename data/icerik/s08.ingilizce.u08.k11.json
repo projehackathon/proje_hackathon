@@ -1,0 +1,84 @@
+{
+  "ozet": "Gelecekte yaşam ve ulaşım teknolojileri, bilim kurgu dünyasından günlük hayatımıza hızla giriş yapmaktadır. Bu ünitede 'will' yardımcı fiili ile gelecekteki tahminlerimizi, ulaşım araçlarının nasıl değişeceğini ifade etmeyi öğreniriz. Örneğin, 'People will travel with flying cars in the future' cümlesi gelecekteki bir olasılığı anlatır. Sık yapılan bir yanlış ise 'will' fiilinden sonra gelen fiile 's', 'ed' veya 'ing' takıları getirmektir. Unutmayın, 'will' sonrasında fiil her zaman yalın haldedir. Geleceğin dünyası hayal gücümüzle şekillenmeye devam edecek. Teknolojinin ulaşımı daha hızlı ve çevreci hale getireceğini öngörebiliriz.",
+  "sorular": [
+    {
+      "soru": "Ali is talking about the future: 'I think we will have smart cities. Robots will do all the housework, so people will not spend time cleaning.' Based on the text, what is Ali's main prediction?",
+      "secenekler": {
+        "a": "Humans will live in space stations forever.",
+        "b": "Technology will handle household chores.",
+        "c": "Cleaning will be the most popular job in the future."
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Ali mentions robots doing housework, which directly relates to daily tasks.",
+      "id": "s08.ingilizce.u08.k11.orta.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.8.G1)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Look at the dialogue: Ayşe: 'I believe self-driving cars will be very common soon.' Can: 'I don't think so, they might be dangerous.' Why does Can disagree with Ayşe?",
+      "secenekler": {
+        "a": "He thinks they are not safe enough.",
+        "b": "He wants to drive a manual car himself.",
+        "c": "He believes cars will disappear entirely."
+      },
+      "dogru": "a",
+      "median_time_s": 40,
+      "ipucu": "Can uses the word 'dangerous' to express his opinion about the technology.",
+      "id": "s08.ingilizce.u08.k11.orta.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.8.G1)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Future Transportation Scenario: If energy becomes free and solar panels cover all roads, how will this likely affect our travel habits?",
+      "secenekler": {
+        "a": "We will travel more efficiently with electric vehicles.",
+        "b": "We will stop using all types of vehicles.",
+        "c": "We will only walk to our destinations."
+      },
+      "dogru": "a",
+      "median_time_s": 50,
+      "ipucu": "Think about how free energy would support the use of modern electric transportation.",
+      "id": "s08.ingilizce.u08.k11.orta.3",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.8.G1)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Which sentence correctly uses the future tense for a flying vehicle?",
+      "secenekler": {
+        "a": "We will flying in 2050.",
+        "b": "We will fly in 2050.",
+        "c": "We will flies in 2050."
+      },
+      "dogru": "b",
+      "median_time_s": 20,
+      "ipucu": "The verb after 'will' must always be in its base form.",
+      "id": "s08.ingilizce.u08.k11.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.8.G1)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Which one is an example of 'transport in the future'?",
+      "secenekler": {
+        "a": "Horse and carriage",
+        "b": "Flying cars",
+        "c": "Steam trains"
+      },
+      "dogru": "b",
+      "median_time_s": 15,
+      "ipucu": "Consider which option represents modern or futuristic technology.",
+      "id": "s08.ingilizce.u08.k11.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.8.G1)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.ingilizce.u08.k11",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:10:04.129369+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: ENG.8.8.G1)",
+  "video": null
+}

@@ -1,0 +1,84 @@
+{
+  "ozet": "Classroom life and learning, öğrencilerin okul ortamındaki öğrenme tercihlerini ve teknoloji kullanım alışkanlıklarını kapsayan bir süreçtir. Her öğrencinin bir bilgiyi kavrama yöntemi farklıdır; kimi görsel materyallerle, kimi ise grup çalışmalarıyla daha verimli öğrenir. Örneğin, bir öğrenci karmaşık matematik problemlerini etkileşimli bir eğitim uygulaması üzerinden çözmeyi tercih edebilir. Bir diğer öğrenci ise arkadaşlarıyla iş birliği yaparak bir proje hazırlamaktan keyif alabilir. Bu süreçte teknolojiyi sadece bir araç olarak değil, öğrenmeyi destekleyici bir yol arkadaşı olarak kullanmak önemlidir. Sık yapılan temel bir yanlış, herkesin aynı yöntemle en iyi sonucu alacağını varsayarak tek bir çalışma modeline bağlı kalmaktır. Kendi öğrenme tarzınızı keşfetmek ve farklı teknolojileri deneyimlemek akademik başarınızı artıracaktır.",
+  "sorular": [
+    {
+      "soru": "Ayşe, yabancı dildeki kelimeleri ezberlerken kulaklık takıp dinlemeyi tercih ediyor. Ali ise aynı kelimeleri renkli kartlar hazırlayarak görselleştiriyor. Bu metne göre, öğrencilerin öğrenme tercihleri hakkında ne söylenebilir?",
+      "secenekler": {
+        "a": "Her öğrenci teknoloji kullanmak zorundadır.",
+        "b": "Bireysel öğrenme tercihleri ve yöntemleri farklılık gösterebilir.",
+        "c": "Grup çalışmaları bireysel çalışmalardan her zaman daha verimlidir."
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "İki öğrencinin de öğrenme sürecine nasıl yaklaştığını karşılaştırın.",
+      "id": "s08.ingilizce.u02.k09.orta.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.2.R4)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Teknoloji kullanımının sınıf içindeki öğrenme sürecine etkisini değerlendiren bir öğrenci için aşağıdakilerden hangisi en olumlu sonuçtur?",
+      "secenekler": {
+        "a": "Dijital uygulamaların öğrenmeyi daha ilgi çekici ve etkileşimli hale getirmesi.",
+        "b": "Sınıftaki tüm geleneksel kitapların tamamen bırakılması.",
+        "c": "Öğretmenin anlatımına gerek kalmadan sadece videolarla ilerlemek."
+      },
+      "dogru": "a",
+      "median_time_s": 50,
+      "ipucu": "Teknolojinin öğrenme sürecini nasıl desteklediğine odaklanın.",
+      "id": "s08.ingilizce.u02.k09.orta.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.2.R4)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Grup çalışması yapmayı seven bir öğrencinin, kendi öğrenme süreciyle ilgili aşağıdaki ifadelerden hangisini kullanması beklenir?",
+      "secenekler": {
+        "a": "Yalnızca sessiz bir odada tek başıma çalışırken öğrenebilirim.",
+        "b": "Karmaşık konuları arkadaşlarımın fikirlerini alarak daha kolay anlıyorum.",
+        "c": "Yeni bilgileri öğrenmek yerine sadece teknolojiyi kullanmayı seviyorum."
+      },
+      "dogru": "b",
+      "median_time_s": 40,
+      "ipucu": "Öğrencinin sosyal etkileşime yönelik tutumunu düşünün.",
+      "id": "s08.ingilizce.u02.k09.orta.3",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.2.R4)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Görsel materyallerle çalışmayı seven bir öğrenci, öğrendiği bilgiyi kalıcı kılmak için hangisini tercih eder?",
+      "secenekler": {
+        "a": "Bilgiyi dinleyerek ezberlemek",
+        "b": "Konuyla ilgili şemalar ve grafikler çizmek",
+        "c": "Sadece başkalarına anlatmak"
+      },
+      "dogru": "b",
+      "median_time_s": 25,
+      "ipucu": "Görsel kelimesi neyi ifade eder?",
+      "id": "s08.ingilizce.u02.k09.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.2.R4)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Öğrenme tercihlerini tanımlarken, hangi ifade bir öğrencinin teknoloji kullanımına yönelik olumlu bir tutumunu gösterir?",
+      "secenekler": {
+        "a": "Dijital oyunlar öğrenmeyi eğlenceli hale getiriyor.",
+        "b": "Teknoloji ders çalışmamı engelliyor.",
+        "c": "Bilgisayarlar sadece oyun oynamak içindir."
+      },
+      "dogru": "a",
+      "median_time_s": 20,
+      "ipucu": "Olumlu bir görüş mü, olumsuz bir görüş mü olduğunu bulun.",
+      "id": "s08.ingilizce.u02.k09.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.2.R4)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.ingilizce.u02.k09",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T01:55:04.529488+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: ENG.8.2.R4)",
+  "video": null
+}

@@ -1,0 +1,84 @@
+{
+  "ozet": "Yaşadığımız çevre, günlük sosyal hayatımızı doğrudan etkileyen en önemli unsurdur. Şehir hayatı, kolay ulaşım ve sosyal aktiviteler gibi avantajlar sunarken; kalabalık ve gürültü gibi dezavantajları da beraberinde getirir. Kırsal alanlar ise daha huzurlu ve temiz bir hava sunar ancak sosyal olanaklar sınırlı olabilir. Örneğin, bir arkadaşınla şehirde sinemaya gitmek sosyal bir etkinlikken, köyde doğa yürüyüşü yapmak kırsal yaşama örnektir. Öğrencilerin sıkça yaptığı bir yanlış ise şehir ve köy hayatını karşılaştırırken sadece tek bir yöne odaklanıp diğerinin sunduğu fırsatları tamamen göz ardı etmektir. Dengeli bir değerlendirme yapmak, İngilizce dil becerilerimizi ifade ederken daha özgün cümleler kurmamıza yardımcı olur.",
+  "sorular": [
+    {
+      "soru": "Ayşe, şehirde yaşamanın gürültülü olduğunu ancak her türlü sosyal imkana anında ulaşabildiğini düşünüyor. Aşağıdakilerden hangisi Ayşe'nin bu görüşünü destekleyen bir cümledir?",
+      "secenekler": {
+        "a": "Living in the city is very boring because there is nothing to do.",
+        "b": "I prefer living in the city because cinemas and museums are close to my house.",
+        "c": "Rural areas are better because they are far from the city center."
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Sosyal imkanlara (sinema, müze) ve ulaşım kolaylığına odaklanan seçeneği bul.",
+      "id": "s08.ingilizce.u05.k22.orta.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.5.S4)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir arkadaşınız 'Köyde yaşamak çok daha sakin ve sağlıklı ama burada spor salonları yok' diyor. Bu duruma verilebilecek en uygun İngilizce cevap hangisidir?",
+      "secenekler": {
+        "a": "Yes, you are right, but you can do outdoor sports like hiking in nature.",
+        "b": "City life is very expensive and crowded for everyone.",
+        "c": "I disagree because the city has too much traffic."
+      },
+      "dogru": "a",
+      "median_time_s": 50,
+      "ipucu": "Arkadaşının sunduğu avantaj ve dezavantaja uygun, alternatif bir çözüm öneren cümleyi seç.",
+      "id": "s08.ingilizce.u05.k22.orta.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.5.S4)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Şehirde düzenlenen uluslararası bir tenis turnuvası için bir arkadaşınıza teklif sunmak istiyorsunuz. Hangi cümle hem sosyal bir etkinliği hem de şehirdeki yaşamı yansıtır?",
+      "secenekler": {
+        "a": "Do you want to visit the village tomorrow?",
+        "b": "Why don't we go to the city center and watch the tennis tournament?",
+        "c": "I think living in a rural area is better for me."
+      },
+      "dogru": "b",
+      "median_time_s": 40,
+      "ipucu": "Şehirdeki bir sosyal etkinliği ve davet ifadesini içeren cümleyi bul.",
+      "id": "s08.ingilizce.u05.k22.orta.3",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.5.S4)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Şehir hayatının bir 'dezavantajı' (disadvantage) aşağıdakilerden hangisi olabilir?",
+      "secenekler": {
+        "a": "Easy access to hospitals",
+        "b": "Heavy traffic and noise",
+        "c": "Many sports events"
+      },
+      "dogru": "b",
+      "median_time_s": 20,
+      "ipucu": "Olumsuz bir durum bildiren şıkkı seç.",
+      "id": "s08.ingilizce.u05.k22.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.5.S4)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Kırsal alanlar için aşağıdakilerden hangisi doğrudur?",
+      "secenekler": {
+        "a": "They are usually peaceful and quiet.",
+        "b": "They have many large shopping malls.",
+        "c": "They are very crowded."
+      },
+      "dogru": "a",
+      "median_time_s": 20,
+      "ipucu": "Köy veya kırsal yaşamın genel özelliklerini düşün.",
+      "id": "s08.ingilizce.u05.k22.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.5.S4)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.ingilizce.u05.k22",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:03:12.775945+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: ENG.8.5.S4)",
+  "video": null
+}

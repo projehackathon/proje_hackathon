@@ -1,0 +1,84 @@
+{
+  "ozet": "Vatan sevgisi, bir insanın toprağına ve milletine duyduğu derin bağlılıktır. Bu sevgiyi doğru ifade edebilmek için yazım ve noktalama kurallarına hakim olmak gerekir. Örneğin, özel isim olan 'Türkiye'miz' kelimesi büyük harfle başlar ve gelen ekler kesme işaretiyle ayrılır. Ayrıca cümle sonlarında nokta kullanılması, anlam bütünlüğünü korumak adına zorunludur. Sık yapılan bir yanlış ise, 'ki' bağlacının ve soru eki olan 'mi'nin bitişik yazılmasıdır. Bu kurallara uymak, Türkçemizi doğru bir şekilde korumamız ve gelecek nesillere aktarmamız için büyük önem taşır.",
+  "sorular": [
+    {
+      "soru": "Bir metin üzerinde çalışan Ahmet, 'Vatan toprağımız ki bizim en değerli varlığımızdır' cümlesindeki yazım yanlışı yapıldığını fark etmiştir. Ahmet bu yanlışı nasıl düzeltmelidir?",
+      "secenekler": {
+        "a": "'ki' kelimesini cümleden çıkararak.",
+        "b": "'ki' bağlacını ayrı yazarak.",
+        "c": "'varlığımızdır' kelimesini büyük yazarak."
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Cümledeki 'ki' eklendiği kelimeden ayrı yazılması gereken bir bağlaçtır.",
+      "id": "s08.turkce.u02.k29.orta.1",
+      "kaynak": "YZ taslağı (kazanım: T.Y.8.20)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Öğretmen, 'Vatan sevgisiyle dolu her birey, ülkesine nasıl hizmet edebilir ki?' sorusunu tahtaya yazmıştır. Bu cümlede soru anlamı nasıl sağlanmıştır ve noktalama doğru mudur?",
+      "secenekler": {
+        "a": "Soru eki 'mi' kullanılmadığı için soru cümlesi değildir.",
+        "b": "Soru anlamı 'ki' kelimesiyle sağlanmış olup noktalama yanlıştır.",
+        "c": "Soru anlamı sağlayan bir sözcük bulunmamasına rağmen soru işareti kullanımı doğrudur."
+      },
+      "dogru": "b",
+      "median_time_s": 60,
+      "ipucu": "Soru anlamı taşıyan cümlede soru işareti kullanımını ve bağlacın yazımını kontrol et.",
+      "id": "s08.turkce.u02.k29.orta.2",
+      "kaynak": "YZ taslağı (kazanım: T.Y.8.20)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "'Şehitlerimizin emaneti olan bu topraklar -vatanımız- bizim geleceğimizdir.' cümlesinde kısa çizgi yerine hangi noktalama işareti getirilirse anlamda karışıklık giderilir?",
+      "secenekler": {
+        "a": "Virgül",
+        "b": "Noktalı virgül",
+        "c": "İki nokta"
+      },
+      "dogru": "a",
+      "median_time_s": 50,
+      "ipucu": "Ara sözleri ayırmak için kullanılan işareti düşünmelisin.",
+      "id": "s08.turkce.u02.k29.orta.3",
+      "kaynak": "YZ taslağı (kazanım: T.Y.8.20)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Aşağıdaki cümlelerin hangisinde büyük harflerin kullanımıyla ilgili bir yazım yanlışı vardır?",
+      "secenekler": {
+        "a": "Ankara, Türkiye'nin başkentidir.",
+        "b": "Vatan sevgisi en büyük erdemdir.",
+        "c": "Dün okulda İstiklal marşı okuduk."
+      },
+      "dogru": "c",
+      "median_time_s": 30,
+      "ipucu": "Özel isim olan eser adlarının her kelimesi büyük harfle başlar.",
+      "id": "s08.turkce.u02.k29.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: T.Y.8.20)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Cümle sonuna nokta konulmasıyla ilgili hangi bilgi doğrudur?",
+      "secenekler": {
+        "a": "Her cümlenin sonuna mutlaka nokta konur.",
+        "b": "Tamamlanmış yargı bildiren cümlelerin sonuna konur.",
+        "c": "Soru cümlelerinin sonuna nokta konur."
+      },
+      "dogru": "b",
+      "median_time_s": 25,
+      "ipucu": "Soru veya ünlem bildiren cümleler hariç, bitmiş cümlelere bak.",
+      "id": "s08.turkce.u02.k29.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: T.Y.8.20)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.turkce.u02.k29",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:28:04.320192+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: T.Y.8.20)",
+  "video": null
+}

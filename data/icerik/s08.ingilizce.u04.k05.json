@@ -1,0 +1,84 @@
+{
+  "ozet": "İngilizcede aile yaşamı ve ev hayatı hakkında konuşurken kelimelerin doğru sesletimi ve vurgu, cümlelerimizin daha doğal duyulmasını sağlar. Örneğin, bir aile üyesinden bahsederken 'responsible' kelimesindeki vurguyu doğru heceye yapmak, dinleyicinin sizi daha kolay anlamasına yardımcı olur. Cümle içindeki duygu tonlaması, bir sorun çözüldüğünde veya bir ev işi paylaşıldığında iletişimi güçlendirir. En yaygın hatalardan biri, Türkçe kelime yapısı gibi her heceye eşit vurgu yapmaktır; ancak İngilizcede vurgular değişkenlik gösterir. Bu yüzden kelimeleri dinlerken vurgulu kısımları ayırt etmek çok önemlidir. Doğru tonlama ile sadece doğru kelimeleri söylemiş olmaz, aynı zamanda nazik bir iletişim kurarsınız. Pratik yaparken kelimeleri bir bütün olarak seslendirmek, akıcılığınızı doğrudan artıracaktır.",
+  "sorular": [
+    {
+      "soru": "Ayşe, ailesiyle ev işlerini paylaşmak hakkında konuşurken 'I usually wash the dishes after dinner' cümlesini kuruyor. Eğer Ayşe 'usually' kelimesindeki vurguyu ilk heceye yaparsa cümlenin doğal duyulması için nasıl bir tonlama kullanmalıdır?",
+      "secenekler": {
+        "a": "Cümlenin sonunda sesini aniden yükseltmelidir.",
+        "b": "Cümle boyunca düz ve duygusuz bir tonda konuşmalıdır.",
+        "c": "Vurgu yaptığı heceden sonra cümleyi daha akıcı bir tempoyla bitirmelidir."
+      },
+      "dogru": "c",
+      "median_time_s": 45,
+      "ipucu": "İngilizcede vurgu, cümlenin akışını belirleyen bir ritim unsuru olarak işlev görür.",
+      "id": "s08.ingilizce.u04.k05.orta.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.4.P1)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir arkadaşınız 'My brother is very helpful at home' dediğinde, 'helpful' kelimesini vurgulayarak söylemesi karşı tarafa hangi duyguyu daha iyi geçirir?",
+      "secenekler": {
+        "a": "Kardeşine olan minnettarlığını ve kardeşinin yardımseverliğini ön plana çıkarır.",
+        "b": "Evdeki kurallardan memnun olmadığını ifade eder.",
+        "c": "Kardeşiyle tartışma yaşadığını vurgular."
+      },
+      "dogru": "a",
+      "median_time_s": 40,
+      "ipucu": "Vurgu, cümlenin en önemli olan kısmını belirtmeye yarayan sözcük vurgusudur.",
+      "id": "s08.ingilizce.u04.k05.orta.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.4.P1)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Ev kuralları hakkında bir sunum yapan öğrenci, 'We must be respectful to each other' derken 'respectful' kelimesini yavaş ve vurgulu söylerse, konuşması nasıl bir etki bırakır?",
+      "secenekler": {
+        "a": "Kuralların önemsiz olduğunu hissettirir.",
+        "b": "Söylediği kuralın altını çizer ve ciddiyetini artırır.",
+        "c": "Sadece yabancı kelimeleri vurguladığını gösterir."
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Tonlama, cümlenin anlamını desteklemek için kullanılır.",
+      "id": "s08.ingilizce.u04.k05.orta.3",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.4.P1)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "İngilizcede bir kelimeyi söylerken kelimenin belirli bir kısmını daha yüksek sesle söylemeye ne denir?",
+      "secenekler": {
+        "a": "Vurgu (Stress)",
+        "b": "Çeviri (Translation)",
+        "c": "Yazım (Spelling)"
+      },
+      "dogru": "a",
+      "median_time_s": 20,
+      "ipucu": "Kelimenin en güçlü duyulan hecesi vurguludur.",
+      "id": "s08.ingilizce.u04.k05.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.4.P1)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Hangisi İngilizce konuşurken cümlenin doğal duyulması için en önemli öğelerden biridir?",
+      "secenekler": {
+        "a": "Kelimeleri tek tek hecelemek",
+        "b": "Sesin yüksekliğini sürekli sabit tutmak",
+        "c": "Doğru hece vurgusu ve uygun tonlama"
+      },
+      "dogru": "c",
+      "median_time_s": 25,
+      "ipucu": "Duyguyu ve anlamı belirtmek için ses tonumuzu nasıl kullandığımıza dikkat etmeliyiz.",
+      "id": "s08.ingilizce.u04.k05.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.4.P1)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.ingilizce.u04.k05",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:00:04.823382+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: ENG.8.4.P1)",
+  "video": null
+}

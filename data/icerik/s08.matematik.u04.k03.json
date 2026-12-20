@@ -1,0 +1,84 @@
+{
+  "ozet": "Dik dairesel silindirin hacmini hesaplarken, dairenin alanını bulmak için kullandığımız mantıktan yararlanırız. Bir dairenin alanını bulmak için yarıçapın karesi ile pi sayısını çarparız, silindirin hacmi için ise bu taban alanını silindirin yüksekliğiyle çarparız. Yani silindir, üst üste dizilmiş dairelerden oluşan bir kule gibidir. Örneğin, taban alanı 10 santimetrekare olan bir kutunun yüksekliği 5 santimetre ise hacmi 50 santimetreküptür. Birçok öğrenci hacim hesaplarken sadece taban alanını bulup yüksekliği hesaba katmayı unutur. Oysa hacim, taban alanının yükseklik boyunca yayılmasıdır. Bu bağıntı sayesinde silindirik kapların içine ne kadar sıvı sığacağını kolayca tahmin edebiliriz.",
+  "sorular": [
+    {
+      "soru": "Bir konserve kutusunun taban yarıçapı 3 cm ve yüksekliği 10 cm'dir. Bu kutunun hacmi kaç santimetreküptür? (pi=3 alınız)",
+      "secenekler": {
+        "a": "90",
+        "b": "270",
+        "c": "300"
+      },
+      "dogru": "b",
+      "median_time_s": 60,
+      "ipucu": "Önce taban alanını (3 çarpı 3 çarpı 3) bul, sonra yükseklikle çarp.",
+      "id": "s08.matematik.u04.k03.orta.1",
+      "kaynak": "YZ taslağı (kazanım: MAT.8.4.3)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Taban alanı 20 birimkare olan bir silindirin hacmi 100 birimküp ise, silindirin yüksekliği kaç birimdir?",
+      "secenekler": {
+        "a": "5",
+        "b": "8",
+        "c": "20"
+      },
+      "dogru": "a",
+      "median_time_s": 45,
+      "ipucu": "Hacim eşittir taban alanı çarpı yükseklik formülünü tersten düşün.",
+      "id": "s08.matematik.u04.k03.orta.2",
+      "kaynak": "YZ taslağı (kazanım: MAT.8.4.3)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Yarıçapı 2 katına çıkarılan bir silindirin, yüksekliği sabit tutulursa hacmi kaç katına çıkar?",
+      "secenekler": {
+        "a": "2",
+        "b": "4",
+        "c": "8"
+      },
+      "dogru": "b",
+      "median_time_s": 75,
+      "ipucu": "Dairenin alanı formülünde yarıçapın karesini aldığımızı hatırla.",
+      "id": "s08.matematik.u04.k03.orta.3",
+      "kaynak": "YZ taslağı (kazanım: MAT.8.4.3)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Dik dairesel bir silindirin hacim bağıntısında hangi iki nicelik çarpılır?",
+      "secenekler": {
+        "a": "Taban alanı ile yükseklik",
+        "b": "Çevre ile yarıçap",
+        "c": "Yükseklik ile pi sayısı"
+      },
+      "dogru": "a",
+      "median_time_s": 20,
+      "ipucu": "Silindir, taban alanı olan bir dairenin yüksekliğe yayılmış halidir.",
+      "id": "s08.matematik.u04.k03.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: MAT.8.4.3)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Taban alanı 15 cm kare olan 4 cm yüksekliğindeki silindirin hacmi nedir?",
+      "secenekler": {
+        "a": "19",
+        "b": "60",
+        "c": "30"
+      },
+      "dogru": "b",
+      "median_time_s": 30,
+      "ipucu": "Alan ile yüksekliği çarparak sonuca ulaşabilirsin.",
+      "id": "s08.matematik.u04.k03.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: MAT.8.4.3)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.matematik.u04.k03",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:14:12.253959+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: MAT.8.4.3)",
+  "video": null
+}

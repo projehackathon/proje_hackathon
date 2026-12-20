@@ -1,0 +1,84 @@
+{
+  "ozet": "Üst düzey çıkarım yapmak, bir metin veya video içeriğindeki gizli anlamları, yazarın veya konuşmacının satır aralarına bıraktığı ipuçlarını birleştirerek keşfetmektir. Sadece söylenenleri değil, söylenmeyeni de anlamak, metnin derin mesajına ulaşmamızı sağlar. Örneğin, bir filmde karakterin sürekli saatine bakması, yönetmenin o sahnede bir gerilim veya zaman kısıtlılığı mesajı verdiğini gösterir. Sadece yüzeysel bilgilere odaklanıp çıkarım yapmamak, derin anlamı kaçırmamıza neden olur. Olayları sadece olduğu gibi kabul etmek yerine, nedenlerini sorgulayarak alt metni çözümlemek önemlidir. Bu beceri sayesinde izlediğimiz içeriklerin dünyasını çok daha geniş bir perspektiften görebiliriz.",
+  "sorular": [
+    {
+      "soru": "Bir belgeselde sanatçının 'Eserlerim, güneş battıktan sonra ortaya çıkan gölgeler gibidir' cümlesi ile asıl anlatmak istediği aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "a": "Sanatının sadece gece saatlerinde üretildiği",
+        "b": "Eserlerinin günlük hayatın görünmeyen yüzünü yansıttığı",
+        "c": "Sanat çalışmalarının çok karanlık ve korkutucu olduğu"
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Güneş battıktan sonra oluşan gölgeler, normalde fark edilmeyen detayların belirmesidir.",
+      "id": "s08.turkce.u05.k04.orta.1",
+      "kaynak": "YZ taslağı (kazanım: T.D.8.7)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir tiyatro oyununda başrol oyuncusunun sahnede sürekli pencereden dışarı bakıp kendi kendine sessizce gülümsemesi, izleyiciye hangi derin anlamı hissettirir?",
+      "secenekler": {
+        "a": "Karakterin iç dünyasında umut verici bir beklenti içinde olduğunu",
+        "b": "Karakterin aslında dışarıdaki insanları izlemekten sıkıldığını",
+        "c": "Karakterin oyunun sonunda evi terk edeceğine dair bir planı olduğunu"
+      },
+      "dogru": "a",
+      "median_time_s": 50,
+      "ipucu": "Sessiz gülümseme ve dışarı bakış, karakterin içsel bir huzur veya beklenti yaşadığını gösterir.",
+      "id": "s08.turkce.u05.k04.orta.2",
+      "kaynak": "YZ taslağı (kazanım: T.D.8.7)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir sanat eleştirmeninin 'Bu tablo, bir çığlığın sessizliğe dönüştüğü andır' ifadesi hangi çıkarımı doğrular?",
+      "secenekler": {
+        "a": "Tabloda bir insanın bağırarak yardım istediğini",
+        "b": "Resmin çok yüksek sesle yapıldığını ve gürültülü olduğunu",
+        "c": "Tablonun yoğun bir acıyı veya tepkiyi, dingin bir ifadeyle sunduğunu"
+      },
+      "dogru": "c",
+      "median_time_s": 40,
+      "ipucu": "Çığlığın sessizliğe dönüşmesi, zıt kavramların sanatla birleşmesidir.",
+      "id": "s08.turkce.u05.k04.orta.3",
+      "kaynak": "YZ taslağı (kazanım: T.D.8.7)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Üst düzey çıkarım yapmak ne anlama gelir?",
+      "secenekler": {
+        "a": "Metni sadece kelime kelime okumak",
+        "b": "Söylenmeyen gizli anlamları ipuçlarıyla bulmak",
+        "c": "Metni yüksek sesle sınıfa okumak"
+      },
+      "dogru": "b",
+      "median_time_s": 20,
+      "ipucu": "Satır aralarını okumak ifadesini hatırla.",
+      "id": "s08.turkce.u05.k04.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: T.D.8.7)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Bir izleyicinin, filmdeki karakterin yüz ifadesinden onun üzgün olduğunu anlaması nasıl bir süreçtir?",
+      "secenekler": {
+        "a": "Doğrudan bilgi edinme",
+        "b": "Hatalı bir gözlem",
+        "c": "Bir tür çıkarım yapma"
+      },
+      "dogru": "c",
+      "median_time_s": 15,
+      "ipucu": "Gözlemden bir anlam çıkarma işlemine ne denir?",
+      "id": "s08.turkce.u05.k04.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: T.D.8.7)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.turkce.u05.k04",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:34:12.793185+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: T.D.8.7)",
+  "video": null
+}

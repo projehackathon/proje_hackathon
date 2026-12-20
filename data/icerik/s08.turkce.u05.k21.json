@@ -1,0 +1,84 @@
+{
+  "ozet": "Sanat ve estetik alanında eleştiri, bir eserin niteliklerini objektif ölçütlerle değerlendirme sürecidir. Eleştiri yapmak, yalnızca bir eseri beğenmemek değil, eserin güçlü ve zayıf yönlerini gerekçeleriyle açıklamaktır. Örneğin, bir arkadaşınızın resmini incelerken sadece 'güzel olmamış' demek yerine, 'Renk uyumu başarılı ancak figürlerin oranları biraz daha geliştirilebilir' demek yapıcı bir eleştiridir. Sık yapılan en büyük yanlış ise eleştiriyi kişisel bir saldırıya dönüştürerek eserin sahibini hedef almaktır. Eleştiri, eserin geliştirilmesine katkı sağlamak amacıyla nazik bir dille ifade edilmelidir. İyi bir eleştirmen, esere tarafsız bir gözle bakarak kendi beğenilerinin ötesine geçebilen kişidir.",
+  "sorular": [
+    {
+      "soru": "Bir arkadaşınızın okul sergisinde sunduğu kısa film projesini izlediniz. Filmin kurgusunun biraz kopuk olduğunu fark ettiniz. Bu durumu sözlü olarak ifade ederken aşağıdakilerden hangisi en yapıcı ve eleştirel yaklaşım olur?",
+      "secenekler": {
+        "a": "Film çok sıkıcı olmuş, izlerken zamanın nasıl geçmediğini anladım.",
+        "b": "Kurgu aşamaları arasındaki geçişlerde kopukluklar var, bu durum hikaye bütünlüğünü etkilemiş.",
+        "c": "Bence bu filmi kimse beğenmez, keşke daha profesyonel bir çalışma yapsaydın."
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Eleştiri esere odaklanmalı, kişisel yargılardan kaçınmalıdır.",
+      "id": "s08.turkce.u05.k21.orta.1",
+      "kaynak": "YZ taslağı (kazanım: T.K.8.17)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Sınıfta yapılan bir şiir dinletisinde bir arkadaşınızın ses tonunun şiirin duygusunu yansıtmadığını düşündünüz. Geri bildirim verirken 'Bu şiiri hiç duygulu okumadın, çok düz bir sesin var' dediniz. Bu durumda yaptığınız eleştiri neden hatalıdır?",
+      "secenekler": {
+        "a": "Eleştiri, eserin içeriğinden ziyade kişiye yönelik yapıldığı için yapıcı değildir.",
+        "b": "Şiir okumak tamamen öznel bir süreç olduğu için eleştiri yapılamaz.",
+        "c": "Duygulu okuma kavramı edebiyatta geçerli bir ölçüt değildir."
+      },
+      "dogru": "a",
+      "median_time_s": 50,
+      "ipucu": "Eleştiride eserin teknik yönlerine odaklanmak, bireyi eleştirmekten daha doğrudur.",
+      "id": "s08.turkce.u05.k21.orta.2",
+      "kaynak": "YZ taslağı (kazanım: T.K.8.17)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir arkadaşınızın tasarladığı afiş çalışmasına baktınız. Afişteki renklerin çok soluk olduğunu ancak yazı tipinin içeriğe çok uygun olduğunu gördünüz. Bu durumu sözlü olarak ifade edecek olsanız, eleştiri dengesini nasıl kurmalısınız?",
+      "secenekler": {
+        "a": "Yazı tipini çok beğendim ama renklerin soluk olması tasarımı etkilemiş, belki daha canlı tonlar kullanabilirdin.",
+        "b": "Tasarımın berbat görünüyor, renkler hiç seçilmiyor, hemen değiştirmelisin.",
+        "c": "Sadece yazı tipinin harika olduğunu söyleyip renkler hakkında hiçbir yorum yapmamalısınız."
+      },
+      "dogru": "a",
+      "median_time_s": 40,
+      "ipucu": "Güçlü ve zayıf yönleri dengeleyerek öneri sunmak eleştiriyi geliştirir.",
+      "id": "s08.turkce.u05.k21.orta.3",
+      "kaynak": "YZ taslağı (kazanım: T.K.8.17)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Sözlü eleştiri yaparken aşağıdakilerden hangisi dikkat edilmesi gereken temel bir kuraldır?",
+      "secenekler": {
+        "a": "Kendi fikrimizi mutlak doğru kabul etmek.",
+        "b": "Nezaketli ve yapıcı bir dil kullanmak.",
+        "c": "Sadece eserin kötü yönlerini vurgulamak."
+      },
+      "dogru": "b",
+      "median_time_s": 20,
+      "ipucu": "Eleştirinin amacı eseri kötülemek değil, geliştirmektir.",
+      "id": "s08.turkce.u05.k21.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: T.K.8.17)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Aşağıdaki ifadelerden hangisi 'yapıcı eleştiri' tanımına uygun bir örnektir?",
+      "secenekler": {
+        "a": "Bu ödev kesinlikle yanlış, hiç beğenmedim.",
+        "b": "Çalışman başarılı, sadece bazı noktalarda daha fazla açıklama ekleyebilirsin.",
+        "c": "Senden daha iyisini beklemiyordum, bu senin için normal."
+      },
+      "dogru": "b",
+      "median_time_s": 20,
+      "ipucu": "Öneride bulunan eleştiriler yapıcıdır.",
+      "id": "s08.turkce.u05.k21.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: T.K.8.17)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.turkce.u05.k21",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:36:14.821551+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: T.K.8.17)",
+  "video": null
+}

@@ -1,0 +1,84 @@
+{
+  "ozet": "Belirli gün ve haftalar, toplumsal değerlerimizi ve önemli tarihsel anlarımızı kutladığımız özel zaman dilimleridir. Müzik kültürü içerisinde bu dönemleri yansıtan marşlar ve şarkılar, ortak duygularımızı pekiştiren en güçlü araçlardır. Örneğin, 29 Ekim Cumhuriyet Bayramı yaklaşırken söylenen coşkulu marşlar, ulusal birliğimizi ve gururumuzu ifade etmemizi sağlar. Bu eserleri icra ederken sadece notalara değil, eserin yazıldığı günün anlamına da odaklanmak gerekir. Sık yapılan bir yanlış, bu eserlerin duygusu anlaşılmadan sadece ezberlenerek mekanik bir şekilde söylenmesidir. Oysa her nota, o günün heyecanını taşımalıdır. Müzik, toplumsal hafızayı diri tutan en etkili sanattır.",
+  "sorular": [
+    {
+      "soru": "Bir okul korosu, 18 Mart Çanakkale Zaferi'ni anma programında repertuvar seçimi yapacaktır. Aşağıdaki eser türlerinden hangisi bu günün duygusal ve coşkulu atmosferini yansıtmak için en uygundur?",
+      "secenekler": {
+        "a": "Hareketli bir oyun havası",
+        "b": "Kahramanlık temalı bir marş",
+        "c": "Popüler bir dans şarkısı"
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Eserin içeriği, o günün tarihi ve duygusal anlamıyla uyumlu olmalıdır.",
+      "id": "s08.muzik.u02.k06.orta.1",
+      "kaynak": "YZ taslağı (kazanım: MÜZ.8.2.6)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "24 Kasım Öğretmenler Günü için hazırlanan bir etkinlikte, öğrenciler şarkıyı söylerken hem teknik olarak doğru notalara basmakta hem de öğretmenlerine olan sevgilerini seslerine yansıtmaktadır. Bu durum müzik kültürü açısından neyi gösterir?",
+      "secenekler": {
+        "a": "Sadece müzikal yeteneğin önemini",
+        "b": "Eserin duygusunun günle birleştiğini",
+        "c": "Şarkının en popüler eser olduğunu"
+      },
+      "dogru": "b",
+      "median_time_s": 50,
+      "ipucu": "Müziğin teknik başarısı kadar, verilen mesajın duygusu da önemlidir.",
+      "id": "s08.muzik.u02.k06.orta.2",
+      "kaynak": "YZ taslağı (kazanım: MÜZ.8.2.6)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Okulda düzenlenen bir 'Dünya Çevre Günü' etkinliğinde, çevrenin korunması gerektiğini anlatan bir şarkı bestelenmiştir. Bu eser için en doğru uygulama aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "a": "Şarkıyı herhangi bir zamanda söylemek",
+        "b": "Şarkıyı sadece müzik dersinde çalışmak",
+        "c": "Şarkıyı ilgili güne ait bir etkinlikte seslendirmek"
+      },
+      "dogru": "c",
+      "median_time_s": 40,
+      "ipucu": "Belirli günler, o güne özel hazırlanan içeriklerle anlam kazanır.",
+      "id": "s08.muzik.u02.k06.orta.3",
+      "kaynak": "YZ taslağı (kazanım: MÜZ.8.2.6)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Özel günlerde, o günün anlamına uygun olarak söylenen eserlere ne denir?",
+      "secenekler": {
+        "a": "Güncel pop şarkıları",
+        "b": "Belirli gün ve hafta eserleri",
+        "c": "Yabancı halk müzikleri"
+      },
+      "dogru": "b",
+      "median_time_s": 20,
+      "ipucu": "Sorunun kökünde geçen tanıma dikkat et.",
+      "id": "s08.muzik.u02.k06.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: MÜZ.8.2.6)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Aşağıdaki tarih ve tema eşleştirmelerinden hangisi bir 'belirli gün ve hafta' etkinliğine örnektir?",
+      "secenekler": {
+        "a": "23 Nisan - Ulusal Egemenlik ve Çocuk Bayramı",
+        "b": "Pazar günü - Oyun zamanı",
+        "c": "Okul çıkışı - Dinlenme vakti"
+      },
+      "dogru": "a",
+      "median_time_s": 20,
+      "ipucu": "Takvimlerde özel olarak kutlanan bir bayramı seçmelisin.",
+      "id": "s08.muzik.u02.k06.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: MÜZ.8.2.6)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.muzik.u02.k06",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:16:04.468170+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: MÜZ.8.2.6)",
+  "video": null
+}

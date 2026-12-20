@@ -1,0 +1,84 @@
+{
+  "ozet": "Gelecekte yaşam ve ulaşım teknolojileri, bilim kurgu filmlerinden çıkarak günlük hayatımızın bir parçası haline gelmektedir. Bu kavram, özellikle sürücüsüz araçlar ve uçan taşıtlar gibi yeniliklerle ulaşımı daha hızlı ve güvenli kılmayı hedefler. Örneğin, kendi kendini park edebilen otomobiller artık modern şehirlerde test edilmeye başlanmıştır. Gelecekte trafik ışıklarına ihtiyaç duymayan, birbiriyle haberleşen araçlar sayesinde yolculuklar kısalacaktır. Ancak, bu teknolojilerin tamamen hatasız olduğunu varsaymak önemli bir yanlıştır. Yazılım hataları ve çevresel faktörler her zaman bir risk oluşturabilir. Teknolojiyi anlamak, hem bugünü hem de yarını daha iyi planlamamıza yardımcı olur.",
+  "sorular": [
+    {
+      "soru": "Gelecekte otonom araçların yaygınlaşması, şehir trafiğini nasıl etkileyebilir?",
+      "secenekler": {
+        "a": "Trafik kazaları tamamen yok olur.",
+        "b": "Araçların birbiriyle iletişimi sayesinde trafik akışı daha düzenli hale gelebilir.",
+        "c": "Tüm toplu taşıma araçları artık kullanılmaz hale gelir."
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Araçların birbiriyle 'haberleşmesi' akış üzerinde ne tür bir değişiklik yaratır?",
+      "id": "s08.ingilizce.u08.k07.orta.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.8.R2)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Uçan araçlar ulaşım sistemine entegre edilirse, şehir planlamasında nasıl bir değişim beklenmelidir?",
+      "secenekler": {
+        "a": "Yollar ve köprüler tamamen yıkılarak yerine park alanları inşa edilir.",
+        "b": "Hava trafiğini yönetmek için yeni düzenlemeler ve dikey iniş pistleri gerekebilir.",
+        "c": "Artık şehirler arası yolculuklara hiç ihtiyaç duyulmaz."
+      },
+      "dogru": "b",
+      "median_time_s": 50,
+      "ipucu": "Araçlar yerden değil de havadan hareket ederse altyapı nasıl değişmeli?",
+      "id": "s08.ingilizce.u08.k07.orta.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.8.R2)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Sürücüsüz araçların en büyük avantajı, insan kaynaklı hataları azaltmalarıdır. Buna göre hangisi bu araçların temel katkısı olabilir?",
+      "secenekler": {
+        "a": "Sürücülerin sürüş becerilerini geliştirmelerini sağlamak.",
+        "b": "Dikkatsizlik veya yorgunluk nedeniyle oluşan kaza risklerini minimuma indirmek.",
+        "c": "Aracın hiçbir bakım gerektirmeden yıllarca çalışmasını sağlamak."
+      },
+      "dogru": "b",
+      "median_time_s": 40,
+      "ipucu": "İnsan hata yapabilir, bilgisayar tabanlı sistemler ise belirli kurallara göre hareket eder.",
+      "id": "s08.ingilizce.u08.k07.orta.3",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.8.R2)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Kendi kendine giden, bir sürücüye ihtiyaç duymayan taşıtlara İngilizce'de ne denir?",
+      "secenekler": {
+        "a": "Self-driving cars",
+        "b": "Traditional buses",
+        "c": "Bicycle lanes"
+      },
+      "dogru": "a",
+      "median_time_s": 20,
+      "ipucu": "Kelime 'kendisi' ve 'sürme' köklerinden türetilmiştir.",
+      "id": "s08.ingilizce.u08.k07.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.8.R2)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Gelecekte ulaşım teknolojileri ile ilgili hangisi doğru bir ifadedir?",
+      "secenekler": {
+        "a": "Araçlar yavaşlayacaktır.",
+        "b": "Taşıtlar daha akıllı ve teknolojik olacaktır.",
+        "c": "Teknoloji ulaşımı zorlaştıracaktır."
+      },
+      "dogru": "b",
+      "median_time_s": 25,
+      "ipucu": "Gelişen teknoloji yaşamımızı nasıl kolaylaştırır?",
+      "id": "s08.ingilizce.u08.k07.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.8.R2)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.ingilizce.u08.k07",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:09:11.975817+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: ENG.8.8.R2)",
+  "video": null
+}

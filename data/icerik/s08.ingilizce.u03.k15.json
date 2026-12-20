@@ -1,0 +1,84 @@
+{
+  "ozet": "Günlük yaşamımızda teknoloji ve kişisel tercihler, sağlığımızı ve sosyal ilişkilerimizi doğrudan etkiler. Sağlıklı bir yaşam sürdürmek için cep telefonu kullanımı gibi dijital alışkanlıklarımızda denge kurmak oldukça önemlidir. Örneğin, gece geç saatlere kadar telefona bakmak yerine kitap okumak, uyku kalitenizi artırarak kendinizi daha enerjik hissetmenizi sağlar. Kişisel tercihlerimiz olan film ve sanat türleri ise ruh halimizi iyileştiren önemli hobilerimizdendir. Birçok öğrenci, sosyal medyada vakit geçirmeyi gerçek bir arkadaşlık kurmakla karıştırarak büyük bir yanılgıya düşmektedir. Dijital dünyadaki etkileşimler yerine yüz yüze iletişimi tercih etmek, genel iyilik halimizi güçlendirir. Bu yüzden tercihlerimizi yaparken sağlığımızı ön planda tutmalıyız.",
+  "sorular": [
+    {
+      "soru": "Ayşe, arkadaşlarıyla buluştuğunda telefonunu çantasına koymayı tercih ediyor. Bu davranış Ayşe hakkında neyi kanıtlar?",
+      "secenekler": {
+        "a": "Teknolojiyi kullanmayı sevmediğini",
+        "b": "Sosyal ilişkilerde kaliteli vakit geçirmeye önem verdiğini",
+        "c": "Sanat filmlerinden hoşlanmadığını"
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Ayşe'nin telefonunu çantaya koyması dikkatini neye verdiğini gösterir?",
+      "id": "s08.ingilizce.u03.k15.orta.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.3.W4)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir arkadaşınızın uyku düzeninin bozulduğunu ve okulda yorgun olduğunu fark ettiniz. Ona ne yapmasını önerirsiniz?",
+      "secenekler": {
+        "a": "Gece geç saate kadar film izlemesini",
+        "b": "Uyku öncesi telefon kullanımını sınırlamasını",
+        "c": "Daha fazla mobil oyun oynamasını"
+      },
+      "dogru": "b",
+      "median_time_s": 40,
+      "ipucu": "Sağlıklı bir uyku düzeni için hangi alışkanlık değiştirilmelidir?",
+      "id": "s08.ingilizce.u03.k15.orta.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.3.W4)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Ali ve arkadaşları bir sanat galerisi ziyareti planladı. Ali ise bunun yerine tüm gün evde dijital oyun oynamak istiyor. Bu durum için ne söylenebilir?",
+      "secenekler": {
+        "a": "Sanat ziyareti sosyal ve fiziksel gelişim için daha etkileşimlidir",
+        "b": "Dijital oyunlar sanat galerisinden daha sağlıklıdır",
+        "c": "Her ikisi de kişisel tercihtir ve hiçbir farkı yoktur"
+      },
+      "dogru": "a",
+      "median_time_s": 50,
+      "ipucu": "Hangisi daha sosyal ve farklı bir deneyim sunar?",
+      "id": "s08.ingilizce.u03.k15.orta.3",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.3.W4)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Hangisi sağlıklı bir günlük yaşam alışkanlığıdır?",
+      "secenekler": {
+        "a": "Günde 8 saat telefonda vakit geçirmek",
+        "b": "Düzenli olarak kitap okumak ve hareket etmek",
+        "c": "Gece geç saate kadar ekran başında kalmak"
+      },
+      "dogru": "b",
+      "median_time_s": 20,
+      "ipucu": "Hangisi zihinsel ve fiziksel sağlığımıza olumlu katkı sağlar?",
+      "id": "s08.ingilizce.u03.k15.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.3.W4)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Aşağıdakilerden hangisi bir kişinin kişisel film tercihini ifade eder?",
+      "secenekler": {
+        "a": "Daha fazla su içmeliyim",
+        "b": "Bilim kurgu filmleri izlemeyi seviyorum",
+        "c": "Erken kalkıp kahvaltı yapmalıyım"
+      },
+      "dogru": "b",
+      "median_time_s": 15,
+      "ipucu": "Seçeneklerden hangisi hobilerle ilgilidir?",
+      "id": "s08.ingilizce.u03.k15.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.3.W4)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.ingilizce.u03.k15",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T01:58:03.657659+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: ENG.8.3.W4)",
+  "video": null
+}

@@ -1,0 +1,84 @@
+{
+  "ozet": "Lise tercihi, bireyin ilgi ve yetenekleri doğrultusunda gelecek hedeflerini şekillendirdiği önemli bir karar sürecidir. Bu süreçte kendi öz değerlendirmelerinizle ailenizin ve çevrenizin beklentilerini dengeli bir şekilde tartmanız gerekir. Örneğin, resim yeteneğinizin yüksek olduğunu düşünüyorsanız, ailenizin daha akademik odaklı bir okul isteğiyle kendi arzularınızı karşılaştırarak orta yol bulmalısınız. Sık yapılan en büyük yanlış ise, sadece başkalarının önerilerini benimseyip kendi tutkularınızı tamamen göz ardı etmektir. Kendi kararlarınızla başkalarının beklentilerini kıyaslarken, uzun vadeli mutluluğunuzu temel kriter olarak belirlemelisiniz. Doğru karar, başkalarını kırmadan ancak kendi geleceğiniz üzerinde söz sahibi olduğunuz karardır.",
+  "sorular": [
+    {
+      "soru": "Ahmet resim alanında başarılıdır ve güzel sanatlar lisesine gitmek istemektedir. Ailesi ise iş garantisi için fen lisesine gitmesini önermektedir. Ahmet'in bu durumda en doğru yaklaşımı hangisidir?",
+      "secenekler": {
+        "a": "Ailesinin isteğine göre hiçbir sorgulama yapmadan fen lisesini tercih etmek.",
+        "b": "İki okul türünün imkanlarını, kendi hedefleriyle karşılaştırıp ailesiyle açıkça konuşmak.",
+        "c": "Kimseyle konuşmadan sadece kendi istediği okula başvurmak."
+      },
+      "dogru": "b",
+      "median_time_s": 60,
+      "ipucu": "İletişim ve değerlendirme dengesi kurmak gerekir.",
+      "id": "s08.rehberlik.u02.k06.orta.1",
+      "kaynak": "YZ taslağı (kazanım: kod yok)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Ece, sosyal bilimlere ilgilidir. Arkadaşları meslek lisesinin daha avantajlı olduğunu söylese de Ece lise seçiminde nelere odaklanmalıdır?",
+      "secenekler": {
+        "a": "Sadece arkadaş grubunun çoğunluğunun tercih ettiği okula gitmelidir.",
+        "b": "Arkadaşlarının yorumlarını önemsemeyip sadece popüler olan okul türünü seçmelidir.",
+        "c": "Kendi yeteneklerini ve hedeflerini arkadaş çevresinin görüşleriyle kıyaslayarak analitik düşünmelidir."
+      },
+      "dogru": "c",
+      "median_time_s": 50,
+      "ipucu": "Karar verirken başkalarının görüşleri ile kendi yeteneklerinizi karşılaştırın.",
+      "id": "s08.rehberlik.u02.k06.orta.2",
+      "kaynak": "YZ taslağı (kazanım: kod yok)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Lise tercih döneminde hem öğretmeni hem de ailesi farklı okul türlerini tavsiye eden bir öğrencinin yapması gereken en mantıklı davranış nedir?",
+      "secenekler": {
+        "a": "Her iki görüşü de alıp kendi istekleri ile sentezleyerek bir karar vermek.",
+        "b": "Sadece öğretmeninin tavsiyesini dinlemek çünkü o bir eğitimcidir.",
+        "c": "Sadece ailesinin tavsiyesini dinlemek çünkü aile en iyisini bilir."
+      },
+      "dogru": "a",
+      "median_time_s": 55,
+      "ipucu": "Birden fazla görüşü birleştirip kendi süzgecinizden geçirin.",
+      "id": "s08.rehberlik.u02.k06.orta.3",
+      "kaynak": "YZ taslağı (kazanım: kod yok)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Lise türü seçimi yapılırken öğrencinin kendi görüşü ile başkalarının görüşlerini karşılaştırması sürecine ne ad verilir?",
+      "secenekler": {
+        "a": "Karar verme süreci",
+        "b": "Rastgele seçim",
+        "c": "Sadece aile kararı"
+      },
+      "dogru": "a",
+      "median_time_s": 30,
+      "ipucu": "Seçim yapma aşamasıdır.",
+      "id": "s08.rehberlik.u02.k06.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: kod yok)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Lise seçimi sırasında en sağlıklı kararı vermek için aşağıdaki yaklaşımlardan hangisi doğrudur?",
+      "secenekler": {
+        "a": "Yalnızca ailemizin dediğini yapmak.",
+        "b": "Kendi ilgi alanlarımızı ve çevre görüşlerini beraber değerlendirmek.",
+        "c": "Yalnızca arkadaşlarımızın seçimini takip etmek."
+      },
+      "dogru": "b",
+      "median_time_s": 30,
+      "ipucu": "Çok yönlü bir değerlendirme en doğrusudur.",
+      "id": "s08.rehberlik.u02.k06.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: kod yok)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.rehberlik.u02.k06",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:18:04.123433+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: kod yok)",
+  "video": null
+}

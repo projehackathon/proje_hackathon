@@ -1,0 +1,84 @@
+{
+  "ozet": "Konuşmada yöntem ve teknik seçimi, hedef kitleye ve amaçlanan mesaja göre uygun bir anlatım yolu belirlemek demektir. Örneğin vatan sevgisini anlatan bir sunumda, sadece rakamlar vermek yerine duygulara hitap eden bir betimleme tekniği kullanmak dinleyicinin bağ kurmasını sağlar. Bir topluluk önünde konuşurken sadece ses tonuna odaklanıp beden dilini unutmak, dinleyicinin dikkatinin dağılmasına neden olan sık yapılan bir hatadır. Başarılı bir konuşmacı, dinleyicinin yaşına ve ilgi düzeyine göre görsel materyaller veya soru-cevap teknikleri gibi yöntemleri seçer. Konuşma süreci, sadece bilgi aktarımı değil, aynı zamanda etkili bir iletişim tasarımıdır. Bu yöntemi yönetebilmek, anlatmak istediğiniz değerlerin daha kalıcı olmasını sağlar.",
+  "sorular": [
+    {
+      "soru": "Vatan sevgisi üzerine yapacağı bir konuşmada, arkadaşlarına hem vatanın tarihini anlatmak hem de onların fikirlerini almak isteyen bir öğrenci hangi yöntemi seçmelidir?",
+      "secenekler": {
+        "a": "Sadece tarihî tarihleri listeleyen bir okuma yapmalıdır.",
+        "b": "Anlatımını soru-cevap ve etkileşimli bir konuşma tekniği ile birleştirmelidir.",
+        "c": "Daha önce kaydedilmiş bir videoyu izleterek hiç konuşmamalıdır."
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Dinleyici katılımını teşvik eden yöntemler hangileridir?",
+      "id": "s08.turkce.u02.k19.orta.1",
+      "kaynak": "YZ taslağı (kazanım: T.K.8.2)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir okul töreninde vatan sevgisi hakkında konuşma yapacak bir öğrenci, dinleyicilerin yaş seviyesini göz önüne alarak hangi teknik değişikliği yaparsa daha etkili olur?",
+      "secenekler": {
+        "a": "Daha karmaşık kelimeler ve uzun cümleler seçerek ciddiyetini göstermelidir.",
+        "b": "Yaş grubuna uygun örnekler vererek betimleme ve örnekleme tekniğini kullanmalıdır.",
+        "c": "Konuşma metnini hiç değiştirmeden herkesin önünde aynı şekilde okumalıdır."
+      },
+      "dogru": "b",
+      "median_time_s": 50,
+      "ipucu": "Kitle ile bağ kurmak için anlatım dili nasıl olmalıdır?",
+      "id": "s08.turkce.u02.k19.orta.2",
+      "kaynak": "YZ taslağı (kazanım: T.K.8.2)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir konuşmacı vatan sevgisini anlatırken neden sadece bir teknikle (örneğin sadece düz anlatım) sınırlı kalmamalıdır?",
+      "secenekler": {
+        "a": "Çünkü tek bir teknik kullanmak konuşmanın süresini uzatır.",
+        "b": "Çünkü farklı teknikler dinleyicinin ilgisini canlı tutar ve anlatılan değerlerin daha iyi kavranmasını sağlar.",
+        "c": "Çünkü teknik değiştirmek konuşmacının bildiği bilgileri azaltır."
+      },
+      "dogru": "b",
+      "median_time_s": 40,
+      "ipucu": "Dinleyicinin dikkati üzerinde teknik çeşitliliğin etkisi nedir?",
+      "id": "s08.turkce.u02.k19.orta.3",
+      "kaynak": "YZ taslağı (kazanım: T.K.8.2)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Konuşma yaparken dinleyici kitlesinin özelliklerine göre yöntem belirlemeye ne denir?",
+      "secenekler": {
+        "a": "Yöntem ve teknik seçimi",
+        "b": "Konuşma korkusu",
+        "c": "Ses tonu ayarı"
+      },
+      "dogru": "a",
+      "median_time_s": 15,
+      "ipucu": "Kavramın tanımını hatırlayınız.",
+      "id": "s08.turkce.u02.k19.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: T.K.8.2)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "İyi bir konuşmacı dinleyicilerle bağ kurmak için aşağıdakilerden hangisine dikkat etmelidir?",
+      "secenekler": {
+        "a": "Sadece kendi sevdiği konuları anlatmalıdır.",
+        "b": "Dinleyicilerin ilgi ve seviyelerine göre yöntem seçmelidir.",
+        "c": "Metni hiç durmadan ve kimseye bakmadan okumalıdır."
+      },
+      "dogru": "b",
+      "median_time_s": 20,
+      "ipucu": "Hedef kitle uyumu üzerine düşünün.",
+      "id": "s08.turkce.u02.k19.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: T.K.8.2)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.turkce.u02.k19",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:26:13.126717+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: T.K.8.2)",
+  "video": null
+}

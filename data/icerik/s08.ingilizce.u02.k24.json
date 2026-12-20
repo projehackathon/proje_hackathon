@@ -1,0 +1,84 @@
+{
+  "ozet": "Okul hayatı ve öğrenme süreci, sadece ders çalışmaktan ibaret değildir; aynı zamanda nasıl daha iyi öğrendiğimizi keşfettiğimiz kişisel bir yolculuktur. Öğrenme tercihleri kişiden kişiye değişir; bazı öğrenciler görsel materyallerle veya teknolojik uygulamalarla daha verimli çalışırken, diğerleri grup tartışmalarında fikir alışverişi yaparak öğrenmeyi sever. Kendi öğrenme tarzınızı fark etmek, çalışma verimliliğinizi artırmanın en etkili yoludur. Örneğin, bir konuyu arkadaşınıza anlatırken aslında o konuyu kendi zihninizde çok daha kalıcı hale getirmiş olursunuz. Sık yapılan hatalardan biri ise başkalarının en sevdiği çalışma yöntemini kendinize uygun olup olmadığını düşünmeden kopyalamaktır. Oysa her öğrencinin ihtiyaç duyduğu öğrenme teknolojisi veya etkinlik türü farklıdır. Kendi öğrenme deneyimlerinizi yansıtarak, hangi yöntemle daha başarılı olduğunuzu belirlemek okul başarınızın anahtarıdır.",
+  "sorular": [
+    {
+      "soru": "Ayse enjoys working with interactive mobile apps to improve her vocabulary, but she finds long group discussions boring. Which learning preference best describes Ayse?",
+      "secenekler": {
+        "a": "She prefers traditional lecture-based learning.",
+        "b": "She prefers technology-enhanced individual learning.",
+        "c": "She prefers social and collaborative group activities."
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Odak noktası teknolojik uygulamalar ve bireysel çalışma tercihidir.",
+      "id": "s08.ingilizce.u02.k24.orta.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.2.S6)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "After using a new online simulation tool, Mete said, 'I felt more confident because I could control the speed of the lesson.' What does this reflection tell us about his learning experience?",
+      "secenekler": {
+        "a": "He struggles with technology and feels anxious.",
+        "b": "He prefers teacher-led, rigid classroom structures.",
+        "c": "He values autonomy and personalized pacing in his learning."
+      },
+      "dogru": "c",
+      "median_time_s": 50,
+      "ipucu": "Metnin içeriğinde Mete'nin kendi hızını kontrol edebilmesinden duyduğu memnuniyete odaklan.",
+      "id": "s08.ingilizce.u02.k24.orta.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.2.S6)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Imagine you are discussing your study habits with a friend. You tell them that you prefer visual charts over reading long texts. Why is this reflection important for your learning process?",
+      "secenekler": {
+        "a": "It helps you identify your personal preferences to improve your study efficiency.",
+        "b": "It is a way to prove that your friend's study method is completely wrong.",
+        "c": "It shows that reading long texts is always the best way to learn."
+      },
+      "dogru": "a",
+      "median_time_s": 40,
+      "ipucu": "Kendi öğrenme tercihini tanımanın sağladığı faydayı düşün.",
+      "id": "s08.ingilizce.u02.k24.orta.3",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.2.S6)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "If a student likes using educational games and computers in the classroom, which term describes their preference?",
+      "secenekler": {
+        "a": "Learning technologies",
+        "b": "Classical music",
+        "c": "Outdoor sports"
+      },
+      "dogru": "a",
+      "median_time_s": 20,
+      "ipucu": "Eğitsel oyunlar ve bilgisayarlar teknoloji ile ilişkilidir.",
+      "id": "s08.ingilizce.u02.k24.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.2.S6)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Which activity is an example of an interactive learning preference?",
+      "secenekler": {
+        "a": "Sitting silently and listening to the teacher.",
+        "b": "Participating in a group discussion with classmates.",
+        "c": "Sleeping during the break time."
+      },
+      "dogru": "b",
+      "median_time_s": 20,
+      "ipucu": "Etkileşim, karşılıklı fikir alışverişini içerir.",
+      "id": "s08.ingilizce.u02.k24.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.2.S6)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.ingilizce.u02.k24",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T01:56:10.060106+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: ENG.8.2.S6)",
+  "video": null
+}

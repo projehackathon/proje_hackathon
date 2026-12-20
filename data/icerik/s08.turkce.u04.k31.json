@@ -1,0 +1,84 @@
+{
+  "ozet": "Türk hikâye geleneği ve destanlar, dilimizin en zengin hazinelerinden beslenir. Yazımızı zenginleştirmek, sahip olduğumuz söz varlığını etkili bir şekilde kullanmakla mümkündür. Örneğin, sadece 'güzel' demek yerine 'göz kamaştırıcı' veya 'büyüleyici' ifadelerini seçmek anlatımı güçlendirir. Bu beceri, kelimelerin anlam inceliklerini bilmeyi ve bağlama uygun sözcüğü seçmeyi gerektirir. Sık yapılan bir yanlış ise aynı kelimeleri tekrar tekrar kullanarak anlatımı tekdüze hale getirmektir. Zengin bir söz varlığı, okuyucunun zihninde daha canlı ve etkileyici tablolar oluşturmamıza yardımcı olur. Kendimizi daha doğru ifade etmek için kelime dağarcığımızı sürekli geliştirmeliyiz.",
+  "sorular": [
+    {
+      "soru": "Bir yazar, hikâyesinde 'korkunç bir gürültü duyuldu' cümlesi yerine 'kulakları sağır eden bir patırtı koptu' ifadesini tercih etmiştir. Yazarın bu değişikliği yapmasının temel nedeni aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "a": "Olayın geçtiği yeri belirtmek",
+        "b": "Okuyucunun zihninde daha canlı bir algı oluşturmak",
+        "c": "Cümleyi daha kısa hale getirmek"
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Betimleyici ifadeler, okuyucunun durumu hayal etmesini sağlar.",
+      "id": "s08.turkce.u04.k31.orta.1",
+      "kaynak": "YZ taslağı (kazanım: T.Y.8.16)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Destanlarımızı incelerken 'Yiğitler meydana çıktı' cümlesindeki 'yiğit' kelimesi yerine 'cesur' sözcüğünün kullanılması, metindeki anlamı nasıl etkiler?",
+      "secenekler": {
+        "a": "Metnin coşkulu ve epik havası kısmen azalabilir",
+        "b": "Metnin anlatım bozukluğu giderilmiş olur",
+        "c": "Hikâyenin gerçekliği artar"
+      },
+      "dogru": "a",
+      "median_time_s": 50,
+      "ipucu": "Destanlarda kullanılan kelimelerin özel bir ağırlığı ve kültürel bir tınısı vardır.",
+      "id": "s08.turkce.u04.k31.orta.2",
+      "kaynak": "YZ taslağı (kazanım: T.Y.8.16)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Aşağıdaki cümlelerin hangisinde sözcüklerin seçimi metni daha zengin ve etkileyici kılmak adına en başarılıdır?",
+      "secenekler": {
+        "a": "Güneş yavaşça aşağıya doğru inmeye başladı.",
+        "b": "Güneş, ufuk çizgisinde turuncu bir hüzünle kayboluyordu.",
+        "c": "Güneş battı ve hava yavaşça karanlık oldu."
+      },
+      "dogru": "b",
+      "median_time_s": 40,
+      "ipucu": "Görsel ayrıntı ve duygu katan sıfatlara dikkat et.",
+      "id": "s08.turkce.u04.k31.orta.3",
+      "kaynak": "YZ taslağı (kazanım: T.Y.8.16)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Bir metinde aynı kelimenin sürekli tekrar edilmesi, anlatımın nasıl olmasına yol açar?",
+      "secenekler": {
+        "a": "Daha anlaşılır",
+        "b": "Daha zayıf ve tekdüze",
+        "c": "Daha eğlenceli"
+      },
+      "dogru": "b",
+      "median_time_s": 20,
+      "ipucu": "Çeşitlilik, yazının kalitesini artırır.",
+      "id": "s08.turkce.u04.k31.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: T.Y.8.16)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Zengin bir söz varlığına sahip bir yazar, duygularını ifade ederken aşağıdakilerden hangisini yapar?",
+      "secenekler": {
+        "a": "Sadece en basit kelimeleri seçer",
+        "b": "Farklı anlam inceliklerine sahip kelimelerden yararlanır",
+        "c": "Hiç sıfat kullanmaz"
+      },
+      "dogru": "b",
+      "median_time_s": 25,
+      "ipucu": "Kelime hazinesi geniş olan kişi, en uygun kelimeyi seçebilir.",
+      "id": "s08.turkce.u04.k31.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: T.Y.8.16)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.turkce.u04.k31",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:34:04.150428+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: T.Y.8.16)",
+  "video": null
+}

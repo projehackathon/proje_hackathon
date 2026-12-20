@@ -1,0 +1,84 @@
+{
+  "ozet": "Gelecekte yaşam ve uzay teknolojileri, ulaşım araçlarının gelişimiyle tamamen değişecektir. Kendi kendine giden sürücüsüz arabalar ve gökyüzünde seyahat eden uçan araçlar, ulaşım anlayışımızı yeniden tanımlayan temel kavramlardır. Bu teknolojiler sayesinde trafik yoğunluğunun azalması ve seyahat sürelerinin kısalması hedeflenmektedir. Örneğin, trafikte beklemek yerine uçan bir araçla gideceğiniz yere çok daha hızlı ulaşabilirsiniz. Ancak, bu araçları kullanırken sadece teknolojiye güvenmek yerine trafik kurallarını bilmek de oldukça önemlidir. Sık yapılan bir yanlış, gelecekteki ulaşım araçlarının sadece şahsi kullanıma özel olduğunu sanmaktır; oysa bu teknolojiler toplu taşıma için de kullanılacaktır.",
+  "sorular": [
+    {
+      "soru": "Imagine a world where we use flying vehicles instead of buses to avoid traffic jams. How will this change our daily travel routines?",
+      "secenekler": {
+        "a": "People will spend more time in traffic on the ground.",
+        "b": "Transportation will be faster and less crowded in cities.",
+        "c": "Flying vehicles will only be used by professional pilots."
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Think about the main purpose of using flying vehicles to solve traffic problems.",
+      "id": "s08.ingilizce.u08.k10.orta.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.8.V1)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Self-driving cars use advanced sensors to navigate roads without a human driver. What is the most likely benefit of this innovation?",
+      "secenekler": {
+        "a": "Reducing human errors and creating safer traffic conditions.",
+        "b": "Making the vehicles slower and more difficult to operate.",
+        "c": "Increasing the number of traffic accidents on busy roads."
+      },
+      "dogru": "a",
+      "median_time_s": 40,
+      "ipucu": "Consider why we would want a computer to control a car instead of a person.",
+      "id": "s08.ingilizce.u08.k10.orta.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.8.V1)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Some scientists predict that in the future, space travel will be as common as taking a plane. What can we infer about the future of transportation?",
+      "secenekler": {
+        "a": "Transportation will be limited only to the Earth's surface.",
+        "b": "Humans will continue to use old-fashioned transport methods.",
+        "c": "Technology will expand our travel boundaries beyond our planet."
+      },
+      "dogru": "c",
+      "median_time_s": 50,
+      "ipucu": "Look for a connection between 'space travel' and expanding human reach.",
+      "id": "s08.ingilizce.u08.k10.orta.3",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.8.V1)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Which of these is an example of a vehicle used in the future?",
+      "secenekler": {
+        "a": "Horse-drawn carriage",
+        "b": "Self-driving car",
+        "c": "Steam train"
+      },
+      "dogru": "b",
+      "median_time_s": 20,
+      "ipucu": "Look for the term related to modern, automatic technology.",
+      "id": "s08.ingilizce.u08.k10.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.8.V1)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "If a vehicle flies in the sky to carry passengers, what do we call it?",
+      "secenekler": {
+        "a": "Flying vehicle",
+        "b": "Traditional bicycle",
+        "c": "Underground train"
+      },
+      "dogru": "a",
+      "median_time_s": 15,
+      "ipucu": "The name is literally what the vehicle does.",
+      "id": "s08.ingilizce.u08.k10.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.8.V1)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.ingilizce.u08.k10",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:09:10.326160+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: ENG.8.8.V1)",
+  "video": null
+}

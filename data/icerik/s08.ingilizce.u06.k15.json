@@ -1,0 +1,84 @@
+{
+  "ozet": "Dünya üzerindeki yemek kültürleri, bir ülkenin coğrafyası, iklimi ve gelenekleri ile doğrudan bağlantılıdır. Örneğin, deniz kıyısındaki ülkelerde ağırlıklı olarak balık ve deniz ürünleri tüketilirken, iç bölgelerde tahıllar ve baklagiller öne çıkar. Her kültürün kendine has pişirme teknikleri bulunur; kimi toplumlar kızartmayı tercih ederken kimileri buharda pişirmeye önem verir. Farklı yemek tarzlarını öğrenmek, diğer insanların yaşam biçimlerini anlamamızı kolaylaştırır. Birçok öğrenci farklı mutfakları sadece fast-food ile sınırlı sanarak büyük bir yanılgıya düşer. Oysa geleneksel yemekler, o toplumun tarihini ve doğa ile olan ilişkisini yansıtan değerli kültürel miraslardır.",
+  "sorular": [
+    {
+      "soru": "Ahmet, geleneksel bir İtalyan yemeği hazırlamak istiyor ve bunun için bolca domates, zeytinyağı ve taze fesleğen kullanıyor. Ahmet'in bu seçiminden yola çıkarak İtalyan mutfağı hakkında ne söylenebilir?",
+      "secenekler": {
+        "a": "Daha çok baharatlı ve acı tatları tercih ederler.",
+        "b": "Taze ve doğal bitkisel ürünler mutfağın temelini oluşturur.",
+        "c": "Pişirme yöntemi olarak sadece yüksek ısıda kızartma kullanılır."
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "İtalyan mutfağında 'Akdeniz diyeti' etkisini ve taze sebzelerin kullanımını düşün.",
+      "id": "s08.ingilizce.u06.k15.orta.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.6.W4)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Asya mutfaklarında genellikle wok adı verilen yuvarlak tavalar kullanılır ve yemekler çok yüksek ısıda, çok kısa sürede pişirilir. Bu pişirme tarzının en önemli amacı nedir?",
+      "secenekler": {
+        "a": "Sebzelerin çıtırlığını ve besin değerlerini korumak.",
+        "b": "Yemekleri daha yağlı ve ağır bir kıvama getirmek.",
+        "c": "Sadece çok büyük miktarlarda yemek hazırlayabilmek."
+      },
+      "dogru": "a",
+      "median_time_s": 50,
+      "ipucu": "Kısa süreli pişirme, sebzelerin rengini ve dokusunu taze tutar.",
+      "id": "s08.ingilizce.u06.k15.orta.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.6.W4)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir arkadaşınız size 'Japonya'da yemekler genellikle küçük porsiyonlarda ve estetik bir sunumla servis edilir' diyor. Bu durum Japon yemek kültürüne dair hangi çıkarımı destekler?",
+      "secenekler": {
+        "a": "Görsellik ve porsiyon dengesi yemeğin bir parçasıdır.",
+        "b": "Yemekler her zaman soğuk servis edilmelidir.",
+        "c": "Japonlar sadece atıştırmalıklarla beslenirler."
+      },
+      "dogru": "a",
+      "median_time_s": 40,
+      "ipucu": "Japon kültüründe sunumun göze hitap etmesi, lezzet kadar önemlidir.",
+      "id": "s08.ingilizce.u06.k15.orta.3",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.6.W4)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Farklı ülkelerin yemeklerini tanımak ve denemek aşağıdakilerden hangisini sağlar?",
+      "secenekler": {
+        "a": "Diğer ülkelerin kültürlerini daha yakından tanımayı.",
+        "b": "Sadece kendi kültürümüze ait yemekleri yemeyi.",
+        "c": "Dünyadaki tüm yemeklerin aynı lezzette olduğunu kabul etmeyi."
+      },
+      "dogru": "a",
+      "median_time_s": 25,
+      "ipucu": "Farklı kültürler, yeni bakış açıları kazanmamıza yardımcı olur.",
+      "id": "s08.ingilizce.u06.k15.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.6.W4)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Aşağıdaki eşleştirmelerden hangisi dünyadaki çeşitli yemek tarzlarına bir örnektir?",
+      "secenekler": {
+        "a": "Kışın dondurma yemek - Spor yapmak.",
+        "b": "Buharda pişirilmiş sebzeler - Kızartılmış balık.",
+        "c": "Okul eşyaları - Kırtasiye ürünleri."
+      },
+      "dogru": "b",
+      "median_time_s": 20,
+      "ipucu": "Seçeneklerde sadece pişirme tarzlarını ve yemekleri barındıran şıkkı bul.",
+      "id": "s08.ingilizce.u06.k15.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.6.W4)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.ingilizce.u06.k15",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:05:12.349953+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: ENG.8.6.W4)",
+  "video": null
+}

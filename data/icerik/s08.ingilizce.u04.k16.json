@@ -1,0 +1,84 @@
+{
+  "ozet": "Aile yaşamı ve ev hayatı, bireylerin birbirleriyle kurdukları ilişkileri ve yaşadıkları alanları kapsayan temel bir süreçtir. Aile içinde sorumlulukları paylaşmak, ev işlerine yardımcı olmak ve sorunları iletişim yoluyla çözmek sağlıklı bir aile yapısının temelidir. Örneğin, mutfakta annesine yardım eden bir çocuk veya odasını düzenli tutan bir öğrenci aile bağlarını güçlendirir. Farklı yaşam tarzlarına sahip insanlar, kendi ev düzenlerini kurarak günlük rutinlerini oluştururlar. En önemli konu, aile içi ilişkilerde birbirine saygı duymak ve kurallara uymaktır. Yaygın bir yanlış ise, evdeki tüm sorumlulukları tek bir aile üyesinin üzerine bırakmaktır. Aile bir bütündür ve her birey ev hayatına küçük de olsa katkıda bulunmalıdır.",
+  "sorular": [
+    {
+      "soru": "Ayşe evde odasını toplamıyor ve annesi bu durumdan şikayetçi. Annesiyle bu sorunu çözmek için nasıl bir yol izlemelidir?",
+      "secenekler": {
+        "a": "Odasının kapısını kilitleyip içeride vakit geçirmeli.",
+        "b": "Annesiyle konuşup günlük bir oda düzenleme planı yapmalı.",
+        "c": "Annesinin şikayetlerini duymazdan gelmeli."
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Sorunu çözmek için yapıcı bir iletişim yöntemi seçmelisin.",
+      "id": "s08.ingilizce.u04.k16.orta.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.4.W5)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Hafta sonu ev işlerini paylaşan bir ailede, herkes bir görev almaktadır. Bu durum aile için ne ifade eder?",
+      "secenekler": {
+        "a": "Bireysel zamanın tamamen yok olduğunu.",
+        "b": "Ev işlerinin herkes için yük haline geldiğini.",
+        "c": "Sorumluluk paylaşımı ile iş birliğinin arttığını."
+      },
+      "dogru": "c",
+      "median_time_s": 40,
+      "ipucu": "Görev dağılımı yapmak aile içi huzuru ve yardımlaşmayı nasıl etkiler?",
+      "id": "s08.ingilizce.u04.k16.orta.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.4.W5)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Farklı ev tipleri (apartman dairesi, müstakil ev) hakkında konuşurken hangisi doğru bir yaşam stili karşılaştırmasıdır?",
+      "secenekler": {
+        "a": "Sadece müstakil evlerde bahçe ile ilgilenilebilir.",
+        "b": "Farklı ev tipleri insanların günlük rutinlerini ve yaşam tarzlarını etkiler.",
+        "c": "Apartman dairesinde yaşamak her zaman daha zordur."
+      },
+      "dogru": "b",
+      "median_time_s": 50,
+      "ipucu": "Yaşadığımız fiziksel mekanlar alışkanlıklarımızı nasıl şekillendirir?",
+      "id": "s08.ingilizce.u04.k16.orta.3",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.4.W5)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Aile bireylerinin evdeki ortak alanları temiz tutması aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "a": "Bir sorumluluktur.",
+        "b": "Sadece babanın görevidir.",
+        "c": "Gereksiz bir davranıştır."
+      },
+      "dogru": "a",
+      "median_time_s": 20,
+      "ipucu": "Evde yaşayan herkesin üzerine düşen bir görev nedir?",
+      "id": "s08.ingilizce.u04.k16.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.4.W5)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Hangisi sağlıklı bir aile ilişkisi için olumlu bir davranıştır?",
+      "secenekler": {
+        "a": "Birbirine bağırmak.",
+        "b": "Birbirini dikkatle dinlemek.",
+        "c": "Karar alırken kimseye sormamak."
+      },
+      "dogru": "b",
+      "median_time_s": 20,
+      "ipucu": "İletişim kurarken hangi davranış yapıcıdır?",
+      "id": "s08.ingilizce.u04.k16.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.4.W5)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.ingilizce.u04.k16",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:00:08.690600+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: ENG.8.4.W5)",
+  "video": null
+}

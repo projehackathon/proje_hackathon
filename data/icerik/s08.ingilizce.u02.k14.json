@@ -1,0 +1,84 @@
+{
+  "ozet": "Okul hayatı ve öğrenme tercihleri, öğrencilerin dersleri nasıl daha verimli anladığını ifade eden kişisel bir süreçtir. Kimi öğrenciler görsel materyallerle veya dijital araçlarla çalışmayı severken, bazıları ise grup çalışmalarını veya yaparak öğrenmeyi tercih eder. Örneğin, bir öğrenci dijital kelime oyunlarını kullanmayı tercih ettiğini belirtebilir çünkü bu yöntem onun için daha eğlenceli ve öğreticidir. Kendi tercihlerini anlatırken sevdiğin yöntemleri 'I prefer' veya 'I find it helpful' kalıplarıyla ifade edebilirsin. Öğrencilerin yaptığı en yaygın hata ise, tercih ettikleri aktiviteleri açıklarken nedenini belirtmeden sadece etkinlik adını yazmalarıdır. Hâlbuki bir çalışmayı neden tercih ettiğini belirtmek, iletişim becerilerini ve dil yeteneğini daha iyi yansıtır. İyi bir çalışma planı oluşturmak için önce öğrenme biçimini keşfetmen gerekir.",
+  "sorular": [
+    {
+      "soru": "Ayşe okulda dijital araçları kullanmayı çok seviyor ancak arkadaşı Mert geleneksel yöntemleri tercih ediyor. Mert dijital platformların kafasını karıştırdığını söylüyor. Buna göre Mert için en uygun öğrenme tercihi hangisidir?",
+      "secenekler": {
+        "a": "İnteraktif mobil uygulamalar",
+        "b": "Basılı ders kitapları ve not kağıtları",
+        "c": "Online video konferans dersleri"
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Mert'in dijital araçlara karşı olduğu ve geleneksel yöntemleri sevdiği bilgisine odaklan.",
+      "id": "s08.ingilizce.u02.k14.orta.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.2.W3)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir grup öğrenciden en sevdikleri öğrenme aktivitesini seçmeleri istendi. Ali, 'Görsel öğelerle çalışmak bilgilerimi daha uzun süre aklımda tutmamı sağlıyor' dedi. Bu durumda Ali hangi öğrenme tercihlerini daha etkili bulmaktadır?",
+      "secenekler": {
+        "a": "Görsel hafıza destekleyici posterler",
+        "b": "Sadece dinleme odaklı podcastler",
+        "c": "Ezbere dayalı uzun okuma metinleri"
+      },
+      "dogru": "a",
+      "median_time_s": 40,
+      "ipucu": "Ali'nin görsel öğelere duyduğu ilgiyi ve hafıza üzerindeki etkisini düşün.",
+      "id": "s08.ingilizce.u02.k14.orta.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.2.W3)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Öğretmeniniz 'Neden grup çalışmalarını tercih ediyorsun?' diye sorduğunda, aşağıdaki cevaplardan hangisi sınıf içi iş birliği vurgusu yapar?",
+      "secenekler": {
+        "a": "Çünkü yalnız çalışmak beni çok yoruyor.",
+        "b": "Çünkü arkadaşlarımın fikirlerini duymak bakış açımı zenginleştiriyor.",
+        "c": "Çünkü grup projelerinde daha az ödev yapıyorum."
+      },
+      "dogru": "b",
+      "median_time_s": 50,
+      "ipucu": "Cevabın iş birliği ve öğrenme verimliliği ile ilgili olmasına dikkat et.",
+      "id": "s08.ingilizce.u02.k14.orta.3",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.2.W3)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Eğer bir öğrenci 'I prefer using smart boards because they are interactive' diyorsa, hangi teknolojiyi kullanmayı tercih ediyordur?",
+      "secenekler": {
+        "a": "Akıllı tahta",
+        "b": "Kâğıt kalem",
+        "c": "Sözlük"
+      },
+      "dogru": "a",
+      "median_time_s": 20,
+      "ipucu": "Cümledeki 'smart board' ifadesinin Türkçe karşılığını düşün.",
+      "id": "s08.ingilizce.u02.k14.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.2.W3)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Bir öğrenme aktivitesinde 'Let's play a memory game with our new vocabulary' diyen bir öğrenci neyi hedeflemektedir?",
+      "secenekler": {
+        "a": "Kelime öğrenmeyi bir oyunla eğlenceli hale getirmeyi",
+        "b": "Sınıfın sessiz kalmasını sağlamayı",
+        "c": "Öğretmenin dersi bitirmesini beklemeyi"
+      },
+      "dogru": "a",
+      "median_time_s": 25,
+      "ipucu": "Cümledeki 'game' ve 'vocabulary' kelimelerinin anlamlarını hatırla.",
+      "id": "s08.ingilizce.u02.k14.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.2.W3)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.ingilizce.u02.k14",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T01:55:08.509063+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: ENG.8.2.W3)",
+  "video": null
+}

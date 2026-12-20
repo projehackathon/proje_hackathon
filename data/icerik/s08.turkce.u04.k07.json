@@ -1,0 +1,84 @@
+{
+  "ozet": "Dinlediğimiz veya izlediğimiz bir hikaye, olay örgüsü, karakterler, mekan ve zaman gibi çeşitli unsurlardan oluşur. Bu unsurları sınıflandırmak, eserin yapısını anlamamıza ve olayların gelişimini daha iyi takip etmemize yardımcı olur. Örneğin bir film izlerken olayın nerede geçtiğini mekana, kişilerin fiziksel özelliklerini karakter yapısına ayırmak sınıflandırmadır. Bir hikayeyi sadece ana fikre odaklanarak değerlendirip, olayların geçtiği zaman dilimini göz ardı etmek ise sık yapılan bir hatadır. Olayları ve kişileri doğru kategorilere ayırmak, edebi metinleri çözümleme yeteneğimizi güçlendirir. Bu beceri sayesinde destanların dünyasını veya modern hikayelerin kurgusunu çok daha kolay analiz edebiliriz. Okuduğumuz veya izlediğimiz her eser, aslında bu unsurların bir araya gelmesiyle inşa edilen anlamlı bir bütündür.",
+  "sorular": [
+    {
+      "soru": "Bir destan videosu izleyen öğrenci; 'Alp Er Tunga'nın yiğitliği' ifadesini karakter, 'kutsal ağaç' ifadesini ise sembol olarak sınıflandırmıştır. Bu öğrencinin yaptığı sınıflandırma için ne söylenebilir?",
+      "secenekler": {
+        "a": "Yanlıştır, her iki unsur da olay örgüsü içine girer.",
+        "b": "Doğrudur, unsurların niteliklerine uygun bir ayrım yapmıştır.",
+        "c": "Eksiktir, sadece mekan bilgisini dikkate almalıdır."
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Kişilerin özellikleri karakter, metindeki metaforik ögeler semboldür.",
+      "id": "s08.turkce.u04.k07.orta.1",
+      "kaynak": "YZ taslağı (kazanım: T.D.8.9)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir hikayede 'kış mevsiminin sert geçtiği eski bir köy' anlatılıyorsa, bu ifadeyi sınıflandırırken hangi iki temel başlığa odaklanmalıyız?",
+      "secenekler": {
+        "a": "Karakter ve çatışma",
+        "b": "Zaman ve mekan",
+        "c": "Bakış açısı ve tema"
+      },
+      "dogru": "b",
+      "median_time_s": 40,
+      "ipucu": "Kış mevsimi zamanı, köy ise mekanı temsil eder.",
+      "id": "s08.turkce.u04.k07.orta.2",
+      "kaynak": "YZ taslağı (kazanım: T.D.8.9)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir destan dinlerken olayların akışını takip etmek isteyen bir dinleyici, 'Olayın gelişim aşaması' ile 'Kahramanın özellikleri' arasındaki farkı nasıl değerlendirmelidir?",
+      "secenekler": {
+        "a": "Biri olay örgüsüne diğeri ise karakter yapısına aittir.",
+        "b": "Her ikisi de sadece mekan unsuru ile ilgilidir.",
+        "c": "İkisi de eserin yazılma tarihini belirlemek için kullanılır."
+      },
+      "dogru": "a",
+      "median_time_s": 50,
+      "ipucu": "Olay ne yaşandığını, karakter ise kimin yaşadığını belirtir.",
+      "id": "s08.turkce.u04.k07.orta.3",
+      "kaynak": "YZ taslağı (kazanım: T.D.8.9)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Bir hikayede kahramanın adının geçmesi, hangi unsurun altında sınıflandırılır?",
+      "secenekler": {
+        "a": "Mekan",
+        "b": "Zaman",
+        "c": "Karakter"
+      },
+      "dogru": "c",
+      "median_time_s": 20,
+      "ipucu": "İnsanları veya varlıkları temsil eden unsurdur.",
+      "id": "s08.turkce.u04.k07.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: T.D.8.9)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Hikayenin geçtiği 'eski bir kale' ifadesi hangi unsuru temsil eder?",
+      "secenekler": {
+        "a": "Mekan",
+        "b": "Olay",
+        "c": "Karakter"
+      },
+      "dogru": "a",
+      "median_time_s": 20,
+      "ipucu": "Olayın yaşandığı yer mekandır.",
+      "id": "s08.turkce.u04.k07.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: T.D.8.9)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.turkce.u04.k07",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:31:12.229828+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: T.D.8.9)",
+  "video": null
+}

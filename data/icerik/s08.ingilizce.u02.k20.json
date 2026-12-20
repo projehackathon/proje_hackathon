@@ -1,0 +1,84 @@
+{
+  "ozet": "Classroom Life and Learning ünitesi, okul hayatında öğrenme tercihlerimizi ve teknoloji kullanımımızı ifade etmeyi amaçlar. Bu süreçte hangi yöntemle daha iyi anladığımızı veya hangi dijital araçları kullanmayı sevdiğimizi belirtiriz. Örneğin, görsel bir öğrenciyseniz 'I prefer watching videos because they are fun' diyerek tercihinizi açıklayabilirsiniz. Teknolojik araçlardan ise 'I love using interactive apps for learning math' şeklinde bahsedebilirsiniz. Sık yapılan bir hata, tercihleri ifade ederken 'prefer' fiilinden sonra gelen eylemlere 'ing' takısı getirmeyi unutmaktır. Doğru kullanım 'I prefer working in pairs' şeklinde olmalıdır. Bu ünitede amaç, kendi öğrenme tarzımızı keşfetmek ve bu tarzı İngilizce olarak etkili bir şekilde başkalarına aktarabilmektir.",
+  "sorular": [
+    {
+      "soru": "Selin: I like studying with visual materials but I hate reading long texts. Which learning method is suitable for Selin?",
+      "secenekler": {
+        "a": "Reading thick novels.",
+        "b": "Watching educational documentaries.",
+        "c": "Listening to long podcasts."
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Selin görsel materyalleri seviyor ama okumaktan hoşlanmıyor.",
+      "id": "s08.ingilizce.u02.k20.orta.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.2.S2)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Teacher: How do you prefer to learn new vocabulary words? Mert: I prefer ---- apps because they make learning faster. Which one completes the sentence?",
+      "secenekler": {
+        "a": "to use interactive",
+        "b": "using interactive",
+        "c": "use interactive"
+      },
+      "dogru": "b",
+      "median_time_s": 50,
+      "ipucu": "Prefer fiilinden sonra fiil gelirse genellikle ing takısı alır.",
+      "id": "s08.ingilizce.u02.k20.orta.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.2.S2)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Ayşe prefers working in groups, but Ali likes studying alone. Which statement is correct according to the situation?",
+      "secenekler": {
+        "a": "They have the same learning preference.",
+        "b": "Ayşe likes individual studying.",
+        "c": "Ayşe prefers collaboration while Ali likes being solitary."
+      },
+      "dogru": "c",
+      "median_time_s": 60,
+      "ipucu": "Collaboration grup çalışması, solitary ise yalnızlık demektir.",
+      "id": "s08.ingilizce.u02.k20.orta.3",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.2.S2)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Which one is a learning technology tool?",
+      "secenekler": {
+        "a": "A backpack",
+        "b": "A tablet",
+        "c": "A chair"
+      },
+      "dogru": "b",
+      "median_time_s": 20,
+      "ipucu": "Teknoloji dijital bir cihazdır.",
+      "id": "s08.ingilizce.u02.k20.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.2.S2)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "If you like drawing pictures and using charts, you are a/an ---- learner.",
+      "secenekler": {
+        "a": "visual",
+        "b": "auditory",
+        "c": "kinesthetic"
+      },
+      "dogru": "a",
+      "median_time_s": 25,
+      "ipucu": "Visual kelimesi görsel ile ilgilidir.",
+      "id": "s08.ingilizce.u02.k20.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.2.S2)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.ingilizce.u02.k20",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T01:55:11.625733+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: ENG.8.2.S2)",
+  "video": null
+}

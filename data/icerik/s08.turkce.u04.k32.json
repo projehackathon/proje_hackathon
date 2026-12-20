@@ -1,0 +1,84 @@
+{
+  "ozet": "Türk hikaye geleneğinde olayların akışını anlamlı kılmak için bağlaç ve geçiş ifadeleri kritik bir rol oynar. Bağlantı ifadeleri, cümleler arasındaki sebep-sonuç, karşıtlık veya pekiştirme gibi mantıksal köprüleri kuran kelimelerdir. Örneğin 'Destanlar kahramanlık doludur, oysa hikayeler daha kişisel temalara odaklanır' cümlesinde 'oysa' ifadesi iki tür arasındaki zıtlığı vurgular. Bu ifadeleri doğru kullanmak, anlatımın akıcılığını ve okuyucunun konuyu kavrama hızını doğrudan etkiler. Sık yapılan bir yanlış, birbirine zıt anlamlı cümleleri bağlarken uygun bağlaç seçilmemesi veya noktalama işaretleriyle bu bağlaçların karıştırılmasıdır. Doğru bağlantı ifadelerini kullanmak metnin estetik değerini artırır.",
+  "sorular": [
+    {
+      "soru": "Dede Korkut hikayeleri toplumsal değerleri yansıtır; ... bu anlatılar sadece geçmişi değil, geleceği de aydınlatır. Metindeki boşluğa gelebilecek en uygun ifade hangisidir?",
+      "secenekler": {
+        "a": "ayrıca",
+        "b": "aksi takdirde",
+        "c": "ancak"
+      },
+      "dogru": "a",
+      "median_time_s": 45,
+      "ipucu": "Cümlede birbirini destekleyen iki yargı birleştirilmektedir.",
+      "id": "s08.turkce.u04.k32.orta.1",
+      "kaynak": "YZ taslağı (kazanım: T.Y.8.19)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Eski destanlarda olağanüstü olaylar yoğun şekilde görülür. ... günümüz hikayelerinde gerçekçilik ön plandadır. Cümledeki boşluğa gelecek ifade hangi mantıksal ilişkiyi kurar?",
+      "secenekler": {
+        "a": "Özetle",
+        "b": "Bununla birlikte",
+        "c": "Dolayısıyla"
+      },
+      "dogru": "b",
+      "median_time_s": 50,
+      "ipucu": "İki farklı anlatım türü arasındaki farkı belirten bir zıtlık ifadesi aranıyor.",
+      "id": "s08.turkce.u04.k32.orta.2",
+      "kaynak": "YZ taslağı (kazanım: T.Y.8.19)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Yazar, halk anlatılarını modern bir dille harmanladı. ... okuyucunun esere olan ilgisi ciddi oranda arttı. Cümleyi en anlamlı kılan ifade hangisidir?",
+      "secenekler": {
+        "a": "Buna karşın",
+        "b": "Nitekim",
+        "c": "Ne var ki"
+      },
+      "dogru": "b",
+      "median_time_s": 40,
+      "ipucu": "Yazarın eylemi ile sonuç arasında doğrudan bir sebep-sonuç ilişkisi bulunmaktadır.",
+      "id": "s08.turkce.u04.k32.orta.3",
+      "kaynak": "YZ taslağı (kazanım: T.Y.8.19)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Cümledeki 'çünkü' kelimesi hangi amaçla kullanılır?",
+      "secenekler": {
+        "a": "Karşılaştırma yapmak",
+        "b": "Sebep belirtmek",
+        "c": "Özetlemek"
+      },
+      "dogru": "b",
+      "median_time_s": 20,
+      "ipucu": "Bir yargının nedenini açıklarken bu kelimeye başvururuz.",
+      "id": "s08.turkce.u04.k32.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: T.Y.8.19)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "'Ders çalıştı, ... sınavda başarılı oldu.' cümlesini tamamlayan en uygun ifade hangisidir?",
+      "secenekler": {
+        "a": "bu yüzden",
+        "b": "ama",
+        "c": "ne yazık ki"
+      },
+      "dogru": "a",
+      "median_time_s": 25,
+      "ipucu": "Çalışmanın sonucunda oluşan durumu ifade eden bir bağlaç seçilmelidir.",
+      "id": "s08.turkce.u04.k32.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: T.Y.8.19)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.turkce.u04.k32",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:34:04.317517+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: T.Y.8.19)",
+  "video": null
+}

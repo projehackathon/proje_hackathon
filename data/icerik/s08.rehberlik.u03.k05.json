@@ -1,0 +1,84 @@
+{
+  "ozet": "Üst öğretim kurumlarına geçiş süreci, hedeflere ulaşmak için disiplinli ve planlı bir çalışma programı oluşturma sanatıdır. Bu süreçte temel kavram, verimli çalışma tekniklerini kullanarak akademik potansiyeli en üst düzeye çıkarmaktır. Örneğin, karmaşık bir konuyu anlamak için konu anlatımı izledikten sonra hemen ardından farklı zorluk seviyelerinde test çözmek, bilgiyi kalıcı hale getirir. Sık yapılan en büyük yanlış ise, sadece okuyarak veya not alarak çalışmaktır; ancak bilgiyi zihne yerleştiren temel unsur aktif soru çözümü ve hata analizi yapmaktır. Bu hazırlık döneminde dinlenme sürelerini ihmal etmemek, odaklanma gücünü artırır. Başarı, sadece çok çalışmak değil, doğru yöntemle ve süreklilikle çalışmaktır. Unutmayın ki her adım, sizi hayal ettiğiniz geleceğe bir adım daha yaklaştırır.",
+  "sorular": [
+    {
+      "soru": "Ahmet, LGS hazırlığında her gün aynı saatte derse başlıyor ve bir sonraki günün programını bir gece önceden hazırlıyor. Buna göre Ahmet'in uyguladığı stratejinin en temel faydası nedir?",
+      "secenekler": {
+        "a": "Sınav gününe kadar tüm müfredatı ezberlemek",
+        "b": "Çalışma sürecini düzene sokarak motivasyon sürekliliğini sağlamak",
+        "c": "Sadece çözemediği sorulara odaklanarak diğerlerini ihmal etmek"
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Planlı olmak belirsizliği azaltır ve alışkanlık kazandırır.",
+      "id": "s08.rehberlik.u03.k05.orta.1",
+      "kaynak": "YZ taslağı (kazanım: kod yok)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Zeynep, bir deneme sınavından sonra sadece yanlış yaptığı soruları belirleyip, bu soruların çözüm yöntemlerini öğreniyor. Zeynep'in bu davranışı ile ilgili hangisi doğrudur?",
+      "secenekler": {
+        "a": "Sadece doğru yaptığı sorulara vakit harcamalıdır",
+        "b": "Hatalarından öğrenme stratejisiyle gelişim sağlamaktadır",
+        "c": "Daha fazla test çözmek için analiz yapmayı bırakmalıdır"
+      },
+      "dogru": "b",
+      "median_time_s": 50,
+      "ipucu": "Hata analizi, başarıyı artıran bir öğrenme basamağıdır.",
+      "id": "s08.rehberlik.u03.k05.orta.2",
+      "kaynak": "YZ taslağı (kazanım: kod yok)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir öğrenci, bir konuyu çalışırken hem görsel materyallerden yararlanıyor hem de kendi cümleleriyle özet çıkarıyor. Bu yöntemle ilgili hangisi söylenebilir?",
+      "secenekler": {
+        "a": "Öğrenme sürecini çok kanallı hale getirerek kalıcılığı artırıyor",
+        "b": "Zamanını verimsiz kullanarak konuyu gereksiz uzatıyor",
+        "c": "Sadece ders kitabındaki bilgileri aynen aktarıyor"
+      },
+      "dogru": "a",
+      "median_time_s": 40,
+      "ipucu": "Farklı öğrenme yollarını birleştirmek başarıyı pekiştirir.",
+      "id": "s08.rehberlik.u03.k05.orta.3",
+      "kaynak": "YZ taslağı (kazanım: kod yok)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Akademik başarı için en temel ve ilk adım nedir?",
+      "secenekler": {
+        "a": "Hedef belirlemek ve plan yapmak",
+        "b": "Sadece arkadaşlarınla çalışmak",
+        "c": "Çok fazla kaynak kitabı biriktirmek"
+      },
+      "dogru": "a",
+      "median_time_s": 20,
+      "ipucu": "Nereye gideceğini bilmeyen, yolunu bulamaz.",
+      "id": "s08.rehberlik.u03.k05.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: kod yok)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Verimli bir çalışma ortamında aşağıdakilerden hangisinin bulunması tercih edilmez?",
+      "secenekler": {
+        "a": "Dikkat dağıtan uyarıcılar",
+        "b": "Düzenli bir masa",
+        "c": "İyi aydınlatılmış bir oda"
+      },
+      "dogru": "a",
+      "median_time_s": 15,
+      "ipucu": "Odaklanmayı engelleyen her şey verimi düşürür.",
+      "id": "s08.rehberlik.u03.k05.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: kod yok)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.rehberlik.u03.k05",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:19:03.802744+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: kod yok)",
+  "video": null
+}

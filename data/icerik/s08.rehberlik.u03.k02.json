@@ -1,0 +1,84 @@
+{
+  "ozet": "Üst öğretim kurumları, ortaokuldan sonra eğitiminize devam edeceğiniz lise türlerini ifade eder. Bu kurumlar; akademik başarınızı, ilgi alanlarınızı ve gelecekteki meslek hedeflerinizi doğrudan etkileyen önemli bir basamaktır. Örneğin, fen bilimlerine yoğun bir ilgi duyuyorsanız Fen Liseleri, teknik ve uygulamalı becerilerinizi geliştirmek istiyorsanız Mesleki ve Teknik Anadolu Liseleri sizin için uygun olabilir. Lise seçimi yaparken sadece puanınıza göre hareket etmek yerine, okulun sunduğu sosyal imkanları ve okul türünün size kazandıracaklarını dikkatle incelemelisiniz. Pek çok öğrenci, sadece arkadaşının gittiği veya popüler olan bir okulu tercih ederek büyük bir hata yapmaktadır. Kendi ilgi ve yeteneklerinizi göz ardı ederek yapılan tercihler, lise sürecinde motivasyon kaybına yol açabilir. Bu nedenle kendi hedeflerinizi merkez alarak doğru araştırmayı yapmak, eğitiminizi verimli hale getirecektir.",
+  "sorular": [
+    {
+      "soru": "Ayşe, mühendislik alanında uzmanlaşmak ve teknoloji tasarımları üzerine çalışmalar yapmak istemektedir. Bu hedefi doğrultusunda bir lise seçerken okulun donanımlı laboratuvar imkanlarına sahip olması Ayşe için önemlidir. Ayşe'nin hedefine ulaşması için aşağıdaki okul türlerinden hangisini incelemesi en uygun olur?",
+      "secenekler": {
+        "a": "Sosyal Bilimler Lisesi",
+        "b": "Fen Lisesi",
+        "c": "Güzel Sanatlar Lisesi"
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Fen ve teknoloji odaklı eğitim veren okulları düşünmelisin.",
+      "id": "s08.rehberlik.u03.k02.orta.1",
+      "kaynak": "YZ taslağı (kazanım: kod yok)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir üst öğretim kurumunu tercih ederken okulun sadece ismine veya arkadaş grubuna bakmak yerine, okulun başarı grafiği, bulunduğu konum ve sunduğu yabancı dil imkanları gibi faktörleri değerlendiren bir öğrenci için aşağıdakilerden hangisi söylenebilir?",
+      "secenekler": {
+        "a": "Daha bilinçli ve geleceğe yönelik bir karar verme sürecindedir.",
+        "b": "Okulun popülerliğini eğitim kalitesinden daha ön planda tutmaktadır.",
+        "c": "Yalnızca sınav puanına göre hareket eden bir öğrenci profili çizmektedir."
+      },
+      "dogru": "a",
+      "median_time_s": 50,
+      "ipucu": "Bireysel hedefler ve okulun imkanlarının uyumu üzerinde dur.",
+      "id": "s08.rehberlik.u03.k02.orta.2",
+      "kaynak": "YZ taslağı (kazanım: kod yok)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Sınav hazırlık sürecinde olan Berk, sadece merkezi sınav puanının yüksek gelmesine odaklanmış ve tercih yaparken okulun müfredat yapısını hiç incelememiştir. Berk'in yaptığı bu tercih hatasının temel sebebi aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "a": "Sınavda düşük puan alması.",
+        "b": "Okulun sosyal imkanlarını göz ardı etmesi.",
+        "c": "Okulun ilgi ve yeteneklerine uygunluğunu araştırmaması."
+      },
+      "dogru": "c",
+      "median_time_s": 40,
+      "ipucu": "Kişisel ilgi alanları ile okul müfredatının uyumu eksik kalmış.",
+      "id": "s08.rehberlik.u03.k02.orta.3",
+      "kaynak": "YZ taslağı (kazanım: kod yok)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Ortaokuldan sonra geçiş yaptığımız, ortaöğretim seviyesindeki eğitim kurumlarına genel olarak ne ad verilir?",
+      "secenekler": {
+        "a": "Üniversite",
+        "b": "Lise",
+        "c": "İlkokul"
+      },
+      "dogru": "b",
+      "median_time_s": 15,
+      "ipucu": "Ortaokul ile üniversite arasındaki basamaktır.",
+      "id": "s08.rehberlik.u03.k02.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: kod yok)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Lise tercihi yapacak bir öğrencinin, gitmek istediği okulu önceden araştırması ve kurum hakkında bilgi sahibi olması neden önemlidir?",
+      "secenekler": {
+        "a": "Daha doğru bir gelecek planı oluşturmak için.",
+        "b": "Sadece okul binasını gezmek için.",
+        "c": "Arkadaşlarıyla aynı sınıfta olmak için."
+      },
+      "dogru": "a",
+      "median_time_s": 20,
+      "ipucu": "Tercihlerin eğitim hedeflerimizle bağlantısını düşün.",
+      "id": "s08.rehberlik.u03.k02.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: kod yok)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.rehberlik.u03.k02",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:18:16.192511+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: kod yok)",
+  "video": null
+}

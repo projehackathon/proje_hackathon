@@ -1,0 +1,84 @@
+{
+  "ozet": "Kariyer hedefleri, gelecekte ulaşmak istediğimiz mesleki başarıları ve kişisel idealleri ifade ederken, kariyer beklentileri bu süreçte elde etmeyi umduğumuz çalışma koşulları ve yaşam standartlarıdır. Örneğin; mühendis olma hayali kuran bir öğrenci için iyi bir maaş ve esnek çalışma saatleri beklenti olabilir. Akran baskısı durumunda ise arkadaşlarımızın tercihlerine değil, kendi yeteneklerimize odaklanmak sağlıklı bir seçimdir. Sık yapılan temel bir yanlış, kişisel tutkuları göz ardı ederek sadece başkalarının onayladığı popüler mesleklere yönelmektir. Bu durum, bireyin uzun vadede mesleki tatminini olumsuz etkileyebilir. Hedeflerinizi belirlerken kendi potansiyelinizi ve isteklerinizi merkeze alarak hareket etmelisiniz. Unutmayın, kariyer yolculuğu başkalarının beklentilerini karşılamak değil, kendi değerlerinizle örtüşen bir yaşam inşa etmektir.",
+  "sorular": [
+    {
+      "soru": "Mert, yazılım mühendisi olmak için yoğun bir çalışma planı hazırlamıştır. Ancak arkadaşları 'bu mesleğin çok yorucu olduğunu' söyleyerek onu tıp fakültesine yönlendirmeye çalışmaktadır. Mert'in 'Akran baskısıyla baş etme' konusunda en uygun davranışı hangisidir?",
+      "secenekler": {
+        "a": "Arkadaşlarının baskısından kurtulmak için tıp fakültesi hedefini seçmek.",
+        "b": "Kendi ilgi alanlarını ve yeteneklerini değerlendirip mühendislik kararının nedenlerini onlarla paylaşmak.",
+        "c": "Arkadaşlarını üzmemek adına kariyer hedefleri hakkında hiç konuşmamak ve konuyu kapatmak."
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Kendi kararlarını alırken başkalarının değil, kendi hedeflerinin önceliğini korumak gerekir.",
+      "id": "s08.rehberlik.u01.k07.orta.1",
+      "kaynak": "YZ taslağı (kazanım: kod yok)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir öğrenci, bir mesleğin maaş olanaklarını (beklenti) çok yüksek görüp, o mesleği yaparken harcanacak çabayı ve sahip olunması gereken özellikleri (hedef) görmezden gelmektedir. Bu öğrencinin kariyer planlamasında yaptığı temel hata nedir?",
+      "secenekler": {
+        "a": "Kariyer beklentisini kariyer hedefiyle dengeleyememesi.",
+        "b": "Çok fazla seçenek arasından tercih yapmakta zorlanması.",
+        "c": "Hedeflerini başkalarıyla kıyaslamadan belirlemeye çalışması."
+      },
+      "dogru": "a",
+      "median_time_s": 50,
+      "ipucu": "Sadece sonuçlara odaklanmak değil, süreçle hedefleri eşleştirmek önemlidir.",
+      "id": "s08.rehberlik.u01.k07.orta.2",
+      "kaynak": "YZ taslağı (kazanım: kod yok)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Hangi durum, bir bireyin kariyer hedefleriyle beklentilerinin birbiriyle uyumlu olduğunun bir göstergesidir?",
+      "secenekler": {
+        "a": "Sadece popüler olduğu için bir mesleği hedefleyip, zorluklarından şikayet etmek.",
+        "b": "Kendi yeteneklerine uygun bir iş seçip, bu işin getirdiği sorumlulukları kabul etmek.",
+        "c": "Daha yüksek kazanç için hiç ilgi duymadığı bir alanda çalışmayı planlamak."
+      },
+      "dogru": "b",
+      "median_time_s": 40,
+      "ipucu": "Kişinin seçtiği yolun zorluklarını bilmesi ve bunu kabul etmesi uyum göstergesidir.",
+      "id": "s08.rehberlik.u01.k07.orta.3",
+      "kaynak": "YZ taslağı (kazanım: kod yok)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Kariyer hedefleri ile kariyer beklentileri arasındaki ilişkiyi doğru ifade eden kavram hangisidir?",
+      "secenekler": {
+        "a": "Kişisel potansiyel ve idealler ile yaşam standartları arasındaki denge.",
+        "b": "Sadece başkalarının önerdiği mesleklerin listesi.",
+        "c": "Okulda verilen ödevlerin zorluk seviyesi."
+      },
+      "dogru": "a",
+      "median_time_s": 20,
+      "ipucu": "Kariyer hem bir hedef hem de bu hedeften beklenen sonuçların toplamıdır.",
+      "id": "s08.rehberlik.u01.k07.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: kod yok)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Akran baskısı ile karşılaşan bir gencin yapması gereken en sağlıklı davranış hangisidir?",
+      "secenekler": {
+        "a": "Her zaman çoğunluğun gittiği yolu takip etmek.",
+        "b": "Kendi hedeflerini savunarak kararlarını kendisi vermek.",
+        "c": "Arkadaşlarının seçimlerini sorgulamadan kabul etmek."
+      },
+      "dogru": "b",
+      "median_time_s": 15,
+      "ipucu": "Kendi kararlarını almak özgüvenin temelidir.",
+      "id": "s08.rehberlik.u01.k07.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: kod yok)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.rehberlik.u01.k07",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:17:05.857625+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: kod yok)",
+  "video": null
+}

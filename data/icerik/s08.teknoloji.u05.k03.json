@@ -1,0 +1,84 @@
+{
+  "ozet": "Mühendislik tasarım süreci, bir sorunu çözerken karşılaşılan tüm fiziksel, maddi ve çevresel kısıtları dikkate alarak en uygun çözümü üretme yöntemidir. Tasarım yaparken bütçe, malzeme seçimi, zaman kısıtı ve güvenlik standartları gibi sınırlılıkları önceden belirlemek başarının anahtarıdır. Örneğin, okul bahçesine engelli rampası tasarlayan bir öğrencinin, sadece malzeme türünü değil, rampanın eğim oranını ve ayrılan bütçeyi de hesaba katması gerekir. Sık yapılan temel bir yanlış, kısıtları dikkate almadan sadece hayal gücüne dayalı mükemmel bir model tasarlamaya çalışmaktır. Mühendislikte mükemmel olan değil, mevcut kısıtlar dahilinde en iyi performansı gösteren tasarım başarılı kabul edilir. Tasarım sürecinde bu sınırlılıkları analiz etmek, projelerin gerçek hayatta uygulanabilir olmasını sağlar.",
+  "sorular": [
+    {
+      "soru": "Bir grup öğrenci, okulun bahçesine güneş enerjisiyle çalışan bir aydınlatma sistemi tasarlamak istiyor. Ancak projeleri için ayırdıkları bütçe oldukça kısıtlıdır. Bu durumda öğrencilerin tasarım sürecinde dikkate almaları gereken en kritik sınırlılık aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "a": "Güneş panellerinin tasarımının çok estetik olması",
+        "b": "Kullanılacak malzemelerin maliyetinin bütçeyi aşmaması",
+        "c": "Aydınlatma sisteminin okulun dış mimarisine tamamen uyum sağlaması"
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Mühendislikte bütçe kısıtlıysa, en verimli ve ekonomik malzeme seçimi önceliklidir.",
+      "id": "s08.teknoloji.u05.k03.orta.1",
+      "kaynak": "YZ taslağı (kazanım: TT.8.5.3)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir mühendislik ekibi, şiddetli rüzgarlara dayanıklı bir çadır tasarlamaktadır. Tasarım sırasında güvenlik standartlarının çok yüksek olması gerektiğini biliyorlar. Hangi durum tasarımı en olumsuz etkileyen sınırlılıktır?",
+      "secenekler": {
+        "a": "Çadırın renginin modaya uygun seçilmesi",
+        "b": "Çadırın kurulumunun çok uzun sürmesi",
+        "c": "Güvenlik standartlarını karşılayan malzemelerin çadırın ağırlığını artırması"
+      },
+      "dogru": "c",
+      "median_time_s": 50,
+      "ipucu": "Malzeme ağırlığı ve güvenlik gereksinimleri arasındaki dengeyi düşünün.",
+      "id": "s08.teknoloji.u05.k03.orta.2",
+      "kaynak": "YZ taslağı (kazanım: TT.8.5.3)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir köprü projesinde, köprünün geçeceği bölgenin toprağının yumuşak olduğu tespit edilmiştir. Bu durum tasarımcı için nasıl bir sınırlılık oluşturur ve mühendisler ne yapmalıdır?",
+      "secenekler": {
+        "a": "Toprak özelliklerini görmezden gelerek sadece estetik bir köprü yapmalıdırlar.",
+        "b": "Toprağın yapısına uygun temel sistemleri geliştirmek için projeyi yeniden planlamalıdırlar.",
+        "c": "Köprüyü yapmak yerine başka bir bölgeye geçiş yolu aramalıdırlar."
+      },
+      "dogru": "b",
+      "median_time_s": 40,
+      "ipucu": "Çevresel faktörler tasarlanacak ürünün fiziksel özelliklerini doğrudan kısıtlar.",
+      "id": "s08.teknoloji.u05.k03.orta.3",
+      "kaynak": "YZ taslağı (kazanım: TT.8.5.3)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Aşağıdakilerden hangisi mühendislik tasarım sürecindeki sınırlılıklardan biri değildir?",
+      "secenekler": {
+        "a": "Mevcut bütçe",
+        "b": "Kullanılan malzemelerin özellikleri",
+        "c": "Tasarımcının hayal gücü"
+      },
+      "dogru": "c",
+      "median_time_s": 20,
+      "ipucu": "Sınırlılıklar genellikle dışsal ve fiziksel zorunluluklardır.",
+      "id": "s08.teknoloji.u05.k03.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: TT.8.5.3)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Bir proje yaparken 'zaman sınırlılığı' ne anlama gelir?",
+      "secenekler": {
+        "a": "Projenin belirlenen teslim tarihine kadar bitirilmesi gerektiği",
+        "b": "Proje için çok fazla para harcanması gerektiği",
+        "c": "Projenin herkes tarafından çok beğenilmesi gerektiği"
+      },
+      "dogru": "a",
+      "median_time_s": 25,
+      "ipucu": "Zaman kelimesi ile teslim süresini ilişkilendirebilirsin.",
+      "id": "s08.teknoloji.u05.k03.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: TT.8.5.3)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.teknoloji.u05.k03",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:21:04.836700+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: TT.8.5.3)",
+  "video": null
+}

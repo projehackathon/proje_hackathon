@@ -1,0 +1,84 @@
+{
+  "ozet": "Gelecekte ulaşım, bilim kurgu filmlerinden çıkıp hayatımızın merkezine yerleşen heyecan verici bir dönüşüm geçirecektir. Akıllı ulaşım sistemleri, kendi kendine giden araçlar ve uçan taşıtlar, trafiği azaltıp güvenliğimizi artırmayı hedefleyen temel kavramlardır. Örneğin, bir gün okul servisinize binip bir düğmeye basarak istediğiniz yere hiçbir müdahaleye gerek duymadan güvenle ulaşabileceksiniz. Bu teknolojiler sayesinde zaman tasarrufu sağlanması ve çevre dostu enerji kullanımı ana amaçtır. Öğrencilerin sık yaptığı bir hata, gelecek ulaşım araçlarının sadece hız odaklı olacağını düşünmeleridir; oysa verimlilik ve çevreye duyarlılık daha büyük bir öneme sahiptir. Gelecekte şehirler daha az trafikli ve sessiz bir yapıya bürünecektir. Bu değişimleri hayal etmek, yaratıcı düşünme becerimizi geliştirir.",
+  "sorular": [
+    {
+      "soru": "Ayşe, gelecekteki ulaşım araçlarının çevreci ve trafiği azaltan özelliklerini araştırmaktadır. Buna göre, aşağıdaki seçeneklerden hangisi bu hedeflerle en uyumlu teknolojik gelişimdir?",
+      "secenekler": {
+        "a": "Fosil yakıtlarla çalışan devasa tırlar",
+        "b": "Trafik yoğunluğunu yapay zeka ile yöneten uçan araçlar",
+        "c": "Daha fazla park yeri gerektiren manuel araçlar"
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Çevrecilik ve trafik sorunu için modern çözüme odaklan.",
+      "id": "s08.ingilizce.u08.k20.orta.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.8.S2)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Ali, bir gelecekteki ulaşım projesinde 'self-driving cars' (sürücüsüz araçlar) kullanmanın en büyük avantajını 'daha az kaza' olarak tanımlamıştır. Bu çıkarımı destekleyen en mantıklı temel sebep hangisidir?",
+      "secenekler": {
+        "a": "İnsan hatalarının, yorgunluğun ve dikkatsizliğin ortadan kalkması",
+        "b": "Araçların dış görünüşünün daha estetik hale gelmesi",
+        "c": "Tüm araçların aynı renkte üretilmesi"
+      },
+      "dogru": "a",
+      "median_time_s": 40,
+      "ipucu": "Sürücü kaynaklı hataları düşün.",
+      "id": "s08.ingilizce.u08.k20.orta.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.8.S2)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Gelecekte uçan araçların yaygınlaşması ile şehir planlamasında nasıl bir değişiklik beklenmektedir?",
+      "secenekler": {
+        "a": "Yolların genişletilerek daha çok asfalt dökülmesi",
+        "b": "Park alanlarının dikey seviyelere taşınarak yerin yeşillendirilmesi",
+        "c": "Şehir içi ulaşımın yasaklanması"
+      },
+      "dogru": "b",
+      "median_time_s": 50,
+      "ipucu": "Uçan araçlar dikey hareket eder, bu durum yerdeki ihtiyacı azaltır.",
+      "id": "s08.ingilizce.u08.k20.orta.3",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.8.S2)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Aşağıdakilerden hangisi 'flying vehicles' (uçan araçlar) kavramını en iyi açıklar?",
+      "secenekler": {
+        "a": "Sadece suda giden gemiler",
+        "b": "Gökyüzünde ulaşım sağlayan taşıtlar",
+        "c": "Raylar üzerinde giden trenler"
+      },
+      "dogru": "b",
+      "median_time_s": 20,
+      "ipucu": "Flying kelimesinin anlamını hatırla.",
+      "id": "s08.ingilizce.u08.k20.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.8.S2)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Bir aracın 'self-driving' olması ne anlama gelir?",
+      "secenekler": {
+        "a": "Aracı bir insan şoförün kullanması",
+        "b": "Aracın hiçbir enerji kaynağına ihtiyaç duymaması",
+        "c": "Aracın sürücü olmadan kendi kendini yönlendirmesi"
+      },
+      "dogru": "c",
+      "median_time_s": 20,
+      "ipucu": "Kendi kendine sürüş mantığına odaklan.",
+      "id": "s08.ingilizce.u08.k20.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.8.S2)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.ingilizce.u08.k20",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:10:12.070527+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: ENG.8.8.S2)",
+  "video": null
+}

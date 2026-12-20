@@ -1,0 +1,84 @@
+{
+  "ozet": "Bilgilendirici metinlerde düşünceyi geliştirme yolları, yazarın ileri sürdüğü fikirleri daha anlaşılır ve inandırıcı kılmak için başvurduğu tekniklerdir. Tanımlama, karşılaştırma, örnekleme, tanık gösterme, sayısal verilerden yararlanma ve benzetme gibi yöntemler bu metinlerin yapı taşlarıdır. Örneğin bir metinde 'Buzul erimesi, küresel ısınmanın doğrudan bir sonucudur.' cümlesi tanımlamaya örnekken, iki şehrin yıllık yağış miktarlarının kıyaslanması karşılaştırmaya girer. Sık yapılan temel bir yanlış, metin içindeki her benzer ifadeyi hemen bir geliştirme yolu olarak sınıflandırmaya çalışmaktır. Oysa yazarın o ifadeyle okuyucunun zihninde neyi kanıtlamaya çalıştığına bakılmalıdır. Metnin genelindeki anlatım amacını göz ardı edip sadece tek bir cümleye odaklanmak, metnin bütünsel anlamını kaçırmamıza neden olabilir. Doğru analiz için yazarın vurgulamak istediği ana düşünceyi takip etmek gerekir.",
+  "sorular": [
+    {
+      "soru": "Bir teknoloji dergisinde, yapay zekanın tıp alanındaki etkileri anlatılırken 'Yapay zeka, verileri insan beyninden daha hızlı işleyen bir analiz aracıdır.' denilmiştir. Ardından bir doktorun, 'Bu teknoloji sayesinde teşhis koyma süremiz yarı yarıya azaldı.' ifadesine yer verilmiştir. Bu metinde sırasıyla hangi düşünceyi geliştirme yolları kullanılmıştır?",
+      "secenekler": {
+        "a": "Tanımlama - Tanık gösterme",
+        "b": "Karşılaştırma - Örneklendirme",
+        "c": "Benzetme - Sayısal verilerden yararlanma"
+      },
+      "dogru": "a",
+      "median_time_s": 45,
+      "ipucu": "Nedir sorusuna cevap veren cümle tanımlamayı, bir uzman görüşü ise tanık göstermeyi verir.",
+      "id": "s08.turkce.u03.k15.orta.1",
+      "kaynak": "YZ taslağı (kazanım: T.O.8.17)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Şehir yaşamının karmaşasından bahseden bir metinde, 'İnsanlar gün boyu bir karınca yuvasındaki hareketlilik gibi oradan oraya koşturuyor.' cümlesi kurulmuştur. Bu cümleyle yazar, okuyucunun zihninde hangi düşünceyi geliştirme yolunu kullanmıştır?",
+      "secenekler": {
+        "a": "Sayısal veriler",
+        "b": "Benzetme",
+        "c": "Tanımlama"
+      },
+      "dogru": "b",
+      "median_time_s": 30,
+      "ipucu": "Gibi edatı, aralarındaki benzerlik ilgisini kurmaya yardımcı olur.",
+      "id": "s08.turkce.u03.k15.orta.2",
+      "kaynak": "YZ taslağı (kazanım: T.O.8.17)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir makalede 'Geleneksel tarım yöntemleri verimi düşürürken, modern tarım teknikleri ile birim alandan alınan ürün miktarı %40 oranında artmaktadır.' denilmiştir. Bu paragrafta vurgulanan düşünceyi geliştirme yolları hangileridir?",
+      "secenekler": {
+        "a": "Tanık gösterme ve tanımlama",
+        "b": "Benzetme ve örnekleme",
+        "c": "Karşılaştırma ve sayısal verilerden yararlanma"
+      },
+      "dogru": "c",
+      "median_time_s": 40,
+      "ipucu": "Yüzde işareti sayısal veriyi, -ken eki ise zıt durumların kıyaslanmasını simgeler.",
+      "id": "s08.turkce.u03.k15.orta.3",
+      "kaynak": "YZ taslağı (kazanım: T.O.8.17)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Bir kavramın ne olduğunu açıklayan, '... nedir?' sorusuna yanıt veren düşünceyi geliştirme yolu hangisidir?",
+      "secenekler": {
+        "a": "Tanımlama",
+        "b": "Benzetme",
+        "c": "Tanık gösterme"
+      },
+      "dogru": "a",
+      "median_time_s": 15,
+      "ipucu": "Kavramın tanımı yapılıyor.",
+      "id": "s08.turkce.u03.k15.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: T.O.8.17)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Metinde bir konu hakkında bilgisi olan uzman bir kişinin isminin ve görüşünün geçmesi hangi düşünceyi geliştirme yoludur?",
+      "secenekler": {
+        "a": "Örnekleme",
+        "b": "Tanık gösterme",
+        "c": "Karşılaştırma"
+      },
+      "dogru": "b",
+      "median_time_s": 15,
+      "ipucu": "Uzman birine şahitlik yaptırılıyor.",
+      "id": "s08.turkce.u03.k15.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: T.O.8.17)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.turkce.u03.k15",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:29:04.547990+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: T.O.8.17)",
+  "video": null
+}

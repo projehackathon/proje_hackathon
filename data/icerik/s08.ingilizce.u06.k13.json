@@ -1,0 +1,84 @@
+{
+  "ozet": "Dünya üzerindeki yemek kültürü ve pişirme teknikleri, bir toplumun yaşam biçimini ve coğrafi özelliklerini yansıtan en önemli unsurlardır. Farklı ülkelerdeki insanlar yerel malzemelerini kullanarak kızartma, haşlama veya fırınlama gibi çeşitli yöntemlerle benzersiz lezzetler yaratırlar. Örneğin, Asya mutfağında genellikle tavada kısa sürede pişirme tekniği kullanılırken, bazı Akdeniz ülkelerinde zeytinyağlı ve uzun sürede pişen yemekler tercih edilir. Bu kültürleri anlamak, farklı toplumların mutfak alışkanlıklarına saygı duymamızı sağlar. Öğrencilerin sıkça yaptığı bir hata, her ülkenin yemek kültürünü kendi mutfak alışkanlıklarıyla kıyaslayıp önyargılı yaklaşmalarıdır. Oysa her kültürün kendine özgü, değerli bir damak tadı ve pişirme geleneği vardır.",
+  "sorular": [
+    {
+      "soru": "Kenan, geleneksel bir Japon yemeği hazırlamak istiyor ve sebzeleri yüksek ateşte çok kısa sürede tavada çevirerek pişiriyor. Kenan'ın kullandığı bu pişirme tekniği ile ilgili aşağıdakilerden hangisi doğrudur?",
+      "secenekler": {
+        "a": "Uzun süre fırında pişirme yöntemidir.",
+        "b": "Besin değerini korumak için hızlı pişirme yöntemidir.",
+        "c": "Sadece et ürünleri için kullanılan bir yöntemdir."
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Asya mutfağındaki 'stir-fry' tekniğini hatırlayın.",
+      "id": "s08.ingilizce.u06.k13.orta.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.6.W2)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Ayşe, bir arkadaşının evine misafir olduğunda arkadaşının ailesinin elleriyle yemek yediğini görür. Bu durumu yadırgamak yerine, 'Farklı kültürlerde farklı yemek yeme alışkanlıkları olması çok ilginç!' diye düşünür. Ayşe'nin bu yaklaşımı neyi ifade eder?",
+      "secenekler": {
+        "a": "Kendi yemek alışkanlığının en iyi olduğunu düşünmektedir.",
+        "b": "Kültürel farklılıklara karşı saygılı ve hoşgörülüdür.",
+        "c": "Arkadaşının evindeki yemekleri beğenmemiştir."
+      },
+      "dogru": "b",
+      "median_time_s": 40,
+      "ipucu": "Kültürel farklılıklara karşı takınılan yapıcı tutuma odaklanın.",
+      "id": "s08.ingilizce.u06.k13.orta.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.6.W2)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "İtalya'da makarna yapımı ile Türkiye'de erişte yapımını karşılaştıran bir öğrenci, her iki kültürde de hamur işinin temel gıda maddesi olduğu sonucuna varıyor. Bu durum bize neyi kanıtlar?",
+      "secenekler": {
+        "a": "Dünya kültürlerinde bazı ortak temel gıdalar ve benzer hazırlama süreçleri bulunur.",
+        "b": "İki ülke mutfağı birbirinden tamamen bağımsızdır.",
+        "c": "İtalyanlar sadece makarna, Türkler sadece erişte tüketir."
+      },
+      "dogru": "a",
+      "median_time_s": 50,
+      "ipucu": "Farklı kültürlerin ortak paydada buluşup buluşmadığını analiz edin.",
+      "id": "s08.ingilizce.u06.k13.orta.3",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.6.W2)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "İspanya'nın ünlü deniz ürünlü pilav yemeği olan 'Paella' hangi pişirme tarzına daha yakın bir örnektir?",
+      "secenekler": {
+        "a": "Haşlama",
+        "b": "Kızartma",
+        "c": "Tavada pişirme ve demleme"
+      },
+      "dogru": "c",
+      "median_time_s": 25,
+      "ipucu": "Paella geniş bir tavada yavaş yavaş pişirilir.",
+      "id": "s08.ingilizce.u06.k13.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.6.W2)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Bir ülkenin yemek kültürünü öğrenmek isteyen bir kişi aşağıdakilerden hangisini yapmalıdır?",
+      "secenekler": {
+        "a": "Sadece kendi sevdiği yemekleri yemelidir.",
+        "b": "O ülkeye özgü geleneksel tarifleri ve pişirme tekniklerini incelemelidir.",
+        "c": "Başka ülke mutfaklarını tamamen reddetmelidir."
+      },
+      "dogru": "b",
+      "median_time_s": 20,
+      "ipucu": "Kültür öğrenme süreci aktif bir araştırma gerektirir.",
+      "id": "s08.ingilizce.u06.k13.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.6.W2)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.ingilizce.u06.k13",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:05:04.446046+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: ENG.8.6.W2)",
+  "video": null
+}

@@ -1,0 +1,84 @@
+{
+  "ozet": "Üst düzey çıkarım yapmak, bir metni veya izlenen bir yapımı sadece yüzeysel olarak anlamakla kalmayıp, satır aralarındaki gizli mesajları ve yazarın niyetini keşfetmek demektir. Bu süreç, metindeki ipuçlarını kendi yaşam deneyimlerimizle birleştirerek yazarın söylemek istediklerini çözümleme becerisidir. Örneğin, bir hikâyede karakterin sadece üzgün olduğunu değil, bu üzgünlüğün aslında karakterin geçmişteki bir pişmanlığından kaynaklandığını fark etmek üst düzey bir çıkarımdır. Ancak birçok öğrenci, metinde açıkça yazmayan bilgileri kendi hayal gücüyle tamamen yanlış yöne çekerek metnin dışına çıkma hatasına düşmektedir. Gerçek bir çıkarım, yazarın bıraktığı izleri takip ederek ve metne sadık kalarak gerçekleştirilir. Bu beceriyi geliştirmek için olayların neden-sonuç ilişkisini ve karakterlerin davranışlarının altındaki temel motivasyonları sorgulamalıyız. Böylece okuduklarımızın veya izlediklerimizin gerçek derinliğine ulaşabiliriz.",
+  "sorular": [
+    {
+      "soru": "Bir destan kahramanının sürekli olarak doğayı korumaya çalışması ve ağaçlara dokunduğunda huzur bulması, onun hangi derin özelliğini yansıtır?",
+      "secenekler": {
+        "a": "Sadece fiziksel olarak güçlü bir karakter olduğunu.",
+        "b": "Doğa ile arasında güçlü bir manevi bağ ve yaşamı kutsama anlayışı olduğunu.",
+        "c": "Düşmanlarından saklanmak için sürekli ormanları kullandığını."
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Kahramanın ağaçla olan iletişimi basit bir eylem değil, bir değer yargısıdır.",
+      "id": "s08.turkce.u04.k06.orta.1",
+      "kaynak": "YZ taslağı (kazanım: T.D.8.7)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Hikâyede annesinin eski bir kutuyu sakladığını gören çocuk, annesinin kutuyu her açtığında pencereden uzaklara daldığını fark eder. Bu durum çocuk için neyi ifade eder?",
+      "secenekler": {
+        "a": "Annesinin kutu içerisinde çok değerli mücevherler sakladığını.",
+        "b": "Kutunun annesi için hüzünlü veya özlem dolu bir geçmişi simgelediğini.",
+        "c": "Annesinin kutuyu sadece düzenli olduğu için sakladığını."
+      },
+      "dogru": "b",
+      "median_time_s": 50,
+      "ipucu": "Annenin pencereye bakması, kutunun içindeki eşyadan ziyade zihnindeki bir yere odaklandığını gösterir.",
+      "id": "s08.turkce.u04.k06.orta.2",
+      "kaynak": "YZ taslağı (kazanım: T.D.8.7)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Destanlarda sıkça görülen 'gökyüzünden inen ışık' metaforu, olay akışında hangi derin anlamı güçlendirmek için kullanılır?",
+      "secenekler": {
+        "a": "Kahramanın o an büyük bir tehlike içinde olduğunu.",
+        "b": "Olayın veya kişinin ilahi bir destekle seçildiğini veya kutsandığını.",
+        "c": "Hava durumunun değiştiğini ve yağmur yağacağını."
+      },
+      "dogru": "b",
+      "median_time_s": 40,
+      "ipucu": "Destan geleneklerinde ışık, kutsallığın ve rehberliğin bir göstergesidir.",
+      "id": "s08.turkce.u04.k06.orta.3",
+      "kaynak": "YZ taslağı (kazanım: T.D.8.7)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Bir metnin satır aralarında gizlenmiş, doğrudan yazılmayan anlamları keşfetmeye ne ad verilir?",
+      "secenekler": {
+        "a": "Üst düzey çıkarım",
+        "b": "Metni ezberleme",
+        "c": "Kelime anlamı arama"
+      },
+      "dogru": "a",
+      "median_time_s": 20,
+      "ipucu": "Derin anlamlara ulaşma sürecini ifade eden terimdir.",
+      "id": "s08.turkce.u04.k06.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: T.D.8.7)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Okuduğumuz bir metin hakkında 'derin anlam' çıkarırken aşağıdakilerden hangisi doğrudur?",
+      "secenekler": {
+        "a": "Sadece metinde açıkça yazan cümlelere bakarız.",
+        "b": "Yazarın vermeye çalıştığı örtük mesajları sorgularız.",
+        "c": "Okumayı hemen bitirmek için hızlıca geçeriz."
+      },
+      "dogru": "b",
+      "median_time_s": 25,
+      "ipucu": "Derin anlam, metnin yüzeyinin altında yatan mesajla ilgilidir.",
+      "id": "s08.turkce.u04.k06.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: T.D.8.7)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.turkce.u04.k06",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:31:14.277881+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: T.D.8.7)",
+  "video": null
+}

@@ -1,0 +1,84 @@
+{
+  "ozet": "Metnin derin anlamını belirlemek, yazarın satır aralarında gizlediği mesajları ve niyetini keşfetmektir. Temel bir kavram olarak bu süreç, görünen bilginin ötesine geçip yazarın okura hissettirmek istediği duyguyu veya mantıksal sonucu bulmamızı sağlar. Örneğin, 'Hava kararırken sokak lambaları teker teker yanmaya başladı' cümlesinden doğrudan bir bilgi alırken, 'Günün yorgunluğuyla beraber huzursuzluk da çökmeye başlamıştı' çıkarımı yapabiliriz. Sık yapılan en büyük yanlış ise metindeki bilgiyi kendi hayal gücümüzle tamamen değiştirmektir. Gerçek bir çıkarım yapmak için mutlaka metindeki somut ipuçlarına dayanmalıyız. Bu yöntem, eleştirel düşünme becerimizi geliştirerek okuduklarımızı daha derinlemesine anlamamıza yardımcı olur. Böylece sadece kelimeleri değil, anlatılmak istenen ana fikri de kavramış oluruz.",
+  "sorular": [
+    {
+      "soru": "Bir yazar, 'Bahçedeki eski ağacın dalları, kışın gelişiyle birlikte birer birer çıplak kaldı' dedikten sonra 'Artık sığınacak kimsesi kalmamıştı' cümlesini ekliyor. Bu durumda yazarın vurgulamak istediği derin anlam aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "a": "Kış mevsiminin ağaçlara zarar verdiği",
+        "b": "Doğadaki değişimin insanın yalnızlık duygusunu tetiklediği",
+        "c": "Eski ağaçların kesilerek yakılacağı"
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Ağacın durumunu insanın duygusal durumuyla ilişkilendiren seçeneği bulmalısın.",
+      "id": "s08.turkce.u03.k11.orta.1",
+      "kaynak": "YZ taslağı (kazanım: T.O.8.7)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir metinde 'Çevresine hep gülücükler dağıtan adam, dükkanını kapattığında lambasını erkenden söndürürdü' ifadesi yer alıyor. Buradan hangi çıkarıma ulaşılabilir?",
+      "secenekler": {
+        "a": "Adamın dükkanını kapatmayı sevmediği",
+        "b": "Adamın iş yerinde çok fazla elektrik harcadığı",
+        "c": "Adamın dışa yansıttığı neşesinin, kendi özel hayatındaki yorgunluğunu perdelediği"
+      },
+      "dogru": "c",
+      "median_time_s": 50,
+      "ipucu": "Kişinin dış görünüşü ile özel hayatı arasındaki zıtlığa odaklan.",
+      "id": "s08.turkce.u03.k11.orta.2",
+      "kaynak": "YZ taslağı (kazanım: T.O.8.7)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir öyküde 'Pencerenin kenarında yağmuru izleyen çocuk, elindeki oyuncağı masaya bıraktı' cümlesi geçiyor. Bu cümleden, çocuğun hangi ruh hali içinde olduğu çıkarılabilir?",
+      "secenekler": {
+        "a": "Oyuncağıyla oynamaktan sıkıldığı ve dikkatini dış dünyaya yönelttiği",
+        "b": "Pencereden dışarıdaki çocukları izlemek istediği",
+        "c": "Yağmurun yağmasından dolayı çok mutlu olduğu"
+      },
+      "dogru": "a",
+      "median_time_s": 40,
+      "ipucu": "Çocuğun elindeki nesneyi bırakma eylemi, ilgisinin değiştiğini gösterir.",
+      "id": "s08.turkce.u03.k11.orta.3",
+      "kaynak": "YZ taslağı (kazanım: T.O.8.7)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Metindeki açıkça belirtilmeyen ama sezdirilen düşünceye ne ad verilir?",
+      "secenekler": {
+        "a": "Açık anlatım",
+        "b": "Derin anlam",
+        "c": "Yüzeysel bilgi"
+      },
+      "dogru": "b",
+      "median_time_s": 15,
+      "ipucu": "Kelimenin 'yüzeysel' kelimesinin zıttı olduğunu hatırla.",
+      "id": "s08.turkce.u03.k11.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: T.O.8.7)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Metnin derin anlamını çözmek için aşağıdakilerden hangisi bir 'çıkarım' yöntemidir?",
+      "secenekler": {
+        "a": "Yazarın kelimelerini sözlükten aramak",
+        "b": "Metindeki ipuçlarını mantıkla birleştirmek",
+        "c": "Metni tekrar tekrar yüksek sesle okumak"
+      },
+      "dogru": "b",
+      "median_time_s": 20,
+      "ipucu": "Çıkarım yapmak, olanlardan bir sonuç türetmektir.",
+      "id": "s08.turkce.u03.k11.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: T.O.8.7)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.turkce.u03.k11",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:28:16.848196+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: T.O.8.7)",
+  "video": null
+}

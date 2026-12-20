@@ -1,0 +1,84 @@
+{
+  "ozet": "Gelecekte ulaşım teknolojileri, hayatımızı kökten değiştirecek heyecan verici yeniliklere gebe görünüyor. Otonom araçlar olarak bilinen sürücüsüz arabalar ve uçan araçlar, şehir içi trafiği azaltmayı ve seyahat sürelerini kısaltmayı hedefliyor. Örneğin, geleceğin dünyasında bir yerden bir yere giderken arabanızın direksiyonuna geçmenize gerek kalmayacak, çünkü araç kendi yolunu çizebilecek. Bu teknolojiler sayesinde karbon ayak izi azalacak ve enerji tasarrufu sağlanacak. Sık yapılan önemli bir yanlış ise bu araçların tamamen hatasız olacağını ve hiçbir bakım gerektirmeyeceğini düşünmektir. Oysa her teknolojik sistem düzenli yazılım güncellemelerine ve kontrollerine ihtiyaç duyar. Gelecekte ulaşım, bireylerin konforunu artırırken aynı zamanda çevreci çözümlerle sürdürülebilir bir yaşamı destekleyecektir.",
+  "sorular": [
+    {
+      "soru": "If we use flying vehicles in the future, how might this change our daily routines according to traffic flow?",
+      "secenekler": {
+        "a": "Traffic jams will be more frequent because of flying cars.",
+        "b": "We will save time by traveling through the sky instead of crowded roads.",
+        "c": "Flying vehicles will replace all public transportation systems completely."
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Think about the efficiency of moving in a three-dimensional space versus a two-dimensional road.",
+      "id": "s08.ingilizce.u08.k19.orta.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.8.S1)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Imagine you are riding a self-driving car. What is the most important advantage of this technology regarding safety?",
+      "secenekler": {
+        "a": "Self-driving cars can make decisions faster and ignore human errors.",
+        "b": "These cars will make all road accidents disappear permanently.",
+        "c": "You will be able to control the car with your thoughts."
+      },
+      "dogru": "a",
+      "median_time_s": 40,
+      "ipucu": "Consider the impact of human fatigue or distraction on driving safety.",
+      "id": "s08.ingilizce.u08.k19.orta.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.8.S1)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Why might scientists argue that future transport systems will contribute to a cleaner environment?",
+      "secenekler": {
+        "a": "They will be built mostly from recycled plastics and wood.",
+        "b": "They are designed to operate without any electricity or fuel.",
+        "c": "They will likely use eco-friendly energy sources and optimize routes to reduce emissions."
+      },
+      "dogru": "c",
+      "median_time_s": 50,
+      "ipucu": "Focus on how energy usage and route planning affect environmental pollution.",
+      "id": "s08.ingilizce.u08.k19.orta.3",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.8.S1)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "What is the English term for cars that can drive without a human driver?",
+      "secenekler": {
+        "a": "Flying machines",
+        "b": "Self-driving cars",
+        "c": "Public buses"
+      },
+      "dogru": "b",
+      "median_time_s": 20,
+      "ipucu": "Look for a phrase meaning 'driving itself'.",
+      "id": "s08.ingilizce.u08.k19.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.8.S1)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Which one describes a mode of transportation we expect to see more of in the future sky?",
+      "secenekler": {
+        "a": "Flying vehicles",
+        "b": "Bicycles",
+        "c": "Subways"
+      },
+      "dogru": "a",
+      "median_time_s": 15,
+      "ipucu": "Think about something that moves in the air.",
+      "id": "s08.ingilizce.u08.k19.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.8.S1)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.ingilizce.u08.k19",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:10:11.061232+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: ENG.8.8.S1)",
+  "video": null
+}

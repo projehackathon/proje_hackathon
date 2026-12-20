@@ -1,0 +1,84 @@
+{
+  "ozet": "Şiirde biçim özellikleri, bir eserin dış yapısını oluşturan nazım birimi, ölçü, kafiye ve redif gibi unsurların bütünüdür. Nazım birimi dize, beyit veya kıta gibi diziliş şekillerini ifade ederken; kafiye ve redif ise şiire müzikal bir ahenk katar. Örneğin, bir şiirde 'yurt' ve 'kurt' kelimelerinin sonunda bulunan 'rt' sesleri zengin kafiyeyi oluşturur. Biçim çözümlemesi yaparken sadece dize sonlarındaki ses benzerliklerine odaklanmak, şiirin duygusunu göz ardı etmemize neden olabilir. En sık yapılan yanlış ise kafiye ve redifin birbirinden ayırt edilememesidir. Redif, eklerin veya kelimelerin aynı görevle tekrar edilmesidir; kafiye ise ses benzerliğidir. İyi bir analiz için öncelikle nazım birimini belirlemeli, ardından ahenk unsurlarını sırasıyla incelemelisiniz.",
+  "sorular": [
+    {
+      "soru": "Vatan sevgisini anlatan bir şiirin ilk kıtasında 'toprağın' ve 'yaprağın' kelimeleri kullanılmıştır. Bu dizelerde yer alan '-ın' ekleri aynı görevde olduğu için redif kabul edilirken, öncesindeki ses benzerliği nasıl adlandırılır?",
+      "secenekler": {
+        "a": "Tunç kafiye",
+        "b": "Tam kafiye",
+        "c": "Yarım kafiye"
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Rediften önceki tek ses benzerliğine bakınız.",
+      "id": "s08.turkce.u02.k15.orta.1",
+      "kaynak": "YZ taslağı (kazanım: T.O.8.16)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir şair, vatan özlemini dile getirirken şiirinde dört dizeden oluşan nazım birimlerini tercih etmiştir. Şiirin her dörtlüğünün ikinci ve dördüncü dizelerinde aynı kafiye düzeni varsa, bu durumun şiirdeki temel işlevi nedir?",
+      "secenekler": {
+        "a": "Okuyucuda ritim duygusunu güçlendirmek",
+        "b": "Dize sayısını azaltmak",
+        "c": "Şiirin anlamını değiştirmek"
+      },
+      "dogru": "a",
+      "median_time_s": 50,
+      "ipucu": "Kafiye düzeni şiirin melodik yapısını etkiler.",
+      "id": "s08.turkce.u02.k15.orta.2",
+      "kaynak": "YZ taslağı (kazanım: T.O.8.16)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Aşağıdaki dizelerin hangisinde hem redif hem de zengin kafiye bir arada kullanılmıştır? 1.Dize: Dağlarında açar çiçek, 2.Dize: Yurdumun her yanı gerçek.",
+      "secenekler": {
+        "a": "Redif yoktur, kafiye 'ek' sesleridir.",
+        "b": "Redif 'ek' sesidir, kafiye 'ç' harfidir.",
+        "c": "Redif yoktur, kafiye 'eçek' sesleridir."
+      },
+      "dogru": "c",
+      "median_time_s": 60,
+      "ipucu": "Dize sonlarındaki ortak ses bloklarını heceleyerek inceleyin.",
+      "id": "s08.turkce.u02.k15.orta.3",
+      "kaynak": "YZ taslağı (kazanım: T.O.8.16)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Şiirde dize sonlarındaki ses benzerliğine ne ad verilir?",
+      "secenekler": {
+        "a": "Kafiye",
+        "b": "Redif",
+        "c": "Nazım birimi"
+      },
+      "dogru": "a",
+      "median_time_s": 20,
+      "ipucu": "Kafiyenin diğer adı uyaktır.",
+      "id": "s08.turkce.u02.k15.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: T.O.8.16)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Şiiri oluşturan her bir satıra ne denir?",
+      "secenekler": {
+        "a": "Dörtlük",
+        "b": "Dize",
+        "c": "Hece"
+      },
+      "dogru": "b",
+      "median_time_s": 15,
+      "ipucu": "Şiirin en küçük yapı taşıdır.",
+      "id": "s08.turkce.u02.k15.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: T.O.8.16)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.turkce.u02.k15",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:26:05.708481+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: T.O.8.16)",
+  "video": null
+}

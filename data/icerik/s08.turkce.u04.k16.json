@@ -1,0 +1,84 @@
+{
+  "ozet": "Söz varlığını geliştirmek, bir metindeki kelimelerin anlamlarını ve birbirleriyle kurdukları bağları çözümleyerek zihinsel sözlüğümüzü zenginleştirmektir. Örneğin, 'gözden düşmek' deyimini sadece kelime anlamıyla değil, bir kişinin saygınlığını yitirmesi anlamında kullanmak bu çözümlemenin bir parçasıdır. Yazı ve konuşmalarımızda kelimeleri seçerken metnin bağlamına ve yazarın o kelimeye yüklediği duygusal derinliğe odaklanmalıyız. Sıkça yapılan bir yanlış, kelimelerin sözlük anlamlarını ezberleyip onları her cümlede aynı şekilde kullanmaya çalışmaktır. Oysa gerçek anlam, o kelimenin cümle içindeki serüveninde gizlidir. Söz varlığımızı geliştirmek için sürekli yeni metinler okumalı ve kelimelerin farklı kullanım alanlarını keşfetmeliyiz.",
+  "sorular": [
+    {
+      "soru": "Bir destan metninde geçen 'yiğitler, kılıçlarını kuşandı' cümlesindeki 'kuşanmak' kelimesi, cümlenin bağlamına göre aşağıdaki anlamlardan hangisine en yakındır?",
+      "secenekler": {
+        "a": "Bir giysiyi giymek",
+        "b": "Bir görevi üstlenmek veya bir aracı donanmak",
+        "c": "Bir şeyin çevresini sararak onu kısıtlamak"
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Kılıç burada bir araçtır, onu takmak veya hazır hale getirmekle ilgilidir.",
+      "id": "s08.turkce.u04.k16.orta.1",
+      "kaynak": "YZ taslağı (kazanım: T.O.8.20)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir halk hikâyesinde 'O, gözü pek biri olduğu için hiç çekinmeden ileri atıldı' ifadesi geçmektedir. Bu cümledeki 'gözü pek' ifadesi yerine hangisi getirilirse metnin anlamı bozulmaz?",
+      "secenekler": {
+        "a": "Cesur",
+        "b": "Dikkatsiz",
+        "c": "Meraklı"
+      },
+      "dogru": "a",
+      "median_time_s": 35,
+      "ipucu": "Hiç çekinmeden ileri atılan biri ne tür bir özelliğe sahiptir?",
+      "id": "s08.turkce.u04.k16.orta.2",
+      "kaynak": "YZ taslağı (kazanım: T.O.8.20)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Metin çözümlemesi yaparken 'Köyde herkes onun etrafında pervane oluyordu' cümlesindeki 'pervane olmak' deyiminin yarattığı anlamı aşağıdakilerden hangisi en iyi özetler?",
+      "secenekler": {
+        "a": "Etrafında dönüp durmak",
+        "b": "Sürekli birine yardım etmeye çalışmak",
+        "c": "Birinin etrafında hayranlıkla ve hizmet etme amacıyla dolanmak"
+      },
+      "dogru": "c",
+      "median_time_s": 50,
+      "ipucu": "Pervanenin ışığın etrafında sürekli dolanma hareketini düşünerek anlamı genişletin.",
+      "id": "s08.turkce.u04.k16.orta.3",
+      "kaynak": "YZ taslağı (kazanım: T.O.8.20)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Söz varlığını geliştirmek için metin içinde geçen kelimelerin hangisine bakmak en doğru yöntemdir?",
+      "secenekler": {
+        "a": "Cümlenin bütününe",
+        "b": "Yalnızca kelimenin ilk harfine",
+        "c": "Sadece metnin başlığına"
+      },
+      "dogru": "a",
+      "median_time_s": 20,
+      "ipucu": "Kelime, cümle içinde anlam kazanır.",
+      "id": "s08.turkce.u04.k16.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: T.O.8.20)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "'Söz varlığı' terimi aşağıdakilerden hangisini ifade eder?",
+      "secenekler": {
+        "a": "Sadece günlük hayatta kullandığımız selamlaşma ifadeleri",
+        "b": "Bir kişinin bildiği, kullandığı veya anladığı tüm kelimeler bütünü",
+        "c": "Sadece ders kitaplarında yer alan teknik terimler"
+      },
+      "dogru": "b",
+      "median_time_s": 20,
+      "ipucu": "Söz varlığı, hafızamızdaki dil hazinesidir.",
+      "id": "s08.turkce.u04.k16.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: T.O.8.20)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.turkce.u04.k16",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:32:12.869437+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: T.O.8.20)",
+  "video": null
+}

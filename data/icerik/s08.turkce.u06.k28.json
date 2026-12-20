@@ -1,0 +1,84 @@
+{
+  "ozet": "Yazma sürecini değerlendirme, kaleme alınan bir metnin taslak aşamasından nihai haline ulaşana kadar geçen gelişimsel yolculuğunu gözlemlemek ve eleştirel bir bakışla geliştirmektir. Bu süreçte yazar, kelime seçimlerini, cümle yapılarını ve ana fikrin ne kadar etkili ifade edildiğini adım adım kontrol eder. Örneğin, bir gezi yazısı yazarken ilk taslağınızda sadece yerleri sıraladıysanız, değerlendirme aşamasında bu metne duyularınızı ve kişisel hislerinizi ekleyerek anlatımı zenginleştirebilirsiniz. Ancak birçok öğrenci, yazma sürecini sadece yazım hatalarını düzeltmekten ibaret sanarak içeriği ve akışı geliştirmeyi ihmal eder. Oysa gerçek bir değerlendirme, metnin okuyucu üzerinde bırakacağı etkiyi ölçmeyi ve anlatımı güçlendirmeyi gerektirir. Süreci düzenli kontrol etmek, düşüncelerinizi daha berrak bir şekilde ortaya koymanıza yardımcı olur.",
+  "sorular": [
+    {
+      "soru": "Bir öğrenci yazdığı makaleyi değerlendirirken; 'Okuyucunun konuya ilgisini çekecek daha çarpıcı bir giriş cümlesi kurabilirim ve verdiğim örneklerin ana fikri desteklediğinden emin olmalıyım' şeklinde notlar alıyor. Bu öğrencinin yaptığı çalışma hakkında ne söylenebilir?",
+      "secenekler": {
+        "a": "Sadece imla kurallarına odaklanmıştır.",
+        "b": "Metnin içeriğini ve etkileyiciliğini geliştirmeye yönelik bilinçli bir süreç yürütmektedir.",
+        "c": "Yazma sürecini sonlandırarak metni tamamen değiştirmeye karar vermiştir."
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Öğrenci, metnin içeriğini ve okuyucu üzerindeki etkisini sorguluyor.",
+      "id": "s08.turkce.u06.k28.orta.1",
+      "kaynak": "YZ taslağı (kazanım: T.Y.8.21)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir metnin ilk taslağı ile son hali arasındaki farkları inceleyen bir yazar, bazı cümlelerin anlatımı bozduğunu fark ederek bunları çıkarıyor. Bu durum yazma sürecinin hangi aşamasıyla ilgilidir?",
+      "secenekler": {
+        "a": "Yazılan metnin eleştirel gözle gözden geçirilip düzenlenmesi.",
+        "b": "Metnin konusunun tamamen değiştirilmesi.",
+        "c": "Sadece yazım hatalarının düzeltilmesi."
+      },
+      "dogru": "a",
+      "median_time_s": 40,
+      "ipucu": "İçerikteki anlatım bozukluklarını gidermek, bir değerlendirme ve düzenleme sürecidir.",
+      "id": "s08.turkce.u06.k28.orta.2",
+      "kaynak": "YZ taslağı (kazanım: T.Y.8.21)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir arkadaşınızın yazdığı hikayeyi değerlendirmeniz istendiğinde, ona sadece 'Güzel olmuş' demek yerine 'Karakterin yaşadığı korkuyu daha iyi hissettirmek için çevre betimlemelerini biraz daha detaylandırabilirsin' diyorsunuz. Bu tutumunuz yazma sürecini değerlendirme ile nasıl ilişkilidir?",
+      "secenekler": {
+        "a": "Eleştirilerinizle metnin niteliğinin artması için çözüm odaklı bir katkı sağlıyorsunuz.",
+        "b": "Arkadaşınızın yazma sürecini tamamen devralarak hikayeyi kendiniz yazmış oluyorsunuz.",
+        "c": "Arkadaşınıza metni baştan sona tekrar yazması gerektiğini söylüyorsunuz."
+      },
+      "dogru": "a",
+      "median_time_s": 50,
+      "ipucu": "Yapıcı bir öneri, yazarın süreci değerlendirmesine ve geliştirmesine yardımcı olur.",
+      "id": "s08.turkce.u06.k28.orta.3",
+      "kaynak": "YZ taslağı (kazanım: T.Y.8.21)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Yazma sürecini değerlendirmek ne anlama gelir?",
+      "secenekler": {
+        "a": "Yazılanları hiç okumadan dosyaya kaldırmak.",
+        "b": "Metni tekrar okuyup nerelerin geliştirilebileceğini düşünmek.",
+        "c": "Metni başkasına yazdırdıktan sonra kontrol etmek."
+      },
+      "dogru": "b",
+      "median_time_s": 20,
+      "ipucu": "Metnin geliştirilmesi için yapılan incelemedir.",
+      "id": "s08.turkce.u06.k28.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: T.Y.8.21)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Yazma sürecinde yapılan 'düzenleme' aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "a": "Metni hiçbir değişikliğe uğratmadan olduğu gibi bırakmak.",
+        "b": "Sadece metnin başlığını değiştirmek.",
+        "c": "Anlatımı güzelleştirmek için gerekli eklemeleri ve düzeltmeleri yapmak."
+      },
+      "dogru": "c",
+      "median_time_s": 25,
+      "ipucu": "Düzenleme, metni daha iyi bir seviyeye taşımak demektir.",
+      "id": "s08.turkce.u06.k28.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: T.Y.8.21)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.turkce.u06.k28",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:40:04.741297+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: T.Y.8.21)",
+  "video": null
+}

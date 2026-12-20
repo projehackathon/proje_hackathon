@@ -1,0 +1,84 @@
+{
+  "ozet": "Metnin derin anlamını belirlemek, yazarın satır aralarına gizlediği mesajları ve duyguları keşfetme sürecidir. Bir hikayede sadece karakterlerin neler yaptığını değil, neden o şekilde davrandıklarını sorgulayarak alt metne ulaşırız. Örneğin, yağmurda şemsiyesini bir kediye tutan bir karakterin davranışı, sadece merhameti değil, aynı zamanda empati yeteneğinin derinliğini gösterir. Sık yapılan en büyük yanlış, metni sadece yüzeydeki olay örgüsüyle sınırlı tutup yazarın asıl anlatmak istediği soyut kavramları göz ardı etmektir. Bir metni derinlemesine anlamak, kelimelerin ötesindeki niyeti ve karakterin iç dünyasındaki değişimi fark etmeyi gerektirir. İyi bir okur, satırların arasında gizlenen incelikleri bir dedektif gibi takip ederek yazarın asıl vermek istediği mesajı kendi süzgecinden geçirir.",
+  "sorular": [
+    {
+      "soru": "Bir destan kahramanının uzun bir yolculuğa çıkmadan önce kılıcını bileyip aynaya bakması tasvir edilmiştir. Bu davranış, kahramanın iç dünyasına dair hangi çıkarımı destekler?",
+      "secenekler": {
+        "a": "Sadece fiziksel bir hazırlık yapmaktadır.",
+        "b": "Mücadelesine hem zihnen hem de ruhen hazırlandığını gösterir.",
+        "c": "Kılıcının keskinliğini beğenmediğini vurgular."
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Kahramanın kendine bakışı, sadece dış görünüşle ilgili değildir.",
+      "id": "s08.turkce.u04.k13.orta.1",
+      "kaynak": "YZ taslağı (kazanım: T.O.8.7)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir hikayede yaşlı bir balıkçının, fırtınalı gecelerde denize değil de hep gökyüzündeki bir yıldıza baktığı anlatılır. Balıkçının bu davranışı neyi simgeliyor olabilir?",
+      "secenekler": {
+        "a": "Denizde balık kalmadığını düşünmektedir.",
+        "b": "Gelecek planlarını hava durumuna göre yapmaktadır.",
+        "c": "Umutlarını ve geçmişe olan özlemini denizin ötesinde aradığını gösterir."
+      },
+      "dogru": "c",
+      "median_time_s": 50,
+      "ipucu": "Yıldızlar genellikle umut ve yol göstericilikle ilişkilendirilir.",
+      "id": "s08.turkce.u04.k13.orta.2",
+      "kaynak": "YZ taslağı (kazanım: T.O.8.7)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Destanlarda sıkça görülen 'gökten inen ışık' imgesi, kahramanın kaderi için ne anlama gelir?",
+      "secenekler": {
+        "a": "Doğaüstü bir güç tarafından seçildiğini ve kutsandığını gösterir.",
+        "b": "Sadece o gün havanın güneşli olduğunu anlatır.",
+        "c": "Kahramanın sadece bir savaşçı olduğunu kanıtlar."
+      },
+      "dogru": "a",
+      "median_time_s": 40,
+      "ipucu": "Destanlardaki doğaüstü olaylar genellikle kahramanın vasfını belirler.",
+      "id": "s08.turkce.u04.k13.orta.3",
+      "kaynak": "YZ taslağı (kazanım: T.O.8.7)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Bir hikayede 'derin anlam' nedir?",
+      "secenekler": {
+        "a": "Metindeki kelimelerin sözlük anlamıdır.",
+        "b": "Satır aralarında verilen gizli mesaj ve duygulardır.",
+        "c": "Sadece hikayenin kaç sayfadan oluştuğudur."
+      },
+      "dogru": "b",
+      "median_time_s": 20,
+      "ipucu": "Derin anlam gözle görülenden fazlasıdır.",
+      "id": "s08.turkce.u04.k13.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: T.O.8.7)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Metindeki yan anlamları ve derin mesajları bulma sürecine ne denir?",
+      "secenekler": {
+        "a": "Yüzeysel okuma",
+        "b": "Anlamsal çıkarım",
+        "c": "Sadece hız okuması"
+      },
+      "dogru": "b",
+      "median_time_s": 20,
+      "ipucu": "Cümlelerden sonuç çıkarma işlemine odaklan.",
+      "id": "s08.turkce.u04.k13.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: T.O.8.7)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.turkce.u04.k13",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:32:05.149721+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: T.O.8.7)",
+  "video": null
+}

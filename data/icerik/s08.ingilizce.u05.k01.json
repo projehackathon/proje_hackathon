@@ -1,0 +1,84 @@
+{
+  "ozet": "Şehir ve mahalle hayatı, sosyal imkanların çeşitliliği ve yaşam tarzı tercihleri etrafında şekillenir. Şehirler, iş olanakları ve kültürel etkinlikler açısından zengindir ancak gürültülü ve kalabalık olabilir. Kırsal bölgeler ise daha huzurlu ve doğal bir yaşam sunarken sosyal imkanlar daha kısıtlıdır. Örneğin, arkadaşlarınızla bir basketbol maçına gitmek şehir hayatının sosyal bir parçasıyken, kırsalda doğa yürüyüşü yapmak daha yaygındır. İngilizce dinleme metinlerini çalışırken sadece anahtar kelimelere odaklanmak yerine, konuşmacının tercihleri ifade ederken kullandığı sıfatları da takip etmelisiniz. En yaygın yapılan hata, bir ortamın hem avantajlarını hem de dezavantajlarını aynı anda düşünmeden sadece tek bir özelliğine göre karar vermektir. Dinleme öncesinde konunun nerede geçtiğini ve hangi sosyal etkinliklerden bahsedildiğini tahmin etmek, anlama becerinizi büyük ölçüde artıracaktır.",
+  "sorular": [
+    {
+      "soru": "Ayşe, şehirde yaşamayı seviyor çünkü her hafta sonu farklı bir spor etkinliğine katılabiliyor. Ancak arkadaşı Mehmet, kırsalın sessizliğini tercih ediyor. Mehmet'in şehirden kaçma sebebi aşağıdakilerden hangisi olabilir?",
+      "secenekler": {
+        "a": "Sosyal etkinliklerin azlığı",
+        "b": "Şehrin çok kalabalık ve gürültülü olması",
+        "c": "Kırsalda daha fazla iş imkanı bulunması"
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Mehmet sessizliği seviyorsa, şehrin hangi özelliğinden rahatsız olur?",
+      "id": "s08.ingilizce.u05.k01.orta.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.5.L1)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir turist rehberi şehirdeki yaşamı anlatırken 'Müzeler ve stadyumlar çok yakın ama trafik sorunu bazen can sıkıcı' diyor. Bu ifadeye göre turist ne beklemelidir?",
+      "secenekler": {
+        "a": "Kültürel aktivitelere kolay erişim ama ulaşım güçlüğü",
+        "b": "Doğa içinde huzurlu ve sessiz bir tatil",
+        "c": "Sadece spor etkinliklerine dayalı bir program"
+      },
+      "dogru": "a",
+      "median_time_s": 50,
+      "ipucu": "Yakınlık avantaj, trafik ise bir zorluktur.",
+      "id": "s08.ingilizce.u05.k01.orta.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.5.L1)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir arkadaşınız 'Kırsalda yaşamak daha ekonomik ve temiz ama sosyal imkanlar çok az' diyor. Bu arkadaşınızın tercihi için hangisi söylenebilir?",
+      "secenekler": {
+        "a": "Sosyal etkinliklerin çokluğu onun önceliğidir.",
+        "b": "Şehirdeki pahalılıktan ve hava kirliliğinden kaçınmak istiyor.",
+        "c": "Sadece yeni arkadaşlar edinmek için şehre taşınmak istiyor."
+      },
+      "dogru": "b",
+      "median_time_s": 55,
+      "ipucu": "Ekonomik ve temiz olması onun neden kırsalı seçtiğini açıklar.",
+      "id": "s08.ingilizce.u05.k01.orta.3",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.5.L1)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Şehir hayatının bir dezavantajı (kötü özelliği) aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "a": "Trafik sıkışıklığı",
+        "b": "Sinemaların çokluğu",
+        "c": "Arkadaşlarla buluşma imkanı"
+      },
+      "dogru": "a",
+      "median_time_s": 20,
+      "ipucu": "Hangisi şehirde yaşayan birini rahatsız edebilir?",
+      "id": "s08.ingilizce.u05.k01.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.5.L1)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Aşağıdakilerden hangisi genellikle kırsal bir bölgede yapılan sosyal bir etkinliktir?",
+      "secenekler": {
+        "a": "Alışveriş merkezine gitmek",
+        "b": "Doğa yürüyüşü yapmak",
+        "c": "Büyük bir konsere gitmek"
+      },
+      "dogru": "b",
+      "median_time_s": 20,
+      "ipucu": "Kırsal alanlar doğa ile iç içedir.",
+      "id": "s08.ingilizce.u05.k01.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.5.L1)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.ingilizce.u05.k01",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:01:09.079821+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: ENG.8.5.L1)",
+  "video": null
+}

@@ -1,0 +1,84 @@
+{
+  "ozet": "Doğa yaşamı ve küresel sorunlar, çevremizi ve dünyamızı korumak için anlamamız gereken temel kavramlardır. Doğal afetler, hem hayvanların yaşam alanlarına hem de insanların günlük hayatına ciddi zararlar veren olaylardır. Örneğin, büyük bir orman yangını hem yaban hayatını yok eder hem de havanın kalitesini düşürerek herkesin sağlığını etkiler. Yazılarımızda bu konuları ele alırken, sadece olayları listelemek yerine, neden ve sonuç ilişkisi kurarak çözüm önerileri sunmalıyız. Sık yapılan bir yanlış ise, sadece felaketlerin büyüklüğüne odaklanıp bireysel olarak neler yapabileceğimiz kısmını ihmal etmektir. Etkili bir iletişim kurmak için afetlerin hem canlılara hem de çevremize verdiği zararı bütüncül bir bakış açısıyla anlatmalıyız.",
+  "sorular": [
+    {
+      "soru": "Bir haber bülteni hazırlıyorsun ve orman yangınlarının etkilerini özetleyeceksin. Hangi cümle hem canlıları hem de çevreyi koruma bilincini en iyi yansıtır?",
+      "secenekler": {
+        "a": "Orman yangınları binalara zarar verip insanları üzebilir.",
+        "b": "Yangınlar hayvanların yuvalarını yok ederek ekosistemi bozar ve ormanların temiz hava sağlama kapasitesini azaltır.",
+        "c": "Sadece ağaçlar yanar, bu yüzden insanlar için çok önemli bir durum değildir."
+      },
+      "dogru": "b",
+      "median_time_s": 60,
+      "ipucu": "Cümle hem hayvanlara hem de doğal işleyişe (ekosistem) vurgu yapmalıdır.",
+      "id": "s08.ingilizce.u07.k17.orta.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.7.W6)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Küresel ısınma sonucu yükselen deniz seviyeleri sahil şehirlerini nasıl etkiler? Bir doğal afet senaryosu oluştururken bu durumu nasıl ifade edersin?",
+      "secenekler": {
+        "a": "Deniz suyu yükseldiğinde sahil kasabalarındaki insanlar evlerini terk etmek zorunda kalır ve birçok canlı türü zarar görür.",
+        "b": "Deniz seviyesinin artması sahil şehirlerinde sadece ulaşımı biraz yavaşlatır.",
+        "c": "Yükselen sular sahil şehirlerini daha eğlenceli hale getirir."
+      },
+      "dogru": "a",
+      "median_time_s": 50,
+      "ipucu": "Deniz seviyesi artışının hem insanlar hem de yaşam alanları üzerindeki olumsuz etkisini hatırla.",
+      "id": "s08.ingilizce.u07.k17.orta.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.7.W6)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Depremlerin insanlar ve doğa üzerindeki etkisini anlatan bir yazı yazıyorsun. Hangi ifade yazının mantıksal bütünlüğünü tamamlar?",
+      "secenekler": {
+        "a": "Depremler sadece binaları yıkar, doğal yaşama hiçbir etkisi yoktur.",
+        "b": "Depremler doğanın bir parçasıdır ancak hazırlıksız olunduğunda hem insan yaşamını hem de yerel coğrafyayı ciddi şekilde tahrip eder.",
+        "c": "İnsanlar depremlerden korunmak için sadece dua etmelidir."
+      },
+      "dogru": "b",
+      "median_time_s": 55,
+      "ipucu": "Depremin hem insanlara hem de çevreye verdiği zararı tarafsız ve açıklayıcı bir dille ifade eden şıkkı seç.",
+      "id": "s08.ingilizce.u07.k17.orta.3",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.7.W6)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Aşağıdakilerden hangisi bir 'doğal afet' (natural disaster) örneğidir?",
+      "secenekler": {
+        "a": "Kitap okumak",
+        "b": "Deprem",
+        "c": "Bisiklet sürmek"
+      },
+      "dogru": "b",
+      "median_time_s": 15,
+      "ipucu": "Doğada kendiliğinden meydana gelen yıkıcı olayı bul.",
+      "id": "s08.ingilizce.u07.k17.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.7.W6)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Orman yangınları sonucunda en çok hangi canlı grubu doğrudan zarar görür?",
+      "secenekler": {
+        "a": "Deniz balıkları",
+        "b": "Ormanda yaşayan hayvanlar",
+        "c": "Şehirdeki evcil kediler"
+      },
+      "dogru": "b",
+      "median_time_s": 20,
+      "ipucu": "Yangının meydana geldiği yaşam alanını düşün.",
+      "id": "s08.ingilizce.u07.k17.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.7.W6)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.ingilizce.u07.k17",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:08:04.563682+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: ENG.8.7.W6)",
+  "video": null
+}

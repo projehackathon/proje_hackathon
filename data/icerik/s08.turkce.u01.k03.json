@@ -1,0 +1,84 @@
+{
+  "ozet": "Dinlediğinin veya izlediğinin yüzey anlamını belirlemek, söylenenleri veya gösterilenleri hiçbir ek yorum katmadan, olduğu gibi anlama sürecidir. Temel kavram, cümlenin veya görselin bizlere doğrudan verdiği apaçık bilgidir; yani satır aralarına girmeden, doğrudan işitilenin veya görülenin kendisine odaklanmaktır. Örneğin, bir haber bülteninde 'Yarın hava yağmurlu olacak' denildiğinde, bunun yüzey anlamı sadece yarın yağmur yağacağı bilgisidir. Buradan 'hadi dışarı çıkalım' veya 'yarın kesin evde kalmalıyım' gibi bir sonuç çıkarmak yorumdur, yüzey anlam değildir. En sık yapılan yanlış ise dinlenilen metnin altına gizli anlamlar, duygular veya farklı niyetler arayarak temel bilgiyi göz ardı etmektir. Metinlerin veya konuşmaların ana fikrini aramadan önce mutlaka, konuşmacının kelimelerle doğrudan neyi ifade ettiğini net bir şekilde kavramalıyız. Böylece, yanlış anlaşılmaları önleyerek iletişimin temelini sağlam bir şekilde atmış oluruz.",
+  "sorular": [
+    {
+      "soru": "Bir okul duyurusunda 'Okul kütüphanesi tadilat nedeniyle iki gün kapalı kalacaktır.' ifadesi kullanılmıştır. Bu cümleyi dinleyen bir öğrencinin yüzey anlam olarak ulaştığı kesin yargı hangisidir?",
+      "secenekler": {
+        "a": "Okul idaresi kütüphaneyi kapatmaktan memnun değildir.",
+        "b": "Kütüphaneye iki gün boyunca giriş yapılamayacaktır.",
+        "c": "Okul yönetimi öğrencilerin kitap okumasını istememektedir."
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Cümlenin doğrudan verdiği bilgiye odaklan, yorum yapma.",
+      "id": "s08.turkce.u01.k03.orta.1",
+      "kaynak": "YZ taslağı (kazanım: T.D.8.5)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Haber bülteninde sunucu 'Bu akşam saat 20.00'de dijital okuryazarlık semineri gerçekleşecektir.' bilgisini paylaşıyor. Bu cümleden hareketle aşağıdakilerden hangisi doğrudan verilmiş bir bilgidir?",
+      "secenekler": {
+        "a": "Seminer çok eğitici ve keyifli geçecektir.",
+        "b": "Seminere katılan herkes dijital yetkinlik kazanacaktır.",
+        "c": "Etkinliğin başlama saati 20.00 olarak belirlenmiştir."
+      },
+      "dogru": "c",
+      "median_time_s": 50,
+      "ipucu": "Sadece cümlede geçen zaman ve konu bilgisini dikkate al.",
+      "id": "s08.turkce.u01.k03.orta.2",
+      "kaynak": "YZ taslağı (kazanım: T.D.8.5)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Arkadaşı Ahmet'e 'Yarınki basketbol antrenmanına spor ayakkabını getir.' diyen bir öğrencinin cümlesinin yüzey anlamı nedir?",
+      "secenekler": {
+        "a": "Ahmet'in ayakkabıları eski olduğu için onları değiştirmesi gerekir.",
+        "b": "Antrenman için Ahmet'in yanında spor ayakkabısı bulunmalıdır.",
+        "c": "Antrenmana katılmak için en iyi ekipman spor ayakkabısıdır."
+      },
+      "dogru": "b",
+      "median_time_s": 40,
+      "ipucu": "Cümledeki net talimatın ne olduğuna bak.",
+      "id": "s08.turkce.u01.k03.orta.3",
+      "kaynak": "YZ taslağı (kazanım: T.D.8.5)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Bir öğretmen 'Sınav kağıtlarınızı yarın getirin.' dediğinde, öğretmenin istediği temel eylem nedir?",
+      "secenekler": {
+        "a": "Kağıtların yarın teslim edilmesi",
+        "b": "Öğrencilerin sınavdan iyi not alması",
+        "c": "Sınavların zor olduğunun itiraf edilmesi"
+      },
+      "dogru": "a",
+      "median_time_s": 25,
+      "ipucu": "Öğretmen doğrudan ne yapmanızı söylemiş?",
+      "id": "s08.turkce.u01.k03.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: T.D.8.5)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Televizyon reklamında 'Bu ürün yüzde yirmi indirimle satılmaktadır.' deniliyor. Bu cümlenin yüzey anlamı nedir?",
+      "secenekler": {
+        "a": "Ürünün kalitesi oldukça yüksektir.",
+        "b": "Ürün fiyatında bir azalma yapılmıştır.",
+        "c": "Ürün herkes tarafından çok sevilmektedir."
+      },
+      "dogru": "b",
+      "median_time_s": 30,
+      "ipucu": "İndirim ifadesinin ne anlama geldiğini düşün.",
+      "id": "s08.turkce.u01.k03.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: T.D.8.5)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.turkce.u01.k03",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:21:18.161402+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: T.D.8.5)",
+  "video": null
+}

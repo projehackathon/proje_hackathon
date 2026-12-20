@@ -1,0 +1,84 @@
+{
+  "ozet": "Ergonomi, ürünlerin insan vücudunun özelliklerine, hareket kabiliyetine ve konforuna uygun şekilde tasarlanmasıdır. İyi bir tasarım, kullanıcının fiziksel sağlığını korurken verimliliğini de en üst düzeye çıkarmayı hedefler. Örneğin, uzun süre ders çalışılan bir masanın yüksekliği, çocuğun boyuna ve oturma postürüne göre ayarlanabilmelidir. Ancak sadece dış görünüşü güzel olan bir eşyanın her zaman ergonomik olduğunu düşünmek büyük bir yanılgıdır. Ergonomik olmayan ürünler uzun vadede duruş bozukluklarına ve erken yorgunluk hissetmemize neden olabilir. Bu nedenle bir ürünü incelerken sadece estetiğine değil, vücudumuzla nasıl bir etkileşim kurduğuna dikkat etmeliyiz.",
+  "sorular": [
+    {
+      "soru": "Bir mobilya tasarımcısı, ilkokul öğrencileri için bir çalışma masası tasarlamaktadır. Tasarımcının dikkate alması gereken en temel ergonomik kriter aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "a": "Masayı estetik açıdan en çok dikkat çeken renklere boyamak",
+        "b": "Oturma yüksekliğini ve masa yüzeyini çocukların ortalama boyuna uygun ölçüde esnek yapmak",
+        "c": "Masayı mümkün olan en ucuz ve kolay bulunan malzemeden üretmek"
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Ürün kime hitap ediyorsa, onun fiziksel ihtiyaçları önceliklidir.",
+      "id": "s08.teknoloji.u04.k02.orta.1",
+      "kaynak": "YZ taslağı (kazanım: TT.8.4.2)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Yeni bir okul çantası tasarlanırken çantanın askılarının geniş ve yumuşak pedli olması istenmiştir. Bu tasarım değişikliğinin temel amacı nedir?",
+      "secenekler": {
+        "a": "Çantanın daha fazla ağırlık taşıyabilmesini sağlamak",
+        "b": "Omuzlara binen baskıyı geniş bir alana yayarak vücut sağlığını korumak",
+        "c": "Çantanın dışarıdan daha şık ve dikkat çekici görünmesini sağlamak"
+      },
+      "dogru": "b",
+      "median_time_s": 40,
+      "ipucu": "Ergonomi, basıncı azaltarak rahatlık sağlamayı hedefler.",
+      "id": "s08.teknoloji.u04.k02.orta.2",
+      "kaynak": "YZ taslağı (kazanım: TT.8.4.2)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir bilgisayar faresi kullanan kullanıcının, uzun süreli çalışma sonrası el bileğinde ağrı hissetmesi, ürünle ilgili hangi tasarım problemini gösterir?",
+      "secenekler": {
+        "a": "Ürünün tuşlarının çok sert olması",
+        "b": "Ürünün elin doğal kavrama pozisyonuyla uyumsuz bir yapıda olması",
+        "c": "Ürünün kablo uzunluğunun kısa kalması"
+      },
+      "dogru": "b",
+      "median_time_s": 50,
+      "ipucu": "Kullanılan nesne elin anatomisine uymuyorsa, uzun vadede rahatsızlık verir.",
+      "id": "s08.teknoloji.u04.k02.orta.3",
+      "kaynak": "YZ taslağı (kazanım: TT.8.4.2)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Ürünlerin insan vücudunun özelliklerine ve kullanım kolaylığına uygun olarak tasarlanması disiplinine ne ad verilir?",
+      "secenekler": {
+        "a": "Ergonomi",
+        "b": "Estetik",
+        "c": "Ekonomi"
+      },
+      "dogru": "a",
+      "median_time_s": 20,
+      "ipucu": "Konumuz olan temel kavramdır.",
+      "id": "s08.teknoloji.u04.k02.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: TT.8.4.2)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Aşağıdakilerden hangisi bir ürünün ergonomik olduğunu gösteren bir özelliktir?",
+      "secenekler": {
+        "a": "Sadece çok pahalı malzemelerden yapılmış olması",
+        "b": "Kullanıcının vücudunu yormadan rahatça kullanılabilmesi",
+        "c": "Çok hızlı bir şekilde modasının geçmesi"
+      },
+      "dogru": "b",
+      "median_time_s": 25,
+      "ipucu": "Ergonomi, konfor ve sağlığı temsil eder.",
+      "id": "s08.teknoloji.u04.k02.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: TT.8.4.2)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.teknoloji.u04.k02",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:20:12.055067+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: TT.8.4.2)",
+  "video": null
+}

@@ -1,0 +1,84 @@
+{
+  "ozet": "Vatan sevgisi gibi derin duyguları ifade ederken kullanılan kelimelerin çeşitliliği, anlatımın gücünü doğrudan belirler. Söz varlığını zenginleştirmek, sadece günlük dildeki sözcükleri değil, aynı zamanda deyimler, eş anlamlılar ve edebi ifadeleri metne yerleştirmektir. Örneğin, 'Vatanı çok seviyorum' demek yerine 'Vatanım için canımı siper etmeye hazırım' ifadesini seçmek, cümlenin yarattığı etkiyi kuvvetlendirir. Ancak birçok öğrenci aynı kelimeleri tekrar ederek anlatımı kısır döngüye sokma hatasına düşmektedir. Farklı kelimeler kullanmak, yazarın duygu dünyasını okuyucuya çok daha berrak yansıtır. Etkili bir yazar, kelime dağarcığını sürekli geniş tutarak duygularını en isabetli şekilde aktarır. Yazılarınızda betimlemelere yer vererek bu zenginliği somutlaştırabilirsiniz.",
+  "sorular": [
+    {
+      "soru": "Bir öğrenci vatan sevgisini anlattığı yazısında 'Vatanımız çok güzel olduğu için onu korumalıyız.' cümlesini kullanmıştır. Bu cümleyi söz varlığını zenginleştirerek, daha etkileyici bir hale getirmek isteyen öğrenci aşağıdakilerden hangisini kullanmalıdır?",
+      "secenekler": {
+        "a": "Vatanımızın eşsiz güzelliğini muhafaza etmek, hepimizin kutsal vazifesidir.",
+        "b": "Güzel olan vatanımızı korumak bizim görevimizdir.",
+        "c": "Vatanımız güzel olduğu için ona dikkat etmemiz gerekir."
+      },
+      "dogru": "a",
+      "median_time_s": 45,
+      "ipucu": "Cümledeki 'çok güzel' ifadesi yerine daha edebi ve güçlü bir sıfat, 'korumalıyız' yerine ise 'vazife' kelimesiyle desteklenmiş bir yapı arayın.",
+      "id": "s08.turkce.u02.k27.orta.1",
+      "kaynak": "YZ taslağı (kazanım: T.Y.8.16)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Hangi seçenek, 'Vatanı uğruna büyük fedakarlıklar yaptı.' cümlesindeki 'büyük fedakarlıklar' ifadesinin yerini tutabilecek daha zengin ve betimleyici bir anlatım sunar?",
+      "secenekler": {
+        "a": "Vatanı için elinden gelenin en iyisini yapmaya çalıştı.",
+        "b": "Vatanı uğruna canını dişine takarak destansı mücadeleler verdi.",
+        "c": "Vatanı için çok uğraştı ve emek harcadı."
+      },
+      "dogru": "b",
+      "median_time_s": 50,
+      "ipucu": "Deyimler ve vurgulu ifadeler, metindeki betimleme gücünü artırarak anlatımı daha canlı kılar.",
+      "id": "s08.turkce.u02.k27.orta.2",
+      "kaynak": "YZ taslağı (kazanım: T.Y.8.16)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "'Bu vatan toprakları ecdadımızın emanetidir.' cümlesini genişletmek isteyen bir yazar, hangi seçeneği ekleyerek anlatımı sözcük çeşitliliği açısından daha üst seviyeye taşır?",
+      "secenekler": {
+        "a": "Bu kutsal topraklar, bizlere atalarımızdan kalan paha biçilmez bir emanettir.",
+        "b": "Ecdadımız bu toprakları bize bıraktı, biz de iyi bakmalıyız.",
+        "c": "Topraklarımız çok kıymetlidir çünkü geçmişten bize kalmıştır."
+      },
+      "dogru": "a",
+      "median_time_s": 40,
+      "ipucu": "Sıfatları zenginleştirerek (kutsal, paha biçilmez) cümlenin değerini artırın.",
+      "id": "s08.turkce.u02.k27.orta.3",
+      "kaynak": "YZ taslağı (kazanım: T.Y.8.16)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Aşağıdakilerden hangisi söz varlığını zenginleştiren, bir duygunun daha etkili anlatılmasını sağlayan bir unsurdur?",
+      "secenekler": {
+        "a": "Sadece günlük hayatta kullanılan kelimelerle yazmak.",
+        "b": "Deyimler ve eş anlamlı kelimelerden yararlanmak.",
+        "c": "Sürekli aynı kelimeleri tekrar etmek."
+      },
+      "dogru": "b",
+      "median_time_s": 20,
+      "ipucu": "Anlatımı çeşitlendirmek, daha fazla kelime seçeneği kullanmak demektir.",
+      "id": "s08.turkce.u02.k27.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: T.Y.8.16)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "'Vatan' kelimesi yerine kullanılabilecek, anlamca yakın olan ifade aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "a": "Yurt",
+        "b": "Ev",
+        "c": "Sokak"
+      },
+      "dogru": "a",
+      "median_time_s": 15,
+      "ipucu": "Vatan kelimesinin eş anlamlısını düşünün.",
+      "id": "s08.turkce.u02.k27.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: T.Y.8.16)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.turkce.u02.k27",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:27:13.016166+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: T.Y.8.16)",
+  "video": null
+}

@@ -1,0 +1,84 @@
+{
+  "ozet": "Vatan sevgisi, bir insanın üzerinde yaşadığı, kültürünü ve hatıralarını taşıyan topraklara duyduğu bağlılık ve sorumluluk duygusudur. Bu kavram, sadece o toprak parçasını sevmek değil, aynı zamanda onun gelişimine katkıda bulunmak ve değerlerini yaşatmak anlamına gelir. Örneğin, bir öğrencinin okulunu temiz tutması ve başarısıyla ülkesini gururlandırması, soyut vatan sevgisinin somut bir davranışa dönüşmüş halidir. Metinlerdeki derin anlamı kavramak için yazarın kelimelerle çizdiği resmin ötesine geçerek hissettirmek istediği örtük mesajı bulmamız gerekir. Okuduğumuz bir şiirde vatan bir çınara benzetiliyorsa, bunun köklü bir geçmişi ve koruyucu bir yapıyı ifade ettiğini anlamalıyız. Sık yapılan bir yanlış, metinlerin sadece yüzeysel ifadelerine odaklanıp yazarın neden bu imgeleri seçtiğini sorgulamadan metni geçmektir.",
+  "sorular": [
+    {
+      "soru": "Bir şairin 'Vatan, bağrında nice kahramanlar uyutan bir ana kucağıdır' ifadesinden yola çıkarak, vatan sevgisinin temelinde yatan çıkarım hangisidir?",
+      "secenekler": {
+        "a": "Vatanın sadece fiziksel bir arazi olması.",
+        "b": "Vatanın geçmişten gelen yaşanmışlıkları koruyan bir sığınak olması.",
+        "c": "Vatanın sadece askerlerin korunması gereken bir kale olması."
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Ana kucağı ifadesi, güven ve şefkat kavramlarını çağrıştırır.",
+      "id": "s08.turkce.u02.k14.orta.1",
+      "kaynak": "YZ taslağı (kazanım: T.O.8.8)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Yazarın 'Geleceğe taşımadığımız her bir değer, vatanın hafızasından silinen bir yaprak gibidir' cümlesiyle vurgulamak istediği ana fikir nedir?",
+      "secenekler": {
+        "a": "Vatan sevgisinin kültürel mirası korumakla doğrudan bağlantılı olması.",
+        "b": "Sonbahar mevsiminin doğa ve vatan üzerindeki etkileri.",
+        "c": "Doğa sevgisinin vatan sevgisinden daha önemli olduğu."
+      },
+      "dogru": "a",
+      "median_time_s": 50,
+      "ipucu": "Hafıza ve değerler, kültürel birikimi simgeler.",
+      "id": "s08.turkce.u02.k14.orta.2",
+      "kaynak": "YZ taslağı (kazanım: T.O.8.8)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir metinde 'Vatanı sevmek, onun yarınını bugünden daha parlak kılmak için ter dökmektir' deniliyorsa, yazar vatan sevgisi konusunda nasıl bir sorumluluk tanımlamıştır?",
+      "secenekler": {
+        "a": "Vatanı korumak için fiziksel güç kullanma gerekliliği.",
+        "b": "Vatan sevgisinin sadece geçmişte yapılanlarla sınırlı olduğu.",
+        "c": "Vatan sevgisinin geleceği inşa etme çabasıyla anlam kazanması."
+      },
+      "dogru": "c",
+      "median_time_s": 40,
+      "ipucu": "Cümledeki yarın ve bugün vurgusuna dikkat ediniz.",
+      "id": "s08.turkce.u02.k14.orta.3",
+      "kaynak": "YZ taslağı (kazanım: T.O.8.8)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Vatan sevgisi kavramı Türkçede hangi kelime ile ifade edilen bir aidiyet duygusudur?",
+      "secenekler": {
+        "a": "Yurt",
+        "b": "Misafir",
+        "c": "Yolculuk"
+      },
+      "dogru": "a",
+      "median_time_s": 15,
+      "ipucu": "Yaşadığımız toprak parçası için 'yurttaş' kelimesi kullanılır.",
+      "id": "s08.turkce.u02.k14.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: T.O.8.8)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Bir metinde vatan sevgisinden bahseden yazar, hangi duygu üzerinde yoğunlaşmış olabilir?",
+      "secenekler": {
+        "a": "Bağlılık ve sadakat",
+        "b": "Korku ve endişe",
+        "c": "Bencillik ve hırs"
+      },
+      "dogru": "a",
+      "median_time_s": 20,
+      "ipucu": "Sevgiyi anlatan bir metin hangi olumlu duyguyu barındırır?",
+      "id": "s08.turkce.u02.k14.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: T.O.8.8)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.turkce.u02.k14",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:26:04.537069+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: T.O.8.8)",
+  "video": null
+}

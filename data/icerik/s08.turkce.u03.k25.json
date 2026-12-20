@@ -1,0 +1,84 @@
+{
+  "ozet": "Yazıda çoklu ortam ögeleri kullanmak, metni sadece düz yazılardan kurtarıp görsel, işitsel veya etkileşimli içeriklerle zenginleştirmektir. Bu yöntem, okuyucunun konuyu daha hızlı kavramasına ve bilgiyi görsel olarak hafızasında tutmasına yardımcı olur. Örneğin, iklim değişikliği üzerine bir makale yazarken, sadece küresel ısınmayı anlatmak yerine eriyen buzulların fotoğrafını veya konuyla ilgili kısa bir bilgilendirici videoyu metne eklemek okuma deneyimini güçlendirir. Çoklu ortam ögeleri, metnin ana fikrini desteklemeli ve okuyucunun dikkatini dağıtmamalıdır. En sık yapılan yanlış ise, yazının akışıyla hiçbir ilgisi olmayan, yalnızca görsel bir kalabalık yaratan görselleri içeriğe rastgele yerleştirmektir. Unutmayın ki görsel unsurlar, metnin tamamlayıcısı olmalı, asıl içeriğin önüne geçmemelidir.",
+  "sorular": [
+    {
+      "soru": "Bir öğrenci 'Akdeniz'in Biyoçeşitliliği' konulu yazısına, sadece metin üzerinde vurgu yapmak amacıyla bir grafik eklemek istiyor. Ancak grafik, yazıda bahsedilen balık türlerinin isimlerini içermiyor ve sadece genel bir su altı fotoğrafı. Bu durumda öğrencinin yaptığı en büyük eksiklik nedir?",
+      "secenekler": {
+        "a": "Grafiğin estetik değerinin düşük olması",
+        "b": "Görselin içerikle doğrudan ve işlevsel bir bağ kuramaması",
+        "c": "Yazıda çok fazla metin olması"
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Görsel, yazıda bahsedilen spesifik bilgiyi destekliyor mu yoksa sadece süs mü?",
+      "id": "s08.turkce.u03.k25.orta.1",
+      "kaynak": "YZ taslağı (kazanım: T.Y.8.4)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Yazı hazırlarken bir internet sitesinden alınan QR kodun, okuyucuyu konuyla ilgili daha detaylı bir etkileşimli oyuna yönlendirmesi hangi amaçla açıklanabilir?",
+      "secenekler": {
+        "a": "Yazının dijital etkileşim düzeyini artırmak",
+        "b": "Sadece yazının görsel boşluklarını doldurmak",
+        "c": "Okuyucunun metni okumasını engellemek"
+      },
+      "dogru": "a",
+      "median_time_s": 40,
+      "ipucu": "QR kod okuyucuya ne tür bir deneyim sunmaktadır?",
+      "id": "s08.turkce.u03.k25.orta.2",
+      "kaynak": "YZ taslağı (kazanım: T.Y.8.4)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir doğa blogu yazarı, 'Ormanların Faydaları' başlıklı yazısında metnin bir kısmına, ağaçların fotosentez sürecini gösteren kısa bir animasyon bağlantısı eklemiştir. Yazarın bu tutumu için ne söylenebilir?",
+      "secenekler": {
+        "a": "Çoklu ortam ögesi kullanarak metnin öğreticiliğini desteklemiştir",
+        "b": "Görsel ögeleri gereksiz yere kullanarak metni uzatmıştır",
+        "c": "Sadece teknik bir hata yaparak animasyonu yanlış yerleştirmiştir"
+      },
+      "dogru": "a",
+      "median_time_s": 35,
+      "ipucu": "Animasyon, yazılan konunun işleyişini göstermek için iyi bir araç mı?",
+      "id": "s08.turkce.u03.k25.orta.3",
+      "kaynak": "YZ taslağı (kazanım: T.Y.8.4)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Aşağıdakilerden hangisi bir yazıya eklenebilecek 'çoklu ortam' ögelerinden biridir?",
+      "secenekler": {
+        "a": "Yazı tipi boyutu",
+        "b": "Konuyla ilgili bir video",
+        "c": "Sayfa kenar boşlukları"
+      },
+      "dogru": "b",
+      "median_time_s": 20,
+      "ipucu": "Görsel veya işitsel bir öge arayınız.",
+      "id": "s08.turkce.u03.k25.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: T.Y.8.4)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Yazımızda görsel kullanmanın temel amacı aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "a": "Metni daha okunmaz hale getirmek",
+        "b": "Anlatılanları somutlaştırarak anlatımı güçlendirmek",
+        "c": "Sadece sayfa düzenini süslemek"
+      },
+      "dogru": "b",
+      "median_time_s": 20,
+      "ipucu": "Görseller anlatımı nasıl etkiler?",
+      "id": "s08.turkce.u03.k25.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: T.Y.8.4)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.turkce.u03.k25",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:30:04.612977+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: T.Y.8.4)",
+  "video": null
+}

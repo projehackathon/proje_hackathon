@@ -1,0 +1,84 @@
+{
+  "ozet": "Bağlantı ifadeleri, cümleler arasında mantıksal bir köprü kurarak düşüncelerin daha anlaşılır ve akıcı olmasını sağlayan kelime gruplarıdır. Örneğin, 'Dışarı çıkmak istiyordum; ne var ki hava çok yağmurluydu' cümlesinde 'ne var ki' ifadesi, bir önceki yargıyla çelişen bir durumu bildirmek için kullanılır. Bu ifadeler sayesinde fikirlerimizi pekiştirebilir, karşılaştırabilir veya sonuç bildirebiliriz. Ancak en sık yapılan hata, anlam akışına uygun olmayan bağlantı ifadelerini rastgele seçmektir. Örneğin, olumlu bir durumdan bahsederken 'maalesef' veya 'buna rağmen' demek anlatımı bozar. Doğru bağlantı ifadesini seçmek, bir yapbozun parçalarını yerine koymak gibidir ve iletişimi güçlendirir.",
+  "sorular": [
+    {
+      "soru": "Okula gitmek için erkenden uyandım. ----, otobüsü kaçırdığım için derse biraz geç kaldım. Cümlesinde boş bırakılan yere aşağıdakilerden hangisi gelmelidir?",
+      "secenekler": {
+        "a": "Ayrıca",
+        "b": "Buna rağmen",
+        "c": "Üstelik"
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Cümlede bir olumlu durumdan sonra olumsuz bir sonuca geçiş yapılmıştır.",
+      "id": "s08.turkce.u01.k25.orta.1",
+      "kaynak": "YZ taslağı (kazanım: T.K.8.24)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Ders çalışırken müzik dinlemeyi severim. ----, çok hareketli müzikler dikkatimi dağıttığı için onları tercih etmiyorum. Bu metindeki boşluk için en uygun ifade hangisidir?",
+      "secenekler": {
+        "a": "Özellikle",
+        "b": "Hatta",
+        "c": "Ancak"
+      },
+      "dogru": "c",
+      "median_time_s": 40,
+      "ipucu": "Birinci cümledeki düşünceyi sınırlandıran bir ifade getirilmelidir.",
+      "id": "s08.turkce.u01.k25.orta.2",
+      "kaynak": "YZ taslağı (kazanım: T.K.8.24)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Pazar günü pikniğe gidecektik. ---- hava muhalefeti nedeniyle planımızı iptal etmek zorunda kaldık. Bu cümlede düşüncenin yönünü değiştiren ifade aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "a": "Ne yazık ki",
+        "b": "Yani",
+        "c": "Örneğin"
+      },
+      "dogru": "a",
+      "median_time_s": 35,
+      "ipucu": "Planın iptal edilmesine neden olan olumsuz durumu belirten bir ifade olmalı.",
+      "id": "s08.turkce.u01.k25.orta.3",
+      "kaynak": "YZ taslağı (kazanım: T.K.8.24)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Aşağıdaki ifadelerden hangisi, bir düşünceyi desteklemek veya açıklamak için kullanılır?",
+      "secenekler": {
+        "a": "Yani",
+        "b": "Oysa",
+        "c": "Buna karşın"
+      },
+      "dogru": "a",
+      "median_time_s": 20,
+      "ipucu": "Açıklama yapmak için hangi kelimeyi kullanırsınız?",
+      "id": "s08.turkce.u01.k25.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: T.K.8.24)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "'Çok çalıştım ---- sınavdan yüksek not aldım.' cümlesinde boşluğa hangisi gelmelidir?",
+      "secenekler": {
+        "a": "fakat",
+        "b": "bu yüzden",
+        "c": "yoksa"
+      },
+      "dogru": "b",
+      "median_time_s": 15,
+      "ipucu": "Çalışmanın sonucu olarak yüksek not alınmıştır.",
+      "id": "s08.turkce.u01.k25.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: T.K.8.24)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.turkce.u01.k25",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:24:04.261864+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: T.K.8.24)",
+  "video": null
+}

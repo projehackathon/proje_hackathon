@@ -1,0 +1,84 @@
+{
+  "ozet": "Dinleme ve izleme süreci, bir mesajı alırken sadece duymak değil, aynı zamanda o mesajın anlamını kavramak ve üzerine eleştirel bir süzgeçten geçirmektir. Bu süreçte içeriğin amacı, ana fikri ve kullanılan dilin etkileyiciliği değerlendirilir. Örneğin, bir belgeseli izlerken anlatıcının verdiği bilgilerin doğruluğunu teyit etmek ve görsellerin metni nasıl desteklediğini analiz etmek sürecin temelidir. Dinleme yaparken konuşmacının duygusunu yansıtıp yansıtmadığına dikkat etmek de bu becerinin parçasıdır. Sık yapılan en büyük yanlış ise, dinleme veya izleme sırasında pasif kalıp sadece yüzeysel detaylara odaklanmaktır. Gerçek bir değerlendirme için mesajın ardındaki niyeti çözmek ve kendi düşüncelerimizle sentezlemek gerekir. Bu beceri, sosyal medyada veya günlük hayatta maruz kaldığımız bilgileri doğru yorumlamamızı sağlar.",
+  "sorular": [
+    {
+      "soru": "Bir arkadaşınızın anlattığı gezi anısını dinlerken 'o anki duygularını kelimelere nasıl yansıttığına' odaklanıyorsanız, bu süreçte aşağıdakilerden hangisini yapmış olursunuz?",
+      "secenekler": {
+        "a": "Sadece işitsel verileri not alırsınız",
+        "b": "Anlatıcının üslubu ve duygusal tonu üzerinden bir değerlendirme yaparsınız",
+        "c": "Söylenenlerin hepsini doğru kabul edip eleştirisiz dinlersiniz"
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "İçeriğin ne kadar etkileyici sunulduğunu değerlendirmek, içerik analizinin bir parçasıdır.",
+      "id": "s08.turkce.u03.k08.orta.1",
+      "kaynak": "YZ taslağı (kazanım: T.D.8.25)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir haber videosunu izlerken 'verilen bilgiler güncel mi, yoksa geçmişe mi ait?' diye sorgulamanız, dinleme/izleme sürecinde hangi aşamayı temsil eder?",
+      "secenekler": {
+        "a": "İçeriği tutarlılık ve doğruluk açısından analiz etme",
+        "b": "Video süresini tahmin etme",
+        "c": "Görsel efektlerin kalitesini oylama"
+      },
+      "dogru": "a",
+      "median_time_s": 50,
+      "ipucu": "Kritik dinleme süreci, bilginin kaynağını ve güncelliğini irdelemeyi gerektirir.",
+      "id": "s08.turkce.u03.k08.orta.2",
+      "kaynak": "YZ taslağı (kazanım: T.D.8.25)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir tartışma programını izlerken konuşmacıların sadece ses tonuna takılıp içerikteki çelişkileri görmezden gelen bir birey, değerlendirme sürecinde hangi hatayı yapmaktadır?",
+      "secenekler": {
+        "a": "Not almadan dinlemektedir",
+        "b": "Görsel ögelere çok odaklanmaktadır",
+        "c": "Biçimsel unsurlara takılıp içeriğin özünü ihmal etmektedir"
+      },
+      "dogru": "c",
+      "median_time_s": 40,
+      "ipucu": "Değerlendirme süreci, biçimden ziyade bilginin içeriğine odaklanmayı zorunlu kılar.",
+      "id": "s08.turkce.u03.k08.orta.3",
+      "kaynak": "YZ taslağı (kazanım: T.D.8.25)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Dinleme/izleme sürecini değerlendirirken aşağıdaki eylemlerden hangisi yapılmalıdır?",
+      "secenekler": {
+        "a": "Sadece sesleri duymak",
+        "b": "İçeriğin amacını ve ana fikrini sorgulamak",
+        "c": "İzlenen şeyi hiç düşünmeden kapatmak"
+      },
+      "dogru": "b",
+      "median_time_s": 20,
+      "ipucu": "Değerlendirme, bir şeyi anlamlandırma sürecidir.",
+      "id": "s08.turkce.u03.k08.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: T.D.8.25)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Bir belgesel izledikten sonra 'bu belgesel bana doğanın korunması gerektiğini etkili bir şekilde anlattı' diyen bir öğrenci ne yapmış olur?",
+      "secenekler": {
+        "a": "İzlediği süreci değerlendirmiştir",
+        "b": "Sadece süre tutmuştur",
+        "c": "Videoyu görmezden gelmiştir"
+      },
+      "dogru": "a",
+      "median_time_s": 25,
+      "ipucu": "Bir ürünün amacına ulaşıp ulaşmadığını ifade etmek, süreci değerlendirmektir.",
+      "id": "s08.turkce.u03.k08.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: T.D.8.25)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.turkce.u03.k08",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:28:12.540427+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: T.D.8.25)",
+  "video": null
+}

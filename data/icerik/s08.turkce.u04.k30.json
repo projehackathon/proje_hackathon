@@ -1,0 +1,84 @@
+{
+  "ozet": "Eleştiri, bir eserin veya düşüncenin iyi ve kötü yanlarını, belirli ölçütlere dayanarak inceleyip değerlendirme sürecidir. Örneğin, okuduğunuz bir hikâye kitabındaki kahramanın davranışlarını mantıklı bulup bulmadığınızı nedenleriyle yazmanız bir eleştiridir. İyi bir eleştiri sadece beğenip beğenmediğinizi söylemek değil, bunu kanıtlarla desteklemektir. Sık yapılan en büyük yanlış ise eleştiriyi sadece olumsuz yorum yapmaktan ibaret sanmaktır. Oysa gerçek eleştiri, eserin değerini ortaya koyan yapıcı bir değerlendirmedir. Eleştiri yazarken eseri tarafsız bir gözle incelemek, okuyucuya rehberlik etmenizi sağlar.",
+  "sorular": [
+    {
+      "soru": "Bir arkadaşınızın yazdığı destansı öykü hakkında eleştiri yazıyorsunuz. 'Karakterler çok zayıf kalmış' demek yerine, 'Karakterin yaşadığı iç çatışmaların nedenleri yeterince açıklanmadığı için inandırıcılığı azalmış' cümlesini kurdunuz. Bu yaklaşımınızın temel amacı nedir?",
+      "secenekler": {
+        "a": "Kişisel beğeni belirtmek",
+        "b": "Eleştiriyi somut gerekçelere dayandırmak",
+        "c": "Arkadaşınızın moralini düzeltmek"
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Cümle sadece öznel bir yargı mı veriyor, yoksa bir neden mi sunuyor?",
+      "id": "s08.turkce.u04.k30.orta.1",
+      "kaynak": "YZ taslağı (kazanım: T.Y.8.13)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Okuduğu bir metin için 'Yazar, destan geleneğindeki olağanüstü ögeleri günümüz diliyle harmanlayarak anlatımı akıcı hale getirmiş.' diye yorum yapan bir öğrenci, hangi eleştiri türüne uygun bir ifade kullanmıştır?",
+      "secenekler": {
+        "a": "Eserin üslup ve içerik uyumunu değerlendirme",
+        "b": "Yazarın kişisel hayatını sorgulama",
+        "c": "Metindeki yazım hatalarını düzeltme"
+      },
+      "dogru": "a",
+      "median_time_s": 40,
+      "ipucu": "Öğrenci metnin anlatım şekli ve içeriği hakkında ne söylüyor?",
+      "id": "s08.turkce.u04.k30.orta.2",
+      "kaynak": "YZ taslağı (kazanım: T.Y.8.13)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Eleştiri yazarken; tarafsızlık, kanıtlara dayanma ve tutarlılık ilkelerine uymak gerekir. Buna göre, 'Bu destan saçma çünkü ben sevmedim' cümlesi neden başarısız bir eleştiridir?",
+      "secenekler": {
+        "a": "Yeterince uzun olmadığı için",
+        "b": "Bilimsel bir dil kullanılmadığı için",
+        "c": "Kişisel duyguya dayalı, gerekçesiz bir yargı olduğu için"
+      },
+      "dogru": "c",
+      "median_time_s": 35,
+      "ipucu": "Yargı kanıtlanabilir bir bilgi mi yoksa sadece bir duygu mu?",
+      "id": "s08.turkce.u04.k30.orta.3",
+      "kaynak": "YZ taslağı (kazanım: T.Y.8.13)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Bir eseri olumlu veya olumsuz yönleriyle inceleyip değerlendirme yazısına ne denir?",
+      "secenekler": {
+        "a": "Eleştiri",
+        "b": "Biyografi",
+        "c": "Haber"
+      },
+      "dogru": "a",
+      "median_time_s": 20,
+      "ipucu": "Metnin başlığı olan ana terimi hatırla.",
+      "id": "s08.turkce.u04.k30.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: T.Y.8.13)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Aşağıdakilerden hangisi iyi bir eleştiride bulunması gereken temel unsurdur?",
+      "secenekler": {
+        "a": "Sadece eseri kötülemek",
+        "b": "Bir nedene veya ölçüte dayanmak",
+        "c": "Eseri hiç okumadan yorum yapmak"
+      },
+      "dogru": "b",
+      "median_time_s": 25,
+      "ipucu": "Eleştiri rastgele bir yorum değil, bir değerlendirmedir.",
+      "id": "s08.turkce.u04.k30.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: T.Y.8.13)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.turkce.u04.k30",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:33:17.443982+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: T.Y.8.13)",
+  "video": null
+}

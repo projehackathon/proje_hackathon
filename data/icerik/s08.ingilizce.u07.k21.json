@@ -1,0 +1,84 @@
+{
+  "ozet": "Doğa yaşamı ve küresel sorunlar, dünyamızın dengesini korumak için anlamamız gereken kritik konulardır. Doğal afetler, depremler, seller veya orman yangınları gibi olaylar hem hayvanların yaşam alanlarını hem de insanların günlük düzenini ciddi şekilde etkiler. Örneğin, kontrolsüz orman yangınları binlerce hayvanın yuvasını kaybederek ekosistemin bozulmasına neden olur. İnsanlar ise bu afetler sonucunda evsiz kalabilir veya temiz suya ulaşımda zorluk yaşayabilir. Bu konudaki en yaygın yanlış, afetleri sadece kaçınılmaz doğa olayları olarak görüp önlem almayı ihmal etmektir. Oysa bireysel olarak atık yönetimi veya çevre bilinciyle hareket etmek, küresel sorunların etkisini azaltmada büyük bir adımdır. Doğayı korumak, aslında kendi geleceğimizi ve tüm canlıların yaşam hakkını güvence altına almaktır.",
+  "sorular": [
+    {
+      "soru": "An earthquake has destroyed many bird nests in the forest. How can this affect the local ecosystem in the long term?",
+      "secenekler": {
+        "a": "The bird population will increase immediately because they find new food sources.",
+        "b": "The natural balance will be disturbed because the birds cannot control the insect population.",
+        "c": "The forest will become healthier because there are fewer birds living in the trees."
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Think about the role of birds in the food chain and nature's balance.",
+      "id": "s08.ingilizce.u07.k21.orta.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.7.S3)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Global warming causes glaciers to melt. Which result is a direct consequence for polar bears living in those regions?",
+      "secenekler": {
+        "a": "They have more space to hunt and travel across the ice.",
+        "b": "They can adapt to warmer climates much faster than other animals.",
+        "c": "They lose their hunting grounds and struggle to find food to survive."
+      },
+      "dogru": "c",
+      "median_time_s": 40,
+      "ipucu": "Consider the impact of melting ice on the habitat of arctic animals.",
+      "id": "s08.ingilizce.u07.k21.orta.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.7.S3)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "If a large flood happens in a city, what is the most likely immediate negative impact on people's lives?",
+      "secenekler": {
+        "a": "People will enjoy the extra water supply for their daily needs.",
+        "b": "Transportation and basic infrastructure like electricity will be damaged.",
+        "c": "The city will become more modern and cleaner due to the heavy rain."
+      },
+      "dogru": "b",
+      "median_time_s": 35,
+      "ipucu": "Focus on the infrastructure and daily routines after a natural disaster.",
+      "id": "s08.ingilizce.u07.k21.orta.3",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.7.S3)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Which of these is a natural disaster that causes damage to nature?",
+      "secenekler": {
+        "a": "Recycling plastic bottles",
+        "b": "A massive volcanic eruption",
+        "c": "Planting new trees"
+      },
+      "dogru": "b",
+      "median_time_s": 15,
+      "ipucu": "Look for an event that occurs in nature unexpectedly and causes destruction.",
+      "id": "s08.ingilizce.u07.k21.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.7.S3)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "What is the result of deforestation on wild animals?",
+      "secenekler": {
+        "a": "They get more homes in the city.",
+        "b": "They lose their natural habitats.",
+        "c": "They start living longer and healthier lives."
+      },
+      "dogru": "b",
+      "median_time_s": 20,
+      "ipucu": "Deforestation means cutting down many trees in a forest.",
+      "id": "s08.ingilizce.u07.k21.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.7.S3)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.ingilizce.u07.k21",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:08:10.761571+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: ENG.8.7.S3)",
+  "video": null
+}

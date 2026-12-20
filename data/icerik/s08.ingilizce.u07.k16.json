@@ -1,0 +1,84 @@
+{
+  "ozet": "Doğada yaşam ve küresel sorunlar, ekosistemimizin dengesinin bozulması sonucu ortaya çıkan durumları ifade eder. Deprem, sel ve orman yangını gibi doğal afetler, hem hayvanların yaşam alanlarını yok eder hem de insanların günlük hayatını olumsuz etkiler. Örneğin; orman yangınları ağaçlara zarar verdiği için birçok kuşun yuvasız kalmasına neden olur. Birçok kişi küresel ısınmanın sadece uzak kutupları etkilediğini düşünür ancak bu durum yaşadığımız şehirdeki iklimi de doğrudan değiştirir. Doğayı korumak için karbon ayak izimizi azaltmak ve geri dönüşüme önem vermek hepimizin sorumluluğudur. Küçük bireysel adımlar, dünyamızın geleceği için büyük değişimler başlatabilir.",
+  "sorular": [
+    {
+      "soru": "Erozyon nedeniyle bir bölgedeki toprağın verimsizleştiğini gören bir çevre gönüllüsü, yerel halka hangi öneride bulunursa doğanın dengesine en iyi katkıyı sağlamış olur?",
+      "secenekler": {
+        "a": "Daha fazla endüstriyel inşaat yapmak",
+        "b": "Ağaçlandırma çalışmalarına katılarak bitki örtüsünü desteklemek",
+        "c": "Toprağı daha sık sürmek"
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Toprak kaybını önlemek için bitki köklerine ihtiyaç vardır.",
+      "id": "s08.ingilizce.u07.k16.orta.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.7.W5)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Selin yerleşim yerlerine verdiği hasarları inceleyen bir öğrenci, en büyük sorunun hangi aşamada yaşandığını söyleyebilir?",
+      "secenekler": {
+        "a": "Doğal su yataklarının yanlış imar projeleriyle kapatılması",
+        "b": "İnsanların evlerinde eşyalarını toplaması",
+        "c": "Yağmurun normal seviyede yağması"
+      },
+      "dogru": "a",
+      "median_time_s": 40,
+      "ipucu": "Doğal felaketleri büyüten genellikle yanlış şehirleşme kararlarıdır.",
+      "id": "s08.ingilizce.u07.k16.orta.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.7.W5)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Küresel ısınma sonucu deniz seviyelerinin yükselmesi kıyı şehirlerini nasıl etkiler?",
+      "secenekler": {
+        "a": "Kıyı şehirlerinde su baskını riski artar ve yaşam alanları tehlikeye girer",
+        "b": "Kıyı şehirlerinde daha fazla yeşil alan oluşur",
+        "c": "Şehirlerdeki enerji tüketimi tamamen sona erer"
+      },
+      "dogru": "a",
+      "median_time_s": 35,
+      "ipucu": "Buzulların erimesi su miktarını doğrudan artırır.",
+      "id": "s08.ingilizce.u07.k16.orta.3",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.7.W5)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Aşağıdakilerden hangisi küresel bir çevre sorunudur?",
+      "secenekler": {
+        "a": "Parkta yürüyüş yapmak",
+        "b": "Küresel ısınma",
+        "c": "Kitap okumak"
+      },
+      "dogru": "b",
+      "median_time_s": 15,
+      "ipucu": "Tüm dünyayı etkileyen büyük bir iklim değişikliğidir.",
+      "id": "s08.ingilizce.u07.k16.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.7.W5)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Doğal afetler sırasında hayvanları korumak için hangisini yapmamalıyız?",
+      "secenekler": {
+        "a": "Onları güvenli alanlara yönlendirmek",
+        "b": "Yaşam alanlarına zarar vermek",
+        "c": "İhtiyaçları varsa yiyecek sağlamak"
+      },
+      "dogru": "b",
+      "median_time_s": 20,
+      "ipucu": "Hangi seçenek hayvana zarar verici bir davranıştır?",
+      "id": "s08.ingilizce.u07.k16.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.7.W5)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.ingilizce.u07.k16",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:08:04.568815+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: ENG.8.7.W5)",
+  "video": null
+}

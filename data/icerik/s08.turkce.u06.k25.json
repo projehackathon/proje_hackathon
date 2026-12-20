@@ -1,0 +1,84 @@
+{
+  "ozet": "Yazıyı zenginleştirmek, sadece temel kelimelerle değil, duyguyu ve düşünceyi tam karşılayan daha renkli, özgün ve çeşitli sözcüklerle ifade kurmaktır. Örneğin, sadece \"güzel bir gün\" demek yerine \"içimizi ısıtan, huzur veren bir gün\" ifadesini kullanmak yazının etkisini artırır. Bu süreçte eş anlamlı kelimelerden yararlanmak, deyimler ve atasözleri eklemek anlatımı daha çarpıcı kılar. Ancak en yaygın hata, kelime hazinesini artırmaya çalışırken anlamını tam bilmediğimiz ağdalı kelimeleri yerli yersiz kullanarak metni yapaylaştırmaktır. Önemli olan kelime kalabalığı yaratmak değil, doğru yerde doğru kelimeyle anlatımı derinleştirmektir. Söz varlığını kullanmak, yazarın kendi sesini ve tarzını belirleyen en temel özgürlüktür.",
+  "sorular": [
+    {
+      "soru": "Bir öğrenci \"Dün bahçede çok çalıştım, bu yüzden çok yoruldum.\" cümlesini yazısında kullanmıştır. Yazarın bu cümleyi söz varlığını zenginleştirerek daha etkileyici kılmak istediği düşünülürse aşağıdakilerden hangisi en uygun düzeltmedir?",
+      "secenekler": {
+        "a": "Dün bahçede saatlerce uğraştım, bu yüzden kollarım kalkmıyordu.",
+        "b": "Dün bahçede yoğun bir mesai harcadım ve bittim.",
+        "c": "Dün bahçedeki işler bitmek bilmediği için yorgunluktan uyuyakaldım."
+      },
+      "dogru": "a",
+      "median_time_s": 45,
+      "ipucu": "Cümledeki 'çok yoruldum' ifadesini, durumu betimleyen daha somut bir sonuçla değiştiren seçeneği arayın.",
+      "id": "s08.turkce.u06.k25.orta.1",
+      "kaynak": "YZ taslağı (kazanım: T.Y.8.16)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir metinde geçen \"Olayı bana anlattığında şaşırdım.\" cümlesi yerine \"Olayı bana anlattığında küçük dilimi yuttum.\" ifadesinin kullanılması, yazının hangi özelliğini doğrudan geliştirmiştir?",
+      "secenekler": {
+        "a": "Deyimler aracılığıyla anlatıma canlılık ve derinlik katılmıştır.",
+        "b": "Olayın akışı değiştirilerek okuyucunun dikkati çekilmiştir.",
+        "c": "Cümlenin nesnel bir ifadeye kavuşması sağlanmıştır."
+      },
+      "dogru": "a",
+      "median_time_s": 40,
+      "ipucu": "Deyimler, anlatıma abartılı ve dikkat çekici bir ton katar.",
+      "id": "s08.turkce.u06.k25.orta.2",
+      "kaynak": "YZ taslağı (kazanım: T.Y.8.16)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Yazar bir ağaçtan bahsederken sadece 'büyük ağaç' demek yerine 'gövdesiyle yüzyıllara meydan okuyan devasa çınar' ifadesini kullanmıştır. Bu değişikliğin yazarın kalemine kattığı temel değer nedir?",
+      "secenekler": {
+        "a": "Kelime sayısını artırarak metni akademik bir havaya sokmuştur.",
+        "b": "Sıfat ve nitelemelerle görsel gücü artırarak okuyucunun hayal gücünü harekete geçirmiştir.",
+        "c": "Kelimelerin eş anlamlılarını kullanarak tekrardan kaçınmıştır."
+      },
+      "dogru": "b",
+      "median_time_s": 50,
+      "ipucu": "Betimleyici ifadeler, okuyucunun zihninde bir resim oluşturmaya yarar.",
+      "id": "s08.turkce.u06.k25.orta.3",
+      "kaynak": "YZ taslağı (kazanım: T.Y.8.16)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Aşağıdakilerden hangisi bir cümleyi zenginleştirmek için kullanılan yöntemlerden biri değildir?",
+      "secenekler": {
+        "a": "Anlamını bilmediğimiz kelimeleri metne rastgele eklemek.",
+        "b": "Deyim ve atasözlerinden faydalanmak.",
+        "c": "Duyguyu güçlendiren niteleme sıfatları kullanmak."
+      },
+      "dogru": "a",
+      "median_time_s": 25,
+      "ipucu": "Zenginleştirme işlemi, anlatımın netleşmesi ve güzelleşmesi için yapılır; anlam kargaşası için değil.",
+      "id": "s08.turkce.u06.k25.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: T.Y.8.16)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "'Mutlu olmak' ifadesi yerine aşağıdakilerden hangisini kullanmak, metne daha coşkulu bir anlam katar?",
+      "secenekler": {
+        "a": "Keyfi yerinde olmak.",
+        "b": "Ağzı kulaklarına varmak.",
+        "c": "Sakin bir gün geçirmek."
+      },
+      "dogru": "b",
+      "median_time_s": 20,
+      "ipucu": "Ağzı kulaklarına varmak deyimi, yoğun bir mutluluk halini temsil eder.",
+      "id": "s08.turkce.u06.k25.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: T.Y.8.16)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.turkce.u06.k25",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:39:17.613875+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: T.Y.8.16)",
+  "video": null
+}

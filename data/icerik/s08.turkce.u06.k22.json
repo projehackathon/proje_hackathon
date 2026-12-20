@@ -1,0 +1,84 @@
+{
+  "ozet": "Konuşma sürecini değerlendirmek, sözlü bir etkileşimin başarısını analiz etmek ve gelecekte daha iyi iletişim kurmak için yapılan eleştirel bir öz değerlendirmedir. Bu süreçte konuşmacı, kullandığı ifadelerin dinleyici üzerindeki etkisini, beden dilinin uyumunu ve içeriğin netliğini gözden geçirir. Örneğin, arkadaş grubuna bir sunum yaptıktan sonra 'Acaba arkadaşlarım anlattığım konunun önemini kavrayabildi mi?' diye düşünmek bir değerlendirmedir. Başarılı bir değerlendirme için konuşmanın amacı ve hitap edilen kitlenin beklentileri temel kriter alınmalıdır. Sık yapılan en büyük yanlış ise, konuşma sonrasında hiçbir analiz yapmadan süreci kendi haline bırakmaktır. Oysa konuşma sonrası eksiklikleri tespit etmek, bir sonraki seferde daha etkili bir hitabet sergilememizi sağlar. Bu yöntem, özgüveni artırarak sosyal iletişim becerilerimizi geliştirir.",
+  "sorular": [
+    {
+      "soru": "Bir öğrenci, yaptığı konuşmanın ardından 'İnsanlar söylediklerime ilgiyle baktı ama bazı bölümlerde konuyu tam anlatamadığımı hissettim' demiştir. Bu durumun konuşma sürecindeki temel katkısı nedir?",
+      "secenekler": {
+        "a": "Konuşmanın süresini daha uzun tutmak",
+        "b": "Kendi eksiklerini belirleyerek gelecekteki gelişimini planlamak",
+        "c": "Sadece dinleyici kitlesinin tepkilerine göre hareket etmek"
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Konuşma sürecini değerlendirmek, öz eleştiri yaparak gelişmeyi sağlar.",
+      "id": "s08.turkce.u06.k22.orta.1",
+      "kaynak": "YZ taslağı (kazanım: T.K.8.26)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Eğer bir kişi konuşması bittiğinde dinleyicilerin yüzündeki soru işaretlerini fark edip 'Anlattıklarım yeterince açık değil miydi?' diye soruyorsa, bu kişi hangi beceriyi sergilemektedir?",
+      "secenekler": {
+        "a": "Konuşma sürecini anlık olarak değerlendirme",
+        "b": "Dinleyicilerin dikkatini başka yöne çekme",
+        "c": "Konuşmayı bir an önce sonlandırma isteği"
+      },
+      "dogru": "a",
+      "median_time_s": 40,
+      "ipucu": "Etkileşim sırasındaki geri bildirimleri fark etmek bir değerlendirme biçimidir.",
+      "id": "s08.turkce.u06.k22.orta.2",
+      "kaynak": "YZ taslağı (kazanım: T.K.8.26)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir arkadaş grubu arasında geçen tartışmada Ali, kendi fikirlerini savunduktan sonra 'Acaba sözlerimi söylerken karşı tarafın duygularını kırdım mı?' diye sorgulamıştır. Ali'nin bu tavrının en doğru açıklaması nedir?",
+      "secenekler": {
+        "a": "Kendi düşüncelerinden vazgeçme eğilimi",
+        "b": "İletişimde üslubun önemini kavramış olması",
+        "c": "Tartışmayı kazanamadığını düşünmesi"
+      },
+      "dogru": "b",
+      "median_time_s": 50,
+      "ipucu": "Sadece içeriğe değil, kullanılan üsluba odaklanmak iletişimi güçlendirir.",
+      "id": "s08.turkce.u06.k22.orta.3",
+      "kaynak": "YZ taslağı (kazanım: T.K.8.26)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Konuşma süreci değerlendirilirken dikkate alınması gereken en temel unsur aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "a": "Konuşmanın ne kadar sürdüğü",
+        "b": "Konuşmanın amacına ulaşıp ulaşmadığı",
+        "c": "Konuşurken ne kadar hızlı hareket edildiği"
+      },
+      "dogru": "b",
+      "median_time_s": 25,
+      "ipucu": "Değerlendirme, ulaşılmak istenen hedef ile bağlantılıdır.",
+      "id": "s08.turkce.u06.k22.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: T.K.8.26)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Konuşma sonrasında yapılan bir değerlendirme çalışması, insana hangi beceriyi kazandırır?",
+      "secenekler": {
+        "a": "Daha hızlı konuşma yeteneği",
+        "b": "Daha etkili iletişim kurma yeteneği",
+        "c": "Sadece iyi not alma yeteneği"
+      },
+      "dogru": "b",
+      "median_time_s": 20,
+      "ipucu": "Hataları görmek, gelişimin anahtarıdır.",
+      "id": "s08.turkce.u06.k22.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: T.K.8.26)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.turkce.u06.k22",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:39:12.590700+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: T.K.8.26)",
+  "video": null
+}

@@ -1,0 +1,84 @@
+{
+  "ozet": "Okuduğunu özetleme, bir metnin ana fikrini ve en önemli yardımcı düşüncelerini, kendi cümlelerinle daha kısa bir şekilde ifade etme becerisidir. Örneğin, bir arkadaşına izlediğin uzun bir filmin konusunu anlatırken tüm detayları atlayıp yalnızca en can alıcı olayları aktarman, aslında harika bir özetleme örneğidir. Özetleme yaparken metindeki her cümleyi tek tek alıp kısaltmak yerine, yazarın vermek istediği temel mesajı yakalaman gerekir. Sık yapılan en büyük yanlış ise, özet çıkarırken metindeki tüm ayrıntılara sadık kalmaya çalışarak özetin orijinal metin kadar uzun olmasına neden olmaktır. Özet, metnin ana omurgasını korumalı ancak gereksiz detaylardan tamamen arındırılmalıdır. Bu beceri, akademik dünyada karmaşık bilgileri basitleştirerek daha hızlı öğrenmemizi sağlar.",
+  "sorular": [
+    {
+      "soru": "Bir metni özetlerken metinde geçen 'anlatıcının o gün giydiği mavi ceket' detayının çıkarılması gerektiğini düşünen bir öğrenci, özetleme sürecinde hangi prensibi uygulamaktadır?",
+      "secenekler": {
+        "a": "Olay örgüsünü genişletme",
+        "b": "Ana fikri desteklemeyen gereksiz ayrıntıları eleme",
+        "c": "Yazarın üslubunu olduğu gibi koruma"
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Özetleme yaparken en önemli bilgiyi seçip yardımcı detaylardan arındırmak esastır.",
+      "id": "s08.turkce.u06.k15.orta.1",
+      "kaynak": "YZ taslağı (kazanım: T.O.8.21)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir makaleyi özetleyen öğrenci, metindeki 'yazarın çocukluk anıları' bölümünü tamamen görmezden gelip sadece 'iklim değişikliği' ile ilgili verileri almıştır. Öğrencinin bu yaklaşımı hakkında ne söylenebilir?",
+      "secenekler": {
+        "a": "Metnin amacına uygun olarak özü doğru yakalamıştır",
+        "b": "Metindeki tüm bilgileri içermediği için başarısız olmuştur",
+        "c": "Metindeki yan karakterleri eklemediği için hata yapmıştır"
+      },
+      "dogru": "a",
+      "median_time_s": 50,
+      "ipucu": "Metnin ana konusu ile yazarın kişisel anıları aynı değerde değildir.",
+      "id": "s08.turkce.u06.k15.orta.2",
+      "kaynak": "YZ taslağı (kazanım: T.O.8.21)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir haber metninde yer alan 'olay, kişi, zaman ve mekan' unsurlarından sadece en temel olanları seçerek özet oluşturan birinin yaptığı işlem hangi akademik beceriyi geliştirir?",
+      "secenekler": {
+        "a": "Analitik düşünme ve bilgi süzme",
+        "b": "Ezberleme ve kelime hazinesini artırma",
+        "c": "Eleştirel okuma ve metni yeniden yazma"
+      },
+      "dogru": "a",
+      "median_time_s": 40,
+      "ipucu": "Bilgiyi parçalara ayırıp önemli olanı süzmek analitik bir yaklaşımdır.",
+      "id": "s08.turkce.u06.k15.orta.3",
+      "kaynak": "YZ taslağı (kazanım: T.O.8.21)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Aşağıdakilerden hangisi iyi bir özetin temel özelliklerinden biridir?",
+      "secenekler": {
+        "a": "Metindeki her cümleyi içermesi",
+        "b": "Metnin ana fikrini kısa ve öz yansıtması",
+        "c": "Metinden daha uzun olması"
+      },
+      "dogru": "b",
+      "median_time_s": 20,
+      "ipucu": "Özet kelimesinin temelinde kısalık yatar.",
+      "id": "s08.turkce.u06.k15.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: T.O.8.21)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Özetleme yaparken aşağıdakilerden hangisinden kaçınmalıyız?",
+      "secenekler": {
+        "a": "Ana fikri belirlemek",
+        "b": "Önemli olayları sırasıyla yazmak",
+        "c": "Metindeki gereksiz tüm ayrıntıları tek tek eklemek"
+      },
+      "dogru": "c",
+      "median_time_s": 20,
+      "ipucu": "Ayrıntılar özetin kısalığını ve etkisini bozar.",
+      "id": "s08.turkce.u06.k15.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: T.O.8.21)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.turkce.u06.k15",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:39:04.880661+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: T.O.8.21)",
+  "video": null
+}

@@ -1,0 +1,84 @@
+{
+  "ozet": "İhtiyaç duyduğunda yardım aramak, karşılaştığımız zorlukların üstesinden gelmek için çevremizdeki güvenilir kişilere başvurma becerisidir. Bu süreçte sadece fiziksel değil, duygusal veya akademik yardıma ihtiyaç duymak da oldukça doğaldır. Örneğin, karmaşık bir matematik probleminde tıkandığında öğretmenine sormak, akademik yardıma ihtiyaç duyduğunun bir göstergesidir. Birçok öğrenci, yardım istemeyi bir zayıflık veya yetersizlik işareti olarak görüp hata yapar. Oysa yardım istemek, öğrenme isteğinin ve öz farkındalığın güçlü bir kanıtıdır. İhtiyaç anında çekinmeden adım atmak, hem sorunlarını çözmeni kolaylaştırır hem de kişisel gelişimine katkı sağlar. Unutma ki herkesin zaman zaman desteğe ihtiyacı olur ve bu oldukça sağlıklı bir tutumdur.",
+  "sorular": [
+    {
+      "soru": "Bir öğrenci, okul projesinde grubundaki arkadaşlarıyla anlaşmazlık yaşar ve projenin ilerlemediğini fark eder. Bu durumda öğrencinin en etkili yardım arama davranışı ne olmalıdır?",
+      "secenekler": {
+        "a": "Projedeki tüm işleri tek başına üstlenerek sorunu kendi çözmeye çalışmalıdır.",
+        "b": "Okul rehberlik öğretmenine başvurarak çatışma çözme konusunda destek istemelidir.",
+        "c": "Projeyi tamamen bırakıp başka bir gruba geçmek için idareye başvurmalıdır."
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Sorunu tek başına çözmek yerine dışarıdan tarafsız bir destek almak işleri kolaylaştırır.",
+      "id": "s08.rehberlik.u01.k05.orta.1",
+      "kaynak": "YZ taslağı (kazanım: kod yok)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Sınav stresinden dolayı odaklanma sorunu yaşayan Elif, arkadaşlarına durumu anlatır ancak onlar da sınav stresi yaşadığı için yardımcı olamazlar. Elif'in durumu iyileştirmek için izleyeceği en mantıklı yol hangisidir?",
+      "secenekler": {
+        "a": "Ders çalışmayı tamamen bırakıp arkadaşlarıyla vakit geçirmeye devam etmelidir.",
+        "b": "Daha önce yardım istediği arkadaşlarından farklı olarak, bir yetişkinden destek istemelidir.",
+        "c": "Sınav kaygısını görmezden gelerek sadece çok daha fazla ders çalışmaya başlamalıdır."
+      },
+      "dogru": "b",
+      "median_time_s": 50,
+      "ipucu": "Akran desteği yetmediğinde profesyonel veya yetişkin desteğine ihtiyaç duyulur.",
+      "id": "s08.rehberlik.u01.k05.orta.2",
+      "kaynak": "YZ taslağı (kazanım: kod yok)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Evin içinde bir eşyayı tamir etmeye çalışan Kerem, elindeki aletlerle sorunu çözemeyeceğini anlar. Babasının meşgul olduğunu düşünerek sessizce bekler. Kerem'in yardım isteme sürecinde yaptığı temel hata nedir?",
+      "secenekler": {
+        "a": "Sorunu çözmek için alet kullanmaya çalışması.",
+        "b": "Yardım isteyeceği kişinin uygunluk durumunu varsayımlarla değerlendirip hareketsiz kalması.",
+        "c": "Kendi başına bir şeyler denemeye çalışması."
+      },
+      "dogru": "b",
+      "median_time_s": 40,
+      "ipucu": "Karşıdaki kişi hakkında peşin hüküm vermek, yardım istemenin önündeki büyük bir engeldir.",
+      "id": "s08.rehberlik.u01.k05.orta.3",
+      "kaynak": "YZ taslağı (kazanım: kod yok)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Zor bir konuyla karşılaşıldığında öğretmenine soru sormak hangi beceriyle ilişkilidir?",
+      "secenekler": {
+        "a": "Yalnız başına çözüm üretme",
+        "b": "İhtiyaç duyduğunda yardım arama",
+        "c": "Konuyu göz ardı etme"
+      },
+      "dogru": "b",
+      "median_time_s": 20,
+      "ipucu": "Birine soru sormak, destek istemenin bir biçimidir.",
+      "id": "s08.rehberlik.u01.k05.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: kod yok)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Yardım istemek ile ilgili aşağıdakilerden hangisi doğrudur?",
+      "secenekler": {
+        "a": "Yardım istemek bir zayıflık göstergesidir.",
+        "b": "Yardım istemek utanılacak bir durumdur.",
+        "c": "Yardım istemek sağlıklı bir öğrenme ve gelişme sürecidir."
+      },
+      "dogru": "c",
+      "median_time_s": 20,
+      "ipucu": "Yardım istemek cesaret ve farkındalık gerektirir.",
+      "id": "s08.rehberlik.u01.k05.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: kod yok)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.rehberlik.u01.k05",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:17:07.955202+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: kod yok)",
+  "video": null
+}

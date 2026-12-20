@@ -1,0 +1,84 @@
+{
+  "ozet": "Konuşmalarımızı zenginleştirmek, düşündüklerimizi daha etkili ve canlı bir şekilde karşı tarafa aktarmamızı sağlar. Kelime hazinemizin geniş olması, özellikle destanlar ve halk hikâyeleri gibi kültürel mirasımızı anlatırken bize büyük güç katar. Örneğin, sadece 'gitti' demek yerine 'koşar adım uzaklaştı' veya 'süzülerek gözden kayboldu' ifadelerini kullanmak, dinleyicinin zihninde bir film şeridi oluşturur. Ancak, günlük hayatta sürekli olarak aynı sıfatları veya gereksiz bağlaçları tekrar etmek, anlatımın akıcılığını zayıflatır. Konuşma dilinde yapay veya herkesin kullandığı kalıp ifadeler yerine, özgün ve duyguyu yansıtan sözcükler seçmek dilimizin inceliklerini korumamıza yardımcı olur. Kendimizi geliştirmek için farklı türde eserler okumak, söz varlığımızı güçlendirmenin en doğal yoludur. Unutmayalım ki, kurduğumuz her yeni cümle, kurduğumuz iletişimi biraz daha güzelleştirir.",
+  "sorular": [
+    {
+      "soru": "Bir arkadaşınız size bir halk kahramanının cesaretini anlatırken 'O çok güçlü ve cesurdu.' dedi. Onun bu anlatımını zenginleştirmek isteyen biri aşağıdaki ifadelerden hangisini kullanmalıdır?",
+      "secenekler": {
+        "a": "O, karşısına çıkan her engeli bir çırpıda aşan, yüreği tunçtan dökülmüş bir yiğitti.",
+        "b": "Çok güçlü ve herkesin bildiği gibi büyük bir karakterdi.",
+        "c": "Düşmanlarına karşı koyan, normal bir insandan daha fazlasıydı."
+      },
+      "dogru": "a",
+      "median_time_s": 45,
+      "ipucu": "Cümledeki nitelemelerin daha betimleyici ve mecazi olmasına dikkat et.",
+      "id": "s08.turkce.u04.k25.orta.1",
+      "kaynak": "YZ taslağı (kazanım: T.K.8.21)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir yazar, destansı bir metni betimlerken sürekli aynı kelimeleri kullandığı için eleştiriliyor. Bu yazar, metnini zenginleştirmek için aşağıdakilerden hangisini yapmalıdır?",
+      "secenekler": {
+        "a": "Kelimelerin anlamlarını düşünmeden sadece eş anlamlılarını rastgele değiştirmeli.",
+        "b": "Kullandığı kelimelerin yerine daha derin anlamlar taşıyan ve betimleyici olanları seçmeli.",
+        "c": "Cümlelerini olabildiğince kısaltarak sadece olay örgüsüne odaklanmalı."
+      },
+      "dogru": "b",
+      "median_time_s": 40,
+      "ipucu": "Anlam derinliği ve betimleme gücü söz varlığının kalbidir.",
+      "id": "s08.turkce.u04.k25.orta.2",
+      "kaynak": "YZ taslağı (kazanım: T.K.8.21)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir okul sunumunda konuşmacı, 'Hikâyelerimiz çok eski.' cümlesini kuruyor. Sunumunu daha etkili kılmak isteyen konuşmacı, bu cümleyi hangi ifadeyle değiştirirse söz varlığını daha iyi kullanmış olur?",
+      "secenekler": {
+        "a": "Hikâyelerimiz, yılların süzgecinden geçerek günümüze ulaşan tozlu belgelerdir.",
+        "b": "Hikâyelerimiz, kültürümüzün köklerinden beslenen asırlık birer çınar gibidir.",
+        "c": "Hikâyelerimiz, insanların geçmişte birbirine anlattığı çok sayıda masaldır."
+      },
+      "dogru": "b",
+      "median_time_s": 35,
+      "ipucu": "Kültürel bir mirası betimlerken canlı benzetmelerden yararlan.",
+      "id": "s08.turkce.u04.k25.orta.3",
+      "kaynak": "YZ taslağı (kazanım: T.K.8.21)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Konuşmasını zenginleştirmek isteyen bir öğrenci aşağıdakilerden hangisini yapmalıdır?",
+      "secenekler": {
+        "a": "Sadece arkadaşlarıyla mesajlaşırken kullandığı kelimeleri kullanmalı.",
+        "b": "Farklı türde kitaplar okuyarak yeni ve anlamlı kelimeler öğrenmeli.",
+        "c": "Kısa ve tek kelimelik cevaplar vermeye odaklanmalı."
+      },
+      "dogru": "b",
+      "median_time_s": 20,
+      "ipucu": "Okuma alışkanlığı kelime dağarcığını doğrudan etkiler.",
+      "id": "s08.turkce.u04.k25.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: T.K.8.21)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Aşağıdaki cümlelerden hangisi 'çok güzel' ifadesinden daha zengin bir sözcük seçimine sahiptir?",
+      "secenekler": {
+        "a": "Hava bugün gerçekten çok güzel.",
+        "b": "Doğa bugün büyüleyici ve göz alıcı bir güzellikte.",
+        "c": "Gördüğüm manzara gayet güzel ve iyiydi."
+      },
+      "dogru": "b",
+      "median_time_s": 20,
+      "ipucu": "Hangi seçenek betimleyici sıfatlar açısından daha renkli?",
+      "id": "s08.turkce.u04.k25.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: T.K.8.21)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.turkce.u04.k25",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:33:14.913971+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: T.K.8.21)",
+  "video": null
+}

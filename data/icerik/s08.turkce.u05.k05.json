@@ -1,0 +1,84 @@
+{
+  "ozet": "Dinlediklerini veya izlediklerini karşılaştırmak, birden fazla eseri benzer ve farklı yönleriyle analiz etme becerisidir. Örneğin, bir kitabın filmini izlediğinizde olay örgüsündeki değişiklikleri fark etmek bu sürece girer. Bu beceri, içeriğin sadece konusunu değil, anlatım biçimini ve kullanılan estetik unsurları değerlendirmemizi sağlar. Karşılaştırma yaparken eserin türü, karakter derinliği ve iletmek istediği mesaj gibi temel öğelere odaklanırız. Sadece yüzeysel benzerliklere bakıp iki eserin aynı olduğunu düşünmek sık yapılan bir yanlıştır. Derinlemesine bir analiz için eserin sunduğu duygusal atmosferi de dikkate almalıyız. Böylece sanatın estetik değerini daha iyi anlayabiliriz.",
+  "sorular": [
+    {
+      "soru": "Bir tiyatro oyunu ile aynı eserin beyaz perde uyarlamasını karşılaştıran bir öğrenci; oyunun dekor kullanımındaki sınırlılığın, filmde geniş dış mekan çekimleriyle telafi edildiğini belirtmiştir. Buna göre öğrenci hangi tür bir karşılaştırma yapmıştır?",
+      "secenekler": {
+        "a": "Olay örgüsündeki benzerlikler",
+        "b": "Teknik sunum ve estetik anlatım",
+        "c": "Karakterlerin fiziksel özellikleri"
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Dekor ve mekan kullanımı anlatım biçimini belirleyen teknik unsurlardır.",
+      "id": "s08.turkce.u05.k05.orta.1",
+      "kaynak": "YZ taslağı (kazanım: T.D.8.8)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir belgeseldeki doğa anlatımı ile bir şiirdeki doğa tasvirini karşılaştıran birinin, belgeselin nesnel bilgilere odaklanıp şiirin öznel duygulara yer verdiğini söylemesi neyi gösterir?",
+      "secenekler": {
+        "a": "Metinlerin amaç ve üslup farkını kavradığını",
+        "b": "Belgeselin şiirden daha başarılı olduğunu",
+        "c": "Her iki eserin de aynı amaçla yazıldığını"
+      },
+      "dogru": "a",
+      "median_time_s": 50,
+      "ipucu": "Biri bilgi vermeyi, diğeri hissettirmeyi amaçlayan türlerdir.",
+      "id": "s08.turkce.u05.k05.orta.2",
+      "kaynak": "YZ taslağı (kazanım: T.D.8.8)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "İki farklı sanatçının aynı konuyu işlediği iki farklı resim tablosunu karşılaştırırken sadece renk kullanımına bakmak neden eksik bir yaklaşımdır?",
+      "secenekler": {
+        "a": "Renklerin sanatta bir önemi yoktur",
+        "b": "Fırça darbeleri ve kompozisyon derinliği göz ardı edildiği için",
+        "c": "Sadece tek bir tablo incelenmesi gerektiği için"
+      },
+      "dogru": "b",
+      "median_time_s": 40,
+      "ipucu": "Sanat eseri tek bir ögeyle değil, birçok öğenin bütünüyle değerlendirilir.",
+      "id": "s08.turkce.u05.k05.orta.3",
+      "kaynak": "YZ taslağı (kazanım: T.D.8.8)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "İki farklı gösteriyi veya filmi karşılaştırırken ilk yapılması gereken şey nedir?",
+      "secenekler": {
+        "a": "İzlenen içeriklerin konularını belirlemek",
+        "b": "Hangi filmin daha uzun olduğunu tartışmak",
+        "c": "Filmlerin bütçelerini tahmin etmek"
+      },
+      "dogru": "a",
+      "median_time_s": 20,
+      "ipucu": "Karşılaştırmanın temelinde ne anlatıldığı yatar.",
+      "id": "s08.turkce.u05.k05.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: T.D.8.8)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "İzlenen iki farklı içerik arasındaki farkları bulma sürecine ne ad verilir?",
+      "secenekler": {
+        "a": "Özetleme",
+        "b": "Karşılaştırma",
+        "c": "Ezberleme"
+      },
+      "dogru": "b",
+      "median_time_s": 15,
+      "ipucu": "İki nesneyi veya fikri yan yana koyup ölçüp biçmektir.",
+      "id": "s08.turkce.u05.k05.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: T.D.8.8)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.turkce.u05.k05",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:34:17.190117+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: T.D.8.8)",
+  "video": null
+}

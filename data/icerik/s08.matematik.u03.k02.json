@@ -1,0 +1,84 @@
+{
+  "ozet": "Üçgen eşitsizliği, bir üçgenin herhangi bir kenarının uzunluğunun diğer iki kenarın uzunlukları toplamından küçük, farkının mutlak değerinden ise büyük olması gerektiğini belirten temel bir geometrik kuraldır. Örneğin, kenar uzunlukları 4 cm, 6 cm ve 8 cm olan bir üçgen çizilebilir çünkü 8 sayısı 4+6'dan küçüktür. Eğer elimizde 2 cm, 3 cm ve 6 cm uzunluğunda çubuklar olsaydı, bunların uçlarını birleştiremediğimiz için bir üçgen oluşturamazdık. Sık yapılan en yaygın hata, sadece iki kenarın toplamına bakıp farkı ihmal etmektir. Bir üçgenin oluşabilmesi için her iki şartın da aynı anda sağlanması zorunludur. Geometrik araçlar veya dinamik matematik yazılımları sayesinde, kenar uzunluklarını değiştirerek üçgenin kapanıp kapanmadığını gözlemleyerek bu kuralı kolayca keşfedebiliriz.",
+  "sorular": [
+    {
+      "soru": "Bir parkta oyun alanı tasarlayan mimar, 7 metre ve 10 metre uzunluğunda iki çit kullanacaktır. Üçüncü kenarı oluşturacak olan çitin metre cinsinden tam sayı değeri kaç farklı değer alabilir?",
+      "secenekler": {
+        "a": "12",
+        "b": "13",
+        "c": "14"
+      },
+      "dogru": "b",
+      "median_time_s": 90,
+      "ipucu": "Üçüncü kenar, 10-7=3 ile 10+7=17 arasındaki tam sayılardan oluşur.",
+      "id": "s08.matematik.u03.k02.orta.1",
+      "kaynak": "YZ taslağı (kazanım: MAT.8.3.2)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir üçgenin iki kenarı 5 cm ve 9 cm'dir. Üçüncü kenarın alabileceği en küçük ve en büyük tam sayı değerlerinin toplamı kaçtır?",
+      "secenekler": {
+        "a": "17",
+        "b": "18",
+        "c": "19"
+      },
+      "dogru": "a",
+      "median_time_s": 80,
+      "ipucu": "Kenar uzunluğu 4 ile 14 arasındadır, 4 ve 14 dahil değildir.",
+      "id": "s08.matematik.u03.k02.orta.2",
+      "kaynak": "YZ taslağı (kazanım: MAT.8.3.2)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Kenar uzunlukları (x+2), 8 ve 12 olan bir üçgende x'in alabileceği tam sayı değerlerinin sayısı kaçtır?",
+      "secenekler": {
+        "a": "13",
+        "b": "14",
+        "c": "15"
+      },
+      "dogru": "a",
+      "median_time_s": 120,
+      "ipucu": "Üçgen eşitsizliğini x+2 ifadesi için uygulayarak sınırları belirleyin.",
+      "id": "s08.matematik.u03.k02.orta.3",
+      "kaynak": "YZ taslağı (kazanım: MAT.8.3.2)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Kenar uzunlukları 3 cm, 4 cm ve 8 cm olan bir üçgen çizilebilir mi?",
+      "secenekler": {
+        "a": "Evet, çizilebilir",
+        "b": "Hayır, çizilemez",
+        "c": "Sadece kare çizilebilir"
+      },
+      "dogru": "b",
+      "median_time_s": 30,
+      "ipucu": "En uzun kenar, diğer iki kenarın toplamından küçük olmalıdır.",
+      "id": "s08.matematik.u03.k02.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: MAT.8.3.2)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Bir üçgenin kenarlarından ikisi 6 cm ve 6 cm ise, üçüncü kenar aşağıdakilerden hangisi olamaz?",
+      "secenekler": {
+        "a": "4 cm",
+        "b": "8 cm",
+        "c": "13 cm"
+      },
+      "dogru": "c",
+      "median_time_s": 30,
+      "ipucu": "Üçüncü kenar, 6+6=12'den küçük olmalıdır.",
+      "id": "s08.matematik.u03.k02.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: MAT.8.3.2)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.matematik.u03.k02",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:13:18.188336+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: MAT.8.3.2)",
+  "video": null
+}

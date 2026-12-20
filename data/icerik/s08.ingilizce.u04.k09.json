@@ -1,0 +1,84 @@
+{
+  "ozet": "Aile hayatı, ev ortamındaki ilişkiler, sorumlulukların paylaşımı ve yaşam tarzları üzerine kuruludur. Sağlıklı bir aile yapısı, üyelerin birbirine karşı anlayışlı olması, görevleri adil bir şekilde bölüşmesi ve sorunları iletişimle çözmesiyle gelişir. Örneğin, herkesin ev işlerinde üzerine düşeni yapması, karmaşayı azaltır ve huzuru artırır. Ancak en sık yapılan yanlış, aile içi görevlerin tek bir kişinin sorumluluğu olarak görülmesidir; oysa ev yaşamı kolektif bir dayanışma gerektirir. Bireylerin evde kendilerini değerli hissetmeleri, paylaşılan ortak anlar ve sevgi dolu bir iletişimle doğrudan bağlantılıdır. Farklı ev tipleri veya düzenleri olsa da, aile bağlarını güçlü kılan temel unsur her zaman birbirine gösterilen destektir. Kendi aile yapınızı değerlendirirken bu iş birliğini ve iletişim tarzını temel almalısınız.",
+  "sorular": [
+    {
+      "soru": "Ayşe evde sorumlulukların paylaşılması gerektiğini savunuyor. Annesi hastalandığında Ayşe'nin hangi davranışı 'ailede iş birliği' ilkesine en uygundur?",
+      "secenekler": {
+        "a": "Odasında oturup annesinin iyileşmesini beklemek",
+        "b": "Annesinin işlerini üstlenip yemek hazırlamakta kardeşine yardım etmek",
+        "c": "Dışarı çıkıp arkadaşlarından yardım istemek"
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "İş birliği, evdeki yükü ortaklaşa paylaşmak demektir.",
+      "id": "s08.ingilizce.u04.k09.orta.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.4.R4)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Mehmet ve ailesi evlerinde akşam yemeği sırasında telefon kullanmama kararı aldı. Bu değişikliğin aile ilişkilerine temel katkısı ne olabilir?",
+      "secenekler": {
+        "a": "Yemeklerin daha hızlı yenmesini sağlamak",
+        "b": "Daha kaliteli iletişim kurup birbirlerini dinlemek",
+        "c": "Sadece evdeki kuralların daha sert olmasını sağlamak"
+      },
+      "dogru": "b",
+      "median_time_s": 40,
+      "ipucu": "Dijital dikkat dağıtıcıları kaldırmak, yüz yüze iletişimi güçlendirir.",
+      "id": "s08.ingilizce.u04.k09.orta.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.4.R4)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir ailede herkesin ev işi listesi var ancak baba kendi görevini sürekli unutuyor. Bu ailede huzuru korumak için çözüm ne olmalıdır?",
+      "secenekler": {
+        "a": "Baba ile konuşup hatırlatıcılar kullanmasını önermek",
+        "b": "Babanın görevlerini tamamen diğer aile üyelerine dağıtmak",
+        "c": "Tartışma çıkarıp ev kurallarını tamamen kaldırmak"
+      },
+      "dogru": "a",
+      "median_time_s": 50,
+      "ipucu": "Sorunlara yapıcı ve iletişim odaklı çözümler üretmek önemlidir.",
+      "id": "s08.ingilizce.u04.k09.orta.3",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.4.R4)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Evde herkesin yaptığı işlere ne denir?",
+      "secenekler": {
+        "a": "Ev sorumlulukları",
+        "b": "Eğlence",
+        "c": "Okul ödevleri"
+      },
+      "dogru": "a",
+      "median_time_s": 20,
+      "ipucu": "Hafta sonu temizlik veya bulaşık gibi işleri düşün.",
+      "id": "s08.ingilizce.u04.k09.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.4.R4)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Aile içinde yaşanan sorunları çözmenin en iyi yolu nedir?",
+      "secenekler": {
+        "a": "Susup hiç konuşmamak",
+        "b": "Başkalarına şikayet etmek",
+        "c": "Açık ve saygılı bir şekilde konuşmak"
+      },
+      "dogru": "c",
+      "median_time_s": 25,
+      "ipucu": "İletişim her türlü sorunun anahtarıdır.",
+      "id": "s08.ingilizce.u04.k09.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.4.R4)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.ingilizce.u04.k09",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T01:59:14.176480+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: ENG.8.4.R4)",
+  "video": null
+}

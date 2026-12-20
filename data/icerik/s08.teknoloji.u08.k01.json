@@ -1,0 +1,84 @@
+{
+  "ozet": "Çoklu ortam sunumu, bir fikri veya ürünü metin, görsel, ses ve video gibi farklı araçlar kullanarak etkileyici bir şekilde anlatma sanatıdır. Örneğin, tasarladığınız çevre dostu bir sulama sistemini tanıtırken, sistemin çalışma prensibini gösteren kısa bir video ve uygulama adımlarını özetleyen görsellerden yararlanabilirsiniz. Sunum yaparken en sık karşılaşılan hata, slaytları çok fazla uzun metinle doldurmak ve sadece ekrandaki yazıları okumaktır. Oysa iyi bir sunum, anlatılanı destekleyici kısa notlar ve dikkat çekici görsel öğeler içermelidir. İzleyicinin ilgisini canlı tutmak için etkileşimli içerikler eklemek, sunumun kalitesini önemli ölçüde artırır. Başarılı bir sunum planı, giriş, gelişme ve sonuç bölümleriyle bir bütünlük içinde oluşturulmalıdır.",
+  "sorular": [
+    {
+      "soru": "Bir öğrenci, tasarladığı akıllı kalemlik projesini arkadaşlarına sunarken çok fazla teknik metin içeren slaytlar hazırlamıştır. Arkadaşları sunumun sıkıcı olduğunu ve görsellerin yetersiz kaldığını belirtmiştir. Bu durumu düzeltmek için öğrenci öncelikle ne yapmalıdır?",
+      "secenekler": {
+        "a": "Metin miktarını azaltıp teknik verileri grafik ve kısa videolarla desteklemelidir.",
+        "b": "Slayt sayısını iki katına çıkararak tüm detayları daha küçük puntolarla yazmalıdır.",
+        "c": "Sunumu sadece sözlü anlatıma çevirip görsel kullanmayı tamamen bırakmalıdır."
+      },
+      "dogru": "a",
+      "median_time_s": 45,
+      "ipucu": "Sunumlarda görselleştirme, metin okumaktan daha etkileyicidir.",
+      "id": "s08.teknoloji.u08.k01.orta.1",
+      "kaynak": "YZ taslağı (kazanım: TT.8.8.1)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Ürettiğiniz taşınabilir güneş enerjili şarj cihazı için bir sunum hazırlıyorsunuz. Sunumun 'gelişme' bölümünde hangi içeriğin yer alması en uygun olur?",
+      "secenekler": {
+        "a": "Ürünün kutu açılımı ve kişisel görüşler.",
+        "b": "Ürünün nasıl çalıştığı, özellikleri ve test sonuçları.",
+        "c": "İzleyicilere sorulacak genel sorular ve teşekkür bölümü."
+      },
+      "dogru": "b",
+      "median_time_s": 40,
+      "ipucu": "Gelişme kısmı projenin teknik detaylarını ve işlevselliğini açıklar.",
+      "id": "s08.teknoloji.u08.k01.orta.2",
+      "kaynak": "YZ taslağı (kazanım: TT.8.8.1)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir arkadaşınızın projesi için yaptığı sunumu izliyorsunuz. Arkadaşınız her slaytta farklı yazı tipleri ve birbirine zıt renkler kullanarak sunumun okunabilirliğini zorlaştırıyor. Bu sunumda hangi ilkeye dikkat edilmemiştir?",
+      "secenekler": {
+        "a": "Sunumun sadece video içeriklerden oluşması gerektiği ilkesi.",
+        "b": "Görsel bütünlük ve sade tasarım ilkeleri.",
+        "c": "Metinlerin sadece kalın punto ile yazılması gerektiği kuralı."
+      },
+      "dogru": "b",
+      "median_time_s": 35,
+      "ipucu": "Sunum tasarımı gözü yormamalı ve bütünlük taşımalıdır.",
+      "id": "s08.teknoloji.u08.k01.orta.3",
+      "kaynak": "YZ taslağı (kazanım: TT.8.8.1)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Çoklu ortam sunumlarında metin dışında kullanılan görsel, ses ve video gibi öğelere ne ad verilir?",
+      "secenekler": {
+        "a": "Ham veri",
+        "b": "Multimedya ögeleri",
+        "c": "Statik yazı"
+      },
+      "dogru": "b",
+      "median_time_s": 20,
+      "ipucu": "İngilizce 'multi' çok, 'media' ortam demektir.",
+      "id": "s08.teknoloji.u08.k01.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: TT.8.8.1)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Aşağıdakilerden hangisi etkili bir sunumun temel özelliklerinden biridir?",
+      "secenekler": {
+        "a": "Çok karmaşık grafikler kullanmak.",
+        "b": "Dinleyicilerle göz teması kurmak.",
+        "c": "Slaytları mümkün olduğunca uzun tutmak."
+      },
+      "dogru": "b",
+      "median_time_s": 20,
+      "ipucu": "İletişim sadece slayttaki yazılarla değil, sunan kişiyle kurulur.",
+      "id": "s08.teknoloji.u08.k01.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: TT.8.8.1)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.teknoloji.u08.k01",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:21:14.001518+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: TT.8.8.1)",
+  "video": null
+}

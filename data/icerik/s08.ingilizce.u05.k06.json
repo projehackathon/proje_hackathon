@@ -1,0 +1,84 @@
+{
+  "ozet": "Şehir ve mahalle hayatı, sosyal imkanların çeşitliliği ve yerleşim alanlarının kendine has özellikleri ile ilgilidir. Şehirler genellikle spor tesisleri, alışveriş merkezleri ve yoğun sosyal aktiviteler gibi avantajlar sunarken, kırsal bölgeler daha sakin, doğa ile iç içe ve huzurlu bir yaşam ortamı sağlar. Örneğin, bir öğrenci şehirde hafta sonu yüzme kursuna giderken, köyde yaşayan biri ormanda yürüyüş yapmayı tercih edebilir. Şehir hayatının her zaman daha iyi olduğunu düşünmek yaygın bir yanılgıdır; çünkü herkesin huzur ve hız beklentisi farklıdır. Yaşayacağımız yeri seçerken kendi ihtiyaçlarımızı ve çevrenin bize kattığı sosyal değerleri göz önünde bulundurmalıyız. Bu ünite, yaşadığımız çevrenin sosyal hayatımızı nasıl şekillendirdiğini anlamamıza yardımcı olur.",
+  "sorular": [
+    {
+      "soru": "Ayşe şehirde yaşamayı seviyor çünkü spor merkezlerine ve kütüphanelere kolayca ulaşabiliyor. Ancak gürültüden şikayetçi. Buna göre Ayşe için hangisi en mantıklı yorumdur?",
+      "secenekler": {
+        "a": "Ayşe şehirdeki sosyal imkanlardan memnun ama huzur arıyor.",
+        "b": "Ayşe kırsal hayattan nefret ediyor.",
+        "c": "Ayşe sadece açık hava sporlarını tercih ediyor."
+      },
+      "dogru": "a",
+      "median_time_s": 45,
+      "ipucu": "Metindeki avantaj (sosyal imkanlar) ve dezavantaj (gürültü) ilişkisine odaklan.",
+      "id": "s08.ingilizce.u05.k06.orta.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.5.R1)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Ali, 'Köyde yaşamak çok daha sakin, ancak arkadaşlarımla sinemaya gitmek için bir saat yol gitmem gerekiyor.' diyor. Ali'nin cümlesinden çıkarılacak sonuç nedir?",
+      "secenekler": {
+        "a": "Ali köyde yaşamaktan çok mutlu.",
+        "b": "Kırsal alanlarda sosyal aktivitelere erişim bazen kısıtlı olabilir.",
+        "c": "Ali'nin köyünde çok sayıda sinema salonu var."
+      },
+      "dogru": "b",
+      "median_time_s": 40,
+      "ipucu": "Ali'nin yaşadığı ulaşım zorluğuna dikkat et.",
+      "id": "s08.ingilizce.u05.k06.orta.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.5.R1)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir grup öğrenci 'şehirde yaşamanın avantajları' konulu bir sunum hazırlıyor. Aşağıdakilerden hangisi bu sunumda yer alması gereken bir ifadedir?",
+      "secenekler": {
+        "a": "Şehirde temiz hava ve sessizlik her zaman ön plandadır.",
+        "b": "Şehirlerde profesyonel spor tesislerine erişim oldukça kolaydır.",
+        "c": "Şehir yaşamı kırsal yaşamdan daha az maliyetlidir."
+      },
+      "dogru": "b",
+      "median_time_s": 35,
+      "ipucu": "Şehirlerin genel sosyal imkanlarını düşün.",
+      "id": "s08.ingilizce.u05.k06.orta.3",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.5.R1)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Hangisi şehir hayatının sosyal bir avantajı olarak değerlendirilebilir?",
+      "secenekler": {
+        "a": "Daha az sosyal tesis.",
+        "b": "Trafik yoğunluğu.",
+        "c": "Çeşitli spor kurslarına kolay erişim."
+      },
+      "dogru": "c",
+      "median_time_s": 20,
+      "ipucu": "Sosyal aktivite kelimesini hatırla.",
+      "id": "s08.ingilizce.u05.k06.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.5.R1)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Kırsal (rural) yaşamın en belirgin özelliği aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "a": "Gürültülü sokaklar.",
+        "b": "Doğa ile iç içe, daha sakin bir ortam.",
+        "c": "Çok sayıda devasa alışveriş merkezleri."
+      },
+      "dogru": "b",
+      "median_time_s": 20,
+      "ipucu": "Şehrin tersi olan yaşam tarzını düşün.",
+      "id": "s08.ingilizce.u05.k06.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.5.R1)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.ingilizce.u05.k06",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:02:03.887997+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: ENG.8.5.R1)",
+  "video": null
+}

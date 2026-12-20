@@ -1,0 +1,84 @@
+{
+  "ozet": "Doğa yaşamı ve küresel sorunlar, çevremizdeki ekosistemi ve doğal dengemizi korumakla ilgilidir. Doğal afetler; deprem, sel veya orman yangını gibi olaylarla hem insanların yaşam alanlarını hem de hayvanların yuvalarını ciddi şekilde etkiler. Örneğin, küresel ısınma buzulların erimesine ve kutup ayılarının yaşam alanlarını kaybetmesine neden olur. İnsanlar ise bu afetler sonucunda evsiz kalabilir veya temiz suya ulaşmakta zorluk yaşayabilir. Bu konuda sık yapılan bir yanlış, doğal afetlerin sadece doğal bir süreç olduğunu düşünerek insanların çevre üzerindeki etkisini yok saymaktır. Oysa sürdürülebilir bir yaşam için bireysel farkındalık ve doğayı koruma bilinci hayati önem taşır. Doğayı küçük adımlarla bile olsa koruyarak geleceğimizi güvence altına alabiliriz.",
+  "sorular": [
+    {
+      "soru": "Which of the following is the best way to explain why polar bears are in danger based on the unit context?",
+      "secenekler": {
+        "a": "Because people build too many skyscrapers in cities.",
+        "b": "Because global warming causes ice to melt in their habitat.",
+        "c": "Because they cannot find enough food in the forest fires."
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Focus on the effect of climate change on frozen areas.",
+      "id": "s08.ingilizce.u07.k23.orta.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.7.S5)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "If a severe earthquake destroys a village, what would be the most likely consequence for the inhabitants?",
+      "secenekler": {
+        "a": "They will have more natural resources to use.",
+        "b": "They will live in a healthier environment immediately.",
+        "c": "They will lose their shelters and struggle to find basic needs."
+      },
+      "dogru": "c",
+      "median_time_s": 50,
+      "ipucu": "Think about the immediate impact of a disaster on human homes.",
+      "id": "s08.ingilizce.u07.k23.orta.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.7.S5)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "How do forest fires affect the ecosystem differently than a simple change in weather?",
+      "secenekler": {
+        "a": "They provide more trees for the animals.",
+        "b": "They destroy habitats and cause many animals to lose their lives.",
+        "c": "They help the flowers grow faster in the spring."
+      },
+      "dogru": "b",
+      "median_time_s": 55,
+      "ipucu": "Consider the long-term damage to the wildlife and nature.",
+      "id": "s08.ingilizce.u07.k23.orta.3",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.7.S5)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Which natural disaster is usually caused by excessive rain and causes water to overflow?",
+      "secenekler": {
+        "a": "Flood",
+        "b": "Earthquake",
+        "c": "Volcano"
+      },
+      "dogru": "a",
+      "median_time_s": 20,
+      "ipucu": "It is related to too much water everywhere.",
+      "id": "s08.ingilizce.u07.k23.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.7.S5)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "What is one major global problem that leads to the melting of glaciers?",
+      "secenekler": {
+        "a": "Recycling",
+        "b": "Global warming",
+        "c": "Planting trees"
+      },
+      "dogru": "b",
+      "median_time_s": 20,
+      "ipucu": "Think about the rising temperatures of the Earth.",
+      "id": "s08.ingilizce.u07.k23.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.7.S5)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.ingilizce.u07.k23",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:08:11.022944+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: ENG.8.7.S5)",
+  "video": null
+}

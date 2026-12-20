@@ -1,0 +1,84 @@
+{
+  "ozet": "Söz varlığını geliştirmek, bir metni okurken sadece olay örgüsünü anlamakla kalmayıp, yazarın seçtiği kelimelerin dünyasını keşfetmek demektir. Kelimelerin yan ve mecaz anlamlarını fark ederek, bağlam içindeki yeni kullanımlarını kendi cümlelerimizde kullanmak dil becerimizi zenginleştirir. Örneğin, 'gözden düşmek' deyimini bir metinde okuduğumuzda, bunun sadece fiziksel bir eylem değil, değer kaybetmek anlamına geldiğini çözümlememiz gerekir. En sık yapılan yanlış ise, metindeki yeni bir kelimenin anlamını bağlama bakmadan sadece sözlükteki ilk karşılığıyla yorumlamaktır. Oysa kelimeler, cümlenin içinde adeta renk değiştirirler. Bu çözümleme süreci, düşünce dünyamızı genişletir ve kendimizi daha etkili ifade etmemize yardımcı olur. Okumalarımızda bu yöntemi izlemek, kelime dağarcığımızı hızla geliştirir.",
+  "sorular": [
+    {
+      "soru": "Bir metinde 'Eski defterleri açmayalım' ifadesi kullanılmışsa, yazarın buradaki 'defter açmak' sözcük grubuyla kastettiği temel anlam aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "a": "Kırtasiye malzemeleriyle yeni bir çalışma yapmak",
+        "b": "Geçmişte yaşanmış tatsız olayları yeniden konuşmak",
+        "c": "Unutulmuş bilgileri kütüphaneden araştırmak"
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Cümledeki 'eski' ifadesi, olayın zamanıyla ilgili bir ipucu vermektedir.",
+      "id": "s08.turkce.u05.k17.orta.1",
+      "kaynak": "YZ taslağı (kazanım: T.O.8.20)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir yazar, bir karakteri anlatırken 'Onun bakışları odayı ısıttı' ifadesini kullanıyor. Bu cümledeki 'ısıtmak' sözcüğünün kazandığı anlam aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "a": "Odadaki sıcaklık derecesini fiziksel olarak artırmak",
+        "b": "Odaya giren herkesin üşümesini engellemek",
+        "c": "Ortama samimi ve güven veren bir enerji yaymak"
+      },
+      "dogru": "c",
+      "median_time_s": 50,
+      "ipucu": "Bakışların sıcaklığı fiziksel bir derece değişimi değil, duygusal bir durumdur.",
+      "id": "s08.turkce.u05.k17.orta.2",
+      "kaynak": "YZ taslağı (kazanım: T.O.8.20)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Metinde 'Doğa, bize sunduğu hazineleri cömertçe sergiliyordu' cümlesindeki 'hazine' kelimesi metin bağlamına göre aşağıdakilerden hangisini simgelemektedir?",
+      "secenekler": {
+        "a": "Toprağın altındaki altın ve değerli madenleri",
+        "b": "Doğadaki çiçekleri, ağaçları ve tüm güzellikleri",
+        "c": "Eski zamanlardan kalan gizli kutuları"
+      },
+      "dogru": "b",
+      "median_time_s": 40,
+      "ipucu": "Doğanın sunduğu güzellikleri düşünerek metaforik bir anlam yükleyiniz.",
+      "id": "s08.turkce.u05.k17.orta.3",
+      "kaynak": "YZ taslağı (kazanım: T.O.8.20)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Bir kelimenin cümlede kazandığı yeni ve farklı anlama ne ad verilir?",
+      "secenekler": {
+        "a": "Bağlamsal anlam",
+        "b": "Terim anlam",
+        "c": "Sayısal anlam"
+      },
+      "dogru": "a",
+      "median_time_s": 20,
+      "ipucu": "Kelimenin içinde bulunduğu cümleye göre kazandığı değerden bahsediyoruz.",
+      "id": "s08.turkce.u05.k17.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: T.O.8.20)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "'Bu kararı verirken biraz tartmalısın' cümlesinde 'tartmak' kelimesi hangi anlamda kullanılmıştır?",
+      "secenekler": {
+        "a": "Kilo ölçümü yapmak",
+        "b": "İyice düşünmek ve değerlendirmek",
+        "c": "Market alışverişi yapmak"
+      },
+      "dogru": "b",
+      "median_time_s": 25,
+      "ipucu": "Burada bir ağırlık ölçmekten ziyade, zihinsel bir süreçten bahsedilmektedir.",
+      "id": "s08.turkce.u05.k17.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: T.O.8.20)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.turkce.u05.k17",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:36:04.191573+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: T.O.8.20)",
+  "video": null
+}

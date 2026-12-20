@@ -1,0 +1,84 @@
+{
+  "ozet": "Classroom life and learning, öğrencilerin okul ortamındaki öğrenme tercihlerini ve kullandıkları teknolojik araçları kapsayan bir ünitedir. Bu ünite, hangi öğrenme biçimlerini sevdiğimizi ve derslerde hangi dijital kaynaklardan faydalandığımızı ifade etmemize yardımcı olur. Örneğin, bazı öğrenciler görsellerle desteklenen videoları izlerken daha iyi öğrenirler. Bazıları ise grupla çalışmayı veya interaktif oyunları tercih ederler. Bu süreçte temel amaç, kendi öğrenme stilimizi keşfetmektir. Birçok öğrenci sadece tercih ettiği aktiviteyi söylemenin yeterli olduğunu düşünerek nedenini belirtmeyi ihmal eder. Oysa 'I prefer watching videos because they make the topics clearer' gibi cümleler, tercihin arkasındaki mantığı göstermek için daha etkilidir.",
+  "sorular": [
+    {
+      "soru": "Ayşe, öğretmeninin sınıfta akıllı tahta kullanmasını çok seviyor çünkü dijital oyunlar sayesinde konuları daha kolay anlıyor. Bu durumda Ayşe'nin öğrenme tercihi için aşağıdakilerden hangisi söylenebilir?",
+      "secenekler": {
+        "a": "She prefers traditional lecture methods over technology.",
+        "b": "She enjoys interactive learning with digital tools.",
+        "c": "She likes studying alone with physical books only."
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Metinde 'akıllı tahta' ve 'dijital oyunlar' ifadeleri hangi öğrenme tarzına işaret ediyor?",
+      "id": "s08.ingilizce.u02.k01.orta.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.2.L1)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Ali: 'I don't like listening to long lectures, but I love working in groups.' Can: 'I totally agree with you, sharing ideas is much better.' Yukarıdaki diyalogdan yola çıkarak Can hakkında ne söylenebilir?",
+      "secenekler": {
+        "a": "Can prefers individual study over group work.",
+        "b": "Can dislikes the idea of sharing his thoughts.",
+        "c": "Can has the same learning preference as Ali."
+      },
+      "dogru": "c",
+      "median_time_s": 50,
+      "ipucu": "Can, Ali'nin söylediklerine 'I totally agree' diyerek katıldığını belirtiyor.",
+      "id": "s08.ingilizce.u02.k01.orta.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.2.L1)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir öğretmen, görsel zekası yüksek olan öğrencileri için bir sunum hazırlıyor. Öğrencilerin derse hazırlanırken en çok dikkat etmesi gereken şey nedir?",
+      "secenekler": {
+        "a": "Ignoring the visual content and just taking notes.",
+        "b": "Focusing on the images and key visuals in the presentation.",
+        "c": "Preparing questions only about the auditory parts."
+      },
+      "dogru": "b",
+      "median_time_s": 40,
+      "ipucu": "Görsel zekası olan öğrenciler bilgiyi nasıl daha iyi kavrar?",
+      "id": "s08.ingilizce.u02.k01.orta.3",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.2.L1)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "I prefer ... because I can watch interesting videos.",
+      "secenekler": {
+        "a": "online learning",
+        "b": "reading alone",
+        "c": "writing essays"
+      },
+      "dogru": "a",
+      "median_time_s": 20,
+      "ipucu": "Video izlemek hangi öğrenme yöntemiyle ilgilidir?",
+      "id": "s08.ingilizce.u02.k01.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.2.L1)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Which one is a technology tool used in classrooms?",
+      "secenekler": {
+        "a": "Eraser",
+        "b": "Smartboard",
+        "c": "Notebook"
+      },
+      "dogru": "b",
+      "median_time_s": 15,
+      "ipucu": "Hangisi dijital bir teknolojidir?",
+      "id": "s08.ingilizce.u02.k01.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.2.L1)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.ingilizce.u02.k01",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T01:54:04.221995+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: ENG.8.2.L1)",
+  "video": null
+}

@@ -1,0 +1,84 @@
+{
+  "ozet": "Gerçek sayılar kümesi, rasyonel ve irrasyonel sayıların birleşimiyle oluşan, sayı doğrusu üzerindeki tüm noktaları kapsayan geniş bir kümedir. Sayı doğrusu üzerinde iki nokta arasındaki tüm değerler bir aralık belirtir ve bu aralıklar köşeli ya da yuvarlak parantezlerle gösterilir. Örneğin, 2 ile 5 arasındaki sayıları gösteren [2, 5] aralığı, hem 2'yi hem de 5'i kapsayan tüm gerçek sayıları ifade eder. Bu aralıkları çizerken başlangıç ve bitiş noktalarının dahil olup olmadığını doğru işaretlemek, yani içleri dolu veya boş daire kullanmak çok kritiktir. En sık yapılan hata, aralık içindeki tam sayıların sadece tam sayılardan ibaret olduğunu düşünmektir; oysa aralıklar sonsuz sayıda ondalık ve irrasyonel sayı içerir. Gerçek sayı aralıklarını anlamak, değişkenlerin alabileceği değer aralıklarını tahmin etmemize yardımcı olur. Bu matematiksel dili kullanmak, karmaşık problemleri görselleştirmemizi sağlar.",
+  "sorular": [
+    {
+      "soru": "Bir termometre oda sıcaklığının 18 derece ile 24 derece arasında olduğunu göstermektedir. 18 derece dahil ancak 24 derece hariç olan bu aralık, sayı doğrusunda aşağıdakilerden hangisiyle ifade edilir?",
+      "secenekler": {
+        "a": "(18, 24)",
+        "b": "[18, 24)",
+        "c": "[18, 24]"
+      },
+      "dogru": "b",
+      "median_time_s": 60,
+      "ipucu": "Dahil olan uç noktalar için köşeli, hariç olanlar için yuvarlak parantez kullanılır.",
+      "id": "s08.matematik.u01.k04.orta.1",
+      "kaynak": "YZ taslağı (kazanım: MAT.8.1.4)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Sayı doğrusu üzerinde -3 ile 4 arasında bulunan ve -3 ile 4 sayılarını da içeren aralıktaki tam sayıların toplamı kaçtır?",
+      "secenekler": {
+        "a": ",4",
+        "b": "6",
+        "c": "7"
+      },
+      "dogru": "a",
+      "median_time_s": 75,
+      "ipucu": "Aralıktaki tüm tam sayıları listeleyip toplamayı dene.",
+      "id": "s08.matematik.u01.k04.orta.2",
+      "kaynak": "YZ taslağı (kazanım: MAT.8.1.4)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir yarış parkurunda hız sınırının 60 km/s ile 110 km/s arasında olduğu belirtilmiştir. Eğer bir araç bu aralıkta (60 ve 110 dahil değil) hız yapıyorsa, hızı için aşağıdakilerden hangisi doğrudur?",
+      "secenekler": {
+        "a": "60 < v < 110",
+        "b": "60 <= v <= 110",
+        "c": "v > 110"
+      },
+      "dogru": "a",
+      "median_time_s": 65,
+      "ipucu": "Dahil olmayan durumlar için eşitsizliklerde sadece küçüktür veya büyüktür sembolü kullanılır.",
+      "id": "s08.matematik.u01.k04.orta.3",
+      "kaynak": "YZ taslağı (kazanım: MAT.8.1.4)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Sayı doğrusunda (2, 5) aralığı neyi ifade eder?",
+      "secenekler": {
+        "a": "Sadece 2 ve 5 sayılarını",
+        "b": "2'den büyük 5'ten küçük sayıları",
+        "c": "2 ve 5 dahil olmak üzere tüm sayıları"
+      },
+      "dogru": "b",
+      "median_time_s": 30,
+      "ipucu": "Yuvarlak parantez uç noktaların dahil olmadığını gösterir.",
+      "id": "s08.matematik.u01.k04.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: MAT.8.1.4)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Aşağıdakilerden hangisi [4, 9] aralığındaki bir tam sayıdır?",
+      "secenekler": {
+        "a": "3",
+        "b": "4",
+        "c": "10"
+      },
+      "dogru": "b",
+      "median_time_s": 30,
+      "ipucu": "Köşeli parantez uç noktaların aralığa dahil olduğunu ifade eder.",
+      "id": "s08.matematik.u01.k04.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: MAT.8.1.4)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.matematik.u01.k04",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:13:12.226876+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: MAT.8.1.4)",
+  "video": null
+}

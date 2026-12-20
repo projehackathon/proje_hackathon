@@ -1,0 +1,84 @@
+{
+  "ozet": "Konuşma sürecini değerlendirmek, sözlü iletişimimizdeki etkili ve eksik yönleri analiz ederek daha iyi bir anlatıcı olma çabasıdır. Bu süreçte sadece ne söylediğimize değil, vücut dilimize, ses tonumuza ve dinleyicilerle kurduğumuz göz temasına da dikkat ederiz. Örneğin, bir arkadaşınıza tatilinizi anlatırken, anlattıklarınızın onu heyecanlandırıp heyecanlandırmadığını gözlemlemek, kendi konuşma sürecinizi değerlendirdiğinizi gösterir. Eğer dinleyici sıkılmış görünüyorsa, bir sonraki anlatımınızda ses tonunuzu daha canlı kullanmayı veya detayları azaltmayı düşünebilirsiniz. Birçok kişi konuşurken sıkça yapılan hatalardan biri olan 'eee', 'hımm' gibi gereksiz sesleri fazla kullanma konusunu göz ardı eder. Oysa kendi konuşmanızı kaydedip dinlemek, bu tür alışkanlıkları fark edip düzeltmek için oldukça etkili bir yoldur.",
+  "sorular": [
+    {
+      "soru": "Bir sunum sonunda arkadaşlarınızın size 'Konuşurken çok fazla elinle oynadın ve sürekli yere baktın' demesi, konuşma sürecinin hangi aşamasına dair bir geri bildirimdir?",
+      "secenekler": {
+        "a": "Kullanılan dilin doğruluğuna",
+        "b": "Beden dili ve iletişim becerilerine",
+        "c": "Konunun seçimindeki özgünlüğe"
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Konuşmacının sözsüz mesajları, dinleyici üzerinde büyük bir etki bırakır.",
+      "id": "s08.turkce.u03.k23.orta.1",
+      "kaynak": "YZ taslağı (kazanım: T.K.8.26)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Konuşma kaydını dinleyen bir öğrenci, bazı yerlerde çok hızlı konuştuğunu ve bu yüzden bazı kelimelerin anlaşılamadığını fark etmiştir. Bu öğrencinin yaptığı çalışma için aşağıdakilerden hangisi söylenebilir?",
+      "secenekler": {
+        "a": "Kendi konuşma sürecini objektif bir şekilde değerlendirmektedir.",
+        "b": "Sadece başkalarının eleştirilerini önemsemektedir.",
+        "c": "Konuşma içeriğinin tamamen değiştirilmesi gerektiğini savunmaktadır."
+      },
+      "dogru": "a",
+      "median_time_s": 50,
+      "ipucu": "Hatalarını fark edip analiz etmek, gelişimin ilk adımıdır.",
+      "id": "s08.turkce.u03.k23.orta.2",
+      "kaynak": "YZ taslağı (kazanım: T.K.8.26)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Konuşma yaparken 'göz teması kurmak' neden konuşma sürecinin kalitesini artırır?",
+      "secenekler": {
+        "a": "Dinleyiciyi konunun önemine dair ikna etmek ve bağ kurmak için",
+        "b": "Konuşmacının aklındakileri daha hızlı hatırlamasını sağlamak için",
+        "c": "Sadece dinleyicinin ne yaptığını takip etmek için"
+      },
+      "dogru": "a",
+      "median_time_s": 40,
+      "ipucu": "Göz teması güven verir ve iletişimi canlı tutar.",
+      "id": "s08.turkce.u03.k23.orta.3",
+      "kaynak": "YZ taslağı (kazanım: T.K.8.26)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Konuşma sürecini değerlendirmek için en etkili yöntemlerden biri nedir?",
+      "secenekler": {
+        "a": "Konuşurken kimseyi dinlememek",
+        "b": "Konuşmayı kaydedip daha sonra dinlemek",
+        "c": "Konuşmayı hiç hazırlık yapmadan sürdürmek"
+      },
+      "dogru": "b",
+      "median_time_s": 20,
+      "ipucu": "Kendi sesinizi ve tavırlarınızı dışarıdan bir gözle görmenizi sağlar.",
+      "id": "s08.turkce.u03.k23.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: T.K.8.26)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Aşağıdakilerden hangisi etkili bir konuşma sürecinde dikkat edilmesi gereken bir unsur değildir?",
+      "secenekler": {
+        "a": "Ses tonunun uygunluğu",
+        "b": "Beden dilinin kullanımı",
+        "c": "Dinleyiciyi sürekli bölmek"
+      },
+      "dogru": "c",
+      "median_time_s": 25,
+      "ipucu": "Konuşma süreci, karşılıklı saygıya dayanır.",
+      "id": "s08.turkce.u03.k23.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: T.K.8.26)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.turkce.u03.k23",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:30:04.129059+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: T.K.8.26)",
+  "video": null
+}

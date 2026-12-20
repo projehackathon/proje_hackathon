@@ -1,0 +1,84 @@
+{
+  "ozet": "Okul hayatı, sadece ders çalışılan bir yer değil; spor müsabakaları, drama kulüpleri ve özel kutlamalarla renklenen sosyal bir alandır. Öğrenciler, 'Sports Day' veya 'Science Fair' gibi etkinliklerle takım çalışmasını öğrenir ve arkadaşlık bağlarını güçlendirirler. Örneğin, bir öğrenci okul korosunda şarkı söylerken özgüven kazanır ve sorumluluk almayı deneyimler. Okulda düzenlenen milli bayram kutlamaları, toplumsal aidiyet duygusunu pekiştirmek için oldukça değerlidir. Sık yapılan bir yanlış ise okul hayatını sadece sınavlardan ibaret görmektir. Oysa okulun sunduğu sosyal imkanlar, kişisel gelişimin en önemli parçasıdır. Bu etkinlikler sayesinde öğrenciler, akademik başarılarının yanı sıra hobilerini keşfetme fırsatı bulurlar.",
+  "sorular": [
+    {
+      "soru": "Ayşe, okulundaki tiyatro kulübünün sahneye koyduğu oyun için kostümlerin hazırlanmasına yardım etti. Bu etkinlik onun için neden değerlidir?",
+      "secenekler": {
+        "a": "Sadece sınav notlarını yükselteceği için",
+        "b": "Takım çalışmasını ve yaratıcılığını geliştirdiği için",
+        "c": "Ders çalışmaktan kaçınmak istediği için"
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Tiyatro gibi sanatsal etkinlikler bireysel becerilerin ve iş birliğinin gelişmesine katkı sağlar.",
+      "id": "s08.ingilizce.u01.k23.orta.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.1.S5)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir okulun 'Environment Day' (Çevre Günü) etkinlikleri kapsamında ağaç dikmesi hangi amaca hizmet eder?",
+      "secenekler": {
+        "a": "Öğrencilere çevreyi koruma bilinci kazandırmak",
+        "b": "Okulun bahçesini sadece süslemek",
+        "c": "Öğrencileri dersten uzaklaştırıp yormak"
+      },
+      "dogru": "a",
+      "median_time_s": 40,
+      "ipucu": "Çevre günleri, doğaya karşı sorumluluklarımızı hatırlatmak için kutlanır.",
+      "id": "s08.ingilizce.u01.k23.orta.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.1.S5)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Milli bayram kutlamalarının okul hayatındaki temel işlevi nedir?",
+      "secenekler": {
+        "a": "Sadece tatil günlerini belirlemek",
+        "b": "Ortak değerleri ve toplumsal bağlılığı güçlendirmek",
+        "c": "Okul binasının bakımını yapmak"
+      },
+      "dogru": "b",
+      "median_time_s": 35,
+      "ipucu": "Milli kutlamalar tarihsel değerlerimizi ve birliğimizi yansıtır.",
+      "id": "s08.ingilizce.u01.k23.orta.3",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.1.S5)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Okulda düzenlenen futbol turnuvası hangi kategoriye girer?",
+      "secenekler": {
+        "a": "Spor etkinlikleri",
+        "b": "Ders çalışmaları",
+        "c": "Sınav hazırlığı"
+      },
+      "dogru": "a",
+      "median_time_s": 20,
+      "ipucu": "Futbol, voleybol gibi aktiviteler fiziksel hareketlilik gerektirir.",
+      "id": "s08.ingilizce.u01.k23.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.1.S5)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Okulda düzenlenen 'Drama Kulübü' çalışmaları hangi alanı destekler?",
+      "secenekler": {
+        "a": "Matematik becerileri",
+        "b": "Sanat ve sahne performansları",
+        "c": "Sadece temizlik işleri"
+      },
+      "dogru": "b",
+      "median_time_s": 20,
+      "ipucu": "Drama, tiyatro ve oyunculukla ilgilidir.",
+      "id": "s08.ingilizce.u01.k23.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.1.S5)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.ingilizce.u01.k23",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T01:53:13.034273+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: ENG.8.1.S5)",
+  "video": null
+}

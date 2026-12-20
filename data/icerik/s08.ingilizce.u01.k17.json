@@ -1,0 +1,84 @@
+{
+  "ozet": "Okul hayatı ve eğitim, öğrencilerin sadece ders çalıştığı değil, aynı zamanda sosyal becerilerini geliştirdiği dinamik bir süreçtir. Bu süreçte spor müsabakaları, müzik dinletileri ve drama gösterileri gibi okul etkinlikleri bireysel yetenekleri keşfetmemizi sağlar. Ayrıca ulusal bayramlar ve özel günler, okul ortamında birlik ve beraberlik duygusunu pekiştiren en önemli kutlamalardır. Bu etkinlikleri yazılı metinlerinizde anlatırken, zaman ifadelerini doğru kullanarak süreci kronolojik bir sırayla aktarmanız iletişiminizi güçlendirir. Örneğin, bir spor turnuvasını anlatırken sadece sonucu yazmak yerine, hazırlık aşamasından zafer anına kadar olan süreci adım adım betimlemek okuyucunun ilgisini artırır. Birçok öğrenci etkinlikleri anlatırken sadece 'çok eğlenceliydi' gibi genel ifadeler kullanır, bu da yazının detaydan yoksun kalmasına neden olur. Bunun yerine, etkinlikte neler yaptığınızı ve ne hissettiğinizi somut örneklerle belirtmek yazınızı çok daha etkileyici kılacaktır.",
+  "sorular": [
+    {
+      "soru": "Ayşe, okulundaki bahar şenliği hakkında bir yazı yazmaktadır. Yazısında 'Önce bahçeyi süsledik, ardından tüm okul bir araya gelerek halk oyunları sergiledik.' demiştir. Ayşe'nin bu metni daha etkili hale getirmesi için aşağıdakilerden hangisini yapması en uygundur?",
+      "secenekler": {
+        "a": "Sadece etkinliğin ne kadar sürdüğünü belirtmesi",
+        "b": "Etkinlik sırasında yaşadığı duyguları ve grubun hazırlık sürecini detaylandırması",
+        "c": "Etkinliğe katılmayan arkadaşlarına sitem etmesi"
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Etkili bir anlatım, okuyucunun o anı zihninde canlandırmasını sağlayan detaylar içerir.",
+      "id": "s08.ingilizce.u01.k17.orta.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.1.W6)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir okul gazetesi için 'Ulusal Egemenlik ve Çocuk Bayramı' kutlamalarını yazıyorsunuz. Yazınızda kutlamaların sadece tarihini yazmak yerine nelerden bahsetmek okuyucuda daha güçlü bir etki bırakır?",
+      "secenekler": {
+        "a": "Okuldaki törenin saat kaçta bittiği",
+        "b": "Sadece okul müdürünün yaptığı konuşmanın metni",
+        "c": "Öğrencilerin hazırladığı gösterilerin ve kutlamaların yarattığı coşkulu atmosfer"
+      },
+      "dogru": "c",
+      "median_time_s": 40,
+      "ipucu": "Okul etkinliklerini anlatırken, kişisel deneyimler ve duygular metne derinlik katar.",
+      "id": "s08.ingilizce.u01.k17.orta.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.1.W6)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Okulunuzun tiyatro kulübüyle bir oyun sergilediniz. Yazınızda 'Oyuna çok hazırlandık, sahne çok güzeldi.' cümlesini kullandıktan sonra, yazıyı geliştirmek için hangi ifadeyi eklemek daha mantıklıdır?",
+      "secenekler": {
+        "a": "Derslerime çalışmayı ihmal ettim",
+        "b": "Prova sırasında yaptığımız hatalardan nasıl ders çıkardığımızı ve sahnedeki heyecanımızı",
+        "c": "Okulun diğer günlerinde hangi dersleri gördüğümüzü"
+      },
+      "dogru": "b",
+      "median_time_s": 50,
+      "ipucu": "Süreci anlatan yazılar, gelişimi ve öğrenilenleri vurguladığında daha anlamlı olur.",
+      "id": "s08.ingilizce.u01.k17.orta.3",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.1.W6)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Okul etkinliklerini anlatan bir yazıda aşağıdakilerden hangisi bir 'okul etkinliği' örneğidir?",
+      "secenekler": {
+        "a": "Market alışverişi yapmak",
+        "b": "Okul bahçesinde düzenlenen spor turnuvası",
+        "c": "Evde yapılan pazar kahvaltısı"
+      },
+      "dogru": "b",
+      "median_time_s": 20,
+      "ipucu": "Okul sınırları içerisinde ve genellikle eğitim amaçlı yapılan organizasyonları düşün.",
+      "id": "s08.ingilizce.u01.k17.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.1.W6)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Aşağıdakilerden hangisi ulusal bir bayram kutlaması için uygun bir konu başlığı olabilir?",
+      "secenekler": {
+        "a": "Okulumuzdaki 29 Ekim Cumhuriyet Bayramı Coşkusu",
+        "b": "Yaz tatilinde gittiğim deniz",
+        "c": "En sevdiğim yemek tarifleri"
+      },
+      "dogru": "a",
+      "median_time_s": 20,
+      "ipucu": "Ulusal bayramlar, ülkenin tarihiyle ilgili önemli günlerdir.",
+      "id": "s08.ingilizce.u01.k17.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.1.W6)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.ingilizce.u01.k17",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T01:53:05.190981+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: ENG.8.1.W6)",
+  "video": null
+}

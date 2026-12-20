@@ -1,0 +1,84 @@
+{
+  "ozet": "Üst düzey çıkarımlar, bir metinde açıkça yazılmayan ancak verilen ipuçları ve mantıksal bağlantılar sayesinde ulaşılan gizli anlamları keşfetme becerisidir. Bir metni okurken sadece kelimelerin sözlük anlamlarına değil, yazarın neden o kelimeleri seçtiğine ve olaylar arasındaki görünmeyen bağlara odaklanmak gerekir. Örneğin, bir hikayede karakterin ellerinin titrediği ve sürekli kapıya baktığı yazılıyorsa, burada doğrudan 'korku' kelimesi geçmese bile karakterin endişeli olduğu çıkarımını yapabiliriz. Sık yapılan bir yanlış ise metinde yazmayan bilgileri kendi ön yargılarımıza dayanarak metne eklemektir. Metni yorumlarken kendi düşüncelerimizden ziyade metnin sunduğu kanıtlara bağlı kalmalıyız. Bu beceri, sosyal ilişkilerimizde karşımızdakinin sözlerinin altındaki gerçek duyguları anlamamıza da yardımcı olur. Eleştirel okuma yaparak zihnimizi geliştirmek, metnin derin anlamını kavramak için en etkili yoldur.",
+  "sorular": [
+    {
+      "soru": "Bir yazar, öyküsünün sonunda ana karakterin eski bir fotoğrafı çekmecenin en dibine koyup üzerini kalın bir kitapla kapattığını belirtmiştir. Bu durum karakterle ilgili hangi çıkarımı doğrular?",
+      "secenekler": {
+        "a": "Karakter, eşyalarını düzenli tutmaya çalışan biridir.",
+        "b": "Karakter, geçmişteki bir hatıra ile arasına mesafe koymak istemektedir.",
+        "c": "Karakter, fotoğrafın kaybolacağından endişe etmektedir."
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Fotoğrafın gizlenmesi, üzerinin örtülmesi bir yüzleşme isteksizliğini gösterir.",
+      "id": "s08.turkce.u01.k15.orta.1",
+      "kaynak": "YZ taslağı (kazanım: T.O.8.8)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Arkadaşı ona başarısını tebrik etmek için sarıldığında, onun sadece gözlerini kaçırıp gülümsediğini gören bir öğrenci ne düşünmelidir?",
+      "secenekler": {
+        "a": "Arkadaşı ona karşı büyük bir sevgi ve hayranlık beslemektedir.",
+        "b": "Arkadaşı başarısını içtenlikle kutlamayı reddetmektedir.",
+        "c": "Arkadaşının iç dünyasında başarısına dair gizli bir burukluk olabilir."
+      },
+      "dogru": "c",
+      "median_time_s": 50,
+      "ipucu": "Göz temasından kaçınmak, söylenmeyen bir huzursuzluğun işareti olabilir.",
+      "id": "s08.turkce.u01.k15.orta.2",
+      "kaynak": "YZ taslağı (kazanım: T.O.8.8)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir metinde 'Yeni aldığı paltonun etiketini çıkarmadan günlerce giydi' cümlesi geçiyorsa, bu durum karakter hakkında neyi gösterir?",
+      "secenekler": {
+        "a": "Karakter, eşyalarına karşı çok dikkatsiz ve dağınıktır.",
+        "b": "Karakter, yeni bir hayata başlama konusunda kararsızlık yaşamaktadır.",
+        "c": "Karakter, satın aldığı üründen memnun kalmamıştır."
+      },
+      "dogru": "b",
+      "median_time_s": 40,
+      "ipucu": "Etiketin çıkarılmaması, eşyayı tam olarak sahiplenmemenin bir sembolü olabilir.",
+      "id": "s08.turkce.u01.k15.orta.3",
+      "kaynak": "YZ taslağı (kazanım: T.O.8.8)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Metindeki açık ifadelerden yola çıkarak yazarın duygusunu tahmin etme becerisine ne denir?",
+      "secenekler": {
+        "a": "Üst düzey çıkarım yapma",
+        "b": "Kelimelerin eş anlamlısını bulma",
+        "c": "Metindeki yazım yanlışlarını düzeltme"
+      },
+      "dogru": "a",
+      "median_time_s": 20,
+      "ipucu": "Metnin derin anlamını belirlemek ile ilgili bir kavramdır.",
+      "id": "s08.turkce.u01.k15.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: T.O.8.8)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Bir metnin derin anlamını belirlerken aşağıdakilerden hangisi yanlıştır?",
+      "secenekler": {
+        "a": "Metindeki ipuçlarını dikkatle incelemek",
+        "b": "Sadece metinde açıkça yazan bilgileri kabul etmek",
+        "c": "Olaylar arasındaki mantıksal bağları kurmak"
+      },
+      "dogru": "b",
+      "median_time_s": 25,
+      "ipucu": "Derin anlam, metnin içinde gizli olanı bulmaktır.",
+      "id": "s08.turkce.u01.k15.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: T.O.8.8)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.turkce.u01.k15",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:23:05.096994+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: T.O.8.8)",
+  "video": null
+}

@@ -1,0 +1,84 @@
+{
+  "ozet": "Söz varlığını geliştirmek, bir metni okurken karşılaştığımız yeni kelimelerin anlamlarını bağlamdan yola çıkarak keşfetme sürecidir. Bir kelimenin sadece sözlükteki ilk anlamıyla sınırlı kalmayıp, cümlede kazandığı yan veya mecaz anlamları kavramak bu becerinin temelidir. Örneğin, 'soğuk' kelimesini sadece hava sıcaklığı için değil, birinin davranışlarındaki uzaklığı ifade etmek için de kullanabiliriz. Metinleri okurken o kelimenin cümlenin bütününde hangi duygu veya düşünceyi pekiştirdiğine bakmalıyız. Sık yapılan en büyük yanlış ise bir kelimeyle karşılaşıldığında hemen sözlüğe bakıp sadece ilk tanımı ezberlemektir. Oysa önemli olan, yazarın o kelimeyle metne nasıl bir renk kattığını analiz etmektir. Kelimelerin dünyasını keşfettikçe düşünce dünyamız da zenginleşecektir.",
+  "sorular": [
+    {
+      "soru": "'Bu sessiz kitaplık, zihnimizdeki fırtınaları dindirmek için en güvenli limandır.' cümlesindeki 'liman' kelimesiyle yazar ne anlatmak istemiştir?",
+      "secenekler": {
+        "a": "Kitapların fiziksel olarak gemileri koruduğunu",
+        "b": "Okuma eyleminin insana huzur ve sığınak sağladığını",
+        "c": "Kütüphanelerin deniz kenarında kurulması gerektiğini"
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Liman, gemilerin sığındığı güvenli bir yerdir; buradaki mecazı düşün.",
+      "id": "s08.turkce.u03.k17.orta.1",
+      "kaynak": "YZ taslağı (kazanım: T.O.8.20)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Yazar 'Doğa, bize sunduğu renklerle ruhumuzun tuvalini boyar.' derken hangi ifadeyi vurgulamaktadır?",
+      "secenekler": {
+        "a": "Doğanın, iç dünyamızı ve duygularımızı etkilediğini",
+        "b": "Doğa resimleri yapmanın çok zor olduğunu",
+        "c": "Ressamların doğayı taklit etmekten vazgeçtiğini"
+      },
+      "dogru": "a",
+      "median_time_s": 40,
+      "ipucu": "Tuvalimiz bizim duygularımızı temsil eder; doğa oraya ne ekliyor olabilir?",
+      "id": "s08.turkce.u03.k17.orta.2",
+      "kaynak": "YZ taslağı (kazanım: T.O.8.20)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "'Küçük bir tohum, sabırla bekleyerek koca bir ormana dönüşür.' cümlesinde hangi kavram gelişimi amaçlanmıştır?",
+      "secenekler": {
+        "a": "Tohumların hızlı büyümesi gerektiği",
+        "b": "Sabrın ve gelişimin doğadaki karşılığı",
+        "c": "Ormanların korunmasının önemi"
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Cümledeki odak noktası tohumun fiziksel yapısı değil, geçirdiği değişim sürecidir.",
+      "id": "s08.turkce.u03.k17.orta.3",
+      "kaynak": "YZ taslağı (kazanım: T.O.8.20)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Bir kelimenin cümlede kazandığı anlama ne ad verilir?",
+      "secenekler": {
+        "a": "Bağlam",
+        "b": "Türü",
+        "c": "Yazılışı"
+      },
+      "dogru": "a",
+      "median_time_s": 20,
+      "ipucu": "Kelimenin etrafındaki diğer sözcüklerle oluşturduğu anlam bütünlüğünü hatırla.",
+      "id": "s08.turkce.u03.k17.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: T.O.8.20)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Aşağıdaki cümlelerin hangisinde 'yol' kelimesi 'yöntem' anlamında kullanılmıştır?",
+      "secenekler": {
+        "a": "Eve giden yol oldukça uzundu.",
+        "b": "Bu problemi çözmek için farklı bir yol denemelisin.",
+        "c": "Ormandaki dar yolda yürümeye başladık."
+      },
+      "dogru": "b",
+      "median_time_s": 25,
+      "ipucu": "Hangi şıkta fiziksel bir yürüyüş alanı değil, bir çözüm arayışı anlatılıyor?",
+      "id": "s08.turkce.u03.k17.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: T.O.8.20)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.turkce.u03.k17",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:29:14.167490+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: T.O.8.20)",
+  "video": null
+}

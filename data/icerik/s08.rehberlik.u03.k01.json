@@ -1,0 +1,84 @@
+{
+  "ozet": "Akademik erteleme, yapılması gereken bir okul ödevini veya sorumluluğu, zorunlu bir sebep olmaksızın sürekli olarak sonraya bırakma davranışıdır. Bu durum, zamanın verimli kullanılmasını engelleyerek iş yükünün birikmesine ve stres seviyesinin artmasına neden olur. Örneğin, bir haftada tamamlanması gereken bir proje ödevini son geceye bırakan bir öğrenci, hem kaliteli bir çalışma ortaya koyamaz hem de büyük bir kaygı yaşar. Birçok öğrenci, işleri ertelemenin aslında o anki motivasyon eksikliğinden kaynaklandığını düşünür ancak bu genellikle bir zaman yönetimi problemidir. Ertelemek, sadece o anki huzursuzluğu hafifletir fakat uzun vadede başarıya giden yolu zorlaştırır. Akademik sorumlulukların zamanında planlanması, bireyin hem akademik başarısını artırır hem de özgüvenini tazeler.",
+  "sorular": [
+    {
+      "soru": "Ders çalışmayı sürekli ertelersen, hangi durumla karşılaşman en olasıdır?",
+      "secenekler": {
+        "a": "Öğrenme sürecin daha kaliteli ve verimli hale gelir.",
+        "b": "Son gün biriken iş yükü nedeniyle hata yapma olasılığın artar.",
+        "c": "Ders çalışmak için daha fazla boş zaman kazanmış olursun."
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "İşler birikince zaman baskısı stresi artırır.",
+      "id": "s08.rehberlik.u03.k01.orta.1",
+      "kaynak": "YZ taslağı (kazanım: kod yok)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir ödevi 'nasıl olsa yetişir' diyerek erteleyen bir öğrenci için aşağıdakilerden hangisi yanlıştır?",
+      "secenekler": {
+        "a": "Ödevi zamanında bitirmek için gereken planlama sürecini ihmal etmiştir.",
+        "b": "Son dakikada oluşan baskı, ödevin yaratıcılığını ve içeriğini olumsuz etkileyebilir.",
+        "c": "Erteleme davranışı, akademik sorumluluğun bilincinde olduğunu kanıtlar."
+      },
+      "dogru": "c",
+      "median_time_s": 50,
+      "ipucu": "Sorumluluk sahibi olmak, işleri zamanında yapmayı gerektirir.",
+      "id": "s08.rehberlik.u03.k01.orta.2",
+      "kaynak": "YZ taslağı (kazanım: kod yok)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Zaman yönetimi konusunda zorlanan bir öğrencinin, 'çalışmaya başlamadan önce tüm hazırlıkların mükemmel olması lazım' düşüncesiyle ödevini sürekli ertelemesi neyi ifade eder?",
+      "secenekler": {
+        "a": "Mükemmeliyetçilik arayışının ertelemeye dönüştüğünü.",
+        "b": "Ödevini yeterince önemsediğini ve planlı olduğunu.",
+        "c": "Okul sorumluluklarının aslında kendisi için bir öncelik olmadığını."
+      },
+      "dogru": "a",
+      "median_time_s": 55,
+      "ipucu": "Her şeyin mükemmel olması beklentisi bazen harekete geçmeyi engeller.",
+      "id": "s08.rehberlik.u03.k01.orta.3",
+      "kaynak": "YZ taslağı (kazanım: kod yok)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Bir okul ödevini, geçerli bir neden yokken sürekli olarak sonraya bırakmaya ne ad verilir?",
+      "secenekler": {
+        "a": "Akademik erteleme",
+        "b": "Akademik başarı",
+        "c": "Zaman yönetimi"
+      },
+      "dogru": "a",
+      "median_time_s": 20,
+      "ipucu": "Yapılacak işi geciktirmek ile ilgilidir.",
+      "id": "s08.rehberlik.u03.k01.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: kod yok)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Akademik sorumluluklarını zamanında yerine getirmenin insana sağladığı en önemli katkı nedir?",
+      "secenekler": {
+        "a": "Daha az uyumak",
+        "b": "Stres seviyesini düşürmek",
+        "c": "Daha fazla ödev yapmak"
+      },
+      "dogru": "b",
+      "median_time_s": 25,
+      "ipucu": "İşler bitince zihnimiz rahatlar.",
+      "id": "s08.rehberlik.u03.k01.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: kod yok)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.rehberlik.u03.k01",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:18:14.805958+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: kod yok)",
+  "video": null
+}

@@ -1,0 +1,84 @@
+{
+  "ozet": "Classroom Life and Learning ünitesi, okulda öğrendiğimiz konuları ve bu süreçte kullandığımız yöntemleri ifade etmemizi sağlar. Bu ünitede ders içi aktiviteleri ve teknolojik araçları tercih ederken İngilizce dil becerilerimizi kullanırız. Örneğin, 'I prefer watching educational videos to reading long texts' cümlesiyle teknoloji tercihinizi belirtebilirsiniz. Yazma çalışmaları yaparken fikirlerinizi mantıklı bir akışla birleştirmek ve tercihlerinizi net ifadelerle sunmak çok önemlidir. En sık yapılan yanlış ise 'prefer' fiilinden sonra gelen fiillere yanlış ekler getirmektir. Örneğin, 'I prefer to play' yerine 'I prefer playing' yapısını kullanmak daha doğal bir İngilizce için tercih edilir. Doğru dilbilgisi kurallarını uygulamak, yazılı anlatımınızı daha profesyonel ve etkili kılacaktır.",
+  "sorular": [
+    {
+      "soru": "Ayşe prefers using online platforms for vocabulary practice because she finds it more interactive. Which option best reflects Ayşe's study habit?",
+      "secenekler": {
+        "a": "She dislikes digital tools for learning.",
+        "b": "She thinks online apps make learning more engaging.",
+        "c": "She prefers working with printed paper dictionaries only."
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Cümledeki 'interactive' kelimesinin anlamı 'etkileşimli'dir.",
+      "id": "s08.ingilizce.u02.k12.orta.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.2.W1)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Ali: I like working in groups because we share ideas. Can: I prefer individual study since I focus better alone. Why do they have different preferences?",
+      "secenekler": {
+        "a": "Because they have different personal learning styles.",
+        "b": "Because they study at different schools.",
+        "c": "Because they are not allowed to choose their methods."
+      },
+      "dogru": "a",
+      "median_time_s": 50,
+      "ipucu": "İki öğrencinin de kendi odaklanma tercihlerine dikkat et.",
+      "id": "s08.ingilizce.u02.k12.orta.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.2.W1)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "If you are preparing a paragraph about classroom life, which sentence structure is grammatically correct for stating preferences?",
+      "secenekler": {
+        "a": "I prefer to playing games at school.",
+        "b": "I prefer playing games to solving tests.",
+        "c": "I prefer playing games than solving tests."
+      },
+      "dogru": "b",
+      "median_time_s": 40,
+      "ipucu": "Prefer yapısında kıyaslama yaparken 'to' bağlacı kullanılır.",
+      "id": "s08.ingilizce.u02.k12.orta.3",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.2.W1)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Which activity is a common learning method in classroom life?",
+      "secenekler": {
+        "a": "Sleeping in the classroom",
+        "b": "Doing a group project",
+        "c": "Eating lunch in the library"
+      },
+      "dogru": "b",
+      "median_time_s": 20,
+      "ipucu": "Ders içi iş birliği gerektiren bir aktiviteyi bul.",
+      "id": "s08.ingilizce.u02.k12.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.2.W1)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Which of these is a technological tool used in classrooms?",
+      "secenekler": {
+        "a": "Interactive whiteboard",
+        "b": "School garden",
+        "c": "Canteen desk"
+      },
+      "dogru": "a",
+      "median_time_s": 15,
+      "ipucu": "Sınıfta ders anlatırken kullanılan dijital ekranı düşün.",
+      "id": "s08.ingilizce.u02.k12.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.2.W1)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.ingilizce.u02.k12",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T01:55:04.178144+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: ENG.8.2.W1)",
+  "video": null
+}

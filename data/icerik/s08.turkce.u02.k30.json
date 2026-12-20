@@ -1,0 +1,84 @@
+{
+  "ozet": "Yazma sürecini değerlendirmek, bir metni kaleme aldıktan sonra onu bir eleştirmen gözüyle tekrar inceleme ve iyileştirme aşamasıdır. Örneğin, vatan sevgisi üzerine bir yazı yazdıktan sonra cümlelerinizin akıcılığını, imla kurallarını ve duygunuzun okuyucuya geçip geçmediğini kontrol edersiniz. Eğer metinde gereksiz tekrarlar varsa bunları çıkararak anlatımınızı daha etkili hale getirebilirsiniz. Sık yapılan en büyük yanlış ise yazıyı bitirir bitirmez hiçbir düzeltme yapmadan teslim etmektir. Oysa iyi bir yazar, metnini bir süre dinlendirip daha sonra objektif bir bakış açısıyla tekrar değerlendirendir. Bu süreç, anlatım bozukluklarını gidermek ve düşünceleri daha berrak ifade etmek için vazgeçilmezdir.",
+  "sorular": [
+    {
+      "soru": "Vatan sevgisi temalı bir kompozisyon yazan bir öğrenci, metnini okurken duyguların yeterince etkileyici olmadığını fark etmiştir. Buna göre, öğrenci yazma sürecinin hangi aşamasında düzeltme yapmalıdır?",
+      "secenekler": {
+        "a": "Planlama aşaması",
+        "b": "Değerlendirme aşaması",
+        "c": "Taslak oluşturma aşaması"
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Yazı bittikten sonra yapılan inceleme, değerlendirme kapsamına girer.",
+      "id": "s08.turkce.u02.k30.orta.1",
+      "kaynak": "YZ taslağı (kazanım: T.Y.8.21)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir arkadaşınızın yazdığı vatan sevgisi temalı metni okudunuz. Metindeki bir paragrafın ana konudan saptığını gördünüz. Bu durumu ona söylerken yazma süreci açısından hangi tavsiyeyi vermelisiniz?",
+      "secenekler": {
+        "a": "Yazıyı tamamen çöpe atıp yeniden yazmalısın.",
+        "b": "Metni değerlendirerek konu dışı cümleleri çıkarmalısın.",
+        "c": "Yazım kurallarına bakmana gerek yok, içerik daha önemli."
+      },
+      "dogru": "b",
+      "median_time_s": 50,
+      "ipucu": "Metnin bütünlüğünü sağlamak, değerlendirme aşamasının bir parçasıdır.",
+      "id": "s08.turkce.u02.k30.orta.2",
+      "kaynak": "YZ taslağı (kazanım: T.Y.8.21)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Yazdığı vatan sevgisi metnini gözden geçiren bir yazar, metinde birbirini tekrar eden kelimeleri fark ediyor. Bu durumu düzeltmesi, yazarın hangi becerisini geliştirdiğini gösterir?",
+      "secenekler": {
+        "a": "Anlatım zenginliği ve ifade berraklığı",
+        "b": "Kelimelerin sözlük anlamlarını ezberleme",
+        "c": "Metnin sayfa sayısını artırma"
+      },
+      "dogru": "a",
+      "median_time_s": 40,
+      "ipucu": "Tekrarların giderilmesi, metnin daha akıcı olmasını sağlar.",
+      "id": "s08.turkce.u02.k30.orta.3",
+      "kaynak": "YZ taslağı (kazanım: T.Y.8.21)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Yazılan bir metni bitirdikten sonra hataları bulup düzeltme işine ne ad verilir?",
+      "secenekler": {
+        "a": "Yazma sürecini değerlendirme",
+        "b": "Konu belirleme",
+        "c": "Taslak hazırlama"
+      },
+      "dogru": "a",
+      "median_time_s": 20,
+      "ipucu": "Yazı bittikten sonra yapılan inceleme sürecidir.",
+      "id": "s08.turkce.u02.k30.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: T.Y.8.21)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Aşağıdakilerden hangisi bir yazarın metnini değerlendirirken yapması gerekenlerden biridir?",
+      "secenekler": {
+        "a": "Metni hiç okumadan başkasına vermek",
+        "b": "Yazım ve noktalama hatalarını kontrol etmek",
+        "c": "Metnin içine hiç ilgisi olmayan konular eklemek"
+      },
+      "dogru": "b",
+      "median_time_s": 20,
+      "ipucu": "Doğru bir yazı, yazım kurallarına uygun olmalıdır.",
+      "id": "s08.turkce.u02.k30.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: T.Y.8.21)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.turkce.u02.k30",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:27:12.634151+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: T.Y.8.21)",
+  "video": null
+}

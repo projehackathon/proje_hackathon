@@ -1,0 +1,84 @@
+{
+  "ozet": "Medya okuryazarlığı, dijital dünyada karşılaştığımız bilgilerin doğruluğunu, amacını ve kaynağını analiz etme becerisidir. İnternet ortamında gördüğümüz her haber veya görsel, tarafsız bir gerçeği yansıtmayabilir; bu nedenle bilgiyi olduğu gibi kabul etmek yerine eleştirel bir gözle değerlendirmeliyiz. Örneğin sosyal medyada viral olan duygusal bir videonun arkasında, sizi bir ürüne yönlendirmek ya da yanlış yönlendirmek isteyen bir reklam stratejisi yatıyor olabilir. Sıkça yapılan bir hata, etkileşimi yüksek olan bir içeriği doğruluğunu araştırmadan paylaşmaktır. Bilginin kaynağını sorgulamak, sizi yanlış yönlendirilmekten koruyacak en etkili kalkanınızdır. Dijital dünyada bilinçli bir tüketici olmak, sadece zekice değil aynı zamanda çok güvenli bir davranıştır.",
+  "sorular": [
+    {
+      "soru": "Bir sosyal medya fenomeni, popüler bir içeceğin sağlık üzerindeki faydalarını anlatan bir video paylaşmıştır. Ancak videonun altında küçük bir yazıyla 'reklam' ibaresi yer almaktadır. Bu durumu analiz eden bir öğrenci için aşağıdakilerden hangisi en doğru çıkarımdır?",
+      "secenekler": {
+        "a": "İçerik tamamen tarafsız bir bilgi kaynağıdır.",
+        "b": "Paylaşım, kâr amacı güden bir reklam çalışması olabilir ve sorgulanmalıdır.",
+        "c": "Fenomenin kişisel görüşü olduğu için bilimsel bir kanıt niteliğindedir."
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Videonun altındaki 'reklam' ibaresine ve içeriğin amacına odaklanın.",
+      "id": "s08.turkce.u01.k09.orta.1",
+      "kaynak": "YZ taslağı (kazanım: T.D.8.22)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir haber sitesinde 'Gençlerin yeni trendi: Uzmanlar uyarıyor!' başlıklı bir içerik gördünüz. İçeriğe tıkladığınızda uzman görüşü yerine sadece anonim yorumlar yer alıyor. Bu durum medya okuryazarlığı açısından nasıl değerlendirilmelidir?",
+      "secenekler": {
+        "a": "Başlık ilgi çekici olduğu için haber kesinlikle doğrudur.",
+        "b": "İçerik, güvenilir bir kaynak veya kanıt içermediği için şüpheyle yaklaşılmalıdır.",
+        "c": "Haber sitesinde paylaşıldığına göre bilgi teyit edilmiştir."
+      },
+      "dogru": "b",
+      "median_time_s": 50,
+      "ipucu": "Haber başlığı ile içerik arasındaki tutarlılığı ve kaynak belirtilip belirtilmediğini kontrol edin.",
+      "id": "s08.turkce.u01.k09.orta.2",
+      "kaynak": "YZ taslağı (kazanım: T.D.8.22)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Arkadaşınız size çok şaşırtıcı bir haber görseli gönderdi ancak görselin nerede ve ne zaman çekildiği belli değil. Bilgi kirliliğini önlemek adına aşağıdakilerden hangisini yapmalısınız?",
+      "secenekler": {
+        "a": "Haberin doğruluğunu teyit etmek için güvenilir haber kaynaklarını kontrol etmeliyim.",
+        "b": "İnsanları uyarmak için görseli hemen tüm gruplarda paylaşmalıyım.",
+        "c": "Görsel çok etkileyici olduğu için kesinlikle gerçek olduğunu varsaymalıyım."
+      },
+      "dogru": "a",
+      "median_time_s": 40,
+      "ipucu": "Görselin doğruluğunu teyit etmeden paylaşmak, bilginin yayılmasına sebep olur.",
+      "id": "s08.turkce.u01.k09.orta.3",
+      "kaynak": "YZ taslağı (kazanım: T.D.8.22)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Aşağıdakilerden hangisi medya içeriğini sorgulayan birinin sergilediği bir davranıştır?",
+      "secenekler": {
+        "a": "Gördüğü her bilgiyi doğru kabul eder.",
+        "b": "Bilginin kaynağını ve amacını araştırır.",
+        "c": "Sadece başlıkları okuyup karar verir."
+      },
+      "dogru": "b",
+      "median_time_s": 20,
+      "ipucu": "Sorgulayan kişi bilgiyi derinlemesine inceler.",
+      "id": "s08.turkce.u01.k09.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: T.D.8.22)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Dijital ortamda bir içeriğin 'reklam' mı yoksa 'bilgilendirme' mi olduğunu nasıl anlarız?",
+      "secenekler": {
+        "a": "Sadece videonun uzunluğuna bakarak.",
+        "b": "İçeriğin paylaşılma amacını ve taraflılığını değerlendirerek.",
+        "c": "Videodaki kişinin kaç takipçisi olduğuna bakarak."
+      },
+      "dogru": "b",
+      "median_time_s": 25,
+      "ipucu": "İçeriğin arkasındaki temel niyet ne olabilir?",
+      "id": "s08.turkce.u01.k09.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: T.D.8.22)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.turkce.u01.k09",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:22:12.486505+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: T.D.8.22)",
+  "video": null
+}

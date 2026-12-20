@@ -1,0 +1,84 @@
+{
+  "ozet": "Görsel iletişim tasarımı, bilgilerin, duyguların veya fikirlerin resimler, semboller ve grafikler aracılığıyla hedef kitleye etkili bir şekilde aktarılması sürecidir. Bu tasarım türü, metinlerin yanı sıra renklerin, çizgilerin ve biçimlerin dili kullanarak izleyicide belirli bir mesaj oluşturmayı amaçlar. Örneğin bir trafik levhasındaki renk ve şekil kullanımı, şoföre durması veya yavaşlaması gerektiğini saniyeler içinde anlatır. Tasarımda sadece süsleme yapmak değil, mesajı en net şekilde iletmek temel hedeftir. Sık yapılan en büyük yanlış ise görsel iletişim tasarımının sadece estetik bir kaygı taşıdığını veya güzel görünmekten ibaret olduğunu düşünmektir. Oysa iyi bir tasarım, görünüşün ötesinde işlevselliği ve anlam bütünlüğünü ön planda tutan bir iletişim yöntemidir. Günümüz dünyasında doğru görseli kullanmak, karmaşık bilgileri basitleştirerek insanların dünyayı anlamlandırmasını sağlar.",
+  "sorular": [
+    {
+      "soru": "Bir belediye, şehir merkezinde geri dönüşüm bilincini artırmak için görsel bir çalışma yapacaktır. Tasarımcı, sadece yazı yazmak yerine çöp kutularının üzerine renkli ve anlaşılır semboller yerleştirmeyi seçmiştir. Bu durum tasarımın hangi özelliğini ön plana çıkarır?",
+      "secenekler": {
+        "a": "Görsel estetiğin mesajdan daha önemli olduğunu",
+        "b": "Karmaşık bir bilginin semboller aracılığıyla daha hızlı kavranabildiğini",
+        "c": "Tasarımın sadece sanatsal bir bakış açısı gerektirdiğini"
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Tasarımın amacı bilgiyi aktarmaktır, semboller bu aktarımı hızlandırır.",
+      "id": "s08.teknoloji.u03.k01.orta.1",
+      "kaynak": "YZ taslağı (kazanım: TT.8.3.1)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir okul panosunda yer alan etkinlik duyurusunda, çok sayıda farklı yazı tipi ve birbirini boğan renkler kullanılmıştır. Bu görsel iletişim çalışması neden başarısız kabul edilir?",
+      "secenekler": {
+        "a": "Görsel hiyerarşi ve netlik sağlanamadığı için mesaj anlaşılamaz",
+        "b": "Çok fazla renk kullanmak tasarımın sanatsal değerini artırır",
+        "c": "Yazı tiplerinin çeşitliliği bilginin doğruluğunu kanıtlar"
+      },
+      "dogru": "a",
+      "median_time_s": 50,
+      "ipucu": "İletişim tasarımında karmaşa, mesajın ulaşmasını engeller.",
+      "id": "s08.teknoloji.u03.k01.orta.2",
+      "kaynak": "YZ taslağı (kazanım: TT.8.3.1)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir marka, ürünlerinin ambalajında belirli renkleri kullanarak tüketicide güven duygusu oluşturmayı hedeflemektedir. Bu senaryoda görsel iletişim tasarımı hangi işlevi yerine getirmektedir?",
+      "secenekler": {
+        "a": "Ürünün fiyatını belirleme",
+        "b": "Hedef kitleyle duygusal bir bağ kurma ve yönlendirme",
+        "c": "Ürünün fiziksel ağırlığını artırma"
+      },
+      "dogru": "b",
+      "median_time_s": 40,
+      "ipucu": "Renkler, tasarımda psikolojik etkiler yaratmak için kullanılır.",
+      "id": "s08.teknoloji.u03.k01.orta.3",
+      "kaynak": "YZ taslağı (kazanım: TT.8.3.1)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Aşağıdakilerden hangisi görsel iletişim tasarımının temel amaçlarından biridir?",
+      "secenekler": {
+        "a": "Metinleri görsel kullanarak daha etkili hale getirmek",
+        "b": "Sadece bilgisayar oyunları tasarlamak",
+        "c": "Sadece resim çizerek zaman geçirmek"
+      },
+      "dogru": "a",
+      "median_time_s": 20,
+      "ipucu": "İletişim, bir mesajı karşı tarafa geçirmek demektir.",
+      "id": "s08.teknoloji.u03.k01.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: TT.8.3.1)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Trafik işaret levhaları hangi tasarım alanına bir örnektir?",
+      "secenekler": {
+        "a": "Moda tasarımı",
+        "b": "Görsel iletişim tasarımı",
+        "c": "Mimari tasarım"
+      },
+      "dogru": "b",
+      "median_time_s": 15,
+      "ipucu": "Semboller aracılığıyla bize mesaj veren her şey görsel iletişimdir.",
+      "id": "s08.teknoloji.u03.k01.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: TT.8.3.1)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.teknoloji.u03.k01",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:20:04.455647+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: TT.8.3.1)",
+  "video": null
+}

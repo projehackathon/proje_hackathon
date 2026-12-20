@@ -1,0 +1,84 @@
+{
+  "ozet": "Yaratıcı yazma, bir yazarın kendi hayal gücünü ve duygularını kullanarak özgün bir hikâye dünyası inşa etme sürecidir. Bu süreçte kahramanlar, mekânlar ve olay örgüsü tamamen yazarın zihninde şekillenir. Örneğin, sıradan bir sabah uyanan bir karakterin aslında zaman makinesiyle başka bir çağa gittiğini hayal etmek, yaratıcı yazmanın temel bir başlangıcıdır. Destanlarımızdaki olağanüstü unsurları modern bir günlük yaşam içine yerleştirmek, hikâyenize derinlik katar. Yazarken sıkça yapılan bir hata, karakterin iç dünyasını anlatmak yerine sadece ne yaptığını listelemektir. Oysa iyi bir yazar, karakterin o an neler hissettiğini okuyucuya hissettirendir. Hayallerinizi kâğıda dökerken kelimelerin gücüne inanarak özgün bir anlatım geliştirebilirsiniz.",
+  "sorular": [
+    {
+      "soru": "Bir hikâyede karakterin sadece dış görünüşünü değil, aynı zamanda korkularını ve hedeflerini de detaylandırıyorsak, aşağıdaki yaratıcı yazma becerilerinden hangisini ön plana çıkarmış oluruz?",
+      "secenekler": {
+        "a": "Karakter derinleştirme",
+        "b": "Olay örgüsünü hızlandırma",
+        "c": "Mekân betimleme"
+      },
+      "dogru": "a",
+      "median_time_s": 45,
+      "ipucu": "Karakterin iç dünyasıyla ilgilenmek onu daha gerçekçi kılar.",
+      "id": "s08.turkce.u04.k28.orta.1",
+      "kaynak": "YZ taslağı (kazanım: T.Y.8.5)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Eski bir destanda geçen 'gökyüzünden inen ışık' imgesini günümüzdeki bir okul ortamında kurguladığınız bir hikâyede kullanırsanız, aşağıdakilerden hangisini yapmış olursunuz?",
+      "secenekler": {
+        "a": "Destansı ögeleri güncel hayata uyarlayarak yaratıcı yazma",
+        "b": "Tarihi bir metni olduğu gibi kopyalama",
+        "c": "Akademik bir araştırma makalesi yazma"
+      },
+      "dogru": "a",
+      "median_time_s": 50,
+      "ipucu": "Geleneksel unsurları modern zamanla birleştirmek yaratıcılıktır.",
+      "id": "s08.turkce.u04.k28.orta.2",
+      "kaynak": "YZ taslağı (kazanım: T.Y.8.5)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Yaratıcı bir hikâyede 'yazarın sık yaptığı hata' olarak bahsedilen 'olayları liste gibi anlatma' durumunu aşmak için bir öğrenci aşağıdakilerden hangisini yapmalıdır?",
+      "secenekler": {
+        "a": "Olaylar arasındaki duygu geçişlerine ve betimlemelere yer vermek",
+        "b": "Sadece aksiyon içeren kısa cümleler kurmak",
+        "c": "Hikâyedeki karakter sayısını mümkün olduğunca artırmak"
+      },
+      "dogru": "a",
+      "median_time_s": 40,
+      "ipucu": "Okuyucuya ne olduğunu değil, ne hissettiğini göstermek önemlidir.",
+      "id": "s08.turkce.u04.k28.orta.3",
+      "kaynak": "YZ taslağı (kazanım: T.Y.8.5)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Kendi zihnimizde oluşturduğumuz karakterler ve olaylarla yeni bir metin ortaya çıkarma sürecine ne ad verilir?",
+      "secenekler": {
+        "a": "Yaratıcı yazma",
+        "b": "Özet çıkarma",
+        "c": "Dil bilgisi analizi"
+      },
+      "dogru": "a",
+      "median_time_s": 20,
+      "ipucu": "Kendi fikirlerimizi yazmaktır.",
+      "id": "s08.turkce.u04.k28.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: T.Y.8.5)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Bir hikâyede karakterin ne hissettiğini anlatmak için aşağıdakilerden hangisi daha etkilidir?",
+      "secenekler": {
+        "a": "Sadece ismini söylemek",
+        "b": "Duygularını yansıtan detaylı ifadeler kullanmak",
+        "c": "Sadece fiziksel özelliklerini yazmak"
+      },
+      "dogru": "b",
+      "median_time_s": 25,
+      "ipucu": "Duyguları anlatmak okuyucunun bağ kurmasını sağlar.",
+      "id": "s08.turkce.u04.k28.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: T.Y.8.5)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.turkce.u04.k28",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:33:12.232468+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: T.Y.8.5)",
+  "video": null
+}

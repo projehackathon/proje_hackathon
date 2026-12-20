@@ -1,0 +1,84 @@
+{
+  "ozet": "Okul hayatı ve eğitim, sadece derslerden ibaret olmayıp okul etkinlikleri, spor turnuvaları, müzik gösterileri ve milli bayram kutlamaları ile zenginleşen bir süreçtir. Bu süreçte öğrenciler, kendi deneyimlerini ve duygularını yazıya dökerek gelişimlerini yansıtırlar. Örneğin, okulda düzenlenen bir 'Bilim Şenliği' sonrasında kendi gözlemlerinizi ve hissettiklerinizi anlatan bir yazı yazmak, süreci daha kalıcı hale getirir. Pek çok öğrenci, yazma sürecinde sadece olayları kronolojik sıralamakla yetinir. Oysa asıl önemli olan, bu etkinliklerin sizin kişisel gelişiminize ve arkadaşlık ilişkilerinize nasıl katkı sağladığını detaylandırmaktır. Kendi düşüncelerinizi sürece dahil etmek, yazınızı çok daha özgün ve ilgi çekici kılar. Okul topluluğunun bir parçası olarak yaşadığınız deneyimleri paylaşmak, öz güveninizi artırır ve yazma becerilerinizi güçlendirir.",
+  "sorular": [
+    {
+      "soru": "Ayşe, okulundaki Cumhuriyet Bayramı kutlamaları hakkında bir günlük yazmıştır. Günlüğünde sadece 'Tören çok kalabalıktı ve şarkılar söyledik' diye yazmıştır. Ayşe'nin bu yazısını geliştirip yansıtıcı hale getirmesi için hangisini eklemesi en uygun olur?",
+      "secenekler": {
+        "a": "Kutlamaların saat kaçta bittiğini belirtmek",
+        "b": "Marşlar söylenirken hissettiği gururu ve arkadaşlarının heyecanını anlatmak",
+        "c": "Okul bahçesindeki bayrak süslemelerinin renklerinden bahsetmek"
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Sadece olayları değil, o anki duyguları ifade etmek yansıtıcı yazmanın anahtarıdır.",
+      "id": "s08.ingilizce.u01.k18.orta.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.1.W7)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Okulun düzenlediği bir tiyatro gösterisinde görev alan Ali, yazısında 'Provalar sırasında çok zorlandık ama sahneye çıktığımızda her şey değişti' demiştir. Ali'nin bu cümlesinden yola çıkarak hangisi söylenebilir?",
+      "secenekler": {
+        "a": "Ali sahneye çıkmaktan pek hoşlanmamıştır",
+        "b": "Provalar sahne performansından daha kolay geçmiştir",
+        "c": "Emek vermenin ve sonucunu görmenin kişisel bir tatmin yarattığı"
+      },
+      "dogru": "c",
+      "median_time_s": 50,
+      "ipucu": "Zorlu bir sürecin sonunda gelen başarının öğrenci üzerindeki etkisine odaklanın.",
+      "id": "s08.ingilizce.u01.k18.orta.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.1.W7)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir öğrenci, 'Okulumuzdaki spor turnuvası sırasında diğer sınıflarla iletişimim arttı' şeklinde bir yazı yazmıştır. Bu öğrencinin asıl odaklandığı nokta aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "a": "Turnuvayı hangi sınıfın kazandığı",
+        "b": "Etkinliğin sosyal becerilerine ve arkadaşlıklarına olan katkısı",
+        "c": "Spor yapmanın fiziksel sağlığa olan faydaları"
+      },
+      "dogru": "b",
+      "median_time_s": 40,
+      "ipucu": "Cümledeki 'iletişim arttı' ifadesinin sosyal etkileşimle olan ilişkisini düşünün.",
+      "id": "s08.ingilizce.u01.k18.orta.3",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.1.W7)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Okulda yapılan bir kutlama hakkında yazarken kendi duygularınızı ifade etmek hangi beceriyi geliştirir?",
+      "secenekler": {
+        "a": "Yansıtıcı düşünme",
+        "b": "Matematiksel hesaplama",
+        "c": "Ezber yapma"
+      },
+      "dogru": "a",
+      "median_time_s": 20,
+      "ipucu": "Duyguların yazılı anlatıma katılması kişisel değerlendirmeyi içerir.",
+      "id": "s08.ingilizce.u01.k18.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.1.W7)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Okul etkinlikleri ile ilgili bir yazıda aşağıdakilerden hangisi bir 'etkinlik' olarak kabul edilir?",
+      "secenekler": {
+        "a": "Ders saatindeki zil sesi",
+        "b": "Müzik şenliği veya spor turnuvası",
+        "c": "Okul servisinin hareket saati"
+      },
+      "dogru": "b",
+      "median_time_s": 15,
+      "ipucu": "Sosyal ve eğitsel kutlamalara odaklanın.",
+      "id": "s08.ingilizce.u01.k18.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.1.W7)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.ingilizce.u01.k18",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T01:53:09.578627+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: ENG.8.1.W7)",
+  "video": null
+}

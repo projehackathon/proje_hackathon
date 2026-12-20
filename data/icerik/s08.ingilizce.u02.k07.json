@@ -1,0 +1,84 @@
+{
+  "ozet": "Okul hayatı ve öğrenme süreci, öğrencilerin hangi yöntemlerle daha verimli çalıştıklarını anlamalarını sağlayan önemli bir deneyimdir. Sınıf içindeki etkinliklerde dijital araçları mı yoksa geleneksel yöntemleri mi tercih ettiğinizi keşfetmek başarıya giden yolda temel adımdır. Örneğin; bir arkadaşınız interaktif eğitim videoları izlerken kendisini daha iyi geliştirebilir, siz ise kitap okuyarak bilgiyi daha kalıcı hale getirebilirsiniz. Her bireyin öğrenme stili parmak izi gibi kendine özgüdür ve farklılık gösterir. En büyük yanılgı ise herkesin aynı yöntemle aynı sonucu alabileceğine inanmaktır. Oysa önemli olan, sizin için en uygun teknolojiyi ve aktiviteyi seçerek öğrenme sürecini keyifli hale getirmektir. Bu süreçte kendi tercihlerinizi bilmek, öz güveninizi artırır ve okul yaşamındaki başarınızı doğrudan olumlu etkiler.",
+  "sorular": [
+    {
+      "soru": "Ayşe likes using educational games and interactive boards in class, but she finds note-taking by hand difficult. Which conclusion best summarizes Ayşe's learning preference?",
+      "secenekler": {
+        "a": "She prefers traditional writing over modern tools.",
+        "b": "She enjoys using technological tools to make learning fun.",
+        "c": "She avoids all kinds of activities in the classroom."
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Odak noktan Ayşe'nin dijital araçlara (interactive boards, games) olan ilgisi olmalı.",
+      "id": "s08.ingilizce.u02.k07.orta.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.2.R2)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Learning styles are different for everyone. Ahmet prefers listening to podcasts to understand history, while Burak likes reading long texts. If they want to study together, what should they do?",
+      "secenekler": {
+        "a": "They should only choose one style that fits both perfectly.",
+        "b": "They should combine their methods by discussing and sharing different sources.",
+        "c": "They should work separately to avoid confusion in the classroom."
+      },
+      "dogru": "b",
+      "median_time_s": 50,
+      "ipucu": "İki farklı öğrenme tarzının nasıl birleşebileceğini (combine/share) düşünmelisin.",
+      "id": "s08.ingilizce.u02.k07.orta.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.2.R2)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "A teacher asks students to choose their favorite way of learning. Most students say they like group projects, but some want individual work. What does this situation show about a classroom?",
+      "secenekler": {
+        "a": "Students have diverse preferences for learning activities.",
+        "b": "Group projects are always better than individual work.",
+        "c": "Teachers should only provide one type of activity for everyone."
+      },
+      "dogru": "a",
+      "median_time_s": 40,
+      "ipucu": "Sınıftaki çeşitli tercihlerin (diverse preferences) öğretim sürecine etkisine odaklan.",
+      "id": "s08.ingilizce.u02.k07.orta.3",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.2.R2)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Which of these is a technological tool used in modern classrooms?",
+      "secenekler": {
+        "a": "An interactive whiteboard",
+        "b": "A wooden chair",
+        "c": "A metal ruler"
+      },
+      "dogru": "a",
+      "median_time_s": 15,
+      "ipucu": "Dijital veya elektronik olanı bul.",
+      "id": "s08.ingilizce.u02.k07.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.2.R2)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Which activity is a good example of 'learning with technology'?",
+      "secenekler": {
+        "a": "Playing in the school garden",
+        "b": "Watching an educational video online",
+        "c": "Cleaning the classroom desk"
+      },
+      "dogru": "b",
+      "median_time_s": 15,
+      "ipucu": "Ekran veya internet kullanımı ile ilgili olan seçeneğe bak.",
+      "id": "s08.ingilizce.u02.k07.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.2.R2)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.ingilizce.u02.k07",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T01:54:08.618541+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: ENG.8.2.R2)",
+  "video": null
+}

@@ -1,0 +1,84 @@
+{
+  "ozet": "Okul hayatı ve öğrenme tercihleri, öğrencilerin dersleri nasıl daha verimli anladığını ifade eden kişisel yöntemleri kapsar. Kimi öğrenciler görsel materyallerle veya videolarla çalışmayı tercih ederken, bazıları ise tartışarak veya pratik yaparak öğrenir. Örneğin; 'I prefer using educational apps to learn vocabulary because they are interactive' cümlesi, öğrenme tercihine dair net bir ifade örneğidir. Öğrenme teknolojileri arasında dijital sözlükler, eğitici oyunlar ve çevrimiçi videolar sıkça kullanılır. Bu konuda yapılan en büyük yanlış, her öğrencinin aynı yöntemle aynı başarıyı elde edeceğini düşünmektir. Oysa herkesin öğrenme stili ve sevdiği teknolojik araçlar farklılık gösterebilir. Kendi öğrenme tercihlerini anlamak, okul başarını doğrudan olumlu etkileyecektir.",
+  "sorular": [
+    {
+      "soru": "Ayşe, derste öğretmeni dinlerken not almaktan sıkılıyor ve daha çok animasyon videoları izleyerek konuları öğrenmeyi seviyor. Buna göre Ayşe'nin öğrenme tercihi için hangisi doğrudur?",
+      "secenekler": {
+        "a": "She enjoys reading long paragraphs.",
+        "b": "She prefers visual materials.",
+        "c": "She prefers working in groups."
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Animasyon videoları görme duyusuna hitap eden görsel içeriklerdir.",
+      "id": "s08.ingilizce.u02.k03.orta.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.2.L3)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Ali: 'I really like using language apps because they are fun.' Veli: 'I disagree, I prefer reading books.' Bu diyaloğa göre Ali ve Veli hakkında hangisi söylenebilir?",
+      "secenekler": {
+        "a": "They have different preferences for learning.",
+        "b": "They both enjoy using technology.",
+        "c": "They are studying the same lesson."
+      },
+      "dogru": "a",
+      "median_time_s": 50,
+      "ipucu": "Ali uygulamaları severken Veli kitap okumayı tercih ettiğini belirtiyor.",
+      "id": "s08.ingilizce.u02.k03.orta.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.2.L3)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir okul projesi için en iyi öğrenme teknolojisini seçmek isteyen bir öğrenci, aşağıdaki seçeneklerden hangisine göre hareket etmelidir?",
+      "secenekler": {
+        "a": "Choosing the one that his friends use.",
+        "b": "Choosing the one that makes his learning process effective.",
+        "c": "Choosing the one that is the most expensive."
+      },
+      "dogru": "b",
+      "median_time_s": 55,
+      "ipucu": "Öğrenme teknolojilerinde önemli olan verimliliktir.",
+      "id": "s08.ingilizce.u02.k03.orta.3",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.2.L3)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "I prefer using a dictionary to learn new words. Hangi teknolojik aracı tercih ediyor?",
+      "secenekler": {
+        "a": "Dictionary",
+        "b": "Calculator",
+        "c": "Camera"
+      },
+      "dogru": "a",
+      "median_time_s": 20,
+      "ipucu": "Kelimelerin anlamlarını öğrenmek için kullanılan araca bak.",
+      "id": "s08.ingilizce.u02.k03.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.2.L3)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Aşağıdakilerden hangisi bir 'öğrenme etkinliği' (learning activity) örneğidir?",
+      "secenekler": {
+        "a": "Playing soccer in the garden",
+        "b": "Watching an educational video",
+        "c": "Eating lunch in the canteen"
+      },
+      "dogru": "b",
+      "median_time_s": 20,
+      "ipucu": "Öğrenme faaliyeti bilgi edinmeye yönelik olmalıdır.",
+      "id": "s08.ingilizce.u02.k03.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.2.L3)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.ingilizce.u02.k03",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T01:54:03.776966+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: ENG.8.2.L3)",
+  "video": null
+}

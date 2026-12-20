@@ -1,0 +1,84 @@
+{
+  "ozet": "Bir metni dinlerken veya izlerken anlamını bilmediğimiz kelimelerle karşılaşmak oldukça doğaldır. Bu durumda hemen pes etmek yerine, cümleyi oluşturan diğer kelimelerin sağladığı ipuçlarını takip ederek kelimenin anlamını tahmin etmeye çalışmalıyız. Örneğin; \"Hava bugün çok puslu olduğu için görüş mesafesi oldukça azaldı\" cümlesindeki \"puslu\" kelimesini bilmiyorsak, cümlenin devamındaki \"görüş mesafesinin azalması\" ifadesi bize havanın net olmadığını anlatır. Yapılan en büyük yanlışlardan biri, bilmediğimiz tek bir kelime yüzünden tüm metnin veya konuşmanın konusunu anlamaya çalışmayı bırakmaktır. Oysa bağlam, kelimelerin zihnimizde canlanması için gerekli olan en iyi anahtardır. Kelimenin kökü, aldığı ekler veya cümlenin genel duygusu tahminlerimizi güçlendirir. Bu süreç, akademik düşünme becerimizin gelişmesine ve kelime dağarcığımızın zenginleşmesine doğrudan katkı sağlar.",
+  "sorular": [
+    {
+      "soru": "Bir doğa belgeselinde sunucu şöyle der: \"Fırtına dindikten sonra gökyüzündeki bulutlar dağıldı ve hava aniden berraklaştı.\" Bu cümlede geçen \"berraklaştı\" kelimesinin anlamı aşağıdakilerden hangisi olabilir?",
+      "secenekler": {
+        "a": "Gürültülü ve karmaşık hale gelmek",
+        "b": "Net, şeffaf ve temiz bir görünüme kavuşmak",
+        "c": "Daha karanlık ve yoğun bir hal almak"
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Fırtına sonrası bulutların dağılması havanın nasıl bir durum almasına sebep olur?",
+      "id": "s08.turkce.u06.k01.orta.1",
+      "kaynak": "YZ taslağı (kazanım: T.D.8.4)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Ders çalışırken karşılaştığı bir makalede, \"Yazarın kullandığı özgün dil, okuyucunun konuya olan ilgisini artırıyor.\" ifadesini gören bir öğrenci, 'özgün' kelimesinin anlamını aşağıdakilerden hangisiyle tahmin edebilir?",
+      "secenekler": {
+        "a": "Daha önce başka kimse tarafından yapılmamış, kendine has",
+        "b": "Herkesin kullandığı sıradan ve basit yöntemler",
+        "c": "Bir konunun sadece belirli kısımlarını anlatan özetler"
+      },
+      "dogru": "a",
+      "median_time_s": 50,
+      "ipucu": "Eserin okuyucunun ilgisini artırması onun hangi özelliğe sahip olduğuyla ilgilidir?",
+      "id": "s08.turkce.u06.k01.orta.2",
+      "kaynak": "YZ taslağı (kazanım: T.D.8.4)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir tiyatro oyununda karakter şöyle der: \"Onunla yaşadığım bu tatsız olaydan sonra, birbirimize olan güvenimiz tamamen zedelendi.\" Cümledeki \"zedelendi\" kelimesinin anlamı aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "a": "Güçlendi ve daha sağlam bir yapıya kavuştu",
+        "b": "Hafif bir zarar gördü ve bozuldu",
+        "c": "Hiçbir değişim geçirmeden olduğu gibi kaldı"
+      },
+      "dogru": "b",
+      "median_time_s": 40,
+      "ipucu": "Tatsız bir olay, güven duygusunu olumlu mu yoksa olumsuz mu etkiler?",
+      "id": "s08.turkce.u06.k01.orta.3",
+      "kaynak": "YZ taslağı (kazanım: T.D.8.4)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Anlamını bilmediğimiz bir kelimenin anlamını tahmin etmek için metnin genel havasına ne denir?",
+      "secenekler": {
+        "a": "Sözlük",
+        "b": "Bağlam",
+        "c": "Alfabe"
+      },
+      "dogru": "b",
+      "median_time_s": 20,
+      "ipucu": "Cümlenin bütünü bize ipucu verir.",
+      "id": "s08.turkce.u06.k01.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: T.D.8.4)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "\"Bugün çok bitkin olduğum için erkenden uyumak istiyorum.\" cümlesinde 'bitkin' kelimesi hangi anlama gelebilir?",
+      "secenekler": {
+        "a": "Çok enerjik",
+        "b": "Yorgun",
+        "c": "Mutlu"
+      },
+      "dogru": "b",
+      "median_time_s": 25,
+      "ipucu": "Erkenden uyumak istemenin sebebi ne olabilir?",
+      "id": "s08.turkce.u06.k01.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: T.D.8.4)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.turkce.u06.k01",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:37:13.462604+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: T.D.8.4)",
+  "video": null
+}

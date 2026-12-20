@@ -1,0 +1,84 @@
+{
+  "ozet": "Yazma stratejilerini yönetmek, anlatılmak istenen mesajın türüne uygun teknikler seçerek hedef kitleyle etkili bir iletişim kurma sürecidir. Bir yazının amacını belirlemek, yazıya başlarken uygulanacak yöntemin temelini oluşturur; örneğin bir gezi yazısında betimleme tekniği ağır basarken, denemede öznel yorumlar ön plana çıkar. Stratejik yaklaşım, önce taslak oluşturmayı sonra zihinsel bir kurguyla detaylandırmayı gerektirir. Bir metin yazarken konudan kopuk anlatımlara dalmak, okuyucunun ilgisini dağıtan sık rastlanan bir yazma yanlışıdır. Başarılı bir yazar, metninin amacına göre anlatım biçimlerini ustalıkla değiştirir. Kendi yazma sürecinizi yönetebilmek için yazmadan önce bir plan yapmalı ve türün gerektirdiği teknikleri seçmelisiniz.",
+  "sorular": [
+    {
+      "soru": "Bir arkadaşınıza okul gezisi hakkında bilgilendirici bir e-posta yazıyorsunuz. Hangi yazma stratejisini seçmeniz en uygun olur?",
+      "secenekler": {
+        "a": "Olayları hayal gücünüzle değiştirerek masalsı bir dille anlatmak",
+        "b": "Gezinin amacını, yerini ve önemli noktalarını net ifadelerle aktarmak",
+        "c": "Sadece kişisel duygularınızın yoğun olduğu, betimleyici bir şiir yazmak"
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Bilgilendirme amacı güden bir metinde açıklayıcı teknik esastır.",
+      "id": "s08.turkce.u03.k24.orta.1",
+      "kaynak": "YZ taslağı (kazanım: T.Y.8.2)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Doğa sevgisi temalı bir deneme yazarken, yazma stratejinizi 'ikna edicilik' üzerine kurmak isterseniz aşağıdakilerden hangisini kullanmalısınız?",
+      "secenekler": {
+        "a": "Doğayı korumanın gerekliliğini kanıtlarla ve örneklerle desteklemek",
+        "b": "Sadece ormanda geçen bir anıyı kronolojik olarak anlatmak",
+        "c": "Doğa ile ilgili teknik terimlerin ağırlıklı olduğu bir sözlük oluşturmak"
+      },
+      "dogru": "a",
+      "median_time_s": 50,
+      "ipucu": "Okuyucunun fikrini değiştirmek, mantıklı kanıtlar sunmayı gerektirir.",
+      "id": "s08.turkce.u03.k24.orta.2",
+      "kaynak": "YZ taslağı (kazanım: T.Y.8.2)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir doğa yürüyüşü raporu yazarken 'gözlem' tekniğini tercih eden bir öğrencinin, metninde hangisine yer vermesi beklenir?",
+      "secenekler": {
+        "a": "Yürüyüş boyunca hissettiği derin pişmanlık duygularına",
+        "b": "Yol boyunca gördüğü bitki türlerine ve coğrafi şekillere",
+        "c": "Ertesi gün yapmayı planladığı yemek tarifine"
+      },
+      "dogru": "b",
+      "median_time_s": 40,
+      "ipucu": "Gözlem, dış dünyada algılanan fiziksel detayları yansıtmakla ilgilidir.",
+      "id": "s08.turkce.u03.k24.orta.3",
+      "kaynak": "YZ taslağı (kazanım: T.Y.8.2)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Yazma stratejisi seçerken en önemli adım hangisidir?",
+      "secenekler": {
+        "a": "Yazının amacını belirlemek",
+        "b": "Çok uzun cümleler kullanmak",
+        "c": "Sadece süslü kelimeler seçmek"
+      },
+      "dogru": "a",
+      "median_time_s": 20,
+      "ipucu": "Neden yazıyorum sorusunun cevabı stratejiyi belirler.",
+      "id": "s08.turkce.u03.k24.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: T.Y.8.2)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Aşağıdakilerden hangisi bir yazı planlama tekniğidir?",
+      "secenekler": {
+        "a": "Kafaya göre rastgele kelimeler dizmek",
+        "b": "Konuyla ilgili anahtar kelimeleri ve taslağı hazırlamak",
+        "c": "Okuyucunun yorumlarını beklemeden bitirmek"
+      },
+      "dogru": "b",
+      "median_time_s": 25,
+      "ipucu": "Plan yapmak, düzensizliği önlemek için ilk adımdır.",
+      "id": "s08.turkce.u03.k24.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: T.Y.8.2)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.turkce.u03.k24",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:30:04.149371+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: T.Y.8.2)",
+  "video": null
+}

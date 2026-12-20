@@ -1,0 +1,84 @@
+{
+  "ozet": "Yaratıcı konuşma, belirli bir konu hakkında özgün fikirler, benzetmeler ve farklı bakış açıları kullanarak dinleyicileri etkileme sanatıdır. Örneğin; ağaçların önemini anlatırken sadece faydalarını sıralamak yerine, ağaçları doğanın nefes alan akciğerleri olarak niteleyip bir gün yok olsalardı dünyanın nasıl görüneceğini hayal ettirmek yaratıcı bir anlatımdır. Yaratıcı konuşma yaparken sadece kuru bilgiler vermek ve slaytlardaki metinleri birebir okumak sık yapılan bir yanlıştır. Bu tür konuşmalarda konuşmacı, dinleyicinin zihninde bir resim çizmeli ve duygulara hitap etmelidir. Doğaçlama yeteneğini geliştirmek için günlük hayatta karşılaşılan olaylara farklı senaryolar üretmek faydalıdır. İyi bir konuşmacı, kendi ses tonunu ve beden dilini kullanarak mesajını unutulmaz kılar.",
+  "sorular": [
+    {
+      "soru": "Bir okul projesinde 'Geleceğin Şehirleri' konusunu anlatırken arkadaşlarına 'Şehrin ortasında dev bir orman olduğunu ve gökdelenlerin sarmaşıklarla kaplı olduğunu hayal edin' diyen bir öğrenci, yaratıcı konuşmanın hangi temel özelliğini kullanmıştır?",
+      "secenekler": {
+        "a": "Kelimelerin anlamlarını sözlükten açıklama",
+        "b": "İmgeler ve betimlemelerle zihinde canlandırma oluşturma",
+        "c": "Sadece bilimsel verileri ve istatistikleri sıralama"
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Konuşmacı dinleyiciyi bir hayal dünyasına davet ediyor.",
+      "id": "s08.turkce.u03.k19.orta.1",
+      "kaynak": "YZ taslağı (kazanım: T.K.8.6)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Yaratıcı konuşma yaparken 'Daha önce hiç düşünmediğim bir bakış açısı' yakalamak isteyen bir öğrenci, aşağıdaki yöntemlerden hangisini uygulamalıdır?",
+      "secenekler": {
+        "a": "Konuyla ilgili internetteki en yaygın metni ezberlemek",
+        "b": "Sıradan bir nesneye sanki uzaydan gelmiş bir yabancıymış gibi özellikler atfetmek",
+        "c": "Dinleyicilere çok sayıda karmaşık sayısal veri sunmak"
+      },
+      "dogru": "b",
+      "median_time_s": 50,
+      "ipucu": "Alışılmışın dışında bir perspektiften bakmayı dene.",
+      "id": "s08.turkce.u03.k19.orta.2",
+      "kaynak": "YZ taslağı (kazanım: T.K.8.6)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir konuşmacının dinleyicileri sıkmasının temel nedeni aşağıdakilerden hangisi olabilir?",
+      "secenekler": {
+        "a": "Konuşma boyunca ses tonunda hiçbir değişiklik yapmadan metne bağlı kalması",
+        "b": "Anlattığı konuyu kısa bir hikaye ile desteklemesi",
+        "c": "Dinleyicilere konuyla ilgili ilginç sorular yöneltmesi"
+      },
+      "dogru": "a",
+      "median_time_s": 40,
+      "ipucu": "Monotonluk yaratıcılığın en büyük düşmanıdır.",
+      "id": "s08.turkce.u03.k19.orta.3",
+      "kaynak": "YZ taslağı (kazanım: T.K.8.6)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Yaratıcı konuşma yapmak isteyen birinin en çok ihtiyaç duyduğu temel özellik hangisidir?",
+      "secenekler": {
+        "a": "Konuyu olduğu gibi kitaptan okumak",
+        "b": "Özgün ve farklı bir bakış açısına sahip olmak",
+        "c": "Sadece çok hızlı konuşmak"
+      },
+      "dogru": "b",
+      "median_time_s": 20,
+      "ipucu": "Farklı düşünmek yaratıcılığın temelidir.",
+      "id": "s08.turkce.u03.k19.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: T.K.8.6)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Aşağıdakilerden hangisi yaratıcı bir konuşmacının sergileyeceği davranışlardan biridir?",
+      "secenekler": {
+        "a": "Dinleyicilerin dikkatini çekecek bir benzetme kullanmak",
+        "b": "Konuşmasını kısa sürede bitirmek için hızlıca okumak",
+        "c": "Dinleyicilerle hiç göz teması kurmamak"
+      },
+      "dogru": "a",
+      "median_time_s": 25,
+      "ipucu": "Benzetmeler anlatımı güçlendirir.",
+      "id": "s08.turkce.u03.k19.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: T.K.8.6)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.turkce.u03.k19",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:29:13.477507+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: T.K.8.6)",
+  "video": null
+}

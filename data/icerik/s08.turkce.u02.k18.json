@@ -1,0 +1,84 @@
+{
+  "ozet": "Okuma sürecini değerlendirmek, bir metni okurken zihnimizde neler olup bittiğini fark etme ve bu süreci yönetme becerisi olarak tanımlanır. Örneğin, tarih kitabındaki bir vatanseverlik hikayesini okurken anlamadığınız bir paragrafta durup tekrar okumak, okuma sürecini bilinçli bir şekilde kontrol ettiğinizi gösterir. Sadece göz gezdirmek veya okuduğunu anlamadan sayfaları çevirmek ise en sık yapılan yanlışlardan biridir. Okuma sonunda kendimize 'Bu metin bana ne anlattı?' diye sormak, süreci en verimli hale getiren temel adımdır. İyi bir okur, okuma hızını metnin zorluğuna göre ayarlar ve kendi anlama kapasitesini değerlendirir. Vatan sevgisini işleyen metinlerde, duyguyu derinlemesine hissetmek için okumayı bir yavaşlatma eylemi olarak görmek önemlidir. Kısacası, okuma sürecini değerlendirmek, okuma yolculuğunda kendi kaptanınız olmaktır.",
+  "sorular": [
+    {
+      "soru": "Bir öğrenci, vatan sevgisi konulu bir metni okurken paragraf başında yavaşladığını, tanımadığı kelimelerin altını çizdiğini ve okuma sonunda ana fikri özetlediğini belirtmiştir. Buna göre öğrencinin yaklaşımı için ne söylenebilir?",
+      "secenekler": {
+        "a": "Sadece okuma hızını artırmaya odaklanmıştır.",
+        "b": "Okuma sürecini bilinçli bir şekilde izlemiş ve kontrol etmiştir.",
+        "c": "Metnin içeriğine hiç odaklanmadan hızlıca geçmiştir."
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Öğrencinin eylemleri metni anlama çabasını ve farkındalığını gösteriyor.",
+      "id": "s08.turkce.u02.k18.orta.1",
+      "kaynak": "YZ taslağı (kazanım: T.O.8.26)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Vatan sevgisi üzerine bir şiiri okuyan birinin, metni bitirdikten sonra duygusal yoğunluğunu sorgulaması ve 'Şair burada neden bu kelimeyi seçti?' diye düşünmesi, okuma sürecinin hangi aşamasıdır?",
+      "secenekler": {
+        "a": "Metni okuma öncesi hazırlık",
+        "b": "Okuma sırasında odaklanamama",
+        "c": "Okuma sürecini değerlendirme ve yorumlama"
+      },
+      "dogru": "c",
+      "median_time_s": 40,
+      "ipucu": "Okuma eylemi bittikten sonra metin üzerinde düşünme, süreci değerlendirmeye girer.",
+      "id": "s08.turkce.u02.k18.orta.2",
+      "kaynak": "YZ taslağı (kazanım: T.O.8.26)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir metni okurken sürekli başa dönen ancak neden anlamadığını sorgulamayan bir okur, süreç değerlendirme açısından nasıl bir hata yapmaktadır?",
+      "secenekler": {
+        "a": "Okuma stratejilerini seçmede eksiklik yaşamaktadır.",
+        "b": "Çok hızlı okumaya çalışmaktadır.",
+        "c": "Metindeki kelimeleri yanlış anlamaktadır."
+      },
+      "dogru": "a",
+      "median_time_s": 50,
+      "ipucu": "Anlamayı yönetmek için strateji belirlemek şarttır.",
+      "id": "s08.turkce.u02.k18.orta.3",
+      "kaynak": "YZ taslağı (kazanım: T.O.8.26)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Okuma sürecini değerlendirirken 'Okuduğumu anladım mı?' sorusunu sormak neyi sağlar?",
+      "secenekler": {
+        "a": "Okuma hızını artırır.",
+        "b": "Okuma farkındalığını geliştirir.",
+        "c": "Metni ezberlemeyi sağlar."
+      },
+      "dogru": "b",
+      "median_time_s": 20,
+      "ipucu": "Kendi başarımızı ölçmek farkındalık ile ilgilidir.",
+      "id": "s08.turkce.u02.k18.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: T.O.8.26)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Okuma sürecini değerlendiren bir okur, anlamadığı bir bölümle karşılaştığında ne yapmalıdır?",
+      "secenekler": {
+        "a": "Okumayı tamamen bırakmalıdır.",
+        "b": "Sadece göz gezdirip devam etmelidir.",
+        "c": "Geri dönüp tekrar okumalıdır."
+      },
+      "dogru": "c",
+      "median_time_s": 15,
+      "ipucu": "Anlama kaybını gidermek için tekrar okuma iyi bir yoldur.",
+      "id": "s08.turkce.u02.k18.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: T.O.8.26)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.turkce.u02.k18",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:26:14.366891+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: T.O.8.26)",
+  "video": null
+}

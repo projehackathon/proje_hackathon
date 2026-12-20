@@ -1,0 +1,84 @@
+{
+  "ozet": "Sınıf içi yaşam ve öğrenme sürecinde İngilizce kelimeleri doğru sesletmek, iletişimimizin daha akıcı olmasını sağlar. Doğru tonlama ve vurgu, söylediğiniz cümlenin anlamını karşı tarafa net bir şekilde iletmek için kritik öneme sahiptir. Örneğin, 'I prefer using digital tablets' derken 'prefer' kelimesini vurgulamak tercihinizi öne çıkarır. Kelime vurgusunu yanlış heceye koymak, kelimenin anlaşılmasını güçleştirebilir. Sınıf içerisinde arkadaşlarınızla teknoloji veya ders tercihleri hakkında konuşurken kelime sonlarındaki seslere dikkat etmek önemlidir. Düzenli dinleme ve pratik yapma, sesletim becerinizi zamanla daha doğal hale getirecektir. Bu süreçte kendi sesinizi kaydedip dinlemek, hatalarınızı fark etmenize yardımcı olur.",
+  "sorular": [
+    {
+      "soru": "Ayşe, 'I prefer using the projector because it is visual' cümlesini kurarken 'visual' kelimesinin vurgusunu ilk hecede yapıyor. Bu durum İngilizce telaffuz kuralları açısından nasıl değerlendirilmelidir?",
+      "secenekler": {
+        "a": "Doğrudur, çünkü İngilizce kelimelerde vurgu daima ilk hecededir.",
+        "b": "Yanlıştır, kelimenin vurgusu ikinci hecededir ve bu durum anlam karışıklığına yol açabilir.",
+        "c": "Anlamsızdır, kelime vurgusu cümlenin sonundaki teknoloji seçimine göre değişmelidir."
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Visual kelimesinin telaffuzunda vurgunun yerini hatırlamaya çalış.",
+      "id": "s08.ingilizce.u02.k05.orta.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.2.P1)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir arkadaşınız 'Do you prefer online games or research?' diye sorduğunda, yükselen bir tonlama (intonation) ile cevap vermesi ne anlama gelir?",
+      "secenekler": {
+        "a": "Cümlenin bir soru olduğunu ve karşı taraftan onay beklediğini gösterir.",
+        "b": "Arkadaşının cümleyi bitirdiğini ve kesin bir karar verdiğini gösterir.",
+        "c": "Konuyla ilgili fikrinin olmadığını ve şaşkınlık yaşadığını belirtir."
+      },
+      "dogru": "a",
+      "median_time_s": 50,
+      "ipucu": "İngilizcede soru cümlelerinin sonundaki tonlama değişimine odaklan.",
+      "id": "s08.ingilizce.u02.k05.orta.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.2.P1)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Teknoloji tercihlerini anlatırken 'I prefer interactive apps' dediğinizde 'interactive' kelimesindeki vurguyu doğru yapmak neden önemlidir?",
+      "secenekler": {
+        "a": "Sadece kelimenin daha hızlı söylenmesini sağlar.",
+        "b": "Cümledeki kelime sayısını artırmak için gereklidir.",
+        "c": "Kelimenin net bir şekilde anlaşılmasını ve İngilizce konuşma ritminin korunmasını sağlar."
+      },
+      "dogru": "c",
+      "median_time_s": 40,
+      "ipucu": "Vurgunun iletişimdeki netlik üzerindeki etkisini düşün.",
+      "id": "s08.ingilizce.u02.k05.orta.3",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.2.P1)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "İngilizce bir cümle kurarken kelimelerin doğru sesletilmesine ne ad verilir?",
+      "secenekler": {
+        "a": "Pronunciation",
+        "b": "Translation",
+        "c": "Organization"
+      },
+      "dogru": "a",
+      "median_time_s": 20,
+      "ipucu": "Sesletim kelimesinin İngilizce karşılığını düşün.",
+      "id": "s08.ingilizce.u02.k05.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.2.P1)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Aşağıdaki kelimelerden hangisi 'öğrenme etkinlikleri' ile ilgili bir teknoloji terimidir?",
+      "secenekler": {
+        "a": "Garden",
+        "b": "Tablet",
+        "c": "Kitchen"
+      },
+      "dogru": "b",
+      "median_time_s": 20,
+      "ipucu": "Sınıfta öğrenme için kullanılan dijital araçlara odaklan.",
+      "id": "s08.ingilizce.u02.k05.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.2.P1)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.ingilizce.u02.k05",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T01:54:08.543202+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: ENG.8.2.P1)",
+  "video": null
+}

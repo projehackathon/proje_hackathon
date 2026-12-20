@@ -1,0 +1,84 @@
+{
+  "ozet": "Okuma öncesi tahmin yürütme, metnin başlığından, görsellerinden veya anahtar kelimelerinden yola çıkarak yazarın ne anlatacağını önceden sezme becerisidir. Örneğin, 'Denizdeki Gizemli Işık' başlıklı bir metni okumaya başlamadan önce, hikayenin bir denizaltı macerası veya ilginç bir doğa olayı hakkında olacağını düşünebilirsiniz. Bu süreç, metne daha bilinçli odaklanmanızı ve okuma sürecini daha keyifli hale getirmenizi sağlar. En sık yapılan yanlış ise metnin sadece başlığına bakıp içeriği tamamen çözdüğünü sanarak metni dikkatli okumamaktır. Oysa gerçek anlam, metnin satır aralarında saklıdır. Tahminlerinizi okuma sırasında sürekli güncelleyerek yazarın mesajını daha iyi kavrayabilirsiniz. Bu yöntem sayesinde okuma hızınız ve anlama kapasiteniz artacaktır.",
+  "sorular": [
+    {
+      "soru": "Bir arkadaşınız size üzerinde 'Geri Dönüşümün Sihirli Dünyası' yazan bir kitap uzatıyor. Kapakta plastik şişelerden yapılmış bir oyuncak robot görseli var. Bu ipuçlarına göre metnin içeriği hakkında en mantıklı tahmin hangisidir?",
+      "secenekler": {
+        "a": "Atıkların doğaya zarar vermeden nasıl dönüştürülebileceği ve yaratıcı projeler.",
+        "b": "Uzayda yaşayan robotların dünyayı istila etmeye çalışması.",
+        "c": "Plastik şişelerin neden pahalı bir üretim malzemesi olduğu."
+      },
+      "dogru": "a",
+      "median_time_s": 45,
+      "ipucu": "Başlık ve görselin ortak odak noktasına dikkat edin.",
+      "id": "s08.turkce.u01.k10.orta.1",
+      "kaynak": "YZ taslağı (kazanım: T.O.8.3)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Başlığı 'Teknolojinin Görmezden Gelinemez Yüzü' olan bir makalenin ilk cümlesi, 'Akıllı telefonlar, günümüz dünyasında artık sadece birer araç değil, iletişimimizin vazgeçilmez merkezleridir' şeklinde başlıyor. Yazarın bu metni devam ettirirken hangi konuya değinmesi en az olasıdır?",
+      "secenekler": {
+        "a": "Akıllı telefonların sosyal etkileşimler üzerindeki doğrudan etkileri.",
+        "b": "19. yüzyılda posta güvercinlerinin nasıl kullanıldığı.",
+        "c": "Dijital bağımlılığın psikolojik sonuçları üzerine bir analiz."
+      },
+      "dogru": "b",
+      "median_time_s": 60,
+      "ipucu": "Metnin ana fikri ile hangi seçenek alakasız kalıyor?",
+      "id": "s08.turkce.u01.k10.orta.2",
+      "kaynak": "YZ taslağı (kazanım: T.O.8.3)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Okuduğunuz bir metinde, 'Şehrin beton yığınları arasında saklanan eski bir kütüphane, zamana adeta meydan okuyordu' cümlesiyle karşılaştınız. Bu metnin türü ve konusu için hangisi en güçlü tahmindir?",
+      "secenekler": {
+        "a": "Bilim kurgu türünde, kütüphanenin aslında bir zaman makinesi olduğu.",
+        "b": "Deneme türünde, şehrin modernleşmesiyle kaybedilen kültürel miras üzerine bir eleştiri.",
+        "c": "Gezi yazısı türünde, dünyanın en ünlü kütüphanelerinin mimari özellikleri."
+      },
+      "dogru": "b",
+      "median_time_s": 50,
+      "ipucu": "Cümledeki duygusal vurgu ve mekan tasviri türü belirler.",
+      "id": "s08.turkce.u01.k10.orta.3",
+      "kaynak": "YZ taslağı (kazanım: T.O.8.3)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Bir metnin içeriğini okumadan önce tahmin etmek için aşağıdakilerden hangisinden yararlanmak en mantıklıdır?",
+      "secenekler": {
+        "a": "Metnin yazarının doğum tarihinden.",
+        "b": "Metnin başlığı ve görselinden.",
+        "c": "Metnin kaç sayfa olduğundan."
+      },
+      "dogru": "b",
+      "median_time_s": 20,
+      "ipucu": "İçerik hakkında en hızlı bilgiyi başlık ve görsel verir.",
+      "id": "s08.turkce.u01.k10.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: T.O.8.3)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "'Sağlıklı Beslenmenin Sırları' adlı bir metnin içeriğinde aşağıdakilerden hangisinin yer alması beklenmez?",
+      "secenekler": {
+        "a": "Dengeli beslenmenin vücudumuza faydaları.",
+        "b": "Hangi sebze ve meyvelerin mevsiminde tüketilmesi gerektiği.",
+        "c": "Dünyanın en eski kulelerinin mimari yapısı."
+      },
+      "dogru": "c",
+      "median_time_s": 25,
+      "ipucu": "Başlık ile konu arasındaki bağa bakın.",
+      "id": "s08.turkce.u01.k10.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: T.O.8.3)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.turkce.u01.k10",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:22:13.043721+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: T.O.8.3)",
+  "video": null
+}

@@ -1,0 +1,84 @@
+{
+  "ozet": "İlgi, kişinin bir işi yaparken duyduğu zevk ve o işe yönelme isteği iken yetenek, o işi başkalarından daha hızlı ve etkili bir şekilde yapabilme kapasitesidir. Örneğin, sürekli resim çizmekten keyif alıyorsanız bu sizin resim sanatına ilginiz olduğunu, ancak çizimlerinizdeki orantı ve renk kullanımının profesyonel düzeyde olması ise yeteneğinizi gösterir. Kariyer planlama sürecinde bu iki kavramın farkına varmak, kendinizi daha doğru tanımanızı sağlar. En sık yapılan yanlış ise sadece ilgi duyulan alanda yetenekli olduğunu varsayarak o alana yönelmektir. Oysa ilgi duyulan her alanda yetenekli olmayabiliriz veya tam tersi durumlar yaşanabilir. Gerçekçi bir kariyer seçimi için hem ilginizi hem de yeteneklerinizi objektif bir şekilde değerlendirmeniz önemlidir. Kendinize, yaptığınız hangi işlerde daha az zorlanıp daha mutlu olduğunuzu sorarak başlamalısınız.",
+  "sorular": [
+    {
+      "soru": "Eren, matematikteki problemleri diğer arkadaşlarına göre çok daha hızlı çözebilmekte ve karmaşık mantıksal örüntüleri kolayca fark edebilmektedir. Ancak Eren, boş zamanlarında daha çok tiyatro ile ilgilenmekten ve metin yazmaktan hoşlanmaktadır. Bu durumu nasıl değerlendirebiliriz?",
+      "secenekler": {
+        "a": "Eren'in tiyatroya olan ilgisi, matematiksel yeteneğinin olmadığını gösterir.",
+        "b": "Eren'in matematiksel yeteneği, tiyatroya olan ilgisinden farklı bir alandadır.",
+        "c": "Eren kesinlikle mühendislik alanında kariyer yapmalıdır."
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "İlgi duyulan alanlar ile mevcut beceriler her zaman aynı olmak zorunda değildir.",
+      "id": "s08.rehberlik.u02.k01.orta.1",
+      "kaynak": "YZ taslağı (kazanım: kod yok)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir öğrenci el becerisi gerektiren işlerde harikalar yaratıyor ve seramik yapmaktan büyük keyif alıyor. Ancak çevresi ona 'Bu alanda gelecek yok, sadece sayısal alanlara yönelmelisin' diyor. Bu öğrencinin kariyer gelişimi için en sağlıklı yaklaşım nedir?",
+      "secenekler": {
+        "a": "Sadece yüksek kazançlı olduğunu duyduğu mesleklere yönelmek.",
+        "b": "Toplumun genel beklentilerine göre yeteneklerini görmezden gelmek.",
+        "c": "İlgi ve yeteneğinin örtüştüğü bu alanda kendini nasıl geliştirebileceğini araştırmak."
+      },
+      "dogru": "c",
+      "median_time_s": 40,
+      "ipucu": "Kariyer seçiminde kişinin kendi potansiyeli ve motivasyonu en temel ölçüttür.",
+      "id": "s08.rehberlik.u02.k01.orta.2",
+      "kaynak": "YZ taslağı (kazanım: kod yok)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Selin bir enstrüman çalmayı öğrenirken diğerlerine göre daha az pratikle parçaları kavrayabiliyor fakat bu süreçten pek de zevk almıyor. Bu durum yetenek ve ilgi ilişkisi açısından neyi ifade eder?",
+      "secenekler": {
+        "a": "Selin müzik konusunda yeteneklidir ancak ilgisi başka yöndedir.",
+        "b": "Yetenekli olduğu bir konuda ilgi duyması zorunludur.",
+        "c": "Selin bu alanda mutlaka başarılı olmalıdır çünkü hızlı öğreniyor."
+      },
+      "dogru": "a",
+      "median_time_s": 35,
+      "ipucu": "Hızlı öğrenme yeteneğin göstergesidir, bir işi yaparken duyulan heyecan ise ilgi ile ilgilidir.",
+      "id": "s08.rehberlik.u02.k01.orta.3",
+      "kaynak": "YZ taslağı (kazanım: kod yok)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Kişinin bir işi yaparken duyduğu zevk ve o yöne karşı hissettiği istek hangi kavramla ifade edilir?",
+      "secenekler": {
+        "a": "Yetenek",
+        "b": "İlgi",
+        "c": "Kariyer"
+      },
+      "dogru": "b",
+      "median_time_s": 15,
+      "ipucu": "Bu kavram 'hoşlanmak' ile doğrudan ilişkilidir.",
+      "id": "s08.rehberlik.u02.k01.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: kod yok)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Bir kişinin herhangi bir eğitim almadan veya az eğitimle bir işi başkalarına göre daha kolay ve başarılı bir şekilde yapabilme gücüne ne denir?",
+      "secenekler": {
+        "a": "Yetenek",
+        "b": "İlgi",
+        "c": "Hobi"
+      },
+      "dogru": "a",
+      "median_time_s": 15,
+      "ipucu": "Bu kavram 'potansiyel' ve 'beceri' ile ilgilidir.",
+      "id": "s08.rehberlik.u02.k01.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: kod yok)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.rehberlik.u02.k01",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:17:16.921030+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: kod yok)",
+  "video": null
+}

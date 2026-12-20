@@ -1,0 +1,84 @@
+{
+  "ozet": "Lise türü seçimi, gelecekteki kariyer hedeflerine ulaşmanı sağlayacak en önemli karar süreçlerinden biridir. Karar verme becerisi, elindeki seçenekleri belirleyip her birinin senin yeteneklerin ve ilgi alanlarınla ne kadar örtüştüğünü analiz ederek en uygun tercihi yapma yeteneğidir. Örneğin; el becerisi yüksek ve teknik konulara ilgili bir öğrenci, uygulamalı eğitim veren meslek liselerini tercih ederek hedeflerine daha hızlı ulaşabilir. Ancak sadece arkadaşların veya çevrenin baskısıyla okul seçimi yapmak, ilgi duymadığın bir alanda zorlanmana ve mutsuz olmana neden olabilir. Bu nedenle seçim yaparken kendi değerlerini ve hedeflerini merkeze koymalısın. Kendi kararlarının sorumluluğunu almak, kişisel gelişiminin ve kariyer yolculuğunun en sağlam adımıdır.",
+  "sorular": [
+    {
+      "soru": "Ahmet, mühendislik alanında uzmanlaşmak istiyor ancak el becerisi gerektiren derslerde zorlanıyor. Sadece popüler olduğu için teknik bir okul seçmeyi düşünüyor. Ahmet'in karar verme sürecinde yaptığı temel hata nedir?",
+      "secenekler": {
+        "a": "Kişisel yetenekleri ile hedefi arasındaki uyumsuzluğu görmezden gelmesi",
+        "b": "Mühendislik hedefinden vazgeçmesi",
+        "c": "Lise türlerinin hepsini araştırması"
+      },
+      "dogru": "a",
+      "median_time_s": 45,
+      "ipucu": "Kişinin yetenekleri ve hedefleri arasındaki dengesizliğe odaklan.",
+      "id": "s08.rehberlik.u02.k07.orta.1",
+      "kaynak": "YZ taslağı (kazanım: kod yok)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Ayşe, resim yapmayı çok seviyor ve Güzel Sanatlar lisesini hedefliyor. Ancak ailesi daha garanti bir gelecek için fen lisesini öneriyor. Ayşe'nin doğru bir karar verme becerisi sergilemesi için izlemesi gereken yol nedir?",
+      "secenekler": {
+        "a": "Sadece ailesinin istediği okula yönelmek",
+        "b": "İki okulun da müfredatını, kendi ilgisini ve gelecekteki hedeflerini kıyaslayarak bir değerlendirme yapmak",
+        "c": "Resim yapmayı tamamen bırakmak"
+      },
+      "dogru": "b",
+      "median_time_s": 50,
+      "ipucu": "Karar verme becerisi, seçeneklerin karşılaştırılmasına dayanır.",
+      "id": "s08.rehberlik.u02.k07.orta.2",
+      "kaynak": "YZ taslağı (kazanım: kod yok)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Can, sayısal derslerde çok başarılıdır ve tıp fakültesi okumak istemektedir. Lise tercihi yaparken sadece yakın olduğu için evine çok yakın bir meslek lisesini seçerse, kariyer hedefi açısından nasıl bir durumla karşılaşır?",
+      "secenekler": {
+        "a": "Kariyer hedefine ulaşmak için gereken temel eğitimden uzaklaşmış olur",
+        "b": "Okulun yakın olması nedeniyle başarısı artar",
+        "c": "Meslek lisesi tıp hedefi için en uygun yerdir"
+      },
+      "dogru": "a",
+      "median_time_s": 40,
+      "ipucu": "Lise türünün müfredatı ile kariyer hedefinin eşleşip eşleşmediğini düşün.",
+      "id": "s08.rehberlik.u02.k07.orta.3",
+      "kaynak": "YZ taslağı (kazanım: kod yok)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Kariyer hedefimize uygun bir lise seçerken ilk yapmamız gereken temel davranış nedir?",
+      "secenekler": {
+        "a": "Sadece arkadaşlarımızın nereyi seçtiğine bakmak",
+        "b": "Kendi ilgi ve yeteneklerimizi doğru analiz etmek",
+        "c": "Puanımızın yettiği en yüksek okulu rastgele seçmek"
+      },
+      "dogru": "b",
+      "median_time_s": 20,
+      "ipucu": "Karar verirken merkeze kimi almalısın?",
+      "id": "s08.rehberlik.u02.k07.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: kod yok)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Lise türü seçimi yaparken karar verme becerisi kullanmak ne anlama gelir?",
+      "secenekler": {
+        "a": "Sadece başkalarının fikirlerine göre hareket etmek",
+        "b": "Seçenekleri değerlendirip kendine en uygun olanı bilinçli seçmek",
+        "c": "Hiçbir araştırma yapmadan seçim yapmak"
+      },
+      "dogru": "b",
+      "median_time_s": 20,
+      "ipucu": "Karar vermek, bir değerlendirme süreci gerektirir.",
+      "id": "s08.rehberlik.u02.k07.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: kod yok)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.rehberlik.u02.k07",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:18:13.195181+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: kod yok)",
+  "video": null
+}

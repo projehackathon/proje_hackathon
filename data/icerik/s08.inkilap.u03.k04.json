@@ -1,0 +1,84 @@
+{
+  "ozet": "Millî Mücadele, Türk milletinin kendi kaderini tayin etmek ve bağımsızlığını korumak adına topyekûn birleştiği kutsal bir diriliş hareketidir. Bu süreçte milletimiz, sadece silahıyla değil, edebiyat, şiir, resim ve tiyatro gibi özgün sanat eserleriyle de vatan sevgisini tüm dünyaya haykırmıştır. Örneğin, Mehmet Akif Ersoy’un milletimizin kahramanlığını anlatan İstiklal Marşı, bağımsızlık tutkumuzu sanatla ölümsüzleştiren en önemli özgün eserimizdir. Halkımız, cephe gerisinde kağnılarla mühimmat taşırken aynı zamanda kahramanlık türküleri yakarak moral gücünü diri tutmuştur. Sık yapılan bir yanlış ise bu süreci sadece askerî çatışmalardan ibaret sanmaktır; oysa bu büyük zafer, kültürel ve sanatsal bir uyanışla harmanlanmıştır. Sanat, bir milletin ruhunu yansıtan ve bağımsızlık inancını perçinleyen en güçlü araçlardan biridir. Bu eserler, bugün bizlerin o günkü ruhu anlamamıza yardımcı olan kültürel mirasımızdır.",
+  "sorular": [
+    {
+      "soru": "Milli Mücadele döneminde kaleme alınan şiirlerin ve bestelenen marşların temel amacı aşağıdakilerden hangisi olabilir?",
+      "secenekler": {
+        "a": "Düşman kuvvetlerine karşı askeri taktik geliştirmek",
+        "b": "Milletin bağımsızlık inancını pekiştirerek moral gücünü artırmak",
+        "c": "Sadece o dönemin edebi dilini gelecek nesillere aktarmak"
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Eserlerin halkın duygularına ve inancına nasıl hitap ettiğini düşünmelisin.",
+      "id": "s08.inkilap.u03.k04.orta.1",
+      "kaynak": "YZ taslağı (kazanım: İTA.8.3.4)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir okul projesinde Milli Mücadele'yi anlatan bir tiyatro oyunu hazırlayan öğrenci, hangi ögeyi vurgularsa milletin rolüne odaklanmış olur?",
+      "secenekler": {
+        "a": "Sadece komutanların cephedeki stratejik kararlarını",
+        "b": "Halkın yokluk içinde nasıl dayanışma içinde vatanı savunduğunu",
+        "c": "Dönemin dünya devletlerinin siyasi haritalarını"
+      },
+      "dogru": "b",
+      "median_time_s": 50,
+      "ipucu": "Milli Mücadele bir halk hareketidir; tiyatronun odak noktası kim olmalıdır?",
+      "id": "s08.inkilap.u03.k04.orta.2",
+      "kaynak": "YZ taslağı (kazanım: İTA.8.3.4)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "İstiklal Marşı'nın yazılma sürecinde Mehmet Akif Ersoy'un 'Bu marş, milletimin eseridir' demesi neyi ifade eder?",
+      "secenekler": {
+        "a": "Marşın sadece şairin bireysel duygularını yansıttığını",
+        "b": "Milletin ortak duygularının sanatla ifade edildiğini",
+        "c": "Marşın yazımında dönemin hükümetinin tek yetkili olduğunu"
+      },
+      "dogru": "b",
+      "median_time_s": 40,
+      "ipucu": "Ortak bir değer, milletin tamamını temsil eder.",
+      "id": "s08.inkilap.u03.k04.orta.3",
+      "kaynak": "YZ taslağı (kazanım: İTA.8.3.4)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Milli Mücadele'yi anlatan özgün ürünlere bir örnek aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "a": "İstiklal Marşı",
+        "b": "Okul ders kitapları",
+        "c": "Günlük alışveriş listeleri"
+      },
+      "dogru": "a",
+      "median_time_s": 20,
+      "ipucu": "Milli duygularımızı coşkuyla anlatan metinlere bak.",
+      "id": "s08.inkilap.u03.k04.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: İTA.8.3.4)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Milli Mücadele sürecinde halkın vatan sevgisini ifade etmek için başvurduğu yollardan biri aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "a": "Düşmana karşı sessiz kalmak",
+        "b": "Kahramanlık türküleri söylemek",
+        "c": "Sadece yabancı dilde eserler üretmek"
+      },
+      "dogru": "b",
+      "median_time_s": 20,
+      "ipucu": "Halkın kendini ifade ettiği kültürel bir aracı bul.",
+      "id": "s08.inkilap.u03.k04.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: İTA.8.3.4)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.inkilap.u03.k04",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:12:12.021973+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: İTA.8.3.4)",
+  "video": null
+}

@@ -1,0 +1,84 @@
+{
+  "ozet": "Türk hikaye geleneği ve destanlarında karakterler genellikle zorlu problemlerle karşılaşır ve bunları aşarak olgunlaşırlar. Metindeki problemi çözmek; hikayenin içindeki eksikliği veya engeli fark edip, karakterin imkanlarını kullanarak mantıklı bir çıkış yolu bulma sürecidir. Örneğin, bir destan kahramanı halkını açlıktan kurtarmak için uzak diyarlardan tohum getirmeye karar verdiğinde, bu bir çözüm arayışıdır. Buradaki en önemli adım, karakterin kendi değerlerine uygun hareket etmesidir. Sık yapılan bir yanlış ise, problem çözülürken metnin genel akışı veya kahramanın kişilik özellikleriyle çelişen, hikaye dışı çok kolay çözümler üretmeye çalışmaktır. Gerçekçi bir çözüm, metinde verilen ipuçlarıyla desteklenmelidir.",
+  "sorular": [
+    {
+      "soru": "Bir destan kahramanı, kuraklık çeken ülkesine su getirmek için yer altı tünelleri kazmaya karar vermiştir. Ancak tünel kazarken devasa bir kayalıkla karşılaşır. Kahraman, elindeki sınırlı araçlarla bu sorunu aşmak için aşağıdakilerden hangisini yapmalıdır?",
+      "secenekler": {
+        "a": "Hemen vazgeçip geri dönmelidir.",
+        "b": "Kayalığın zayıf noktasını bulup kaldıraç sistemini kullanmalıdır.",
+        "c": "Sihirli bir değneğin gelmesini beklemelidir."
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Kahramanın elindeki sınırlı imkanları mantıklı bir yöntemle kullanması gerekir.",
+      "id": "s08.turkce.u04.k18.orta.1",
+      "kaynak": "YZ taslağı (kazanım: T.O.8.25)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir hikayede köy halkı, kışın yiyecekleri bitince açlık tehlikesiyle karşı karşıya kalır. Köyün yaşlısı, çözüm olarak herkesin elindeki az miktardaki tahılı birleştirip ortak bir yemek yapmayı önerir. Bu durumun problemi çözmedeki temel rolü nedir?",
+      "secenekler": {
+        "a": "Kişisel mülkiyeti tamamen kaldırmak.",
+        "b": "Paylaşma bilinciyle kaynakları verimli kullanarak dayanışma sağlamak.",
+        "c": "Dışarıdan gelen yardımları beklemeyi öğretmek."
+      },
+      "dogru": "b",
+      "median_time_s": 50,
+      "ipucu": "Birlik ve beraberliğin çözüm üzerindeki etkisini düşünün.",
+      "id": "s08.turkce.u04.k18.orta.2",
+      "kaynak": "YZ taslağı (kazanım: T.O.8.25)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir kahramanlık hikayesinde düşman kalesi, yüksek surları nedeniyle fethedilememektedir. Kahraman, surları aşmak yerine gece karanlığında surdaki eski bir su kanalını fark eder. Bu çözümün başarısı hangi gerekçeye dayanmaktadır?",
+      "secenekler": {
+        "a": "Düşmanın gücünü küçümsemek.",
+        "b": "Gözlem yaparak metindeki engeli çevirecek bir açık bulmak.",
+        "c": "Kalenin zamanla yıkılmasını beklemek."
+      },
+      "dogru": "b",
+      "median_time_s": 55,
+      "ipucu": "Kahramanın çevresini dikkatle incelemesinin sonucu nedir?",
+      "id": "s08.turkce.u04.k18.orta.3",
+      "kaynak": "YZ taslağı (kazanım: T.O.8.25)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Bir metinde karakterin karşılaştığı zor duruma ne ad verilir?",
+      "secenekler": {
+        "a": "Tema",
+        "b": "Problem",
+        "c": "Anlatıcı"
+      },
+      "dogru": "b",
+      "median_time_s": 15,
+      "ipucu": "Hikayenin düğüm noktası nedir?",
+      "id": "s08.turkce.u04.k18.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: T.O.8.25)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Metindeki bir problemi çözerken aşağıdakilerden hangisi yanlıştır?",
+      "secenekler": {
+        "a": "Metindeki ipuçlarından yararlanmak.",
+        "b": "Mantıklı düşünmek.",
+        "c": "Metinle hiç alakası olmayan rastgele bir olay eklemek."
+      },
+      "dogru": "c",
+      "median_time_s": 20,
+      "ipucu": "Çözümün hikaye ile uyumlu olması şarttır.",
+      "id": "s08.turkce.u04.k18.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: T.O.8.25)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.turkce.u04.k18",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:32:14.612557+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: T.O.8.25)",
+  "video": null
+}

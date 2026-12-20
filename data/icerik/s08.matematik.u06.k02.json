@@ -1,0 +1,84 @@
+{
+  "ozet": "İstatistiksel araştırma süreci, bir konu hakkında bilgi toplamak, bu verileri analiz etmek ve anlamlı sonuçlar çıkarmak demektir. Kategorik veriler grupları ifade ederken, nicel veriler sayısal değerleri temsil eder ve kesikli veya sürekli olabilir. Örneğin, bir sınıftaki öğrencilerin en sevdiği meyveler kategorik veri iken, boy uzunlukları sürekli nicel veridir. Başkalarının yaptığı analizleri incelerken, verilerin doğru yansıtılıp yansıtılmadığına dikkat etmeliyiz. Sık yapılan bir yanlış ise, kısıtlı bir grup üzerinde yapılan küçük bir araştırmayı tüm topluma mal etmektir. Doğru bir yorum yapmak için örneklemin büyüklüğüne ve temsil gücüne bakmalıyız. Verilere dayanarak yapılan yorumlar, tarafsız ve mantıksal bir çerçevede ele alınmalıdır.",
+  "sorular": [
+    {
+      "soru": "Bir gazete, 'Mahallemizdeki 10 kişiye soruldu; %90'ı park yapılmasını istiyor' başlığını atmıştır. Bu yorum neden hatalı olabilir?",
+      "secenekler": {
+        "a": "Örneklem büyüklüğü tüm mahalleyi temsil etmek için çok küçüktür.",
+        "b": "Yüzde hesabı yanlış yapılmıştır.",
+        "c": "Parklar nicel veri değil, kategorik veridir."
+      },
+      "dogru": "a",
+      "median_time_s": 45,
+      "ipucu": "10 kişi tüm mahalleyi yansıtmak için yeterli mi?",
+      "id": "s08.matematik.u06.k02.orta.1",
+      "kaynak": "YZ taslağı (kazanım: MAT.8.6.2)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir giyim mağazası, 'En çok tercih edilen renk siyahtır' diyerek stoklarının %80'ini siyah renkte üretmiştir. Bu veriyi yorumlarken hangisi sorgulanmalıdır?",
+      "secenekler": {
+        "a": "Siyah rengin fiyatı diğerlerinden düşük müdür?",
+        "b": "Bu verinin hangi tarih aralığında ve hangi yaş grubunda toplandığı.",
+        "c": "Siyah renk kesikli veri midir?"
+      },
+      "dogru": "b",
+      "median_time_s": 50,
+      "ipucu": "Verinin güncelliği ve kapsamı sonucu değiştirebilir.",
+      "id": "s08.matematik.u06.k02.orta.2",
+      "kaynak": "YZ taslağı (kazanım: MAT.8.6.2)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Grafik inceleyen bir öğrenci, 'Sınıfın boy ortalaması 160 cm, bu yüzden herkesin boyu birbirine yakındır' demiştir. Bu yorum neden eksiktir?",
+      "secenekler": {
+        "a": "Aritmetik ortalama verideki aşırı değerlerden etkilenebilir.",
+        "b": "Boy uzunluğu kesikli veri değil, kategorik veridir.",
+        "c": "Ortalama her zaman en küçük değerdir."
+      },
+      "dogru": "a",
+      "median_time_s": 40,
+      "ipucu": "Ortalama tek başına dağılım hakkında her şeyi anlatmaz.",
+      "id": "s08.matematik.u06.k02.orta.3",
+      "kaynak": "YZ taslağı (kazanım: MAT.8.6.2)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Aşağıdakilerden hangisi bir 'kategorik veri' örneğidir?",
+      "secenekler": {
+        "a": "Bir öğrencinin günlük kitap okuma süresi",
+        "b": "Bir sınıftaki öğrencilerin kan grupları",
+        "c": "Bir arabanın saatteki hızı"
+      },
+      "dogru": "b",
+      "median_time_s": 20,
+      "ipucu": "Kategorik veriler sayısal bir değer değil, grupları ifade eder.",
+      "id": "s08.matematik.u06.k02.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: MAT.8.6.2)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Aşağıdakilerden hangisi bir nicel (sürekli) veri türüdür?",
+      "secenekler": {
+        "a": "Okuldaki öğrenci sayısı",
+        "b": "Bir haftadaki yağış miktarı (cm)",
+        "c": "Bir ailenin çocuk sayısı"
+      },
+      "dogru": "b",
+      "median_time_s": 25,
+      "ipucu": "Sürekli veriler ölçülebilir ve ara değerler alabilir.",
+      "id": "s08.matematik.u06.k02.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: MAT.8.6.2)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.matematik.u06.k02",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:15:03.978688+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: MAT.8.6.2)",
+  "video": null
+}

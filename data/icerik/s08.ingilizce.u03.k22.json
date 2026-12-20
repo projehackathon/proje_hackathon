@@ -1,0 +1,84 @@
+{
+  "ozet": "Kişisel yaşam ve iyi olma hali, hem fiziksel sağlığımızı hem de sosyal ilişkilerimizi doğrudan etkileyen seçimlerimizdir. Özellikle mobil cihazların günlük hayatımızdaki yoğun kullanımı, uyku düzenimizden sosyal etkileşimlerimizin kalitesine kadar pek çok alanı şekillendirir. Örneğin, ekran başında uzun süre vakit geçirmek yerine fiziksel aktiviteye zaman ayırmak genel esenliğimizi artırır. İzlediğimiz filmler veya sanat dalları ise kişisel zevklerimizi yansıtırken aynı zamanda zihinsel dünyamızı zenginleştirir. Sık yapılan yaygın bir yanlış ise, dijital dünyadaki etkileşimleri gerçek sosyal bağların önüne koyarak yalnızlaşmaktır. Unutulmamalıdır ki, teknoloji ile aramızdaki dengeyi kurmak, sağlıklı bir yaşamın en temel kuralıdır.",
+  "sorular": [
+    {
+      "soru": "Ayşe, mobil telefonunu günde 6 saat kullandığında baş ağrısı çektiğini ve arkadaşlarıyla yüz yüze sohbet etmekten kaçındığını fark ediyor. Ayşe'nin genel sağlığını iyileştirmek için aşağıdakilerden hangisini yapması en mantıklıdır?",
+      "secenekler": {
+        "a": "Daha fazla mobil oyun oynamaya başlamalıdır.",
+        "b": "Ekran süresini azaltıp arkadaşlarıyla dışarıda vakit geçirmelidir.",
+        "c": "Daha geç saatlere kadar telefon kullanmaya devam etmelidir."
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Dijital denge ve sosyal bağlar arasındaki ilişkiyi düşün.",
+      "id": "s08.ingilizce.u03.k22.orta.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.3.S4)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bilim kurgu filmlerini çok seven bir öğrenci, bu türün hayal gücünü geliştirdiğini savunmaktadır. Arkadaşı ise sadece belgesel izlemenin daha öğretici olduğunu iddia eder. Bu durumda her iki öğrenci için en dengeli yaklaşım nedir?",
+      "secenekler": {
+        "a": "Sadece bilim kurgu filmlerine odaklanmak.",
+        "b": "Herkesin kendi kişisel zevkine saygı duyup farklı türleri dengelemek.",
+        "c": "Belgesel dışında hiçbir türün izlenmemesi gerektiğini kabul etmek."
+      },
+      "dogru": "b",
+      "median_time_s": 50,
+      "ipucu": "Kişisel tercihlerde çeşitliliğin ve saygının önemini değerlendir.",
+      "id": "s08.ingilizce.u03.k22.orta.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.3.S4)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir araştırmaya göre, uyumadan hemen önce telefon kullananların uyku kalitesi ciddi oranda düşmektedir. Buna göre, gece saatlerinde telefon kullanımı ile ilgili en doğru çıkarım hangisidir?",
+      "secenekler": {
+        "a": "Mobil cihazlar, iyi olma hali üzerinde olumsuz etki bırakabilir.",
+        "b": "Gece telefon kullanmak fiziksel sağlığı hiçbir şekilde etkilemez.",
+        "c": "Telefon ekranı, daha derin bir uyku çekmemize yardımcı olur."
+      },
+      "dogru": "a",
+      "median_time_s": 40,
+      "ipucu": "Dijital araçların biyolojik ritmimiz üzerindeki etkisine odaklan.",
+      "id": "s08.ingilizce.u03.k22.orta.3",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.3.S4)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Kişisel tercihlerimiz arasında yer alan ve genellikle sinemada veya televizyonda izlediğimiz görsel anlatım türüne ne ad verilir?",
+      "secenekler": {
+        "a": "Film",
+        "b": "Mobil cihaz",
+        "c": "Fiziksel aktivite"
+      },
+      "dogru": "a",
+      "median_time_s": 20,
+      "ipucu": "Görsel sanatlar ve eğlence türlerinden biridir.",
+      "id": "s08.ingilizce.u03.k22.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.3.S4)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "İyi bir sosyal yaşam için aşağıdakilerden hangisi doğrudan yüz yüze iletişimi destekleyen bir davranıştır?",
+      "secenekler": {
+        "a": "Tüm gün boyunca telefon ekranına bakmak.",
+        "b": "Arkadaşlarla buluşup sohbet etmek.",
+        "c": "Sürekli olarak çevrimiçi oyunlarda vakit geçirmek."
+      },
+      "dogru": "b",
+      "median_time_s": 25,
+      "ipucu": "İnsanlar arasındaki gerçek bağları güçlendiren eylemi seç.",
+      "id": "s08.ingilizce.u03.k22.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.3.S4)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.ingilizce.u03.k22",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T01:58:08.650872+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: ENG.8.3.S4)",
+  "video": null
+}

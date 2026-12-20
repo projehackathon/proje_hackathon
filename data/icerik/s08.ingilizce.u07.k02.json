@@ -1,0 +1,84 @@
+{
+  "ozet": "Doğada yaşam ve küresel sorunlar, çevremizdeki ekosistemin insanlar ve hayvanlar için ne kadar önemli olduğunu vurgular. Doğal afetler, hem yaban hayatının dengesini bozmakta hem de insanların yaşam alanlarını ciddi şekilde etkilemektedir. Örneğin, şiddetli orman yangınları binlerce hayvanın yuvasını yok ederken, bölgedeki hava kalitesini de olumsuz etkiler. Küresel ısınma gibi sorunlar, buzulların erimesine ve deniz seviyelerinin yükselmesine neden olarak kıyı bölgelerindeki canlıları tehdit etmektedir. İnsanlar ise bu afetler karşısında bilinçlenerek önlemler almalı ve doğayı korumalıdır. Sık yapılan bir yanlış ise, insanların kendi küçük alışkanlıklarının küresel ölçekte bir etkisi olmadığını düşünerek çevre sorunlarını görmezden gelmeleridir. Oysa her küçük olumlu adım, doğanın geleceği için büyük bir fark yaratabilir.",
+  "sorular": [
+    {
+      "soru": "Bir haber bülteninde orman yangınlarının sadece ağaçları değil, nesli tükenmekte olan kuş türlerinin yuvalarını da yok ettiği belirtiliyor. Bu durumun doğa üzerindeki ana etkisi aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "a": "Hava sıcaklıklarının düşmesi",
+        "b": "Biyoçeşitliliğin azalması ve ekosistemin bozulması",
+        "c": "Yağış miktarının artması"
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Canlı çeşitliliğinin zarar görmesi ne anlama gelir?",
+      "id": "s08.ingilizce.u07.k02.orta.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.7.L2)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Küresel ısınma nedeniyle kutup bölgelerindeki buzulların erimesi, kutup ayıları ve insanlar için ne tür bir risk oluşturur?",
+      "secenekler": {
+        "a": "Kutup ayıları yeni besin kaynakları bulur",
+        "b": "Deniz seviyeleri yükselerek kıyı yerleşimlerini tehdit eder",
+        "c": "İnsanlar için yeni tarım alanları açılır"
+      },
+      "dogru": "b",
+      "median_time_s": 50,
+      "ipucu": "Buzlar eridiğinde o su nereye gider?",
+      "id": "s08.ingilizce.u07.k02.orta.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.7.L2)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Şiddetli bir sel felaketi sonrasında tarım arazilerinin sular altında kalması, insan yaşamını hangi açıdan daha çok etkiler?",
+      "secenekler": {
+        "a": "Besin tedariği ve ekonomik kaynakların azalması",
+        "b": "Daha fazla ağaç dikilmesi",
+        "c": "Doğal yaşamın kendi kendine düzelmesi"
+      },
+      "dogru": "a",
+      "median_time_s": 40,
+      "ipucu": "Ekinlerin zarar görmesi soframıza ne yansıtır?",
+      "id": "s08.ingilizce.u07.k02.orta.3",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.7.L2)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Aşağıdakilerden hangisi bir doğal afet örneğidir?",
+      "secenekler": {
+        "a": "Park yapmak",
+        "b": "Deprem",
+        "c": "Geri dönüşüm"
+      },
+      "dogru": "b",
+      "median_time_s": 20,
+      "ipucu": "Hangisi doğanın kontrolü dışında gerçekleşen bir olaydır?",
+      "id": "s08.ingilizce.u07.k02.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.7.L2)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Doğayı korumak için aşağıdakilerden hangisini yapmalıyız?",
+      "secenekler": {
+        "a": "Çöpleri doğaya atmak",
+        "b": "Su kaynaklarını boşa harcamak",
+        "c": "Ağaç dikmek"
+      },
+      "dogru": "c",
+      "median_time_s": 15,
+      "ipucu": "Doğaya iyi gelen eylemi seç.",
+      "id": "s08.ingilizce.u07.k02.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.7.L2)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.ingilizce.u07.k02",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:06:11.689165+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: ENG.8.7.L2)",
+  "video": null
+}

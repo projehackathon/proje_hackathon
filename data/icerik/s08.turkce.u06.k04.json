@@ -1,0 +1,84 @@
+{
+  "ozet": "Üst düzey çıkarım yapmak, bir metinde veya konuşmada doğrudan söylenmeyen ama verilen ipuçlarıyla sezilebilen derin anlamları keşfetmektir. Örneğin, birinin ses tonundaki titremeyi ve kurduğu cümleleri analiz ederek aslında ne hissettiğini anlamak, yüzeysel duymanın ötesine geçmektir. Bu beceri, kelimelerin sözlük anlamından ziyade bağlamın bize ne fısıldadığını çözmemizi sağlar. Birçok kişi sadece söylenenlere odaklanıp satır aralarını kaçırarak yüzeysel yorumlar yapma hatasına düşer. Oysa derin anlam, yazarın veya konuşmacının kelimelerin ardına sakladığı gizli mesajlarda saklıdır. Bu süreci başarılı şekilde yürütebilmek için metnin bütününe ve duygusal tonuna odaklanmak gerekir.",
+  "sorular": [
+    {
+      "soru": "Bir arkadaşınızın size 'Ödevini bitirdiğine çok sevindim, artık rahat rahat oyun oynayabilirsin.' demesi ve yüzüne sahte bir gülümseme yerleştirmesi hangi çıkarımı yapmamızı sağlar?",
+      "secenekler": {
+        "a": "Arkadaşınızın sadece oyun oynamanızı istediği",
+        "b": "Arkadaşınızın ödevin geç bitmesinden dolayı aslında biraz sitemli olduğu",
+        "c": "Arkadaşınızın ödevinizle hiç ilgilenmediği"
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Söylenen kelimeler ile yüz ifadesi arasındaki uyumsuzluğa dikkat edin.",
+      "id": "s08.turkce.u06.k04.orta.1",
+      "kaynak": "YZ taslağı (kazanım: T.D.8.7)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir haber metninde 'Şehrin merkezindeki koca çınar ağacı, yerini beton binalara bırakmak zorunda kaldı.' ifadesi geçmektedir. Bu cümlede yazarın esas vurgulamak istediği nedir?",
+      "secenekler": {
+        "a": "Ağacın kesilmesinin doğal bir ihtiyaç olduğu",
+        "b": "Şehirleşmenin doğaya verdiği zarardan duyulan üzüntü",
+        "c": "Beton binaların daha güvenli olduğu"
+      },
+      "dogru": "b",
+      "median_time_s": 50,
+      "ipucu": "Çınar ağacı ve beton bina kelimeleri arasındaki zıtlığın taşıdığı duygusal yükü düşünün.",
+      "id": "s08.turkce.u06.k04.orta.2",
+      "kaynak": "YZ taslağı (kazanım: T.D.8.7)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir yazarın 'Kütüphanemin tozlu raflarında unutulmuş kitaplar, bir gün eline alınmayı bekleyen sadık dostlar gibidir.' cümlesinden yola çıkarak hangisine ulaşılır?",
+      "secenekler": {
+        "a": "Kitapların okunmadığı için değerini yitirdiği",
+        "b": "Okumanın insana yalnızlık hissi verdiği",
+        "c": "Kitapların ancak okuyucuyla buluştuğunda gerçek anlamını kazandığı"
+      },
+      "dogru": "c",
+      "median_time_s": 40,
+      "ipucu": "Sadık dost benzetmesi ile kitaplar arasında kurulan ilişkiyi sorgulayın.",
+      "id": "s08.turkce.u06.k04.orta.3",
+      "kaynak": "YZ taslağı (kazanım: T.D.8.7)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Üst düzey çıkarım yapabilmek için hangisi en temel beceridir?",
+      "secenekler": {
+        "a": "Kelimenin sözlükteki ilk anlamını bilmek",
+        "b": "Metnin satır aralarını ve gizli mesajlarını okumak",
+        "c": "Sadece metinde açıkça yazan bilgileri ezberlemek"
+      },
+      "dogru": "b",
+      "median_time_s": 20,
+      "ipucu": "Söylenmeyen ama hissedilen nedir?",
+      "id": "s08.turkce.u06.k04.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: T.D.8.7)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Bir metni dinlerken derin anlamı bulmak ne anlama gelir?",
+      "secenekler": {
+        "a": "Sesin yüksekliğini ölçmek",
+        "b": "Konuşmacının niyetini ve alt mesajını anlamak",
+        "c": "Sadece cümleleri harfi harfine tekrar etmek"
+      },
+      "dogru": "b",
+      "median_time_s": 25,
+      "ipucu": "Yüzeysel olanın değil, niyetin peşine düşün.",
+      "id": "s08.turkce.u06.k04.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: T.D.8.7)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.turkce.u06.k04",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:38:04.226880+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: T.D.8.7)",
+  "video": null
+}

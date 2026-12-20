@@ -1,0 +1,84 @@
+{
+  "ozet": "Okul hayatı ve öğrenme tercihleri, öğrencilerin dersleri nasıl daha verimli işlediğini belirleyen kişisel yöntemlerdir. Bazı öğrenciler görsel materyallerle veya grup çalışmalarıyla öğrenmeyi severken, diğerleri dijital teknolojileri kullanarak bireysel çalışmayı tercih eder. Örneğin, bir öğrenci dil bilgisi kurallarını dijital bir oyun oynayarak daha kolay anladığını ifade edebilir. Bu süreçte tercihlerimizi belirtirken 'I prefer playing educational games to reading long texts' gibi karşılaştırmalı yapılar kullanırız. Ancak en sık yapılan hata, bu tercihleri ifade ederken 'to' yerine 'than' kullanmaktır. Tercih cümlelerinde her zaman 'to' bağlacı kullanılmalıdır. Kendi öğrenme tarzınızı belirleyip buna göre bir çalışma yöntemi geliştirmek, okul başarınızı doğrudan artıracaktır.",
+  "sorular": [
+    {
+      "soru": "Ayşe okulda dijital araçlarla çalışmayı çok seviyor ancak arkadaşı Mert geleneksel yöntemleri tercih ediyor. Mert'in tercihi için aşağıdaki cümlelerden hangisi doğrudur?",
+      "secenekler": {
+        "a": "He prefers online quizzes to reading textbooks.",
+        "b": "He prefers reading textbooks to online quizzes.",
+        "c": "He prefers playing games to studying lessons."
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Mert'in geleneksel yöntemi (kitap) sevdiği bilgisine dikkat et.",
+      "id": "s08.ingilizce.u02.k13.orta.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.2.W2)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir grup öğrenciden öğrenme tercihlerini söylemeleri istenmiştir. Hangi öğrenci 'tercih' cümlesini dil bilgisi kurallarına göre doğru kurmuştur?",
+      "secenekler": {
+        "a": "I prefer working in groups than working alone.",
+        "b": "I prefer working in groups to working alone.",
+        "c": "I prefer to working in groups to alone."
+      },
+      "dogru": "b",
+      "median_time_s": 40,
+      "ipucu": "Tercih cümlelerinde 'prefer' fiilinden sonra gelen nesneler arasında hangi bağlaç kullanılır?",
+      "id": "s08.ingilizce.u02.k13.orta.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.2.W2)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Zeynep: 'I love using educational apps on my tablet because they are fun.' Elif: 'I think listening to the teacher is better.' Bu diyalogda öğrencilerin tercihleri hakkında ne söylenebilir?",
+      "secenekler": {
+        "a": "Zeynep geleneksel eğitimi savunmaktadır.",
+        "b": "Elif teknolojik araçları kullanmayı tercih etmektedir.",
+        "c": "Zeynep teknoloji destekli öğrenmeyi, Elif ise sınıf içi anlatımı tercih etmektedir."
+      },
+      "dogru": "c",
+      "median_time_s": 50,
+      "ipucu": "Zeynep'in tablet kullanımı ile Elif'in dinleme tercihini karşılaştır.",
+      "id": "s08.ingilizce.u02.k13.orta.3",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.2.W2)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "İngilizce dersinde 'öğrenme tercihi' belirtirken kullanılan anahtar fiil hangisidir?",
+      "secenekler": {
+        "a": "Prefer",
+        "b": "Dislike",
+        "c": "Forget"
+      },
+      "dogru": "a",
+      "median_time_s": 20,
+      "ipucu": "Bu ünitede bir şeyin diğerine tercih edildiğini söylerken kullandığımız fiili düşün.",
+      "id": "s08.ingilizce.u02.k13.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.2.W2)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Aşağıdaki eşleştirmelerden hangisi 'öğrenme teknolojisi' veya 'öğrenme yöntemi' ile ilgilidir?",
+      "secenekler": {
+        "a": "School bus - canteen",
+        "b": "Online quizzes - group work",
+        "c": "Pencil case - eraser"
+      },
+      "dogru": "b",
+      "median_time_s": 25,
+      "ipucu": "Sadece ders çalışma yöntemlerini içeren seçeneği bul.",
+      "id": "s08.ingilizce.u02.k13.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.2.W2)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.ingilizce.u02.k13",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T01:55:04.115885+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: ENG.8.2.W2)",
+  "video": null
+}

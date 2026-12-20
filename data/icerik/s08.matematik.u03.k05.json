@@ -1,0 +1,84 @@
+{
+  "ozet": "Üçgenler dünyasında uzunluk ve açıların birbirleriyle uyum içinde oldukları kurallar bulunur. Üçgen eşitsizliği kuralına göre, bir üçgende herhangi bir kenarın uzunluğu diğer iki kenarın toplamından küçük, farkından ise büyük olmalıdır. Pisagor bağıntısı ise sadece dik üçgenlerde geçerli olup, dik kenarların kareleri toplamının hipotenüsün karesine eşit olduğunu söyler. Örneğin, kenarları 3, 4 ve 5 birim olan bir üçgende 3ün karesi ile 4ün karesini topladığımızda 5in karesini elde ederiz. Açı-kenar ilişkisinde ise büyük açı karşısında her zaman büyük kenar bulunur. Öğrencilerin sıkça yaptığı bir hata, üçgen eşitsizliğini sadece tek bir kenar için kontrol edip diğerlerini unutmaktır. Bu kuralları doğru uygulamak, geometrik şekilleri anlamamıza ve gerçek hayat problemlerini çözmemize yardımcı olur.",
+  "sorular": [
+    {
+      "soru": "Bir bahçede bulunan üçgen şeklindeki yürüme yolunun kenarları 6 metre ve 8 metredir. Bu yolun üçüncü kenarının tam sayı cinsinden alabileceği en büyük değer ile en küçük değerin toplamı kaçtır?",
+      "secenekler": {
+        "a": "23",
+        "b": "25",
+        "c": "27"
+      },
+      "dogru": "a",
+      "median_time_s": 90,
+      "ipucu": "Üçüncü kenar (x) için 8-6 < x < 8+6 eşitsizliğini kur.",
+      "id": "s08.matematik.u03.k05.orta.1",
+      "kaynak": "YZ taslağı (kazanım: MAT.8.3.6)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir çocuk, elindeki 5 cm ve 12 cm uzunluğundaki iki çubuğu uç uca ekleyerek bir üçgen oluşturmak istiyor. Üçüncü çubuğun uzunluğu bir tam sayı olduğuna ve bu bir dik üçgen olduğuna göre, üçüncü çubuk kaç cm olmalıdır?",
+      "secenekler": {
+        "a": "13",
+        "b": "15",
+        "c": "17"
+      },
+      "dogru": "a",
+      "median_time_s": 75,
+      "ipucu": "5 ve 12 dik kenarlar ise, hipotenüsü Pisagor bağıntısı ile bulabilirsin.",
+      "id": "s08.matematik.u03.k05.orta.2",
+      "kaynak": "YZ taslağı (kazanım: MAT.8.3.6)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir üçgenin iç açılarının ölçüleri sırasıyla 40, 60 ve 80 derecedir. En uzun kenar 80 derecenin karşısındaki kenar olduğuna göre, kenar uzunluklarının sıralaması aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "a": "40 < 60 < 80 dereceye ait kenarlar",
+        "b": "80 < 60 < 40 dereceye ait kenarlar",
+        "c": "60 < 40 < 80 dereceye ait kenarlar"
+      },
+      "dogru": "a",
+      "median_time_s": 60,
+      "ipucu": "Büyük açı karşısında büyük kenar bulunur kuralını hatırla.",
+      "id": "s08.matematik.u03.k05.orta.3",
+      "kaynak": "YZ taslağı (kazanım: MAT.8.3.6)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Bir dik üçgende dik kenarların uzunlukları 3 cm ve 4 cm ise, hipotenüsün uzunluğu kaç cm'dir?",
+      "secenekler": {
+        "a": "5",
+        "b": "6",
+        "c": "7"
+      },
+      "dogru": "a",
+      "median_time_s": 30,
+      "ipucu": "3'ün karesi + 4'ün karesi = x'in karesi.",
+      "id": "s08.matematik.u03.k05.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: MAT.8.3.6)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Aşağıdaki kenar uzunluklarından hangisine sahip çubuklarla bir üçgen oluşturulamaz?",
+      "secenekler": {
+        "a": "3, 4, 5",
+        "b": "2, 3, 6",
+        "c": "5, 5, 5"
+      },
+      "dogru": "b",
+      "median_time_s": 40,
+      "ipucu": "En uzun kenar, diğer ikisinin toplamından küçük olmalıdır.",
+      "id": "s08.matematik.u03.k05.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: MAT.8.3.6)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.matematik.u03.k05",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:14:08.678839+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: MAT.8.3.6)",
+  "video": null
+}

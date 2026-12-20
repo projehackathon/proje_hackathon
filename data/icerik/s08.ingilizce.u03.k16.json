@@ -1,0 +1,84 @@
+{
+  "ozet": "Kişisel yaşam ve esenlik, hem zihinsel hem de fiziksel olarak dengeli bir hayat sürmek anlamına gelir. Özellikle günümüzde mobil telefon kullanımı, bu dengenin merkezinde yer almaktadır. Örneğin, her gün belli bir saatten sonra telefon ekranından uzaklaşmak, uyku kalitenizi artırarak kendinizi daha enerjik hissetmenizi sağlar. Ancak birçok öğrenci, sosyal medyada sadece vakit geçirmek için saatlerce hareketsiz kalmaktadır. Bu durum, fiziksel aktivitenin azalmasına ve göz yorgunluğuna yol açar. İyi bir yaşam tarzı için dijital cihazlarla aranıza sağlıklı sınırlar koymalısınız. Sevdiğiniz bir film izlemek veya sanatsal etkinliklerle uğraşmak, dijital dünyaya sağlıklı bir alternatif sunar. Bu alışkanlıklar, sosyal becerilerinizi ve genel esenliğinizi güçlendirecektir.",
+  "sorular": [
+    {
+      "soru": "Ayşe, gece geç saatlere kadar telefonunda sosyal medyada vakit geçirdiği için ertesi sabah okula odaklanmakta zorlanıyor. Ayşe'nin daha iyi bir esenlik için aşağıdaki davranışlardan hangisini yapması önerilir?",
+      "secenekler": {
+        "a": "Daha geç saatlere kadar dizi izlemeye devam etmelidir.",
+        "b": "Uyku saatinden en az bir saat önce ekranı kapatıp kitap okumalıdır.",
+        "c": "Ders çalışırken telefonundan müzik dinleyerek bildirimleri açık tutmalıdır."
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Esenlik için dijital detoks yapmanın uyku üzerindeki olumlu etkisini düşünün.",
+      "id": "s08.ingilizce.u03.k16.orta.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.3.W5)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Ahmet, boş zamanlarında sürekli telefon oyunları oynamaktadır ve artık dışarı çıkıp arkadaşlarıyla vakit geçirmekten keyif almadığını söylemektedir. Ahmet'in bu durumu ile ilgili hangisi doğrudur?",
+      "secenekler": {
+        "a": "Sosyal yaşamı olumlu etkilenmiştir.",
+        "b": "Dijital cihaz kullanımı sosyal izolasyona yol açmaya başlamıştır.",
+        "c": "Oyun oynamak onun fiziksel sağlığını geliştirmektedir."
+      },
+      "dogru": "b",
+      "median_time_s": 50,
+      "ipucu": "Aşırı ekran süresinin gerçek hayattaki arkadaşlıklar üzerindeki etkisine odaklanın.",
+      "id": "s08.ingilizce.u03.k16.orta.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.3.W5)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir grup öğrenci, kişisel tercihlerini paylaşırken hangisi 'biennale' veya 'sinema' gibi görsel sanatlarla ilgilenen birinin sağlıklı bir tercihi olabilir?",
+      "secenekler": {
+        "a": "Sadece telefon ekranındaki kısa videoları izlemek.",
+        "b": "Fiziksel bir sanat galerisini gezip eserleri yerinde incelemek.",
+        "c": "Arkadaşlarıyla sadece çevrimiçi sohbet odalarında buluşmak."
+      },
+      "dogru": "b",
+      "median_time_s": 40,
+      "ipucu": "Dijital dünya dışında, kültürel etkinliklerin kişisel gelişime katkısını düşünün.",
+      "id": "s08.ingilizce.u03.k16.orta.3",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.3.W5)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Aşağıdakilerden hangisi dijital bir cihazın aşırı kullanımı sonucunda ortaya çıkan fiziksel bir sorundur?",
+      "secenekler": {
+        "a": "Göz yorgunluğu ve hareketsizlik.",
+        "b": "Daha fazla arkadaş edinme.",
+        "c": "Daha hızlı kitap okuma yeteneği."
+      },
+      "dogru": "a",
+      "median_time_s": 20,
+      "ipucu": "Sürekli ekrana bakmanın vücudumuza olan doğrudan etkisini hatırlayın.",
+      "id": "s08.ingilizce.u03.k16.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.3.W5)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Kişisel esenlik (well-being) kavramı aşağıdakilerden hangisini kapsar?",
+      "secenekler": {
+        "a": "Sadece teknolojik cihazların özelliklerini.",
+        "b": "Hem fiziksel hem de zihinsel sağlığın dengesini.",
+        "c": "Sadece sevilen film türlerinin listesini."
+      },
+      "dogru": "b",
+      "median_time_s": 25,
+      "ipucu": "Esenlik, bir bütün olarak sağlığımızın iyilik halidir.",
+      "id": "s08.ingilizce.u03.k16.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.3.W5)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.ingilizce.u03.k16",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T01:58:04.589455+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: ENG.8.3.W5)",
+  "video": null
+}

@@ -1,0 +1,84 @@
+{
+  "ozet": "Dünya üzerindeki farklı kültürler, insanların yemek pişirme tekniklerini ve damak zevklerini şekillendiren en temel unsurlardır. Örneğin, Uzak Doğu mutfaklarında haşlama ve buharda pişirme teknikleri ön plandayken, Akdeniz mutfağında zeytinyağlı ve ızgara yemekler daha yaygındır. Bu çeşitlilik, yaşadığımız dünyanın zenginliğini yansıtan kültürel bir mirastır. Kendi yemek alışkanlıklarımızı başkalarınınkiyle karşılaştırarak empati kurabilir ve farklı lezzetlere karşı hoşgörülü olabiliriz. Sıkça yapılan bir yanlış ise, kendi alışık olduğumuz mutfak kültürünün tek doğru seçenek olduğunu düşünmektir. Oysa dünya mutfağını keşfetmek, farklı yaşam tarzlarını anlamanın en lezzetli yoludur.",
+  "sorular": [
+    {
+      "soru": "Ayşe, Japonya'daki bir arkadaşını ziyarete gittiğinde ona buharda pişmiş sebzeler ve pirinç ikram edildiğini görmüştür. Ayşe ise genellikle kızartılmış yiyecekler yemeye alışkındır. Ayşe'nin bu durumu değerlendirirken aşağıdakilerden hangisini söylemesi en yapıcı yaklaşım olur?",
+      "secenekler": {
+        "a": "Japon mutfağı benim damak tadıma hiç uygun değil.",
+        "b": "Farklı pişirme yöntemlerini denemek yerel kültürü anlamak için ilginç bir deneyim.",
+        "c": "Kızartma dışındaki yemekler aslında yemek sayılmaz."
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Kendi alışkanlıklarının dışındaki yöntemleri yargılamadan önce kültürel bir deneyim olarak görmeye odaklan.",
+      "id": "s08.ingilizce.u06.k04.orta.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.6.L4)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir grup öğrenci dünya mutfakları hakkında araştırma yaparken İtalyanların pizza ve makarna türlerine, Türklerin ise kebap ve sulu yemeklere önem verdiğini fark eder. Bu gözleme dayanarak hangi sonuca ulaşabiliriz?",
+      "secenekler": {
+        "a": "Tüm dünya insanları aynı yemekleri yapmaktadır.",
+        "b": "Coğrafi özellikler yemek kültürünün oluşumunda etkili olmuştur.",
+        "c": "En sağlıklı yemekler sadece tek bir ülkeye aittir."
+      },
+      "dogru": "b",
+      "median_time_s": 50,
+      "ipucu": "Ülkelerin mutfak alışkanlıklarının neden farklılaştığını (coğrafya ve gelenek) düşün.",
+      "id": "s08.ingilizce.u06.k04.orta.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.6.L4)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Sosyal medyada bir yemek videosunda Meksika mutfağının çok acı baharatlar içerdiğini izleyen bir öğrenci şu yorumu yapar: 'Bu kadar acı yemek imkansız, kimse bunu sevemez.' Bu öğrenci hakkında ne söylenebilir?",
+      "secenekler": {
+        "a": "Kendi yemek alışkanlıklarını bir ölçüt olarak kabul etmektedir.",
+        "b": "Meksika kültürünü çok detaylı bir şekilde araştırmıştır.",
+        "c": "Farklı damak zevklerine karşı çok açık ve hoşgörülüdür."
+      },
+      "dogru": "a",
+      "median_time_s": 40,
+      "ipucu": "Öğrenci, kendi tercihlerini evrensel bir doğru gibi sunarak hata yapmaktadır.",
+      "id": "s08.ingilizce.u06.k04.orta.3",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.6.L4)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Farklı ülkelerdeki insanların yemek pişirme biçimleri ve damak zevkleri toplamına ne ad verilir?",
+      "secenekler": {
+        "a": "Kültür çatışması",
+        "b": "Mutfak kültürü",
+        "c": "Ekonomik düzen"
+      },
+      "dogru": "b",
+      "median_time_s": 20,
+      "ipucu": "Metnin ana konusu yemek alışkanlıkları ve yaşam biçimidir.",
+      "id": "s08.ingilizce.u06.k04.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.6.L4)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Dünyadaki farklı yemekleri denemek bize ne kazandırır?",
+      "secenekler": {
+        "a": "Sadece karnımızı doyurmamızı sağlar.",
+        "b": "Kültürel zenginliğimizi ve hoşgörümüzü artırır.",
+        "c": "Diğer kültürlerin yemeklerini yanlış bulmamıza yol açar."
+      },
+      "dogru": "b",
+      "median_time_s": 25,
+      "ipucu": "Farklı olanı tanımak insanı nasıl etkiler?",
+      "id": "s08.ingilizce.u06.k04.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.6.L4)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.ingilizce.u06.k04",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:04:05.222326+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: ENG.8.6.L4)",
+  "video": null
+}

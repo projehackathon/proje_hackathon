@@ -1,0 +1,84 @@
+{
+  "ozet": "Kariyer amaçları, gelecekte ulaşmak istediğimiz hedefleri planlamamızı sağlayan bir pusula gibidir. Kısa vadeli amaçlar birkaç ay ile bir yıl içinde tamamlayabileceğimiz küçük hedeflerken, uzun vadeli amaçlar eğitim ve meslek hayatımızı kapsayan daha büyük hayallerdir. Örneğin, dönem sonunda not ortalamasını yükseltmeyi hedeflemek kısa vadeli bir amaçtır; hayalimizdeki mesleği yapmak için gerekli olan lise ve üniversite eğitimini planlamak ise uzun vadelidir. Bu süreçte en sık yapılan hata, sadece uzun vadeli hayallere odaklanıp onları gerçekleştirecek küçük adımları ihmal etmektir. Oysa büyük hedefler, birbirini takip eden küçük başarı basamaklarının üzerine inşa edilir. Planlı olmak, hedeflerinize ulaşma yolunda motivasyonunuzu korumanıza yardımcı olur. Unutmayın ki, her büyük yolculuk küçük bir adımla başlar.",
+  "sorular": [
+    {
+      "soru": "Zeynep, bilgisayar mühendisi olmayı hedeflemektedir. Bu hedefine ulaşmak için öncelikle fen bilgisi notlarını yükseltmeyi ve kodlama kursuna gitmeyi planlamıştır. Zeynep'in izlediği bu yol hakkında ne söylenebilir?",
+      "secenekler": {
+        "a": "Sadece uzun vadeli hedeflere odaklanmıştır.",
+        "b": "Uzun vadeli hedefini, kısa vadeli adımlarla desteklemiştir.",
+        "c": "Kariyer hedeflerini tamamen değiştirmiştir."
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Büyük hedeflere ulaşmak için gereken ara basamakları düşünün.",
+      "id": "s08.rehberlik.u02.k04.orta.1",
+      "kaynak": "YZ taslağı (kazanım: kod yok)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir öğrenci 'Dönem sonunda yabancı dil sınavından yüksek almak istiyorum' demiştir. Bu hedefin, uzun vadeli bir kariyere katkı sağlaması için aşağıdakilerden hangisini yapması en uygundur?",
+      "secenekler": {
+        "a": "Kısa vadeli hedefi, mesleki hayalleriyle birleştirerek planlamak.",
+        "b": "Sadece sınavdan yüksek not almaya odaklanıp sonrasını düşünmemek.",
+        "c": "Kısa vadeli hedefi erteleyerek uzun vadeli hedeflere yönelmek."
+      },
+      "dogru": "a",
+      "median_time_s": 50,
+      "ipucu": "Hedeflerin birbirini destekleyici bir zincir oluşturması gerektiğini hatırlayın.",
+      "id": "s08.rehberlik.u02.k04.orta.2",
+      "kaynak": "YZ taslağı (kazanım: kod yok)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Kerem gelecekte iyi bir yazar olmayı hedefliyor. Bu uğurda her gün yarım saat kitap okumayı kendine hedef koyuyor. Kerem'in bu davranışı ile ilgili hangisi doğrudur?",
+      "secenekler": {
+        "a": "Okumak kısa vadeli bir hedef değil, vakit kaybıdır.",
+        "b": "Günlük okuma yapmak, uzun vadeli yazarlık hedefini besleyen kısa vadeli bir adımdır.",
+        "c": "Sadece yazar olmayı hedeflemeli, günlük plan yapmamalıdır."
+      },
+      "dogru": "b",
+      "median_time_s": 40,
+      "ipucu": "Küçük alışkanlıkların büyük sonuçlara nasıl etki edebileceğini düşünün.",
+      "id": "s08.rehberlik.u02.k04.orta.3",
+      "kaynak": "YZ taslağı (kazanım: kod yok)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Bir yıl içinde tamamlamayı planladığımız hedeflere ne ad verilir?",
+      "secenekler": {
+        "a": "Kısa vadeli amaç",
+        "b": "Uzun vadeli amaç",
+        "c": "Hayal gücü"
+      },
+      "dogru": "a",
+      "median_time_s": 20,
+      "ipucu": "Süreye odaklanın, bir yıl kısa mı yoksa uzun bir zaman mı?",
+      "id": "s08.rehberlik.u02.k04.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: kod yok)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Meslek sahibi olma veya üniversiteyi bitirme gibi yıllar sürecek hedefler hangi grupta yer alır?",
+      "secenekler": {
+        "a": "Günlük planlar",
+        "b": "Kısa vadeli amaçlar",
+        "c": "Uzun vadeli amaçlar"
+      },
+      "dogru": "c",
+      "median_time_s": 20,
+      "ipucu": "Yıllarca süren hedefler vadesi dolana kadar 'uzun' olarak nitelendirilir.",
+      "id": "s08.rehberlik.u02.k04.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: kod yok)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.rehberlik.u02.k04",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:18:04.392454+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: kod yok)",
+  "video": null
+}

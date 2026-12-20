@@ -1,0 +1,84 @@
+{
+  "ozet": "Okuma sürecini değerlendirmek, bir metni okurken zihnimizde gerçekleşen bilişsel faaliyetlerin farkına varmak ve bu süreci iyileştirmek adına yapılan öz denetimdir. Bu beceri sayesinde okuyucu, metnin hangi kısımlarında zorlandığını veya hangi stratejilerin anlamayı kolaylaştırdığını analiz eder. Örneğin bir bilimsel makaleyi okurken sürekli geri dönüp paragrafı tekrar okumak zorunda kaldığınızı fark ettiğinizde, okuma hızınızı yavaşlatmanız gerektiğini anlamanız bir değerlendirme sürecidir. Okuma sürecini değerlendirirken yapılan en yaygın yanlış, sadece metnin içeriğine odaklanıp kendi okuma alışkanlıklarımızı göz ardı etmektir. Etkili bir okuyucu, metinle kurduğu bağı sürekli sorgular ve anlamlandırma seviyesini artırmak için yöntemlerini esnetir. Bu yetenek, sadece derslerde değil, günlük yaşamda karşılaştığımız tüm metinleri daha derinlemesine kavramamıza olanak tanır. Sürekli bir gelişim için okuma sonunda \"Neyi tam anlayamadım?\" veya \"Hangi teknik işime yaradı?\" gibi sorular sormak okuma kalitesini yükseltir.",
+  "sorular": [
+    {
+      "soru": "Bir metni okurken zihninde beliren soruları not edip, metin sonunda bu soruların ne kadarının cevabını aldığını kontrol eden bir öğrenci için aşağıdakilerden hangisi söylenebilir?",
+      "secenekler": {
+        "a": "Metnin sadece görsel unsurlarına odaklanmaktadır.",
+        "b": "Okuma sürecini bilinçli bir şekilde izleyip değerlendirmektedir.",
+        "c": "Okuma hızını artırmak için metnin ana fikrini görmezden gelmektedir."
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Öğrenci, okuma sırasında aktif bir takip ve kontrol mekanizması işletiyor.",
+      "id": "s08.turkce.u06.k16.orta.1",
+      "kaynak": "YZ taslağı (kazanım: T.O.8.26)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Uzun ve karmaşık bir edebi metin okuyan bir birey, metnin yarısında sıkıldığını ve olayları birbirine karıştırdığını fark etmiştir. Buna göre bireyin en sağlıklı değerlendirmesi aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "a": "Metni bir kenara bırakıp sadece özetini okumak en doğru çözümdür.",
+        "b": "Metni daha hızlı okuyarak süreci daha çabuk bitirmeye çalışmalıdır.",
+        "c": "Daha önceki paragraflara dönüp kavram haritası oluşturarak okuma yöntemini değiştirmelidir."
+      },
+      "dogru": "c",
+      "median_time_s": 50,
+      "ipucu": "Yaşanan sorunu çözmek için uygulanan yöntem, okuma sürecinin yönetimiyle ilgilidir.",
+      "id": "s08.turkce.u06.k16.orta.2",
+      "kaynak": "YZ taslağı (kazanım: T.O.8.26)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir haber metni okuyan Elif, ilk okumada detayları kaçırdığını fark edince, ikinci okumada önemli bulduğu yerlerin altını çizmeye başlamıştır. Elif'in bu davranışı ile ilgili hangisi doğrudur?",
+      "secenekler": {
+        "a": "Okuma sürecini değerlendirerek strateji değişikliğine gitmiştir.",
+        "b": "Metni ezberlemek için görselleştirme tekniğini kullanmaktadır.",
+        "c": "Haberin güvenilirliğini sorgulamak için dış kaynak aramaktadır."
+      },
+      "dogru": "a",
+      "median_time_s": 40,
+      "ipucu": "Elif, ilk okumadaki hatasını fark edip buna uygun bir çözüm geliştirmiş.",
+      "id": "s08.turkce.u06.k16.orta.3",
+      "kaynak": "YZ taslağı (kazanım: T.O.8.26)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Okuma sürecini değerlendirmek ne anlama gelir?",
+      "secenekler": {
+        "a": "Okunan metindeki imla hatalarını düzeltmek.",
+        "b": "Okuma biçimini ve anlama başarısını gözden geçirmek.",
+        "c": "Okunan kitabın fiyatını tahmin etmek."
+      },
+      "dogru": "b",
+      "median_time_s": 20,
+      "ipucu": "Kendi okuma performansımız üzerine düşünmek demektir.",
+      "id": "s08.turkce.u06.k16.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: T.O.8.26)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Aşağıdakilerden hangisi okuma sürecini değerlendiren bir öğrencinin sorabileceği bir sorudur?",
+      "secenekler": {
+        "a": "Bu metnin yazarı hangi şehirde doğmuştur?",
+        "b": "Okurken hangi bölümlerde anlamakta zorlandım?",
+        "c": "Metindeki en uzun kelime hangisidir?"
+      },
+      "dogru": "b",
+      "median_time_s": 25,
+      "ipucu": "Soru, okuma eyleminin kendisine yönelik olmalıdır.",
+      "id": "s08.turkce.u06.k16.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: T.O.8.26)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.turkce.u06.k16",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:39:04.641482+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: T.O.8.26)",
+  "video": null
+}

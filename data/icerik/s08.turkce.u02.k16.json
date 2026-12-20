@@ -1,0 +1,84 @@
+{
+  "ozet": "Söz varlığını geliştirmek, bir metni okurken karşılaştığımız bilinmeyen kelimelerin anlamlarını metnin bütünü içindeki bağlamından yola çıkarak keşfetme sürecidir. Vatan sevgisi gibi derin duyguları anlatan metinlerde, yazarın seçtiği kelimeler o sevginin büyüklüğünü betimlemek için özel olarak tercih edilir. Örneğin, 'tarihimizin derinliklerinden süzülen mirasa sahip çıkmak' ifadesindeki 'süzülmek' kelimesi, burada akışkanlıktan ziyade geçmişten günümüze özenle taşınan bir değeri simgeler. Kelimeleri sadece sözlükteki ilk anlamıyla değerlendirmek, yazarın metne yüklediği gizli anlamları ve duygusal derinliği kaçırmamıza neden olur. Sık yapılan en büyük yanlış ise bir kelimeyi okuduğumuzda hemen sözlüğe bakıp, metindeki o kendine özgü yan anlamını göz ardı etmektir. Metni okurken zihninizde bir film şeridi oluşturun ve kelimelerin o sahneyle nasıl bütünleştiğine odaklanın. Böylece hem kelime hazneniz zenginleşir hem de metni çok daha derinlemesine analiz edebilirsiniz.",
+  "sorular": [
+    {
+      "soru": "Bir metinde 'Vatan toprağının her karışında şehitlerin nabzı atıyor' cümlesi geçmektedir. Bu cümlede 'nabız atmak' ifadesiyle vurgulanmak istenen anlam aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "a": "Sağlık durumu hakkında bilgi vermek",
+        "b": "Geçmişin hatırasının canlılığını koruması",
+        "c": "Toprağın fiziksel bir yapıya sahip olması"
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Nabız canlılığı temsil eder, geçmişte yaşayanların izleri hala orada mı?",
+      "id": "s08.turkce.u02.k16.orta.1",
+      "kaynak": "YZ taslağı (kazanım: T.O.8.20)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "'Vatan sevgisi, bir milletin sarsılmaz çınarıdır.' cümlesinde çınar ağacının kök salması benzetmesiyle vatan sevgisi için ne kastedilmiştir?",
+      "secenekler": {
+        "a": "Sevgilerin ağaçlar gibi büyümesi gerektiği",
+        "b": "Vatan sevgisinin güçlü ve köklü bir bağlılık olduğu",
+        "c": "Çınarların vatan topraklarında çok olması"
+      },
+      "dogru": "b",
+      "median_time_s": 40,
+      "ipucu": "Çınar ağaçları uzun ömürlü ve zor yıkılan ağaçlardır.",
+      "id": "s08.turkce.u02.k16.orta.2",
+      "kaynak": "YZ taslağı (kazanım: T.O.8.20)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "'O, vatanı için bir mum gibi eridi.' cümlesindeki 'erimek' kelimesi bağlama göre nasıl bir anlam kazanmıştır?",
+      "secenekler": {
+        "a": "Kendi çıkarları için harcamak",
+        "b": "Fedakarlık yaparken tükenmek",
+        "c": "Fiziksel olarak zayıflamak"
+      },
+      "dogru": "b",
+      "median_time_s": 35,
+      "ipucu": "Mum ışık vermek için kendini yakıp tüketir, bu bir fedakarlık mıdır?",
+      "id": "s08.turkce.u02.k16.orta.3",
+      "kaynak": "YZ taslağı (kazanım: T.O.8.20)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "'Vatan' kelimesinin sözlükteki genel tanımı aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "a": "Bir kimsenin doğup büyüdüğü topraklar",
+        "b": "Sadece üzerinde evimizin olduğu yer",
+        "c": "Dünyanın tamamı"
+      },
+      "dogru": "a",
+      "median_time_s": 15,
+      "ipucu": "İnsanların köklerinin olduğu, üzerinde yaşadığı ülkeye ne denir?",
+      "id": "s08.turkce.u02.k16.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: T.O.8.20)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Aşağıdaki ifadelerden hangisi vatan sevgisini anlatan 'köklü' kelimesinin anlamını karşılar?",
+      "secenekler": {
+        "a": "Değişken",
+        "b": "Güçlü ve kalıcı",
+        "c": "Yüzeyde kalan"
+      },
+      "dogru": "b",
+      "median_time_s": 15,
+      "ipucu": "Bir ağacın kökü derindeyse o ağaç kolay yıkılmaz.",
+      "id": "s08.turkce.u02.k16.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: T.O.8.20)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.turkce.u02.k16",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:26:05.304081+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: T.O.8.20)",
+  "video": null
+}

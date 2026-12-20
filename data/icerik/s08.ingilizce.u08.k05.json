@@ -1,0 +1,84 @@
+{
+  "ozet": "Gelecekteki ulaşım araçları ve uzay yaşamı hakkındaki düşüncelerimizi ifade ederken, İngilizce cümlelerdeki vurgu ve tonlama oldukça önemlidir. Doğru sesletim, kelimelerin anlamını netleştirdiği için karşı tarafın sizi kolayca anlamasını sağlar. Örneğin, 'flying cars' derken 'flying' kelimesinin ilk hecesine vurgu yapmak, cümlenize daha doğal ve heyecan verici bir hava katar. 'Self-driving' ifadesini kullanırken heceleri birbirine bağlayarak akıcı konuşmak, ana diline yakın bir telaffuz geliştirmenize yardımcı olur. Birçok öğrenci, kelimeleri tek tek ve kesik kesik okuyarak vurguları göz ardı eder, bu da konuşmanın mekanik duyulmasına neden olur. Gelecekten bahsederken cümle sonlarında sesin alçalıp yükselmesine dikkat ederek duygularınızı daha profesyonelce aktarabilirsiniz. Kendi sesinizi kaydedip ana dilini konuşanların kayıtlarıyla karşılaştırmak, sesletim becerinizi geliştirmek için harika bir yöntemdir.",
+  "sorular": [
+    {
+      "soru": "Bir arkadaşınız 'In the future, we will have flying cars everywhere!' cümlesini çok düz ve vurgusuz okuyor. Bu cümledeki heyecanı yansıtmak için hangi kelimeye vurgu yapması daha uygundur?",
+      "secenekler": {
+        "a": "the",
+        "b": "flying",
+        "c": "will"
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Cümlenin ana mesajını taşıyan sıfat veya fiil odaklı bir vurgu, dinleyicinin dikkatini çeker.",
+      "id": "s08.ingilizce.u08.k05.orta.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.8.P1)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "'Self-driving vehicles are safer than human drivers' cümlesini okurken 'safer' kelimesini uzatarak okumak ne anlama gelir?",
+      "secenekler": {
+        "a": "Cümlenin önemini ve karşılaştırmayı vurgulamış oluruz.",
+        "b": "Cümledeki gramer yapısının yanlış olduğunu gösterir.",
+        "c": "Cümledeki ulaşım aracının hızını ifade eder."
+      },
+      "dogru": "a",
+      "median_time_s": 40,
+      "ipucu": "Tonlama ve vurgu, bazen sadece kelimeyi değil, o kelimenin cümlenizdeki değerini de artırır.",
+      "id": "s08.ingilizce.u08.k05.orta.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.8.P1)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Gelecekteki ulaşım projeleri hakkında bir sunum yapıyorsunuz. 'Transport will change forever' cümlesini söylerken tonlamayı nasıl ayarlamalısınız?",
+      "secenekler": {
+        "a": "Her kelimeyi eşit uzunlukta ve hızda söylemeliyim.",
+        "b": "Cümle sonuna doğru sesimi alçaltarak ciddiyetimi korumalıyım.",
+        "c": "Her kelimede duraklayıp nefes alarak okumalıyım."
+      },
+      "dogru": "b",
+      "median_time_s": 50,
+      "ipucu": "Cümle sonundaki düşüş, düşüncenizin tamamlandığını ve kararlı olduğunuzu gösterir.",
+      "id": "s08.ingilizce.u08.k05.orta.3",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.8.P1)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "'Space' kelimesinin İngilizce okunuşunda vurgu hangi hecededir?",
+      "secenekler": {
+        "a": "Tek hecelidir, vurgu tüm kelimedir.",
+        "b": "Son hecededir.",
+        "c": "Vurgu yoktur."
+      },
+      "dogru": "a",
+      "median_time_s": 20,
+      "ipucu": "Tek heceli kelimelerde vurgu genellikle kelimenin bütününe yayılır.",
+      "id": "s08.ingilizce.u08.k05.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.8.P1)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Bir İngilizce cümleyi doğal ve akıcı okumak için ne yapmalıyız?",
+      "secenekler": {
+        "a": "Kelimeleri tek tek heceleyerek okumalıyız.",
+        "b": "Kelimeleri birbirine bağlayarak ve vurgulara dikkat ederek okumalıyız.",
+        "c": "Her kelime arasında uzun bir süre durmalıyız."
+      },
+      "dogru": "b",
+      "median_time_s": 25,
+      "ipucu": "Akıcı konuşma, kelimelerin birbirine eklemlenmesiyle oluşur.",
+      "id": "s08.ingilizce.u08.k05.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.8.P1)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.ingilizce.u08.k05",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:09:04.504410+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: ENG.8.8.P1)",
+  "video": null
+}

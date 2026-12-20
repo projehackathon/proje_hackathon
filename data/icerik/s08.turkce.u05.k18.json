@@ -1,0 +1,84 @@
+{
+  "ozet": "İletişimi sürdürmek, karşımızdaki kişiyle kurduğumuz diyaloğun canlı kalmasını sağlayan temel bir sosyal beceridir. Bu süreçte sadece dinlemek yeterli değildir; uygun sorular sorarak karşı tarafı konuşturmak ve konuyu derinleştirmek gerekir. Örneğin, arkadaşınız size okul çıkışında çok güzel bir sergiye gittiğini söylediğinde, sadece 'Harika' demek yerine 'Sergide en çok hangi sanat eseri dikkatini çekti?' diye sormak iletişimi geliştirir. Birçok kişi iletişimi sürdürmek yerine sadece kendi cevabını vermeye odaklandığı için diyaloglar tek taraflı kalabilir. Soru sormak, karşıdaki kişiye verdiğiniz değerin ve onu anlamaya yönelik merakınızın en somut göstergesidir. İyi bir dinleyici, konuşma sırası kendisinde olmasa bile merak uyandıran sorular sorarak sohbetin devam etmesine katkıda bulunur. Bu beceriyi geliştirmek için karşımızdaki kişinin söylediklerini dikkatle dinleyip onun bahsettiği konunun detaylarına dair meraklı sorular sormamız yeterlidir.",
+  "sorular": [
+    {
+      "soru": "Bir arkadaşınız size hafta sonu modern sanat müzesine gittiğini ve çok etkilendiğini anlatıyor. Sohbetin daha keyifli ve uzun sürmesi için hangi soruyu sormanız en uygun olur?",
+      "secenekler": {
+        "a": "Hangi gün gittin?",
+        "b": "Müzede seni en çok etkileyen eser hangisiydi ve neden?",
+        "c": "Bilet ücreti ne kadardı?"
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Sadece bilgi almayı değil, arkadaşınızın duygularını paylaşmasını sağlayacak bir soru seçin.",
+      "id": "s08.turkce.u05.k18.orta.1",
+      "kaynak": "YZ taslağı (kazanım: T.K.8.4)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Sanat öğretmeni sınıfta bir heykel çalışması hakkında konuşurken yanındaki arkadaşınızın dikkatinin dağıldığını fark ettiniz. Konuyu yeniden canlandırmak ve arkadaşınızı sürece dahil etmek için ne dersiniz?",
+      "secenekler": {
+        "a": "Öğretmen çok önemli bir şey anlatıyor, dinlemelisin.",
+        "b": "Sence bu heykeldeki detaylar sanatçının hangi duygusunu yansıtıyor olabilir?",
+        "c": "Heykelin boyu sence ne kadar?"
+      },
+      "dogru": "b",
+      "median_time_s": 50,
+      "ipucu": "Arkadaşınızın yaratıcı düşüncesini tetikleyecek, yoruma dayalı bir soru kurun.",
+      "id": "s08.turkce.u05.k18.orta.2",
+      "kaynak": "YZ taslağı (kazanım: T.K.8.4)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir tiyatro oyunundan sonra arkadaşınızla sohbet ediyorsunuz. Arkadaşınız 'Oyunun son sahnesi beni gerçekten çok şaşırttı' dediğinde iletişimi sürdürmek adına yapılacak en doğru hamle nedir?",
+      "secenekler": {
+        "a": "Evet, beni de şaşırttı, hadi eve gidelim.",
+        "b": "Neden şaşırdın, oyunun başı daha ilginç değil miydi?",
+        "c": "Seni en çok şaşırtan kısım tam olarak neydi, biraz anlatır mısın?"
+      },
+      "dogru": "c",
+      "median_time_s": 40,
+      "ipucu": "Karşınızdaki kişinin düşüncelerini açmasını sağlayacak açık uçlu bir soru seçin.",
+      "id": "s08.turkce.u05.k18.orta.3",
+      "kaynak": "YZ taslağı (kazanım: T.K.8.4)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "İletişimi sürdürmek amacıyla soru sormanın temel amacı aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "a": "Konuşmayı bir an önce bitirmek.",
+        "b": "Karşıdaki kişiye kendini önemli hissettirip diyaloğu derinleştirmek.",
+        "c": "Sadece bilgi almak ve konuyu değiştirmek."
+      },
+      "dogru": "b",
+      "median_time_s": 20,
+      "ipucu": "İletişimi sürdürmek, bağ kurmakla ilgilidir.",
+      "id": "s08.turkce.u05.k18.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: T.K.8.4)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Aşağıdakilerden hangisi bir sohbetin devam etmesini sağlayan bir soru tipidir?",
+      "secenekler": {
+        "a": "Evet mi, hayır mı?",
+        "b": "Neden böyle düşündün?",
+        "c": "Anladım."
+      },
+      "dogru": "b",
+      "median_time_s": 15,
+      "ipucu": "Tek kelimelik cevaplar iletişimi kapatır, açıklamalar ise açar.",
+      "id": "s08.turkce.u05.k18.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: T.K.8.4)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.turkce.u05.k18",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:36:05.448572+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: T.K.8.4)",
+  "video": null
+}

@@ -1,0 +1,84 @@
+{
+  "ozet": "Belirli gün ve haftalar, toplumsal değerlerimizi ve önemli tarihsel olayları hatırlamamızı sağlayan özel zaman dilimleridir. Bu günlerde söylenen eserler, o günün anlam ve önemini duygusal bir bağla pekiştiren en güçlü araçlardır. Örneğin, 23 Nisan Ulusal Egemenlik ve Çocuk Bayramı'nda coşku dolu marşlar söylemek, o günün sevincini ve çocuklara verilen değeri ifade etmemize yardımcı olur. Bir eseri sadece sözlerini ezberleyerek söylemek yeterli değildir, aynı zamanda o eserin barındırdığı duyguyu ve mesajı da yansıtmamız gerekir. Çoğu öğrenci, marşları veya eserleri söylerken sadece ritme odaklanıp sözlerin anlamını göz ardı eder, bu durum şarkının ruhunun kaybolmasına neden olur. Eserleri seslendirirken doğru nefes tekniklerini kullanarak ve sözlerin hikayesini düşünerek performans sergilemek, dinleyiciye daha derin bir anlam aktarmanızı sağlar.",
+  "sorular": [
+    {
+      "soru": "Bir okul töreninde 10 Kasım Atatürk'ü Anma Günü için bir eser seçilecektir. Aşağıdakilerden hangisi bu günün duygusal atmosferine ve amacına en uygun seçimdir?",
+      "secenekler": {
+        "a": "Neşeli ve hareketli bir çocuk oyun şarkısı",
+        "b": "Atatürk'ün ilkelerini ve vatan sevgisini anlatan ağır tempolu bir ağıt veya marş",
+        "c": "Popüler kültürde yer alan güncel ve eğlenceli bir pop şarkısı"
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Anma günleri genellikle saygı ve hüzün içeren daha ciddi eserlerin tercih edildiği zamanlardır.",
+      "id": "s08.muzik.u01.k03.orta.1",
+      "kaynak": "YZ taslağı (kazanım: MÜZ.8.1.3)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Belirli gün ve haftalarla ilgili bir eser seslendirirken, izleyicilere duyguyu tam olarak aktarmak için müzik dilinin hangi öğesine dikkat etmek en kritik olanıdır?",
+      "secenekler": {
+        "a": "Sadece eserin en hızlı bölümlerini vurgulamak",
+        "b": "Eserin metniyle uyumlu bir ifade, tonlama ve uygun tempo kullanmak",
+        "c": "Şarkı söylerken mümkün olduğunca fazla enstrüman sesi kullanmak"
+      },
+      "dogru": "b",
+      "median_time_s": 40,
+      "ipucu": "Müzikte duyguyu aktaran en önemli unsur teknikten ziyade yorumun samimiyeti ve vurgulardır.",
+      "id": "s08.muzik.u01.k03.orta.2",
+      "kaynak": "YZ taslağı (kazanım: MÜZ.8.1.3)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir öğrenci grubu 29 Ekim Cumhuriyet Bayramı için eser çalışırken marşın sadece notalarını hatasız çalmaya odaklanmış, ancak sözlerin duygusunu yansıtmamıştır. Bu grubun performansı hakkında hangisi söylenebilir?",
+      "secenekler": {
+        "a": "Teknik olarak başarılı olsa da müzikal mesajı tam yansıtamamışlardır",
+        "b": "Duyguyu yansıtamadıkları için marşın notalarını da yanlış çalmışlardır",
+        "c": "Cumhuriyet Bayramı'nda sadece enstrümantal eserler çalınması gerektiği için hata yapmışlardır"
+      },
+      "dogru": "a",
+      "median_time_s": 50,
+      "ipucu": "Teknik beceri ile müzikal yorum arasındaki dengeye odaklanın.",
+      "id": "s08.muzik.u01.k03.orta.3",
+      "kaynak": "YZ taslağı (kazanım: MÜZ.8.1.3)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "23 Nisan Ulusal Egemenlik ve Çocuk Bayramı'nda söylenen eserlerin genel özelliği aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "a": "Coşkulu ve çocukların sevincini yansıtan yapıda olması",
+        "b": "Sadece çok üzüntü verici ve ağır olması",
+        "c": "Sadece bir kişinin tek başına söyleyebileceği zorlukta olması"
+      },
+      "dogru": "a",
+      "median_time_s": 20,
+      "ipucu": "Bayram kutlamalarında hissedilen ana duyguya odaklanın.",
+      "id": "s08.muzik.u01.k03.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: MÜZ.8.1.3)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Belirli gün ve haftalarda eser söylemek bize ne kazandırır?",
+      "secenekler": {
+        "a": "Sadece yeni kelimeler öğrenmemizi sağlar",
+        "b": "O günün anlamını daha iyi anlamamıza ve paylaşmamıza yardımcı olur",
+        "c": "Sadece müzik dersinden yüksek not almamızı sağlar"
+      },
+      "dogru": "b",
+      "median_time_s": 20,
+      "ipucu": "Bu etkinliklerin toplum ve birey üzerindeki birleştirici etkisini düşünün.",
+      "id": "s08.muzik.u01.k03.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: MÜZ.8.1.3)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.muzik.u01.k03",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:15:13.147943+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: MÜZ.8.1.3)",
+  "video": null
+}

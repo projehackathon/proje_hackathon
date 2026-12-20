@@ -1,0 +1,84 @@
+{
+  "ozet": "Doğadaki yaşam, tüm canlıların birbirine bağımlı olduğu hassas bir dengedir. Doğal afetler, deprem, sel veya orman yangınları gibi olaylarla hem insanların yaşam alanlarını hem de hayvanların doğal çevrelerini olumsuz etkiler. Örneğin, orman yangınları ağaçların yok olmasına neden olurken aynı zamanda orada yaşayan canlıların yuvalarını kaybetmelerine yol açar. Birçok kişi afetlerin sadece binalara zarar verdiğini düşünerek hayvanların üzerindeki etkisini göz ardı eder, oysa afetler her canlı için ciddi bir tehdittir. Bu yüzden çevre bilinciyle hareket etmek ve doğal afetlere karşı hazırlıklı olmak, doğayı korumanın ilk adımıdır. Doğal afetlerin etkilerini azaltmak için atacağımız her küçük adım, dünyamızın geleceği için büyük önem taşır.",
+  "sorular": [
+    {
+      "soru": "Forest fires destroy trees and cause many animals to lose their shelters. According to this information, how does a forest fire affect the ecosystem?",
+      "secenekler": {
+        "a": "It increases the number of animals living in the area.",
+        "b": "It ruins the natural habitat and harms wildlife.",
+        "c": "It helps trees grow faster and safer."
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Think about what happens to an animal's home when trees are gone.",
+      "id": "s08.ingilizce.u07.k14.orta.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.7.W3)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Floods can damage houses and pollute clean water sources. What is the most likely result for people living in a flooded area?",
+      "secenekler": {
+        "a": "They face difficulties in accessing basic needs like clean water.",
+        "b": "They find new ways to grow more plants easily.",
+        "c": "They enjoy living in the water for a long time."
+      },
+      "dogru": "a",
+      "median_time_s": 40,
+      "ipucu": "Consider the impact of dirty water on daily human life.",
+      "id": "s08.ingilizce.u07.k14.orta.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.7.W3)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Earthquakes cause buildings to collapse and hurt many people. Which of the following is a correct way to prepare for such a disaster?",
+      "secenekler": {
+        "a": "Ignoring the risks and living normally.",
+        "b": "Building houses in unsafe areas near rivers.",
+        "c": "Learning safety rules and keeping an emergency bag ready."
+      },
+      "dogru": "c",
+      "median_time_s": 35,
+      "ipucu": "Focus on the action that helps us stay safe before the earthquake starts.",
+      "id": "s08.ingilizce.u07.k14.orta.3",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.7.W3)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Which of the following is an example of a natural disaster?",
+      "secenekler": {
+        "a": "Building a new school.",
+        "b": "An earthquake.",
+        "c": "Planting trees."
+      },
+      "dogru": "b",
+      "median_time_s": 15,
+      "ipucu": "It is an event that happens in nature without human control.",
+      "id": "s08.ingilizce.u07.k14.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.7.W3)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "What happens to the environment after a big forest fire?",
+      "secenekler": {
+        "a": "Everything becomes green and healthy.",
+        "b": "Nature gets damaged.",
+        "c": "Animals have more food."
+      },
+      "dogru": "b",
+      "median_time_s": 15,
+      "ipucu": "Fire usually burns and destroys things.",
+      "id": "s08.ingilizce.u07.k14.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.7.W3)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.ingilizce.u07.k14",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:07:11.254314+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: ENG.8.7.W3)",
+  "video": null
+}

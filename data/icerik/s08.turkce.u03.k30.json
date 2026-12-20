@@ -1,0 +1,84 @@
+{
+  "ozet": "Bağlantı ifadeleri, cümle içindeki düşüncelerin birbiriyle uyumlu bir şekilde birleşmesini sağlayan kelime gruplarıdır. Bu ifadeler; ancak, fakat, çünkü, dolayısıyla veya bu sebeple gibi sözcüklerle düşüncenin yönünü belirler veya neden-sonuç ilişkisi kurar. Örneğin 'Dışarı çıkmak istiyordum fakat hava çok yağmurluydu' cümlesinde 'fakat' kelimesi iki düşünceyi zıtlık bakımından bağlar. En sık yapılan yanlış ise, birbiriyle hiç ilgisi olmayan iki cümleyi mantıksız bir bağlaçla birleştirmektir. Bu ifadeleri doğru kullanmak, anlattığımız konunun daha anlaşılır ve akıcı olmasını sağlar. Doğru bağlaç seçimi, dilin estetik değerini de artırır.",
+  "sorular": [
+    {
+      "soru": "Ders çalışmayı çok istiyordum ____ sınav kaygım odaklanmamı engelliyordu. Bu cümlede boş bırakılan yere aşağıdakilerden hangisi gelirse cümlenin anlamı güçlenir?",
+      "secenekler": {
+        "a": "çünkü",
+        "b": "oysa",
+        "c": "ve"
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Cümledeki iki yargı arasında bir karşıtlık veya beklentiye aykırı bir durum olup olmadığını incele.",
+      "id": "s08.turkce.u03.k30.orta.1",
+      "kaynak": "YZ taslağı (kazanım: T.Y.8.19)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Doğa yürüyüşüne çıkacaktık ____ ayakkabılarımı evde unutmuşum. Cümlesini mantıksal bir akışla tamamlayan bağlaç hangisidir?",
+      "secenekler": {
+        "a": "ancak",
+        "b": "dolayısıyla",
+        "c": "bu nedenle"
+      },
+      "dogru": "a",
+      "median_time_s": 40,
+      "ipucu": "Gidilmek istenen eylem ile yaşanan aksaklık arasındaki bağlantıya odaklan.",
+      "id": "s08.turkce.u03.k30.orta.2",
+      "kaynak": "YZ taslağı (kazanım: T.Y.8.19)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Hava kirliliğini azaltmak için daha fazla ağaç dikmeliyiz; ____ ormanlar dünyanın nefes almasını sağlayan en önemli kaynaklardır. Boşluğa hangisi getirilemez?",
+      "secenekler": {
+        "a": "çünkü",
+        "b": "zira",
+        "c": "buna rağmen"
+      },
+      "dogru": "c",
+      "median_time_s": 50,
+      "ipucu": "Cümledeki ikinci kısım, ilk kısmı nedenleriyle açıklamaktadır.",
+      "id": "s08.turkce.u03.k30.orta.3",
+      "kaynak": "YZ taslağı (kazanım: T.Y.8.19)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Aşağıdakilerden hangisi bir sebep-sonuç ilişkisi kuran bağlantı ifadesidir?",
+      "secenekler": {
+        "a": "bu yüzden",
+        "b": "ama",
+        "c": "fakat"
+      },
+      "dogru": "a",
+      "median_time_s": 20,
+      "ipucu": "Bir durumun sonucunu açıklayan ifadeye bak.",
+      "id": "s08.turkce.u03.k30.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: T.Y.8.19)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Düşüncenin yönünü değiştiren bağlaç hangisidir?",
+      "secenekler": {
+        "a": "çünkü",
+        "b": "bununla birlikte",
+        "c": "ama"
+      },
+      "dogru": "c",
+      "median_time_s": 20,
+      "ipucu": "Olumlu bir cümleden olumsuza geçiş sağlayan ifadeyi bul.",
+      "id": "s08.turkce.u03.k30.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: T.Y.8.19)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.turkce.u03.k30",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:30:17.272760+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: T.Y.8.19)",
+  "video": null
+}

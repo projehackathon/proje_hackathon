@@ -1,0 +1,84 @@
+{
+  "ozet": "Aile yaşamı, bireylerin birbirleriyle kurdukları sevgi ve sorumluluk ilişkilerinin temelidir. Evde yardımlaşmak, herkesin mutlu bir ortamda yaşamasını sağlar ve sorunların çözülmesini kolaylaştırır. Örneğin, akşam yemeğinden sonra bulaşıkları hep birlikte toplamak hem iş yükünü azaltır hem de aile bağlarını güçlendirir. Farklı ev tiplerinde yaşasak da evin huzuru kurallarımıza ve birbirimize gösterdiğimiz nezakete bağlıdır. Birçok öğrenci, aile içi sorumlulukları sadece anne veya babanın yapması gerektiğini düşünerek hata yapar. Oysa ev, tüm aile bireylerinin ortak bir yaşam alanıdır ve herkesin katkıda bulunması gerekir. Etkili bir aile yaşamı, görevlerin adaletli paylaşımı ve açık iletişimle kurulur.",
+  "sorular": [
+    {
+      "soru": "Ayşe evde sorumluluklarını yerine getirmeyi unutuyor ve bu durum annesini üzüyor. Ayşe'nin bu sorunu çözmek için atabileceği en doğru adım nedir?",
+      "secenekler": {
+        "a": "Odasına gidip kapısını kilitlemek.",
+        "b": "Annesiyle konuşup görev listesi oluşturmak.",
+        "c": "Dışarı çıkıp arkadaşlarıyla oynamak."
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Sorunları çözmek için iletişim kurmak her zaman en iyi yoldur.",
+      "id": "s08.ingilizce.u04.k22.orta.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.4.S4)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Ahmet ve kardeşleri evde bir kural belirlemek istiyorlar. 'Sorumluluklarımızı adil bir şekilde paylaşmalıyız' ilkesi hangi sonuca ulaşmalarını sağlar?",
+      "secenekler": {
+        "a": "Sadece bir kişinin tüm evi temizlemesi.",
+        "b": "İşlerin daha hızlı bitmesi ve huzurlu bir ortam.",
+        "c": "Kimsenin hiçbir işi yapmak istememesi."
+      },
+      "dogru": "b",
+      "median_time_s": 50,
+      "ipucu": "Adaletli paylaşım çatışmaları azaltır.",
+      "id": "s08.ingilizce.u04.k22.orta.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.4.S4)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir arkadaşınız size 'Ailemle evde vakit geçirirken çok sıkılıyorum' diyor. Ona hangi öneri evde daha kaliteli vakit geçirmesini sağlar?",
+      "secenekler": {
+        "a": "Odanda yalnız başına vakit geçirmelisin.",
+        "b": "Ailenle birlikte bir oyun oynayabilir veya film izleyebilirsiniz.",
+        "c": "Evdeki kuralları tamamen görmezden gelmelisin."
+      },
+      "dogru": "b",
+      "median_time_s": 40,
+      "ipucu": "Ortak aktiviteler aile bağlarını kuvvetlendirir.",
+      "id": "s08.ingilizce.u04.k22.orta.3",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.4.S4)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Aşağıdakilerden hangisi evde yerine getirilen bir sorumluluk örneğidir?",
+      "secenekler": {
+        "a": "Kendi odasını düzenli tutmak.",
+        "b": "Ders çalışmayı tamamen bırakmak.",
+        "c": "Sadece oyun oynamak."
+      },
+      "dogru": "a",
+      "median_time_s": 20,
+      "ipucu": "Kişisel alanının temizliği senin sorumluluğundadır.",
+      "id": "s08.ingilizce.u04.k22.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.4.S4)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Aile üyeleri arasında bir anlaşmazlık olduğunda yapılması gereken en doğru davranış nedir?",
+      "secenekler": {
+        "a": "Birbirine bağırmak.",
+        "b": "Sakin kalarak birbirini dinlemek.",
+        "c": "Konuşmayı tamamen reddetmek."
+      },
+      "dogru": "b",
+      "median_time_s": 25,
+      "ipucu": "Saygılı iletişim her şeyin anahtarıdır.",
+      "id": "s08.ingilizce.u04.k22.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.4.S4)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.ingilizce.u04.k22",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:01:04.779121+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: ENG.8.4.S4)",
+  "video": null
+}

@@ -1,0 +1,84 @@
+{
+  "ozet": "Öğrenme ortamında duyguları düzenlemek, ders sırasında hissettiğimiz heyecan, stres veya sıkılma gibi hisleri yöneterek odaklanma becerisini artırmaktır. Bir öğrenci matematik sınavı sırasında paniklemek yerine derin nefes alarak sakinleştiğinde, öğrendiği bilgileri daha net hatırlayabilir. Ancak birçok öğrenci zorlandığı bir konuyu görünce hemen pes ederek o anki duygularına yenik düşmektedir. Bu durum, öğrenme sürecini olumsuz etkiler ve motivasyonu hızla düşürür. Duyguları düzenlemek duyguları yok etmek değil, onları kontrol altına alarak doğru kararlar vermektir. Böylece akademik başarı artarken kendimizi daha huzurlu hissederiz.",
+  "sorular": [
+    {
+      "soru": "Sınav sırasında bilmediği bir soruyla karşılaşan Ayşe, 'Hiçbir şeyi başaramayacağım' diye düşünerek kalemini bırakmıştır. Ayşe'nin yaşadığı duygusal durumu yönetmesi için en etkili yol hangisidir?",
+      "secenekler": {
+        "a": "Sınav kağıdını kapatıp uyumaya çalışmak",
+        "b": "Nefes egzersizi yapıp soruyu basit parçalara ayırmak",
+        "c": "Diğer arkadaşlarına dönüp sorunun cevabını sormak"
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Sorunu parçalara ayırarak zorluk derecesini azaltmayı dene.",
+      "id": "s08.rehberlik.u03.k08.orta.1",
+      "kaynak": "YZ taslağı (kazanım: kod yok)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Proje ödevi teslim tarihine az kala stres yaşayan Ali, 'Çok az vaktim kaldı, yetişmeyecek' diyerek çalışmayı bırakmak istiyor. Ali'nin bu duyguyu düzenlemek için izlemesi gereken en mantıklı adım nedir?",
+      "secenekler": {
+        "a": "İşini en kolay kısımdan planlı bir şekilde tamamlamaya başlamak",
+        "b": "Stresini azaltmak için ödevi tamamen iptal etmek",
+        "c": "Sadece başkalarının ödevlerine odaklanarak kendi ödevini ihmal etmek"
+      },
+      "dogru": "a",
+      "median_time_s": 40,
+      "ipucu": "Planlama yapmak kaygıyı azaltır.",
+      "id": "s08.rehberlik.u03.k08.orta.2",
+      "kaynak": "YZ taslağı (kazanım: kod yok)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Derste anlamadığı bir konuyu öğretmene sormaktan çekinen bir öğrenci, yanlış anlaşılmaktan korktuğu için sessiz kalıyor. Bu öğrencinin duygusunu yöneterek akademik hedefine ulaşması için hangisini yapması beklenir?",
+      "secenekler": {
+        "a": "Konuyu anlamamış gibi yapıp dersi geçiştirmek",
+        "b": "Dersin sonunda öğretmene bireysel olarak gidip soru sormak",
+        "c": "Arkadaşlarının konuyu anlamasını bekleyip konuyu hiç öğrenmemek"
+      },
+      "dogru": "b",
+      "median_time_s": 50,
+      "ipucu": "İletişim kurmak, duygu kontrolünü kolaylaştırır.",
+      "id": "s08.rehberlik.u03.k08.orta.3",
+      "kaynak": "YZ taslağı (kazanım: kod yok)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Ders çalışırken hissettiğimiz stres veya korku gibi duyguları kontrol altına alma becerisine ne denir?",
+      "secenekler": {
+        "a": "Duyguları düzenleme",
+        "b": "Duyguları yok sayma",
+        "c": "Duyguları abartma"
+      },
+      "dogru": "a",
+      "median_time_s": 20,
+      "ipucu": "Duygularımızı yönetmek olarak tanımlanır.",
+      "id": "s08.rehberlik.u03.k08.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: kod yok)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Öğrenme ortamında duygularını düzenleyen bir öğrenci, zor bir konuyla karşılaştığında aşağıdakilerden hangisini yapar?",
+      "secenekler": {
+        "a": "Hemen vazgeçer",
+        "b": "Sakin kalıp çözüm yolları arar",
+        "c": "Dersten dışarı çıkar"
+      },
+      "dogru": "b",
+      "median_time_s": 25,
+      "ipucu": "Duygularını düzenleyen kişi pes etmez.",
+      "id": "s08.rehberlik.u03.k08.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: kod yok)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.rehberlik.u03.k08",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:19:05.360748+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: kod yok)",
+  "video": null
+}

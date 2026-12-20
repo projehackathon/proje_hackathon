@@ -1,0 +1,84 @@
+{
+  "ozet": "Metnin derin anlamını belirlemek, yazarın satır aralarında gizlediği mesajları ve niyetlerini keşfetme sürecidir. Sadece kelimelerin sözlük anlamlarına değil, yazarın neden bu kelimeleri seçtiğine ve olayları nasıl kurguladığına odaklanmalıyız. Örneğin; bir metinde karakterin yağmurlu havada dışarı çıkıp gülümsemesi, onun mutluluğunu yağmura duyduğu sevgiyle ilişkilendirir. Okuyucuların sık yaptığı en büyük yanlış, metni sadece yüzeyde bırakıp karakterin neden o duyguyu hissettiğini sorgulamamaktır. Oysa gerçek bir okur, metnin satır aralarında gizli olan ipuçlarını bir dedektif gibi birleştirir. Bu yöntem, bir metnin bizde uyandırdığı duyguyu ve yazarın dünya görüşünü kavramamıza yardımcı olur. Böylece sadece okumuş değil, aynı zamanda düşünmüş oluruz.",
+  "sorular": [
+    {
+      "soru": "Bir yazar, öyküsünde karakterin eski bir aynayı günlerce temizlediğini anlatır. Yazarın bu detayla anlatmak istediği 'derin' mesaj aşağıdakilerden hangisi olabilir?",
+      "secenekler": {
+        "a": "Karakterin temizlik işlerini çok sevdiği",
+        "b": "Karakterin kendi geçmişiyle yüzleşme arzusu",
+        "c": "Aynanın çok tozlu ve eski olması"
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Ayna sembolik olarak neyi temsil eder?",
+      "id": "s08.turkce.u06.k11.orta.1",
+      "kaynak": "YZ taslağı (kazanım: T.O.8.7)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Kış mevsimini anlatan bir paragrafta yazar, 'soğuk rüzgarlar dallardan son yaprakları da koparıp boşluğa bıraktı' ifadesini kullanıyor. Bu ifadeden yola çıkarak ulaşılabilecek en güçlü çıkarım nedir?",
+      "secenekler": {
+        "a": "Doğada sonbaharın bittiği ve kışın geldiği",
+        "b": "Rüzgarın hızının dallara zarar verdiği",
+        "c": "Yazarın değişim, hüzün veya ayrılık temasına vurgu yaptığı"
+      },
+      "dogru": "c",
+      "median_time_s": 50,
+      "ipucu": "Yaprakların kopması doğadaki değişimle birlikte insani bir duyguyu çağrıştırıyor mu?",
+      "id": "s08.turkce.u06.k11.orta.2",
+      "kaynak": "YZ taslağı (kazanım: T.O.8.7)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir metinde karakter, çocukluk oyuncağını çöpe atmak isterken eli titreyip geri vazgeçiyor. Bu durum karakter için ne ifade eder?",
+      "secenekler": {
+        "a": "Karakterin oyuncağın maddi değerine önem verdiği",
+        "b": "Karakterin çocukluk hatıralarına olan duygusal bağını koparamadığı",
+        "c": "Oyuncağın bozuk olduğu için kullanılamadığı"
+      },
+      "dogru": "b",
+      "median_time_s": 40,
+      "ipucu": "Elin titremesi bir kararsızlığı mı yoksa duygusal bir zorlanmayı mı gösterir?",
+      "id": "s08.turkce.u06.k11.orta.3",
+      "kaynak": "YZ taslağı (kazanım: T.O.8.7)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Metnin derin anlamını belirlemek aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "a": "Metindeki kelimelerin yazım yanlışlarını bulmak",
+        "b": "Yazarın satır aralarında verdiği örtülü mesajları anlamak",
+        "c": "Metni yüksek sesle doğru telaffuz ederek okumak"
+      },
+      "dogru": "b",
+      "median_time_s": 20,
+      "ipucu": "Derin anlam genellikle ilk bakışta görünmeyen kısımdır.",
+      "id": "s08.turkce.u06.k11.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: T.O.8.7)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Bir metnin derin anlamını bulmaya çalışan öğrencinin yapması gereken ilk iş nedir?",
+      "secenekler": {
+        "a": "Metni hızlıca geçip özetine bakmak",
+        "b": "Kelimelerin sadece ilk anlamlarına odaklanmak",
+        "c": "Yazarın neden bu konuyu seçtiğini ve ne anlatmak istediğini düşünmek"
+      },
+      "dogru": "c",
+      "median_time_s": 25,
+      "ipucu": "Düşünmek ve sorgulamak, derin anlamın anahtarıdır.",
+      "id": "s08.turkce.u06.k11.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: T.O.8.7)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.turkce.u06.k11",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:38:13.629050+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: T.O.8.7)",
+  "video": null
+}

@@ -1,0 +1,84 @@
+{
+  "ozet": "Gelecekte yaşam ve teknoloji, ulaşım araçlarının evrimi ile büyük ölçüde değişecektir. Kendi kendine giden arabalar ve uçan taşıtlar, sadece birer bilim kurgu öğesi değil, günlük hayatımızın pratik birer parçası haline gelecektir. Örneğin, trafik sıkışıklığını önlemek için yerden yükselen hava araçları kullanabiliriz. Bu teknolojileri hayal ederken kullandığımız 'will' yardımcı fiili, geleceğe dair tahminlerimizi ifade etmemizi sağlar. Birçok öğrenci geleceği anlatırken sadece 'will' kullanır ve 'going to' gibi planlı yapıları göz ardı eder, ancak gelecekteki kesin planlar için farklı yapılar kullanmak daha doğrudur. Teknoloji geliştikçe ulaşım çok daha hızlı ve güvenli olacaktır. Geleceği düşünmek, bugünden yaratıcı çözümler üretmemize yardımcı olur.",
+  "sorular": [
+    {
+      "soru": "Ali is talking about the future: 'I think people will not drive cars in 2050 because autonomous vehicles will be everywhere.' Which sentence best supports Ali's idea?",
+      "secenekler": {
+        "a": "Traffic jams will be more common than today.",
+        "b": "Self-driving cars will make transportation safer and easier.",
+        "c": "People will prefer walking to work every day."
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Ali, kendi kendine giden araçların trafik sorununu çözeceğini ima ediyor.",
+      "id": "s08.ingilizce.u08.k22.orta.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.8.S4)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "If you want to travel to a skyscraper's rooftop in the future, which vehicle would be most suitable according to the 'flying vehicles' concept?",
+      "secenekler": {
+        "a": "A high-speed train on the rails.",
+        "b": "A traditional heavy truck.",
+        "c": "An automated flying taxi."
+      },
+      "dogru": "c",
+      "median_time_s": 40,
+      "ipucu": "Hava yoluyla ulaşım sağlayan ve dikey hareket edebilen bir taşıt arıyoruz.",
+      "id": "s08.ingilizce.u08.k22.orta.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.8.S4)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Look at the table: 2030: Electric bikes, 2040: Self-driving cars, 2050: Flying taxis. What can we conclude about the future of transportation?",
+      "secenekler": {
+        "a": "Transport will become more technologically advanced over time.",
+        "b": "People will stop traveling to other cities.",
+        "c": "Flying taxis will be the first technology we use."
+      },
+      "dogru": "a",
+      "median_time_s": 50,
+      "ipucu": "Tablodaki yıllar ve araçlar arasında teknolojik bir ilerleme düzeni var.",
+      "id": "s08.ingilizce.u08.k22.orta.3",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.8.S4)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Which of the following is an example of a vehicle that moves without a human driver?",
+      "secenekler": {
+        "a": "Self-driving car",
+        "b": "Old bicycle",
+        "c": "Walking"
+      },
+      "dogru": "a",
+      "median_time_s": 20,
+      "ipucu": "İsmi içinde 'kendi kendine süren' anlamını taşıyan seçeneği bul.",
+      "id": "s08.ingilizce.u08.k22.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.8.S4)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Which vehicle would you use to fly over the city in the future?",
+      "secenekler": {
+        "a": "Flying vehicle",
+        "b": "Subway",
+        "c": "Bus"
+      },
+      "dogru": "a",
+      "median_time_s": 15,
+      "ipucu": "Uçmak kelimesi İngilizce'de 'fly' demektir.",
+      "id": "s08.ingilizce.u08.k22.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.8.S4)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.ingilizce.u08.k22",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:10:15.624826+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: ENG.8.8.S4)",
+  "video": null
+}

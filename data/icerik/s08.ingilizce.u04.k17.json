@@ -1,0 +1,84 @@
+{
+  "ozet": "Aile yaşamı ve ev hayatı, bireylerin birbirleriyle kurdukları ilişkilerin, sorumlulukların ve ev ortamındaki düzenin bir bütünüdür. Örneğin, akşam yemeğini hep beraber hazırlamak veya ev işlerini paylaşmak aile bağlarını güçlendiren olumlu bir iletişim biçimidir. Bu ünitede, aile üyeleri arasındaki görev dağılımı, evde yaşanan günlük sorunlar ve bu sorunlara getirilen çözüm yolları ele alınır. Farklı ev türlerini ve yaşama biçimlerini İngilizce olarak ifade ederken, cümle yapılarının anlamı netleştirmesi çok önemlidir. Öğrencilerin yaptığı en yaygın hata ise, 'do' ve 'make' gibi yardımcı fiilleri yanlış yerde kullanmaktır. Doğru kelime seçimi, evdeki kuralları ve duyguları daha etkili bir şekilde anlatmanızı sağlar. Bu sayede aile üyelerinizle olan iletişiminizi daha akıcı ve anlaşılır bir dille geliştirebilirsiniz.",
+  "sorular": [
+    {
+      "soru": "Ayşe, ailesiyle ev işlerini paylaştığını söylüyor: 'I set the table and wash the dishes.' Ahmet ise, 'I tidy my room, but I don't help with cooking,' diyor. Buna göre hangisi doğrudur?",
+      "secenekler": {
+        "a": "Ayşe yemek yapma konusunda ailesine yardım etmektedir.",
+        "b": "Ahmet evdeki tüm işleri tek başına üstlenmektedir.",
+        "c": "Ayşe evdeki günlük sorumluluklarının bir kısmını yerine getirmektedir."
+      },
+      "dogru": "c",
+      "median_time_s": 45,
+      "ipucu": "Ayşe'nin yaptığı işleri cümlesindeki fiillerden analiz et.",
+      "id": "s08.ingilizce.u04.k17.orta.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.4.W6)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir ailede yaşanan sorun: 'My brother always plays loud music when I try to study.' Bu soruna en uygun çözüm önerisi hangisidir?",
+      "secenekler": {
+        "a": "Tell him to be quiet or wear headphones.",
+        "b": "You should also play music louder than him.",
+        "c": "Go to the kitchen and prepare a dinner."
+      },
+      "dogru": "a",
+      "median_time_s": 40,
+      "ipucu": "Sorunu çözmek için kardeşle nasıl bir iletişim kurulmalıdır?",
+      "id": "s08.ingilizce.u04.k17.orta.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.4.W6)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Ev tipleri karşılaştırıldığında, 'Detached houses are better for privacy because they don't share walls with other buildings.' cümlesine göre hangisi söylenebilir?",
+      "secenekler": {
+        "a": "Apartman daireleri daha fazla mahremiyet sağlar.",
+        "b": "Müstakil evlerin diğer binalarla ortak duvarı yoktur.",
+        "c": "Tüm ev türleri aynı özelliklere ve yaşam tarzına sahiptir."
+      },
+      "dogru": "b",
+      "median_time_s": 50,
+      "ipucu": "Cümledeki 'detached' ve 'privacy' kelimelerinin anlamlarına odaklan.",
+      "id": "s08.ingilizce.u04.k17.orta.3",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.4.W6)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Aşağıdakilerden hangisi evde yapılan bir ev işidir?",
+      "secenekler": {
+        "a": "Taking the dog for a walk.",
+        "b": "Vacuuming the floor.",
+        "c": "Doing homework at school."
+      },
+      "dogru": "b",
+      "median_time_s": 20,
+      "ipucu": "Hangi seçenek ev temizliği ile ilgilidir?",
+      "id": "s08.ingilizce.u04.k17.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.4.W6)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Aile içi kurallardan biri olan 'Tidy up your room' ifadesinin Türkçe karşılığı hangisidir?",
+      "secenekler": {
+        "a": "Odanı topla.",
+        "b": "Yemek hazırla.",
+        "c": "Bulaşıkları yıka."
+      },
+      "dogru": "a",
+      "median_time_s": 15,
+      "ipucu": "'Tidy up' kelime grubunun anlamını hatırla.",
+      "id": "s08.ingilizce.u04.k17.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.4.W6)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.ingilizce.u04.k17",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:00:08.779695+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: ENG.8.4.W6)",
+  "video": null
+}

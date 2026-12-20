@@ -1,0 +1,84 @@
+{
+  "ozet": "Tasarım problemi, günlük yaşamda karşılaştığımız ve işlerimizi zorlaştıran aksaklıkları çözmek için geliştirilen yaratıcı bir süreçtir. Bu süreçte öncelikle sorunun kökeni analiz edilir ve kullanıcı ihtiyaçlarına en uygun çözüm yöntemi belirlenir. Örneğin, masanızın üzerindeki karışık kablolar çalışma veriminizi düşürüyorsa, kablo düzenleyici bir aparat tasarlamak tasarım odaklı bir çözüm üretmektir. Başarılı bir tasarım, sadece estetik değil, aynı zamanda işlevsel, güvenli ve çevreye duyarlı olmalıdır. Birçok öğrenci, tasarım yaparken sadece güzel görünmesine odaklanıp, ürünün gerçekte işe yarayıp yaramadığını test etmeyi ihmal eder. Oysa tasarımın başarısı, sunduğu çözümün kalitesiyle ölçülür. Problemi doğru tanımlamak, çözümün yarısından fazlasını oluşturur.",
+  "sorular": [
+    {
+      "soru": "Ayşe, kütüphanede ders çalışırken kitabını açık tutmakta zorlanıyor ve ellerini sürekli sayfaları bastırmak için kullanmak zorunda kalıyor. Ayşe'nin bu tasarım problemi için geliştireceği çözümün en temel özelliği ne olmalıdır?",
+      "secenekler": {
+        "a": "Kitabın sayfalarını boyayarak daha dikkat çekici hale getirmesi",
+        "b": "Kitabı sabit tutacak ve sayfa çevirmeyi engellemeyecek mekanik bir destek tasarlaması",
+        "c": "Kitabı daha ağır bir nesneyle bastırarak masayı tamamen kaplaması"
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Tasarım çözümü işlevsel olmalı ve hedeflenen problemi doğrudan gidermelidir.",
+      "id": "s08.teknoloji.u07.k01.orta.1",
+      "kaynak": "YZ taslağı (kazanım: TT.8.7.1)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir okul bahçesinde yağmurlu günlerde oluşan su birikintileri öğrencilerin geçişini engellemektedir. Bu sorunu çözmek için yapılacak bir tasarım çalışmasında izlenecek en doğru yol hangisidir?",
+      "secenekler": {
+        "a": "Öğrencilerin daha büyük ayakkabılar giymesini beklemek",
+        "b": "Su birikintilerinin üzerine tahta parçaları koyarak geçici bir çözüm üretmek",
+        "c": "Bahçenin eğimini analiz edip suyun tahliye edilmesi için ızgaralı bir drenaj sistemi tasarlamak"
+      },
+      "dogru": "c",
+      "median_time_s": 50,
+      "ipucu": "Kalıcı ve yapısal bir çözüm, problemin ana kaynağına müdahale eder.",
+      "id": "s08.teknoloji.u07.k01.orta.2",
+      "kaynak": "YZ taslağı (kazanım: TT.8.7.1)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Mutfakta sebze doğrarken kesme tahtasının sürekli kayması bir güvenlik problemidir. Bu problemi çözmek için kullanılan 'tabana silikon yapıştırma' yöntemi tasarım sürecinin hangi aşamasına örnektir?",
+      "secenekler": {
+        "a": "Problemi tanımlama aşaması",
+        "b": "Çözüm önerisi geliştirme ve uygulama aşaması",
+        "c": "Ürünü pazarlama aşaması"
+      },
+      "dogru": "b",
+      "median_time_s": 40,
+      "ipucu": "Probleme yönelik geliştirilen teknik müdahale çözüm uygulama aşamasıdır.",
+      "id": "s08.teknoloji.u07.k01.orta.3",
+      "kaynak": "YZ taslağı (kazanım: TT.8.7.1)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Günlük hayatta karşılaşılan ve bir çözüm gerektiren zorluklara ne ad verilir?",
+      "secenekler": {
+        "a": "Tasarım problemi",
+        "b": "Tasarım hatası",
+        "c": "Tasarım süsü"
+      },
+      "dogru": "a",
+      "median_time_s": 15,
+      "ipucu": "Konumuzun temelindeki kavramı hatırlayınız.",
+      "id": "s08.teknoloji.u07.k01.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: TT.8.7.1)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Tasarım sürecinin ilk adımı aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "a": "Ürünü boyamak",
+        "b": "Problemi fark edip tanımlamak",
+        "c": "Ürünü rafa kaldırmak"
+      },
+      "dogru": "b",
+      "median_time_s": 20,
+      "ipucu": "Çözüm üretmeden önce neyi çözeceğimizi bilmemiz gerekir.",
+      "id": "s08.teknoloji.u07.k01.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: TT.8.7.1)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.teknoloji.u07.k01",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:21:12.610010+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: TT.8.7.1)",
+  "video": null
+}

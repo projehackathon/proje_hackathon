@@ -1,0 +1,84 @@
+{
+  "ozet": "Kişisel yaşam ve esenlik konusu, günlük alışkanlıklarımızın sağlığımız ve sosyal ilişkilerimiz üzerindeki etkisini anlamamızı sağlar. Örneğin cep telefonlarını ölçülü kullanmak, uyku düzenimizi korumamıza ve arkadaşlarımızla kaliteli vakit geçirmemize yardımcı olur. Dijital dünyada geçirdiğimiz zamanın sınırlarını belirlemek, zihinsel sağlığımızı dengede tutmak için kritik bir beceridir. Sık yapılan bir yanlış ise, sürekli ekran başında kalarak gerçek dünyadaki sosyal etkileşimleri ihmal etmektir. Bunun yerine ilgi duyduğumuz görsel sanatlara veya filmlere zaman ayırmak, bizi daha mutlu ve huzurlu kılar. Dengeli bir yaşam tarzı benimsemek, kendimizi daha iyi hissetmemizin anahtarıdır.",
+  "sorular": [
+    {
+      "soru": "Ayşe gün boyu sosyal medyada vakit geçirince arkadaşlarıyla buluşmayı ertelediğini fark etmiştir. Buna göre Ayşe için en doğru çıkarım hangisidir?",
+      "secenekler": {
+        "a": "Dijital bağımlılık sosyal hayatını kısıtlamaktadır.",
+        "b": "Cep telefonları onu daha sosyal bir birey yapmaktadır.",
+        "c": "Görsel sanatlara ilgi duyması ruh halini iyileştirmiştir."
+      },
+      "dogru": "a",
+      "median_time_s": 45,
+      "ipucu": "Metinde arkadaşlarıyla buluşmayı ertelemesi üzerinde durulmuştur.",
+      "id": "s08.ingilizce.u03.k06.orta.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.3.R1)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Modern dünyada sağlıklı bir yaşam için aşağıdakilerden hangisi bir 'iyi oluş' (well-being) örneği sayılabilir?",
+      "secenekler": {
+        "a": "Tüm gün boyunca telefon oyunları oynamak.",
+        "b": "Belirli saatlerde ekranı bırakıp kitap okumak.",
+        "c": "Uyku saatinden hemen önce korku filmi izlemek."
+      },
+      "dogru": "b",
+      "median_time_s": 40,
+      "ipucu": "İyi oluş, zihinsel ve fiziksel sağlığı koruyan alışkanlıkları kapsar.",
+      "id": "s08.ingilizce.u03.k06.orta.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.3.R1)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir arkadaşınız 'Cep telefonları hem faydalı hem de zararlı olabilir' demiştir. Hangi durum telefonun sağlığımıza zarar verdiğine dair bir kanıttır?",
+      "secenekler": {
+        "a": "Ödev için yararlı bilgiler araştırmak.",
+        "b": "Dijital ortamda arkadaşlarıyla oyun oynamak.",
+        "c": "Ekran ışığı nedeniyle uykuya dalmakta zorluk çekmek."
+      },
+      "dogru": "c",
+      "median_time_s": 50,
+      "ipucu": "Fiziksel sağlığı olumsuz etkileyen duruma odaklanmalısın.",
+      "id": "s08.ingilizce.u03.k06.orta.3",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.3.R1)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Aşağıdakilerden hangisi dijital bir cihazın aşırı kullanımının bir sonucudur?",
+      "secenekler": {
+        "a": "Daha fazla uyumak",
+        "b": "Göz yorgunluğu ve baş ağrısı",
+        "c": "Daha sağlıklı beslenmek"
+      },
+      "dogru": "b",
+      "median_time_s": 25,
+      "ipucu": "Aşırı ekran kullanımı fiziksel sağlık sorunlarına yol açar.",
+      "id": "s08.ingilizce.u03.k06.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.3.R1)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Kişisel tercihlerimiz (personal preferences) arasında neler yer alabilir?",
+      "secenekler": {
+        "a": "Hoşlandığımız film türleri ve sanat dalları",
+        "b": "Sadece telefonun marka modeli",
+        "c": "Matematik dersindeki formüller"
+      },
+      "dogru": "a",
+      "median_time_s": 20,
+      "ipucu": "Tercih, bir kişinin sevdiği veya seçtiği şeylerdir.",
+      "id": "s08.ingilizce.u03.k06.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.3.R1)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.ingilizce.u03.k06",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T01:57:04.500748+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: ENG.8.3.R1)",
+  "video": null
+}

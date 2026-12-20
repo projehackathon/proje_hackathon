@@ -1,0 +1,84 @@
+{
+  "ozet": "Bağlantı ifadeleri, cümle içindeki düşüncelerin birbirine bağlanmasını sağlayan köprülerdir. 'Çünkü', 'fakat', 'ayrıca' gibi kelimeler kullanarak cümlelerimizi anlamlı bir bütün haline getirebiliriz. Örneğin, 'Dışarı çıkmak istiyordum ancak hava çok yağmurluydu' cümlesinde 'ancak' kelimesi zıtlık bildirerek durumu açıklar. Bu ifadeleri kullanırken en sık yapılan yanlış, birbirine zıt anlamlar taşıyan ifadelerin yanlış yerlerde kullanılmasıdır. Bağlantı ifadeleri sayesinde anlatmak istediğimiz duygu ve düşünceleri çok daha etkili bir şekilde ifade ederiz. Doğru bağlantı kullanımı, metinlerdeki akışı kolaylaştırarak okuyucunun konuyu daha iyi anlamasını sağlar. Cümleler arasında anlam geçişlerini düzenlemek için bu ifadelerin seçimine dikkat etmeliyiz.",
+  "sorular": [
+    {
+      "soru": "Doğa yürüyüşü yapmayı çok istiyoruz ... hava durumu raporları sağanak yağış olacağını söylüyor. Bu yüzden planımızı ertelemek zorundayız. Cümlede boş bırakılan yere aşağıdakilerden hangisi gelmelidir?",
+      "secenekler": {
+        "a": "ayrıca",
+        "b": "fakat",
+        "c": "ve"
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Cümledeki iki durum arasında zıtlık olduğunu fark et.",
+      "id": "s08.turkce.u03.k22.orta.1",
+      "kaynak": "YZ taslağı (kazanım: T.K.8.24)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Ormanlarımız dünyamızın akciğerleridir. ... ağaçlar havayı temizleyerek bizlere daha sağlıklı bir yaşam sunar. Cümledeki boşluğa gelecek ifade hangisidir?",
+      "secenekler": {
+        "a": "Çünkü",
+        "b": "buna rağmen",
+        "c": "aksi takdirde"
+      },
+      "dogru": "a",
+      "median_time_s": 40,
+      "ipucu": "Cümlenin ikinci kısmı, ilk kısmın nedenini açıklıyor.",
+      "id": "s08.turkce.u03.k22.orta.2",
+      "kaynak": "YZ taslağı (kazanım: T.K.8.24)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Geri dönüşüm sayesinde doğal kaynaklarımızı korumuş oluyoruz, ... üretimde enerji tasarrufu sağlıyoruz. Boşluğa ne gelmelidir?",
+      "secenekler": {
+        "a": "böylece",
+        "b": "halbuki",
+        "c": "yoksa"
+      },
+      "dogru": "a",
+      "median_time_s": 40,
+      "ipucu": "İki durum arasında amaç-sonuç veya destekleyici bir bağ var.",
+      "id": "s08.turkce.u03.k22.orta.3",
+      "kaynak": "YZ taslağı (kazanım: T.K.8.24)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Aşağıdaki cümlelerden hangisi 'ama' bağlantısı ile birleştirilmeye uygundur?",
+      "secenekler": {
+        "a": "Kitap okumayı severim ... çok ilginç öyküler var.",
+        "b": "Ders çalışacaktım ... uykum geldi.",
+        "c": "Dışarısı çok güzel ... güneşli."
+      },
+      "dogru": "b",
+      "median_time_s": 25,
+      "ipucu": "Ama kelimesi cümleler arasında zıtlık kurar.",
+      "id": "s08.turkce.u03.k22.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: T.K.8.24)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "'Bu bölgede çok ağaç var, ... hava oldukça temiz.' cümlesindeki boşluğa hangisi gelirse anlamlı olur?",
+      "secenekler": {
+        "a": "bu nedenle",
+        "b": "oysa",
+        "c": "fakat"
+      },
+      "dogru": "a",
+      "median_time_s": 20,
+      "ipucu": "Ağaçların olması havanın temiz olmasının sebebidir.",
+      "id": "s08.turkce.u03.k22.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: T.K.8.24)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.turkce.u03.k22",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:29:16.968509+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: T.K.8.24)",
+  "video": null
+}

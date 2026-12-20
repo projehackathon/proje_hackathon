@@ -1,0 +1,84 @@
+{
+  "ozet": "Birinci Dünya Savaşı, Osmanlı Devleti'nin stratejik konumu ve jeopolitik çıkarları nedeniyle dahil olduğu küresel bir çatışmadır. Osmanlı Devleti, kaybettiği toprakları geri kazanma ve devletin varlığını sürdürme hedefiyle savaşa girmeyi bir zorunluluk olarak görmüştür. Örneğin, İtilaf Devletleri'nin Osmanlı'ya tarafsız kalması karşılığında toprak bütünlüğünü koruma sözü vermesi üzerine, bu sözün güvenilirliği üzerinde tartışmalar yürütülmüştür. Bu süreçte yöneticiler, İngiltere'nin Rusya'ya yakınlaşmasından dolayı Osmanlı'nın yanında olmayacağını düşünerek Alman yanlısı bir politikaya yönelmişlerdir. En sık yapılan yanlış ise, devletin savaşa girmesinin tek sebebinin Alman hayranlığı olduğunun düşünülmesidir. Oysa Osmanlı, dış yalnızlıktan kurtulmak ve büyük bir gücün desteğini alarak devletin geleceğini garanti altına almak istemiştir. Alternatif olarak devlet, savaş sonuna kadar tarafsız kalarak ordusunu modernize etme seçeneğini de değerlendirebilirdi.",
+  "sorular": [
+    {
+      "soru": "Osmanlı yönetimi, savaşa girme kararını alırken İtilaf Devletleri'ne karşı güvensizlik duymuştur. Eğer Osmanlı, 1914 yılına kadar İngiltere ve Fransa ile diplomatik bağlarını koparmayıp ortak bir savunma paktı kursaydı devletin durumu nasıl değişebilirdi?",
+      "secenekler": {
+        "a": "Savaşta yer almayarak devletin mevcut sınırlarını koruma şansı artabilirdi.",
+        "b": "Rusya'nın Osmanlı topraklarındaki emelleri tamamen sona ererdi.",
+        "c": "Almanya ile olan tüm ekonomik ilişkiler anında kesilirdi."
+      },
+      "dogru": "a",
+      "median_time_s": 45,
+      "ipucu": "Savaşın dışında kalmak, ordunun ve halkın yıpranmasını engelleyebilecek bir seçenektir.",
+      "id": "s08.inkilap.u02.k02.orta.1",
+      "kaynak": "YZ taslağı (kazanım: İTA.8.2.2)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Osmanlı Devleti, kapitülasyonları kaldırmak ve borç yükünden kurtulmak için savaşa dahil oldu. Eğer İtilaf Devletleri Osmanlı'nın bu ekonomik taleplerine savaş öncesinde olumlu yanıt verseydi, Osmanlı'nın taraf seçimi nasıl etkilenirdi?",
+      "secenekler": {
+        "a": "Osmanlı, ekonomik kazançlar sayesinde İtilaf bloğuna katılmaya daha sıcak bakabilirdi.",
+        "b": "Osmanlı tüm dünya devletlerine karşı savaş ilan ederdi.",
+        "c": "Sadece ticaretle ilgilenip ordusunu tamamen dağıtırdı."
+      },
+      "dogru": "a",
+      "median_time_s": 50,
+      "ipucu": "Ekonomik bağımsızlık, devletlerin savaş kararlarını etkileyen en büyük faktörlerden biridir.",
+      "id": "s08.inkilap.u02.k02.orta.2",
+      "kaynak": "YZ taslağı (kazanım: İTA.8.2.2)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Enver Paşa ve yönetimdeki diğer isimler, savaşın Almanya lehine kısa sürede biteceğine inanıyordu. Eğer Osmanlı yönetimi savaşın uzun süreli ve yıpratıcı geçeceğini önceden tahmin etseydi, nasıl bir tedbir alması gerekirdi?",
+      "secenekler": {
+        "a": "Daha hazırlıksız bir ordu ile ani baskınlar yapardı.",
+        "b": "Daha fazla cephe açarak gücünü bölmeyi tercih ederdi.",
+        "c": "Temkinli bir dış politika izleyerek kaynaklarını savaş dışı alanlara saklardı."
+      },
+      "dogru": "c",
+      "median_time_s": 40,
+      "ipucu": "Savaşın süresi ve yoğunluğu, kaynakların ne kadar tasarruflu kullanılacağını belirler.",
+      "id": "s08.inkilap.u02.k02.orta.3",
+      "kaynak": "YZ taslağı (kazanım: İTA.8.2.2)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Osmanlı Devleti'nin Birinci Dünya Savaşı'nda dış yalnızlıktan kurtulmak için yaptığı ve Almanya ile bağ kurduğu politikaya ne ad verilir?",
+      "secenekler": {
+        "a": "İttifak Arayışı",
+        "b": "Tarafsızlık İlanı",
+        "c": "Barışçıl Siyaset"
+      },
+      "dogru": "a",
+      "median_time_s": 20,
+      "ipucu": "Bir devletin zor zamanında yanında başka bir güçlü devleti arama çabasıdır.",
+      "id": "s08.inkilap.u02.k02.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: İTA.8.2.2)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Osmanlı yöneticilerinin Birinci Dünya Savaşı'na girmeden önce kaybettiği toprakları geri alma isteği hangi kavramla açıklanır?",
+      "secenekler": {
+        "a": "Devletin bekası ve toprak bütünlüğü",
+        "b": "Sömürgecilik yarışı",
+        "c": "Dünya barışını sağlama"
+      },
+      "dogru": "a",
+      "median_time_s": 20,
+      "ipucu": "Bekanın anlamı, bir devletin yaşamını sürdürmesi ve varlığını korumasıdır.",
+      "id": "s08.inkilap.u02.k02.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: İTA.8.2.2)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.inkilap.u02.k02",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:11:18.304273+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: İTA.8.2.2)",
+  "video": null
+}

@@ -1,0 +1,84 @@
+{
+  "ozet": "İletişim kurarken düşüncelerimizi doğru aktarabilmek için yazım ve noktalama kuralları birer trafik lambası görevi görür. Yazım kuralları kelimelerin doğru dizilişini belirlerken, noktalama işaretleri cümledeki duraklamaları ve anlamı netleştirir. Örneğin, büyük harflerin kullanımı özel isimleri belirginleştirerek metnin düzenini sağlar. Cümle içinde anlam karışıklığını önlemek için virgül kullanmak hayati önem taşır. Ancak birçok kişi 'de' bağlacı ile bulunma durum eki olan '-de' ekini karıştırarak yazım hatası yapmaktadır. Yazarken kelimeleri doğru ayırmak veya birleştirmek, karşı tarafa mesajımızı daha profesyonel ve açık şekilde iletmemize yardımcı olur.",
+  "sorular": [
+    {
+      "soru": "Ayşe arkadaşına mesaj atarken 'Sende mi yarınki toplantıya gideceksin?' yazmıştır. Cümlede anlamlı bir akış için yazım kuralı açısından nasıl bir düzeltme yapılmalıdır?",
+      "secenekler": {
+        "a": "'Sende' kelimesi 'Sen de' şeklinde yazılmalıdır.",
+        "b": "Cümle sonuna nokta yerine ünlem konulmalıdır.",
+        "c": "Toplantı kelimesi büyük harfle başlamalıdır."
+      },
+      "dogru": "a",
+      "median_time_s": 45,
+      "ipucu": "Cümledeki 'de' bağlacı cümleden çıkarıldığında anlam çok bozulmuyorsa ayrı yazılır.",
+      "id": "s08.turkce.u01.k32.orta.1",
+      "kaynak": "YZ taslağı (kazanım: T.Y.8.20)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir mektupta 'Sevgili Dostum, yarın Ankara'ya mı gidiyorsun?' ifadesi yer alıyor. Bu cümlede noktalama kurallarına göre hangi işaret yanlıştır?",
+      "secenekler": {
+        "a": "Virgül kullanımı doğru değildir.",
+        "b": "Ankara'ya ifadesindeki kesme işareti yanlıştır.",
+        "c": "Soru işareti kullanımı hatalıdır."
+      },
+      "dogru": "b",
+      "median_time_s": 50,
+      "ipucu": "Özel isimlere getirilen durum ekleri kesme işareti ile ayrılır, burada bir yanlışlık yoktur ancak cümlenin yapısını incele.",
+      "id": "s08.turkce.u01.k32.orta.2",
+      "kaynak": "YZ taslağı (kazanım: T.Y.8.20)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Aşağıdaki cümlelerin hangisinde yazım ve noktalama hatası bir arada verilmiştir?",
+      "secenekler": {
+        "a": "Ahmet'ler, yaz tatilini Van Gölü'nde geçirecekmiş.",
+        "b": "Okulun bahçesindeki ağaçlar, kurumuşlar mı?",
+        "c": "Herkez bu akşam ki konsere gelmek istiyor."
+      },
+      "dogru": "c",
+      "median_time_s": 60,
+      "ipucu": "Hem yazım yanlışını hem de birleşik yazılması gereken kelimeyi bulmaya çalış.",
+      "id": "s08.turkce.u01.k32.orta.3",
+      "kaynak": "YZ taslağı (kazanım: T.Y.8.20)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Cümle sonunda kullanılan ve soru anlamı taşıyan noktalama işareti hangisidir?",
+      "secenekler": {
+        "a": "Nokta",
+        "b": "Soru işareti",
+        "c": "Virgül"
+      },
+      "dogru": "b",
+      "median_time_s": 15,
+      "ipucu": "Soru sorulan cümlelerin sonuna konulur.",
+      "id": "s08.turkce.u01.k32.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: T.Y.8.20)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Aşağıdaki kelimelerden hangisinin yazımı doğrudur?",
+      "secenekler": {
+        "a": "Herkes",
+        "b": "Herkez",
+        "c": "Herkeş"
+      },
+      "dogru": "a",
+      "median_time_s": 15,
+      "ipucu": "Sondan ikinci harfi 's' ile biten kelimeyi hatırla.",
+      "id": "s08.turkce.u01.k32.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: T.Y.8.20)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.turkce.u01.k32",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:24:14.180183+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: T.Y.8.20)",
+  "video": null
+}

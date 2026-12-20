@@ -1,0 +1,84 @@
+{
+  "ozet": "Dünya üzerindeki yaşam ve kültür konusu, farklı ülkelerin mutfak alışkanlıklarını keşfetmemizi sağlar. Farklı kültürler, yemekleri hazırlarken kullandıkları malzemeler ve pişirme teknikleri ile birbirlerinden ayrılırlar. Örneğin, Japonya'da taze deniz ürünleri ve buharda pişirme yöntemleri yaygınken, Meksika mutfağı baharatlı ve kızartma ağırlıklı lezzetleriyle bilinir. Kendi yemek tercihlerinizi paylaşırken bu yöntemlerin neden farklı olduğunu düşünmek bakış açınızı geliştirir. Sık yapılan bir yanlış, sadece kendi yediğimiz yemeklerin doğru veya standart olduğunu varsaymaktır. Oysa kültür, paylaştıkça zenginleşen bir deneyimdir. Başkalarının mutfak alışkanlıklarını merak etmek, küresel farkındalığınızı artırır.",
+  "sorular": [
+    {
+      "soru": "Ayşe, arkadaşlarına geleneksel bir yemek hazırlıyor. Bir tarifin 'haşlanmış sebzeler ve az baharat' içerdiğini söylüyor. Ayşe'nin bu tercihine bakarak hangi mutfak kültürüyle benzerlik gösterdiği söylenebilir?",
+      "secenekler": {
+        "a": "Baharatın çok yoğun kullanıldığı Uzak Doğu mutfağı",
+        "b": "Daha yalın ve sağlıklı pişirme tekniklerini önemseyen bir kültür",
+        "c": "Yağda kızartmanın ön planda olduğu bir mutfak kültürü"
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Cümledeki 'haşlanmış' ve 'az baharat' ifadeleri hangi mutfak felsefesine işaret eder?",
+      "id": "s08.ingilizce.u06.k24.orta.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.6.S6)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir arkadaşınız 'Ben yemeklerimi genellikle fırında pişirmeyi tercih ederim çünkü daha sağlıklı olduğunu düşünüyorum' dediğinde, ona nasıl bir yorum yapabilirsiniz?",
+      "secenekler": {
+        "a": "Fırınlama yönteminin sadece tatlılar için geçerli olduğunu söyleyerek.",
+        "b": "Dünyadaki her kültürün sadece kızartma yaptığını iddia ederek.",
+        "c": "Onun pişirme tercihine saygı duyup kendi mutfak kültürünüzle kıyaslayarak."
+      },
+      "dogru": "c",
+      "median_time_s": 40,
+      "ipucu": "Kültürlerarası iletişimde, kişinin tercihlerine saygı duymak ve kendi deneyimini paylaşmak doğru bir yaklaşımdır.",
+      "id": "s08.ingilizce.u06.k24.orta.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.6.S6)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Dünya mutfakları hakkında bir sunum hazırlayan Ali, 'Farklı ülkelerdeki malzemeler, o ülkenin coğrafyasıyla doğrudan bağlantılıdır' diyor. Aşağıdaki örneklerden hangisi bu durumu en iyi açıklar?",
+      "secenekler": {
+        "a": "Deniz kenarındaki ülkelerin balık odaklı yemek kültürüne sahip olması",
+        "b": "Her ülkede sadece aynı tür ekmeğin tüketilmesi",
+        "c": "İklim fark etmeksizin tüm ülkelerin aynı sebzeleri yetiştirmesi"
+      },
+      "dogru": "a",
+      "median_time_s": 50,
+      "ipucu": "Coğrafi özellikler (deniz, iklim) yerel mutfağın temel taşlarını belirler.",
+      "id": "s08.ingilizce.u06.k24.orta.3",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.6.S6)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Farklı ülkelerin yemeklerini tatmak ve bu kültürleri tanımak bize ne kazandırır?",
+      "secenekler": {
+        "a": "Sadece karnımızı doyurmamızı sağlar",
+        "b": "Dünya kültürü hakkında farkındalık sağlar",
+        "c": "Diğer kültürlerin yemeklerini asla sevmememizi sağlar"
+      },
+      "dogru": "b",
+      "median_time_s": 20,
+      "ipucu": "Farklılıkları tanımak, hoşgörü ve bilgi düzeyimizi artırır.",
+      "id": "s08.ingilizce.u06.k24.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.6.S6)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Aşağıdakilerden hangisi bir mutfak kültürü ögesidir?",
+      "secenekler": {
+        "a": "Yemekleri pişirme yöntemleri ve kullanılan baharatlar",
+        "b": "Sadece yemeklerin fiyatları",
+        "c": "Sadece restoranların dekorasyonu"
+      },
+      "dogru": "a",
+      "median_time_s": 15,
+      "ipucu": "Mutfak kültürü; pişirme, hazırlama ve lezzet verme şekillerini kapsar.",
+      "id": "s08.ingilizce.u06.k24.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.6.S6)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.ingilizce.u06.k24",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:06:04.325783+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: ENG.8.6.S6)",
+  "video": null
+}

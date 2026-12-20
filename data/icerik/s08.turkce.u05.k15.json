@@ -1,0 +1,84 @@
+{
+  "ozet": "Okuduklarını karşılaştırma becerisi, iki veya daha fazla metin arasındaki benzerlikleri ve farklılıkları analiz etme sürecidir. Bu süreçte öncelikle metinlerin ana fikri, üslubu ve ele alınan olay örgüsü gibi temel ögeler incelenir. Örneğin bir haber metni ile o olayı anlatan bir öyküyü karşılaştırdığınızda, haberin objektif bilgiyi öykünün ise duygusal kurguyu öncelediğini fark edersiniz. Karşılaştırma yapmak, yazarın bakış açısını daha net anlamamızı sağlar. Sık yapılan bir yanlış ise metinleri sadece kendi başlarına okuyup aralarındaki bağlantıları göz ardı etmektir. Metinler arası ilişki kurmak, okuduğunu anlama kapasitesini geliştiren en önemli zihinsel çabadır. Bu yöntem sayesinde farklı yazarların aynı konuya dair yaklaşımlarını kıyaslayarak kendi özgün yorumunuzu oluşturabilirsiniz.",
+  "sorular": [
+    {
+      "soru": "Bir doğa olayını ele alan bilimsel bir makale ile aynı olayı işleyen lirik bir şiiri karşılaştıran bir öğrenci, hangi sonuca ulaşmalıdır?",
+      "secenekler": {
+        "a": "Her iki metin de aynı terimleri kullanarak nesnel bilgiyi hedefler.",
+        "b": "Makale bilgi aktarımına odaklanırken şiir duygusal bir atmosfer oluşturur.",
+        "c": "Şiir, makaledeki verilerin doğruluğunu kanıtlamak için yazılmıştır."
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Bilimsel metin ile edebi metinlerin amaçlarını düşünün.",
+      "id": "s08.turkce.u05.k15.orta.1",
+      "kaynak": "YZ taslağı (kazanım: T.O.8.9)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Yazarın çocukluk anılarını anlattığı bir otobiyografi ile kurgusal bir çocuk romanı kıyaslandığında hangisi kesinlikle söylenebilir?",
+      "secenekler": {
+        "a": "Otobiyografi yazarın gerçek hayatına dayanırken roman hayal ürünü ögeler barındırır.",
+        "b": "İki metin de tamamen aynı olay örgüsüne sahip olmalıdır.",
+        "c": "Roman yazarın kendi hatıralarını birebir yansıtmak zorundadır."
+      },
+      "dogru": "a",
+      "median_time_s": 40,
+      "ipucu": "Gerçeklik ve kurgu farkına odaklanın.",
+      "id": "s08.turkce.u05.k15.orta.2",
+      "kaynak": "YZ taslağı (kazanım: T.O.8.9)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "İki farklı yazarın aynı şehir hakkında yazdığı gezi yazısını karşılaştıran birinin, yazarların bakış açısı farkını anlaması için en etkili yol nedir?",
+      "secenekler": {
+        "a": "Sadece yazarların doğum tarihlerini kontrol etmek.",
+        "b": "Metinlerde vurgulanan ayrıntıların ve kullanılan sıfatların duygusal tonunu kıyaslamak.",
+        "c": "Yazıların yazıldığı tarihleri dikkate almadan sadece cümle sayılarını saymak."
+      },
+      "dogru": "b",
+      "median_time_s": 50,
+      "ipucu": "Sıfatların ve odak noktalarının nasıl duygu kattığını düşünün.",
+      "id": "s08.turkce.u05.k15.orta.3",
+      "kaynak": "YZ taslağı (kazanım: T.O.8.9)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "İki metni karşılaştırırken aşağıdakilerden hangisi bakılan unsurlardan biri değildir?",
+      "secenekler": {
+        "a": "Metinlerin ana fikri.",
+        "b": "Metinlerin hangi renk kağıda basıldığı.",
+        "c": "Metinlerde kullanılan dilin özellikleri."
+      },
+      "dogru": "b",
+      "median_time_s": 20,
+      "ipucu": "Metnin içeriğiyle ilgili olmayan seçenek hangisidir?",
+      "id": "s08.turkce.u05.k15.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: T.O.8.9)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Karşılaştırma yapmak için en az kaç metne ihtiyaç vardır?",
+      "secenekler": {
+        "a": "Bir",
+        "b": "İki",
+        "c": "Dört"
+      },
+      "dogru": "b",
+      "median_time_s": 15,
+      "ipucu": "Kıyaslama yapabilmek için iki tarafın olması gerekir.",
+      "id": "s08.turkce.u05.k15.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: T.O.8.9)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.turkce.u05.k15",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:35:17.936249+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: T.O.8.9)",
+  "video": null
+}

@@ -1,0 +1,84 @@
+{
+  "ozet": "Konuşmada amaç ve içeriği yönetmek, bir konuyu kime ve niçin anlattığınıza göre hazırlık yapmaktır. Örneğin vatan sevgisini bir huzurevinde anlatırken daha duygusal, okul meclisinde anlatırken daha çözüm odaklı bir dil seçmelisiniz. Temel kavram, dinleyici kitlesinin beklentisi ile konuşmanın temel amacını uyumlu hale getirmektir. Örneğin, arkadaşlarınızla vatanı koruma konusunu tartışırken oyun benzetmeleri kullanmak etkili olabilir. Ancak aynı konuyu resmi bir törende ele alırken daha ciddi ifadeler seçmeniz gerekir. Sık yapılan en büyük yanlış, her ortamda aynı konuşma üslubunu kullanmaya çalışmaktır. Hedef kitlenin yaşını ve ilgisini göz ardı etmek, mesajınızın etkisini azaltacaktır.",
+  "sorular": [
+    {
+      "soru": "Bir öğrenci vatan sevgisi konulu konuşmasında, arkadaşlarına vatanı savunmanın önemini bir spor müsabakasındaki takım ruhuna benzeterek anlatıyor. Bu öğrencinin seçimini nasıl değerlendirirsiniz?",
+      "secenekler": {
+        "a": "Konunun ciddiyetini bozduğu için hatalıdır.",
+        "b": "Dinleyici kitlesinin ilgisini çekecek bir yaklaşım seçmiştir.",
+        "c": "Daha resmi bir dil kullanması gerekirdi."
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Konuşmacının seçimi hedef kitlesinin ilgi alanıyla doğrudan ilişkilidir.",
+      "id": "s08.turkce.u02.k20.orta.1",
+      "kaynak": "YZ taslağı (kazanım: T.K.8.3)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Vatan sevgisi temalı bir konuşma yapacaksınız. Dinleyicileriniz ise ilkokul öğrencileri. Hangi içeriği seçmek konuşmanın amacına en çok hizmet eder?",
+      "secenekler": {
+        "a": "Vatandaşlık haklarını hukuki terimlerle anlatmak.",
+        "b": "Vatan sevgisini sembolize eden kahramanlık hikayelerine yer vermek.",
+        "c": "Ekonomik verilerle vatanın kalkınmasını açıklamak."
+      },
+      "dogru": "b",
+      "median_time_s": 50,
+      "ipucu": "İlkokul seviyesindeki çocuklar somut ve öyküleyici anlatımları daha iyi anlarlar.",
+      "id": "s08.turkce.u02.k20.orta.2",
+      "kaynak": "YZ taslağı (kazanım: T.K.8.3)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir konuşmacı, vatan sevgisi konulu bir konferansta 'Vatan bir bütündür, parçalanamaz' mesajını vermek istiyor. Ancak izleyiciler çok kısa sürede sıkılıyor. Bu durumdaki temel hata nedir?",
+      "secenekler": {
+        "a": "Konunun yeterince önemli olmaması.",
+        "b": "İçeriğin dinleyici kitlesinin beklentisine göre çeşitlendirilmemesi.",
+        "c": "Konuşmacının ses tonunun çok alçak olması."
+      },
+      "dogru": "b",
+      "median_time_s": 40,
+      "ipucu": "İçerik seçimi dinleyicinin dikkat süresi ve seviyesiyle doğrudan bağlantılıdır.",
+      "id": "s08.turkce.u02.k20.orta.3",
+      "kaynak": "YZ taslağı (kazanım: T.K.8.3)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Konuşmasında amaç ve içeriği yönetmek ne demektir?",
+      "secenekler": {
+        "a": "Sadece yüksek sesle konuşmak.",
+        "b": "Konuyu kime ve niçin anlattığına göre düzenlemek.",
+        "c": "Ezberden metin okumak."
+      },
+      "dogru": "b",
+      "median_time_s": 20,
+      "ipucu": "Konuşmanın kime yapıldığı seçiminizi belirler.",
+      "id": "s08.turkce.u02.k20.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: T.K.8.3)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Vatan sevgisi üzerine bir konuşma yaparken aşağıdakilerden hangisi içerik seçimini etkileyen bir faktör değildir?",
+      "secenekler": {
+        "a": "Dinleyici kitlesinin yaş grubu.",
+        "b": "Konuşmanın yapılacağı yer.",
+        "c": "Konuşmacının en sevdiği yemek."
+      },
+      "dogru": "c",
+      "median_time_s": 25,
+      "ipucu": "Kişisel tercihler, sosyal bir konuşmanın içeriğini belirlemez.",
+      "id": "s08.turkce.u02.k20.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: T.K.8.3)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.turkce.u02.k20",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:26:12.987116+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: T.K.8.3)",
+  "video": null
+}

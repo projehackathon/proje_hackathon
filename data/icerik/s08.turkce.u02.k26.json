@@ -1,0 +1,84 @@
+{
+  "ozet": "Vatan sevgisi, bireyin üzerinde doğup büyüdüğü, kültürünü ve hatıralarını taşıdığı topraklara duyduğu bağlılık ve sorumluluk duygusudur. Bu değer, sadece sözde kalmayıp, kişinin yaşadığı çevreyi güzelleştirmesi ve ortak mirasa sahip çıkması ile somutlaşır. Örneğin, bir öğrencinin okul bahçesini temiz tutması veya mahallesindeki bir ağacı koruması, vatan sevgisinin günlük hayattaki küçük ama kıymetli bir yansımasıdır. Vatan sevgisini değerlendirirken yapılan en yaygın hata, bu kavramı yalnızca büyük tarihi zaferlerle sınırlı tutarak, onu günlük sorumluluklarımızdan tamamen kopuk bir kavram olarak görmektir. Oysa vatan, her bir vatandaşın günlük çabalarıyla bugünden yarına inşa edilen ortak bir yuvadır. Dolayısıyla vatan sevgisi, hem geçmişe duyulan saygıyı hem de geleceğe karşı hissedilen yapıcı bir özeni ifade eder.",
+  "sorular": [
+    {
+      "soru": "Bir öğrenci, 'Vatanı sevmek, sadece sınırları korumak değil; o sınırlarda yaşayan insanların mutlu ve huzurlu olması için çabalamaktır.' ifadesini kullanmıştır. Bu öğrencinin vurguladığı temel düşünce aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "a": "Vatan sevgisinin fiziksel sınırlara dayandığı",
+        "b": "Vatan sevgisinin sorumluluk bilinciyle bütünleştiği",
+        "c": "Vatanı korumanın yalnızca askerlik mesleği olduğu"
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Sadece sınırları değil, toplumun refahını da düşünmek neyi ifade eder?",
+      "id": "s08.turkce.u02.k26.orta.1",
+      "kaynak": "YZ taslağı (kazanım: T.Y.8.11)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Aşağıdaki metinlerin hangisinde bir kişinin vatan sevgisini kendi eylemleri üzerinden değerlendirdiği söylenebilir?",
+      "secenekler": {
+        "a": "Tarih kitaplarında atalarımızın vatan için yaptığı büyük fedakarlıklar anlatılır.",
+        "b": "Vatanın dağlarını, denizlerini korumak için her vatandaşın görevi olduğuna inanıyorum.",
+        "c": "Çevremdeki çöpü yerden alırken vatanıma duyduğum saygıyı eyleme döktüğümü hissediyorum."
+      },
+      "dogru": "c",
+      "median_time_s": 50,
+      "ipucu": "Kişinin kendi yaptığı küçük bir eylemin vatan sevgisiyle bağını arayınız.",
+      "id": "s08.turkce.u02.k26.orta.2",
+      "kaynak": "YZ taslağı (kazanım: T.Y.8.11)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir yazar, 'Vatan sevgisi bir ağaç dikmek gibidir; kökleri geçmişe uzanırken, meyveleri geleceğin nesilleri tarafından toplanır.' demiştir. Bu benzetmeye göre vatan sevgisinin değerlendirilmesinde aşağıdakilerden hangisi göz ardı edilmemelidir?",
+      "secenekler": {
+        "a": "Vatan sevgisinin hem geçmişi hem geleceği kapsayan bir süreç olduğu",
+        "b": "Vatan sevgisinin sadece geçmişe odaklanarak korunabileceği",
+        "c": "Geleceğin nesillerinin vatan sevgisinden sorumlu olmadığı"
+      },
+      "dogru": "a",
+      "median_time_s": 55,
+      "ipucu": "Ağacın kökleri geçmişi, meyveleri ise geleceği simgelemektedir.",
+      "id": "s08.turkce.u02.k26.orta.3",
+      "kaynak": "YZ taslağı (kazanım: T.Y.8.11)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Vatan sevgisi kavramı aşağıdakilerden hangisini en iyi tanımlar?",
+      "secenekler": {
+        "a": "Bireyin yaşadığı topraklara ve topluma duyduğu bağlılık duygusu",
+        "b": "Dünyanın her yerinde eşit şekilde yaşama isteği",
+        "c": "Yalnızca uzak ülkeleri merak etme duygusu"
+      },
+      "dogru": "a",
+      "median_time_s": 20,
+      "ipucu": "Vatan, üzerinde yaşadığımız ve bağlılık hissettiğimiz yerdir.",
+      "id": "s08.turkce.u02.k26.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: T.Y.8.11)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Aşağıdakilerden hangisi vatan sevgisini ifade eden olumlu bir davranış örneğidir?",
+      "secenekler": {
+        "a": "Parklardaki banklara zarar vermek",
+        "b": "Okulunu ve çevresini temiz tutmak",
+        "c": "Ortak kullanım alanlarını önemsememek"
+      },
+      "dogru": "b",
+      "median_time_s": 20,
+      "ipucu": "Vatan sevgisi, bulunduğumuz ortamı korumayı gerektirir.",
+      "id": "s08.turkce.u02.k26.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: T.Y.8.11)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.turkce.u02.k26",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:27:04.664137+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: T.Y.8.11)",
+  "video": null
+}

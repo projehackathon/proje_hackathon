@@ -1,0 +1,84 @@
+{
+  "ozet": "Dinlediğinin veya izlediğinin yüzey anlamını belirlemek, bir içeriğin doğrudan ve açıkça ifade ettiği temel mesajı anlamaktır. Bu beceri, anlatıcının hiç dolaylama yapmadan, kelimelerin sözlük anlamlarına bağlı kalarak bize aktardığı bilgiyi yakalamamızı sağlar. Örneğin, bir belgeselde 'Arılar kovanlarında ballarını saklar.' cümlesi duyulduğunda, yüzey anlamı sadece arıların balı nerede depoladığının bilgisidir. Birçok öğrenci, burada bir mecaz veya derin bir felsefi mesaj arayarak metnin açık ve net olan ilk katmanını gözden kaçırır. Oysa yüzey anlam, bir metni analiz etmeden önce atılması gereken ilk ve en temel adımdır. Doğru bir analiz yapmak için önce bu görünen kısmın netleşmesi gerekir. Böylece metnin verdiği temel haberi eksiksiz kavramış oluruz.",
+  "sorular": [
+    {
+      "soru": "Bir çocuk programında 'Hava sıcak olduğu için parktaki çiçekler boyunlarını büktü.' ifadesi kullanılıyor. Bu ifadenin yüzey anlamı nedir?",
+      "secenekler": {
+        "a": "Çiçeklerin hüzünlü ve mutsuz olduğu",
+        "b": "Çiçeklerin susuzluktan dolayı aşağı doğru eğildiği",
+        "c": "Parktaki çiçeklerin başka bir yere taşındığı"
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Cümledeki fiziksel durumu, yani çiçeğin somut biçimini düşünün.",
+      "id": "s08.turkce.u05.k02.orta.1",
+      "kaynak": "YZ taslağı (kazanım: T.D.8.5)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Haber metninde 'Okulumuzun bahçesine bu hafta yirmi adet fidan dikilecek.' cümlesi yer alıyor. Bu cümlede verilen temel bilgi hangisidir?",
+      "secenekler": {
+        "a": "Okul bahçesinin genişletileceği",
+        "b": "Öğrencilere doğa sevgisi aşılanacağı",
+        "c": "Okul alanına belirli sayıda ağaç fidesi yerleştirileceği"
+      },
+      "dogru": "c",
+      "median_time_s": 40,
+      "ipucu": "Cümledeki eylemin ve nesnenin doğrudan gerçekleşme biçimine odaklanın.",
+      "id": "s08.turkce.u05.k02.orta.2",
+      "kaynak": "YZ taslağı (kazanım: T.D.8.5)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir animasyon filminde karakter 'Kapı kilitli olduğu için içeri giremiyorum.' diyor. Bu karakterin yaşadığı durumun yüzey anlamı nedir?",
+      "secenekler": {
+        "a": "Erişiminin fiziksel bir engel sebebiyle kısıtlanması",
+        "b": "İçeri girmek istemediği için bahane üretmesi",
+        "c": "Anahtarını kaybettiği için üzgün olması"
+      },
+      "dogru": "a",
+      "median_time_s": 50,
+      "ipucu": "Karakterin niyetini değil, sadece cümlede belirtilen durumu dikkate alın.",
+      "id": "s08.turkce.u05.k02.orta.3",
+      "kaynak": "YZ taslağı (kazanım: T.D.8.5)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Dinlediğimiz bir konuşmada 'Bugün hava çok yağmurlu.' denildiğinde yüzey anlamı nedir?",
+      "secenekler": {
+        "a": "Dışarıda yağışlı bir hava olduğu",
+        "b": "Yağmurun çok faydalı olduğu",
+        "c": "Havanın yarın değişeceği"
+      },
+      "dogru": "a",
+      "median_time_s": 20,
+      "ipucu": "Cümle doğrudan hava durumu hakkında ne söylüyor?",
+      "id": "s08.turkce.u05.k02.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: T.D.8.5)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Bir yemek tarifinde 'Önce soğanları ince ince doğrayın.' deniliyor. Bu ifadenin yüzey anlamı nedir?",
+      "secenekler": {
+        "a": "Soğanların lezzetini artırmak gerektiği",
+        "b": "Soğanların küçük parçalara bölünmesi işlemi",
+        "c": "Soğan doğramanın zor bir iş olduğu"
+      },
+      "dogru": "b",
+      "median_time_s": 25,
+      "ipucu": "Buradaki temel eylem nedir?",
+      "id": "s08.turkce.u05.k02.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: T.D.8.5)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.turkce.u05.k02",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:34:12.580130+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: T.D.8.5)",
+  "video": null
+}

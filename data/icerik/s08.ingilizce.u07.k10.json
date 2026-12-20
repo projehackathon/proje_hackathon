@@ -1,0 +1,84 @@
+{
+  "ozet": "Doğada yaşam ve küresel sorunlar, gezegenimizin dengesini korumak için anlamamız gereken kritik konulardır. Bu ünite, sel, deprem ve kuraklık gibi doğal afetlerin hem insanlar hem de hayvanlar üzerindeki yıkıcı etkilerini ele alır. Örneğin, ormansızlaşma sadece ağaçları değil, pek çok hayvan türünün yuvasını da yok eder. Doğal afetlerin çevreye verdiği zararı anlamak, bilinçli bireyler olmamıza yardımcı olur. Ancak öğrenciler bazen tüm bu felaketleri sadece insan kaynaklı sanarak, doğal süreçlerin etkisini göz ardı edebiliyorlar. Oysa bazı afetler doğanın kendi döngüsünün bir parçasıdır ve biz bu etkileri en aza indirmeyi öğrenmeliyiz. Doğayı korumak için küçük adımlar atmak, küresel sorunlara karşı en etkili yöntemimizdir.",
+  "sorular": [
+    {
+      "soru": "Ali bir haber metninde: 'The rapid melting of glaciers leads to rising sea levels, which puts coastal habitats at risk.' cümlesini okumuştur. Bu cümlede altı çizili ifade yerine aşağıdakilerden hangisi gelirse anlam bozulmaz?",
+      "secenekler": {
+        "a": "Urbanization",
+        "b": "Global warming",
+        "c": "Reforestation"
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Buzulların erimesi ve deniz seviyesinin yükselmesi hangi küresel soruna işaret eder?",
+      "id": "s08.ingilizce.u07.k10.orta.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.7.V1)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir doğal afet sonrası bir hayvan sığınağının 'Thousands of animals lost their shelters because of the extreme flood.' dediğini görüyoruz. Bu durumda aşağıdakilerden hangisi yapılması gereken öncelikli bir yardım çalışması olmalıdır?",
+      "secenekler": {
+        "a": "Providing food and temporary living spaces",
+        "b": "Starting a new industrial construction project",
+        "c": "Increasing the amount of water consumption"
+      },
+      "dogru": "a",
+      "median_time_s": 50,
+      "ipucu": "Sel felaketi hayvanların yuvalarını yok ettiyse, onların temel ihtiyaçlarını karşılamalıyız.",
+      "id": "s08.ingilizce.u07.k10.orta.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.7.V1)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Ayşe günlüğüne şunu yazmıştır: 'Humans cut down too many trees every year, which damages the air quality and destroys homes for many species.' Ayşe'nin bu ifadesine göre aşağıdakilerden hangisi en uygun çıkarımdır?",
+      "secenekler": {
+        "a": "Human activities are beneficial for wildlife",
+        "b": "Deforestation is a serious threat to nature",
+        "c": "The air quality is improving due to these actions"
+      },
+      "dogru": "b",
+      "median_time_s": 40,
+      "ipucu": "Ağaçların kesilmesinin (deforestation) çevreye verdiği zarara odaklanın.",
+      "id": "s08.ingilizce.u07.k10.orta.3",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.7.V1)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Hangisi bir doğal afet türüdür?",
+      "secenekler": {
+        "a": "Recycling",
+        "b": "Earthquake",
+        "c": "Protection"
+      },
+      "dogru": "b",
+      "median_time_s": 20,
+      "ipucu": "Yerin sallanması ile oluşan felaketi hatırlayın.",
+      "id": "s08.ingilizce.u07.k10.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.7.V1)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "'Endangered species' ifadesi ne anlama gelir?",
+      "secenekler": {
+        "a": "Nesli tükenme tehlikesi olan hayvanlar",
+        "b": "Evcil olan hayvanlar",
+        "c": "Doğada en çok bulunan hayvanlar"
+      },
+      "dogru": "a",
+      "median_time_s": 25,
+      "ipucu": "Endangered kelimesi 'tehlike altında' demektir.",
+      "id": "s08.ingilizce.u07.k10.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.7.V1)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.ingilizce.u07.k10",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:07:03.852802+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: ENG.8.7.V1)",
+  "video": null
+}

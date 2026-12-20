@@ -1,0 +1,84 @@
+{
+  "ozet": "Konuşmalarımızı zenginleştirmek, kendimizi daha etkileyici ve anlaşılır bir şekilde ifade etmemizi sağlar. Kelime hazinemizi geliştirmek için farklı bağlamlarda özgün sözcükler ve deyimler kullanmak, vatan sevgisi gibi duyguları karşı tarafa daha güçlü hissettirir. Örneğin, bir konuşmada sadece güzel demek yerine, büyüleyici, eşsiz veya ihtişamlı gibi nitelemeler seçmek anlatımı güçlendirir. Çok sık yapılan bir yanlış ise aynı kelimeleri tekrar tekrar kullanarak anlatımı tekdüze hale getirmektir. Zengin bir söz varlığı, dinleyicinin dikkatini sürekli canlı tutarak mesajın derinliğini artırır. Okuduğumuz kitaplardan edindiğimiz yeni kelimeleri günlük konuşmalarımıza dahil etmek, ifade becerimizi en üst seviyeye taşıyacaktır.",
+  "sorular": [
+    {
+      "soru": "Bir arkadaşınız vatanın güzelliklerini anlatırken sadece 'buralar çok iyi' ifadesini kullanıyorsa, konuşmasını daha etkileyici kılmak için hangi değişikliği yapması daha uygun olur?",
+      "secenekler": {
+        "a": "Daha kısa cümleler kurmaya özen göstermelidir.",
+        "b": "Betimleyici sıfatlar ve duyguları yansıtan özgün ifadeler seçmelidir.",
+        "c": "Sürekli aynı cümle yapısını tekrar ederek vurgu yapmalıdır."
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Sözcüklerin zihnimizde bıraktığı imgeleri canlandırmaya çalışın.",
+      "id": "s08.turkce.u02.k22.orta.1",
+      "kaynak": "YZ taslağı (kazanım: T.K.8.21)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Vatan sevgisini anlatan bir sunumda, 'Vatanımız uğruna herkes büyük çaba gösterdi' cümlesi yerine 'Vatanımız uğruna herkes cansiperane bir gayretle mücadele etti' cümlesinin tercih edilmesi konuşmaya ne katar?",
+      "secenekler": {
+        "a": "Anlatımın duygusal derinliğini ve ciddiyetini artırır.",
+        "b": "Cümlenin çok daha hızlı anlaşılmasını sağlar.",
+        "c": "Cümlenin mantıksal değerini azaltır."
+      },
+      "dogru": "a",
+      "median_time_s": 50,
+      "ipucu": "Cümledeki sıfatların ve zarfların yarattığı etkiye odaklanın.",
+      "id": "s08.turkce.u02.k22.orta.2",
+      "kaynak": "YZ taslağı (kazanım: T.K.8.21)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Söz varlığını zenginleştirmek isteyen bir öğrenci hangi yolu izlemelidir?",
+      "secenekler": {
+        "a": "Günlük konuşmada sadece en çok bilinen kelimeleri kullanmalıdır.",
+        "b": "Kitaplardan öğrendiği yeni ve yerinde kelimeleri, doğru bağlamlarda kullanmaya çalışmalıdır.",
+        "c": "Duygularını ifade ederken yabancı dildeki kelimelere ağırlık vermelidir."
+      },
+      "dogru": "b",
+      "median_time_s": 40,
+      "ipucu": "Kelime hazinesini artırmanın en iyi yolu, öğrenilen kelimeyi pratiğe dökmektir.",
+      "id": "s08.turkce.u02.k22.orta.3",
+      "kaynak": "YZ taslağı (kazanım: T.K.8.21)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Konuşmamızı zenginleştirmek için en etkili yol nedir?",
+      "secenekler": {
+        "a": "Kısa ve basit cümleler kurmak.",
+        "b": "Yeni öğrendiğimiz kelimeleri yerinde ve doğru kullanmak.",
+        "c": "Konuşurken sürekli aynı kelimeleri tekrar etmek."
+      },
+      "dogru": "b",
+      "median_time_s": 20,
+      "ipucu": "Zenginlik, kelime çeşitliliği ile ilgilidir.",
+      "id": "s08.turkce.u02.k22.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: T.K.8.21)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Aşağıdaki cümlelerden hangisi 'söz varlığını zengin kullanma' ilkesine daha uygundur?",
+      "secenekler": {
+        "a": "Yurdumuz çok güzel bir yerdir.",
+        "b": "Topraklarımız tarih kokan, eşsiz bir güzelliğe sahiptir.",
+        "c": "Vatanımız çok iyi bir ülkedir."
+      },
+      "dogru": "b",
+      "median_time_s": 25,
+      "ipucu": "Hangi seçenek daha tasvir edici ve zengin sözcükler barındırıyor?",
+      "id": "s08.turkce.u02.k22.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: T.K.8.21)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.turkce.u02.k22",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:26:17.244049+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: T.K.8.21)",
+  "video": null
+}

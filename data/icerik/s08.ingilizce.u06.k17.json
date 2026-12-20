@@ -1,0 +1,84 @@
+{
+  "ozet": "Dünya üzerindeki farklı kültürler, kendilerine özgü yemek pişirme teknikleri ve beslenme alışkanlıkları ile tanınırlar. Bir mutfak kültürü, toplumun coğrafyası ve gelenekleri tarafından şekillendirilen tariflerden oluşur. Örneğin, Uzak Doğu mutfağında buharda pişirme ve hızlı kızartma teknikleri çok yaygındır. Bu durum, malzemelerin tazeliğini ve vitamin değerini korumasına yardımcı olur. İtalyan mutfağında ise hamur işleri ve taze otlar ön plandadır. Öğrencilerin bu konuda yazarken yaptığı en büyük yanlış, her kültürün yemek anlayışını aynı teknikle tanımlamaya çalışmaktır. Oysa her toplumun damak tadı ve pişirme yöntemi kendine özgüdür.",
+  "sorular": [
+    {
+      "soru": "Ayşe, Japon mutfağını tanıtırken 'Onlar genellikle buharda pişirme tekniğini kullanırlar çünkü malzemelerin özünü korumayı severler.' diye yazmıştır. Buna göre Japon mutfağı için aşağıdakilerden hangisi söylenebilir?",
+      "secenekler": {
+        "a": "Pişirme tekniklerinde besinlerin doğallığına önem verirler.",
+        "b": "Tüm yemeklerini ağır yağlarda kızartarak yaparlar.",
+        "c": "Sadece baharatlı ve acı tatları tercih ederler."
+      },
+      "dogru": "a",
+      "median_time_s": 45,
+      "ipucu": "Metindeki 'malzemelerin özünü koruma' ifadesine odaklanın.",
+      "id": "s08.ingilizce.u06.k17.orta.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.6.W6)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir arkadaşınız 'İtalyan mutfağında makarna ve pizza temel yiyeceklerdir; ancak pişirme tarzları bölgeden bölgeye değişir.' demiştir. Bu yorumu kanıtlamak için nasıl bir ekleme yapılmalıdır?",
+      "secenekler": {
+        "a": "Tüm dünyada herkes sadece İtalyan yemeklerini sever.",
+        "b": "Kuzeyde daha çok krema kullanılırken güneyde taze domates ve zeytinyağı öne çıkar.",
+        "c": "Hamur işleri sadece kahvaltıda tüketilmelidir."
+      },
+      "dogru": "b",
+      "median_time_s": 50,
+      "ipucu": "Bölgesel farklılıkları açıklayan seçenek hangisidir?",
+      "id": "s08.ingilizce.u06.k17.orta.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.6.W6)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Dünya mutfaklarını karşılaştıran bir yazı yazarken hangi bilgi akışı en doğru yöntemdir?",
+      "secenekler": {
+        "a": "Sadece kendi sevdiğiniz yemekleri listeleyerek yazmak.",
+        "b": "Tüm dünya mutfaklarının birbirinin aynısı olduğunu iddia etmek.",
+        "c": "Farklı ülkelerin pişirme tekniklerini belirleyip örnek yemeklerle desteklemek."
+      },
+      "dogru": "c",
+      "median_time_s": 40,
+      "ipucu": "Etkili bir yazı yazmak için genelden özele nasıl gidilir?",
+      "id": "s08.ingilizce.u06.k17.orta.3",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.6.W6)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Yemek kültürü nedir?",
+      "secenekler": {
+        "a": "Bir toplumun yemek pişirme teknikleri ve alışkanlıklarıdır.",
+        "b": "Sadece restoranda yenen pahalı yemeklerdir.",
+        "c": "Dünyadaki tek tip pişirme yöntemi demektir."
+      },
+      "dogru": "a",
+      "median_time_s": 20,
+      "ipucu": "Tanım, toplumun yeme alışkanlıklarını kapsamalıdır.",
+      "id": "s08.ingilizce.u06.k17.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.6.W6)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Aşağıdakilerden hangisi bir pişirme tekniği örneğidir?",
+      "secenekler": {
+        "a": "Çatal ve bıçak kullanımı.",
+        "b": "Buharda pişirme yöntemi.",
+        "c": "Yemekleri buzdolabında saklama."
+      },
+      "dogru": "b",
+      "median_time_s": 20,
+      "ipucu": "Hangi seçenek yemeğin ısıl işlem görme biçimini ifade eder?",
+      "id": "s08.ingilizce.u06.k17.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.6.W6)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.ingilizce.u06.k17",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:05:12.563940+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: ENG.8.6.W6)",
+  "video": null
+}

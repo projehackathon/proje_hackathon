@@ -1,0 +1,84 @@
+{
+  "ozet": "Okuduğumuz bir metinde ilk defa karşılaştığımız veya anlamını tam olarak bilmediğimiz kelimelerin ne anlama geldiğini tahmin etmek, okuduğumuzu anlamanın en önemli adımlarından biridir. Bu süreci işletmek için kelimenin geçtiği cümlenin tamamına bakmalı, öncesindeki ve sonrasındaki ipucu kelimeleri incelemeliyiz. Örneğin 'Odanın kasvetli havası bizi biraz hüzünlendirdi' cümlesindeki kasvetli sözcüğünü anlamıyorsak, cümlenin devamındaki 'hüzünlendirdi' ifadesinden yola çıkarak onun olumsuz veya üzücü bir durum olduğunu tahmin edebiliriz. Sık yapılan en büyük yanlış ise hiç vakit kaybetmeden hemen sözlüğe başvurmaktır; oysa metin içindeki bağlam, anlamı keşfetmeniz için size yeterli anahtarı sunar.",
+  "sorular": [
+    {
+      "soru": "Yazar, eserinde insanların bencillikten uzaklaşarak dayanışma içine girmesi gerektiğini savunan 'didaktik' bir üslup benimsemiştir. Cümledeki 'didaktik' kelimesinin anlamı bağlamdan hareketle aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "a": "Öğretici ve bilgi verici",
+        "b": "Eleştirel ve sert",
+        "c": "Duygusal ve öznel"
+      },
+      "dogru": "a",
+      "median_time_s": 45,
+      "ipucu": "Metinde insanların bir şeyler yapması gerektiği savunulduğuna göre bir öğretme amacı vardır.",
+      "id": "s08.turkce.u06.k09.orta.1",
+      "kaynak": "YZ taslağı (kazanım: T.O.8.4)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Tarihi araştırmalarda pek çok kaynağı 'tevsik' eden yazar, verdiği bilgilerin doğruluğundan emin olmak için günlerce kütüphanelerde çalıştı. Altı çizili sözcüğün cümleye kattığı anlam hangisidir?",
+      "secenekler": {
+        "a": "Reddetmek",
+        "b": "Belgelemek",
+        "c": "Değiştirmek"
+      },
+      "dogru": "b",
+      "median_time_s": 40,
+      "ipucu": "Bilgilerin doğruluğundan emin olmak için ne yapılması gerekir?",
+      "id": "s08.turkce.u06.k09.orta.2",
+      "kaynak": "YZ taslağı (kazanım: T.O.8.4)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Şehirdeki binaların modern görüntüsü, dar sokakların 'kadim' dokusuyla birleşince ortaya ilginç bir tezat çıktı. Bu cümlede altı çizili sözcükle anlatılmak istenen nedir?",
+      "secenekler": {
+        "a": "Çok yeni ve şık",
+        "b": "Bakımsız ve eski",
+        "c": "Çok eski ve köklü"
+      },
+      "dogru": "c",
+      "median_time_s": 35,
+      "ipucu": "Modern binaların zıttı (tezadı) olan bir kavramı arıyoruz.",
+      "id": "s08.turkce.u06.k09.orta.3",
+      "kaynak": "YZ taslağı (kazanım: T.O.8.4)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Ali, arkadaşının anlattığı olay karşısında 'hayret' içinde kalmıştı. Cümledeki hayret kelimesinin anlamı hangisidir?",
+      "secenekler": {
+        "a": "Şaşkınlık",
+        "b": "Mutluluk",
+        "c": "Korku"
+      },
+      "dogru": "a",
+      "median_time_s": 20,
+      "ipucu": "Bir olay karşısında gözlerin fal taşı gibi açılması hangi durumdur?",
+      "id": "s08.turkce.u06.k09.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: T.O.8.4)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Okuduğumuz öyküde kahraman, zorluklar karşısında 'metanetini' koruyarak dimdik durdu. Altı çizili kelime neyi ifade eder?",
+      "secenekler": {
+        "a": "Sabır ve dayanıklılık",
+        "b": "Öfke ve kızgınlık",
+        "c": "Hızlı karar verme"
+      },
+      "dogru": "a",
+      "median_time_s": 25,
+      "ipucu": "Zorluklar karşısında dimdik durmak hangi kişisel özelliği gerektirir?",
+      "id": "s08.turkce.u06.k09.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: T.O.8.4)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.turkce.u06.k09",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:38:12.809738+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: T.O.8.4)",
+  "video": null
+}

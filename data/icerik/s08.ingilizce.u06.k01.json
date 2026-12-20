@@ -1,0 +1,84 @@
+{
+  "ozet": "Farklı kültürler, yemek yeme alışkanlıkları ve mutfak teknikleri bakımından dünyamızı eşsiz kılan zenginliklerdir. Bir kültürü anlamak için insanların temel beslenme biçimlerini incelemek harika bir başlangıçtır; örneğin Japon mutfağında deniz ürünleri ve pirinç ön plandayken, İtalyan mutfağında makarna ve hamur işleri temeldir. Dinleme aktivitelerine hazırlanırken, konuyla ilgili görsellere göz atmak ve mutfak kültürleriyle ilgili temel kelimeleri önceden hatırlamak süreci kolaylaştırır. Yemek hazırlama süreçlerini izlemeden önce o bölgeye ait temel malzemeleri tahmin etmek zihinsel bir hazırlıktır. Sık yapılan bir yanlış ise, sadece kendi damak tadımıza göre yemekleri yargılamak ve farklı pişirme tekniklerini denemeden önyargılı yaklaşmaktır. Dünyadaki çeşitli lezzetleri keşfetmek, farklı kültürlere karşı saygılı ve anlayışlı olmayı sağlar.",
+  "sorular": [
+    {
+      "soru": "Ayşe, bir yemek programında İtalyan mutfağı hakkında konuşan şefi dinlemeden önce nelere dikkat etmelidir?",
+      "secenekler": {
+        "a": "Sadece videonun sonundaki tarife odaklanmalıdır.",
+        "b": "İtalyan mutfağının temel malzemeleri olan domates, peynir ve hamur işiyle ilgili kelimeleri gözden geçirmelidir.",
+        "c": "Kendi bildiği en iyi Türk yemeğini hazırlayıp videoyu kapatmalıdır."
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Dinleme öncesi hazırlık, konuya dair kavramları tanımayı içerir.",
+      "id": "s08.ingilizce.u06.k01.orta.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.6.L1)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Farklı ülkelerin yemek kültürlerini anlatan bir belgeseli izlemeden önce 'farklı pişirme teknikleri' üzerine düşünmek neden önemlidir?",
+      "secenekler": {
+        "a": "Kızartma ve buğulama gibi tekniklerin farklı kültürlerdeki yerini önceden kestirmek anlamayı kolaylaştırır.",
+        "b": "Dünyadaki tüm yemeklerin tadının aynı olduğunu anlamak için.",
+        "c": "Sadece evde en kolay pişen yemeği seçmek için."
+      },
+      "dogru": "a",
+      "median_time_s": 50,
+      "ipucu": "Hazırlık süreci, dinleyeceğiniz içeriğin kapsamını önceden belirlemenizi sağlar.",
+      "id": "s08.ingilizce.u06.k01.orta.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.6.L1)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir arkadaşınız Japon mutfağındaki çiğ balık tüketimini garipsediğini söylüyor. Ona en uygun yaklaşım ne olmalıdır?",
+      "secenekler": {
+        "a": "Kendi yemek kültürümüzün en iyisi olduğunu savunmak.",
+        "b": "Arkadaşınızı yanlış olduğu konusunda uyarmak.",
+        "c": "Dünyada farklı coğrafyaların, kaynaklarına göre farklı pişirme tercihlerinin olabileceğini açıklamak."
+      },
+      "dogru": "c",
+      "median_time_s": 40,
+      "ipucu": "Farklı kültürlere karşı hoşgörülü olmak, küresel yemek kültürünü anlamanın anahtarıdır.",
+      "id": "s08.ingilizce.u06.k01.orta.3",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.6.L1)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Bir yemek kültürünü dinlemeye veya izlemeye başlamadan önce ne yapılması önerilir?",
+      "secenekler": {
+        "a": "Hemen uyuyup videoyu izlememek.",
+        "b": "Konuyla ilgili görsellere ve kelimelere göz atarak zihinsel hazırlık yapmak.",
+        "c": "Sadece videodaki kişilerin kıyafetlerini eleştirmek."
+      },
+      "dogru": "b",
+      "median_time_s": 25,
+      "ipucu": "Hazırlık süreci, öğrenme kapasitesini artırır.",
+      "id": "s08.ingilizce.u06.k01.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.6.L1)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Aşağıdakilerden hangisi bir kültürün mutfak alışkanlıkları hakkında fikir verir?",
+      "secenekler": {
+        "a": "O ülkenin kullandığı temel malzemeler ve pişirme yöntemleri.",
+        "b": "O ülkenin en ünlü turistlik yerlerinin listesi.",
+        "c": "O ülkenin başkentinin ismi."
+      },
+      "dogru": "a",
+      "median_time_s": 20,
+      "ipucu": "Mutfak kültürü, sofrada ne yendiği ve nasıl pişirildiği ile ilgilidir.",
+      "id": "s08.ingilizce.u06.k01.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.6.L1)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.ingilizce.u06.k01",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:03:17.401027+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: ENG.8.6.L1)",
+  "video": null
+}

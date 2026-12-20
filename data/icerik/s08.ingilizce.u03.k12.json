@@ -1,0 +1,84 @@
+{
+  "ozet": "Kişisel yaşam ve esenlik konusu, dijital alışkanlıklarımızın ve tercihlerimizin genel sağlığımızı nasıl etkilediğini inceler. Cep telefonlarını bilinçli kullanmak, uyku düzenimiz ve sosyal ilişkilerimiz açısından oldukça önemlidir. Örneğin, yatmadan önce ekran süresini azaltmak uyku kalitesini artırarak ertesi gün daha enerjik olmamızı sağlar. Ancak birçok öğrenci, sosyal medyada vakit geçirirken zamanın nasıl geçtiğini fark etmeyerek derslerine ayırdığı vakti kısıtlar. Film veya görsel sanat tercihlerimiz ise sadece eğlence değil, aynı zamanda kendimizi ifade etme biçimimizdir. Sağlıklı bir yaşam dengesi için dijital araçlarla gerçek hayat arasındaki sınırı korumak temel amaçtır.",
+  "sorular": [
+    {
+      "soru": "Ayşe, her gece uyumadan hemen önce bir saat boyunca telefonunda sosyal medya akışını takip ediyor ve sabahları kendini çok yorgun hissediyor. Ayşe'nin yaşadığı bu sorunu çözmek için en etkili yol hangisidir?",
+      "secenekler": {
+        "a": "Daha fazla mobil oyun indirerek zihnini dağıtmalıdır.",
+        "b": "Uyku saatinden önce dijital cihaz kullanımını bırakıp kitap okumalıdır.",
+        "c": "Sosyal medyadaki paylaşımları daha hızlı takip ederek süreyi kısaltmalıdır."
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Dijital cihazların mavi ışığı uyku kalitesini etkiler.",
+      "id": "s08.ingilizce.u03.k12.orta.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.3.W1)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir arkadaşınızın gün boyu sürekli telefonla ilgilenmesi ve yüz yüze sohbet ederken bile ekrana bakması sizde hangi duyguyu uyandırır ve bu durum sosyal hayatı nasıl etkiler?",
+      "secenekler": {
+        "a": "Dışlanmış hissettirir ve aradaki iletişimi zayıflatır.",
+        "b": "Modern bir iletişim yöntemi olduğu için oldukça memnun eder.",
+        "c": "Sohbetin kalitesini artırdığı için tercih edilmelidir."
+      },
+      "dogru": "a",
+      "median_time_s": 40,
+      "ipucu": "Sosyal yaşamda göz teması ve ilgi çok önemlidir.",
+      "id": "s08.ingilizce.u03.k12.orta.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.3.W1)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Film tercihlerinde aksiyon filmleri yerine belgesel veya sanat filmlerini seçen birinin, bu tercihi ile kişisel esenliği arasında nasıl bir bağ kurulabilir?",
+      "secenekler": {
+        "a": "Daha az heyecan verici olduğu için sadece akademik başarıyı hedefler.",
+        "b": "Zihinsel gelişimi destekleyen içerikler seçerek ruh sağlığını korumaya çalışır.",
+        "c": "Sosyal medyada popüler olan içeriklerden uzak durarak yalnızlaşır."
+      },
+      "dogru": "b",
+      "median_time_s": 50,
+      "ipucu": "Seçilen içeriklerin zihin üzerindeki etkisi önemlidir.",
+      "id": "s08.ingilizce.u03.k12.orta.3",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.3.W1)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Aşağıdakilerden hangisi sağlıklı bir sosyal yaşam için daha uygun bir davranış örneğidir?",
+      "secenekler": {
+        "a": "Arkadaşlarla buluşunca telefonu tamamen çantaya koymak.",
+        "b": "Yemek yerken sürekli internetten video izlemek.",
+        "c": "Ders çalışırken gelen tüm bildirimlere anında cevap vermek."
+      },
+      "dogru": "a",
+      "median_time_s": 20,
+      "ipucu": "Gerçek hayattaki insanlar ekrandakilerden daha önceliklidir.",
+      "id": "s08.ingilizce.u03.k12.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.3.W1)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Cep telefonlarının aşırı kullanımının fiziksel sağlığımız üzerinde yarattığı en yaygın sorun hangisidir?",
+      "secenekler": {
+        "a": "Daha fazla kitap okuma isteği.",
+        "b": "Hareketsiz kalmaya bağlı duruş bozuklukları veya göz yorgunluğu.",
+        "c": "Fiziksel enerjinin sürekli artması."
+      },
+      "dogru": "b",
+      "median_time_s": 25,
+      "ipucu": "Uzun süre ekrana bakmak ve hareketsiz kalmak vücudu yorar.",
+      "id": "s08.ingilizce.u03.k12.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.3.W1)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.ingilizce.u03.k12",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T01:57:09.696322+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: ENG.8.3.W1)",
+  "video": null
+}

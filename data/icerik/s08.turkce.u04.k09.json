@@ -1,0 +1,84 @@
+{
+  "ozet": "Öyküleyici metinler; olay örgüsü, kişiler, mekan ve zaman gibi temel unsurların bir araya gelmesiyle oluşur. Olay örgüsü metnin belkemiğini oluştururken, kişiler bu olayları yaşayan kahramanlardır. Örneğin; 'Ahmet, sınav stresini yenmek için hafta sonu kütüphaneye gitti' cümlesinde Ahmet kişi, sınav stresi neden, kütüphane mekan, hafta sonu ise zamandır. Bir öykü çözümlemesi yaparken sadece olayları sıralamak yeterli değildir. Yapılan en büyük yanlış, hikaye unsurlarını birbirinden bağımsız düşünmektir. Oysa her unsur olay örgüsünü doğrudan etkiler ve metnin anlam bütünlüğünü sağlar. İyi bir okuyucu, bu unsurları birleştirerek metnin ana fikrine kolayca ulaşabilir.",
+  "sorular": [
+    {
+      "soru": "Bir öyküde olay örgüsünü belirlerken 'çatışma' unsuruna odaklanan bir öğrenci, aşağıdaki sorulardan hangisini sormuş olabilir?",
+      "secenekler": {
+        "a": "Karakter hangi kütüphanede vakit geçiriyor?",
+        "b": "Karakterin isteğine engel olan durum nedir?",
+        "c": "Olaylar hangi mevsimde yaşanıyor?"
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Çatışma, karakterin hedefine ulaşmasını zorlaştıran engeldir.",
+      "id": "s08.turkce.u04.k09.orta.1",
+      "kaynak": "YZ taslağı (kazanım: T.D.8.11)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir metinde mekan tasviri, karakterin duygusal durumuyla ilişkilendiriliyorsa buna ne ad verilir? Ayşe, evdeki eşyaların dağınıklığına bakarak kendini daha huzursuz hissetti.",
+      "secenekler": {
+        "a": "Kişileştirme",
+        "b": "Mekan ve ruh hali uyumu",
+        "c": "Zaman atlaması"
+      },
+      "dogru": "b",
+      "median_time_s": 50,
+      "ipucu": "Çevredeki unsurlar karakterin iç dünyasını yansıtır.",
+      "id": "s08.turkce.u04.k09.orta.2",
+      "kaynak": "YZ taslağı (kazanım: T.D.8.11)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir hikayede anlatıcının 'gözlemci' olması, okuyucunun hangi bilgiye ulaşmasını zorlaştırır?",
+      "secenekler": {
+        "a": "Karakterin sadece dış görünüşüne",
+        "b": "Karakterin iç dünyasına ve düşüncelerine",
+        "c": "Olayın yaşandığı mekana"
+      },
+      "dogru": "b",
+      "median_time_s": 40,
+      "ipucu": "Gözlemci bakış açısı sadece kameranın gördüklerini anlatır.",
+      "id": "s08.turkce.u04.k09.orta.3",
+      "kaynak": "YZ taslağı (kazanım: T.D.8.11)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Bir öyküde olayların gerçekleştiği çevreye ne ad verilir?",
+      "secenekler": {
+        "a": "Mekan",
+        "b": "Kişi",
+        "c": "Diyalog"
+      },
+      "dogru": "a",
+      "median_time_s": 20,
+      "ipucu": "Olayın geçtiği yer.",
+      "id": "s08.turkce.u04.k09.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: T.D.8.11)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Hikayede olayları gerçekleştiren varlıklara ne denir?",
+      "secenekler": {
+        "a": "Zaman",
+        "b": "Kişiler",
+        "c": "Sonuç"
+      },
+      "dogru": "b",
+      "median_time_s": 15,
+      "ipucu": "Metnin başrolündeki canlılar.",
+      "id": "s08.turkce.u04.k09.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: T.D.8.11)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.turkce.u04.k09",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:31:16.647488+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: T.D.8.11)",
+  "video": null
+}

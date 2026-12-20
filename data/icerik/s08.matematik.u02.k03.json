@@ -1,0 +1,84 @@
+{
+  "ozet": "Dik koordinat sisteminde iki doğrusal fonksiyonun grafikleri, birbirine göre farklı konumlar alabilir. Eğer iki doğrunun eğimleri aynıysa bu doğrular birbirine paraleldir ve asla kesişmezler. Eğer eğimleri birbirinden farklıysa, bu doğrular düzlemde mutlaka tek bir noktada kesişirler. Örneğin; y=2x+1 ve y=2x-3 fonksiyonlarının eğimleri 2 olduğu için grafikleri paraleldir. Diğer yandan y=x ve y=2x doğruları farklı eğime sahip oldukları için bir noktada kesişirler. Öğrencilerin sık yaptığı bir hata, sadece y-eksenini kestikleri noktaya bakarak doğruların paralel olup olmadığına karar vermektir. Oysa doğruların paralel olması için sadece eğimlerinin eşit olması yeterlidir.",
+  "sorular": [
+    {
+      "soru": "Bir park bahçıvanı iki farklı çiçek tarhını düzenlemektedir. Birinci tarhın kenarı y=3x+2, ikinci tarhın kenarı ise y=3x-5 fonksiyonu ile modellenmiştir. Bu iki çiçek tarhı düzlemde nasıl konumlanmıştır?",
+      "secenekler": {
+        "a": "Kesişirler",
+        "b": "Paraleldirler",
+        "c": "Çakışıktırlar"
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "İki doğrunun eğimlerini karşılaştırarak karar verebilirsin.",
+      "id": "s08.matematik.u02.k03.orta.1",
+      "kaynak": "YZ taslağı (kazanım: MAT.8.2.3)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir matematik projesinde Elif y=2x-4, Ayşe ise y=ax+6 doğrusunu çizmiştir. Doğruların kesişmemesi için 'a' değeri kaç olmalıdır?",
+      "secenekler": {
+        "a": "2",
+        "b": "-4",
+        "c": "6"
+      },
+      "dogru": "a",
+      "median_time_s": 50,
+      "ipucu": "Kesişmeyen doğruların eğimleri birbirine eşittir.",
+      "id": "s08.matematik.u02.k03.orta.2",
+      "kaynak": "YZ taslağı (kazanım: MAT.8.2.3)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "İki farklı robotun izlediği rotalar y=0.5x+3 ve y=-2x+5 fonksiyonları ile verilmiştir. Bu robotların hareket yolları için aşağıdakilerden hangisi doğrudur?",
+      "secenekler": {
+        "a": "Paralel yollar izlerler",
+        "b": "Asla karşılaşmazlar",
+        "c": "Bir noktada yolları kesişir"
+      },
+      "dogru": "c",
+      "median_time_s": 55,
+      "ipucu": "Eğimler farklı olduğunda doğrular kesişir.",
+      "id": "s08.matematik.u02.k03.orta.3",
+      "kaynak": "YZ taslağı (kazanım: MAT.8.2.3)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "y=5x+1 ve y=5x-2 doğruları için aşağıdakilerden hangisi doğrudur?",
+      "secenekler": {
+        "a": "Eğimleri eşittir ve paraleldirler",
+        "b": "Kesişirler",
+        "c": "Eğimleri farklıdır"
+      },
+      "dogru": "a",
+      "median_time_s": 25,
+      "ipucu": "Denklemlerde x'in önündeki katsayıya bak.",
+      "id": "s08.matematik.u02.k03.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: MAT.8.2.3)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Dik koordinat sisteminde eğimleri farklı olan iki doğrusal fonksiyonun durumu nedir?",
+      "secenekler": {
+        "a": "Paraleldir",
+        "b": "Kesişir",
+        "c": "Eşittir"
+      },
+      "dogru": "b",
+      "median_time_s": 20,
+      "ipucu": "Eğimlerin farklı olması doğruların yönlerinin farklı olduğunu gösterir.",
+      "id": "s08.matematik.u02.k03.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: MAT.8.2.3)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.matematik.u02.k03",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:13:11.906900+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: MAT.8.2.3)",
+  "video": null
+}

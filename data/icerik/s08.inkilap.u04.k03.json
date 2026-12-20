@@ -1,0 +1,84 @@
+{
+  "ozet": "Atatürk ilke ve inkılapları, Türkiye Cumhuriyeti'ni çağdaş medeniyetler seviyesine ulaştırmak için birbirini tamamlayan bir bütündür. İlkeler devletin temel hedeflerini ve yönetim anlayışını belirleyen rehberler iken, inkılaplar bu hedeflere ulaşmak için yapılan somut uygulamalardır. Örneğin, 'Halkçılık' ilkesi toplumda eşitliği savunur, 'Soyadı Kanunu'nun kabulü ise bu ilkeyi hayata geçiren bir inkılaptır. Yani ilkeler düşünceyi, inkılaplar ise bu düşüncenin pratik hayata yansımasını temsil eder. Pek çok kişi ilkeleri sadece teorik bir bilgi olarak görür, ancak onlar aslında günlük yaşamdaki haklarımızın da güvencesidir. İlkelerin ve inkılapların birbirlerinden kopuk olduğunu düşünmek, Atatürk'ün kurduğu sistemin mantığını anlamayı zorlaştırır. Bu kavramları bir puzzle'ın parçaları gibi düşünerek, hepsinin aynı büyük resmi oluşturduğunu kavramak çok önemlidir.",
+  "sorular": [
+    {
+      "soru": "Bir okulda öğretmen, öğrencilerin her türlü ayrımcılıktan uzak bir şekilde eğitim alması için kurallar koyuyor. Bu durum, Atatürk ilkelerinden hangisinin uygulamadaki karşılığına bir örnektir?",
+      "secenekler": {
+        "a": "Milliyetçilik",
+        "b": "Halkçılık",
+        "c": "Devletçilik"
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Eşitlik ve ayrıcalıksız toplum yapısı hangi ilkeyle doğrudan ilgilidir?",
+      "id": "s08.inkilap.u04.k03.orta.1",
+      "kaynak": "YZ taslağı (kazanım: İTA.8.4.3)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Atatürk, bir inkılabı yaparken belirli bir ilkeyi temel almıştır. Eğer bir inkılap, ülkenin ekonomik kalkınmasını devlet eliyle gerçekleştirmeyi hedefliyorsa bu hangi ilişkiyi gösterir?",
+      "secenekler": {
+        "a": "Devletçilik ilkesi ve ekonomik yatırımlar",
+        "b": "Cumhuriyetçilik ilkesi ve seçim sistemi",
+        "c": "Laiklik ilkesi ve hukuk reformları"
+      },
+      "dogru": "a",
+      "median_time_s": 50,
+      "ipucu": "Ekonomi kelimesi ve devletin rolü anahtar kavramlardır.",
+      "id": "s08.inkilap.u04.k03.orta.2",
+      "kaynak": "YZ taslağı (kazanım: İTA.8.4.3)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Yeni Türk harflerinin kabulü ile okuryazarlık oranının artırılması hedeflenmiştir. Bu inkılabın amacı halkın eğitim seviyesini yükseltmekse, bu durum hangi ilkelerle daha yakından ilişkilendirilebilir?",
+      "secenekler": {
+        "a": "Cumhuriyetçilik ve İnkılapçılık",
+        "b": "Halkçılık ve Milliyetçilik",
+        "c": "Devletçilik ve Laiklik"
+      },
+      "dogru": "b",
+      "median_time_s": 55,
+      "ipucu": "Eğitimde halka ulaşmak ve kendi kültürünü öğrenmek hangi ilkelerle örtüşür?",
+      "id": "s08.inkilap.u04.k03.orta.3",
+      "kaynak": "YZ taslağı (kazanım: İTA.8.4.3)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Düşüncelerin uygulamaya konulmuş halidir. Bu tanım aşağıdakilerden hangisini tanımlar?",
+      "secenekler": {
+        "a": "İlke",
+        "b": "İnkılap",
+        "c": "Milli Mücadele"
+      },
+      "dogru": "b",
+      "median_time_s": 20,
+      "ipucu": "Uygulama kelimesine dikkat et.",
+      "id": "s08.inkilap.u04.k03.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: İTA.8.4.3)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Devletin temel hedeflerini belirleyen yol gösterici düşünce sistemine ne denir?",
+      "secenekler": {
+        "a": "İlke",
+        "b": "İnkılap",
+        "c": "Kanun"
+      },
+      "dogru": "a",
+      "median_time_s": 20,
+      "ipucu": "Yol gösterici kavramı ilkelerle ilgilidir.",
+      "id": "s08.inkilap.u04.k03.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: İTA.8.4.3)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.inkilap.u04.k03",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:13:04.951618+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: İTA.8.4.3)",
+  "video": null
+}

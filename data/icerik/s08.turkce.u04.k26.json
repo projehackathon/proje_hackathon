@@ -1,0 +1,84 @@
+{
+  "ozet": "Konuşmalarımızda kullandığımız ifadeler açık veya örtük anlam taşıyabilir. Açık ifade, doğrudan söylenen ve tek bir anlamı olan, herkesçe aynı şekilde anlaşılan sözlerdir. Örtük ifade ise doğrudan söylenmeyen, metnin veya konuşmanın bütününe bakarak ya da sezgi yoluyla çıkarılan gizli anlamlardır. Örneğin, bir arkadaşınıza 'Bugün üzerin biraz kalın giyinmişsin' demek açık bir ifadeyken, aynı cümleyi hava sıcakken söylemek 'Dışarısı sandığından daha soğuk' mesajını taşıyan örtük bir ifadedir. Birçok kişi örtük ifadeleri açık birer yargı sanarak yanlış yorumlamalara neden olmaktadır. Bu yüzden, konuşurken kelimelerin sadece sözlük anlamlarını değil, alt metinlerini de dikkate almalıyız. Örtük ifadeleri doğru analiz edebilmek, sağlıklı bir iletişim kurmanın temel anahtarıdır.",
+  "sorular": [
+    {
+      "soru": "Bir arkadaşınızın projesini bitiremediğini gördünüz ve ona 'Zaman yönetimi konusunda çok parlak bir kariyerin var sanki!' dediniz. Arkadaşınız bu sözden ne çıkarmalıdır?",
+      "secenekler": {
+        "a": "Onun başarılı bir yönetici olacağına dair açık bir övgü.",
+        "b": "Zamanı verimli kullanamadığına dair eleştirel ve örtük bir sitem.",
+        "c": "Projeyi bitiremediği için ona yardım teklifi sunduğunuz."
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Cümledeki 'sanki' ifadesi ve durumun tezatlığına odaklan.",
+      "id": "s08.turkce.u04.k26.orta.1",
+      "kaynak": "YZ taslağı (kazanım: T.K.8.22)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Anneniz mutfakta yemek yaparken 'Burası da ne kadar sıcak oldu değil mi?' dediğinde, bu örtük ifadenin amacı aşağıdakilerden hangisi olabilir?",
+      "secenekler": {
+        "a": "Hava durumunun genel analizi hakkında bilgi vermek.",
+        "b": "Mutfaktaki sıcaklığın teknik değerlerini paylaşmak.",
+        "c": "Pencereyi açmanız veya havalandırmayı çalıştırmanız için ricada bulunmak."
+      },
+      "dogru": "c",
+      "median_time_s": 40,
+      "ipucu": "Annenizin o anki ihtiyacını ve beklentisini tahmin etmeye çalış.",
+      "id": "s08.turkce.u04.k26.orta.2",
+      "kaynak": "YZ taslağı (kazanım: T.K.8.22)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "'Bu kadar kitabı bir günde okuyup bitirmen gerçekten çok şaşırtıcı!' cümlesi için hangisi söylenebilir?",
+      "secenekler": {
+        "a": "Kişinin okuma hızını öven açık bir ifadedir.",
+        "b": "Okunan kitapların zorluğu veya kişinin dikkati üzerine örtük bir şüphe barındırabilir.",
+        "c": "Okuma eyleminin bir günde imkansız olduğunu belirten doğrudan bir reddediştir."
+      },
+      "dogru": "b",
+      "median_time_s": 50,
+      "ipucu": "Cümledeki 'şaşırtıcı' kelimesinin vurgusunu ve niyetini sorgula.",
+      "id": "s08.turkce.u04.k26.orta.3",
+      "kaynak": "YZ taslağı (kazanım: T.K.8.22)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Doğrudan, herkesin aynı anlamı çıkardığı ifadelere ne denir?",
+      "secenekler": {
+        "a": "Açık ifade",
+        "b": "Örtük ifade",
+        "c": "Mecazlı ifade"
+      },
+      "dogru": "a",
+      "median_time_s": 20,
+      "ipucu": "Adı üstünde, hiçbir gizemi olmayan ifadelerdir.",
+      "id": "s08.turkce.u04.k26.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: T.K.8.22)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Bir sözün altında yatan, dolaylı yoldan sezilen anlama ne ad verilir?",
+      "secenekler": {
+        "a": "Gerçek anlam",
+        "b": "Terim anlam",
+        "c": "Örtük ifade"
+      },
+      "dogru": "c",
+      "median_time_s": 20,
+      "ipucu": "Bir şeyin üzerini 'örtmek' veya 'saklamak' gibi düşün.",
+      "id": "s08.turkce.u04.k26.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: T.K.8.22)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.turkce.u04.k26",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:33:13.765431+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: T.K.8.22)",
+  "video": null
+}

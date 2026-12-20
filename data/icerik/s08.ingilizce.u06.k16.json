@@ -1,0 +1,84 @@
+{
+  "ozet": "Dünya üzerindeki kültürler, sahip oldukları mutfak gelenekleri ve beslenme alışkanlıkları ile birbirlerinden ayrılırlar. Farklı ülkelerde insanlar, yaşadıkları coğrafyaya ve iklime göre çeşitli pişirme yöntemleri ve yemek tarifleri geliştirmişlerdir. Örneğin, Japonya'da deniz ürünleri çiğ veya haşlanmış olarak tüketilirken, Meksika mutfağında baharatlı ve kızartılmış gıdalar ön plandadır. Birçok öğrenci yemek tariflerini yazarken sadece içerik listesine odaklanır, ancak bir kültürün yemek tarzını anlamak için pişirme tekniklerini de belirtmek gerekir. Kültürler arası etkileşim, bu yemeklerin farklı ülkelerde popüler hale gelmesini sağlamaktadır. Kendi yemek kültürümüzü tanıtırken malzemelerin yanı sıra hazırlama yöntemlerini de açıklamak, yabancı birine kültürel bilgimizi en doğru şekilde aktarmamıza yardımcı olur.",
+  "sorular": [
+    {
+      "soru": "Ayşe, İspanya'daki bir arkadaşına Türk kahvaltısını anlatmak için bir mektup yazmaktadır. Aşağıdaki seçeneklerden hangisi Türk mutfağının temel özelliklerini anlatırken kültürel açıdan en doğru bilgiyi yansıtır?",
+      "secenekler": {
+        "a": "Turkish breakfast is very simple and only includes bread.",
+        "b": "We have a rich breakfast culture with olives, honey, cheese, and eggs.",
+        "c": "People in Turkey never eat breakfast in the morning."
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Kahvaltı öğünümüzün çeşitliliğini ve içeriğini hatırlamaya çalış.",
+      "id": "s08.ingilizce.u06.k16.orta.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.6.W5)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir yemek blogu yazarı, 'İtalyan mutfağı, taze malzemeler ve hamur işleri ile ünlüdür' diyor. Yazara göre bir İtalyan tarifini yazarken dikkat edilmesi gereken en önemli nokta nedir?",
+      "secenekler": {
+        "a": "Only using frozen and pre-cooked ingredients.",
+        "b": "Prioritizing fresh ingredients and traditional dough-based foods.",
+        "c": "Avoiding all types of spices and vegetables."
+      },
+      "dogru": "b",
+      "median_time_s": 50,
+      "ipucu": "Cümledeki anahtar kelimelere ve yemek kültürünün vurgulanan özelliklerine odaklan.",
+      "id": "s08.ingilizce.u06.k16.orta.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.6.W5)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Farklı ülkelerdeki pişirme yöntemlerini kıyaslayan bir ödevde, 'Kızartma' ve 'Buharda pişirme' yöntemleri arasındaki temel fark hangi seçenekte doğru tanımlanmıştır?",
+      "secenekler": {
+        "a": "Frying uses oil and high heat, while steaming uses water vapor.",
+        "b": "Both methods require the same amount of oil.",
+        "c": "Steaming is the only way to cook vegetables in every country."
+      },
+      "dogru": "a",
+      "median_time_s": 40,
+      "ipucu": "Yöntemlerin pişirme araçlarını ve kullanılan temel maddeleri (yağ vs su) düşün.",
+      "id": "s08.ingilizce.u06.k16.orta.3",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.6.W5)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Japon mutfağında yaygın olarak kullanılan, deniz ürünlerinin pirinçle servis edildiği ünlü yemeğin adı nedir?",
+      "secenekler": {
+        "a": "Sushi",
+        "b": "Pizza",
+        "c": "Hamburger"
+      },
+      "dogru": "a",
+      "median_time_s": 20,
+      "ipucu": "Uzak Doğu mutfağına özgü olan ve pirinç kullanılan o yemeği hatırla.",
+      "id": "s08.ingilizce.u06.k16.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.6.W5)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Bir yemeğin 'pişirme yöntemi' (cooking method) denince aşağıdakilerden hangisi bir yöntemdir?",
+      "secenekler": {
+        "a": "Table",
+        "b": "Boiling",
+        "c": "Plate"
+      },
+      "dogru": "b",
+      "median_time_s": 15,
+      "ipucu": "Seçeneklerden hangisi yemek hazırlarken uyguladığımız bir işlem sürecidir?",
+      "id": "s08.ingilizce.u06.k16.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.6.W5)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.ingilizce.u06.k16",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:05:11.530110+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: ENG.8.6.W5)",
+  "video": null
+}

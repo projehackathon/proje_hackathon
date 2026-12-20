@@ -1,0 +1,84 @@
+{
+  "ozet": "Aile yaşamı ve ev hayatı, bireylerin birbirleriyle kurdukları ilişkilerin temeli olan ev ortamındaki düzen ve iletişimi kapsar. Bu konu, aile üyeleri arasındaki görev paylaşımı, günlük rutinler ve ev içi sorumluluklar gibi unsurları içerir. Örneğin, bir evde herkesin kendi odasını toplaması veya mutfakta birbirine yardım etmesi, sağlıklı bir aile içi iletişimin göstergesidir. Ev içi kuralları belirlemek, çatışmaları çözmek için çok etkili bir yöntemdir. Ancak öğrencilerin yaptığı en yaygın yanlış, aile içi görevleri sadece bir zorunluluk olarak görmek ve bu süreçte iletişimin önemini göz ardı etmektir. Oysa evdeki sorumlulukları paylaşmak, aile üyeleri arasındaki sevgi ve saygı bağını güçlendirir. Bu yüzden, ev hayatını bir düzen değil, ortak bir yaşam alanı olarak değerlendirmek gerekir.",
+  "sorular": [
+    {
+      "soru": "Ayşe ve annesi ev işlerini paylaşmak için bir liste hazırladılar. Ayşe, 'Anne, ben masayı hazırlayabilirim ama bulaşıkları yıkamaktan pek hoşlanmıyorum' dedi. Annesi ise, 'Tamam tatlım, sen masayı hazırla, ben bulaşıkları hallederim' diye cevap verdi. Bu diyaloğa göre aile üyeleri arasındaki en sağlıklı iletişim yöntemi nedir?",
+      "secenekler": {
+        "a": "Sadece annenin verdiği kararlara uymak.",
+        "b": "İhtiyaçları dürüstçe konuşup karşılıklı anlaşmaya varmak.",
+        "c": "Görevleri paylaşmadan herkesin kendi işini yapması."
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "İletişimde dürüstlük ve uzlaşma anahtardır.",
+      "id": "s08.ingilizce.u04.k24.orta.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.4.S6)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Evinizde herkesin uyması gereken kurallar hakkında bir toplantı yaptığınızı hayal edin. Kardeşiniz odasını toplamadığı için bir sorun çıkıyor. Bu sorunu çözmek için en yapıcı yaklaşım hangisidir?",
+      "secenekler": {
+        "a": "Kardeşinizle bağırmadan konuşup neden toplamadığını sormak.",
+        "b": "Ona hiçbir şey söylemeden odasını kendiniz toplamak.",
+        "c": "Onu evdeki diğer aile üyelerine şikayet etmek."
+      },
+      "dogru": "a",
+      "median_time_s": 40,
+      "ipucu": "Doğrudan ve sakin bir iletişim her zaman sorunları daha hızlı çözer.",
+      "id": "s08.ingilizce.u04.k24.orta.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.4.S6)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Farklı ev tipleri ve yaşam stilleri üzerine düşünürken, kalabalık bir ailede yaşamanın en büyük avantajı aşağıdakilerden hangisi olabilir?",
+      "secenekler": {
+        "a": "Herkesin kendine ait özel bir alanının olması.",
+        "b": "İhtiyaç duyulan her anda birbirine destek olabilecek çok sayıda kişinin bulunması.",
+        "c": "Evin içinde hiç kurala ihtiyaç duyulmaması."
+      },
+      "dogru": "b",
+      "median_time_s": 50,
+      "ipucu": "Kalabalık ailelerde yardımlaşma ve dayanışma ön plandadır.",
+      "id": "s08.ingilizce.u04.k24.orta.3",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.4.S6)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Ev içi sorumluluklardan biri olan 'yatakları düzeltmek' için İngilizce'de hangi ifade kullanılır?",
+      "secenekler": {
+        "a": "Making the bed",
+        "b": "Doing the homework",
+        "c": "Setting the table"
+      },
+      "dogru": "a",
+      "median_time_s": 20,
+      "ipucu": "Yatak kelimesi İngilizce'de 'bed' demektir.",
+      "id": "s08.ingilizce.u04.k24.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.4.S6)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Aşağıdakilerden hangisi bir ev işi veya aile içi sorumluluk örneğidir?",
+      "secenekler": {
+        "a": "Ders çalışmak",
+        "b": "Bulaşıkları makineye yerleştirmek",
+        "c": "Parkta arkadaşlarıyla futbol oynamak"
+      },
+      "dogru": "b",
+      "median_time_s": 25,
+      "ipucu": "Ev içindeki düzeni sağlamaya yönelik bir iş arayınız.",
+      "id": "s08.ingilizce.u04.k24.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.4.S6)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.ingilizce.u04.k24",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:01:09.089980+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: ENG.8.4.S6)",
+  "video": null
+}

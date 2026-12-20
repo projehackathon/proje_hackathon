@@ -1,0 +1,84 @@
+{
+  "ozet": "Kareköklü ifadeler, bir sayının hangi pozitif sayının karesi olduğunu bulmamızı sağlayan matematiksel bir işlemdir. Örneğin, alanı 16 metrekare olan kare şeklindeki bir bahçenin bir kenar uzunluğunu bulmak için 16'nın karekökünü alırız ve bu da bize 4 sonucunu verir. Bir ifade karekök dışına çıkarılırken sayının tam kare olup olmadığına dikkat etmek gerekir. En sık yapılan hatalardan biri, karekök içindeki toplamayı ayrı ayrı karekök alma işlemiyle karıştırmaktır; örneğin karekök 9 artı 16 toplamı, karekök 9 ve karekök 16'nın ayrı ayrı toplamına eşit değildir. Bu tür problemlerde önce toplama işlemi yapılmalı, ardından elde edilen toplamın karekökü bulunmalıdır. Muhakeme becerimizi geliştirerek gerçek hayat problemlerini kolayca çözebiliriz.",
+  "sorular": [
+    {
+      "soru": "Bir okul bahçesine alanı 128 metrekare olan kare şeklinde bir oyun alanı çizilecektir. Bu alanın bir kenar uzunluğu hangi iki tam sayı arasındadır?",
+      "secenekler": {
+        "a": "9 ile 10",
+        "b": "11 ile 12",
+        "c": "12 ile 13"
+      },
+      "dogru": "b",
+      "median_time_s": 60,
+      "ipucu": "121 ile 144 sayıları arasındaki tam kareleri düşün.",
+      "id": "s08.matematik.u01.k02.orta.1",
+      "kaynak": "YZ taslağı (kazanım: MAT.8.1.2)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Eren, alanı 72 santimetrekare olan bir kartondan, bir kenarı karekök 8 santimetre olan küçük kareler keserek süsleme yapacaktır. Eren en fazla kaç adet küçük kare kesebilir?",
+      "secenekler": {
+        "a": "6",
+        "b": "9",
+        "c": "12"
+      },
+      "dogru": "b",
+      "median_time_s": 75,
+      "ipucu": "Küçük karenin alanını bulmak için kenar uzunluğunun karesini al.",
+      "id": "s08.matematik.u01.k02.orta.2",
+      "kaynak": "YZ taslağı (kazanım: MAT.8.1.2)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir karınca, uzunluğu 300 santimetre olan bir çubuğun üzerinde yürümektedir. Karınca yolun karekök 2700 santimetrelik kısmını gittiğine göre, geriye kaç santimetre yolu kalmıştır?",
+      "secenekler": {
+        "a": "30",
+        "b": "40",
+        "c": "50"
+      },
+      "dogru": "b",
+      "median_time_s": 80,
+      "ipucu": "Karekök 2700 ifadesini 30 çarpı karekök 3 olarak düşünebilirsin.",
+      "id": "s08.matematik.u01.k02.orta.3",
+      "kaynak": "YZ taslağı (kazanım: MAT.8.1.2)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Karekök 81 ifadesinin değeri kaçtır?",
+      "secenekler": {
+        "a": "8",
+        "b": "9",
+        "c": "10"
+      },
+      "dogru": "b",
+      "median_time_s": 20,
+      "ipucu": "Hangi sayının kendisiyle çarpımı 81 eder?",
+      "id": "s08.matematik.u01.k02.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: MAT.8.1.2)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Aşağıdaki sayılardan hangisi bir tam kare sayıdır?",
+      "secenekler": {
+        "a": "10",
+        "b": "20",
+        "c": "25"
+      },
+      "dogru": "c",
+      "median_time_s": 20,
+      "ipucu": "Bir tam sayının karesi olan sayıları incele.",
+      "id": "s08.matematik.u01.k02.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: MAT.8.1.2)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.matematik.u01.k02",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:13:03.416518+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: MAT.8.1.2)",
+  "video": null
+}

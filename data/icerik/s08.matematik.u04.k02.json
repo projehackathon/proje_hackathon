@@ -1,0 +1,84 @@
+{
+  "ozet": "Dik dairesel silindir, tabanları birbirine eş iki daireden ve bu daireleri birleştiren bir yan yüzeyden oluşan geometrik bir cisimdir. Bir silindiri açtığımızda yan yüzeyin aslında bir dikdörtgen olduğunu görürüz; bu dikdörtgenin kısa kenarı silindirin yüksekliğine, uzun kenarı ise taban dairesinin çevresine eşittir. Silindirin toplam yüzey alanı, iki dairenin alanı ile yan yüzeyin alanının toplamı şeklinde hesaplanır. Örneğin, bir konserve kutusunun etrafındaki etiketi söküp düz bir zemine koyduğumuzda oluşan dikdörtgenin uzun kenarını bulmak için dairenin çevre formülünü kullanırız. Hesaplama yaparken en sık karşılaşılan yanlış, yan yüzeyin dikdörtgen olduğunu unutup alan hesaplamasına daire çevresini doğrudan eklemektir. Unutmayın ki dikdörtgenin alanı, çevrenin yükseklikle çarpılmasıyla bulunur.",
+  "sorular": [
+    {
+      "soru": "Yarıçapı 4 cm, yüksekliği 10 cm olan bir dik dairesel silindirin yan yüzey alanı kaç santimetrekaredir? (Pi sayısını 3 alınız.)",
+      "secenekler": {
+        "a": "120",
+        "b": "240",
+        "c": "480"
+      },
+      "dogru": "b",
+      "median_time_s": 60,
+      "ipucu": "Yan yüzey alanı dikdörtgenin alanıdır; uzun kenar dairenin çevresidir.",
+      "id": "s08.matematik.u04.k02.orta.1",
+      "kaynak": "YZ taslağı (kazanım: MAT.8.4.2)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir silindirin yan yüzeyini açtığımızda elde ettiğimiz dikdörtgenin alanı 60 cm kare ve yüksekliği 6 cm ise, bu silindirin taban dairesinin yarıçapı kaç cm'dir? (Pi sayısını 3 alınız.)",
+      "secenekler": {
+        "a": "2",
+        "b": "3",
+        "c": "5"
+      },
+      "dogru": "a",
+      "median_time_s": 90,
+      "ipucu": "Dikdörtgenin alanı eşittir çevre çarpı yükseklik formülünü tersten uygulayın.",
+      "id": "s08.matematik.u04.k02.orta.2",
+      "kaynak": "YZ taslağı (kazanım: MAT.8.4.2)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Yarıçapı 3 cm olan bir silindirin tüm yüzey alanı 108 cm kare olarak verilmiştir. Buna göre silindirin yüksekliği kaç cm'dir? (Pi sayısını 3 alınız.)",
+      "secenekler": {
+        "a": "2",
+        "b": "3",
+        "c": "4"
+      },
+      "dogru": "b",
+      "median_time_s": 120,
+      "ipucu": "Tüm alan, iki daire alanı ile yan yüzey alanının toplamıdır.",
+      "id": "s08.matematik.u04.k02.orta.3",
+      "kaynak": "YZ taslağı (kazanım: MAT.8.4.2)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Dik dairesel bir silindirin açınımı yapıldığında aşağıdakilerden hangisi oluşmaz?",
+      "secenekler": {
+        "a": "Bir dikdörtgen",
+        "b": "İki daire",
+        "c": "Bir üçgen"
+      },
+      "dogru": "c",
+      "median_time_s": 20,
+      "ipucu": "Silindiri hayal edin, yan yüzü katlandığında düz bir form alır.",
+      "id": "s08.matematik.u04.k02.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: MAT.8.4.2)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Yarıçapı 5 cm olan bir dairenin çevresi kaç cm'dir? (Pi sayısını 3 alınız.)",
+      "secenekler": {
+        "a": "15",
+        "b": "30",
+        "c": "75"
+      },
+      "dogru": "b",
+      "median_time_s": 30,
+      "ipucu": "Çevre formülü 2 çarpı pi çarpı yarıçaptır.",
+      "id": "s08.matematik.u04.k02.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: MAT.8.4.2)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.matematik.u04.k02",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:14:12.265053+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: MAT.8.4.2)",
+  "video": null
+}

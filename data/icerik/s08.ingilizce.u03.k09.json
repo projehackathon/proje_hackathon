@@ -1,0 +1,84 @@
+{
+  "ozet": "Kişisel yaşam ve esenlik, hem zihinsel hem de fiziksel sağlığımızı korumak için teknoloji kullanımımızı ve hobilerimizi dengede tutma sürecidir. Örneğin; yatmadan önce telefon ekranına bakmayı bırakıp kitap okumak, uyku kalitemizi ve ertesi günkü enerjimizi doğrudan iyileştirir. Aynı şekilde, izlediğimiz filmlerin veya uğraştığımız sanat dallarının ruh halimiz üzerindeki etkilerini fark etmek de bu dengenin bir parçasıdır. Ancak pek çok kişi, sosyal medyada sürekli çevrimiçi kalarak gerçek hayattaki sosyal etkileşimlerini ihmal etme yanlışına düşmektedir. Dijital dünyada geçirilen zaman ile gerçek dünyadaki deneyimler arasında sağlıklı bir sınır çizmek oldukça kritiktir. Kendimizi daha iyi hissetmek için teknolojiyi amaç değil, bir araç olarak görmeyi öğrenmeliyiz. Bu farkındalık, hem bireysel huzurumuzu hem de toplumsal ilişkilerimizi olumlu yönde güçlendirir.",
+  "sorular": [
+    {
+      "soru": "Ayşe, her gün okuldan sonra üç saat boyunca sosyal medyada dolaştığı için derslerini ihmal etmeye ve geceleri geç saatlere kadar ekran başında olduğu için sabahları yorgun uyanmaya başladı. Ayşe'nin bu durumu için en uygun tavsiye hangisidir?",
+      "secenekler": {
+        "a": "Sosyal medyada daha fazla içerik paylaşmalıdır.",
+        "b": "Dijital kullanımını sınırlayarak uyku düzenini iyileştirmelidir.",
+        "c": "Daha geç saatlerde çalışmaya başlamalıdır."
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Ayşe'nin yaşadığı sorunlar sağlık ve akademik verimle ilgili bir denge bozukluğuna dayanıyor.",
+      "id": "s08.ingilizce.u03.k09.orta.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.3.R4)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Arkadaş grubuyla dışarı çıkan Kerem, sürekli telefonundan bildirimleri kontrol ediyor ve konuşmalara odaklanamıyor. Arkadaşları bu durumdan mutsuz. Bu senaryoya göre aşağıdakilerden hangisi söylenebilir?",
+      "secenekler": {
+        "a": "Teknoloji, yüz yüze iletişimin kalitesini düşürebilir.",
+        "b": "Sürekli bildirim kontrolü sosyal iletişimi güçlendirir.",
+        "c": "Arkadaşları Kerem'in telefonla oynamasından memnundur."
+      },
+      "dogru": "a",
+      "median_time_s": 40,
+      "ipucu": "Kişinin fiziksel olarak bulunduğu ortamda zihinsel olarak bulunmaması sosyal ilişkileri nasıl etkiler?",
+      "id": "s08.ingilizce.u03.k09.orta.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.3.R4)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir sanat atölyesine katılan Elif, resim yapmanın ona bilgisayar oyunlarından daha fazla huzur verdiğini fark etti. Elif'in bu deneyimi ile ilgili aşağıdakilerden hangisi doğrudur?",
+      "secenekler": {
+        "a": "Sanat, kişisel esenlik üzerinde olumlu bir etki yaratabilir.",
+        "b": "Bilgisayar oyunları her zaman sanattan daha rahatlatıcıdır.",
+        "c": "Elif'in hobilerini değiştirmesi sağlığına zarar verir."
+      },
+      "dogru": "a",
+      "median_time_s": 35,
+      "ipucu": "Huzur ve esenlik duygusunun kaynağı kişinin kişisel tercihlerine dayanır.",
+      "id": "s08.ingilizce.u03.k09.orta.3",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.3.R4)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Aşağıdakilerden hangisi sağlıklı bir yaşam tarzı için daha iyi bir tercihtir?",
+      "secenekler": {
+        "a": "Gece geç saatlere kadar telefonla oyun oynamak.",
+        "b": "Uyku öncesi kitap okumak veya dinlenmek.",
+        "c": "Gün boyu hiç hareket etmeden ekran başında oturmak."
+      },
+      "dogru": "b",
+      "median_time_s": 20,
+      "ipucu": "Sağlıklı bir uyku düzeni için hangisi destekleyicidir?",
+      "id": "s08.ingilizce.u03.k09.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.3.R4)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Well-being (esenlik) kavramı genel olarak neyi ifade eder?",
+      "secenekler": {
+        "a": "Sadece teknolojik aletlere sahip olmayı.",
+        "b": "Kişinin hem bedensel hem de ruhsal olarak iyi hissetme durumunu.",
+        "c": "Sürekli internette vakit geçirmeyi."
+      },
+      "dogru": "b",
+      "median_time_s": 25,
+      "ipucu": "Esenlik kelimesi kendini iyi hissetmekle doğrudan ilişkilidir.",
+      "id": "s08.ingilizce.u03.k09.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.3.R4)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.ingilizce.u03.k09",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T01:57:05.150062+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: ENG.8.3.R4)",
+  "video": null
+}

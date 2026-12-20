@@ -1,0 +1,84 @@
+{
+  "ozet": "Mühendislik, hayatımızı kolaylaştıran ürünlerin bir ihtiyaçtan yola çıkarak bilimsel yöntemlerle tasarlanması ve geliştirilmesi sürecidir. Bir ürün ortaya koyulurken önce problem belirlenir, ardından çözüm fikirleri oluşturulur ve en uygun yöntemle prototip üretilir. Örneğin, evimizdeki şarj edilebilir bir el süpürgesi, kablosuz kullanım ihtiyacını karşılamak için enerji depolama ve ergonomi prensipleriyle tasarlanmıştır. Bu süreçte sadece dış görünüş değil, ürünün işlevselliği, dayanıklılığı ve sürdürülebilirliği de mühendislik bakış açısıyla incelenir. Tasarımda yapılan en büyük yanlış, sadece estetiğe odaklanıp ürünün asıl işlevini veya kullanıcı güvenliğini arka plana atmaktır. İyi bir tasarım, hem estetik hem de kullanışlılık dengesini kusursuzca birleştirir.",
+  "sorular": [
+    {
+      "soru": "Bir mühendis, parklarda bulunan oturma banklarını yeniden tasarlarken önce 'yağmur sonrası suyun birikmesi' problemini fark ediyor. Bu aşamadan sonra atması gereken en mantıklı adım nedir?",
+      "secenekler": {
+        "a": "Bankın rengini değiştirmek için boya seçeneklerini incelemek",
+        "b": "Su tahliyesini sağlayan eğim ve malzeme analizi üzerine fikirler geliştirmek",
+        "c": "Bankın üzerine reklam tabelaları yerleştirerek maliyeti düşürmek"
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Tasarım sürecinin ilk aşaması problemi çözmeye yönelik çözüm üretmektir.",
+      "id": "s08.teknoloji.u05.k02.orta.1",
+      "kaynak": "YZ taslağı (kazanım: TT.8.5.2)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Ayşe, evindeki çekmecelerin sert açılmasından şikayetçidir. Çekmeceyi incelediğinde ray sisteminin sürtünmeye dayanıklı olmadığını görür. Ayşe'nin mühendislik yaklaşımıyla yapması gereken ilk iş aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "a": "Çekmeceyi tamamen söküp yenisini satın almak",
+        "b": "Sürtünmeyi azaltacak mekanizmaları araştırıp bir tasarım taslağı oluşturmak",
+        "c": "Çekmecenin içindeki eşyaların sayısını azaltmak"
+      },
+      "dogru": "b",
+      "median_time_s": 40,
+      "ipucu": "Problem tespit edildikten sonra sistemli bir çözüm planı oluşturulmalıdır.",
+      "id": "s08.teknoloji.u05.k02.orta.2",
+      "kaynak": "YZ taslağı (kazanım: TT.8.5.2)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir ürünün tasarım sürecinde 'dayanıklılık' testleri neden yapılır?",
+      "secenekler": {
+        "a": "Ürünün farklı hava koşullarında ve kullanımlarda güvenli olup olmadığını belirlemek için",
+        "b": "Ürünün sadece mağaza raflarında ne kadar şık durduğunu anlamak için",
+        "c": "Üretim maliyetini gereksiz yere artırarak daha pahalı satmak için"
+      },
+      "dogru": "a",
+      "median_time_s": 35,
+      "ipucu": "Dayanıklılık, ürünün ömrünü ve kullanıcı güvenliğini doğrudan etkiler.",
+      "id": "s08.teknoloji.u05.k02.orta.3",
+      "kaynak": "YZ taslağı (kazanım: TT.8.5.2)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Mühendislik sürecinde bir ürün tasarlanırken temel amaç nedir?",
+      "secenekler": {
+        "a": "Sadece ürünün en pahalı malzemeden yapılması",
+        "b": "Bir sorunu çözmek veya bir ihtiyacı daha iyi karşılamak",
+        "c": "Ürünün mümkün olduğunca karmaşık bir yapıya sahip olması"
+      },
+      "dogru": "b",
+      "median_time_s": 20,
+      "ipucu": "Mühendislik hayatı kolaylaştırmak için çalışır.",
+      "id": "s08.teknoloji.u05.k02.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: TT.8.5.2)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Tasarım sürecinin en başında yapılması gereken işlem hangisidir?",
+      "secenekler": {
+        "a": "Problemi tanımlamak ve ihtiyaçları belirlemek",
+        "b": "Ürünü seri üretime geçirmek",
+        "c": "Ürünün reklamını hazırlamak"
+      },
+      "dogru": "a",
+      "median_time_s": 15,
+      "ipucu": "Neyi çözeceğinizi bilmeden çözüm üretemezsiniz.",
+      "id": "s08.teknoloji.u05.k02.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: TT.8.5.2)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.teknoloji.u05.k02",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:20:17.959368+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: TT.8.5.2)",
+  "video": null
+}

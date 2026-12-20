@@ -1,0 +1,84 @@
+{
+  "ozet": "Mühendislik, bilimsel bilgiyi kullanarak problemlere pratik ve güvenli çözümler üretme sürecidir, tasarım ise bu çözümlerin nasıl görüneceğini ve çalışacağını planlama sanatıdır. Mühendislik işlevselliğe odaklanırken tasarım kullanıcı deneyimini ve estetiği ön planda tutar, dolayısıyla bu iki kavram birbirini tamamlayan bir bütündür. Örneğin, bir köprü inşa edilirken mühendisler köprünün ağırlık taşıma kapasitesini ve depreme dayanıklılığını hesaplarken, tasarımcılar ise trafiğin akışını ve estetik görünümü planlar. Sadece estetiğe odaklanıp işlevselliği görmezden gelmek veya sadece sağlamlığa bakıp kullanıcı konforunu unutmak büyük bir eksikliktir. Bu nedenle başarılı bir ürün ortaya çıkarmak için mühendislik hesaplamaları ile tasarım ilkelerinin uyum içinde yürütülmesi gerekir. Genellikle yapılan en büyük yanlış, tasarımın sadece ürünün dış görünüşü ile ilgili olduğunu düşünmektir; oysa tasarım, bir ürünün nasıl çalıştığından parçalarının birleştirilme biçimine kadar her detayı kapsar.",
+  "sorular": [
+    {
+      "soru": "Bir bisiklet markası, aerodinamik özelliklerini geliştirmek için mühendislik hesapları yapıyor ancak gidonun sürücü tarafından tutulurken verdiği konfor hissini göz ardı ediyor. Bu durumun temel eksikliği nedir?",
+      "secenekler": {
+        "a": "Ürünün mühendislik süreçlerinin eksik olması",
+        "b": "Tasarımın kullanıcı deneyimi ve ergonomi boyutunun ihmal edilmesi",
+        "c": "Bisikletin sadece estetik kaygılarla üretilmesi"
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Tasarım sadece dış görünüş değil, ürünün insanla kurduğu etkileşimdir.",
+      "id": "s08.teknoloji.u05.k01.orta.1",
+      "kaynak": "YZ taslağı (kazanım: TT.8.5.1)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Yeni bir akıllı telefon tasarlanırken pil ömrünü artırmak için işlemci verimliliğini yükselten bir mühendislik çalışması yapılıyor. Bu durum mühendislik ve tasarım ilişkisi hakkında bize neyi kanıtlar?",
+      "secenekler": {
+        "a": "Mühendisliğin estetikten bağımsız bir alan olduğunu",
+        "b": "Tasarımın sadece dış kasayı şekillendirdiğini",
+        "c": "Teknik başarının, kullanıcıya sunulan deneyimin ayrılmaz bir parçası olduğunu"
+      },
+      "dogru": "c",
+      "median_time_s": 50,
+      "ipucu": "Teknik performans, kullanıcının üründen aldığı verimi doğrudan etkiler.",
+      "id": "s08.teknoloji.u05.k01.orta.2",
+      "kaynak": "YZ taslağı (kazanım: TT.8.5.1)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir mobilya tasarımcısı, çok şık görünen ancak üzerine kitap konulduğunda devrilen bir raf tasarlıyor. Tasarımcı ve mühendis arasındaki iş birliği hangi aşamada eksik kalmıştır?",
+      "secenekler": {
+        "a": "Ürünün renk seçimi aşamasında",
+        "b": "Taşıma kapasitesinin hesaplanması ve denge analizi aşamasında",
+        "c": "Ürünün pazarlama stratejisi aşamasında"
+      },
+      "dogru": "b",
+      "median_time_s": 40,
+      "ipucu": "Güvenlik ve denge, mühendislik hesaplarının temel konularıdır.",
+      "id": "s08.teknoloji.u05.k01.orta.3",
+      "kaynak": "YZ taslağı (kazanım: TT.8.5.1)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Bilimsel bilgiyi kullanarak günlük hayattaki problemleri çözmek ve güvenli yapılar oluşturmakla ilgilenen disiplin hangisidir?",
+      "secenekler": {
+        "a": "Mühendislik",
+        "b": "Görsel sanatlar",
+        "c": "Tarih araştırması"
+      },
+      "dogru": "a",
+      "median_time_s": 20,
+      "ipucu": "Bu alan hesaplamalar ve teknik bilgilerle çalışır.",
+      "id": "s08.teknoloji.u05.k01.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: TT.8.5.1)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Bir ürünün kullanım kolaylığı, estetiği ve işlevselliği ile ilgili planlama süreci hangisidir?",
+      "secenekler": {
+        "a": "Mühendislik",
+        "b": "Tasarım",
+        "c": "Denetleme"
+      },
+      "dogru": "b",
+      "median_time_s": 20,
+      "ipucu": "Ürünün görünümü ve nasıl kullanılacağı bu süreçle belirlenir.",
+      "id": "s08.teknoloji.u05.k01.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: TT.8.5.1)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.teknoloji.u05.k01",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:20:14.196988+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: TT.8.5.1)",
+  "video": null
+}

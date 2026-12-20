@@ -1,0 +1,84 @@
+{
+  "ozet": "Doğa ve insan ilişkisi hakkında fikirlerimizi sözlü olarak paylaşmak, düşünce dünyamızı zenginleştiren bir iletişim sürecidir. Bu süreç, gözlemlediğimiz bir durumu veya olayı kendi bakış açımızla, gerekçeleriyle birlikte ifade etmemize dayanır. Örneğin, bir parktaki çevre düzenlemesini anlatırken sadece ne gördüğümüzü değil, bu değişimin doğaya katkısını nasıl yorumladığımızı dile getirmek gerçek bir değerlendirmedir. Sözlü değerlendirmede sık yapılan bir yanlış ise düşünceleri temellendirmeden sadece 'güzel' veya 'kötü' gibi genel geçer ifadelerle geçiştirmektir. Etkili bir değerlendirme, gözlemi yorumla birleştiren, neden-sonuç ilişkisi kuran mantıklı cümlelerden oluşur. Duygularımızı katarak ancak kanıtlara dayanarak konuşmak, dinleyenlerin konuyu daha iyi anlamasını sağlar. Böylece kendimizi geliştirirken çevremizle de sağlıklı bir etkileşim kurarız.",
+  "sorular": [
+    {
+      "soru": "Bir arkadaşınızın doğa yürüyüşü sonrasında 'Bugün ormanda yürümek çok ilginçti çünkü ağaçların arasından süzülen ışıkların yerdeki yapraklarla dansı, doğanın ne kadar estetik bir düzeni olduğunu bir kez daha hatırlattı' demesi hangi değerlendirme türüne uygundur?",
+      "secenekler": {
+        "a": "Gözlemi kişisel bir yorum ve estetik bir çıkarım ile temellendirme",
+        "b": "Sadece ormanda geçirilen vaktin süresini bildirme",
+        "c": "Doğa olaylarının bilimsel verilerle teknik analizini yapma"
+      },
+      "dogru": "a",
+      "median_time_s": 45,
+      "ipucu": "Konuşmacı sadece ne gördüğünü değil, gördüğünün onda yarattığı estetik algıyı da belirtmiştir.",
+      "id": "s08.turkce.u03.k20.orta.1",
+      "kaynak": "YZ taslağı (kazanım: T.K.8.15)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Okul bahçesine dikilen ağaçlarla ilgili bir değerlendirme yapmanız istendiğinde, 'Ağaçlar dikildi ve bence çok iyi oldu' cümlesini daha etkili bir değerlendirmeye dönüştürmek için aşağıdakilerden hangisi eklenmelidir?",
+      "secenekler": {
+        "a": "Ağaçların maliyeti ve nereden getirildiği",
+        "b": "Bu ağaçların bahçeye sağlayacağı gölge ve oksijenin öğrenciler üzerindeki etkisi",
+        "c": "Bahçedeki diğer öğrencilerin kaç yaşlarında olduğu"
+      },
+      "dogru": "b",
+      "median_time_s": 40,
+      "ipucu": "İyi bir değerlendirme, yapılan eylemin çevrede veya insanda yarattığı somut faydaya odaklanır.",
+      "id": "s08.turkce.u03.k20.orta.2",
+      "kaynak": "YZ taslağı (kazanım: T.K.8.15)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Şehrin merkezine yapılan yeni park hakkında değerlendirme yapan bir kişi, 'Park yapılması güzel ama her yer betonla kaplandığı için bitkilere çok az yer kalmış, bu da parkın amacına aykırı bir durum' diyerek ne yapmaktadır?",
+      "secenekler": {
+        "a": "Parkın yapımında kullanılan malzemelerin listesini çıkarmaktadır",
+        "b": "Parkın genel görünümünü kendi kriterlerine göre eleştirel bir süzgeçten geçirmektedir",
+        "c": "Parkın açılış tarihini tahmin etmeye çalışmaktadır"
+      },
+      "dogru": "b",
+      "median_time_s": 35,
+      "ipucu": "Kişi bir durumu gözlemleyip kendi bakış açısıyla eksiklikleri üzerinden yorum yapmaktadır.",
+      "id": "s08.turkce.u03.k20.orta.3",
+      "kaynak": "YZ taslağı (kazanım: T.K.8.15)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Doğa ve insan üzerine bir değerlendirme yaparken aşağıdakilerden hangisini kullanmak en doğrudur?",
+      "secenekler": {
+        "a": "Sadece başkalarının fikirlerini tekrar etmek",
+        "b": "Kendi gözlemlerini ve düşüncelerini gerekçeleriyle anlatmak",
+        "c": "Konuyla alakasız kısa kelimeler söylemek"
+      },
+      "dogru": "b",
+      "median_time_s": 20,
+      "ipucu": "Değerlendirme süreci kendi fikirlerimizi ifade etme becerisidir.",
+      "id": "s08.turkce.u03.k20.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: T.K.8.15)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Bir doğa olayını değerlendirirken kullanılan 'Bu durum bana şunu düşündürdü...' ifadesi neyi göstermektedir?",
+      "secenekler": {
+        "a": "Kişinin olaya dair kendi çıkarımını yaptığını",
+        "b": "Kişinin hafızasının çok iyi olduğunu",
+        "c": "Kişinin çok hızlı konuştuğunu"
+      },
+      "dogru": "a",
+      "median_time_s": 20,
+      "ipucu": "Kişi kendi zihinsel sürecinden bahsetmektedir.",
+      "id": "s08.turkce.u03.k20.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: T.K.8.15)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.turkce.u03.k20",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:29:17.526860+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: T.K.8.15)",
+  "video": null
+}

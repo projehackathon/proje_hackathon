@@ -1,0 +1,84 @@
+{
+  "ozet": "Günlük yaşantımızda teknoloji ve kişisel tercihlerimiz refah seviyemizi doğrudan etkileyen unsurlardır. Özellikle mobil telefonların günlük rutinlerimize entegre olması, hem sosyal ilişkilerimizi hem de fiziksel sağlığımızı şekillendiren temel bir faktördür. Örneğin, uyumadan hemen önce telefon kullanmak uyku kalitemizi düşürürken, sevdiğimiz bir belgeseli izlemek zihinsel olarak rahatlamamıza yardımcı olabilir. Kişisel ilgi alanlarımızı, yani film veya görsel sanat tercihlerimizi belirlemek yaşam kalitemizi artırmanın bir yoludur. Ancak sık yapılan bir hata, dijital cihazları sınırsız ve kontrolsüz şekilde kullanarak gerçek hayattaki sosyal etkileşimlerden kopmaktır. Dengeli bir yaklaşım, hem teknolojik avantajlardan yararlanmamızı hem de zihinsel sağlığımızı korumamızı sağlar. Kendi refahımızı artırmak için dijital ekran süresini sınırlı tutmak ve tercihlerimizde bilinçli seçimler yapmak oldukça önemlidir.",
+  "sorular": [
+    {
+      "soru": "Ayşe, akıllı telefonunu yatmadan hemen önce kullandığında ertesi gün okulda kendini yorgun hissettiğini fark ediyor. Ayşe'nin bu sağlık sorununu çözmek için aşağıdakilerden hangisini yapması en mantıklıdır?",
+      "secenekler": {
+        "a": "Daha geç saatte uyumaya çalışmak.",
+        "b": "Uyku saatinden en az bir saat önce telefon kullanımını bırakmak.",
+        "c": "Telefonun ekran parlaklığını en üst düzeye çıkarmak."
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Uyku hijyeni ve mavi ışığın etkileri üzerine düşün.",
+      "id": "s08.ingilizce.u03.k07.orta.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.3.R2)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Mehmet, sosyal medyada sürekli başkalarının neler yaptığını izlemekten dolayı kendini mutsuz hissettiğini söylüyor. Uzmanlar bu durum için hangisini önerir?",
+      "secenekler": {
+        "a": "Dijital detoks yaparak çevrimiçi süresini kontrollü bir şekilde azaltması.",
+        "b": "Daha fazla sosyal medya uygulaması indirerek farklı içerikler izlemesi.",
+        "c": "Telefon kullanımını gece geç saatlere kadar sürdürmesi."
+      },
+      "dogru": "a",
+      "median_time_s": 40,
+      "ipucu": "Dijital refah (digital well-being) kavramını anımsa.",
+      "id": "s08.ingilizce.u03.k07.orta.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.3.R2)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Zeynep, bilim kurgu filmlerini çok seviyor ancak arkadaşları sürekli aksiyon filmi izlemek istiyor. Zeynep'in hem sosyal kalıp hem de kendi tercihlerini koruması için en iyi yol nedir?",
+      "secenekler": {
+        "a": "Arkadaşlarının seçtiği tüm filmlere karşı çıkıp hiçbirine gitmemek.",
+        "b": "Sadece kendi sevdiği türde filmleri izlemeye zorlamak.",
+        "c": "Dönüşümlü bir izleme listesi hazırlayarak orta yolu bulmak."
+      },
+      "dogru": "c",
+      "median_time_s": 50,
+      "ipucu": "Kişisel tercihler ve sosyal uyum dengesine odaklan.",
+      "id": "s08.ingilizce.u03.k07.orta.3",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.3.R2)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Günde birkaç saatten fazla telefon ekranına bakmanın fiziksel sağlığımız üzerindeki en yaygın olumsuz etkisi aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "a": "Göz yorgunluğu ve duruş bozuklukları.",
+        "b": "Daha hızlı kitap okuma yeteneği.",
+        "c": "Arkadaş sayısının artması."
+      },
+      "dogru": "a",
+      "median_time_s": 25,
+      "ipucu": "Ekran karşısında geçirilen uzun sürenin vücuda etkisini düşün.",
+      "id": "s08.ingilizce.u03.k07.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.3.R2)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Bir insanın gün içerisindeki mutluluğunu ve yaşam kalitesini artırmak için yapabileceği sağlıklı tercihe ne ad verilir?",
+      "secenekler": {
+        "a": "Well-being (Refah / İyi olma hali).",
+        "b": "Digital addiction (Dijital bağımlılık).",
+        "c": "Screen time (Ekran süresi)."
+      },
+      "dogru": "a",
+      "median_time_s": 20,
+      "ipucu": "Ünitenin başlığındaki pozitif kavramı hatırla.",
+      "id": "s08.ingilizce.u03.k07.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.3.R2)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.ingilizce.u03.k07",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T01:57:05.008472+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: ENG.8.3.R2)",
+  "video": null
+}

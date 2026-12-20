@@ -1,0 +1,84 @@
+{
+  "ozet": "Yaşamda karşılaşılan zorluklar, gelişmemiz ve öğrenmemiz için karşımıza çıkan doğal engellerdir. Bu engellerin üstesinden gelmek, sadece istekli olmayı değil, aynı zamanda kararlı bir çalışma disiplini ve sabırlı olmayı gerektirir. Örneğin, zorlandığınız bir matematik problemini tek seferde çözemediğinizde pes etmek yerine, farklı yöntemler deneyerek üzerinde vakit harcadığınızda başarı kaçınılmazdır. Zaman, çözüm sürecinin en önemli müttefikidir; aceleci davranmak genellikle daha çok hata yapmamıza sebep olur. Birçok kişi, karşılaştığı ilk başarısızlıkta yeteneksiz olduğunu düşünerek hemen vazgeçme hatasına düşer. Oysa gerçek başarı, zorlukları aşmak için verilen sürekli çabanın bir sonucudur. Karşılaştığınız her zorluk, aslında becerilerinizi geliştirmeniz için size sunulmuş değerli bir fırsattır.",
+  "sorular": [
+    {
+      "soru": "Bir öğrenci, enstrüman çalmaya başladığında ilk haftalarda seslerin istediği gibi çıkmadığını fark eder. Bu durum karşısında pes etmek yerine her gün 20 dakika çalışmaya devam ederse sonuç ne olur?",
+      "secenekler": {
+        "a": "Yeteneği olmadığı için asla öğrenemez.",
+        "b": "Zamanla kas hafızası gelişir ve sesi daha iyi kontrol eder.",
+        "c": "Sadece çok yetenekli olanlar müzik yapabilir, çabalaması anlamsızdır."
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Çaba, becerilerin zamanla nasıl değiştiğini düşün.",
+      "id": "s08.rehberlik.u01.k09.orta.1",
+      "kaynak": "YZ taslağı (kazanım: kod yok)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Zorlu bir proje hazırlarken sürenin daraldığını fark eden bir öğrencinin en etkili çözüm yolu aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "a": "Projeyi olduğu gibi bırakıp pes etmek.",
+        "b": "Hiç uyumadan her şeyi bir anda yapmaya çalışmak.",
+        "c": "Projeyi küçük parçalara bölerek zamanı verimli kullanmak."
+      },
+      "dogru": "c",
+      "median_time_s": 40,
+      "ipucu": "Zaman yönetimi, büyük sorunları küçük parçalara bölerek çözmeyi içerir.",
+      "id": "s08.rehberlik.u01.k09.orta.2",
+      "kaynak": "YZ taslağı (kazanım: kod yok)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Başarılı sporcuların çoğu, ilk denemelerinde başarısız olduklarını ancak çalışmaya devam ettiklerini belirtir. Bu durum hangi gerçeği kanıtlar?",
+      "secenekler": {
+        "a": "Başarının sadece şans ve yetenekle ilgili olduğunu.",
+        "b": "Zorlukların zaman ve emekle aşılabileceğini.",
+        "c": "Zorlanan kişilerin o işten hemen vazgeçmesi gerektiğini."
+      },
+      "dogru": "b",
+      "median_time_s": 35,
+      "ipucu": "Emek ve sürekliliğin başarı üzerindeki etkisini hatırla.",
+      "id": "s08.rehberlik.u01.k09.orta.3",
+      "kaynak": "YZ taslağı (kazanım: kod yok)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Zor bir durumla karşılaştığımızda vazgeçmemek için bize en çok ne yardımcı olur?",
+      "secenekler": {
+        "a": "Pes etmek.",
+        "b": "Sabır ve çaba.",
+        "c": "Korku duymak."
+      },
+      "dogru": "b",
+      "median_time_s": 20,
+      "ipucu": "Başarıya giden yolda çalışkanlık önemlidir.",
+      "id": "s08.rehberlik.u01.k09.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: kod yok)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Yaşadığımız bir zorluğu aşmak için zamanın önemi nedir?",
+      "secenekler": {
+        "a": "Zamanın bir önemi yoktur.",
+        "b": "Her şey bir saniyede olmalıdır.",
+        "c": "Değişim ve çözüm için zamana ihtiyaç vardır."
+      },
+      "dogru": "c",
+      "median_time_s": 20,
+      "ipucu": "Gelişim bir anda olmaz, bir süreçtir.",
+      "id": "s08.rehberlik.u01.k09.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: kod yok)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.rehberlik.u01.k09",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:17:12.379420+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: kod yok)",
+  "video": null
+}

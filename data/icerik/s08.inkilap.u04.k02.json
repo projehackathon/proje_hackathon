@@ -1,0 +1,84 @@
+{
+  "ozet": "Türk modernleşmesi, Cumhuriyetin ilanından sonra toplumsal, siyasal ve hukuki alanlarda çağdaş medeniyetler seviyesine ulaşmayı hedefleyen köklü değişim sürecidir. Bu süreç, aklın ve bilimin rehberliğinde toplumun kendi ayakları üzerinde duran özgür bireylerden oluşmasını amaçlar. Örneğin, kılık kıyafet inkılabı sadece dış görünüşü değil, toplumda eşitlik ve modern bir görünüm sergilemeyi de hedefler. Ancak modernleşmeyi sadece batıdan gelen araçları doğrudan taklit etmekle karıştırmak sık yapılan bir hatadır; gerçek inkılapçılık kültürümüzle sentezlenmiş akılcı bir değişimdir. Atatürk, bu inkılapları yaparken Türk milletinin çağın gerekliliklerine göre yeniden yapılandırılmasını ve tam bağımsızlığın korunmasını esas almıştır. Bu çalışmaların her biri, devletin laik, demokratik ve modern temeller üzerinde yükselmesini sağlamıştır.",
+  "sorular": [
+    {
+      "soru": "Atatürk, eğitim alanında Tevhid-i Tedrisat Kanunu'nu kabul ederek eğitimde birliği sağlamıştır. Bu düzenlemenin en temel amacı aşağıdakilerden hangisi olabilir?",
+      "secenekler": {
+        "a": "Eğitimi tamamen yabancı dillere dayalı hale getirmek",
+        "b": "Farklı eğitim modelleri yerine ortak bir milli eğitim anlayışı kurmak",
+        "c": "Eğitimden dini bilgileri tamamen kaldırmak"
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Tevhid-i Tedrisat kelimesinin anlamını hatırlamaya çalış.",
+      "id": "s08.inkilap.u04.k02.orta.1",
+      "kaynak": "YZ taslağı (kazanım: İTA.8.4.2)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Soyadı Kanunu'nun kabulü ile halkın bir kısmına verilen lakapların kaldırılması ve herkesin tek bir soyadı alması, toplum yapısında hangi gelişmeye neden olmuştur?",
+      "secenekler": {
+        "a": "Toplumsal sınıf farklılıklarını azaltarak eşitliği sağlamıştır",
+        "b": "Devletin vergi gelirlerini artırmıştır",
+        "c": "Yabancıların ülkemizdeki varlığını sona erdirmiştir"
+      },
+      "dogru": "a",
+      "median_time_s": 50,
+      "ipucu": "Lakaplar geçmişte kişileri statü farklarına göre ayırıyordu.",
+      "id": "s08.inkilap.u04.k02.orta.2",
+      "kaynak": "YZ taslağı (kazanım: İTA.8.4.2)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Kadınlara milletvekili seçme ve seçilme hakkının verilmesi, modernleşme sürecinde hangi temel ilkenin yansımasıdır?",
+      "secenekler": {
+        "a": "Devletçilik",
+        "b": "Cumhuriyetçilik",
+        "c": "İnkılapçılık"
+      },
+      "dogru": "b",
+      "median_time_s": 40,
+      "ipucu": "Seçim, oy kullanmak ve temsil edilmek doğrudan yönetim şekliyle ilgilidir.",
+      "id": "s08.inkilap.u04.k02.orta.3",
+      "kaynak": "YZ taslağı (kazanım: İTA.8.4.2)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Hangi inkılap ile Latin alfabesine geçiş yapılmıştır?",
+      "secenekler": {
+        "a": "Harf İnkılabı",
+        "b": "Soyadı Kanunu",
+        "c": "Saltanatın Kaldırılması"
+      },
+      "dogru": "a",
+      "median_time_s": 20,
+      "ipucu": "Soru zaten alfabeden bahsediyor.",
+      "id": "s08.inkilap.u04.k02.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: İTA.8.4.2)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Türk modernleşmesinin temel amacı nedir?",
+      "secenekler": {
+        "a": "Geçmişin tüm izlerini silmek",
+        "b": "Çağdaş medeniyetler seviyesine ulaşmak",
+        "c": "Sadece ekonomik kalkınma sağlamak"
+      },
+      "dogru": "b",
+      "median_time_s": 25,
+      "ipucu": "Atatürk'ün hedeflediği temel vizyonu düşün.",
+      "id": "s08.inkilap.u04.k02.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: İTA.8.4.2)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.inkilap.u04.k02",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:12:15.799164+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: İTA.8.4.2)",
+  "video": null
+}

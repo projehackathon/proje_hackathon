@@ -1,0 +1,84 @@
+{
+  "ozet": "Kariyer gelişimi, bireyin ilgi, yetenek ve değerlerini tanıyarak kendisine en uygun lise türünü belirleme sürecidir. Bir öğrenci, sayısal derslerdeki başarısını ve merakını göz önüne alarak Fen Liselerini değerlendirebilir veya sanata olan tutkusunu Güzel Sanatlar Liseleri ile birleştirebilir. Kendinizi tanımak, gelecekte mutlu olacağınız bir meslek yolculuğunun temel taşıdır. Örneğin, el becerisi yüksek olan bir öğrencinin teknik yetkinliğini geliştirebileceği Mesleki ve Teknik Anadolu Liselerini tercih etmesi mantıklı bir adımdır. Sık yapılan en büyük yanlış ise kendi ilgi alanlarını görmezden gelerek sadece arkadaş ortamına veya arkadaş çevresinin yönlendirmesine göre lise tercihi yapmaktır. Oysa lise, sadece bir okul değil, potansiyelinizi keşfedeceğiniz kişisel bir gelişim platformudur. Kendi özelliklerinizi doğru analiz etmek, akademik başarınızı doğrudan olumlu yönde etkileyecektir.",
+  "sorular": [
+    {
+      "soru": "Sayısal derslere özel bir ilgisi olan ve deney yapmaktan büyük keyif alan Can, okulunda düzenlenen TÜBİTAK projelerinde her zaman yer almaktadır. Can'ın bu özellikleri, aşağıdaki lise türlerinden hangisiyle doğrudan örtüşür?",
+      "secenekler": {
+        "a": "Sosyal Bilimler Lisesi",
+        "b": "Fen Lisesi",
+        "c": "Güzel Sanatlar Lisesi"
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Analitik düşünme ve fen bilimlerine ilgi ön plandadır.",
+      "id": "s08.rehberlik.u02.k05.orta.1",
+      "kaynak": "YZ taslağı (kazanım: kod yok)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir öğrencinin akademik başarısının yanında resim ve heykel gibi alanlarda yoğunlaşmak istemesi ve bu becerilerini profesyonel bir seviyeye taşımayı hedeflemesi, lise seçiminde hangi unsuru göz önünde bulundurması gerektiğini gösterir?",
+      "secenekler": {
+        "a": "Kişisel yetenek ve sanatsal ilgi",
+        "b": "Okulun evine olan uzaklığı",
+        "c": "Sadece yabancı dil dersindeki başarısı"
+      },
+      "dogru": "a",
+      "median_time_s": 50,
+      "ipucu": "Öğrencinin hobi ve yeteneklerine odaklanın.",
+      "id": "s08.rehberlik.u02.k05.orta.2",
+      "kaynak": "YZ taslağı (kazanım: kod yok)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Gelecekte mühendislik alanında çalışmak isteyen bir öğrenci, uygulamalı derslerin ağırlıklı olduğu ve teknik becerilerin ön planda tutulduğu bir lise türü seçmek istiyor. Bu öğrencinin hedefiyle en uyumlu lise türü hangisidir?",
+      "secenekler": {
+        "a": "İmam Hatip Lisesi",
+        "b": "Anadolu Lisesi",
+        "c": "Mesleki ve Teknik Anadolu Lisesi"
+      },
+      "dogru": "c",
+      "median_time_s": 55,
+      "ipucu": "Uygulamalı eğitim ve teknik alanlar anahtar kelimedir.",
+      "id": "s08.rehberlik.u02.k05.orta.3",
+      "kaynak": "YZ taslağı (kazanım: kod yok)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Kendi ilgi ve yeteneklerini tanıyan bir öğrencinin, buna uygun bir lise seçmesi sürecine ne ad verilir?",
+      "secenekler": {
+        "a": "Kariyer gelişimi",
+        "b": "Ezberleme",
+        "c": "Rastgele seçim"
+      },
+      "dogru": "a",
+      "median_time_s": 20,
+      "ipucu": "Kendi geleceğini planlamak ile ilgilidir.",
+      "id": "s08.rehberlik.u02.k05.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: kod yok)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Lise tercihi yaparken aşağıdakilerden hangisi bir öğrencinin kendi özelliklerini yansıtır?",
+      "secenekler": {
+        "a": "En yakın arkadaşının tercihi",
+        "b": "Kendi ilgi ve becerileri",
+        "c": "Okulun popülerliği"
+      },
+      "dogru": "b",
+      "median_time_s": 25,
+      "ipucu": "Kendi içsel özelliklerine odaklanın.",
+      "id": "s08.rehberlik.u02.k05.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: kod yok)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.rehberlik.u02.k05",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:18:04.674593+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: kod yok)",
+  "video": null
+}

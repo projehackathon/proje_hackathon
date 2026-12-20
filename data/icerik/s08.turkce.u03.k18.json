@@ -1,0 +1,84 @@
+{
+  "ozet": "Etkili bir iletişim, karşılıklı bilgi akışı ve paylaşımla güçlenen dinamik bir süreçtir. İletişimi sürdürmek amacıyla soru sormak, karşıdaki kişinin anlattıklarına değer verdiğimizi gösteren en temel yöntemdir. Örneğin, bir arkadaşınız tatil anısını anlatırken 'Peki, orada en çok hangi yemeği beğendin?' şeklinde soru sormanız, sohbetin devam etmesini sağlar. Sadece kendi anlattıklarınızla konuşmayı domine etmek, iletişimi tek taraflı hale getirir. Sık yapılan bir yanlış ise, açık uçlu sorular yerine sadece 'evet' veya 'hayır' cevabı alacağımız sorulara odaklanmaktır. Doğru soru sorma becerisi, karşımızdakini dinlediğimizi kanıtlar. Bu sayede hem sosyal ilişkilerimiz gelişir hem de yeni bilgiler ediniriz.",
+  "sorular": [
+    {
+      "soru": "Bir arkadaşınız size 'Bugün okulda düzenlenen bilim şenliğinde çok eğlendim.' dedi. İletişimi en etkili şekilde sürdürmek için hangi soru tercih edilmelidir?",
+      "secenekler": {
+        "a": "Saat kaçta eve döndün?",
+        "b": "Hangi stant senin ilgini daha çok çekti?",
+        "c": "Kaç kişi katılmıştı?"
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Cevabı tek kelime olmayan, karşıdakini konuşmaya teşvik eden seçeneği bul.",
+      "id": "s08.turkce.u03.k18.orta.1",
+      "kaynak": "YZ taslağı (kazanım: T.K.8.4)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Öğretmeniniz 'Doğa koruma projelerimiz hakkında ne düşünüyorsunuz?' diye sordu. Bu iletişimi derinleştirmek isteyen bir öğrenci nasıl bir soruyla karşılık vermelidir?",
+      "secenekler": {
+        "a": "Projemiz okul bahçesinde mi uygulanacak?",
+        "b": "Bu projede yer almak notumu etkiler mi?",
+        "c": "Projenin hedeflerine ulaşması için hangi gönüllülük görevlerini üstlenebiliriz?"
+      },
+      "dogru": "c",
+      "median_time_s": 60,
+      "ipucu": "Sohbetin konusunu daha spesifik bir detaya taşıyan ve çözüm odaklı olanı seç.",
+      "id": "s08.turkce.u03.k18.orta.2",
+      "kaynak": "YZ taslağı (kazanım: T.K.8.4)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir komşunuz 'Sonbaharda doğa yürüyüşleri yapmayı çok seviyorum.' dedi. İletişimi devam ettirmek için hangisi en yerinde bir tepki olur?",
+      "secenekler": {
+        "a": "Genelde hangi rotaları tercih ediyorsun, hangi özellikleriyle seni etkiliyor?",
+        "b": "Yürüyüş yaparken yanında su alıyor musun?",
+        "c": "Bu mevsimde hava genelde soğuk oluyor değil mi?"
+      },
+      "dogru": "a",
+      "median_time_s": 50,
+      "ipucu": "Kişinin duygularını ve tercihlerini sorgulayan seçenek daha kapsayıcıdır.",
+      "id": "s08.turkce.u03.k18.orta.3",
+      "kaynak": "YZ taslağı (kazanım: T.K.8.4)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "İletişimi sürdürmek amacıyla soru sormanın temel amacı aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "a": "Karşıdaki kişiyi sorguya çekmek",
+        "b": "Sohbetin devam etmesini sağlamak",
+        "c": "Kendi bildiklerimizi kanıtlamak"
+      },
+      "dogru": "b",
+      "median_time_s": 20,
+      "ipucu": "İletişim, bir paylaşım ve akış sürecidir.",
+      "id": "s08.turkce.u03.k18.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: T.K.8.4)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Aşağıdakilerden hangisi iletişimi daha canlı tutan, açık uçlu bir sorudur?",
+      "secenekler": {
+        "a": "Dersini yaptın mı?",
+        "b": "Bugün nasıl bir gün geçirdin?",
+        "c": "Yemeğini yedin mi?"
+      },
+      "dogru": "b",
+      "median_time_s": 25,
+      "ipucu": "Kısa ve 'evet/hayır' cevabı alan sorulardan kaçınmalısın.",
+      "id": "s08.turkce.u03.k18.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: T.K.8.4)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.turkce.u03.k18",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:29:12.949828+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: T.K.8.4)",
+  "video": null
+}

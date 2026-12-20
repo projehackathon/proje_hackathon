@@ -1,0 +1,84 @@
+{
+  "ozet": "Kişisel yaşam ve iyi olma hali, hem fiziksel hem de dijital dünyadaki tercihlerimizle şekillenir. Sağlıklı bir yaşam sürdürmek için mobil telefonların günlük hayattaki kullanım süresini dengeli tutmak büyük önem taşır. Örneğin, gece uyumadan hemen önce ekranlara bakmak yerine kitap okumak, zihinsel rahatlamayı ve uyku kalitesini doğrudan artırır. Aynı şekilde, izlediğimiz filmlerin veya takip ettiğimiz görsel sanatların ruh halimiz üzerinde olumlu etkileri vardır. Sık yapılan temel bir yanlış ise, dijital dünyayı gerçek sosyal etkileşimlerin önüne koyarak ekran başında aşırı vakit geçirmektir. Bilinçli bir kullanıcı olarak tercihlerimizi sağlığımıza göre ayarlamak, yaşam kalitemizi yükseltir.",
+  "sorular": [
+    {
+      "soru": "Ahmet, her gün okuldan sonra üç saat boyunca sosyal medyada dolaşıyor ve uyumadan önce telefonuyla oyun oynuyor. Arkadaşları onu dışarı davet ettiğinde ise kendini çok yorgun hissedip teklifi reddediyor. Ahmet'in yaşadığı bu durumu en iyi özetleyen ifade hangisidir?",
+      "secenekler": {
+        "a": "He has a balanced social life and digital habit.",
+        "b": "His phone usage negatively affects his physical well-being.",
+        "c": "He prefers watching films instead of using his phone."
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Ahmet'in tercihleri sosyal hayatını ve fiziksel durumunu nasıl etkilemiş?",
+      "id": "s08.ingilizce.u03.k14.orta.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.3.W3)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Ayşe, son zamanlarda sadece korku filmleri izlediğini ve geceleri uyumakta zorluk çektiğini söylüyor. Bir arkadaşı ona film seçimlerini değiştirmesini öneriyor. Arkadaşının tavsiyesine göre, Ayşe için en sağlıklı seçim ne olabilir?",
+      "secenekler": {
+        "a": "Watching intense horror films every single night.",
+        "b": "Switching to calm and inspiring documentaries or art-themed films.",
+        "c": "Using a mobile phone for five hours after watching the film."
+      },
+      "dogru": "b",
+      "median_time_s": 40,
+      "ipucu": "Korku filmlerinin uyku üzerindeki etkisini dengelemek için nasıl bir tür izlemeli?",
+      "id": "s08.ingilizce.u03.k14.orta.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.3.W3)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Dijital bağımlılığı azaltmak isteyen bir grup öğrenci bir plan yapıyor. Hangisi bu planın 'kişisel iyi olma hali' için en yapıcı adımıdır?",
+      "secenekler": {
+        "a": "Keeping the phone in the bedroom all night long.",
+        "b": "Spending more time on mobile games to relieve stress.",
+        "c": "Setting a time limit for phone use and engaging in outdoor arts activities."
+      },
+      "dogru": "c",
+      "median_time_s": 50,
+      "ipucu": "Ekran süresini sınırlamak ve sosyal aktivite yapmak üzerine düşün.",
+      "id": "s08.ingilizce.u03.k14.orta.3",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.3.W3)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Which activity is a good example of 'well-being' for a student?",
+      "secenekler": {
+        "a": "Spending 8 hours on the phone.",
+        "b": "Going for a walk in the park.",
+        "c": "Ignoring friends for social media."
+      },
+      "dogru": "b",
+      "median_time_s": 20,
+      "ipucu": "Hangi seçenek fiziksel veya zihinsel sağlık için faydalıdır?",
+      "id": "s08.ingilizce.u03.k14.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.3.W3)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Excessive phone use can cause which of the following problems?",
+      "secenekler": {
+        "a": "Better sleep quality.",
+        "b": "Increased physical exercise.",
+        "c": "Eye strain and fatigue."
+      },
+      "dogru": "c",
+      "median_time_s": 25,
+      "ipucu": "Çok fazla ekran başında kalmak vücutta neye sebep olur?",
+      "id": "s08.ingilizce.u03.k14.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.3.W3)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.ingilizce.u03.k14",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T01:57:15.400846+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: ENG.8.3.W3)",
+  "video": null
+}

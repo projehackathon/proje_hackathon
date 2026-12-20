@@ -1,0 +1,84 @@
+{
+  "ozet": "Okumada materyal seçimini yönetebilme, bir bireyin ilgi alanlarına, ihtiyaçlarına ve gelişim düzeyine uygun metinleri bilinçli bir şekilde belirleyebilme becerisini ifade eder. Örneğin, bir arkadaşınız uzay araştırmalarına ilgi duyuyorsa sadece popüler bilim dergilerini veya astronomi hakkındaki güvenilir kitapları seçmesi bu yönetimi doğru yaptığını gösterir. Materyal seçerken metnin dilinin seviyemize uygun olması ve bize doğru bilgiler sunması büyük önem taşır. Ancak sık yapılan temel bir yanlış, sadece arkadaşların popüler bulduğu veya kapağı çok çekici görünen kitapları, içeriği ilgi alanımıza hitap etmese bile körü körüne okumaya çalışmaktır. Bu durum okuma motivasyonumuzu düşürür ve verimsiz bir sürece yol açar. Kendi okuma serüvenimizi yönetmek, bizi hem daha bilgili hem de daha mutlu bir okur yapar.",
+  "sorular": [
+    {
+      "soru": "Bir öğrenci, dönem ödevi için 'Güneş Sistemi' hakkında bilgi toplamak istemektedir. Ancak kütüphaneden aldığı kitap, akademik terimlerle dolu ve üniversite düzeyinde bir dille yazılmıştır. Bu öğrencinin yaşadığı temel sorun nedir ve nasıl çözülmelidir?",
+      "secenekler": {
+        "a": "Kitabın konusu ilginç değil, farklı bir konu seçmelidir.",
+        "b": "Okuma materyali yaşına uygun değil, kendi seviyesine göre düzenlenmiş kaynaklara yönelmelidir.",
+        "c": "Kitap çok kalın olduğu için kısa bir özetini internetten bulmalıdır."
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Okuma materyali seçerken hedef kitlenin kim olduğuna dikkat edilmelidir.",
+      "id": "s08.turkce.u05.k09.orta.1",
+      "kaynak": "YZ taslağı (kazanım: T.O.8.1)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Ayşe, boş zamanlarında vakit geçirmek için bir kitap seçmek istiyor. Çok popüler olan ama tarzı hiç hoşlanmadığı korku türündeki bir kitabı listesinin başına ekliyor. Ayşe'nin bu seçimi neden materyal yönetimi açısından verimsizdir?",
+      "secenekler": {
+        "a": "Popüler olan her kitap mutlaka kaliteli ve herkese hitap eder.",
+        "b": "Kendi ilgi ve ihtiyaçlarını göz ardı edip başkalarının tercihlerine yöneldiği için.",
+        "c": "Kitabın türü ne olursa olsun mutlaka okunması gerektiği için."
+      },
+      "dogru": "b",
+      "median_time_s": 40,
+      "ipucu": "Okuma materyali seçiminde bireysel ilgi alanları en önemli kriterdir.",
+      "id": "s08.turkce.u05.k09.orta.2",
+      "kaynak": "YZ taslağı (kazanım: T.O.8.1)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Can, dijital bir haber kaynağında farklı makalelerle karşılaşmaktadır. Okumaya başladığı bir metnin güvenilirliğini nasıl sorgulamalıdır?",
+      "secenekler": {
+        "a": "Yazının başlığı çok ilgi çekici olduğu için doğru kabul etmelidir.",
+        "b": "Metni yazan kişinin uzmanlığına ve kaynakça kısmındaki bilgilere bakmalıdır.",
+        "c": "Sayfadaki reklam sayısı azsa o metin kesinlikle bilimseldir."
+      },
+      "dogru": "b",
+      "median_time_s": 35,
+      "ipucu": "Güvenilir materyal seçimi için yazarın niteliğine odaklanılmalıdır.",
+      "id": "s08.turkce.u05.k09.orta.3",
+      "kaynak": "YZ taslağı (kazanım: T.O.8.1)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Okuma materyali seçerken aşağıdakilerden hangisi en önemli kriterdir?",
+      "secenekler": {
+        "a": "Kitabın çok kalın olması",
+        "b": "Okuyucunun ilgi ve gelişim düzeyi",
+        "c": "Kitabın kapağının çok süslü olması"
+      },
+      "dogru": "b",
+      "median_time_s": 20,
+      "ipucu": "Kendimize uygun olanı bulmak için neleri sevdiğimizi bilmeliyiz.",
+      "id": "s08.turkce.u05.k09.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: T.O.8.1)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "İlgi duymadığımız bir konuda yazılmış ağır bir metni okumaya çalışmak hangi sonucu doğurur?",
+      "secenekler": {
+        "a": "Okuma isteğinin ve motivasyonun azalması",
+        "b": "Her konuyu çok hızlı bir şekilde öğrenmek",
+        "c": "Okuma hızının otomatik olarak artması"
+      },
+      "dogru": "a",
+      "median_time_s": 20,
+      "ipucu": "Zevk almadığımız bir işi yapmak genellikle bizi çabuk yorar.",
+      "id": "s08.turkce.u05.k09.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: T.O.8.1)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.turkce.u05.k09",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:35:05.081868+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: T.O.8.1)",
+  "video": null
+}

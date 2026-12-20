@@ -1,0 +1,84 @@
+{
+  "ozet": "Şehir ve mahalle hayatı, sunduğu sosyal olanaklar, spor etkinlikleri ve yaşam tarzları açısından birbirlerinden büyük ölçüde ayrılır. Şehir hayatı; sinemalar, büyük alışveriş merkezleri ve çeşitli spor tesisleri gibi sayısız imkan sunarken, kırsal yaşam daha sakin, huzurlu ve doğal bir ortam vaat eder. Örneğin, bir şehirde her hafta farklı bir tiyatro oyununa gidebilirken, bir köyde doğa yürüyüşleri yapıp temiz havanın tadını çıkarabilirsiniz. Ancak, şehirlerin kalabalık ve gürültülü olması, kırsalın ise sosyal olanaklar bakımından kısıtlı olması bazı zorluklar yaratabilir. Öğrenciler genellikle şehir hayatının sadece avantajlarına veya kırsalın sadece dezavantajlarına odaklanarak tek taraflı düşünme hatasına düşebilirler. Oysa her iki yaşam biçiminin de kendine has hem avantajları hem de dezavantajları vardır. Bu yüzden, bir yerin yaşam kalitesini değerlendirirken o bölgenin hem sosyal fırsatlarını hem de huzur düzeyini birlikte analiz etmek gerekir.",
+  "sorular": [
+    {
+      "soru": "Ayşe, şehrin çok kalabalık ve gürültülü olduğunu düşünerek huzurlu bir ortam arıyor. Kırsal bölgeye taşındığında hangi aktiviteyi en az beklemelidir?",
+      "secenekler": {
+        "a": "Kendi bahçesinde taze sebze yetiştirmek.",
+        "b": "Dünyaca ünlü bir müzisyenin canlı konserine gitmek.",
+        "c": "Doğa ile iç içe sabah yürüyüşleri yapmak."
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Sosyal etkinliklerin yoğunluğu nerede daha fazladır?",
+      "id": "s08.ingilizce.u05.k23.orta.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.5.S5)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Mehmet büyük bir şehirde yaşamayı tercih ediyor çünkü spor etkinliklerini takip etmek istiyor. Mehmet için şehir hayatının en belirgin avantajı nedir?",
+      "secenekler": {
+        "a": "Daha temiz bir hava solumak.",
+        "b": "Farklı spor branşlarındaki profesyonel maçlara kolayca erişmek.",
+        "c": "Trafik stresinden tamamen kurtulmak."
+      },
+      "dogru": "b",
+      "median_time_s": 40,
+      "ipucu": "Şehirlerde stadyumlar ve spor kompleksleri yaygındır.",
+      "id": "s08.ingilizce.u05.k23.orta.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.5.S5)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir arkadaşınız 'Şehirde yaşamak çok stresli ama kırsalda da sıkılıyorum' diyor. Ona hangi yaşam biçimini seçmesi gerektiğini önermek için ne yapmalısınız?",
+      "secenekler": {
+        "a": "Sadece köy hayatının faydalarını anlatmalısınız.",
+        "b": "Şehrin tüm sosyal olanaklarının kırsalda da olduğunu söylemelisiniz.",
+        "c": "İki yaşam tarzının avantaj ve dezavantajlarını kıyaslamasına yardımcı olmalısınız."
+      },
+      "dogru": "c",
+      "median_time_s": 50,
+      "ipucu": "Doğru karar vermek için karşılaştırmalı düşünmek gerekir.",
+      "id": "s08.ingilizce.u05.k23.orta.3",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.5.S5)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Hangisi genellikle şehir hayatının bir özelliği olarak kabul edilir?",
+      "secenekler": {
+        "a": "Çok sayıda müze ve sinema bulunması.",
+        "b": "Her yerin çok sessiz ve sakin olması.",
+        "c": "Tarım ve hayvancılıkla uğraşmak."
+      },
+      "dogru": "a",
+      "median_time_s": 20,
+      "ipucu": "Şehirde sosyal aktiviteler daha fazladır.",
+      "id": "s08.ingilizce.u05.k23.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.5.S5)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Kırsal yaşamın temel avantajı hangisidir?",
+      "secenekler": {
+        "a": "Gelişmiş toplu taşıma ağları.",
+        "b": "Doğa ile iç içe, huzurlu bir yaşam.",
+        "c": "Her an ulaşılabilir alışveriş merkezleri."
+      },
+      "dogru": "b",
+      "median_time_s": 20,
+      "ipucu": "Kırsalda gürültü az, huzur çoktur.",
+      "id": "s08.ingilizce.u05.k23.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.5.S5)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.ingilizce.u05.k23",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:03:12.178094+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: ENG.8.5.S5)",
+  "video": null
+}

@@ -1,0 +1,84 @@
+{
+  "ozet": "Etnik çalgılar, belirli bir kültürün tarihini, duygularını ve yaşam tarzını yansıtan o bölgeye özgü enstrümanlardır. Örneğin, Orta Asya müziğinin önemli bir parçası olan kopuz, telleri ve gövde yapısıyla o kültürün göçebe yaşamına dair izler taşır. Bu çalgılar genellikle doğal malzemelerden yapılır ve çalınış teknikleri gelenekten geleneğe aktarılır. Farklı kültürlerin çalgılarını karşılaştırırken, sadece seslerine değil, üretimlerinde kullanılan malzemelere ve kültürel işlevlerine de bakmak gerekir. Sıkça yapılan bir yanlış ise, her etnik çalgının modern müzik aletleri gibi standart bir yapıda olduğunu düşünmektir. Oysa her etnik çalgı, kendi bölgesinin ikliminden ve malzemesinden izler taşıyan eşsiz bir yapıya sahiptir.",
+  "sorular": [
+    {
+      "soru": "Bir müzik araştırmacısı, Türk kültüründeki bağlamayı ile İspanyol kültüründeki flamenko gitarını karşılaştırıyor. İkisinin de telli olması ortak özellik iken, aralarındaki en belirgin yapısal fark nedir?",
+      "secenekler": {
+        "a": "Bağlamanın gövdesinin daha büyük ve sapının kısa olması.",
+        "b": "Bağlamanın tekne yapısının oyma ağaçtan, gitarın ise genellikle daha ince plakalardan oluşması.",
+        "c": "Gitarın tellerinin metal yerine plastik olması."
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Üretim tekniklerine ve gövde yapısına odaklanın.",
+      "id": "s08.muzik.u02.k02.orta.1",
+      "kaynak": "YZ taslağı (kazanım: MÜZ.8.2.2)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Doğu Asya'da kullanılan 'koto' ile Anadolu'nun 'kanun' çalgısı karşılaştırıldığında, hangisi bu çalgıların icra biçimini doğru şekilde açıklar?",
+      "secenekler": {
+        "a": "İkisi de parmak uçlarıyla vurularak çalınır.",
+        "b": "Koto yere konularak, kanun ise kucakta veya masa üzerinde yatay çalınır.",
+        "c": "Koto yay ile, kanun ise mızrapla çalınır."
+      },
+      "dogru": "b",
+      "median_time_s": 40,
+      "ipucu": "Çalgıların yerleştirilme biçimlerini düşünün.",
+      "id": "s08.muzik.u02.k02.orta.2",
+      "kaynak": "YZ taslağı (kazanım: MÜZ.8.2.2)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir etnik çalgının yapımında kullanılan malzeme, o kültürün coğrafyasını nasıl etkiler?",
+      "secenekler": {
+        "a": "Bölgede bol bulunan ağaç veya deri türü, çalgının ses tınısını belirleyen en önemli unsurdur.",
+        "b": "Malzeme seçimi sadece süsleme amacıyla yapılır.",
+        "c": "Sadece metal kullanılan çalgılar her bölgede aynı sesi verir."
+      },
+      "dogru": "a",
+      "median_time_s": 35,
+      "ipucu": "Coğrafi koşullar hammaddeye ulaşımı doğrudan etkiler.",
+      "id": "s08.muzik.u02.k02.orta.3",
+      "kaynak": "YZ taslağı (kazanım: MÜZ.8.2.2)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Aşağıdakilerden hangisi bir 'etnik çalgı' tanımına daha uygundur?",
+      "secenekler": {
+        "a": "Sadece fabrikalarda üretilen elektrikli klavye.",
+        "b": "Belli bir bölgenin kültürünü ve geleneklerini yansıtan çalgı.",
+        "c": "Her ülkede aynı şekilde üretilen standart piyano."
+      },
+      "dogru": "b",
+      "median_time_s": 20,
+      "ipucu": "Etnik kelimesinin kültürel köken ile ilişkisini hatırlayın.",
+      "id": "s08.muzik.u02.k02.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: MÜZ.8.2.2)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Kopuz, Türk kültüründe hangi bölge ve yaşam biçimiyle özdeşleşmiş bir çalgıdır?",
+      "secenekler": {
+        "a": "Orta Asya ve göçebe kültürü.",
+        "b": "Avrupa ve modern şehir hayatı.",
+        "c": "Güney Amerika ve tropikal iklim."
+      },
+      "dogru": "a",
+      "median_time_s": 15,
+      "ipucu": "Tarihteki kökenine dair ipucunu metinden hatırlayın.",
+      "id": "s08.muzik.u02.k02.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: MÜZ.8.2.2)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.muzik.u02.k02",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:15:17.851106+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: MÜZ.8.2.2)",
+  "video": null
+}

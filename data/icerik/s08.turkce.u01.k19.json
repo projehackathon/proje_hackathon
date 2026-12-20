@@ -1,0 +1,84 @@
+{
+  "ozet": "Medya okuryazarlığı, basılı ve dijital mecralarda karşılaştığımız bilgilerin doğruluğunu, amacını ve taraflılığını analiz etme becerisidir. Örneğin, sosyal medyada paylaşılan heyecan verici bir haber başlığını görmeden önce, bilginin kaynağını kontrol etmek ve tarafsız olup olmadığını düşünmek bu yetkinliğin bir parçasıdır. Dijital dünyada her gördüğümüz bilginin gerçek olduğu varsayımı en sık yapılan yanlışlardan biridir. Bilgi kirliliğinden korunmak için metnin yazarının kim olduğunu ve hangi amaçla yazıldığını sorgulamalıyız. Sorgulayıcı bir yaklaşımla, sunulan içeriklerin arkasındaki gizli mesajları veya manipülasyonları fark edebiliriz. Bu sayede hem kendimizi korur hem de dijital dünyada bilinçli bir birey olarak hareket ederiz.",
+  "sorular": [
+    {
+      "soru": "Bir haber sitesinde 'Gençlerin yeni favorisi olan bu içecek, zeka gelişimini %50 artırıyor' başlıklı bir reklam metni gördün. Bu metni sorgulayan bir öğrenci aşağıdakilerden hangisini yapmalıdır?",
+      "secenekler": {
+        "a": "Haberi derhal arkadaşlarıyla paylaşmalıdır.",
+        "b": "Metindeki iddianın bilimsel bir dayanağı olup olmadığını araştırmalıdır.",
+        "c": "Reklam olduğu için doğrudan doğru olduğunu kabul etmelidir."
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Bilimsel iddiaların doğrulanabilir kaynakları olmalıdır.",
+      "id": "s08.turkce.u01.k19.orta.1",
+      "kaynak": "YZ taslağı (kazanım: T.O.8.23)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir sosyal medya platformunda, popüler bir oyunun ücretsiz verildiğine dair bir bağlantı linki paylaşıldı. Metni sorgulayan bilinçli bir kullanıcı için aşağıdakilerden hangisi yanlıştır?",
+      "secenekler": {
+        "a": "Kullanıcı, linkin yönlendirdiği sitenin adresini incelemelidir.",
+        "b": "İçeriğin resmi oyun sitesiyle aynı olup olmadığını kontrol etmelidir.",
+        "c": "Herkes paylaştığı için içeriğin güvenli olduğuna inanıp linke tıklamalıdır."
+      },
+      "dogru": "c",
+      "median_time_s": 40,
+      "ipucu": "Çok kişinin paylaşması, içeriğin güvenli olduğu anlamına gelmez.",
+      "id": "s08.turkce.u01.k19.orta.2",
+      "kaynak": "YZ taslağı (kazanım: T.O.8.23)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir dijital dergide 'Okulumuzdaki öğrenciler arasında düzenlenen kitap okuma yarışmasında dereceye giren öğrencilerin isimleri açıklandı' haberini okuyan bir öğrenci metni sorgularken ilk önce neye bakmalıdır?",
+      "secenekler": {
+        "a": "Haberin fotoğrafının ne kadar güzel çekildiğine.",
+        "b": "Haberi yayınlayan kurumun resmi ve güvenilir olup olmadığına.",
+        "c": "Metnin kaç kelimeden oluştuğuna."
+      },
+      "dogru": "b",
+      "median_time_s": 35,
+      "ipucu": "Bilginin doğruluğu kaynağın güvenilirliğiyle doğrudan ilgilidir.",
+      "id": "s08.turkce.u01.k19.orta.3",
+      "kaynak": "YZ taslağı (kazanım: T.O.8.23)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Dijital ortamda bir haber metninin doğruluğunu anlamak için hangisi yapılmamalıdır?",
+      "secenekler": {
+        "a": "Haberi taraflı mı diye incelemek.",
+        "b": "Sadece başlığına bakıp inanmak.",
+        "c": "Resmi kaynaklardan doğrulamak."
+      },
+      "dogru": "b",
+      "median_time_s": 20,
+      "ipucu": "Sadece başlığa bakmak yanıltıcı olabilir.",
+      "id": "s08.turkce.u01.k19.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: T.O.8.23)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Aşağıdakilerden hangisi medya okuryazarlığı becerisine sahip bir öğrencinin davranışıdır?",
+      "secenekler": {
+        "a": "Gördüğü her bilgiye hemen inanmak.",
+        "b": "Sorgulamadan her bilgiyi paylaşmak.",
+        "c": "Okuduğu bilgilerin kaynağını kontrol etmek."
+      },
+      "dogru": "c",
+      "median_time_s": 20,
+      "ipucu": "Doğru bilgiye ulaşmak için kaynak sorgulanmalıdır.",
+      "id": "s08.turkce.u01.k19.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: T.O.8.23)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.turkce.u01.k19",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:23:14.742664+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: T.O.8.23)",
+  "video": null
+}

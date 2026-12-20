@@ -1,0 +1,84 @@
+{
+  "ozet": "Kişisel yaşam ve esenlik, hem zihinsel hem de fiziksel sağlığımızı koruyarak günlük tercihlerimizi yönetmeyi kapsar. Örneğin, ekran başında geçirilen süreyi sınırlamak ve açık havada vakit geçirmek genel sağlığımızı olumlu yönde etkiler. Teknolojiyi sosyal hayatı güçlendirmek için kullanmak yerine, sadece sanal dünyada vakit geçirmek iletişimi zayıflatabilir. Film veya sanat tercihleri gibi kişisel zevklerimiz, kendimizi ifade etmemize ve stresi azaltmamıza yardımcı olur. Yazılarımızı kurgularken bu tercihlerin yaşam kalitemiz üzerindeki etkilerini açıkça belirtmek önemlidir. Sık yapılan en büyük yanlış ise, dijital araçların sağlığımız üzerindeki gerçek etkilerini görmezden gelerek çok fazla vakit harcamaktır.",
+  "sorular": [
+    {
+      "soru": "Ayşe, telefonunu sadece arkadaşlarıyla buluşma planı yapmak için kullanıyor ve akşamları film izlemek yerine kitap okuyor. Ayşe'nin bu alışkanlıkları hakkında ne söylenebilir?",
+      "secenekler": {
+        "a": "Teknolojiyi sosyal yaşamını kısıtlamak için kullanmaktadır.",
+        "b": "Dengeli bir yaşam tarzı benimseyerek sağlığını korumaktadır.",
+        "c": "Sanat ve film gibi görsel aktivitelere karşı ilgisizdir."
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Metinde Ayşe'nin dijital araçları ölçülü kullandığına dikkat et.",
+      "id": "s08.ingilizce.u03.k17.orta.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.3.W6)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir arkadaşınızın günün 7 saatini telefon başında geçirdiğini ve bu yüzden spor yapmaya vakit bulamadığını öğrendiniz. Ona ne tavsiye edersiniz?",
+      "secenekler": {
+        "a": "Dijital detoks yaparak fiziksel aktivitelere vakit ayırması gerektiğini söylemelisin.",
+        "b": "Sadece film izlemeye odaklanarak ekrana bakmaya devam etmesini önermelisin.",
+        "c": "Daha fazla sosyal medya uygulaması yüklemesini tavsiye etmelisin."
+      },
+      "dogru": "a",
+      "median_time_s": 40,
+      "ipucu": "Esenlik ve sağlık dengesini göz önünde bulundur.",
+      "id": "s08.ingilizce.u03.k17.orta.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.3.W6)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Sosyal medyada sürekli başkalarının yaşamlarını izleyen birinin ruh hali üzerinde nasıl bir değişim olması muhtemeldir?",
+      "secenekler": {
+        "a": "Sürekli izlemek kişiyi daha üretken ve mutlu biri yapar.",
+        "b": "Fiziksel sağlığı iyileşir ve daha enerjik hisseder.",
+        "c": "Gerçek hayatı ile kıyaslama yaptığı için kendini mutsuz hissedebilir."
+      },
+      "dogru": "c",
+      "median_time_s": 50,
+      "ipucu": "Aşırı ekran kullanımı ve kıyaslama duygusunun etkisini düşün.",
+      "id": "s08.ingilizce.u03.k17.orta.3",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.3.W6)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Aşağıdakilerden hangisi fiziksel sağlığı korumak için en iyi tercihtir?",
+      "secenekler": {
+        "a": "Tüm gün oyun oynamak.",
+        "b": "Düzenli olarak yürüyüş yapmak.",
+        "c": "Hiç uyumadan film izlemek."
+      },
+      "dogru": "b",
+      "median_time_s": 20,
+      "ipucu": "Hangi seçenek vücudun hareket etmesini sağlar?",
+      "id": "s08.ingilizce.u03.k17.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.3.W6)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Teknolojinin yanlış kullanımı ile ilgili hangi ifade doğrudur?",
+      "secenekler": {
+        "a": "Ekran karşısında çok uzun süre kalmak sağlığı olumsuz etkiler.",
+        "b": "Telefon kullanmak her zaman gözlerimizi dinlendirir.",
+        "c": "Sosyal medya bağımlılığı her zaman mutluluk getirir."
+      },
+      "dogru": "a",
+      "median_time_s": 25,
+      "ipucu": "Kötü alışkanlıkların sonuçlarını hatırla.",
+      "id": "s08.ingilizce.u03.k17.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.3.W6)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.ingilizce.u03.k17",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T01:57:14.512437+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: ENG.8.3.W6)",
+  "video": null
+}

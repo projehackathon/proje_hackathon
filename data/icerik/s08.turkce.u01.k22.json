@@ -1,0 +1,84 @@
+{
+  "ozet": "Konuşmada sesin uygun kullanımı, mesajın karşı tarafa etkili ve doğru bir biçimde ulaşmasını sağlayan en önemli unsurdur. Sesin tonu, hızı ve şiddeti duygularımızı ve düşüncelerimizi destekleyen temel araçlardır. Örneğin, heyecan verici bir haber verirken sesin enerjisini artırmak dinleyicinin dikkatini çekerken, ciddi bir konuyu anlatırken daha tok ve sakin bir ses tonu seçmek güven verir. Konuşurken yapılan en yaygın hatalardan biri ise sesin sürekli aynı perdede ve monoton bir şekilde kullanılmasıdır. Bu durum dinleyicinin odaklanmasını zorlaştırarak mesajın etkisini azaltır. Ses tonunuzu cümle içindeki vurgulara göre ayarlamak, konuşmanıza canlılık katar. Kendinizi bir tiyatro sahnesinde hayal ederek sesinizi yönetmeyi öğrenmek iletişiminizi güçlendirir.",
+  "sorular": [
+    {
+      "soru": "Bir grup arkadaşına zorlu bir doğa yürüyüşü anısını anlatan Elif, tehlikeli bir noktayı anlatırken sesini alçaltıp yavaş konuşuyor, ardından başarıya ulaştıkları anı coşkulu bir tonla ifade ediyor. Elif'in bu davranışı aşağıdakilerden hangisini kanıtlar?",
+      "secenekler": {
+        "a": "Sesin tonunun, anlatılan hikayenin duygusuna uygun olarak değiştirilebileceğini",
+        "b": "Hızlı konuşmanın olayları daha sürükleyici kıldığını",
+        "c": "Ses şiddetini düşük tutmanın her zaman daha nazik bir iletişim sağladığını"
+      },
+      "dogru": "a",
+      "median_time_s": 45,
+      "ipucu": "Konuşmacının ses tonundaki değişimler duyguları nasıl etkiler?",
+      "id": "s08.turkce.u01.k22.orta.1",
+      "kaynak": "YZ taslağı (kazanım: T.K.8.8)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Arkadaşı Ahmet'e bir derdini anlatan Selin, tüm konuşmayı robot gibi aynı ses tonunda ve hiç duraksamadan gerçekleştiriyor. Bu durum sonucunda Ahmet'in konuya ilgisinin azaldığı fark ediliyor. Buna göre iletişimdeki temel sorun nedir?",
+      "secenekler": {
+        "a": "Selin'in kelime seçimlerinin çok karmaşık olması",
+        "b": "Sesin monoton kullanılması nedeniyle duygusal vurgunun eksik kalması",
+        "c": "Selin'in konuşma hızının Ahmet'in dinleme hızından daha yavaş olması"
+      },
+      "dogru": "b",
+      "median_time_s": 40,
+      "ipucu": "Tekdüze (monoton) konuşmanın dinleyici üzerindeki etkisi nedir?",
+      "id": "s08.turkce.u01.k22.orta.2",
+      "kaynak": "YZ taslağı (kazanım: T.K.8.8)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Okul temsilciliği için konuşma yapan bir öğrencinin, tüm salonun kendisini duymasını sağlamak için sesini nasıl kullanması en uygun olur?",
+      "secenekler": {
+        "a": "En arkadaki kişiyi hedefleyerek tane tane ve yeterli gürlükte konuşarak",
+        "b": "Mikrofon kullanmadan mümkün olan en yüksek sesle bağırarak",
+        "c": "Hızlı konuşarak zamandan tasarruf edip sesini sürekli aynı tonda tutarak"
+      },
+      "dogru": "a",
+      "median_time_s": 35,
+      "ipucu": "Kalabalık bir ortamda anlaşılır olmak için sesin şiddeti nasıl ayarlanmalıdır?",
+      "id": "s08.turkce.u01.k22.orta.3",
+      "kaynak": "YZ taslağı (kazanım: T.K.8.8)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Konuşurken sesimizin hızını, tonunu ve yüksekliğini ihtiyaca göre değiştirmeye ne ad verilir?",
+      "secenekler": {
+        "a": "Sesin uygun kullanımı",
+        "b": "Sessiz iletişim",
+        "c": "Sadece yüksek sesle bağırma"
+      },
+      "dogru": "a",
+      "median_time_s": 15,
+      "ipucu": "İletişimde sesin esnek kullanımı kavramını düşünün.",
+      "id": "s08.turkce.u01.k22.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: T.K.8.8)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Birine çok önemli bir bilgi verirken sesimizin tonu nasıl olmalıdır?",
+      "secenekler": {
+        "a": "Dikkati çekecek kadar ciddi ve net",
+        "b": "Sadece fısıldayarak",
+        "c": "Çok hızlı ve anlaşılmaz"
+      },
+      "dogru": "a",
+      "median_time_s": 15,
+      "ipucu": "Bilginin önemli olduğu durumlarda sesin belirginliği önem taşır.",
+      "id": "s08.turkce.u01.k22.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: T.K.8.8)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.turkce.u01.k22",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:23:13.364152+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: T.K.8.8)",
+  "video": null
+}

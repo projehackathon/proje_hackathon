@@ -1,0 +1,84 @@
+{
+  "ozet": "Dinlediğimiz veya izlediğimiz içeriklerde anlamını bilmediğimiz sözcüklerle karşılaştığımızda bağlamdan yola çıkarak tahminde bulunmak, anlama sürecimizi güçlendirir. Bu beceri, kelimenin geçtiği cümledeki diğer ifadelerle olan ilişkisini analiz ederek zihinsel bir mantık yürütmeyi gerektirir. Örneğin, bir belgeselde 'ekosistemin tahribatı' ifadesini duyduğunuzda, cümlenin devamında gelen 'doğanın dengesinin bozulması' açıklaması o kelimenin yıkım veya zarar anlamına geldiğini anlamanızı sağlar. Söz varlığı unsurlarını anlamlandırırken yapılan en yaygın hata, kelimeyi cümlenin tamamından kopuk bir şekilde ele alıp sadece ilk akla gelen basit anlama odaklanmaktır. Oysa gerçek anlam, cümledeki anahtar kelimelerin oluşturduğu bütünsel resmin içinde gizlidir. Tahminde bulunduktan sonra sözlükten kontrol etmek ise öğrenilen bilginin kalıcılığını sağlar. Bu yöntem, her türlü medya içeriğini daha derinlemesine kavramanıza yardımcı olur.",
+  "sorular": [
+    {
+      "soru": "Bir animasyon filminde karakter 'Göz kamaştırıcı manzaraya bakınca büyülenmişti' dediğinde 'büyülenmek' ifadesinin anlamı aşağıdakilerden hangisi olabilir?",
+      "secenekler": {
+        "a": "Gözleri ağrımaya başlamak",
+        "b": "Çok etkilenip hayran kalmak",
+        "c": "Manzarayı görmezden gelmek"
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Manzaranın güzelliği ile karakterin duygusu arasındaki ilişkiye odaklan.",
+      "id": "s08.turkce.u05.k01.orta.1",
+      "kaynak": "YZ taslağı (kazanım: T.D.8.4)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Haber bülteninde 'Proje, şehrin çehresini tamamen değiştirdi' dendiğinde 'çehre' kelimesi hangi anlama gelmektedir?",
+      "secenekler": {
+        "a": "İnsanların günlük kıyafetleri",
+        "b": "Şehrin genel görünümü",
+        "c": "Şehirdeki insanların sayısı"
+      },
+      "dogru": "b",
+      "median_time_s": 50,
+      "ipucu": "Cümledeki proje ve değişim kelimeleri şehrin neyini etkilemiş olabilir?",
+      "id": "s08.turkce.u05.k01.orta.2",
+      "kaynak": "YZ taslağı (kazanım: T.D.8.4)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir sanat atölyesi videosunda 'Çalışmalarında çok özgün bir üslup kullanıyor' cümlesindeki 'üslup' kelimesi neyi ifade eder?",
+      "secenekler": {
+        "a": "Sanatçının kendine has tarzı",
+        "b": "Atölyede kullanılan boyaların kalitesi",
+        "c": "Eserlerin satış fiyatı"
+      },
+      "dogru": "a",
+      "median_time_s": 55,
+      "ipucu": "Özgünlük ve bir sanatçının çalışma biçimi arasındaki bağlantıyı düşün.",
+      "id": "s08.turkce.u05.k01.orta.3",
+      "kaynak": "YZ taslağı (kazanım: T.D.8.4)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "'Bu resimdeki renkler çok canlı' cümlesindeki canlı kelimesi yerine hangisi kullanılabilir?",
+      "secenekler": {
+        "a": "Parlak ve dikkat çekici",
+        "b": "Soluk ve karanlık",
+        "c": "Sessiz ve hareketsiz"
+      },
+      "dogru": "a",
+      "median_time_s": 30,
+      "ipucu": "Canlı kelimesi renkler için kullanıldığında neyi çağrıştırır?",
+      "id": "s08.turkce.u05.k01.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: T.D.8.4)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "'Yazar, kitabında olayları detaylı anlatmış' cümlesindeki 'detaylı' kelimesinin anlamı nedir?",
+      "secenekler": {
+        "a": "Kısa ve öz",
+        "b": "Ayrıntılı ve kapsamlı",
+        "c": "Anlaşılması zor"
+      },
+      "dogru": "b",
+      "median_time_s": 30,
+      "ipucu": "Detay kelimesi hangi sözcüğümüzle eş anlamlıdır?",
+      "id": "s08.turkce.u05.k01.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: T.D.8.4)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.turkce.u05.k01",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:34:13.750944+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: T.D.8.4)",
+  "video": null
+}

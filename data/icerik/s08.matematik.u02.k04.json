@@ -1,0 +1,84 @@
+{
+  "ozet": "Doğrusal fonksiyonlar, bağımsız değişkenin değerindeki değişimin bağımlı değişkene sabit bir oranda yansıdığı matematiksel modellerdir. Bir problemin çözümünü algoritma ile ifade etmek, adım adım yapılacak işlemleri mantıksal bir sıraya dizmek demektir. Örneğin, bir taksinin açılış ücreti 10 TL ve kilometre başına 5 TL yazıyorsa, gidilen mesafe x olmak üzere maliyeti f(x) = 5x + 10 fonksiyonu ile hesaplarız. Algoritmamız ise mesafe değerini al, 5 ile çarp ve sonuca 10 ekle şeklinde ilerler. Sık yapılan bir yanlış, bağımsız değişken ile sabit terimi birbirine karıştırarak fonksiyonun başlangıç değerini göz ardı etmektir. Doğru bir modelleme için değişkenin nerede başladığını ve nasıl arttığını net bir şekilde belirlemek gerekir.",
+  "sorular": [
+    {
+      "soru": "Bir internet paketi için aylık 50 TL sabit ücret ve kullanılan her 1 GB veri için 2 TL ödenmektedir. x GB veri kullanımı için ödenecek ücreti f(x) olarak tanımlayan algoritma, 15 GB kullanım sonunda toplam kaç TL üretir?",
+      "secenekler": {
+        "a": "60",
+        "b": "80",
+        "c": "70"
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Önce sabit ücreti belirleyin, ardından GB başına düşen ücretle 15'i çarpıp ekleyin.",
+      "id": "s08.matematik.u02.k04.orta.1",
+      "kaynak": "YZ taslağı (kazanım: MAT.8.2.4)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir kumbarada başlangıçta 20 TL vardır. Her gün kumbaraya 5 TL atılıyor. t gün sonraki toplam para miktarı P(t) = 5t + 20 fonksiyonu ile modellendiğine göre, 100 TL birikmesi için gereken gün sayısını bulan algoritma kaçıncı adımda durur?",
+      "secenekler": {
+        "a": "16",
+        "b": "20",
+        "c": "15"
+      },
+      "dogru": "a",
+      "median_time_s": 60,
+      "ipucu": "100'den başlangıçtaki 20'yi çıkarın, kalan miktarı günlük 5 TL'ye bölün.",
+      "id": "s08.matematik.u02.k04.orta.2",
+      "kaynak": "YZ taslağı (kazanım: MAT.8.2.4)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir boyacı, duvar boyama hizmeti için 100 TL ekipman ücreti ve saatlik 40 TL işçilik ücreti almaktadır. Toplam maliyeti hesaplayan algoritma, 4 saat çalışan bir boyacı için hangi sonuca ulaşır?",
+      "secenekler": {
+        "a": "260",
+        "b": "240",
+        "c": "280"
+      },
+      "dogru": "a",
+      "median_time_s": 40,
+      "ipucu": "100 + (4 çarpı 40) işlemini sırasıyla gerçekleştirin.",
+      "id": "s08.matematik.u02.k04.orta.3",
+      "kaynak": "YZ taslağı (kazanım: MAT.8.2.4)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Doğrusal bir fonksiyonda her adımda sabit bir oranda artış olması ne anlama gelir?",
+      "secenekler": {
+        "a": "Değişimin her zaman aynı kalması",
+        "b": "Artışın sürekli katlanması",
+        "c": "Artışın rastgele olması"
+      },
+      "dogru": "a",
+      "median_time_s": 20,
+      "ipucu": "Doğrusal kelimesinin düz ve değişmeyen bir artışı temsil ettiğini düşünün.",
+      "id": "s08.matematik.u02.k04.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: MAT.8.2.4)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "f(x) = 3x + 5 fonksiyonunda, x=2 için f(x) değeri kaçtır?",
+      "secenekler": {
+        "a": "8",
+        "b": "10",
+        "c": "11"
+      },
+      "dogru": "c",
+      "median_time_s": 25,
+      "ipucu": "x gördüğünüz yere 2 yazın ve önce çarpma işlemini yapın.",
+      "id": "s08.matematik.u02.k04.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: MAT.8.2.4)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.matematik.u02.k04",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:13:13.929882+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: MAT.8.2.4)",
+  "video": null
+}

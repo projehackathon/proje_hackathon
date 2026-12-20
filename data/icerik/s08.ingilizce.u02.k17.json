@@ -1,0 +1,84 @@
+{
+  "ozet": "Sınıf içi öğrenme ve yaşam, okul ortamındaki tercihlerimizi ifade ettiğimiz bir süreçtir. Bu ünitede, hangi öğrenme yöntemlerinin veya teknolojik araçların bize daha çok hitap ettiğini anlatmayı öğreniriz. Örneğin, 'Derslerde dijital oyunlar oynamayı, geleneksel kitap okumaya tercih ederim' diyerek öğrenme stilimizi açıklayabiliriz. Öğrencilerin sıkça yaptığı bir yanlış ise İngilizce cümle kurarken Türkçe dil bilgisi kurallarını doğrudan kelime çevirisi yaparak uygulamaya çalışmaktır. Bunun yerine, İngilizceye özgü özne-fiil-nesne dizilimini kullanmak önemlidir. Kendi öğrenme tercihlerini yazılı olarak ifade etmek, iletişim becerilerini güçlendirir. Bu süreç, hem kendimizi daha iyi tanımamızı hem de sınıftaki arkadaşlık bağlarımızı geliştirmemizi sağlar.",
+  "sorular": [
+    {
+      "soru": "Ayşe okulda teknoloji kullanmayı sevmektedir. Öğretmeni ona tercihini sorduğunda aşağıdaki cümlelerden hangisi onun öğrenme tercihlerini en doğru şekilde açıklar?",
+      "secenekler": {
+        "a": "I prefer using tablets to solve problems because they make lessons fun.",
+        "b": "I never use a computer or tablet in my daily classroom life.",
+        "c": "I like listening to the teacher without any technological support."
+      },
+      "dogru": "a",
+      "median_time_s": 45,
+      "ipucu": "Tercih belirtirken 'prefer X to Y' yapısını hatırlayın.",
+      "id": "s08.ingilizce.u02.k17.orta.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.2.W6)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir grup öğrenciden en verimli buldukları çalışma yöntemini yazmaları istenmiştir. 'I find group work more effective than studying alone because we share ideas.' diyen bir öğrencinin temel motivasyonu nedir?",
+      "secenekler": {
+        "a": "Sessiz bir ortamda tek başına ders çalışmak istemesi.",
+        "b": "Fikir alışverişi yapabileceği iş birlikçi bir öğrenme ortamını sevmesi.",
+        "c": "Sadece teknolojik araçların kullanıldığı sınıfları tercih etmesi."
+      },
+      "dogru": "b",
+      "median_time_s": 50,
+      "ipucu": "Cümledeki 'share ideas' ifadesine odaklanın.",
+      "id": "s08.ingilizce.u02.k17.orta.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.2.W6)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Ahmet, 'I prefer watching educational videos to reading long textbooks.' demiştir. Bu ifadeye göre Ahmet'in sınıf içi tercihi hakkında ne söylenebilir?",
+      "secenekler": {
+        "a": "Ahmet görsel öğrenmeyi, geleneksel okumaya tercih etmektedir.",
+        "b": "Ahmet sadece kitap okuyarak öğrenmeyi sevmektedir.",
+        "c": "Ahmet sınıf içindeki tüm aktivitelerden sıkılmaktadır."
+      },
+      "dogru": "a",
+      "median_time_s": 40,
+      "ipucu": "Cümledeki karşılaştırma yapısına ve 'educational videos' ifadesine bakın.",
+      "id": "s08.ingilizce.u02.k17.orta.3",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.2.W6)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Sınıf içi öğrenme süreçlerinde tercihleri ifade etmek için kullanılan kalıp aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "a": "I hate learning.",
+        "b": "I prefer ... to ...",
+        "c": "I am not a student."
+      },
+      "dogru": "b",
+      "median_time_s": 20,
+      "ipucu": "Tercih belirtme kalıbını düşünün.",
+      "id": "s08.ingilizce.u02.k17.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.2.W6)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Okulda teknoloji kullanımı kapsamında aşağıdakilerden hangisi bir 'öğrenme teknolojisi' örneğidir?",
+      "secenekler": {
+        "a": "Smart board",
+        "b": "A wooden chair",
+        "c": "A school bag"
+      },
+      "dogru": "a",
+      "median_time_s": 15,
+      "ipucu": "Sınıfta ders anlatılırken kullanılan dijital aracı bulun.",
+      "id": "s08.ingilizce.u02.k17.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.2.W6)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.ingilizce.u02.k17",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T01:55:08.653376+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: ENG.8.2.W6)",
+  "video": null
+}

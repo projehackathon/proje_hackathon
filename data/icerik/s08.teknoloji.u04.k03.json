@@ -1,0 +1,84 @@
+{
+  "ozet": "Ergonomi, insanın fiziksel ve zihinsel özelliklerine uygun olarak eşyaların tasarlanması sürecidir. Bir ürünün ergonomik olması, kullanıcının vücut yapısını destekleyerek konforunu artırması ve verimliliğini yükseltmesi demektir. Örneğin, uzun süre ders çalışan bir öğrencinin sandalyesinin sırt desteğine sahip olması, bel sağlığını koruyan ergonomik bir çözümdür. Ergonomik tasarımda temel amaç, ürünü kullanıcıya göre şekillendirerek yorgunluğu ve sakatlanma riskini azaltmaktır. Sık yapılan en büyük yanlış ise, ürünleri sadece estetik görünümlerine bakarak seçmek veya kişisel vücut ölçülerimizi göz ardı etmektir. Ergonomik bir ürün geliştirirken kullanıcının hareket kapasitesini ve ihtiyaçlarını derinlemesine incelemek, başarılı bir tasarımın anahtarıdır.",
+  "sorular": [
+    {
+      "soru": "Bir okul çantası tasarlarken ağırlık merkezini omuzlara eşit dağıtmak için hangi tasarım değişikliği daha ergonomik olur?",
+      "secenekler": {
+        "a": "Askıları daha ince ve sert materyalden yapmak.",
+        "b": "Çantanın sırt kısmına destek yastıkları ve ayarlanabilir kalın askılar eklemek.",
+        "c": "Çantanın dış kısmına daha fazla fermuarlı cep tasarlamak."
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Sırt sağlığını korumak ve vücut basıncını azaltmak için ağırlığı dengeleyen özelliklere odaklan.",
+      "id": "s08.teknoloji.u04.k03.orta.1",
+      "kaynak": "YZ taslağı (kazanım: TT.8.4.3)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Akıllı bir masa lambası geliştirirken kullanıcının göz sağlığını korumak için hangi ergonomik özellik eklenmelidir?",
+      "secenekler": {
+        "a": "Lambanın kolunun farklı yönlere dönebilmesi ve ışık şiddetinin ayarlanabilmesi.",
+        "b": "Lambanın tasarımının sadece parlak ve canlı renklerde üretilmesi.",
+        "c": "Lambanın çok büyük ve ağır bir taban kısmına sahip olması."
+      },
+      "dogru": "a",
+      "median_time_s": 40,
+      "ipucu": "Kullanıcının çalışma pozisyonuna göre ışığı yönlendirebilme yeteneği ergonomi için kritiktir.",
+      "id": "s08.teknoloji.u04.k03.orta.2",
+      "kaynak": "YZ taslağı (kazanım: TT.8.4.3)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir oyun konsolu kumandası tasarlanırken ellerin uzun süreli kullanımda yorulmaması için öncelikli olarak ne dikkate alınmalıdır?",
+      "secenekler": {
+        "a": "Düğmelerin çok hızlı basılabilir olması.",
+        "b": "Kumandanın elin doğal kavrama şekline uyumlu kıvrımlara sahip olması.",
+        "c": "Kumandanın mümkün olduğunca az düğmeye sahip olması."
+      },
+      "dogru": "b",
+      "median_time_s": 50,
+      "ipucu": "İnsan anatomisine uygunluk, ürünün tutuş kalitesini ve konforunu doğrudan etkiler.",
+      "id": "s08.teknoloji.u04.k03.orta.3",
+      "kaynak": "YZ taslağı (kazanım: TT.8.4.3)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "İnsan vücudunun ölçülerine ve ihtiyaçlarına uygun, rahat ve verimli eşyalar tasarlama disiplinine ne ad verilir?",
+      "secenekler": {
+        "a": "Ergonomi",
+        "b": "Estetik",
+        "c": "Mühendislik"
+      },
+      "dogru": "a",
+      "median_time_s": 15,
+      "ipucu": "Konumuzun ana başlığı olan ve konforu ifade eden terimi hatırla.",
+      "id": "s08.teknoloji.u04.k03.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: TT.8.4.3)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Aşağıdakilerden hangisi ergonomik bir ürünün temel amaçlarından biri değildir?",
+      "secenekler": {
+        "a": "Kullanıcının yorgunluğunu azaltmak.",
+        "b": "Ürünün sadece çok pahalı malzemelerden üretilmesi.",
+        "c": "Kullanım kolaylığı sağlamak."
+      },
+      "dogru": "b",
+      "median_time_s": 20,
+      "ipucu": "Ergonomi odaklı tasarımlarda ürünün maliyetinden ziyade insan sağlığı ve rahatlığı ön plandadır.",
+      "id": "s08.teknoloji.u04.k03.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: TT.8.4.3)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.teknoloji.u04.k03",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:20:12.996398+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: TT.8.4.3)",
+  "video": null
+}

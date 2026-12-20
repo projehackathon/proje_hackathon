@@ -1,0 +1,84 @@
+{
+  "ozet": "Aile hayatı, evdeki sorumluluklarımızı ve sevdiklerimizle kurduğumuz sağlıklı ilişkileri kapsayan temel bir kavramdır. Ev ortamında aile bireylerinin birbirine yardımcı olması, görev paylaşımı ve uyumlu iletişim, huzurlu bir yaşamın anahtarıdır. Örneğin, odasını düzenlemek veya akşam yemeği hazırlığına destek olmak, ev içi sorumlulukları yerine getirmenin en somut adımlarıdır. Farklı ev tipleri ve yaşam tarzları, her ailenin kendine has dinamiklerinin olduğunu bizlere gösterir. Ancak aile içi ilişkilerde en sık yapılan yanlışlardan biri, sorunları konuşmak yerine susarak çözmeye çalışmaktır. Oysa empati kurarak ve açık bir dille düşüncelerimizi paylaşmak, aile içindeki bağı güçlendirir. Bu beceriler hem günlük yaşamı kolaylaştırır hem de evde daha mutlu bir ortam oluşturmamıza yardımcı olur.",
+  "sorular": [
+    {
+      "soru": "Ayşe ve ailesi evde iş bölümü yapmak istiyor. Ayşe mutfak işlerini seviyor ancak kardeşi odasını toplamakta zorlanıyor. Bu durumda aile içi iletişimi geliştirmek için en iyi çözüm nedir?",
+      "secenekler": {
+        "a": "Herkesin kendi görevini sessizce yapması ve kimsenin birbirine karışmaması.",
+        "b": "Bir aile toplantısı düzenleyerek görevlerin istek ve yeteneklere göre adilce paylaştırılması.",
+        "c": "Sadece anne ve babanın kuralları koyup diğerlerinin bunlara uymasının beklenmesi."
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Problem çözme süreçlerinde ortak kararlar almak iş birliğini artırır.",
+      "id": "s08.ingilizce.u04.k12.orta.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.4.W1)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Modern şehir hayatında yaşayan bir aile ile kırsal alanda yaşayan bir ailenin ev yaşantısı kıyaslandığında aşağıdakilerden hangisi en belirgin fark olabilir?",
+      "secenekler": {
+        "a": "Kırsalda yaşayan ailelerin evde hiçbir sorumluluğunun bulunmaması.",
+        "b": "Modern şehir hayatında yaşayanların ailevi değerlere önem vermemesi.",
+        "c": "Coğrafi konumun ve ev tipinin günlük rutinleri ve ev içi görev dağılımını etkilemesi."
+      },
+      "dogru": "c",
+      "median_time_s": 40,
+      "ipucu": "Yaşam tarzı, yaşanılan mekanın fiziksel özelliklerine göre şekillenir.",
+      "id": "s08.ingilizce.u04.k12.orta.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.4.W1)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Evinizde bir sorun olduğunda \"Sen her zaman odanı dağıtıyorsun!\" demek yerine \"Odanın dağınık olması beni biraz üzüyor, birlikte toplayabilir miyiz?\" demenin aile ilişkisine etkisi nedir?",
+      "secenekler": {
+        "a": "Kişiyi suçlamak yerine kendi duygularını ifade ederek çözüm odaklı bir yaklaşım sağlar.",
+        "b": "Suçlayıcı bir dil kullanarak karşı tarafın hatasını hemen anlamasını sağlar.",
+        "c": "İletişimi tamamen sonlandırarak evdeki huzursuzluğu artırır."
+      },
+      "dogru": "a",
+      "median_time_s": 35,
+      "ipucu": "İletişimde 'ben' dili kullanmak, savunma mekanizmasını azaltır.",
+      "id": "s08.ingilizce.u04.k12.orta.3",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.4.W1)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Aile içindeki sorumlulukları paylaşmak neyi ifade eder?",
+      "secenekler": {
+        "a": "Sadece evin babasının çalışması.",
+        "b": "Ev işlerini tüm aile bireylerinin iş birliğiyle yapması.",
+        "c": "Evde hiç kimsenin iş yapmaması."
+      },
+      "dogru": "b",
+      "median_time_s": 20,
+      "ipucu": "Sorumluluk paylaşımı bir yardımlaşma türüdür.",
+      "id": "s08.ingilizce.u04.k12.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.4.W1)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Aşağıdakilerden hangisi aile içerisinde huzuru artıran olumlu bir davranıştır?",
+      "secenekler": {
+        "a": "Kardeşle sürekli tartışmak.",
+        "b": "Birbirini dinleyerek fikir alışverişinde bulunmak.",
+        "c": "Sadece kendi isteklerini dikkate almak."
+      },
+      "dogru": "b",
+      "median_time_s": 20,
+      "ipucu": "İletişim ve saygı aile mutluluğunun temelidir.",
+      "id": "s08.ingilizce.u04.k12.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.4.W1)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.ingilizce.u04.k12",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:00:04.651941+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: ENG.8.4.W1)",
+  "video": null
+}

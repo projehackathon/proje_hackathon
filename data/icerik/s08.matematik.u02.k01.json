@@ -1,0 +1,84 @@
+{
+  "ozet": "Sekizinci sınıf matematik dersinde dik koordinat sistemini günlük hayattaki olaylara uygulayarak konum ve değişimleri grafik üzerinde yorumlayabilmeyi öğreniyoruz.",
+  "sorular": [
+    {
+      "soru": "Bir sokaktaki evlerin konumunu gösteren koordinat sisteminde, marketin koordinatı (2, 3) olarak verilmiştir. Marketin 1 birim sağında ve 2 birim yukarıda olan evin koordinatı nedir?",
+      "secenekler": {
+        "a": "(3, 5)",
+        "b": "(2, 5)",
+        "c": "(3, 3)"
+      },
+      "dogru": "a",
+      "median_time_s": 45,
+      "ipucu": "Sağa gitmek için x değerine, yukarı gitmek için y değerine ekleme yapmalısın.",
+      "id": "s08.matematik.u02.k01.orta.1",
+      "kaynak": "YZ taslağı (kazanım: MAT.8.2.1)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Ahmet, bisikletiyle orijinden (0,0) başlayıp her saniye x ekseni boyunca 1 birim sağa, y ekseni boyunca 2 birim yukarı hareket ediyor. 3 saniye sonra hangi noktada olur?",
+      "secenekler": {
+        "a": "(2, 3)",
+        "b": "(3, 6)",
+        "c": "(6, 3)"
+      },
+      "dogru": "b",
+      "median_time_s": 60,
+      "ipucu": "Geçen süreyi her eksendeki hareket miktar ile ayrı ayrı çarpmalısın.",
+      "id": "s08.matematik.u02.k01.orta.2",
+      "kaynak": "YZ taslağı (kazanım: MAT.8.2.1)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir oyun parkında salıncağın koordinatı (-2, 4) noktasıdır. Salıncak y eksenine göre yansıtılırsa yeni konumu neresi olur?",
+      "secenekler": {
+        "a": "(-2, -4)",
+        "b": "(2, -4)",
+        "c": "(2, 4)"
+      },
+      "dogru": "c",
+      "median_time_s": 50,
+      "ipucu": "Y eksenine göre yansımada x koordinatının işareti değişir.",
+      "id": "s08.matematik.u02.k01.orta.3",
+      "kaynak": "YZ taslağı (kazanım: MAT.8.2.1)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Koordinat sisteminde başlangıç noktası olan orijinin koordinatları hangi seçenekte doğru verilmiştir?",
+      "secenekler": {
+        "a": "(0, 0)",
+        "b": "(1, 1)",
+        "c": "(0, 1)"
+      },
+      "dogru": "a",
+      "median_time_s": 20,
+      "ipucu": "Orijin, eksenlerin kesiştiği merkez noktasıdır.",
+      "id": "s08.matematik.u02.k01.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: MAT.8.2.1)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Bir okulun konumu dik koordinat sisteminde (3, 4) olarak verilmiştir. Bu okulun apsisi (x değeri) kaçtır?",
+      "secenekler": {
+        "a": "4",
+        "b": "3",
+        "c": "7"
+      },
+      "dogru": "b",
+      "median_time_s": 25,
+      "ipucu": "Sıralı ikililerde ilk sayı apsisi (x), ikinci sayı ordinatı (y) gösterir.",
+      "id": "s08.matematik.u02.k01.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: MAT.8.2.1)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.matematik.u02.k01",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.5-flash-lite",
+  "olusturma": "2026-12-19T17:23:19.305062+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: MAT.8.2.1)",
+  "video": null
+}

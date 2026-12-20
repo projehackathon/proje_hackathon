@@ -1,0 +1,84 @@
+{
+  "ozet": "Aile yaşamı, bireylerin birbirine karşı sorumluluklarını yerine getirdiği ve ortak bir yaşam alanını paylaştığı temel bir yapıdır. Evdeki düzeni sağlamak için herkesin görev paylaşımı yapması ve sorunlar çıktığında yapıcı bir dille konuşması çok önemlidir. Örneğin, odasını toplamak veya bulaşık makinesini boşaltmak gibi görevler, aile bireyleri arasındaki uyumu artırır. Bir sorun yaşandığında suçlayıcı ifadeler yerine 'ben dili' kullanmak, çözüm odaklı bir yaklaşım sağlar. Sık yapılan temel bir yanlış ise, aile içindeki problemleri konuşmak yerine içine atmak veya sorumlulukları tek bir kişinin üzerine yıkmaktır. Açık iletişim, her zaman daha sağlıklı ve mutlu bir aile ortamının anahtarıdır.",
+  "sorular": [
+    {
+      "soru": "Ayşe ve kardeşi ev işleri yüzünden tartışmaktadır. Ayşe 'Sen hiçbir iş yapmıyorsun' derken, kardeşi 'Ben sınavlarıma çalışıyorum' diyor. Bu durumda aile içi huzuru sağlamak için en iyi çözüm nedir?",
+      "secenekler": {
+        "a": "Tartışmayı görmezden gelip herkes kendi odasına çekilmeli.",
+        "b": "Ortak bir ev işi listesi hazırlayıp sorumlulukları adilce bölüşmeliler.",
+        "c": "Sadece annelerinin ev işlerini yapmasını beklemeliler."
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "İş birliği ve görev paylaşımı çatışmaları çözer.",
+      "id": "s08.ingilizce.u04.k15.orta.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.4.W4)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Farklı aileler, farklı yaşam stillerine sahiptir. Bazı aileler geniş bahçeli evlerde yaşarken bazıları apartman dairesini tercih eder. Bir ailenin yaşam tarzı seçimi hakkında aşağıdakilerden hangisi doğrudur?",
+      "secenekler": {
+        "a": "Her aile mutlaka büyük bir bahçeye sahip olmalıdır.",
+        "b": "Yaşam tarzı, ailenin ihtiyaçlarına ve bütçesine göre değişiklik gösterebilir.",
+        "c": "Apartman dairelerinde yaşamak aile bağlarını tamamen koparır."
+      },
+      "dogru": "b",
+      "median_time_s": 40,
+      "ipucu": "Yaşam stilleri kişisel tercihlere ve imkanlara bağlıdır.",
+      "id": "s08.ingilizce.u04.k15.orta.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.4.W4)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir aile toplantısında baban 'Bu akşam herkes yemeği beraber hazırlasın' dediğinde, senin yapıcı bir yaklaşım sergilemen için nasıl yanıt vermen beklenir?",
+      "secenekler": {
+        "a": "Hayır, ben zaten tüm gün yoruldum, bunu yapmak istemiyorum.",
+        "b": "Tamam, ben salatayı yapabilirim, sen de ana yemeği yaparsan çok eğlenceli olur.",
+        "c": "Bu çok sıkıcı, neden her akşam farklı bir şeyler yapıyoruz ki?"
+      },
+      "dogru": "b",
+      "median_time_s": 50,
+      "ipucu": "İş birliğine istekli olmak ve pozitif iletişim kurmak önemlidir.",
+      "id": "s08.ingilizce.u04.k15.orta.3",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.4.W4)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Evde 'ev işleri' ile ilgili bir görev aşağıdakilerden hangisi olabilir?",
+      "secenekler": {
+        "a": "Okula gitmek",
+        "b": "Ödev yapmak",
+        "c": "Bulaşıkları yıkamak"
+      },
+      "dogru": "c",
+      "median_time_s": 20,
+      "ipucu": "Ev işi, evin düzeniyle ilgilidir.",
+      "id": "s08.ingilizce.u04.k15.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.4.W4)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Aile içinde bir sorun yaşandığında yapılması gereken ilk şey nedir?",
+      "secenekler": {
+        "a": "Kavga etmek",
+        "b": "Sakin kalıp durumu konuşmak",
+        "c": "Evden kaçmak"
+      },
+      "dogru": "b",
+      "median_time_s": 25,
+      "ipucu": "İletişim her sorunun çözümüdür.",
+      "id": "s08.ingilizce.u04.k15.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.4.W4)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.ingilizce.u04.k15",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:00:08.906164+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: ENG.8.4.W4)",
+  "video": null
+}

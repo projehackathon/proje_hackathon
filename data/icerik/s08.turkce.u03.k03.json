@@ -1,0 +1,84 @@
+{
+  "ozet": "Dinlediğimiz veya izlediğimiz içeriklerde doğrudan söylenenlerin ötesinde yatan, yazarın veya konuşmacının anlatmak istediği asıl düşünceye derin anlam denir. Derin anlamı bulmak için metindeki kelimelerin ötesine geçerek satır aralarını okumalı ve mantıklı çıkarımlar yapmalıyız. Örneğin; bir belgeselde ormanların yok oluşu anlatılırken aslında insanlığın geleceğinin tehlikede olduğu vurgulanıyorsa, bu mesaj metnin derin anlamıdır. Sık yapılan bir yanlış, sadece metinde geçen açık bilgileri tekrar edip yazarın okuyucuya vermek istediği gizli mesajı göz ardı etmektir. Etkili bir dinleyici, konuşmacının kullandığı vurguları, benzetmeleri ve örnekleri analiz ederek bu örtük anlamı kolaylıkla çözebilir. Bu süreç, eleştirel düşünme yeteneğimizi geliştirerek metinle daha derin bir bağ kurmamızı sağlar.",
+  "sorular": [
+    {
+      "soru": "Bir arkadaşınızın doğa belgeselini izlerken 'Ağaçlar artık eskisi kadar gökyüzüne bakamıyor.' demesi neyi ifade eder?",
+      "secenekler": {
+        "a": "Ağaçların fiziksel boylarının kısaldığını.",
+        "b": "Ormanların tahrip edilerek doğal yaşam alanlarının azaldığını.",
+        "c": "Gökyüzünün gün içinde çok fazla bulutlandığını."
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Cümledeki 'ağaçların gökyüzüne bakamaması' ifadesi, çevresel bir yok oluşa dair bir benzetmedir.",
+      "id": "s08.turkce.u03.k03.orta.1",
+      "kaynak": "YZ taslağı (kazanım: T.D.8.6)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir haberde 'Şehirler beton yığınlarına dönüşürken kuşlar şarkılarını başka diyarlara taşıdı.' deniliyorsa, yazarın asıl eleştirisi nedir?",
+      "secenekler": {
+        "a": "Şehir planlamasında estetik kaygıların gözetilmemesi.",
+        "b": "Kuş göçlerinin mevsimsel olarak değişmesi.",
+        "c": "Kontrolsüz yapılaşmanın doğal hayatı şehirden uzaklaştırması."
+      },
+      "dogru": "c",
+      "median_time_s": 50,
+      "ipucu": "Kuşların gitmesi, doğanın insanın yaşam alanına olan tepkisini simgeler.",
+      "id": "s08.turkce.u03.k03.orta.2",
+      "kaynak": "YZ taslağı (kazanım: T.D.8.6)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir konuşmacı, 'Toprağa sadece tohum değil, geleceğimizi de ekiyoruz.' diyerek neyi savunmaktadır?",
+      "secenekler": {
+        "a": "Tarımsal üretimin ekonomik getirisinin yüksek olduğunu.",
+        "b": "Doğa bilincinin gelecek nesillerin bekası için hayati olduğunu.",
+        "c": "Modern tarım tekniklerinin geleneksel yöntemlerden daha iyi olduğunu."
+      },
+      "dogru": "b",
+      "median_time_s": 40,
+      "ipucu": "Tohum ekmek burada sadece bir tarım faaliyeti değil, bir gelecek yatırımı olarak görülmüştür.",
+      "id": "s08.turkce.u03.k03.orta.3",
+      "kaynak": "YZ taslağı (kazanım: T.D.8.6)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Dinlediğimiz bir metnin 'derin anlamı' nedir?",
+      "secenekler": {
+        "a": "Metindeki kelimelerin sözlük anlamlarıdır.",
+        "b": "Metnin satır aralarında gizli olan asıl mesajdır.",
+        "c": "Metnin toplamda kaç dakika sürdüğüdür."
+      },
+      "dogru": "b",
+      "median_time_s": 20,
+      "ipucu": "Derin anlam, söylenenlerin altındaki gizli fikirle ilgilidir.",
+      "id": "s08.turkce.u03.k03.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: T.D.8.6)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Aşağıdakilerden hangisi bir çıkarım örneğidir?",
+      "secenekler": {
+        "a": "Hava karardı, yağmur yağabilir.",
+        "b": "Bugün günlerden salı.",
+        "c": "Kitabın kapağı kırmızı renktedir."
+      },
+      "dogru": "a",
+      "median_time_s": 25,
+      "ipucu": "Çıkarım, var olan bir durumdan mantıklı bir tahminde bulunmaktır.",
+      "id": "s08.turkce.u03.k03.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: T.D.8.6)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.turkce.u03.k03",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:28:04.317781+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: T.D.8.6)",
+  "video": null
+}

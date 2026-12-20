@@ -1,0 +1,84 @@
+{
+  "ozet": "Atatürk'ün müzik kültürü, ulusal kimliğin inşasında temel bir yapı taşı olarak kabul edilir. Müzik, Atatürk için sadece bir eğlence aracı değil, aynı zamanda medeniyetin ve çağdaşlaşmanın bir göstergesiydi. Örneğin, bir akşam sofrasında türküler çalınırken, notaların evrenselliği üzerine yaptığı değerlendirmeler müziğe verdiği entelektüel önemi kanıtlar. Atatürk, geleneksel Türk müziği ile çok sesli Batı müziğini harmanlayarak özgün bir kültür hedeflemiştir. Sık yapılan bir yanlış ise, Atatürk'ün sadece belli bir müzik türünü desteklediğini düşünmektir; oysa o, müziği bir bütün olarak sanatsal gelişimin odağına koymuştur. Bu yaklaşımıyla, müzik eğitimine ve sanatçı yetiştirilmesine büyük önem vermiştir. Müziği, toplumun duygusal ve kültürel bağlarını güçlendiren bir güç olarak görmüştür.",
+  "sorular": [
+    {
+      "soru": "Atatürk, 'Hayatta müzik lazım değildir, çünkü hayat müziktir' sözüyle müziğin yaşamdaki konumunu nasıl tanımlamıştır?",
+      "secenekler": {
+        "a": "Müziğin sadece boş zamanlarda dinlenmesi gereken bir aktivite olduğunu",
+        "b": "Müziğin hayatın bir parçası değil, dışarıdan eklenen bir unsur olduğunu",
+        "c": "Müziğin insan doğasının ayrılmaz ve canlı bir parçası olduğunu"
+      },
+      "dogru": "c",
+      "median_time_s": 45,
+      "ipucu": "Sözün içinde 'müzik hayatın kendisidir' anlamı gizlidir.",
+      "id": "s08.muzik.u02.k07.orta.1",
+      "kaynak": "YZ taslağı (kazanım: MÜZ.8.2.7)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Atatürk'ün çok sesli müzik çalışmalarını desteklemesi, kültürel vizyonu açısından nasıl yorumlanabilir?",
+      "secenekler": {
+        "a": "Geleneksel değerleri tamamen terk etmeyi amaçlamıştır",
+        "b": "Sanatta evrenselliği yakalayarak modernleşmeyi hedeflemiştir",
+        "c": "Sadece yabancı sanatçıların eserlerine değer vermiştir"
+      },
+      "dogru": "b",
+      "median_time_s": 50,
+      "ipucu": "Çok seslilik, sanatta dünya standartlarına uyum sağlama çabasıdır.",
+      "id": "s08.muzik.u02.k07.orta.2",
+      "kaynak": "YZ taslağı (kazanım: MÜZ.8.2.7)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir konserde Atatürk'ün müzisyenlere gösterdiği ilgiyi düşünürsek, onun sanatçıya bakış açısını aşağıdakilerden hangisi en iyi özetler?",
+      "secenekler": {
+        "a": "Sanatçıları yalnızca birer eğlendirici olarak görmüştür",
+        "b": "Sanatı devlet işlerinin önünde tutarak siyaseti ihmal etmiştir",
+        "c": "Sanatçının toplumun duygularını yansıtan öncü bir kimse olduğunu benimsemiştir"
+      },
+      "dogru": "c",
+      "median_time_s": 40,
+      "ipucu": "Atatürk, sanatı bir toplumun uygarlaşma düzeyi olarak görürdü.",
+      "id": "s08.muzik.u02.k07.orta.3",
+      "kaynak": "YZ taslağı (kazanım: MÜZ.8.2.7)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Atatürk müziği aşağıdakilerden hangisi için bir araç olarak görmüştür?",
+      "secenekler": {
+        "a": "Çağdaş bir kültür oluşturmak",
+        "b": "Sadece dinlenip geçmek",
+        "c": "Dış ticareti geliştirmek"
+      },
+      "dogru": "a",
+      "median_time_s": 20,
+      "ipucu": "Müzik, kültürün ve uygarlığın temelidir.",
+      "id": "s08.muzik.u02.k07.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: MÜZ.8.2.7)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Atatürk'ün müzik konusunda en çok önem verdiği kavramlardan biri aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "a": "Müzikten tamamen vazgeçmek",
+        "b": "Müziğin evrenselliği ve eğitimi",
+        "c": "Sadece tek bir müzik türü"
+      },
+      "dogru": "b",
+      "median_time_s": 25,
+      "ipucu": "Okullarda müzik derslerine büyük önem verilmesini sağlamıştır.",
+      "id": "s08.muzik.u02.k07.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: MÜZ.8.2.7)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.muzik.u02.k07",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:16:14.504179+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: MÜZ.8.2.7)",
+  "video": null
+}

@@ -1,0 +1,84 @@
+{
+  "ozet": "Okul hayatı, sadece derslerden değil; spor müsabakaları, tiyatro oyunları ve milli bayram kutlamaları gibi sosyal etkinliklerden oluşan zengin bir süreçtir. Bu etkinlikler, öğrenciler için hem eğlenme hem de kendilerini ifade etme fırsatı sunar. Örneğin, bir okul konserinde sahne almak veya bir futbol turnuvasında görev almak, öz güveninizi geliştirir ve arkadaşlarınızla olan bağlarınızı güçlendirir. Bu süreçte hislerinizi ve düşüncelerinizi paylaşmak, diğer öğrencilerle empati kurmanızı sağlar. Sık yapılan en büyük yanlış ise, bu etkinlikleri sadece akademik başarının önüne geçen bir engel olarak görmektir. Oysa bu etkinlikler, akademik gelişimi destekleyen en önemli sosyal eğitim araçlarıdır.",
+  "sorular": [
+    {
+      "soru": "Ayşe okul konserinde şarkı söylemekten çekindiğini ancak gösteri bittikten sonra çok mutlu olduğunu belirtmiştir. Ayşe'nin bu deneyimi hangi kavramla en iyi açıklanır?",
+      "secenekler": {
+        "a": "Akademik zorunluluk",
+        "b": "Kişisel gelişim ve öz güven",
+        "c": "Ders dışı etkinliklerden kaçınma"
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Ayşe'nin yaşadığı duygu değişimi, yeni bir şeyi başarma ile ilgilidir.",
+      "id": "s08.ingilizce.u01.k24.orta.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.1.S6)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Okul bahçesini ağaçlandırma projesinde görev alan bir öğrenci, arkadaşlarıyla çalışırken yardımlaşmanın önemini anlamıştır. Bu durum okul hayatı hakkında bize neyi kanıtlar?",
+      "secenekler": {
+        "a": "Okulların sadece sınıf içinde öğrenim sağladığını",
+        "b": "Okul etkinliklerinin sosyal becerileri geliştirdiğini",
+        "c": "Çevre düzenlemesinin akademik başarıyı düşürdüğünü"
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Birlikte yapılan işler, bireysel yeteneklerden çok sosyal yönleri geliştirir.",
+      "id": "s08.ingilizce.u01.k24.orta.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.1.S6)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "29 Ekim Cumhuriyet Bayramı kutlamalarında şiir okuyan bir öğrenci, kendini ifade etme konusunda daha cesur hissettiğini söylemektedir. Bu etkinlik öğrencinin gelecekteki okul hayatını nasıl etkileyebilir?",
+      "secenekler": {
+        "a": "Daha içine kapanık olmasına neden olabilir",
+        "b": "Sadece törenlerde başarılı olmasını sağlar",
+        "c": "İletişim becerilerini geliştirerek öz güvenini artırır"
+      },
+      "dogru": "c",
+      "median_time_s": 50,
+      "ipucu": "Topluluk önünde konuşmak, bireyin sosyal becerilerini pekiştirir.",
+      "id": "s08.ingilizce.u01.k24.orta.3",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.1.S6)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Aşağıdakilerden hangisi bir 'school event' yani okul etkinliği örneğidir?",
+      "secenekler": {
+        "a": "Matematik sınavına çalışmak",
+        "b": "Okulda düzenlenen spor turnuvası",
+        "c": "Evde kitap okumak"
+      },
+      "dogru": "b",
+      "median_time_s": 20,
+      "ipucu": "Etkinlikler, genellikle okulun toplu olarak gerçekleştirdiği aktivitelerdir.",
+      "id": "s08.ingilizce.u01.k24.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.1.S6)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Okulda milli bayramları kutlamamızın temel amacı nedir?",
+      "secenekler": {
+        "a": "Sadece tatil yapmak",
+        "b": "Dersleri boş geçirmek",
+        "c": "Toplumsal duyguları ve beraberliği pekiştirmek"
+      },
+      "dogru": "c",
+      "median_time_s": 20,
+      "ipucu": "Kutlamalar, ortak duyguları paylaşmak için yapılır.",
+      "id": "s08.ingilizce.u01.k24.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.1.S6)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.ingilizce.u01.k24",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T01:54:03.736063+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: ENG.8.1.S6)",
+  "video": null
+}

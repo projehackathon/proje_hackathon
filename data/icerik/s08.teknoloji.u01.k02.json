@@ -1,0 +1,84 @@
+{
+  "ozet": "İnovatif düşünce, mevcut bir ürünü daha işlevsel, pratik veya çevre dostu hale getirecek yeni çözümler üretme sürecidir. Bir ürünün taslağını oluştururken öncelikle mevcut problemin ne olduğunu belirlemeli ve kullanıcı ihtiyaçlarını analiz etmeliyiz. Örneğin, uzun kordonlu kulaklıkların karışmasını engellemek için mıknatıslı bir klips sistemi tasarlamak inovatif bir yaklaşımdır. Taslak oluştururken sadece estetiğe odaklanıp ürünün temel işlevini göz ardı etmek, sık yapılan bir tasarım hatasıdır. Başarılı bir tasarım, yaratıcılığın yanı sıra etik değerlere uygunluğu ve özgünlüğü de içinde barındırır. Fikirlerimizi korumak için ise tasarım tescili gibi yasal süreçler hakkında bilgi sahibi olmalıyız.",
+  "sorular": [
+    {
+      "soru": "Ayşe, mevcut bir okul çantasının içine içeceklerin dökülmesini önleyecek özel bir bölme eklemeyi planlıyor. Bu süreçte Ayşe'nin öncelikli olarak hangi adımı atması, inovatif sürecin başarısı için en kritiktir?",
+      "secenekler": {
+        "a": "Çantanın dış görünüşünü değiştirmek için renkli boyalar almak",
+        "b": "Çantayı kullanan arkadaşlarının yaşadığı dökülme sorunlarını gözlemlemek",
+        "c": "Ürünün patentini almak için hemen başvuru yapmak"
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Tasarım süreci, kullanıcıların karşılaştığı bir sorunun tespitiyle başlar.",
+      "id": "s08.teknoloji.u01.k02.orta.1",
+      "kaynak": "YZ taslağı (kazanım: TT.8.1.2)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir grup öğrenci, tekerlekli sandalyeler için merdiven çıkmayı kolaylaştıran bir mekanizma tasarlıyor. Taslak çizimlerinde mekanizmanın ağırlığı çok fazla olduğu için sandalyenin dengesini bozduğu fark ediliyor. Bu durumda öğrencilerin izlemesi gereken en doğru yol nedir?",
+      "secenekler": {
+        "a": "Tasarımı değiştirmeden daha hafif bir boya kullanmak",
+        "b": "Hafif ve dayanıklı malzemeler kullanarak tasarımı yeniden düzenlemek",
+        "c": "Proje fikrinden tamamen vazgeçerek farklı bir alana yönelmek"
+      },
+      "dogru": "b",
+      "median_time_s": 50,
+      "ipucu": "İnovasyon, bir sorunu çözerken ortaya çıkan yeni sorunları da optimize etmeyi gerektirir.",
+      "id": "s08.teknoloji.u01.k02.orta.2",
+      "kaynak": "YZ taslağı (kazanım: TT.8.1.2)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Kendi geliştirdiği güneş enerjili şapka tasarımı için çevresinden olumlu geri bildirimler alan biri, bu fikrinin çalınmasını istemiyor. Bu kişinin izlemesi gereken etik ve yasal yol nedir?",
+      "secenekler": {
+        "a": "Tasarımını kimseyle paylaşmadan gizli tutmak",
+        "b": "Fikri yasal yollarla koruma altına almak için tescil süreçlerini öğrenmek",
+        "c": "Tasarımı internette paylaşarak herkesin kullanmasını sağlamak"
+      },
+      "dogru": "b",
+      "median_time_s": 40,
+      "ipucu": "Fikirlerin korunması, buluş sahibinin haklarını güvence altına alan yasal bir işlemdir.",
+      "id": "s08.teknoloji.u01.k02.orta.3",
+      "kaynak": "YZ taslağı (kazanım: TT.8.1.2)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Bir ürünü daha iyi hale getirmek için yeni ve orijinal fikirler geliştirme sürecine ne ad verilir?",
+      "secenekler": {
+        "a": "İnovasyon",
+        "b": "Kopyalama",
+        "c": "Bozma"
+      },
+      "dogru": "a",
+      "median_time_s": 20,
+      "ipucu": "Yenilik kelimesi ile eş anlamlıdır.",
+      "id": "s08.teknoloji.u01.k02.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: TT.8.1.2)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "İnovatif bir ürün taslağı oluştururken aşağıdakilerden hangisi en temel unsurdur?",
+      "secenekler": {
+        "a": "Ürünün çok pahalı olması",
+        "b": "Bir soruna çözüm sunması",
+        "c": "Tasarımın çok karmaşık olması"
+      },
+      "dogru": "b",
+      "median_time_s": 20,
+      "ipucu": "İyi bir tasarım, bir ihtiyacı karşılayan tasarımdır.",
+      "id": "s08.teknoloji.u01.k02.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: TT.8.1.2)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.teknoloji.u01.k02",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:19:17.582585+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: TT.8.1.2)",
+  "video": null
+}

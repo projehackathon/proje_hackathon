@@ -1,0 +1,84 @@
+{
+  "ozet": "Üst düzey çıkarım yapmak, bir metinde açıkça ifade edilmeyen ancak satır aralarına gizlenmiş olan derin anlamları mantık yürüterek bulma becerisidir. Bu süreçte sadece kelimelerin sözlük anlamına değil, yazarın neden bu kelimeleri seçtiğine ve olayların arka planındaki mesajlara odaklanmalıyız. Örneğin; \"Hava kararınca elindeki feneri söndürüp sessizce uzaklaştı\" cümlesinde karakterin görülmek istemediği, dolayısıyla gizli bir iş çevirdiği çıkarımını yapabiliriz. Sadece metnin yüzeysel bilgisini okumak, metnin sunduğu asıl mesajı gözden kaçırmamıza neden olur. Bu beceriyi geliştirmek için okurken kendimize \"Neden böyle oldu?\" veya \"Bu durum başka neye yol açabilir?\" gibi sorular sormalıyız. Böylece metnin ötesindeki mantıksal çerçeveyi çok daha iyi kavrayabiliriz.",
+  "sorular": [
+    {
+      "soru": "Bir metinde karakterin sürekli geçmişteki fotoğraflarına bakıp hiçbir şey söylemeden onları kutusuna geri koyduğu anlatılıyor. Yazarın bu davranışı betimlemesiyle okura hissettirmek istediği temel duygu aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "a": "Karakterin macera tutkusu",
+        "b": "Geçmişin özlemi ve yaşanmışlıkların hüznü",
+        "c": "Yeni bir hayata başlama coşkusu"
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Karakterin sessizliği ve fotoğraflara olan tutumu, onun iç dünyasındaki bir eksikliği yansıtır.",
+      "id": "s08.turkce.u06.k12.orta.1",
+      "kaynak": "YZ taslağı (kazanım: T.O.8.8)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "\"O, rüzgarlı günlerde şemsiyesini evde bırakmayı tercih ederdi.\" cümlesi metnin devamında karakterin hangi kişilik özelliğine dair bir ipucu olabilir?",
+      "secenekler": {
+        "a": "Değişken hava koşullarına direnç göstermeyi seven veya zorlukları kabullenen yapısı",
+        "b": "Maddi imkansızlıklar nedeniyle şemsiye alamaması",
+        "c": "Sadece güneşli günlerde dışarı çıkması"
+      },
+      "dogru": "a",
+      "median_time_s": 50,
+      "ipucu": "Şemsiye, zorluklara karşı bir koruma aracıdır; onu kullanmamak bir tavır meselesidir.",
+      "id": "s08.turkce.u06.k12.orta.2",
+      "kaynak": "YZ taslağı (kazanım: T.O.8.8)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir metinde \"Ağacın alt dalları meyve doluyken üst dallarının kupkuru olması\" bir durum olarak anlatılmıştır. Bu ifadeyle yazar toplumla ilgili hangi çıkarımı yapmamızı amaçlamış olabilir?",
+      "secenekler": {
+        "a": "Sadece alt kısımların verimli olduğu bir bahçe tanımı",
+        "b": "Eğitim ve imkanların herkese eşit dağıtılmaması sonucu oluşan fırsat eşitsizliği",
+        "c": "Ağacın yeterince sulanmadığına dair biyolojik bir gözlem"
+      },
+      "dogru": "b",
+      "median_time_s": 60,
+      "ipucu": "Buradaki ağaç ve dallar, toplumdaki katmanları veya imkanlara erişimi simgeleyen bir metafordur.",
+      "id": "s08.turkce.u06.k12.orta.3",
+      "kaynak": "YZ taslağı (kazanım: T.O.8.8)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Bir metnin satır aralarında gizli olan anlamı bulma becerisine ne ad verilir?",
+      "secenekler": {
+        "a": "Üst düzey çıkarım yapma",
+        "b": "Sözcükleri ezberleme",
+        "c": "Metni aynen kopyalama"
+      },
+      "dogru": "a",
+      "median_time_s": 20,
+      "ipucu": "Metnin derinliğini keşfetmek, bir mantık yürütme sürecidir.",
+      "id": "s08.turkce.u06.k12.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: T.O.8.8)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Metin analizi yaparken aşağıdakilerden hangisi doğrudan bir çıkarım yöntemi değildir?",
+      "secenekler": {
+        "a": "Metindeki ipuçlarını birleştirmek",
+        "b": "Yazarın vermediği bilgileri metne eklemek",
+        "c": "Karakterin davranışlarının nedenini düşünmek"
+      },
+      "dogru": "b",
+      "median_time_s": 25,
+      "ipucu": "Çıkarım, metinde olan verilerden yola çıkarak yapılır, hayali bilgiler eklenmez.",
+      "id": "s08.turkce.u06.k12.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: T.O.8.8)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.turkce.u06.k12",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:38:12.907160+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: T.O.8.8)",
+  "video": null
+}

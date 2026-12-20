@@ -1,0 +1,84 @@
+{
+  "ozet": "Dinlediğini veya izlediğini eleştirmek, sunulan içeriği körü körüne kabul etmek yerine mantık ve gözlem süzgecinden geçirmektir. Bu süreçte içeriğin amacını, kullanılan dilin doğruluğunu ve verilen bilgilerin tutarlılığını sorgularız. Örneğin, bir belgesel izlerken sunulan istatistiklerin güncel olup olmadığına bakmak bir eleştiri yöntemidir. Eleştiri yapmak, içeriği sadece karalamak değil, olumlu ve olumsuz yönlerini objektif bir şekilde değerlendirmektir. Sık yapılan en büyük yanlış ise içeriğin sadece teknik kalitesine veya sunduğu eğlenceye odaklanıp, alt metindeki düşünce yapısını gözden kaçırmaktır. Gerçek bir eleştirmen, gördüğü her bilginin kaynağını ve nedenini merak ederek kendi fikirlerini oluşturur.",
+  "sorular": [
+    {
+      "soru": "Bir arkadaşınızın sosyal medya kanalında paylaştığı 'Dünyanın en iyi sporu budur' temalı videoyu izlerken hangi davranışınız eleştirel düşünme yeteneğinizi en iyi yansıtır?",
+      "secenekler": {
+        "a": "Videonun çok popüler olması sebebiyle içeriği kesin doğru kabul etmek",
+        "b": "Video sahibinin hangi kriterlere göre bu sonuca ulaştığını sorgulayıp kendi fikirlerinizle kıyaslamak",
+        "c": "Videodaki müziklerin ve görüntü kalitesinin çok etkileyici olduğunu vurgulamak"
+      },
+      "dogru": "b",
+      "median_time_s": 60,
+      "ipucu": "Sadece teknik unsurlara veya popülariteye değil, öne sürülen argümanların dayanaklarına odaklanın.",
+      "id": "s08.turkce.u05.k07.orta.1",
+      "kaynak": "YZ taslağı (kazanım: T.D.8.23)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir haber programında konuşmacı, 'Gençler artık kitap okumayı tamamen bıraktı' ifadesini kullanıyor. Bu ifadeyi eleştirel bir bakış açısıyla değerlendirirken hangisi en mantıklı sorgulama olur?",
+      "secenekler": {
+        "a": "Konuşmacının ses tonunun çok heyecanlı olduğunu belirtmek",
+        "b": "Genelleme içeren bu ifadenin bilimsel verilere dayanıp dayanmadığını araştırmayı teklif etmek",
+        "c": "Konuşmacının kıyafetinin profesyonel olup olmadığına bakmak"
+      },
+      "dogru": "b",
+      "median_time_s": 50,
+      "ipucu": "Kesin ve genelleyici ifadelerin doğruluğunu kanıtlarla sınamak eleştirinin temelidir.",
+      "id": "s08.turkce.u05.k07.orta.2",
+      "kaynak": "YZ taslağı (kazanım: T.D.8.23)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "İzlediğiniz bir kısa filmde olayların çok hızlı geliştiğini ve bazı karakterlerin neden o kararları aldığının açıklanmadığını fark ettiniz. Bu izleniminizi bir eleştiriye dönüştürürken hangisini kullanmalısınız?",
+      "secenekler": {
+        "a": "Senaryodaki mantıksal boşlukları ve karakter gelişiminin eksikliğini kanıtlarıyla açıklamak",
+        "b": "Filmi yapan kişilerin çok yeteneksiz olduğunu söyleyerek filmi tamamen reddetmek",
+        "c": "Filmde kullanılan renk paletinin çok güzel olduğunu savunarak eksiklikleri görmezden gelmek"
+      },
+      "dogru": "a",
+      "median_time_s": 55,
+      "ipucu": "Eleştiri, yapıcı olmalı ve eserin zayıf yanlarını nedenleriyle birlikte ortaya koymalıdır.",
+      "id": "s08.turkce.u05.k07.orta.3",
+      "kaynak": "YZ taslağı (kazanım: T.D.8.23)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Dinlediğimiz veya izlediğimiz bir içeriği olduğu gibi kabul etmek yerine, onun tutarlılığını ve amacını sorguladığımız sürece ne ad verilir?",
+      "secenekler": {
+        "a": "Dinlediğini eleştirebilme",
+        "b": "Sadece dinleme yapma",
+        "c": "İçeriği ezberleme"
+      },
+      "dogru": "a",
+      "median_time_s": 20,
+      "ipucu": "Sorgulama ve değerlendirme süreci eleştiri ile ilgilidir.",
+      "id": "s08.turkce.u05.k07.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: T.D.8.23)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Aşağıdakilerden hangisi bir içeriği eleştiren kişinin yapması gereken bir davranıştır?",
+      "secenekler": {
+        "a": "Kendi fikrine uymayan her şeyi hemen onaylamak",
+        "b": "İçeriği mantık ve gözlem süzgecinden geçirerek değerlendirmek",
+        "c": "Sadece içeriğin sunulduğu platforma odaklanmak"
+      },
+      "dogru": "b",
+      "median_time_s": 25,
+      "ipucu": "Eleştiri yapmak, içeriği kendi akıl süzgecinden geçirmektir.",
+      "id": "s08.turkce.u05.k07.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: T.D.8.23)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.turkce.u05.k07",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:35:04.351012+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: T.D.8.23)",
+  "video": null
+}

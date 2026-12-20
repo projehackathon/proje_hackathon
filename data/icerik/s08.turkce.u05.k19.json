@@ -1,0 +1,84 @@
+{
+  "ozet": "Karşılaştırma, iki veya daha fazla varlığı, durumu ya da kavramı benzerlikleri veya farklılıkları açısından kıyaslama işlemidir. Bir konuşma esnasında 'daha', 'en', 'ise', 'göre' gibi ifadeler kullanılarak bu ilişki kurulur. Örneğin, 'Bugünkü tiyatro oyunu, geçen haftakinden çok daha etkileyiciydi' cümlesinde iki oyun arasında bir nitelik farkı vurgulanmıştır. Sık yapılan bir hata ise, karşılaştırma yaparken sadece benzerlikleri söyleyip farkları göz ardı etmektir. Etkili bir anlatım için karşılaştırılan öğelerin ortak bir paydada buluşturulması gerekir. Bu yöntemle dinleyiciye iki nesne arasındaki ayrıntılı farklar daha net bir şekilde aktarılabilir. Konuşmalarımızı bu ifade kalıplarıyla zenginleştirmek, düşüncelerimizin daha anlaşılır kılınmasına yardımcı olur.",
+  "sorular": [
+    {
+      "soru": "Bir öğrenci, 'Okuduğum bu roman, yazarın daha önceki eserlerine kıyasla çok daha sürükleyici bir kurguya sahip.' demiştir. Öğrenci bu konuşmasında hangi karşılaştırma türünü vurgulamaktadır?",
+      "secenekler": {
+        "a": "Kurgu kalitesindeki değişim",
+        "b": "Yazarın yaşantısındaki farklılıklar",
+        "c": "Kitabın fiziksel boyutları"
+      },
+      "dogru": "a",
+      "median_time_s": 45,
+      "ipucu": "Cümledeki 'sürükleyici' ifadesinin neden kullanıldığına odaklan.",
+      "id": "s08.turkce.u05.k19.orta.1",
+      "kaynak": "YZ taslağı (kazanım: T.K.8.11)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir sanat eleştirmeni, 'Modern heykelcilik, klasik dönemin detaycı yapısına göre çok daha sade bir anlatımı benimsemiştir.' cümlesini kuruyor. Eleştirmen bu yorumuyla hangisini ifade etmek istemiştir?",
+      "secenekler": {
+        "a": "Eski heykellerin daha estetik olduğunu",
+        "b": "İki dönem arasında üslup farkı olduğunu",
+        "c": "Sanatçıların birbirini taklit ettiğini"
+      },
+      "dogru": "b",
+      "median_time_s": 50,
+      "ipucu": "Sade ve detaylı kelimeleri sanatın nasıl icra edildiğine dair ipucudur.",
+      "id": "s08.turkce.u05.k19.orta.2",
+      "kaynak": "YZ taslağı (kazanım: T.K.8.11)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Geleneksel ebru sanatı ile modern dijital boyama tekniklerini karşılaştıran bir konuşmacı, 'Ebru sanatı sabır gerektiren fiziksel bir süreç iken, dijital yöntemler hız odaklıdır.' diyor. Bu karşılaştırma hangi ölçüte dayanmaktadır?",
+      "secenekler": {
+        "a": "Sanatçıların yaşları",
+        "b": "Kullanılan malzemelerin maliyeti",
+        "c": "Uygulama süreci ve yöntemi"
+      },
+      "dogru": "c",
+      "median_time_s": 40,
+      "ipucu": "Sabır ve hız kelimeleri sürecin nasıl işlediğiyle ilgilidir.",
+      "id": "s08.turkce.u05.k19.orta.3",
+      "kaynak": "YZ taslağı (kazanım: T.K.8.11)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Aşağıdaki cümlelerin hangisinde bir karşılaştırma anlamı vardır?",
+      "secenekler": {
+        "a": "Müzik, ruhun gıdasıdır.",
+        "b": "Bu tablo, diğerinden daha canlı renklere sahip.",
+        "c": "Sanatçı yeni bir sergi açacak."
+      },
+      "dogru": "b",
+      "median_time_s": 20,
+      "ipucu": "Hangi cümlede 'daha' sözcüğü ile kıyas yapılmıştır?",
+      "id": "s08.turkce.u05.k19.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: T.K.8.11)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "'Elma armuttan daha tatlıdır' cümlesindeki karşılaştırma öğeleri nelerdir?",
+      "secenekler": {
+        "a": "Elma ve armut",
+        "b": "Tatlılık ve meyve",
+        "c": "Elma ve tatlılık"
+      },
+      "dogru": "a",
+      "median_time_s": 15,
+      "ipucu": "Kıyaslanan meyveleri bulman yeterli.",
+      "id": "s08.turkce.u05.k19.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: T.K.8.11)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.turkce.u05.k19",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:36:04.164106+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: T.K.8.11)",
+  "video": null
+}

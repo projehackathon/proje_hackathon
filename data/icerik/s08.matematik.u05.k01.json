@@ -1,0 +1,84 @@
+{
+  "ozet": "Öteleme, bir şeklin biçimini ve boyutunu değiştirmeden düzlem üzerinde belirli bir yönde ve uzaklıkta kaydırılması işlemidir. Bu dönüşümde şeklin üzerindeki her nokta aynı doğrultuda ve eşit miktarda ilerletilir, böylece şeklin yönü ve büyüklüğü sabit kalır. Örneğin, bilgisayar ekranındaki bir simgeyi farenizle tutup başka bir köşeye sürüklediğinizde aslında öteleme yapmış olursunuz. Öteleme sırasında şekil dönmez; sadece konumu yer değiştirir. Sık yapılan bir hata, şeklin öteleme yaparken döndürülmesi veya kenar uzunluklarının değiştirilmesidir. Oysa ötelemede sadece konum değişir, şekil tamamen aynı özelliklerini korur. Geometri yazılımları sayesinde bu süreci koordinat düzleminde hızlıca inceleyebiliriz.",
+  "sorular": [
+    {
+      "soru": "Bir koordinat düzleminde A(2, 3) noktasını 4 birim sağa ve 2 birim aşağı ötelediğimizde oluşan yeni noktanın koordinatları nedir?",
+      "secenekler": {
+        "a": "(6, 1)",
+        "b": "(6, 5)",
+        "c": "(0, 1)"
+      },
+      "dogru": "a",
+      "median_time_s": 45,
+      "ipucu": "Sağa öteleme x değerini artırır, aşağı öteleme y değerini azaltır.",
+      "id": "s08.matematik.u05.k01.orta.1",
+      "kaynak": "YZ taslağı (kazanım: MAT.8.5.1)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir kare, önce 3 birim sola sonra 2 birim yukarı ötelenmiştir. Bu öteleme sonucunda karenin kenar uzunluğunda nasıl bir değişim olur?",
+      "secenekler": {
+        "a": "2 birim artar",
+        "b": "Değişmez",
+        "c": "3 birim azalır"
+      },
+      "dogru": "b",
+      "median_time_s": 30,
+      "ipucu": "Öteleme bir yer değiştirme hareketidir, şeklin boyutlarını değiştirmez.",
+      "id": "s08.matematik.u05.k01.orta.2",
+      "kaynak": "YZ taslağı (kazanım: MAT.8.5.1)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir dikdörtgenin köşeleri (1,1), (3,1), (3,4) ve (1,4) noktalarındadır. Şekil 5 birim sağa ötelenirse yeni köşelerden biri aşağıdakilerden hangisi olur?",
+      "secenekler": {
+        "a": "(6, 1)",
+        "b": "(1, 6)",
+        "c": "(3, 9)"
+      },
+      "dogru": "a",
+      "median_time_s": 50,
+      "ipucu": "Tüm köşe noktalarının x değerlerine 5 ekleyerek yeni koordinatları bulabilirsin.",
+      "id": "s08.matematik.u05.k01.orta.3",
+      "kaynak": "YZ taslağı (kazanım: MAT.8.5.1)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Bir şeklin öteleme sonucunda yönü veya boyutu değişir mi?",
+      "secenekler": {
+        "a": "Evet, boyutu değişir",
+        "b": "Hayır, değişmez",
+        "c": "Evet, yönü değişir"
+      },
+      "dogru": "b",
+      "median_time_s": 20,
+      "ipucu": "Öteleme sadece yer değiştirmedir, şeklin kendisi aynı kalır.",
+      "id": "s08.matematik.u05.k01.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: MAT.8.5.1)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Öteleme hareketi aşağıdakilerden hangisine bir örnektir?",
+      "secenekler": {
+        "a": "Dönen bir tekerlek",
+        "b": "Ray üzerinde dümdüz giden bir tren",
+        "c": "Açılıp kapanan bir kapı"
+      },
+      "dogru": "b",
+      "median_time_s": 20,
+      "ipucu": "Sadece düz bir hattaki kayma hareketini düşün.",
+      "id": "s08.matematik.u05.k01.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: MAT.8.5.1)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.matematik.u05.k01",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:14:12.831279+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: MAT.8.5.1)",
+  "video": null
+}

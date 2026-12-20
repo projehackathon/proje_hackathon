@@ -1,0 +1,84 @@
+{
+  "ozet": "Gelecekte ulaşım teknolojileri, bilim kurgu filmlerinden çıkıp günlük yaşamımızın bir parçası haline gelmektedir. Kendi kendine giden otonom araçlar ve uçan taşıtlar, sadece hızı değil aynı zamanda trafikteki güvenliği de artırmayı hedefleyen önemli yeniliklerdir. Örneğin, gelecekte işe gitmek için bir sürücüye ihtiyaç duymadan, trafik sıkışıklığı yaşamadan havadan ulaşım sağlayabileceğiz. Bu teknolojiler, ulaşım süresini kısaltarak çevresel etkileri azaltma potansiyeline sahiptir. Birçok kişi gelecekte araçların tamamen kendi kendine gideceğine inanırken, bu araçların karmaşık hava koşullarında nasıl tepki vereceği hala üzerinde çalışılan bir konudur. Sık yapılan bir yanlış, bu araçların her türlü hatadan tamamen muaf olduğunu düşünmektir; oysa yazılım ve sensör teknolojileri sürekli olarak geliştirilmektedir.",
+  "sorular": [
+    {
+      "soru": "If self-driving cars become common in the future, how might this change our daily routines?",
+      "secenekler": {
+        "a": "We will have to spend more time learning how to drive cars.",
+        "b": "We will have more free time to read or relax while our car takes us to our destination.",
+        "c": "People will stop traveling to different places because it will be too expensive."
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Düşün ki direksiyon başında olmak zorunda değilsin, neler yapabilirsin?",
+      "id": "s08.ingilizce.u08.k09.orta.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.8.R4)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Which statement best describes the potential impact of flying vehicles on future city transportation?",
+      "secenekler": {
+        "a": "They will increase the number of traffic accidents on the ground significantly.",
+        "b": "They will likely reduce traffic jams by using the airspace instead of crowded roads.",
+        "c": "They will make all public transportation systems unnecessary for everyone."
+      },
+      "dogru": "b",
+      "median_time_s": 50,
+      "ipucu": "Yollardaki araç yoğunluğunu azaltmak için gökyüzünü kullanmak nasıl bir sonuç doğurur?",
+      "id": "s08.ingilizce.u08.k09.orta.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.8.R4)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Although self-driving cars offer many benefits, what is a logical concern people might have about them?",
+      "secenekler": {
+        "a": "The vehicles will be too slow compared to traditional bicycles.",
+        "b": "People will get bored because they cannot control the speed of the car.",
+        "c": "Technical issues or system errors in the software could lead to safety problems."
+      },
+      "dogru": "c",
+      "median_time_s": 40,
+      "ipucu": "Yeni teknolojiler her zaman mükemmel çalışır mı yoksa hatalar olabilir mi?",
+      "id": "s08.ingilizce.u08.k09.orta.3",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.8.R4)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "What is the main purpose of 'self-driving cars'?",
+      "secenekler": {
+        "a": "To drive without a human driver.",
+        "b": "To play music while driving.",
+        "c": "To fly over the clouds."
+      },
+      "dogru": "a",
+      "median_time_s": 20,
+      "ipucu": "Self-driving kelimesinin sözlük anlamını düşün.",
+      "id": "s08.ingilizce.u08.k09.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.8.R4)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Which of these is considered a 'future transport' technology?",
+      "secenekler": {
+        "a": "Horse and carriage.",
+        "b": "Flying vehicles.",
+        "c": "Walking with shoes."
+      },
+      "dogru": "b",
+      "median_time_s": 15,
+      "ipucu": "Gelecek teknolojileri ile ilgili olanı seç.",
+      "id": "s08.ingilizce.u08.k09.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.8.R4)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.ingilizce.u08.k09",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:09:11.576482+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: ENG.8.8.R4)",
+  "video": null
+}

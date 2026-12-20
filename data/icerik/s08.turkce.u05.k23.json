@@ -1,0 +1,84 @@
+{
+  "ozet": "Konuşmada söz varlığını zengin kullanmak, ifade edilmek istenen duyguları ve düşünceleri en etkili kelimelerle aktarabilme becerisidir. Bu süreç, sadece basit ifadelerle değil, deyimler ve eş anlamlılar gibi dilin sunduğu çeşitli unsurlarla anlatımı güçlendirmeyi içerir. Örneğin bir olayı anlatırken 'çok şaşırdım' demek yerine 'ağzım açık kaldı' veya 'hayretler içerisinde kaldım' demek anlatımı daha renkli kılar. Kelime hazinemizi geliştirmek için bol bol kitap okumak ve yeni duyduğumuz ifadeleri cümle içinde kullanmak büyük önem taşır. Konuşurken yapılan en yaygın hata ise, tekdüze bir dil kullanarak aynı fiilleri sürekli tekrarlamaktır. Kelime tekrarlarından kaçınarak dilin renklerini kullanmak, dinleyicinin dikkatinin canlı kalmasını sağlar. Söz varlığımızı zenginleştirdiğimizde, kendimizi başkalarına daha derin ve anlaşılır bir şekilde ifade etme şansı yakalarız.",
+  "sorular": [
+    {
+      "soru": "Bir arkadaşınız size bir filmden bahsederken sürekli 'çok güzeldi' ifadesini kullanıyor. Bu anlatımı söz varlığı açısından zenginleştirmek için aşağıdaki hangi ifadeyi kullanması daha etkili olur?",
+      "secenekler": {
+        "a": "Filmi izlerken nefesimi tuttum, adeta büyüleyici bir atmosferi vardı.",
+        "b": "Film gerçekten çok çok güzel ve çok etkileyici bir yapımdı.",
+        "c": "Film güzeldi ama diğer izlediklerimle benzer özellikler taşıyordu."
+      },
+      "dogru": "a",
+      "median_time_s": 45,
+      "ipucu": "Anlatımı zenginleştirmek için kelime tekrarından kaçınmalı ve betimleyici ifadeler kullanmalısın.",
+      "id": "s08.turkce.u05.k23.orta.1",
+      "kaynak": "YZ taslağı (kazanım: T.K.8.21)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Sunum yaparken 'bu konu çok önemli' demek yerine hangi seçenek anlatımı daha güçlü ve etkileyici kılar?",
+      "secenekler": {
+        "a": "Bu konuyu ciddiye almamız gerektiğini düşünüyorum.",
+        "b": "Üzerinde durduğumuz bu nokta, çalışmalarımızın mihenk taşı niteliğindedir.",
+        "c": "Bu konu üzerinde daha fazla konuşup vakit kaybetmemeliyiz."
+      },
+      "dogru": "b",
+      "median_time_s": 50,
+      "ipucu": "Deyim veya mecazlı bir söylem, düz bir cümleden daha fazla ilgi çeker.",
+      "id": "s08.turkce.u05.k23.orta.2",
+      "kaynak": "YZ taslağı (kazanım: T.K.8.21)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir topluluk karşısında konuşurken aynı kelimeleri tekrar etmemek, anlatım zenginliğini nasıl etkiler?",
+      "secenekler": {
+        "a": "Konuşmanın süresini kısalttığı için daha az etkili olur.",
+        "b": "Dinleyicinin odaklanmasını güçleştirerek konuşmayı daha sıkıcı yapar.",
+        "c": "Anlatımı daha canlı, ilgi çekici ve profesyonel bir yapıya kavuşturur."
+      },
+      "dogru": "c",
+      "median_time_s": 40,
+      "ipucu": "Kelime çeşitliliği, dinleyicinin zihninde daha fazla imge oluşmasını sağlar.",
+      "id": "s08.turkce.u05.k23.orta.3",
+      "kaynak": "YZ taslağı (kazanım: T.K.8.21)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Konuşma sırasında kelime hazinesini zengin kullanmanın en temel amacı nedir?",
+      "secenekler": {
+        "a": "Daha hızlı konuşup zamandan tasarruf etmek.",
+        "b": "Duygu ve düşünceleri daha etkili ve doğru ifade edebilmek.",
+        "c": "Karşıdaki kişiyi anlamak için çaba sarf etmemek."
+      },
+      "dogru": "b",
+      "median_time_s": 25,
+      "ipucu": "Amaç, kendini daha iyi anlatmaktır.",
+      "id": "s08.turkce.u05.k23.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: T.K.8.21)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Aşağıdakilerden hangisi bir konuşmada söz varlığını zenginleştiren ögelerdendir?",
+      "secenekler": {
+        "a": "Deyimler ve atasözleri.",
+        "b": "Sadece tek heceli kelimeler.",
+        "c": "Konuşurken sürekli sessiz kalmak."
+      },
+      "dogru": "a",
+      "median_time_s": 20,
+      "ipucu": "Dilimizin kültürel mirası olan kalıplaşmış sözleri düşün.",
+      "id": "s08.turkce.u05.k23.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: T.K.8.21)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.turkce.u05.k23",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:36:12.880479+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: T.K.8.21)",
+  "video": null
+}

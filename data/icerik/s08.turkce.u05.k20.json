@@ -1,0 +1,84 @@
+{
+  "ozet": "Sözlü özetleme, dinlenilen veya okunan bir metnin ana fikrini ve en önemli noktalarını kendi cümlelerinizle kısa bir şekilde aktarma becerisidir. Bir metni özetlerken, gereksiz detayları eleriz ve sadece asıl iletmek istediğimiz mesajı koruruz. Örneğin, arkadaşınıza izlediğiniz bir filmi anlatırken tüm sahneleri tek tek aktarmak yerine, filmin konusunu ve sizi en çok etkileyen sonucu birkaç cümleyle belirtirsiniz. Bu süreçte dikkat edilmesi gereken en temel nokta, yazarın veya konuşmacının ana fikrini değiştirmemektir. Sık yapılan en büyük yanlış ise özet yaparken orijinal metne bağlı kalmak yerine, metnin tamamını neredeyse kelimesi kelimesine tekrarlamaya çalışmaktır. İyi bir özetleme, ana hatları net bir şekilde belirleyerek dinleyiciye konuyu hızla kavratır. Başarılı bir özet, kısa olduğu kadar metnin ruhunu ve değerini de yansıtmalıdır.",
+  "sorular": [
+    {
+      "soru": "Bir arkadaşınız size uzun bir belgesel hakkında soru sorduğunda, belgeseldeki en kritik bilgiyi nasıl seçersiniz?",
+      "secenekler": {
+        "a": "En çok kullanılan sıfatları not alarak.",
+        "b": "Metnin ana amacını belirleyip destekleyici yan bilgileri eleyerek.",
+        "c": "Belgeselin süresini hesaplayıp kronolojik sırayı bozmadan anlatarak."
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Ana fikre ulaşmak için yardımcı detayları göz ardı edin.",
+      "id": "s08.turkce.u05.k20.orta.1",
+      "kaynak": "YZ taslağı (kazanım: T.K.8.14)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Sözlü özetleme yaparken, dinleyicinin ilgisini canlı tutmak için aşağıdakilerden hangisi bir özeti daha etkili kılar?",
+      "secenekler": {
+        "a": "Olayları birbirine bağlayan geçiş ifadelerini kullanarak metni kişisel bir bakışla bütünleştirmek.",
+        "b": "Özetin uzunluğunu artırmak için metindeki her karakteri tek tek tanıtmak.",
+        "c": "Metnin tamamını hatırlamak için cümleleri kitaptaki sırasıyla söylemek."
+      },
+      "dogru": "a",
+      "median_time_s": 50,
+      "ipucu": "Özetleme sadece metnin tekrarı değil, bilginin akıcı bir şekilde sunumudur.",
+      "id": "s08.turkce.u05.k20.orta.2",
+      "kaynak": "YZ taslağı (kazanım: T.K.8.14)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir tiyatro oyununu izledikten sonra özetleyen iki öğrenciden hangisi başarılı bir özetleme yapmış sayılır?",
+      "secenekler": {
+        "a": "Tüm replikleri ezberinden söyleyen kişi.",
+        "b": "Sadece sahne dekorlarını detaylandıran kişi.",
+        "c": "Oyunun temel çatışmasını ve finaldeki değişimi kendi ifadeleriyle açıklayan kişi."
+      },
+      "dogru": "c",
+      "median_time_s": 40,
+      "ipucu": "Başarılı özet, ana mesajı ve dönüşümü kapsar.",
+      "id": "s08.turkce.u05.k20.orta.3",
+      "kaynak": "YZ taslağı (kazanım: T.K.8.14)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Sözlü özetleme yaparken temel amaç aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "a": "Metindeki tüm bilgileri olduğu gibi aktarmak.",
+        "b": "Metni kendi cümlelerimizle kısaca özetlemek.",
+        "c": "Metinle ilgili olmayan farklı örnekler vermek."
+      },
+      "dogru": "b",
+      "median_time_s": 20,
+      "ipucu": "Özetleme kelimesinin sözlük anlamını düşünün.",
+      "id": "s08.turkce.u05.k20.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: T.K.8.14)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "İyi bir sözlü özetin en belirgin özelliği hangisidir?",
+      "secenekler": {
+        "a": "Çok uzun ve detaylı olması.",
+        "b": "Orijinal metnin aynısı olması.",
+        "c": "Kısa, öz ve anlaşılır olması."
+      },
+      "dogru": "c",
+      "median_time_s": 15,
+      "ipucu": "Kısalık ve özlülük kavramlarını hatırlayın.",
+      "id": "s08.turkce.u05.k20.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: T.K.8.14)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.turkce.u05.k20",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:36:04.920313+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: T.K.8.14)",
+  "video": null
+}

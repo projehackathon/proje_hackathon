@@ -1,0 +1,84 @@
+{
+  "ozet": "Çoklu ortam ögeleri; metin, görsel, ses ve video gibi farklı türdeki içeriklerin bir arada sunulduğu dijital yapıları ifade eder. Bu ögelerin analizi, iletilen bilginin amacını, hedef kitlesini ve tasarımın etkisini anlamamızı sağlar. Örneğin, bir çevre konulu kamu spotunu izlerken hem arkadaki dramatik müziği hem de ekrandaki orman görüntülerini bir bütün olarak değerlendirip ana mesajı çözümleriz. Ancak en sık yapılan hata, sadece görsel detaylara odaklanıp işitsel mesajların veya metinlerin iletmek istediği asıl vurguyu gözden kaçırmaktır. Etkili bir çözümleme yapmak için tüm bileşenlerin birbiriyle olan ilişkisini incelemek gerekir. Böylece dijital içeriklerin arkasındaki stratejiyi daha iyi kavrayabiliriz.",
+  "sorular": [
+    {
+      "soru": "Bir sosyal sorumluluk projesi için hazırlanan afişte, çöplerle dolu bir sahil fotoğrafı ve 'Geleceğin temiz kalsın' sloganı kullanılmıştır. Bu çoklu ortam ögesinin temel amacı aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "a": "Sahil turizmini tanıtmak",
+        "b": "Çevre temizliğine yönelik farkındalık yaratmak",
+        "c": "Atık yönetimi hakkında teknik bilgi vermek"
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Fotoğraftaki olumsuz görüntü ile slogandaki gelecek vurgusunu birlikte değerlendir.",
+      "id": "s08.turkce.u03.k06.orta.1",
+      "kaynak": "YZ taslağı (kazanım: T.D.8.19)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir eğitim videosunda, konuşmacı küresel ısınmayı anlatırken ekranda grafiklerin hareketli bir şekilde değiştiği görülmektedir. Bu kurgunun temel işlevi nedir?",
+      "secenekler": {
+        "a": "Bilginin akılda kalıcılığını ve anlaşılırlığını artırmak",
+        "b": "Videoda geçen süreyi daha eğlenceli hale getirmek",
+        "c": "Konuşmacının yanlışlarını gizleyerek estetik sağlamak"
+      },
+      "dogru": "a",
+      "median_time_s": 50,
+      "ipucu": "Görsel destekler, karmaşık metinlerin pekiştirilmesine yardımcı olur.",
+      "id": "s08.turkce.u03.k06.orta.2",
+      "kaynak": "YZ taslağı (kazanım: T.D.8.19)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Haber sitesindeki bir videoda, doğa olayları anlatılırken hızlandırılmış görüntüler ve panik hissi uyandıran bir müzik kullanılmıştır. Bu tercih izleyici üzerinde nasıl bir etki bırakır?",
+      "secenekler": {
+        "a": "İzleyicinin habere olan güvenini artırır",
+        "b": "Olayın ciddiyetini vurgulayarak duygusal tepkiyi yoğunlaştırır",
+        "c": "Bilgilerin daha nesnel bir şekilde aktarılmasını sağlar"
+      },
+      "dogru": "b",
+      "median_time_s": 55,
+      "ipucu": "Hızlı kurgu ve gerilimli müzik, izleyicide aciliyet hissi oluşturur.",
+      "id": "s08.turkce.u03.k06.orta.3",
+      "kaynak": "YZ taslağı (kazanım: T.D.8.19)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Aşağıdakilerden hangisi bir çoklu ortam ögesi (multimedia) bileşeni değildir?",
+      "secenekler": {
+        "a": "Video",
+        "b": "Ses",
+        "c": "Boş kağıt"
+      },
+      "dogru": "c",
+      "median_time_s": 20,
+      "ipucu": "Çoklu ortam dijital bir içerik türüdür.",
+      "id": "s08.turkce.u03.k06.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: T.D.8.19)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Bir sunumda görsel ögelerin (resim, grafik) kullanılması temel olarak neyi amaçlar?",
+      "secenekler": {
+        "a": "Metni görselleştirmeyi ve desteklemeyi",
+        "b": "Sunumu gereksiz uzatmayı",
+        "c": "Dinleyicinin dikkatini dağıtmayı"
+      },
+      "dogru": "a",
+      "median_time_s": 25,
+      "ipucu": "Görseller anlatılan konuyu daha kolay anlamamızı sağlar.",
+      "id": "s08.turkce.u03.k06.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: T.D.8.19)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.turkce.u03.k06",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:28:14.019275+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: T.D.8.19)",
+  "video": null
+}

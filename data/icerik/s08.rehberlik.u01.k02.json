@@ -1,0 +1,84 @@
+{
+  "ozet": "Beden imgesi, kişinin kendi dış görünüşü hakkında sahip olduğu algı, düşünce ve duyguların bütünüdür. Bu algı; aile, arkadaşlar, sosyal medya ve kültürel beklentiler gibi pek çok dış etkenle şekillenir. Örneğin, bir sporcunun kendi kas yapısını sağlıklı ve güçlü olarak tanımlaması olumlu bir beden imgesi örneğidir. Ancak sosyal medyadaki kusursuz görünme çabası, bireyde yetersizlik hissi yaratabilir. Sık yapılan en büyük yanlış ise, gerçekçi olmayan dijital filtreli görsellerle kendi doğal bedenini kıyaslamaktır. Kendi bedenimizi olduğumuz gibi kabul etmek, ruh sağlığımızı korumak için en temel adımdır.",
+  "sorular": [
+    {
+      "soru": "Bir genç, sosyal medyada gördüğü popüler kişilerin çok zayıf veya kaslı olduğunu görünce kendi vücudundan hoşnutsuz olmaya başlıyor. Bu durumun temel sebebi aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "a": "Kişisel ilgi alanlarının değişmesi",
+        "b": "Toplumsal ve dijital beklentilerin beden algısını etkilemesi",
+        "c": "Dengeli beslenmenin önemini yitirmesi"
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Dış dünyanın sunulan standartlarına odaklanmak, bireyin iç algısını nasıl değiştirir?",
+      "id": "s08.rehberlik.u01.k02.orta.1",
+      "kaynak": "YZ taslağı (kazanım: kod yok)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Ayşe, arkadaş grubundaki herkesin sürekli diyet yapması sebebiyle kendi kilosunu normal olmasına rağmen fazla bulmaktadır. Bu örnekte beden imgesini etkileyen temel faktör hangisidir?",
+      "secenekler": {
+        "a": "Akran grubu ve çevre baskısı",
+        "b": "Genetik özelliklerin etkisi",
+        "c": "Egzersiz yapma alışkanlığı"
+      },
+      "dogru": "a",
+      "median_time_s": 40,
+      "ipucu": "Etrafımızdaki kişilerin davranışları bizim kendi bedenimize bakışımızı nasıl yönlendirir?",
+      "id": "s08.rehberlik.u01.k02.orta.2",
+      "kaynak": "YZ taslağı (kazanım: kod yok)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir dergi kapağındaki modelin vücut hatlarının bilgisayar yazılımıyla değiştirildiğini bilen bir gencin, kendi bedeniyle barışık kalması hangi yetkinliğin göstergesidir?",
+      "secenekler": {
+        "a": "Sadece fiziksel özelliklerine odaklanma",
+        "b": "Medya okuryazarlığı ve gerçekçi beden algısı",
+        "c": "Popüler olan her trendi uygulama"
+      },
+      "dogru": "b",
+      "median_time_s": 50,
+      "ipucu": "Medyanın sunduğu her görüntünün gerçek olmadığını anlamak, zihinsel bir süzgeçtir.",
+      "id": "s08.rehberlik.u01.k02.orta.3",
+      "kaynak": "YZ taslağı (kazanım: kod yok)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Kişinin kendi fiziksel görünüşüne dair sahip olduğu duygu ve düşüncelerin tümüne ne ad verilir?",
+      "secenekler": {
+        "a": "Beden imgesi",
+        "b": "Öz güven",
+        "c": "Sosyal statü"
+      },
+      "dogru": "a",
+      "median_time_s": 20,
+      "ipucu": "Tanımın ilk cümlesinde geçmektedir.",
+      "id": "s08.rehberlik.u01.k02.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: kod yok)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Aşağıdakilerden hangisi beden imgesini etkileyen bir dış faktör değildir?",
+      "secenekler": {
+        "a": "Sosyal medya",
+        "b": "İç organların çalışma sistemi",
+        "c": "Arkadaşlar"
+      },
+      "dogru": "b",
+      "median_time_s": 25,
+      "ipucu": "Dış faktörler, çevremizden gelen etkilerdir.",
+      "id": "s08.rehberlik.u01.k02.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: kod yok)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.rehberlik.u01.k02",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:16:16.629486+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: kod yok)",
+  "video": null
+}

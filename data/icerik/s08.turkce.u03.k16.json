@@ -1,0 +1,84 @@
+{
+  "ozet": "İkna etme teknikleri, bir düşünceyi karşı tarafa benimsetmek için kullanılan stratejiler bütünüdür. Bu teknikler arasında tanık gösterme, karşılaştırma veya sayısal verilerden yararlanma gibi yöntemler öne çıkar. Örneğin, bir ürün reklamında 'Doktorların yüzde doksanı öneriyor' denilmesi, sayısal verilerden yararlanarak güven oluşturmayı amaçlayan bir ikna tekniğidir. İkna edici metinlerde duygulara hitap etmek de sıkça başvurulan etkili bir yöntemdir. Ancak, sadece duygulara odaklanıp gerçekçi verilerden kaçınmak, metnin güvenirliğini zayıflatır. Sık yapılan bir yanlış ise metindeki bilgilerin doğruluğunu sorgulamadan, sadece etkileyici kelimelere aldanarak ikna olmaktır. Okuyucu, metni analiz ederken yazarın hangi kanıtlara dayandığını dikkatle incelemelidir.",
+  "sorular": [
+    {
+      "soru": "Bir yazar, 'Köyümüzdeki ağaç sayısı geçen yıla göre yüzde kırk azaldı, bu hızla devam edersek oksijen kaynağımız tükenecek' cümlesini kurmuştur. Yazarın bu metinde kullandığı ikna edici teknik aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "a": "Tanık gösterme",
+        "b": "Sayısal verilerden yararlanma",
+        "c": "Örneklendirme"
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Metinde geçen yüzde ifadesine dikkat et.",
+      "id": "s08.turkce.u03.k16.orta.1",
+      "kaynak": "YZ taslağı (kazanım: T.O.8.19)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir kozmetik markası reklamında ünlü bir oyuncunun 'Benim pürüzsüz cildimin sırrı bu krem' demesi hangi ikna tekniğidir?",
+      "secenekler": {
+        "a": "Tanık gösterme",
+        "b": "Karşılaştırma",
+        "c": "Duygulara hitap etme"
+      },
+      "dogru": "a",
+      "median_time_s": 40,
+      "ipucu": "Alanında bilinen birinin görüşüne başvurulmuştur.",
+      "id": "s08.turkce.u03.k16.orta.2",
+      "kaynak": "YZ taslağı (kazanım: T.O.8.19)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Okul kantini için hazırlanan bir afişte 'Dengeli beslenen öğrenciler, diğerlerine göre sınavda daha başarılı oluyor' denilmiştir. Bu ifadede hangi teknik kullanılmıştır?",
+      "secenekler": {
+        "a": "Karşılaştırma",
+        "b": "Sayısal veriler",
+        "c": "Tanık gösterme"
+      },
+      "dogru": "a",
+      "median_time_s": 50,
+      "ipucu": "İki farklı öğrenci grubu arasında bir kıyaslama yapılmıştır.",
+      "id": "s08.turkce.u03.k16.orta.3",
+      "kaynak": "YZ taslağı (kazanım: T.O.8.19)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Bir metinde yazarın düşüncesini doğrulamak için alanında uzman bir kişinin ismini geçirmesine ne denir?",
+      "secenekler": {
+        "a": "Tanık gösterme",
+        "b": "Abartma",
+        "c": "Benzetme"
+      },
+      "dogru": "a",
+      "median_time_s": 20,
+      "ipucu": "Uzman kişinin tanıklığına başvurulur.",
+      "id": "s08.turkce.u03.k16.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: T.O.8.19)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "İkna edici bir metinde istatistiksel bilgilerin kullanılmasına ne ad verilir?",
+      "secenekler": {
+        "a": "Sayısal verilerden yararlanma",
+        "b": "Örneklendirme",
+        "c": "Tanımlama"
+      },
+      "dogru": "a",
+      "median_time_s": 20,
+      "ipucu": "Rakamlar ve yüzde ifadeleri sayısal veridir.",
+      "id": "s08.turkce.u03.k16.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: T.O.8.19)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.turkce.u03.k16",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:29:12.626731+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: T.O.8.19)",
+  "video": null
+}

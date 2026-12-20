@@ -1,0 +1,84 @@
+{
+  "ozet": "Dünya üzerindeki kültürler, yemek yeme alışkanlıkları ve hazırlama yöntemleri bakımından büyük farklılıklar gösterir. Bazı kültürlerde insanlar baharatlı ve sıcak yemekleri tercih ederken, diğerlerinde deniz ürünleri veya sebze ağırlıklı beslenmek ön plandadır. Örneğin, Japon mutfağında deniz ürünleri çiğ veya haşlanmış şekilde tüketilirken, Meksika mutfağında acı soslar ve mısır unu kullanımı oldukça yaygındır. Bir yemeği sadece kendi damak tadımıza göre değerlendirmek, farklı kültürlerin zenginliğini anlamamızı engeller. Sık yapılan bir yanlış ise, farklı mutfakların sadece yabancı ve tuhaf olduğunu düşünmektir. Oysa her yemek, o ülkenin coğrafyasını ve geleneklerini temsil eden birer mirastır. Yeni tatlar denemek, dünyayı daha iyi tanımanın en lezzetli yoludur.",
+  "sorular": [
+    {
+      "soru": "Ayşe, İtalyan arkadaşının davetinde sadece makarna çeşitleri yendiğini ve hamur işinin çok yaygın olduğunu fark ediyor. Bu durum İtalyan mutfağı hakkında neyi kanıtlar?",
+      "secenekler": {
+        "a": "İtalyanlar sadece meyve ağırlıklı beslenirler.",
+        "b": "Hamur işleri İtalyan kültürünün temel bir parçasıdır.",
+        "c": "Dünyadaki tüm ülkeler aynı yemekleri tüketirler."
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "İtalya'nın geleneksel yemeklerine (pizza, makarna) odaklanın.",
+      "id": "s08.ingilizce.u06.k08.orta.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.6.R3)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir arkadaşınız 'Ben baharatlı ve acı yemeklerden hoşlanırım, ancak bazıları sadece tatlı sever' dediğinde, bu durum dünya mutfakları hakkında neyi açıklar?",
+      "secenekler": {
+        "a": "Kişisel tercihler ve kültürel alışkanlıklar çeşitlilik gösterir.",
+        "b": "Dünyada herkes aynı tatları kabul etmek zorundadır.",
+        "c": "Acı yemek yemek sağlık için tek yöntemdir."
+      },
+      "dogru": "a",
+      "median_time_s": 40,
+      "ipucu": "Dünya çapındaki farklı tat beklentilerini düşünün.",
+      "id": "s08.ingilizce.u06.k08.orta.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.6.R3)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Japonya'da kahvaltıda balık ve pilav yenmesi, Türkiye'de ise zeytin ve peynir tercih edilmesi neyi gösterir?",
+      "secenekler": {
+        "a": "Coğrafi konumun yemek kültürünü şekillendirdiğini.",
+        "b": "Dünyadaki tüm insanların aynı tarım ürünlerine sahip olduğunu.",
+        "c": "Balığın her ülkede kahvaltıda ana yemek olduğunu."
+      },
+      "dogru": "a",
+      "median_time_s": 50,
+      "ipucu": "Yaşanılan yerin mutfağa etkisine odaklanın.",
+      "id": "s08.ingilizce.u06.k08.orta.3",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.6.R3)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Hangi seçenek bir ülkenin geleneksel yemek kültürüne ait bir örnektir?",
+      "secenekler": {
+        "a": "Kütüphanede kitap okumak.",
+        "b": "İtalyanların pizza tüketmesi.",
+        "c": "Okul servisine binmek."
+      },
+      "dogru": "b",
+      "median_time_s": 20,
+      "ipucu": "Yemek ile ilgili olan seçeneği bulun.",
+      "id": "s08.ingilizce.u06.k08.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.6.R3)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Mutfak kültürünü ifade ederken hangisi doğru bir ifadedir?",
+      "secenekler": {
+        "a": "Her kültürün yemekleri birbirinin aynısıdır.",
+        "b": "Dünya mutfakları birbirinden farklı özelliklere sahiptir.",
+        "c": "Mutfak kültürü yeme içme ile ilgili değildir."
+      },
+      "dogru": "b",
+      "median_time_s": 25,
+      "ipucu": "Kültürlerin çeşitliliğine odaklanın.",
+      "id": "s08.ingilizce.u06.k08.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.6.R3)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.ingilizce.u06.k08",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:04:12.265044+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: ENG.8.6.R3)",
+  "video": null
+}

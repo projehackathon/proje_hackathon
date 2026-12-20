@@ -1,0 +1,84 @@
+{
+  "ozet": "Vatan sevgisi, bir insanın doğup büyüdüğü, üzerinde yaşadığı ve kültürünü paylaştığı toprak parçasına duyduğu derin bağlılıktır. Metnin yüzey anlamını belirlemek, yazarın doğrudan anlattığı ve cümlelerde açıkça ifade edilen gerçeklikleri kavramaktır. Örneğin, bir şiirde 'ay yıldızlı bayrak' ifadesi geçiyorsa, bu metnin yüzeyinde doğrudan bayrağımızı anlatır. Okuyucular genellikle yüzey anlamı bulurken kendi duygularını metne katarak aşırı yoruma kaçarlar. Oysa yüzey anlamı, okuduğumuzun tam olarak ne olduğunu sorgulamaktır. Metinde ne yazıyorsa odur; dolayısıyla yazarın satır arasında vermediği anlamları aramak, yüzey anlamı analizinde yapılan en sık hatadır. Metni doğru anlamak için önce kelimelerin sözlük anlamlarına ve cümlelerin temel yargılarına odaklanmak gerekir.",
+  "sorular": [
+    {
+      "soru": "Bir metinde 'Vatan, uğruna can verilen toprak parçasıdır.' cümlesi yer almaktadır. Yazarın bu metinde doğrudan vurguladığı temel düşünce aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "a": "Vatanın sadece bir toprak parçası olduğudur.",
+        "b": "Vatan sevgisinin bedelinin can olabileceğidir.",
+        "c": "Vatanı korumanın tarihsel bir zorunluluk olduğudur."
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Cümledeki 'uğruna can verilen' ifadesine odaklan.",
+      "id": "s08.turkce.u02.k12.orta.1",
+      "kaynak": "YZ taslağı (kazanım: T.O.8.5)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir şairin 'Ay yıldızlı bayrağım, göklerde özgürce dalgalanıyor.' dizeleri için aşağıdakilerden hangisi doğrudan, yüzey anlamdır?",
+      "secenekler": {
+        "a": "Ülkenin geçmişteki büyük zaferleri.",
+        "b": "Bayrağın fiziksel durumu ve hareketidir.",
+        "c": "Milletin bağımsızlığa duyduğu özlemdir."
+      },
+      "dogru": "b",
+      "median_time_s": 40,
+      "ipucu": "Şairin neyi gördüğüne ve neyi anlattığına bakın.",
+      "id": "s08.turkce.u02.k12.orta.2",
+      "kaynak": "YZ taslağı (kazanım: T.O.8.5)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Okuduğunuz bir metinde 'Askerlerimiz sınırda vatan nöbeti tutuyor.' ifadesi geçmektedir. Bu cümlenin metindeki yüzey anlamı nedir?",
+      "secenekler": {
+        "a": "Sınır güvenliğini askerlerin sağladığı.",
+        "b": "Askerlerin vatan sevgisinin çok yüksek olduğu.",
+        "c": "Sınırda zor şartlarda görev yapıldığı."
+      },
+      "dogru": "a",
+      "median_time_s": 45,
+      "ipucu": "Cümlenin doğrudan paylaştığı bilgiye bakın.",
+      "id": "s08.turkce.u02.k12.orta.3",
+      "kaynak": "YZ taslağı (kazanım: T.O.8.5)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Metnin yüzey anlamı nedir?",
+      "secenekler": {
+        "a": "Yazarın söylemediği gizli anlamlar.",
+        "b": "Cümlelerde açıkça ifade edilen temel bilgiler.",
+        "c": "Metnin kişide uyandırdığı duygular."
+      },
+      "dogru": "b",
+      "median_time_s": 20,
+      "ipucu": "Yüzey, üstte görünen anlam demektir.",
+      "id": "s08.turkce.u02.k12.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: T.O.8.5)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "'Vatanımı seviyorum çünkü burası benim evim.' cümlesinde yazar, vatanı neye benzetmiştir?",
+      "secenekler": {
+        "a": "Eve",
+        "b": "Okula",
+        "c": "Bahçeye"
+      },
+      "dogru": "a",
+      "median_time_s": 15,
+      "ipucu": "Cümledeki 'gibi' veya benzerlik kurulan ifadeye bak.",
+      "id": "s08.turkce.u02.k12.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: T.O.8.5)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.turkce.u02.k12",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:25:18.738058+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: T.O.8.5)",
+  "video": null
+}

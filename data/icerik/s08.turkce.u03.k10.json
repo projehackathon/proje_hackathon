@@ -1,0 +1,84 @@
+{
+  "ozet": "Metnin yüzey anlamı, bir metni okuduğumuzda ilk bakışta açıkça görülen, yorum gerektirmeyen ve doğrudan ifade edilen bilgilere denir. Örneğin, 'Bugün hava güneşli olduğu için parkta yürüyüşe çıktım' cümlesinde yüzey anlamı, kişinin hava güneşli olduğu için yürüdüğüdür. Burada yazarın gizli bir mesajı veya mecazlı bir anlatımı aranmaz, kelimelerin sözlük anlamları üzerinden ilerlenir. Öğrencilerin sıkça yaptığı temel bir yanlış, metinde açıkça yazmayan bilgileri kendi hayal güçleriyle metne ekleyerek yorum yapmaktır. Oysa yüzey anlamı belirlerken, metinde yazılı olmayan hiçbir detaya odaklanmamalıyız. Doğrudan bilgiyi bulmak, metni anlamanın ilk ve en önemli adımıdır.",
+  "sorular": [
+    {
+      "soru": "Bir doğa yürüyüşü metninde 'Patika yol boyunca diz boyu papatyalar sıralanmıştı' cümlesi geçmektedir. Bu cümleden hareketle, metnin yüzey anlamı ile ilgili aşağıdakilerden hangisine ulaşılabilir?",
+      "secenekler": {
+        "a": "Papatyaların insanlara huzur verdiği anlatılmaktadır.",
+        "b": "Yolun kenarında çiçeklerin bulunduğu belirtilmiştir.",
+        "c": "Doğa yürüyüşünün sağlığa faydalarından bahsedilmiştir."
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Metinde doğrudan fiziksel olarak neyden bahsedildiğine bakın.",
+      "id": "s08.turkce.u03.k10.orta.1",
+      "kaynak": "YZ taslağı (kazanım: T.O.8.5)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir haber metninde 'Şehrin kuzeyindeki ormanlık alanda dün akşam saatlerinde çıkan yangın, itfaiye ekiplerinin dört saatlik çalışmasıyla söndürüldü' ifadesi yer almaktadır. Metnin yüzey anlamı dikkate alındığında hangisi söylenebilir?",
+      "secenekler": {
+        "a": "Yangının çıkış nedeninin ihmalkarlık olduğu belirtilmiştir.",
+        "b": "Yangının şehrin güney bölgesinde etkili olduğu vurgulanmıştır.",
+        "c": "Yangının kontrol altına alınması için belirli bir süre geçmiştir."
+      },
+      "dogru": "c",
+      "median_time_s": 50,
+      "ipucu": "Cümledeki zaman dilimine ve olayın sonucuna dikkat edin.",
+      "id": "s08.turkce.u03.k10.orta.2",
+      "kaynak": "YZ taslağı (kazanım: T.O.8.5)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir makalede 'Geri dönüşüm kutularına atılan plastik atıklar, sanayide hammadde olarak yeniden kullanılmaktadır' denilmektedir. Bu metnin yüzey anlamı aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "a": "Plastik atıkların dönüştürülerek üretimde kullanıldığı.",
+        "b": "Geri dönüşümün her vatandaşın görevi olduğu.",
+        "c": "Sanayinin plastik tüketimini artırdığı."
+      },
+      "dogru": "a",
+      "median_time_s": 40,
+      "ipucu": "Yorum yapmadan metnin sunduğu net bilgiyi seçin.",
+      "id": "s08.turkce.u03.k10.orta.3",
+      "kaynak": "YZ taslağı (kazanım: T.O.8.5)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Bir metinde 'Doğa, bize sunulmuş en büyük hazinedir' cümlesi geçiyorsa bu metnin yüzey anlamı nedir?",
+      "secenekler": {
+        "a": "Doğanın değerli bir varlık olduğu.",
+        "b": "İnsanların doğayı koruması gerektiği.",
+        "c": "Hazinenin sadece toprağın altında olduğu."
+      },
+      "dogru": "a",
+      "median_time_s": 25,
+      "ipucu": "Cümledeki ana yargıyı doğrudan okuyun.",
+      "id": "s08.turkce.u03.k10.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: T.O.8.5)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Metnin yüzey anlamı nedir?",
+      "secenekler": {
+        "a": "Yazarın hissettirmek istediği gizli duygulardır.",
+        "b": "Metinde açıkça ifade edilen somut bilgilerdir.",
+        "c": "Kelime oyunları ile anlatılan karmaşık düşüncelerdir."
+      },
+      "dogru": "b",
+      "median_time_s": 20,
+      "ipucu": "Yüzey anlamı, metnin ilk katmanıdır.",
+      "id": "s08.turkce.u03.k10.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: T.O.8.5)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.turkce.u03.k10",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:28:17.289135+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: T.O.8.5)",
+  "video": null
+}

@@ -1,0 +1,84 @@
+{
+  "ozet": "Okul hayatı ve eğitim ünitesi, öğrencilerimizin eğitim ortamlarını, derslerini ve sosyal okul etkinliklerini ifade etmelerini sağlar. Bu ünite kapsamında spor turnuvaları, müzik resitalleri, tiyatro gösterileri ve milli bayram kutlamaları gibi okul içi ve dışı organizasyonları İngilizce olarak tanımlamayı öğreniriz. Örneğin, bir arkadaşınıza okulunuzdaki bilim fuarından bahsederken 'We are organizing a science fair next week' cümlesini kullanabilirsiniz. En sık yapılan yanlış ise, olayların zaman belirteçlerini karıştırarak geçmişte kalmış bir olayı henüz yapılmamış gibi anlatmaktır. Başarılı bir yazı için etkinlik ismini, tarihini ve yerini net bir şekilde belirtmek çok önemlidir. Bu şekilde hem planlama becerinizi geliştirir hem de arkadaşlarınızla daha etkili iletişim kurarsınız.",
+  "sorular": [
+    {
+      "soru": "Your school is planning a 'Music Day' for next Friday. You want to write a short paragraph about it. Which sentence best describes the purpose of this event?",
+      "secenekler": {
+        "a": "We are going to perform our favorite songs to show our musical talents.",
+        "b": "Students will clean the school garden and plant new flowers.",
+        "c": "Our teachers are giving a difficult exam about world history."
+      },
+      "dogru": "a",
+      "median_time_s": 45,
+      "ipucu": "Music Day focuses on performance and musical talents, not gardening or exams.",
+      "id": "s08.ingilizce.u01.k13.orta.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.1.W2)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Look at the notice: 'Join our Drama Club project! We are preparing a play for the National Sovereignty Day. Everyone is welcome to join rehearsals on Tuesday.' Why is this message written?",
+      "secenekler": {
+        "a": "To inform students about a sports competition.",
+        "b": "To invite students to participate in a school celebration activity.",
+        "c": "To complain about the noisy drama club rehearsals."
+      },
+      "dogru": "b",
+      "median_time_s": 40,
+      "ipucu": "The text mentions a 'play' and 'rehearsals' for a special day.",
+      "id": "s08.ingilizce.u01.k13.orta.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.1.W2)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "You want to write a letter to your friend about your school's 'Environment Day'. Which of these sentences fits best into your writing?",
+      "secenekler": {
+        "a": "I hate school events because they are very boring.",
+        "b": "We are planning to collect plastic bottles and recycle them in the schoolyard.",
+        "c": "The exam results were very bad yesterday."
+      },
+      "dogru": "b",
+      "median_time_s": 35,
+      "ipucu": "Environment Day activities usually involve cleaning, recycling, or gardening.",
+      "id": "s08.ingilizce.u01.k13.orta.3",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.1.W2)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Which of the following is a school event related to sports?",
+      "secenekler": {
+        "a": "A chess tournament",
+        "b": "A volleyball match",
+        "c": "A grammar quiz"
+      },
+      "dogru": "b",
+      "median_time_s": 20,
+      "ipucu": "Think about activities played on a court or field.",
+      "id": "s08.ingilizce.u01.k13.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.1.W2)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Which celebration is usually a national holiday in Turkey?",
+      "secenekler": {
+        "a": "Science Fair",
+        "b": "Art Exhibition",
+        "c": "Republic Day"
+      },
+      "dogru": "c",
+      "median_time_s": 20,
+      "ipucu": "Look for the event that represents a national date.",
+      "id": "s08.ingilizce.u01.k13.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.1.W2)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.ingilizce.u01.k13",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T01:52:09.783704+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: ENG.8.1.W2)",
+  "video": null
+}

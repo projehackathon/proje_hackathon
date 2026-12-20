@@ -1,0 +1,84 @@
+{
+  "ozet": "Dünya üzerindeki yaşam ve kültür ünitesi, farklı milletlerin beslenme alışkanlıklarını ve mutfak tercihlerini anlamamızı sağlar. Farklı kültürler, coğrafi özelliklerine ve geleneklerine göre tamamen farklı pişirme yöntemleri ve temel gıdalar geliştirmiştir. Örneğin; Asya mutfaklarında pirinç ve soya sosu temelken, Akdeniz mutfağında zeytinyağı ve taze sebzeler ön plandadır. Bu ünitede amaç, farklılıkları sadece bilmek değil, bu bilgileri bir arkadaşımızla sohbet ederken etkili bir şekilde paylaşabilmektir. Yapılan en büyük yanlış ise her ülkenin yemeğinin damak tadımıza uyması gerektiğini düşünmektir. Oysa önemli olan, başkalarının yemek kültürlerini saygıyla dinlemek ve kendi tercihlerimizle kıyaslayarak bir kültürel köprü kurmaktır. Bu sayede dünya mutfaklarını tanıyarak evrensel bir bakış açısı kazanabiliriz.",
+  "sorular": [
+    {
+      "soru": "Ayşe, arkadaşına Japon mutfağını anlatırken 'Onlar genellikle yemeklerini hızlıca kızartıp soya sosu ile lezzetlendirirler, bu yöntem bizim fırında yavaş pişirme yöntemimizden oldukça farklı' der. Ayşe'nin cümlesinden yola çıkarak aşağıdakilerden hangisi doğrudur?",
+      "secenekler": {
+        "a": "Ayşe, Japon mutfağını fırın yemekleri üzerinden tanımlamıştır.",
+        "b": "Farklı pişirme teknikleri, kültürler arası mutfak farklılıklarının bir parçasıdır.",
+        "c": "Japonlar geleneksel olarak fırın yemeklerini tercih ederler."
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Cümledeki pişirme yöntemi karşılaştırmasına odaklan.",
+      "id": "s08.ingilizce.u06.k23.orta.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.6.S5)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir arkadaşın sana İtalya'da makarna kültürünün çok yaygın olduğunu ve farklı soslarla tüketildiğini söylediğinde ona nasıl karşılık vermelisin?",
+      "secenekler": {
+        "a": "Sadece bizim yemeklerimizin en iyisi olduğunu söyleyerek konuyu kapatmalısın.",
+        "b": "Kendi kültüründeki benzer hamur işi yemeklerinden bahsederek karşılıklı paylaşım sağlamalısın.",
+        "c": "Makarnanın her yerde aynı şekilde yapıldığını iddia ederek tartışmalısın."
+      },
+      "dogru": "b",
+      "median_time_s": 40,
+      "ipucu": "Kültürler arası iletişimde benzerlikleri vurgulamak yapıcıdır.",
+      "id": "s08.ingilizce.u06.k23.orta.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.6.S5)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir yemek blogunda 'Meksika mutfağı genellikle acı baharatlar ve mısır unu içerir' ifadesini okuyan bir öğrencinin, arkadaşına Meksika hakkında verebileceği en uygun bilgi hangisidir?",
+      "secenekler": {
+        "a": "Onların mutfağı tamamen bizim damak tadımızla aynıdır.",
+        "b": "Baharatlı ve mısırlı yemekler Meksika mutfak kültürünün belirgin bir özelliğidir.",
+        "c": "Dünyadaki herkes sadece acı yemekler yemelidir."
+      },
+      "dogru": "b",
+      "median_time_s": 35,
+      "ipucu": "Metindeki temel özelliklerin aktarılmasına dikkat et.",
+      "id": "s08.ingilizce.u06.k23.orta.3",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.6.S5)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Farklı ülkelerin yemek kültürleri hakkında konuşurken aşağıdakilerden hangisi bir 'pişirme stili' örneğidir?",
+      "secenekler": {
+        "a": "Izgarada pişirmek",
+        "b": "Pazar günü yemek yemek",
+        "c": "Yemekleri tabakta servis etmek"
+      },
+      "dogru": "a",
+      "median_time_s": 20,
+      "ipucu": "Yemeğin nasıl hazırlandığına dair bir yöntem ara.",
+      "id": "s08.ingilizce.u06.k23.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.6.S5)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Mutfak kültürü nedir?",
+      "secenekler": {
+        "a": "Sadece bir ülkedeki restoranların listesidir.",
+        "b": "Bir toplumun yemek pişirme, sunma ve yeme alışkanlıklarıdır.",
+        "c": "Sadece en pahalı yemeklerin yapıldığı yerdir."
+      },
+      "dogru": "b",
+      "median_time_s": 15,
+      "ipucu": "Mutfak kültürü yemeğin toplumsal boyutunu kapsar.",
+      "id": "s08.ingilizce.u06.k23.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.6.S5)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.ingilizce.u06.k23",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:06:04.812986+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: ENG.8.6.S5)",
+  "video": null
+}

@@ -1,0 +1,84 @@
+{
+  "ozet": "Dünya üzerindeki farklı kültürler, insanların yeme alışkanlıklarını ve yemek pişirme stillerini şekillendirir. Örneğin, İtalyan mutfağında hamur işleri ve makarnalar ön plandayken, Japon mutfağında deniz ürünleri ve pirinç temel yer tutar. Bu çeşitlilik sayesinde farklı ülkelerin kültürlerini yemekler aracılığıyla tanıyabiliriz. Bir ülkenin popüler yemeğinden bahsederken sadece malzemeleri söylemek yetmez, o yemeğin hazırlanış tarzını da betimlemek gerekir. Öğrencilerin sık yaptığı bir yanlış ise sadece 'I like pizza' gibi basit cümleler kurup, yemeğin kökenine veya pişirme metoduna dair detay vermemektir. Yabancı bir kültürü anlatırken 'It is fried in a special sauce' veya 'It is a traditional baked dish' gibi ifadeler kullanmak anlatımınızı zenginleştirir.",
+  "sorular": [
+    {
+      "soru": "Ayşe, İtalyan arkadaşı Marco ile konuşurken onun mutfağını övmek istiyor. Marco'nun geleneksel bir yemek olan 'Lasagna'yı fırında uzun süre pişirdiğini biliyor. Ayşe aşağıdakilerden hangisini söylerse doğru bir kültürel ifade kullanmış olur?",
+      "secenekler": {
+        "a": "Lasagna is a raw meal prepared with raw fish.",
+        "b": "Lasagna is a delicious baked dish that is popular in Italy.",
+        "c": "Lasagna is a quick fried snack that you eat on the street."
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "İtalyan mutfağındaki fırınlama kültürünü ve yemeğin tanımını düşün.",
+      "id": "s08.ingilizce.u06.k21.orta.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.6.S3)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Japonya'daki yemek kültürünü anlatan bir sunumda hangi ifade 'farklı bir pişirme tarzını' vurgulamak için en uygundur?",
+      "secenekler": {
+        "a": "Sushi is usually served fresh without being cooked with heat.",
+        "b": "Every dish in Japan is fried in a pan for a long time.",
+        "c": "The people in Japan always prefer eating heavy meals for breakfast."
+      },
+      "dogru": "a",
+      "median_time_s": 40,
+      "ipucu": "Japon mutfağının çiğ deniz ürünleri kullanımına odaklan.",
+      "id": "s08.ingilizce.u06.k21.orta.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.6.S3)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir arkadaşınız 'In my country, we prefer steaming our vegetables to keep them healthy' diyor. Arkadaşınızın yemek kültürü hakkında ne çıkarabiliriz?",
+      "secenekler": {
+        "a": "They prefer cooking methods that preserve the nutritional value.",
+        "b": "They mostly consume oily and fried foods daily.",
+        "c": "They avoid eating any vegetables in their meals."
+      },
+      "dogru": "a",
+      "median_time_s": 50,
+      "ipucu": "Steaming (buharda pişirme) yönteminin sağlığa etkisini düşün.",
+      "id": "s08.ingilizce.u06.k21.orta.3",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.6.S3)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "İspanyol mutfağına ait 'Paella' yemeği için hangisi doğrudur?",
+      "secenekler": {
+        "a": "It is a popular dish made with rice and seafood.",
+        "b": "It is a type of cold dessert with ice cream.",
+        "c": "It is a soup made from only green vegetables."
+      },
+      "dogru": "a",
+      "median_time_s": 25,
+      "ipucu": "Paella'nın ana malzemelerini hatırlamaya çalış.",
+      "id": "s08.ingilizce.u06.k21.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.6.S3)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Bir yemeğin 'grilled' olarak tanımlanması ne anlama gelir?",
+      "secenekler": {
+        "a": "It is boiled in water.",
+        "b": "It is cooked on a metal grid over fire.",
+        "c": "It is frozen in a fridge."
+      },
+      "dogru": "b",
+      "median_time_s": 20,
+      "ipucu": "Grilled kelimesi ızgara yapmak anlamına gelir.",
+      "id": "s08.ingilizce.u06.k21.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.6.S3)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.ingilizce.u06.k21",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:06:04.205331+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: ENG.8.6.S3)",
+  "video": null
+}

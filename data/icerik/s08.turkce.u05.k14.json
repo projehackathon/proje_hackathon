@@ -1,0 +1,84 @@
+{
+  "ozet": "Metnin derin anlamını belirlemek, yazarın satır aralarına gizlediği mesajları ve duyguları keşfetme sürecidir. Bu beceri, kelimelerin sözlük anlamının ötesine geçerek yazarın neden bu kelimeleri seçtiğini ve toplumumuza dair neyi vurgulamak istediğini anlamamızı sağlar. Örneğin, bir metinde kışın gelmesinden bahsedilirken aslında insanın yalnızlığına atıf yapılıyor olabilir; bu bir üst düzey çıkarımdır. Sadece olay örgüsüne odaklanmak ve satır aralarındaki alt metinleri görmezden gelmek, okuma sürecinde sık yapılan bir hatadır. Bir metni derinlemesine kavramak için sadece ne anlatıldığını değil, nasıl ve neden anlatıldığını analiz etmeliyiz. Bu yaklaşım, sanatsal metinlerdeki estetik derinliği ve yazarın dünya görüşünü anlamamıza yardımcı olur. Böylece sadece okuyan değil, sorgulayan bir birey haline geliriz.",
+  "sorular": [
+    {
+      "soru": "Bir yazar, hikayesinde 'Eski evin penceresindeki çatlak, tıpkı sahibinin hatıraları gibi yavaş yavaş derinleşiyordu.' cümlesini kullanmıştır. Bu cümlede yazarın vurgulamak istediği ana düşünce aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "a": "Evin mimari yapısının çok eski olduğu.",
+        "b": "Fiziksel bozulmaların, kişinin iç dünyasındaki yorgunluğu ve yaşanmışlıkları yansıttığı.",
+        "c": "Camdaki çatlağın evin değerini düşürdüğü."
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Cümledeki 'tıpkı' bağlacına ve iki unsur arasındaki benzerliğe odaklan.",
+      "id": "s08.turkce.u05.k14.orta.1",
+      "kaynak": "YZ taslağı (kazanım: T.O.8.8)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Modern bir şiirde 'Şehir, gürültüden kendine bir zırh örmüş, içine saklanıyordu.' dizesi yer almaktadır. Şair bu ifadeyle hangi çıkarımı yapmamızı hedeflemektedir?",
+      "secenekler": {
+        "a": "Şehrin çok gürültülü olduğu için insanların birbirini duymadığı.",
+        "b": "Şehirleşmenin insanların doğal yaşam alanlarını yok ettiği.",
+        "c": "Gürültünün şehri bir savunma mekanizması haline getirerek insanlardan uzaklaştırdığı."
+      },
+      "dogru": "c",
+      "median_time_s": 50,
+      "ipucu": "Zırh örmek ve içine saklanmak metaforları, şehrin tavrını nasıl tanımlıyor?",
+      "id": "s08.turkce.u05.k14.orta.2",
+      "kaynak": "YZ taslağı (kazanım: T.O.8.8)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir deneme yazısında 'Sanatçı, aynaya baktığında sadece kendini değil, arkasındaki tozlu geçmişi de resmedendir.' ifadesi geçmektedir. Yazarın bu sözle anlatmak istediği en kapsamlı çıkarım nedir?",
+      "secenekler": {
+        "a": "Sanatçıların öz eleştiri yapması gerektiği.",
+        "b": "Gerçek sanatın, bireysel gerçekliğin tarihsel bir perspektifle birleşmesiyle ortaya çıktığı.",
+        "c": "Sanatın sadece geçmişteki olayları belgelemekten ibaret olduğu."
+      },
+      "dogru": "b",
+      "median_time_s": 55,
+      "ipucu": "Kendini resmetmek ile geçmişi resmetmenin birleşimine bak.",
+      "id": "s08.turkce.u05.k14.orta.3",
+      "kaynak": "YZ taslağı (kazanım: T.O.8.8)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Metindeki açık bir şekilde ifade edilmeyen, okuyucunun kendi deneyimleriyle bulduğu gizli anlama ne ad verilir?",
+      "secenekler": {
+        "a": "Yüzeysel anlam",
+        "b": "Derin anlam",
+        "c": "Sözcük anlamı"
+      },
+      "dogru": "b",
+      "median_time_s": 20,
+      "ipucu": "Metnin altında yatan, saklı olan anlama odaklan.",
+      "id": "s08.turkce.u05.k14.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: T.O.8.8)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Bir metnin derin anlamını çözmek için aşağıdakilerden hangisini yapmak en doğrudur?",
+      "secenekler": {
+        "a": "Sadece ilk cümleyi okumak.",
+        "b": "Yazarın kelimelerle verdiği ince mesajları analiz etmek.",
+        "c": "Yalnızca olay örgüsüne odaklanıp duyguları yok saymak."
+      },
+      "dogru": "b",
+      "median_time_s": 25,
+      "ipucu": "Derin anlam yorumlama becerisi ile ilgilidir.",
+      "id": "s08.turkce.u05.k14.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: T.O.8.8)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.turkce.u05.k14",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:35:13.596239+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: T.O.8.8)",
+  "video": null
+}

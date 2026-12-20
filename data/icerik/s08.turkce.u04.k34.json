@@ -1,0 +1,84 @@
+{
+  "ozet": "Yazma süreci, bir metnin taslak aşamasından nihai haline gelene kadar geçen planlama, oluşturma ve düzeltme adımlarının bütünüdür. Bu süreçte yazar, önce bir amaç belirler, ardından fikirlerini düzenli bir akışla kağıda döker ve sonunda dil bilgisi ile anlatım bozukluklarını denetler. Örneğin, bir hikaye yazarken karakterlerin özelliklerini belirleyip olay örgüsünü çizdikten sonra metni tekrar okuyarak cümleleri daha etkileyici hale getirmek bu sürecin bir parçasıdır. Öğrencilerin sık yaptığı en temel yanlış ise metni yazdıktan sonra hiç okumadan 'bitti' kabul etmektir. Oysa iyi bir yazar, yazısını mutlaka yüksek sesle okuyarak hatalarını tespit etmelidir. Yazma sürecini değerlendirmek, sadece yazmak değil, aynı zamanda yazdıklarını geliştirmek demektir. Bu öz denetim, metnin kalitesini doğrudan artırır.",
+  "sorular": [
+    {
+      "soru": "Bir öğrenci, yazdığı öyküde olay akışının kopuk olduğunu fark etmiştir. Buna göre, öğrenci yazma sürecinin hangi aşamasında bir eksiklik yaşamış olabilir?",
+      "secenekler": {
+        "a": "Planlama ve kurgu aşaması",
+        "b": "Yazım kurallarını kontrol aşaması",
+        "c": "Basım öncesi son okuma"
+      },
+      "dogru": "a",
+      "median_time_s": 45,
+      "ipucu": "Olay akışındaki kopukluk, metnin temel çatısının yani kurgunun eksik planlanmasıyla ilgilidir.",
+      "id": "s08.turkce.u04.k34.orta.1",
+      "kaynak": "YZ taslağı (kazanım: T.Y.8.21)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Yazma sürecini değerlendiren bir yazarın, 'cümlelerimin anlamı çok karmaşık olmuş, okuyucu anlamakta zorlanabilir' demesi, aşağıdaki yöntemlerden hangisini uyguladığını gösterir?",
+      "secenekler": {
+        "a": "Kendi metnine dışarıdan bir gözle bakıp iyileştirme yapma",
+        "b": "Metnin yazım hatalarını gözden geçirme",
+        "c": "Daha fazla kelime ekleyerek metni uzatma"
+      },
+      "dogru": "a",
+      "median_time_s": 50,
+      "ipucu": "Yazarın kendi metnini okuyucunun bakış açısıyla eleştirmesi bir değerlendirme sürecidir.",
+      "id": "s08.turkce.u04.k34.orta.2",
+      "kaynak": "YZ taslağı (kazanım: T.Y.8.21)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir metni yazıp bitirdikten sonra arkadaşına okutup 'Sence buradaki ana fikir anlaşılıyor mu?' diye sormak, yazma sürecinin hangi evresinin bir parçasıdır?",
+      "secenekler": {
+        "a": "Taslak oluşturma",
+        "b": "Geri bildirimle değerlendirme",
+        "c": "Konu belirleme"
+      },
+      "dogru": "b",
+      "median_time_s": 40,
+      "ipucu": "Başkalarının fikrini almak, metni geliştirmek için yapılan bir değerlendirme adımıdır.",
+      "id": "s08.turkce.u04.k34.orta.3",
+      "kaynak": "YZ taslağı (kazanım: T.Y.8.21)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Yazma sürecinde yapılan hataları bulup düzeltme işine ne ad verilir?",
+      "secenekler": {
+        "a": "Değerlendirme",
+        "b": "Ezberleme",
+        "c": "Kopyalama"
+      },
+      "dogru": "a",
+      "median_time_s": 20,
+      "ipucu": "Metnin kalitesini artırmak için yapılan eleştirel incelemedir.",
+      "id": "s08.turkce.u04.k34.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: T.Y.8.21)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Yazma sürecini değerlendiren bir yazar, metninde aşağıdakilerden hangisini düzeltmiş olabilir?",
+      "secenekler": {
+        "a": "Yeni bir hikaye konusu seçmek",
+        "b": "İmla hatalarını gidermek",
+        "c": "Kalem değiştirmek"
+      },
+      "dogru": "b",
+      "median_time_s": 25,
+      "ipucu": "Yazıdaki harf veya noktalama yanlışlarını gidermek sürece dahildir.",
+      "id": "s08.turkce.u04.k34.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: T.Y.8.21)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.turkce.u04.k34",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T02:34:04.402965+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: T.Y.8.21)",
+  "video": null
+}

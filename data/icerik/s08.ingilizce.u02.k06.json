@@ -1,0 +1,84 @@
+{
+  "ozet": "Classroom Life and Learning ünitesi, öğrencilerin okul ortamında en verimli nasıl öğrendiklerini keşfetmelerine odaklanır. Her bireyin öğrenme şekli farklıdır; bazı öğrenciler görsel materyallerle, bazıları ise işitsel aktivitelerle daha kolay bilgiyi kavrar. Örneğin, dijital tahtalar veya interaktif uygulamalar kullanmak öğrenme sürecini daha eğlenceli ve etkili bir hale getirebilir. Kendi öğrenme tercihlerini belirlemek, ders çalışırken zaman yönetimini de kolaylaştırır. Birçok öğrenci, tüm dersleri aynı yöntemle çalışmanın yeterli olacağını düşünerek hata yapar. Oysa her dersin gerektirdiği teknoloji ve çalışma stratejisi farklı olabilir. Kendi ilgi alanlarınıza göre yöntemlerinizi kişiselleştirmek başarınızı artıracaktır.",
+  "sorular": [
+    {
+      "soru": "Ayşe görsel ağırlıklı öğrenen bir öğrencidir ve yeni kelimeleri ezberlemekte zorlanmaktadır. Ayşe için en verimli çalışma yöntemi aşağıdakilerden hangisi olabilir?",
+      "secenekler": {
+        "a": "Kelime listelerini sürekli dinlemek",
+        "b": "Kelime kartları hazırlayıp üzerine görseller çizmek",
+        "c": "Sadece metinleri içinden tekrar tekrar okumak"
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Görsel öğrenenler bilgiyi resimlerle daha iyi hatırlar.",
+      "id": "s08.ingilizce.u02.k06.orta.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.2.R1)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Eğer öğretmeniniz derste interaktif bir oyun sitesini kullanıyorsa, bu teknolojinin öğrenme sürecinize temel katkısı nedir?",
+      "secenekler": {
+        "a": "Dersin süresini kısaltarak teneffüsü uzatması",
+        "b": "Sınıf içindeki sessizliği sağlamak için tek yol olması",
+        "c": "Ders içeriğini daha motive edici ve akılda kalıcı hale getirmesi"
+      },
+      "dogru": "c",
+      "median_time_s": 40,
+      "ipucu": "Teknolojinin derse katılımı nasıl etkilediğini düşünün.",
+      "id": "s08.ingilizce.u02.k06.orta.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.2.R1)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Grup çalışması yaparken arkadaşlarının fikirlerini dinlemeyi tercih eden bir öğrenci için aşağıdakilerden hangisi en uygun öğrenme ortamıdır?",
+      "secenekler": {
+        "a": "Kütüphanede tek başına sessizce çalışmak",
+        "b": "Sınıfta tartışmalı ve işbirlikçi bir projede yer almak",
+        "c": "Bilgisayar başında tek başına video izlemek"
+      },
+      "dogru": "b",
+      "median_time_s": 50,
+      "ipucu": "İşbirlikçi öğrenme sosyal etkileşim gerektirir.",
+      "id": "s08.ingilizce.u02.k06.orta.3",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.2.R1)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Bir öğrencinin öğrenme faaliyetlerinden hoşlandığını ifade ederken kullandığı 'I prefer using technology' cümlesinin anlamı nedir?",
+      "secenekler": {
+        "a": "Teknoloji kullanmayı tercih ederim",
+        "b": "Teknoloji kullanmaktan nefret ederim",
+        "c": "Teknolojiye hiç ihtiyacım yok"
+      },
+      "dogru": "a",
+      "median_time_s": 20,
+      "ipucu": "Prefer kelimesinin anlamını hatırlayın.",
+      "id": "s08.ingilizce.u02.k06.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.2.R1)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Aşağıdakilerden hangisi sınıf içi öğrenme teknolojilerinden biri değildir?",
+      "secenekler": {
+        "a": "Akıllı tahta",
+        "b": "İnteraktif uygulamalar",
+        "c": "Okul bahçesindeki ağaçlar"
+      },
+      "dogru": "c",
+      "median_time_s": 15,
+      "ipucu": "Teknoloji araçlarını sınıf içinde arayın.",
+      "id": "s08.ingilizce.u02.k06.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.2.R1)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.ingilizce.u02.k06",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T01:54:09.354229+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: ENG.8.2.R1)",
+  "video": null
+}
