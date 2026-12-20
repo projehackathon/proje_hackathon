@@ -1,0 +1,84 @@
+{
+  "ozet": "Grup liderligi, spor aktivitelerinde ortak amaca ulasmak icin takimi yonlendirme ve motive etme becerisidir. Beden egitimi dersinde basketbol oynarken kaptanin arkadaslarina pas alacaklari yerleri gostermesi ve hata yaptiklarinda moral vermesi bu duruma guzel bir ornektir. Sik yapilan bir yanlis ise liderin sadece kendi basina sayi atmaya odaklanmasi ve diger takim uyelerinin goruslerini dikkate almamasidir. Gercek bir lider, arkadaslarinin guclu yonlerini fark ederek herkesin oyundan keyif almasini saglar. Takim ici iletisimi guclu tutarak zor anlarda bile motivasyonu yuksek tutar. Kurallara adil bir sekilde uyar ve hakeme saygi gostererek diger oyunculara ornek olur. Basarili bir grup lideri olmak icin once iyi bir dinleyici olmak ve arkadaslarina deger vermek gerekir.",
+  "sorular": [
+    {
+      "soru": "Okul basketbol turnuvasinda kaptan olan Deniz, mac sirasinda takiminin geriye dustugunu gorur. Zaman amasindan yararlanarak arkadaslarini toplar, sakin olmalarini soyler ve savunmada yardimlasma taktigini hatirlatir. Deniz'in bu davranisi hangi ozelligi gosterir?",
+      "secenekler": {
+        "a": "Bireysel basariyi on planda tutma",
+        "b": "Etkili grup liderligi ve motivasyon",
+        "c": "Sadece kendi performansina odaklanma"
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Kaptanin takim arkadaslarini sakinlestirip taktik vermesi liderlik gostergesidir.",
+      "id": "s08.beden.u02.k03.orta.1",
+      "kaynak": "YZ taslağı (kazanım: BES.8.2.3)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Voleybol macinda takim kaptani olan Eylul, yeni baslayan bir oyuncunun surekli topu kacirdigini gorur. Eylul'un asagidakilerden hangisini yapmasi dogru bir grup liderligi ornegidir?",
+      "secenekler": {
+        "a": "Oyuncuyu oyundan cikarmasi icin ogretmene sikayet etmek",
+        "b": "Arkadasina destek olup dogru durus pozisyonunu gostermek",
+        "c": "Hata yaptigi icin diger arkadaslarinin onu elestirmesine izin vermek"
+      },
+      "dogru": "b",
+      "median_time_s": 50,
+      "ipucu": "Liderler arkadaslarini elestirmek yerine onlara ogretici ve destekleyici yaklasir.",
+      "id": "s08.beden.u02.k03.orta.2",
+      "kaynak": "YZ taslağı (kazanım: BES.8.2.3)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Futbol turnuvasinda kendi takimindan bir oyuncu rakip oyuncuya sinirlenip tartismaya baslar. Takim lideri Kaan'in bu durumda ilk olarak ne yapmasi beklenir?",
+      "secenekler": {
+        "a": "Tartismaya dahil olup rakip oyuncuya bagirmak",
+        "b": "Arkadasini sakinlestirerek oyuna odaklanmasini saglamak",
+        "c": "Olaylara hic karismayip kenarda beklemek"
+      },
+      "dogru": "b",
+      "median_time_s": 40,
+      "ipucu": "Iyi bir lider takim icindeki gerginlikleri yatistiran kisidir.",
+      "id": "s08.beden.u02.k03.orta.3",
+      "kaynak": "YZ taslağı (kazanım: BES.8.2.3)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Asagidakilerden hangisi bir spor oyununda grup liderinin gorevlerinden biridir?",
+      "secenekler": {
+        "a": "Takim arkadaslarini motive etmek",
+        "b": "Sadece kendi basina oynamak",
+        "c": "Kurallari hiçe saymak"
+      },
+      "dogru": "a",
+      "median_time_s": 20,
+      "ipucu": "Liderler takimini her zaman cesaretlendirir.",
+      "id": "s08.beden.u02.k03.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: BES.8.2.3)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Beden egitimi dersinde grup liderligi yaparken hangi tutum sergilenmelidir?",
+      "secenekler": {
+        "a": "Bencil davranmak",
+        "b": "Adil ve birlestirici olmak",
+        "c": "Arkadaslarini azarlamak"
+      },
+      "dogru": "b",
+      "median_time_s": 20,
+      "ipucu": "Liderlik her zaman adalet ve birlik gerektirir.",
+      "id": "s08.beden.u02.k03.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: BES.8.2.3)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.beden.u02.k03",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.5-flash-lite",
+  "olusturma": "2026-12-20T01:37:08.689444+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: BES.8.2.3)",
+  "video": null
+}

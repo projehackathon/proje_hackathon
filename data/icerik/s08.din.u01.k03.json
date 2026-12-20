@@ -1,0 +1,84 @@
+{
+  "ozet": "Kader inancı, insanın evrendeki her şeyin bir ölçü, düzen ve uyum içinde yaratıldığına inanmasıdır. Bu inanç, kişinin hayatını rastlantılara bırakmak yerine sorumluluk bilinciyle planlamasını sağlar. Örneğin, bir öğrencinin düzenli ders çalışarak sınavı kazanacağına inanması ve buna göre çaba göstermesi kader inancının doğru anlaşılmasıdır. Sık yapılan yanlışlardan biri ise kaderin sadece tembellik ya da başarısızlığı kabullenme bahanesi olarak görülmesidir. Oysa kader, insanın kendi iradesiyle çaba göstermesini ve ardından tevekkül etmesini gerektirir. Bu bilinç, bireye olaylar karşısında sabır ve umut kazandırır. Hayatın zorlukları karşısında pes etmemeyi öğreten bu inanç, insanı daha güçlü kılar. Toplumda huzurun artmasında da kader bilincinin rolü oldukça büyüktür.",
+  "sorular": [
+    {
+      "soru": "Ahmet, her yıl çiftliğinde bol ürün alabilmek için önce toprağını sürer, tohumu eker, sulamasını zamanında yapar ve son olarak Allah'a güvenip dua eder. Ahmet'in bu tutumu hangi kavramla en iyi açıklanır?",
+      "secenekler": {
+        "a": "Tevekkül ve emek",
+        "b": "Yalnızca kaderci bir yaklaşım",
+        "c": "Rastlantılara dayalı yaşam"
+      },
+      "dogru": "a",
+      "median_time_s": 45,
+      "ipucu": "Önce çalışıp çabalamak, sonra sonucu beklemek hangi kavramdır?",
+      "id": "s08.din.u01.k03.orta.1",
+      "kaynak": "YZ taslağı (kazanım: DKAB.8.1.3)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Trafik kurallarına uymadan dikkatsizce araç kullanan bir sürücünün kaza yapınca 'Ne yapalım, kaderimiz böyleymiş' demesi kader inancının hangi yönüyle çelişir?",
+      "secenekler": {
+        "a": "İnsanın cüzi iradesini ve sorumluluğunu yok saymasıyla",
+        "b": "Evrendeki fiziksel yasalara tam olarak uymasıyla",
+        "c": "Elde edilen başarıların karşılıksız kalmasıyla"
+      },
+      "dogru": "a",
+      "median_time_s": 50,
+      "ipucu": "Kendi hatalarını kadere yüklemek insan iradesini nasıl etkiler?",
+      "id": "s08.din.u01.k03.orta.2",
+      "kaynak": "YZ taslağı (kazanım: DKAB.8.1.3)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir futbol takımının maçtan önce hiç antrenman yapmayıp sadece galibiyet için dua etmesi, kader inancının hangi ilkesini yanlış anladıklarını gösterir?",
+      "secenekler": {
+        "a": "Emek vermeden başarı beklenemeyeceğini",
+        "b": "Duaların her zaman kabul olacağını",
+        "c": "Kaderin değiştirilemez olduğunu"
+      },
+      "dogru": "a",
+      "median_time_s": 40,
+      "ipucu": "Başarı için önce ne yapmak gerekir?",
+      "id": "s08.din.u01.k03.orta.3",
+      "kaynak": "YZ taslağı (kazanım: DKAB.8.1.3)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Evrendeki her şeyin bir ölçü ve uyum içerisinde yaratıldığını ifade eden temel kavram aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "a": "Kader",
+        "b": "Sadaka",
+        "c": "Zekat"
+      },
+      "dogru": "a",
+      "median_time_s": 20,
+      "ipucu": "Ölçü ve düzen kelimeleri hangi ünitenin konusudur?",
+      "id": "s08.din.u01.k03.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: DKAB.8.1.3)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "İnsanın aklı ve iradesiyle karar verip yapabileceği seçimleri ifade eden irade çeşidi hangisidir?",
+      "secenekler": {
+        "a": "Cüzi irade",
+        "b": "Külli irade",
+        "c": "Fiziki irade"
+      },
+      "dogru": "a",
+      "median_time_s": 25,
+      "ipucu": "İnsana ait sınırlı olan iradedir.",
+      "id": "s08.din.u01.k03.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: DKAB.8.1.3)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.din.u01.k03",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.5-flash-lite",
+  "olusturma": "2026-12-20T01:38:08.152069+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: DKAB.8.1.3)",
+  "video": null
+}

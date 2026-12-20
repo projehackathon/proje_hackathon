@@ -1,0 +1,84 @@
+{
+  "ozet": "Turnuvadaki sorumluluğuna uygun hareket edebilme, sporcuların takım ruhunu koruyarak kurallara uymasını ve organizasyonun düzenine katkı sağlamasını ifade eder. Örneğin, okul voleybol turnuvasında takım kaptanının maç saatinden önce arkadaşlarıyla sahada hazır bulunması ve malzemeleri eksiksiz toplaması bu sorumluluğun bir göstergesidir. Sık yapılan yanlışlardan biri ise sadece bireysel başarıya odaklanıp takım arkadaşlarının hazırlık sürecindeki emeklerini görmezden gelmektir. Oysa turnuva, ortak bir amaç için birlikte çalışmayı ve başkalarının haklarına saygı duymayı gerektiren sosyal bir deneyimdir. Sorumluluk bilinci yüksek olan öğrenciler, hem galibiyette hem de mağlubiyette örnek davranışlar sergilerler. Bu durum, turnuvanın daha adil ve eğlenceli geçmesini sağlayan en önemli unsurlardan biridir.",
+  "sorular": [
+    {
+      "soru": "Okul futbol turnuvasında takım kaptanı olan Can, maç saatinden yarım saat önce sahaya gelerek arkadaşlarına pas çalışmaları yaptırmış ve eksik formaları tamamlamıştır. Bu durum turnuva sorumluluğu açısından neyi gösterir?",
+      "secenekler": {
+        "a": "Bireysel yetenekleri ön plana çıkardığını",
+        "b": "Takımına karşı görev ve sorumluluk bilinciyle hareket ettiğini",
+        "c": "Sadece öğretmenlerinin gözüne girmeye çalıştığını"
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Can'ın yaptıkları takımın düzeni ve hazırlığı ile ilgilidir.",
+      "id": "s08.beden.u03.k03.orta.1",
+      "kaynak": "YZ taslağı (kazanım: BES.8.3.3)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Basketbol turnuvasında rakipleriyle tartışan ve hakemin kararlarına sürekli itiraz eden bir sporcu, hangi sorumluluğu ihlal etmiş olur?",
+      "secenekler": {
+        "a": "Sadece seyirci karşısındaki şov sorumluluğunu",
+        "b": "Oyun kurallarına ve fair-play ruhuna uygun davranma sorumluluğunu",
+        "c": "En çok sayı atma bireysel sorumluluğunu"
+      },
+      "dogru": "b",
+      "median_time_s": 40,
+      "ipucu": "Hakem kararlarına saygı ve rakiple ilişkiler hangi ilkeyle ilgilidir?",
+      "id": "s08.beden.u03.k03.orta.2",
+      "kaynak": "YZ taslağı (kazanım: BES.8.3.3)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Masa tenisi turnuvasında maç bittikten sonra rakibini tebrik eden ve kendi malzemelerini toplayarak salonu temiz bırakan Deniz, hangi davranış modelini sergilemiştir?",
+      "secenekler": {
+        "a": "Turnuva düzenine ve sportmenliğe uygun sorumluluk bilincini",
+        "b": "Sadece kendi başarısını kutlama isteğini",
+        "c": "Maçtan hemen kaçma çabasını"
+      },
+      "dogru": "a",
+      "median_time_s": 35,
+      "ipucu": "Deniz'in maç sonu hem rakibe hem de çevreye olan tutumunu düşünün.",
+      "id": "s08.beden.u03.k03.orta.3",
+      "kaynak": "YZ taslağı (kazanım: BES.8.3.3)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Turnuvada görevli olan bir öğrencinin maç saatinde sahada hazır bulunması neyi ifade eder?",
+      "secenekler": {
+        "a": "Sorumluluğa uygun hareket ettiğini",
+        "b": "Zamanı boşa harcadığını",
+        "c": "Maçtan korktuğunu"
+      },
+      "dogru": "a",
+      "median_time_s": 20,
+      "ipucu": "Zamanında gelmek bir sorumluluktur.",
+      "id": "s08.beden.u03.k03.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: BES.8.3.3)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Turnuva kurallarına uymak aşağıdakilerden hangisinin bir göstergesidir?",
+      "secenekler": {
+        "a": "Kuralları hiçe saymanın",
+        "b": "Sorumluluk bilincine sahip olmanın",
+        "c": "Yalnız kalmak istemenin"
+      },
+      "dogru": "b",
+      "median_time_s": 20,
+      "ipucu": "Kurallara uymak kimin özelliğidir?",
+      "id": "s08.beden.u03.k03.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: BES.8.3.3)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.beden.u03.k03",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.5-flash-lite",
+  "olusturma": "2026-12-20T01:37:25.654738+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: BES.8.3.3)",
+  "video": null
+}

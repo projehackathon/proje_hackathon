@@ -1,0 +1,84 @@
+{
+  "ozet": "Kader inancı, evrendeki her şeyin bir ölçü ve düzen içinde gerçekleştiğini ifade eden temel bir kavramdır. Bu ünitede karşımıza çıkan en önemli kavramlar arasında ecel, ömür, rızık, tevekkül, başarı ve başarısızlık yer alır. Örneğin rızık, Allah'ın canlılara verdiği her türlü nimet anlamına gelir ve çalışıp çabalayarak bu nimeti aramak insanın görevidir. Sık yapılan bir yanlış ise rızkın sadece para olarak düşünülmesi ve çalışmadan elde edilebileceğinin sanılmasıdır. Oysa insan hem elinden geleni yapmalı hem de sonucunu beklemelidir. Bu süreçte üzerimize düşeni yaptıktan sonra Allah'a güvenmek yani tevekkül etmek büyük bir huzur sağlar. Hayatın her anında bu kavramları doğru anlamak bize rehberlik eder.",
+  "sorular": [
+    {
+      "soru": "Ahmet, çiftçilik yaparken tohumu toprağa eker, sulamasını zamanında yapar ve zararlı böceklere karşı ilaçlama yapar. Son olarak ellerini açıp bol ve hayırlı bir ürün için dua eder. Ahmet'in bu davranışı hangi kavramla doğrudan ilişkilidir?",
+      "secenekler": {
+        "a": "Tevekkül",
+        "b": "Kaza",
+        "c": "Ömür"
+      },
+      "dogru": "a",
+      "median_time_s": 45,
+      "ipucu": "Elimizden gelen çabayı gösterdikten sonra sonucu Allah'a bırakmak hangi kavramdır?",
+      "id": "s08.din.u01.k02.orta.1",
+      "kaynak": "YZ taslağı (kazanım: DKAB.8.1.2)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Zeynep, sınavda başarılı olmak için yıl boyunca düzenli olarak ders çalışmış, test çözmüş ve anlamadığı konuları öğretmenine sormuştur. Sınav sonucunda yüksek not alarak hedefine ulaşmıştır. Zeynep'in bu süreci aşağıdaki kavramlardan hangisiyle en iyi açıklanır?",
+      "secenekler": {
+        "a": "Rızkın tükenmesi",
+        "b": "Emek ve başarı",
+        "c": "Tevekkülün terki"
+      },
+      "dogru": "b",
+      "median_time_s": 50,
+      "ipucu": "Çalışma ve çaba göstermenin sonucunda elde edilen durum hangi kavramla ifade edilir?",
+      "id": "s08.din.u01.k02.orta.2",
+      "kaynak": "YZ taslağı (kazanım: DKAB.8.1.2)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir trafik levhasında yazan 'Hız sınırına uyalım, sevdiklerimize güvenle ulaşalım' uyarısı, evrendeki hangi yasa türü ve kader kavramı ilişkisini hatırlatır?",
+      "secenekler": {
+        "a": "Fiziksel yasalara uyarak tedbir almak",
+        "b": "Sadece dua edip önlem almamak",
+        "c": "Ömrün ne kadar süreceğini bilmek"
+      },
+      "dogru": "a",
+      "median_time_s": 40,
+      "ipucu": "Kurallara uyarak tedbir almak hangi kavramın ilk adımıdır?",
+      "id": "s08.din.u01.k02.orta.3",
+      "kaynak": "YZ taslağı (kazanım: DKAB.8.1.2)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "İnsanın ve tüm canlıların doğumundan ölümüne kadar geçen sürece ne denir?",
+      "secenekler": {
+        "a": "Ömür",
+        "b": "Rızık",
+        "c": "Tevekkül"
+      },
+      "dogru": "a",
+      "median_time_s": 20,
+      "ipucu": "Hayatın başlangıcı ile sonu arasındaki zaman dilimidir.",
+      "id": "s08.din.u01.k02.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: DKAB.8.1.2)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Allah'ın insanlara verdiği yiyecek, içecek ve her türlü maddi-manevi nimetin genel adı nedir?",
+      "secenekler": {
+        "a": "Ecel",
+        "b": "Rızık",
+        "c": "Kaza"
+      },
+      "dogru": "b",
+      "median_time_s": 25,
+      "ipucu": "Yaşamak için tükettiğimiz her şey bu kelimeyle ifade edilir.",
+      "id": "s08.din.u01.k02.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: DKAB.8.1.2)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.din.u01.k02",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.5-flash-lite",
+  "olusturma": "2026-12-20T01:38:03.438538+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: DKAB.8.1.2)",
+  "video": null
+}

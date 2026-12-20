@@ -92,8 +92,11 @@ class Engine:
             return out
 
         if et == "DIAGNOSTIC_COMPLETED":
-            items = self.pretest_loader(int(p.get("sinif") or st.sinif or 8))
-            prof = profile.score_pretest(items, p.get("responses", {}))
+            if "channels" in p:  # arayüzün 3 kanallı Öğrenme Profili testi (puanlanmış yüzdeler)
+                prof = profile.profile_from_channels(p["channels"], p.get("dominant"))
+            else:
+                items = self.pretest_loader(int(p.get("sinif") or st.sinif or 8))
+                prof = profile.score_pretest(items, p.get("responses", {}))
             profile.apply_profile(st, prof)
             emit("PROFILE_ASSIGNED", "diagnostic", prof)
             if st.current_node:

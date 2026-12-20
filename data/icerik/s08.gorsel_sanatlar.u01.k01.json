@@ -1,0 +1,84 @@
+{
+  "ozet": "Tasarim ilkeleri, sanatsal bir eserde veya islevsel bir alanda ogelerin uyum icinde bir araya gelmesini saglayan kurallardir. Bu ilkeler; denge, kontrast, butunluk ve ritim gibi kavramlari kapsar ve sanatcilarin mesajlarini en dogru sekilde iletmesine yardimci olur. Ornegin, okul koridorunda geri donusum malzemelerinden yapilan estetik ve ayni zamanda oturma alani olarak kullanilan bir yerlestirme calismasi bu kapsama girer. Bu calismada hem gorsel guzellik on plandadir hem de ogrencilerin dinlenmesi icin islevsel bir amac tasir. SIK yapilan bir yanlis ise yerlestirme yaparken sadece estetik goruntuye odaklanmak ve eserin kullanisli ya da dayanikli olmasini tamamen ihmal etmektir. Oysa basarili bir tasarimda hem sanatsal deger hem de islevsellik dengeli bir sekilde bir arada bulunmalidir. Boylece hem goze hitap eden hem de hayatimizi kolaylastiran basarili yerlestirmeler uretebiliriz.",
+  "sorular": [
+    {
+      "soru": "Bir okulun giris alanina hem estetik duran hem de ogrencilerin okul kurallarini anlatan broserleri koyabilecegi islevsel bir sanat kosesi tasarlanmak isteniyor. Bu yerlestirmede hangi iki ilke en basta dikkate alinmalidir?",
+      "secenekler": {
+        "a": "Denge ve Islevsellik",
+        "b": "Sadece Renk Uyumu",
+        "c": "Rastgele Yerlestirme"
+      },
+      "dogru": "a",
+      "median_time_s": 45,
+      "ipucu": "Hem guzel durmali hem de bir amac tasimalidir.",
+      "id": "s08.gorsel_sanatlar.u01.k01.orta.1",
+      "kaynak": "YZ taslağı (kazanım: GS.8.1.1)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Sinif sergisi icin geri donusum maddelerinden kitaplik yapmaya karar veren bir ogrenci, tasarim ilkelerinden hangisini en cok gozonunde bulundurmalidir?",
+      "secenekler": {
+        "a": "Sadece agirlik",
+        "b": "Sanatsal ve islevsel butunluk",
+        "c": "Kagidin rengi"
+      },
+      "dogru": "b",
+      "median_time_s": 40,
+      "ipucu": "Kitaplik hem tasimali hem de guzel gorunmelidir.",
+      "id": "s08.gorsel_sanatlar.u01.k01.orta.2",
+      "kaynak": "YZ taslağı (kazanım: GS.8.1.1)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir parkta hem cocuklarin oturabilecegi hem de baktiklarinda sanatsal bir form gorebilecegi bank yerlestirmesi yapilacaktir. Bu calismada tasarim ilkelerine uygunluk ne saglar?",
+      "secenekler": {
+        "a": "Sadece maliyeti dusurur",
+        "b": "Estetik ve kullanim kolayligini bir arada sunar",
+        "c": "Calismayi gizli tutar"
+      },
+      "dogru": "b",
+      "median_time_s": 50,
+      "ipucu": "Hem sanat hem fayda amaclanir.",
+      "id": "s08.gorsel_sanatlar.u01.k01.orta.3",
+      "kaynak": "YZ taslağı (kazanım: GS.8.1.1)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Tasarim ilkelerini kullanarak yapilan hem goze hitap eden hem de bir amac tasiyan calismalara ne denir?",
+      "secenekler": {
+        "a": "Yerlestirme",
+        "b": "Sadece resim",
+        "c": "Karalama"
+      },
+      "dogru": "a",
+      "median_time_s": 20,
+      "ipucu": "Unite adimizda da gecen kavramdir.",
+      "id": "s08.gorsel_sanatlar.u01.k01.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: GS.8.1.1)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Asagidakilerden hangisi bir yerlestirmenin islevsel olmasini saglar?",
+      "secenekler": {
+        "a": "Sadece rengi",
+        "b": "Bir ise yaramasi ve kullanilabilmesi",
+        "c": "Kagit olmasi"
+      },
+      "dogru": "b",
+      "median_time_s": 25,
+      "ipucu": "Islev kelimesi fayda ve kullanim ile ilgilidir.",
+      "id": "s08.gorsel_sanatlar.u01.k01.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: GS.8.1.1)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.gorsel_sanatlar.u01.k01",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.5-flash-lite",
+  "olusturma": "2026-12-20T01:39:43.988322+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: GS.8.1.1)",
+  "video": null
+}

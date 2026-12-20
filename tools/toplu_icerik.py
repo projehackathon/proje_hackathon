@@ -1,0 +1,90 @@
+"""Tüm müfredat için içerik ön üretimi (arka planda uzun sürer; kaldığı yerden devam eder).
+
+python tools/toplu_icerik.py --siniflar 8,7,3,10        # sırayla bu sınıflar, sonra kalanlar (--hepsi)
+Hazır konuyu atlar. Tek konu hatası işi durdurmaz. Art arda kota/bağlantı hatasında bekler, sonra durur.
+İlerleme: data/.cache/toplu_icerik.log
+"""
+
+import argparse
+import sys
+import threading
+import time
+from concurrent.futures import ThreadPoolExecutor
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "backend"))
+from app.content import ICERIK_DIR, cache, generator, llm
+from app.content.storage import DATA, read, write
+
+LOG = DATA / ".cache" / "toplu_icerik.log"
+
+
+def log(msg: str) -> None:
+    LOG.parent.mkdir(parents=True, exist_ok=True)
+    line = f"{time.strftime('%H:%M:%S')} {msg}"
+    print(line, flush=True)
+    with LOG.open("a", encoding="utf-8") as f:
+        f.write(line + "\n")
+
+
+def lessons(order: list[int], all_rest: bool):
+    grades = order + ([g for g in range(1, 13) if g not in order] if all_rest else [])
+    for g in grades:
+        for f in sorted((DATA / "mufredat" / f"s{g:02}").glob("*.json")):
+            yield read(f)
+
+
+def todo(order, all_rest):
+    for lesson in lessons(order, all_rest):
+        for unit in lesson["uniteler"]:
+            for node in unit["konular"]:
+                if not cache.load(ICERIK_DIR / f"{node['id']}.json", node["id"]):
+                    yield lesson, unit, node
+
+
+def main() -> None:
+    ap = argparse.ArgumentParser(description=__doc__)
+    ap.add_argument("--siniflar", default="8")
+    ap.add_argument("--hepsi", action="store_true")
+    ap.add_argument("--isci", type=int, default=4, help="eşzamanlı istek (LLM_RPM sınırı yine geçerli)")
+    a = ap.parse_args()
+    order = [int(x) for x in a.siniflar.split(",") if x]
+    lock = threading.Lock()
+    st = {"made": 0, "failed": 0, "streak": 0, "stop": False}
+
+    def work(job):
+        lesson, unit, node = job
+        if st["stop"]:
+            return
+        nid = node["id"]
+        target = ICERIK_DIR / f"{nid}.json"
+        try:
+            old = cache.load(cache.CACHE_DIR / target.name, nid)
+            write(target, old or generator.generate(node, lesson, unit))
+            with lock:
+                st["made"] += 1
+                st["streak"] = 0
+                if st["made"] % 25 == 0:
+                    log(f"ilerleme: {st['made']} yeni, {st['failed']} hata (son: {nid})")
+        except llm.LLMError as exc:
+            with lock:
+                st["failed"] += 1
+                st["streak"] += 1
+                log(f"HATA {nid}: {str(exc)[:120]}")
+                if st["streak"] >= 12:
+                    st["stop"] = True
+                    log(f"DURDU: art arda {st['streak']} hata (kota olabilir). Yeni: {st['made']}")
+        except Exception as exc:  # noqa: BLE001 - tek konu işi durdurmasın
+            with lock:
+                st["failed"] += 1
+                log(f"ATLANDI {nid}: {type(exc).__name__}: {str(exc)[:120]}")
+
+    with ThreadPoolExecutor(a.isci) as pool:
+        for _ in pool.map(work, todo(order, a.hepsi)):
+            if st["stop"]:
+                break
+    log(f"BİTTİ: {st['made']} yeni içerik, {st['failed']} hata")
+
+
+if __name__ == "__main__":
+    main()

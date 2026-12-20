@@ -73,6 +73,21 @@ def package(raw, node, model, pages=None):
     return draft
 
 
+def level_rules(sinif: int) -> str:
+    """Kademeye göre dil ve soru düzeyi: aynı konu adı her kademede farklı derinlikte işlenir."""
+    if sinif <= 4:
+        return ("İLKOKUL: 4-6 kısa cümlelik özet, somut ve günlük hayattan örnek (ev, okul, oyun). "
+                "Soyut terim kullanma; kullanman gerekirse hemen basitçe açıkla. Sorular tek adımlı, "
+                "seçenekler 1-4 kelime. Sayılar küçük (sınıf düzeyine uygun).")
+    if sinif <= 8:
+        return ("ORTAOKUL: 6-9 cümlelik özet; önce temel kavramı tanımla, sonra bir örnekle göster, "
+                "sık yapılan bir yanlışı belirt. Orta sorular iki adımlı akıl yürütme ya da yorum istesin; "
+                "kolay sorular kavramı tanıma düzeyinde olsun. LGS tarzı bağlamlı soru tercih et.")
+    return ("LİSE: 8-12 cümlelik özet; tanım, varsa formül/ilke ve birimi, neden-sonuç ilişkisi ve bir uygulama. "
+            "Orta sorular analiz, karşılaştırma ya da hesap içersin (gerekirse sayısal); kolay sorular tanım ve "
+            "ilke düzeyinde olsun. YKS tarzı, çeldiricileri mantıklı seçenekler yaz.")
+
+
 def generate(node, ders, unite):
     query = " ".join([node["ad"], *outcomes(node, unite)])
     pages = kitap.search(ders["sinif"], ders.get("ders_id", ""), query)
@@ -88,7 +103,7 @@ def generate(node, ders, unite):
         safety.RULES
         + f"""{ders["sinif"]}. sınıf {ders["ders_adi"]} dersi, {unite["ad"]} ünitesi.
     Konu: {node["ad"]}. Kazanım: {" ".join(outcomes(node, unite))}.
-    Kazanıma bağlı Türkçe, özgün ve sınıf düzeyinde açıklama yaz. 1-4. sınıfta çok kısa cümleler kur.
+    Kazanıma bağlı Türkçe, özgün ve sınıf düzeyinde açıklama yaz. {level_rules(ders["sinif"])}
     Ders kitabından kopyalama. Günlük örnek kullan. Birbirinden farklı 3 orta ve 2 kolay
     soru yaz. Tek doğru seçenek, kısa ipucu ve saniye cinsinden çözüm süresi ekle."""
         + book

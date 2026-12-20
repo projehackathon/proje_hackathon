@@ -50,3 +50,13 @@ def test_three_wrong_in_a_row_recommends_easier_package():
         last = ev("ANSWER_SUBMITTED", {"node_id": nid, "correct": False, "time_s": 40, "question_id": None})
     rec = [e for e in last if e["event_type"] == "CONTENT_RECOMMENDED"][-1]["payload"]
     assert "kolay_soru" in rec["package"]
+
+
+def test_ui_profile_channels_drive_engine_weights():
+    c = TestClient(main.app)
+    main.engine.reset("profil")
+    r = c.post("/events", json={"event_type": "DIAGNOSTIC_COMPLETED", "student_id": "profil",
+                                "payload": {"channels": {"visual": 90, "audio": 40, "verbal": 30}, "dominant": "visual"}}).json()
+    assert any(e["event_type"] == "PROFILE_ASSIGNED" for e in r["derived"])
+    prof = c.get("/students/profil").json()["profile"]
+    assert prof["dominant"] == "visual" and prof["w_visual"] > prof["w_verbal"]

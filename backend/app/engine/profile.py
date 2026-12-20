@@ -68,10 +68,28 @@ def score_pretest(items: list[dict], responses: dict) -> dict:
     }
 
 
+def profile_from_channels(ch: dict, dominant: str | None = None) -> dict:
+    """Arayüzdeki 3 kanallı Öğrenme Profili testinden (görsel/işitsel/sözel yüzdeleri) motor ağırlıkları.
+    İşitsel kanal sözel sunumla birlikte (özet + sesli okuma) değerlendirilir."""
+    v, a, s = (max(0.0, float(ch.get(k, 0))) / 100 for k in ("visual", "audio", "verbal"))
+    verbalish = (s + a) / 2
+    w_visual = 0.5 if v + verbalish == 0 else 0.3 + 0.4 * v / (v + verbalish)
+    return {
+        "w_visual": round(w_visual, 3),
+        "w_verbal": round(1 - w_visual, 3),
+        "w_affective": 0.5,
+        "mixed": dominant in (None, "dengeli"),
+        "confidence": 0.15,
+        "raw": {"visual": round(v, 3), "verbal": round(s, 3), "affective": 0.5, "audio": round(a, 3)},
+        "dominant": dominant or "dengeli",
+    }
+
+
 def apply_profile(st: StudentState, profile: dict) -> None:
     st.w_visual, st.w_verbal = profile["w_visual"], profile["w_verbal"]
     st.w_affective, st.profile_mixed = profile["w_affective"], profile["mixed"]
     st.calibration_steps = 0
+    st.dominant = profile.get("dominant", st.dominant)
 
 
 def recalibrate(st: StudentState, presentation: str | None, correct: bool) -> dict | None:

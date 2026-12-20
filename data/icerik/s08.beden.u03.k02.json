@@ -1,0 +1,84 @@
+{
+  "ozet": "Turnuvalarda başarılı olabilmek için taktik ve strateji geliştirmek sporun en heyecanlı ve akılcı kısmıdır. Taktik, maç sırasında anlık gelişen durumlara karşı üretilen hızlı çözümlerken, strateji ise maça çıkmadan önce yapılan genel planlamadır. Örneğin, basketbol maçında rakibin hızlı hücumlarını durdurmak için savunmayı öne çıkarmak bir taktikken, turnuva boyunca oyuncuların yorulmaması için rotasyonlu oynamak stratejidir. Sık yapılan temel bir yanlış, maçın gidişatını okumadan sadece bireysel yeteneklere güvenmek ve oyun planından tamamen kopmaktır. Oysa başarılı takımlar, antrenmanda çalıştıkları stratejileri sahada akıllıca uygulayarak rakiplerine karşı üstünlük kurarlar.",
+  "sorular": [
+    {
+      "soru": "Voleybol turnuvasına katılan bir takım, rakibin zayıf savunma yapan oyuncusunu fark edip tüm hücumları onun üzerine yönlendirmeye karar vermiştir. Bu durum aşağıdakilerden hangisiyle ifade edilir?",
+      "secenekler": {
+        "a": "Genel turnuva planı",
+        "b": "Anlık taktiksel hamle",
+        "c": "Fiziksel dayanıklılık"
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Maç içinde rakibin zayıf yönüne göre yapılan anlık değişikliği düşün.",
+      "id": "s08.beden.u03.k02.orta.1",
+      "kaynak": "YZ taslağı (kazanım: BES.8.3.2)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Futbol turnuvasında oynayan Deniz, takım arkadaşlarına 'Rakip takım ilk yarıda çok yoruldu, ikinci yarının başında baskıyı artırıp uzun toplarla arkaya sarkmalıyız' demiştir. Deniz'in bu önerisi hangi stratejik amaca hizmet eder?",
+      "secenekler": {
+        "a": "Rakibin yorgunluğundan faydalanıp oyun kontrolünü ele geçirmek",
+        "b": "Sadece maçı bitirip dinlenmek",
+        "c": "Bireysel gol kralı olmak"
+      },
+      "dogru": "a",
+      "median_time_s": 50,
+      "ipucu": "Rakibin fiziksel durumuna göre yapılan planlamaya odaklan.",
+      "id": "s08.beden.u03.k02.orta.2",
+      "kaynak": "YZ taslağı (kazanım: BES.8.3.2)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Basketbol turnuvasında maçın son dakikasında geride olan bir takım, maçı kazanmak için sürekli faul yapıp topu kapma taktiği uygulamıştır. Bu taktiğin seçilmesinde en önemli etken nedir?",
+      "secenekler": {
+        "a": "Sürenin az kalması ve skoru eşitleme isteği",
+        "b": "Seyircilerin coşkulu tezahüratları",
+        "c": "Forma renklerinin uyumlu olması"
+      },
+      "dogru": "a",
+      "median_time_s": 40,
+      "ipucu": "Maçın son anlarındaki zaman baskısını ve skor durumunu dikkate al.",
+      "id": "s08.beden.u03.k02.orta.3",
+      "kaynak": "YZ taslağı (kazanım: BES.8.3.2)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Maçtan önce yapılan genel planlama ve hazırlık sürecine ne ad verilir?",
+      "secenekler": {
+        "a": "Strateji",
+        "b": "Seyirci",
+        "c": "Hakem"
+      },
+      "dogru": "a",
+      "median_time_s": 20,
+      "ipucu": "Genel ve uzun vadeli planlamadır.",
+      "id": "s08.beden.u03.k02.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: BES.8.3.2)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Maç sırasında anlık durumlara karşı üretilen kısa vadeli çözümlere ne denir?",
+      "secenekler": {
+        "a": "Taktik",
+        "b": "Forma",
+        "c": "Saha"
+      },
+      "dogru": "a",
+      "median_time_s": 20,
+      "ipucu": "Anlık ve hızlı uygulanan çözümdür.",
+      "id": "s08.beden.u03.k02.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: BES.8.3.2)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.beden.u03.k02",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.5-flash-lite",
+  "olusturma": "2026-12-20T01:37:21.647746+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: BES.8.3.2)",
+  "video": null
+}

@@ -1,0 +1,84 @@
+{
+  "ozet": "Görsel sanatlar dersinde renk perspektifi, nesnelerin rengini kullanarak mekanda derinlik ve uzaklık hissi yaratma sanatıdır. Renkler uzaktayken daha soluk, mavimsi ve arka planla bütünleşmiş görünürken yakındayken daha canlı ve net görünür. Örneğin, doğada yürüyüş yaparken uzaktaki dağların maviye çalan soluk renklerde, yakındaki ağaçların ise canlı yeşillerle görünmesi renk perspektifinin en güzel örneğidir. Sık yapılan bir yanlış ise uzaktaki nesneleri de yakındakiler gibi canlı ve koyu renklerle boyayarak resimdeki derinlik algısını yok etmektir. Bu teknik sayesinde iki boyutlu kağıt üzerinde üç boyutlu bir mekan hissi başarıyla oluşturulabilir.",
+  "sorular": [
+    {
+      "soru": "Piknikte uzaktaki dağları çizen Aylin, hangi renk tonlarını tercih ederse renk perspektifine uygun bir derinlik elde eder?",
+      "secenekler": {
+        "a": "Canlı ve parlak kırmızı tonları",
+        "b": "Soluk ve mavimsi gri tonları",
+        "c": "Koyu ve parlak siyah tonları"
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Uzak nesnelerin rengi atmosferin etkisiyle nasıl görünür?",
+      "id": "s08.gorsel_sanatlar.u05.k01.orta.1",
+      "kaynak": "YZ taslağı (kazanım: GS.8.5.1)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir sokak resmi çizen Kerem, ön plandaki binayı canlı kahverengiyle boyamıştır. Arkadaki binalarda derinlik etkisi yaratmak için nasıl bir yol izlemelidir?",
+      "secenekler": {
+        "a": "Arkadaki binaların renklerini daha soluk ve açık tonlara dönüştürmelidir.",
+        "b": "Arkadaki binaları da aynı canlı kahverengiyle boyamalıdır.",
+        "c": "Arkadaki binaları tamamen siyah renkle kapatmalıdır."
+      },
+      "dogru": "a",
+      "median_time_s": 50,
+      "ipucu": "Mekanda uzaklaştıkça renklerin canlılığı azalır.",
+      "id": "s08.gorsel_sanatlar.u05.k01.orta.2",
+      "kaynak": "YZ taslağı (kazanım: GS.8.5.1)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Deniz kenarında gün batımını resmeden Zeynep, uzaktaki ufuk çizgisini ve adaları çizerken renk perspektifi kuralına uymak istiyor. Buna göre aşağıdakilerden hangisini yapması en doğru olur?",
+      "secenekler": {
+        "a": "Adaları en canlı sarı ve turuncu renklerle boyamak",
+        "b": "Adaları ön plandaki kayalıklarla aynı koyulukta yapmak",
+        "c": "Adaların renklerini soluklaştırarak gökyüzü tonlarıyla kaynaştırmak"
+      },
+      "dogru": "c",
+      "median_time_s": 60,
+      "ipucu": "Ufuk çizgisine yaklaşan nesneler arka plan rengine yaklaşır.",
+      "id": "s08.gorsel_sanatlar.u05.k01.orta.3",
+      "kaynak": "YZ taslağı (kazanım: GS.8.5.1)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Renk perspektifinin dış mekân resimlerindeki temel amacı nedir?",
+      "secenekler": {
+        "a": "Resme derinlik ve uzaklık hissi kazandırmak",
+        "b": "Resmi sadece tek bir renkle boyamak",
+        "c": "Kağıdın üzerini tamamen kapatmak"
+      },
+      "dogru": "a",
+      "median_time_s": 30,
+      "ipucu": "Perspektif kelimesi uzakta olanı hissettirir.",
+      "id": "s08.gorsel_sanatlar.u05.k01.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: GS.8.5.1)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Aşağıdakilerden hangisi renk perspektifi uygulanan bir resimde uzaktaki nesnelerin özelliklerinden biridir?",
+      "secenekler": {
+        "a": "Çok parlak ve canlı olmaları",
+        "b": "Soluk ve mavimsi görünmeleri",
+        "c": "En koyu renklerle boyanmaları"
+      },
+      "dogru": "b",
+      "median_time_s": 30,
+      "ipucu": "Uzaklaştıkça renkler canlılığını kaybeder.",
+      "id": "s08.gorsel_sanatlar.u05.k01.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: GS.8.5.1)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.gorsel_sanatlar.u05.k01",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.5-flash-lite",
+  "olusturma": "2026-12-20T01:40:38.527038+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: GS.8.5.1)",
+  "video": null
+}

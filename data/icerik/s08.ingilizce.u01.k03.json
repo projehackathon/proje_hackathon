@@ -1,0 +1,84 @@
+{
+  "ozet": "Okul hayati ve egitim, ogrencilerin akademik calismalarin yani sira cesitli sosyal etkinlikler, spor musabakalari, muzik kulubu faaliyetleri ve drama gosterileri gibi okul etkinlikleriyle gelistigi dinamik bir surectir. Temel kavram olarak bu unites, okuldaki sosyal ve kulturel etkinliklerin anlasilmasini amaclar; ornegin, bir okul bahar senligi veya milli bayram kutlamasi sirasinda duzenlenen muzik ve spor etkinlikleri bu kapsama girer. SIK yapilan bir yanlis ise, okul hayatinin sadece ders calismaktan ibaret oldugunu dusunmek ve okul etkinliklerinin ogrenmeyi engelledigine inanmaktir. Halbuki bu etkinlikler ogrencilerin yaratici dusunme, takim calismasi ve iletisim becerilerini guclendirerek basarilarini olumlu yonde destekler ve okul bagliligini artirir.",
+  "sorular": [
+    {
+      "soru": "Ayse's school is organizing a traditional spring festival next week. There will be folk dances, a musical band performance, and a basketball tournament. Ayse wants to join an activity where she can perform on stage with her instruments. Which event should she choose?",
+      "secenekler": {
+        "a": "Basketball tournament",
+        "b": "Musical band performance",
+        "c": "Folk dances exhibition"
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Enstrüman ile sahnede performans sergilenen etkinliği arayın.",
+      "id": "s08.ingilizce.u01.k03.orta.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.1.L3)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Read the dialogue. Teacher: 'We need volunteers for the upcoming national day celebration to write a short play and act on the stage.' Tom: 'I love writing stories and performing.' Which club should Tom join?",
+      "secenekler": {
+        "a": "Drama club",
+        "b": "Science club",
+        "c": "Chess club"
+      },
+      "dogru": "a",
+      "median_time_s": 40,
+      "ipucu": "Oyun yazma ve sahnede oyunculuk yapma ile ilgili kulübü bulun.",
+      "id": "s08.ingilizce.u01.k03.orta.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.1.L3)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Look at the school board announcements. 'Environment Club meeting on Monday at 3 PM to plant trees in the school garden.' What is the main purpose of this school event?",
+      "secenekler": {
+        "a": "To improve the school environment and green areas",
+        "b": "To play musical instruments for the students",
+        "c": "To organize a sports tournament in the gym"
+      },
+      "dogru": "a",
+      "median_time_s": 50,
+      "ipucu": "Açıklamadaki 'plant trees in the school garden' ifadesine odaklanın.",
+      "id": "s08.ingilizce.u01.k03.orta.3",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.1.L3)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Which of the following is a school event related to sports?",
+      "secenekler": {
+        "a": "Science fair",
+        "b": "Football tournament",
+        "c": "Choir concert"
+      },
+      "dogru": "b",
+      "median_time_s": 25,
+      "ipucu": "Spor ile ilgili kelimeyi arayın.",
+      "id": "s08.ingilizce.u01.k03.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.1.L3)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "What do students usually celebrate on national days at school?",
+      "secenekler": {
+        "a": "Important historical events of the country",
+        "b": "Their birthday parties with friends",
+        "c": "Only math exam results"
+      },
+      "dogru": "a",
+      "median_time_s": 20,
+      "ipucu": "Ulusal günlerin anlamını düşünün.",
+      "id": "s08.ingilizce.u01.k03.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.1.L3)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.ingilizce.u01.k03",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.5-flash-lite",
+  "olusturma": "2026-12-20T01:40:47.762299+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: ENG.8.1.L3)",
+  "video": null
+}

@@ -1,0 +1,84 @@
+{
+  "ozet": "Din, bireylerin ahlaki değerleri benimsemesini sağlayarak toplumsal düzenin korunmasında ve adalet duygusunun pekişmesinde önemli bir rol oynamaktadır. Örneğin, yardımlaşma ve dayanışma gibi dini değerler, mahalledeki ihtiyaç sahiplerine el uzatılmasını teşvik ederek insanlar arasındaki bağları güçlendirir. Sık yapılan bir yanlış ise dinin sadece bireysel ibadetlerden ibaret olduğunu düşünmek ve toplumsal hayata olan olumlu katkılarını göz ardı etmektir. Oysa din, bireyin hem iç dünyasını huzura kavuşturur hem de çevresine karşı duyarlı bir birey olmasını destekler. Bu yönüyle toplumsal barışın sağlanmasında yapıcı bir rehber işlevi görür.",
+  "sorular": [
+    {
+      "soru": "Ahmet, mahallelerindeki yaşlı komşularının alışverişlerini yaparak onlara destek olmaktadır. Ahmet'in bu davranışı dinin hangi temel işlevi ile doğrudan ilişkilendirilebilir?",
+      "secenekler": {
+        "a": "Sadece bireysel ibadetleri yerine getirmek",
+        "b": "Toplumsal dayanışma ve yardımlaşmayı güçlendirmek",
+        "c": "Ekonomik kazanç sağlamak"
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Komşuya yardım etmek toplumda hangi duygu geliştirir?",
+      "id": "s08.din.u03.k02.orta.1",
+      "kaynak": "YZ taslağı (kazanım: DKAB.8.3.2)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Okulunda başlatılan bir yardım kampanyasına harçlığından bir kısmını bağışlayan Zeynep, bu davranışıyla hangi toplumsal değeri pekiştirmektedir?",
+      "secenekler": {
+        "a": "Bencil olma",
+        "b": "Paylaşma ve merhamet",
+        "c": "Yalnızlık"
+      },
+      "dogru": "b",
+      "median_time_s": 40,
+      "ipucu": "Elimizdekini başkalarıyla bölüşmek ne anlama gelir?",
+      "id": "s08.din.u03.k02.orta.2",
+      "kaynak": "YZ taslağı (kazanım: DKAB.8.3.2)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir toplumda dürüstlük, adalet ve güven gibi değerlerin yaygınlaşması o toplumda aşağıdakilerden hangisinin artmasını sağlar?",
+      "secenekler": {
+        "a": "Güvensizlik ve kargaşa",
+        "b": "Toplumsal huzur ve güven ortamı",
+        "c": "Bireysel yalnızlık"
+      },
+      "dogru": "b",
+      "median_time_s": 50,
+      "ipucu": "Dürüst insanların olduğu yerde huzur mu olur kargaşa mı?",
+      "id": "s08.din.u03.k02.orta.3",
+      "kaynak": "YZ taslağı (kazanım: DKAB.8.3.2)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Aşağıdakilerden hangisi dinin sosyal hayattaki işlevlerinden biridir?",
+      "secenekler": {
+        "a": "İnsanlar arasında yardımlaşmayı teşvik etmek",
+        "b": "İnsanları yalnızlaştırmak",
+        "c": "Kötülüğü yaygınlaştırmak"
+      },
+      "dogru": "a",
+      "median_time_s": 25,
+      "ipucu": "Din iyiliği mi kötülüğü mü tavsiye eder?",
+      "id": "s08.din.u03.k02.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: DKAB.8.3.2)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Toplumda birlik ve beraberliği güçlendiren en önemli unsurlardan biri nedir?",
+      "secenekler": {
+        "a": "Küs kalmak",
+        "b": "Paylaşmak ve yardımlaşmak",
+        "c": "Bencil olmak"
+      },
+      "dogru": "b",
+      "median_time_s": 20,
+      "ipucu": "Birlik olmak için ne yapmalıyız?",
+      "id": "s08.din.u03.k02.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: DKAB.8.3.2)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.din.u03.k02",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.5-flash-lite",
+  "olusturma": "2026-12-20T01:38:54.529487+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: DKAB.8.3.2)",
+  "video": null
+}

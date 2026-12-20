@@ -1,0 +1,84 @@
+{
+  "ozet": "Egzersiz, vücudumuzun fiziksel aktivite sırasında daha fazla enerji üretmek için çalıştığı harika bir süreçtir. Bu süreçte temel kavram olarak fizyolojik değişim, yani vücudumuzun iç işleyişinde meydana gelen doğal tepkiler devreye girer. Örneğin, hızlı koşmaya başladığımızda kalbimiz daha hızlı atar ve kaslarımıza daha çok oksijen taşınır. Bu durum, nefes alış verişlerimizin hızlanmasıyla da kendini gösterir. Sık yapılan yanlışlardan biri, spor yaparken terlemenin sadece su kaybı olduğunu sanmaktır; oysa terleme, vücut ısısını dengede tutan hayati bir fizyolojik değişimdir. Vücudumuz bu sayede iç dengesini korur ve sağlıklı kalır. Düzenli egzersiz yaptıkça bu sistemler güçlenir ve günlük işlerimizi daha kolay yaparız.",
+  "sorular": [
+    {
+      "soru": "Ayşe okul bahçesinde ip atlamaya başladığında bir süre sonra nefes nefese kalmış ve alnında terler birikmiştir. Ayşe'nin vücudunda görülen bu değişimlerin temel nedeni aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "a": "Kasların daha fazla oksijene ihtiyaç duyarak kalp ve solunum hızını artırması",
+        "b": "Vücut sıcaklığının düşmesi nedeniyle kasların titreme yoluyla ısı üretmesi",
+        "c": "Sindirim sisteminin yavaşlayarak enerjiyi mideye depolamak istemesi"
+      },
+      "dogru": "a",
+      "median_time_s": 45,
+      "ipucu": "Egzersiz sırasında artan hareketlilik, oksijen ihtiyacını ve terlemeyi tetikler.",
+      "id": "s08.beden.u01.k01.orta.1",
+      "kaynak": "YZ taslağı (kazanım: BES.8.1.1)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Basketbol antrenmanına yeni başlayan Mert, antrenman sonrasında nabzının normalden çok daha hızlı attığını fark etmiştir. Bu fizyolojik durumun temel amacı nedir?",
+      "secenekler": {
+        "a": "Kalbin dinlenme moduna geçerek yavaşlamaya çalışması",
+        "b": "Aktif olan kaslara ve hücrelere bol oksijen ve besin ulaştırmak",
+        "c": "Vücuttaki gereksiz suyu tamamen dışarı atarak kilo kaybetmek"
+      },
+      "dogru": "b",
+      "median_time_s": 40,
+      "ipucu": "Kalp, egzersiz anında pompalama görevini hızlandırır.",
+      "id": "s08.beden.u01.k01.orta.2",
+      "kaynak": "YZ taslağı (kazanım: BES.8.1.1)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Beden eğitimi dersinde koşan Deniz, bir süre sonra vücut ısısının arttığını ve terlemeye başladığını fark etmiştir. Vücudun bu tepkiyi vermesinin en doğru açıklaması hangi seçenekte verilmiştir?",
+      "secenekler": {
+        "a": "Vücut ısısını dengelemek ve fazla ısıyı dışarı atarak serinlemek",
+        "b": "Kaslardaki su miktarını artırarak boy uzamasını sağlamak",
+        "c": "Solunum sistemini tamamen durdurup enerjiyi korumak"
+      },
+      "dogru": "a",
+      "median_time_s": 35,
+      "ipucu": "Terleme, vücut sıcaklığının aşırı yükselmesini önleyen doğal bir soğutma sistemidir.",
+      "id": "s08.beden.u01.k01.orta.3",
+      "kaynak": "YZ taslağı (kazanım: BES.8.1.1)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Egzersiz yaparken nefes alış verişlerimizin hızlanmasının temel sebebi hangi sistemin daha çok çalışmasıdır?",
+      "secenekler": {
+        "a": "Solunum sistemi",
+        "b": "İskelet sistemi",
+        "c": "Sindirim sistemi"
+      },
+      "dogru": "a",
+      "median_time_s": 20,
+      "ipucu": "Nefes almak ve vermek hangi sistemle ilgilidir?",
+      "id": "s08.beden.u01.k01.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: BES.8.1.1)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Koşu yaparken kalbimizin daha hızlı atması hangi fizyolojik değişimin bir sonucudur?",
+      "secenekler": {
+        "a": "Uykunun gelmesi",
+        "b": "Egzersize katılım",
+        "c": "Göz renginin değişmesi"
+      },
+      "dogru": "b",
+      "median_time_s": 20,
+      "ipucu": "Metnin ana konusunu oluşturan fiziksel faaliyet nedir?",
+      "id": "s08.beden.u01.k01.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: BES.8.1.1)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.beden.u01.k01",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.5-flash-lite",
+  "olusturma": "2026-12-20T01:36:51.028331+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: BES.8.1.1)",
+  "video": null
+}

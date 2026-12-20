@@ -1,0 +1,84 @@
+{
+  "ozet": "Sanatsal üretim, bireyin duygu ve düşüncelerini farklı araçlar kullanarak somut hâle getirmesidir. Bu süreçte ister geleneksel yöntemler olan kağıt, boya ve kil kullanılsın ister bilgisayar ve tablet gibi dijital araçlar tercih edilsin, temel amaç özgün bir eser ortaya koymaktır. Örneğin, bir öğrenci parkta gördüğü doğa manzarasını sulu boya ile defterine çizebileceği gibi, bir çizim tableti kullanarak dijital boyama programıyla da aynı manzarayı tasarlayabilir. Her iki yöntemin de kendine has teknikleri ve kolaylıkları bulunmaktadır. Sık yapılan yanlışlardan biri, dijital araçlar kullanılırken eseri sadece bilgisayarın oluşturduğunu sanmak ve bireysel yaratıcılığın arka plana atılmasıdır. Oysa tıpkı fırça tutmak gibi, dijital kalem kullanmak da el becerisi ve estetik bakış açısı gerektirir.",
+  "sorular": [
+    {
+      "soru": "Zeynep, hafta sonu parkta gördüğü kediyi resmetmek istemektedir. İlk olarak geleneksel yöntemle kağıt üzerine kuru boya ile çalışan Zeynep, daha sonra aynı çizimi dijital bir tablet ve çizim programı kullanarak tekrar yapmıştır. Bu iki farklı süreç için aşağıdakilerden hangisi söylenebilir?",
+      "secenekler": {
+        "a": "Sadece dijital araçlarla yapılan üretimler sanat kabul edilir.",
+        "b": "Araçlar değişse de her iki çalışmada da Zeynep'in yaratıcı karar süreçleri ortaktır.",
+        "c": "Geleneksel yöntemlerde el becerisi gerekirken dijitalde hiçbir çaba harcanmaz."
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Araçların değişmesi sanatçının yaratıcılığını ortadan kaldırmaz.",
+      "id": "s08.gorsel_sanatlar.u02.k02.orta.1",
+      "kaynak": "YZ taslağı (kazanım: GS.8.2.2)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir okul sergisi için proje hazırlayan Can, geleneksel bir heykel yapmak yerine geri dönüştürülmüş malzemeler ve dijital animasyonu birleştiren hibir bir çalışma tasarlamıştır. Can'ın bu yaklaşımı hakkında hangi değerlendirme en uygundur?",
+      "secenekler": {
+        "a": "Sanatsal üretimde sadece tek bir malzemenin kullanılması zorunludur.",
+        "b": "Farklı araçların bir arada kullanılması sanatçının ifade olanaklarını zenginleştirir.",
+        "c": "Dijital araçlar geleneksel malzemelerin yerini tamamen almalıdır."
+      },
+      "dogru": "b",
+      "median_time_s": 50,
+      "ipucu": "Farklı yöntemlerin bir arada kullanımı zenginlik sağlar.",
+      "id": "s08.gorsel_sanatlar.u02.k02.orta.2",
+      "kaynak": "YZ taslağı (kazanım: GS.8.2.2)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Elif, okul ödevi için bir afiş tasarlayacaktır. Önce eskiz defterine kurşun kalemle taslaklar çizer, ardından bu çizimi tarayıcı ile bilgisayara aktarıp dijital olarak renklendirir. Elif'in bu çalışma yöntemi sanatsal üretim açısından neyi gösterir?",
+      "secenekler": {
+        "a": "Geleneksel ve dijital araçların bir arada uyum içinde kullanılabileceğini",
+        "b": "Sadece bilgisayar destekli tasarımın gerçek sanat olduğunu",
+        "c": "Kurşun kalem ile yapılan taslakların dijital ortamda geçersiz olduğunu"
+      },
+      "dogru": "a",
+      "median_time_s": 40,
+      "ipucu": "İki yöntemin aşamaları birbirini tamamlayabilir.",
+      "id": "s08.gorsel_sanatlar.u02.k02.orta.3",
+      "kaynak": "YZ taslağı (kazanım: GS.8.2.2)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Aşağıdakilerden hangisi geleneksel sanatsal üretim araçlarından biri olarak kabul edilir?",
+      "secenekler": {
+        "a": "Sulu boya fırçası ve kağıt",
+        "b": "Dijital çizim tableti",
+        "c": "Üç boyutlu modelleme yazılımı"
+      },
+      "dogru": "a",
+      "median_time_s": 20,
+      "ipucu": "Elektronik olmayan, elle kullanılan malzemeleri düşün.",
+      "id": "s08.gorsel_sanatlar.u02.k02.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: GS.8.2.2)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Bilgisayar, tablet ve dijital kalem gibi araçlar kullanılarak gerçekleştirilen sanatsal üretime ne ad verilir?",
+      "secenekler": {
+        "a": "Geleneksel sanat üretimi",
+        "b": "Dijital sanatsal üretim",
+        "c": "Doğrudan baskı sanatı"
+      },
+      "dogru": "b",
+      "median_time_s": 20,
+      "ipucu": "İsminde 'dijital' kelimesi geçen seçeneği bul.",
+      "id": "s08.gorsel_sanatlar.u02.k02.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: GS.8.2.2)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.gorsel_sanatlar.u02.k02",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.5-flash-lite",
+  "olusturma": "2026-12-20T01:39:46.981244+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: GS.8.2.2)",
+  "video": null
+}

@@ -1,0 +1,84 @@
+{
+  "ozet": "Temellük sanatı, mevcut bir sanat eserini, nesneyi veya görseli alıp sanatçının kendi bağlamında yeniden yorumlaması veya olduğu gibi yeni bir esere dönüştürmesidir. Bu akım, sanatçılara sıfırdan bir nesne üretmek yerine, var olan kültürel öğeleri kullanarak yeni anlamlar üretme fırsatı sunar. Örneğin, Leonardo da Vinci'nin ünlü Mona Lisa tablosuna sanatçı Marcel Duchamp'ın bıyık ve sakal eklemesi temellük sanatının en bilinen örneklerinden biridir. Bu yöntemde amaç, orijinal esere zarar vermek değil, sanatçının bakış açısıyla ona yeni bir anlam katmaktır. Bu süreçte en sık yapılan yanlış, temellük sanatını doğrudan izinsiz kopya etmek veya korsanlık olarak değerlendirmektir; oysa temellük, özgün bir eleştiri ve yeniden anlamlandırma çabasıdır. Öğrenciler bu sanatı yaparken günlük hayatta karşılaştıkları görselleri farklı bir perspektifle ele alarak kendi yaratıcı projelerini oluşturabilirler.",
+  "sorular": [
+    {
+      "soru": "Bir sanatçı, ünlü bir reklam afişini alıp üzerine kendi el çizimi nesneleri ekleyerek yeni bir afiş tasarlamıştır. Bu çalışmada sanatçının amacı ne olabilir?",
+      "secenekler": {
+        "a": "Afişi orijinal haliyle çoğaltarak satmak",
+        "b": "Mevcut görseli kendi sanatsal bağlamında yeniden yorumlamak",
+        "c": "Reklamın asıl amacına birebir hizmet etmek"
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Sanatçının yeni anlamlar katma çabasına odaklan.",
+      "id": "s08.gorsel_sanatlar.u03.k03.orta.1",
+      "kaynak": "YZ taslağı (kazanım: GS.8.3.3)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Aşağıdaki durumlardan hangisi temellük sanatı yaklaşımına örnek olarak gösterilebilir?",
+      "secenekler": {
+        "a": "Tarihi bir heykelin fotoğrafını çekip üzerine modern yazılar eklemek",
+        "b": "Doğadan toplanan taşları boyamadan sergilemek",
+        "c": "Tamamen hayal gücüyle sıfırdan bir tablo boyamak"
+      },
+      "dogru": "a",
+      "median_time_s": 40,
+      "ipucu": "Hazır bir nesneye veya görsele müdahale edilmesini ara.",
+      "id": "s08.gorsel_sanatlar.u03.k03.orta.2",
+      "kaynak": "YZ taslağı (kazanım: GS.8.3.3)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Temellük sanatını uygulayan bir öğrenci, sıfırdan bir çizim yapmak yerine hazır bir görsel kullanmaktadır. Bu durumun sanat dünyasındaki temel gerekçesi nedir?",
+      "secenekler": {
+        "a": "Resim çizmeyi bilmediğini gizlemek",
+        "b": "Var olan kültürel imgeler üzerinden yeni bir düşünce üretmek",
+        "c": "Sadece popüler olan görselleri hızlıca paylaşmak"
+      },
+      "dogru": "b",
+      "median_time_s": 50,
+      "ipucu": "Amacın sadece kopya etmek değil, mesaj vermek olduğunu hatırla.",
+      "id": "s08.gorsel_sanatlar.u03.k03.orta.3",
+      "kaynak": "YZ taslağı (kazanım: GS.8.3.3)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Temellük sanatının temel tanımı aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "a": "Var olan bir görseli veya nesneyi yeni bir anlamla yeniden kullanmak",
+        "b": "Sadece doğa manzarasının resmini yapmak",
+        "c": "Tamamen özgün ve daha önce hiç görülmemiş bir nesne üretmek"
+      },
+      "dogru": "a",
+      "median_time_s": 25,
+      "ipucu": "Mevcut olanı sahiplenip dönüştürmeyi düşün.",
+      "id": "s08.gorsel_sanatlar.u03.k03.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: GS.8.3.3)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Sanatta temellük kavramı hangi süreçle doğrudan ilişkilidir?",
+      "secenekler": {
+        "a": "Yeniden yorumlama",
+        "b": "Ezberleme",
+        "c": "Yok etme"
+      },
+      "dogru": "a",
+      "median_time_s": 20,
+      "ipucu": "Sanatçının nesneye yaklaşım tarzına bak.",
+      "id": "s08.gorsel_sanatlar.u03.k03.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: GS.8.3.3)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.gorsel_sanatlar.u03.k03",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.5-flash-lite",
+  "olusturma": "2026-12-20T01:40:39.026929+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: GS.8.3.3)",
+  "video": null
+}

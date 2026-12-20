@@ -1,0 +1,84 @@
+{
+  "ozet": "Kur’an-ı Kerim, insanı tanıtan ve onun evrendeki yerini açıklayan ilahi bir rehberdir. Bu temel kavram, insanın hem olumlu yönlerini yani akıl sahibi ve değer verilen bir varlık olmasını hem de aceleci ve nankör gibi zayıf yönlerini ifade eder. Örneğin, günlük hayatta zorluklar karşısında hemen pes etmek veya sabırsızlanmak Kur’an’da bahsedilen insanın aceleci tabiatına bir örnektir. Sık yapılan yanlışlardan biri, insanın sadece olumsuz yönleriyle anılması ve onun yüce değerinin göz ardı edilmesidir; oysa Kur’an insana büyük bir sorumluluk yüklemiştir.",
+  "sorular": [
+    {
+      "soru": "Ahmet, fen bilgisi projesini yetiştiremediği için çok üzülmektedir ve hemen pes etmek istemektedir. Annesi ona sabırlı olmasını, çalışmaya devam ederse başaracağını söyler. Bu durum Kur’an’da anlatılan hangi insan özelliği ile ilişkilendirilebilir?",
+      "secenekler": {
+        "a": "İnsanın aceleci ve sabırsız yaratılmış olması",
+        "b": "İnsanın meleklerden üstün bir varlık olması",
+        "c": "İnsanın sadece fiziksel özellikleriyle değerlendirilmesi"
+      },
+      "dogru": "a",
+      "median_time_s": 45,
+      "ipucu": "Metinde Ahmet'in hemen pes etmek istemesi hangi zayıf yönü gösterir?",
+      "id": "s08.din.u04.k01.orta.1",
+      "kaynak": "YZ taslağı (kazanım: DKAB.8.4.1)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir okul projesinde Zeynep, çevreyi korumak için arkadaşlarıyla birlikte ağaç dikme kampanyası başlatmıştır. Kur’an-ı Kerim’e göre insanın doğaya ve evrene karşı sorumluluk taşıyan bir halife olması bu durumu açıklar. Buna göre Zeynep'in davranışı Kur'an'daki hangi insan özelliğine vurgu yapar?",
+      "secenekler": {
+        "a": "İnsanın sadece kendi çıkarlarını düşünmesine",
+        "b": "İnsanın akıl sahibi ve sorumluluk üstlenen bir varlık olmasına",
+        "c": "İnsanın her zaman hata yapan bir yapıda olmasına"
+      },
+      "dogru": "b",
+      "median_time_s": 50,
+      "ipucu": "Zeynep'in çevre için sorumluluk alması hangi özelliği gösterir?",
+      "id": "s08.din.u04.k01.orta.2",
+      "kaynak": "YZ taslağı (kazanım: DKAB.8.4.1)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Kerem, sınavda düşük not aldığında 'Ben zaten hiçbir şey beceremiyorum.' diyerek çalışmayı bırakmaktadır. Ayet meallerine göre insanın zorluklar karşısında umutsuzluğa kapılması onun zayıf yönlerinden biridir. Kerem'in bu tutumu aşağıdaki ayet temalarından hangisiyle en çok uyuşur?",
+      "secenekler": {
+        "a": "İnsanın sıkıntı anında aceleci ve ümitsiz olması",
+        "b": "İnsanın her zaman başarılı olması",
+        "c": "İnsanın hiç hata yapmayan bir varlık olması"
+      },
+      "dogru": "a",
+      "median_time_s": 40,
+      "ipucu": "Umutsuzluğa kapılmak hangi olumsuz özelliği çağrıştırır?",
+      "id": "s08.din.u04.k01.orta.3",
+      "kaynak": "YZ taslağı (kazanım: DKAB.8.4.1)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Kur’an-ı Kerim’de insanın sahip olduğu özellikleri öğrenmek için hangi kaynaklara başvurulur?",
+      "secenekler": {
+        "a": "Matematik formüllerine",
+        "b": "Ayet meallerine",
+        "c": "Coğrafya haritalarına"
+      },
+      "dogru": "b",
+      "median_time_s": 20,
+      "ipucu": "Kazanımda geçen anahtar kelimeye dikkat et.",
+      "id": "s08.din.u04.k01.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: DKAB.8.4.1)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Aşağıdakilerden hangisi Kur’an’da anlatılan insanın özelliklerinden biri değildir?",
+      "secenekler": {
+        "a": "Akıl sahibi olması",
+        "b": "Sorumluluk üstlenmesi",
+        "c": "Kanatları olup uçabilmesi"
+      },
+      "dogru": "c",
+      "median_time_s": 25,
+      "ipucu": "İnsanların fiziksel yeteneklerini düşün.",
+      "id": "s08.din.u04.k01.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: DKAB.8.4.1)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.din.u04.k01",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.5-flash-lite",
+  "olusturma": "2026-12-20T01:39:03.378756+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: DKAB.8.4.1)",
+  "video": null
+}

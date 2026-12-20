@@ -9,6 +9,10 @@ import LabRunner from '../labs/LabRunner.jsx'
 import { getLab, getLabMeta, labForTopic } from '../labs/index.js'
 import { subjectVars } from '../theme/subjects.js'
 import SupportChoice from '../components/SupportChoice.jsx'
+import { useAuth } from '../auth/useAuth.js'
+import { speak, stopAll } from '../pretest/audio/audioEngine.js'
+import { pretestService } from '../services/pretestService.js'
+import { PATHS } from '../services/profileSync.js'
 import Chat from './Chat.jsx'
 
 const TYPE_LABEL = {
@@ -22,7 +26,7 @@ const TYPE_LABEL = {
 }
 const elapsedSeconds = (startMs) => Math.round((performance.now() - startMs) / 100) / 10
 
-function buildItems(rec, content, matchedLabMeta = null) {
+function buildItems(rec, content, matchedLabMeta = null, dominant = null) {
   const node = content.node ?? {}
   let pkg = rec.package
   if (!pkg?.length) {
@@ -47,10 +51,16 @@ function buildItems(rec, content, matchedLabMeta = null) {
   if (matchedLabMeta && getLab(matchedLabMeta.id) && !items.some((x) => x.type === 'lab')) {
     items.push({ type: 'lab', labId: matchedLabMeta.id, labMeta: matchedLabMeta })
   }
+  // Görsel öğrenme yolu: deney varsa en başa (önce gör, sonra oku). Geri adım paketinin sırası korunur.
+  if (dominant === 'visual' && !rec.backstep) {
+    const i = items.findIndex((x) => x.type === 'lab')
+    if (i > 0) items.unshift(...items.splice(i, 1))
+  }
   return items
 }
 
-function SummaryCard({ type, content, nodeId, onDerived, onNext, onReward }) {
+function SummaryCard({ type, content, nodeId, onDerived, onNext, onReward, autoSpeak = false }) {
+  const [speaking, setSpeaking] = useState(false)
   const t0 = useRef(0)
   const done = useRef(false)
   const words = (content.ozet ?? '').split(/\s+/).length
@@ -66,7 +76,23 @@ function SummaryCard({ type, content, nodeId, onDerived, onNext, onReward }) {
     }
   }, [nodeId, type, words, onDerived])
 
+  useEffect(() => {
+    if (!autoSpeak || !content.ozet) return undefined
+    const t = setTimeout(() => {
+      setSpeaking(true)
+      speak(content.ozet).then(() => setSpeaking(false))
+    }, 400)
+    return () => { clearTimeout(t); stopAll() }
+  }, [autoSpeak, content.ozet])
+
+  function toggleSpeak() {
+    if (speaking) { stopAll(); setSpeaking(false); return }
+    setSpeaking(true)
+    speak(content.ozet ?? '').then(() => setSpeaking(false))
+  }
+
   async function finish() {
+    stopAll()
     done.current = true
     onReward?.({ xp: 15 })
     try {
@@ -90,6 +116,9 @@ function SummaryCard({ type, content, nodeId, onDerived, onNext, onReward }) {
       <p className="ozet">{content.ozet}</p>
       {content.ozet_kaynak && <p className="muted small">Kaynak: {content.ozet_kaynak}</p>}
       <div className="toolbar">
+        <button className="ghost" onClick={toggleSpeak} aria-pressed={speaking}>
+          {speaking ? '⏹ Sesi durdur' : '🔊 Sesli dinle'}
+        </button>
         <button className="primary big" onClick={finish}>
           Okudum, Devam Et <ArrowRight size={17} />
         </button>
@@ -195,7 +224,7 @@ function QuestionCard({ q, nodeId, onDerived, onNext, onReward, onSparkle }) {
   )
 }
 
-function RecPlayer({ rec, dersId, onDerived, onFinished, onLoaded, onReward }) {
+function RecPlayer({ rec, dersId, onDerived, onFinished, onLoaded, onReward, dominant = null }) {
   const [content, setContent] = useState(null)
   const [waiting, setWaiting] = useState(0)
   const [error, setError] = useState(null)
@@ -236,7 +265,7 @@ function RecPlayer({ rec, dersId, onDerived, onFinished, onLoaded, onReward }) {
     dersId: dersId ?? '',
     nodeLabId: rec.lab_id ?? content.node?.lab_id ?? null,
   })
-  const items = buildItems(rec, content, matchedLabMeta)
+  const items = buildItems(rec, content, matchedLabMeta, dominant)
   const item = items[step]
   const labStepIdx = items.findIndex((x) => x.type === 'lab')
   const labStepMeta = labStepIdx >= 0 ? items[labStepIdx].labMeta : null
@@ -283,6 +312,7 @@ function RecPlayer({ rec, dersId, onDerived, onFinished, onLoaded, onReward }) {
           onDerived={onDerived}
           onDone={next}
           onReward={onReward}
+          autoSpeak={dominant === 'audio'}
         />
       ) : (
         <SummaryCard
@@ -307,6 +337,9 @@ function EndOfItems({ onFinished }) {
 }
 
 export default function Lesson({ session, start, xp = 0, streak = 0, onReward, onBack }) {
+  const { account } = useAuth()
+  const [dominant] = useState(() => (account ? pretestService.latest(account.id)?.dominant ?? null : null))
+  const path = dominant ? PATHS[dominant] : null
   const [rec, setRec] = useState(() => start.rec ?? { node_id: start.node_id, package: null, backstep: false })
   const [loadedName, setLoadedName] = useState(null)
   const [playKey, setPlayKey] = useState(0)
@@ -371,6 +404,11 @@ export default function Lesson({ session, start, xp = 0, streak = 0, onReward, o
             {rec.reason && <small className="muted">{rec.reason}</small>}
           </div>
           {rec.backstep && <span className="pill durum-ornek">Önkoşul Tekrarı</span>}
+          {path ? (
+            <span className="pill" title={`Öğrenme Profili testine göre: ${path.how}`}>Senin için: {path.label}</span>
+          ) : (
+            <span className="pill muted" title="Öğrenme Profili testini çözersen ders sırası sana göre ayarlanır">Kişisel yol için Öğrenme Profili testini çöz</span>
+          )}
           <span className="spacer" />
           <span className="lesson-meta-compact tabular-nums" title="Oturum XP ve seri">
             <StreakBar xp={xp} streak={streak} compact />
@@ -431,6 +469,7 @@ export default function Lesson({ session, start, xp = 0, streak = 0, onReward, o
             onFinished={onFinished}
             onLoaded={onLoaded}
             onReward={onReward}
+            dominant={dominant}
           />
         )}
       </div>

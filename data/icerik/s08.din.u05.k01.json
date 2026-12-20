@@ -1,0 +1,84 @@
+{
+  "ozet": "İslam kültür ve medeniyetinin esasları, bilgiye değer veren, adaleti gözeten ve güzel ahlakı savunan temel değerler üzerine kurulmuştur. Bu medeniyet, farklı kültürlerin birikimini barış içinde harmanlayarak evrensel bir bilim ve sanat anlayışı ortaya koymuştur. Örneğin, İslam medeniyetinde kurulan kütüphaneler ve gözlemevleri, hem dinî ilimlerin hem de fen bilimlerinin birlikte gelişimine ev sahipliği yapmıştır. Sık yapılan bir yanlış ise İslam medeniyetinin sadece dini ilimlerle sınırlı kaldığını düşünmektir; oysa bu medeniyet tıp, matematik, astronomi ve felsefe gibi pek çok alanda dünya mirasına büyük katkılar sunmuştur. Bu zengin miras, geçmişin birikimini bugünün değerleriyle buluşturarak yeni keşiflere ilham vermeye devam etmektedir.",
+  "sorular": [
+    {
+      "soru": "Ahmet, fen bilgisi projesi için İbn Sina'nın tıp alanındaki çalışmalarını incelerken onun hem dini ilimlerde derinleştiğini hem de deneyler yaptığını fark eder. Bu durum İslam medeniyetinin hangi temel özelliği ile doğrudan ilişkilidir?",
+      "secenekler": {
+        "a": "Sadece dini kurallara odaklanması",
+        "b": "İlimler arasında ayrım yapmadan akıl ve nakli birlikte ele alması",
+        "c": "Yalnızca coğrafi keşiflere önem vermesi"
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "İslam medeniyetinde bilim ve din birbirinin rakibi değil, tamamlayıcısıdır.",
+      "id": "s08.din.u05.k01.orta.1",
+      "kaynak": "YZ taslağı (kazanım: DKAB.8.5.1)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir grup öğrenci müze gezisinde İslam medeniyetine ait eserleri incelemiştir. Öğrencilerden biri, 'Buradaki eserlerde hem sanat hem de matematik bir arada kullanılmış.' der. Bu gözlem İslam kültür ve medeniyetinin hangi esasını vurgular?",
+      "secenekler": {
+        "a": "Medeniyetlerin birikimini sentezleyip estetikle buluşturmasını",
+        "b": "Sadece mimari yapıların inşasına odaklanmasını",
+        "c": "Geçmiş kültürlerin tamamen reddedilmesini"
+      },
+      "dogru": "a",
+      "median_time_s": 40,
+      "ipucu": "Farklı alanların uyum içinde birleştirilmesi sentez kavramıyla ilgilidir.",
+      "id": "s08.din.u05.k01.orta.2",
+      "kaynak": "YZ taslağı (kazanım: DKAB.8.5.1)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Tarih dersinde öğretmen, İslam medeniyetinin farklı milletlerin bilginlerini kucakladığını ve onların eserlerini Arapçaya çevirerek geliştirdiklerini anlatmıştır. Bu tutum medeniyetin hangi temel prensibini yansıtır?",
+      "secenekler": {
+        "a": "Evrensel bilgiye açık olmayı ve bilginin ortaklığı fikrini",
+        "b": "Sadece kendi kültürünü koruyup dış dünyaya kapanmayı",
+        "c": "Bilimsel çalışmaları sadece belirli bir şehirle sınırlandırmayı"
+      },
+      "dogru": "a",
+      "median_time_s": 50,
+      "ipucu": "Bilgi insanlığın ortak malıdır ve her medeniyetten katkı alabilir.",
+      "id": "s08.din.u05.k01.orta.3",
+      "kaynak": "YZ taslağı (kazanım: DKAB.8.5.1)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "İslam kültür ve medeniyetinin temel kaynakları arasında aşağıdakilerden hangisi yer alır?",
+      "secenekler": {
+        "a": "Kur'an-ı Kerim ve Sünnet",
+        "b": "Yalnızca fıkra kitapları",
+        "c": "Sadece yabancı romanlar"
+      },
+      "dogru": "a",
+      "median_time_s": 20,
+      "ipucu": "İslam medeniyetinin inşasında temel rehber olan ana kaynakları düşün.",
+      "id": "s08.din.u05.k01.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: DKAB.8.5.1)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Aşağıdakilerden hangisi İslam medeniyetinin gelişmesine katkı sağlayan ortak değerlerden biridir?",
+      "secenekler": {
+        "a": "Bilgiye ve adalete değer vermek",
+        "b": "Çalışmaktan kaçınmak",
+        "c": "Bilimi ve sanatı önemsiz görmek"
+      },
+      "dogru": "a",
+      "median_time_s": 20,
+      "ipucu": "Medeniyetlerin yükselmesinde ilim, adalet ve ahlak en önemli yapı taşlarıdır.",
+      "id": "s08.din.u05.k01.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: DKAB.8.5.1)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.din.u05.k01",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.5-flash-lite",
+  "olusturma": "2026-12-20T01:39:39.711234+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: DKAB.8.5.1)",
+  "video": null
+}

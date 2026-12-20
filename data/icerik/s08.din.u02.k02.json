@@ -1,0 +1,84 @@
+{
+  "ozet": "Sadaka kavramı, sadece maddi yardımlarla sınırlı olmayıp, insanların birbirine gösterdiği her türlü iyilik ve tebessümü kapsayan geniş bir anlam içerir. Dinimizde yardımlaşma ve dayanışma büyük bir önem taşır ve sadaka vermek için zengin olmak gerekmez. Örneğin, okulda arkadaşına ders çalışmasında yardımcı olmak veya sokaktaki bir kediye su vermek de sadaka olarak kabul edilir. Sık yapılan yanlışlardan biri, sadakanın sadece para veya mal vermekle sınırlı olduğunu düşünmektir; oysa güzel bir söz söylemek bile sadakadır. Günlük hayatımızda çevremize karşı güler yüzlü ve anlayışlı olmak, bu güzel ibadeti yerine getirmemizi sağlar. Bu davranışları alışkanlık haline getirmek toplumdaki huzur ve mutluluğu artırır.",
+  "sorular": [
+    {
+      "soru": "Ahmet, okul çıkışında ağır çantasıyla yürümeye çalışan yaşlı komşusunu görünce hemen yanına gitmiş ve çantasını taşımıştır. Ahmet'in bu davranışı aşağıdakilerden hangisiyle en iyi açıklanır?",
+      "secenekler": {
+        "a": "Sadece zekât ibadetiyle",
+        "b": "Sadaka kapsamında değerlendirilen güzel bir davranışla",
+        "c": "Sadece maddi yardım zorunluluğuyla"
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Yardım etmek için para vermek şart değildir.",
+      "id": "s08.din.u02.k02.orta.1",
+      "kaynak": "YZ taslağı (kazanım: DKAB.8.2.2)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Sinif tahtasini silen arkadasina yardim eden ve her sabah sinif arkadaslarina guler yuzle gunaydin diyen Zeynep, bu davranislariyla neyi amaclamis olabilir?",
+      "secenekler": {
+        "a": "Sadece ogretmeninden odul almayi",
+        "b": "Sadaka bilinciyle cevresine iyilik yaymayi",
+        "c": "Sinif baskanligi secimlerini kazanmayi"
+      },
+      "dogru": "b",
+      "median_time_s": 40,
+      "ipucu": "Guler yuz gostermek ve yardim etmek sadaka sayilir.",
+      "id": "s08.din.u02.k02.orta.2",
+      "kaynak": "YZ taslağı (kazanım: DKAB.8.2.2)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Asagidaki durumlardan hangisi sadaka kapsaminda degerlendirilemez?",
+      "secenekler": {
+        "a": "Yoldaki tas parcasini kenara cekmek",
+        "b": "Komsusunun kapisini calip yardim istemek",
+        "c": "Arkadasinin uzuntusunu paylasip ona moral vermek"
+      },
+      "dogru": "b",
+      "median_time_s": 50,
+      "ipucu": "Sadaka baskasina yardim etmektir, yardim istemek degil.",
+      "id": "s08.din.u02.k02.orta.3",
+      "kaynak": "YZ taslağı (kazanım: DKAB.8.2.2)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Dinimizde maddi veya manevi her turlu iyilik ve yardimlasma ne olarak adlandirilir?",
+      "secenekler": {
+        "a": "Sadaka",
+        "b": "Oruc",
+        "c": "Hac"
+      },
+      "dogru": "a",
+      "median_time_s": 20,
+      "ipucu": "Iyilestirici ve yardim edici genel bir kavramdir.",
+      "id": "s08.din.u02.k02.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: DKAB.8.2.2)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Asagidakilerden hangisi sadaka ornegidir?",
+      "secenekler": {
+        "a": "Insanlara guler yuz gostermek",
+        "b": "Kimseyle konusmamak",
+        "c": "Bencil davranmak"
+      },
+      "dogru": "a",
+      "median_time_s": 20,
+      "ipucu": "Guler yuz de bir iyiliktir.",
+      "id": "s08.din.u02.k02.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: DKAB.8.2.2)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.din.u02.k02",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.5-flash-lite",
+  "olusturma": "2026-12-20T01:38:21.419971+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: DKAB.8.2.2)",
+  "video": null
+}

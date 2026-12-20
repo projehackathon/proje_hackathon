@@ -37,6 +37,7 @@ class StudentState:
     w_verbal: float = 0.5
     w_affective: float = 0.5
     profile_mixed: bool = True
+    dominant: str = "dengeli"  # Öğrenme Profili testinin baskın kanalı: visual | audio | verbal | dengeli
     calibration_steps: int = 0
     perf_by_presentation: dict[str, list[bool]] = field(default_factory=lambda: {"visual": [], "verbal": []})
 

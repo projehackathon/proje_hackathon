@@ -1,0 +1,84 @@
+{
+  "ozet": "Kur’an-ı Kerim, Yüce Allah’ın insanlara gönderdiği son ilahi rehberdir ve temel amacı hayatın her alanında doğruyu yanlıştan ayırt etmemizi sağlamaktır. Bu kutsal kitap, bireylerin ahlaki değerleri benimsemesini, adaletli olmasını ve hem dünya hem de ahiret mutluluğunu kazanmasını hedefler. Örneğin, bir arkadaşımızla yaşadığımız anlaşmazlıkta adil ve dürüst davranmamız gerektiğinde Kur’an’ın öğütleri bize yol gösterir. Günlük hayatta sık yapılan bir yanlış ise Kur’an-ı Kerim’in sadece hatim indirmek veya yüzünden okumak için var olduğunu düşünmek, onun anlamını öğrenip hayatımıza rehber edinmeyi ihmal etmektir. Oysa Kur’an, okunup anlaşılmak ve günlük davranışlarımıza yön verilmek için gönderilmiştir. Onu doğru anlamak, ahlaklı ve erdemli bir insan olmamız için en büyük adımdır.",
+  "sorular": [
+    {
+      "soru": "Ahmet, her sabah uyanınca Kur’an-ı Kerim’i sadece sesli bir şekilde okumakta ancak ayetlerin anlamları üzerine hiç düşünmemektedir. Bu durum Kur’an’ın temel gönderiliş amacı ile nasıl çelişir?",
+      "secenekler": {
+        "a": "Sadece Arapça okunması yeterlidir",
+        "b": "Anlaşılıp hayata rehber edinilmesi gerekir",
+        "c": "Sadece ezberlenmek için indirilmiştir"
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Kur’an’ın okunmasının yanında anlaşılması da vurgulanır.",
+      "id": "s08.din.u04.k02.orta.1",
+      "kaynak": "YZ taslağı (kazanım: DKAB.8.4.2)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Okulda projede görev alırken arkadaşlarıyla yardımlaşmak yerine bencilce davranan Zeynep, hangi Kur'ani ilkeyi göz ardı etmektedir?",
+      "secenekler": {
+        "a": "İyilikte yardımlaşma ve paylaşma",
+        "b": "Sadece kendi başarısını düşünme",
+        "c": "Çalışmayı tamamen bırakma"
+      },
+      "dogru": "a",
+      "median_time_s": 40,
+      "ipucu": "Kur'an insanları birlik ve iyiliğe çağırır.",
+      "id": "s08.din.u04.k02.orta.2",
+      "kaynak": "YZ taslağı (kazanım: DKAB.8.4.2)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir markette kasiyerin yanlışlıkla fazladan verdiği para üstünü iade eden Kerem, Kur'an'ın hangi rehberlik alanına uygun davranmıştır?",
+      "secenekler": {
+        "a": "Dürüstlük ve adalet",
+        "b": "Zenginlik elde etme",
+        "c": "Hızlı karar verme"
+      },
+      "dogru": "a",
+      "median_time_s": 35,
+      "ipucu": "Hak etmediği bir şeyi almama erdemidir.",
+      "id": "s08.din.u04.k02.orta.3",
+      "kaynak": "YZ taslağı (kazanım: DKAB.8.4.2)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Kur’an-ı Kerim’in insanlara gönderilmesindeki temel amaç nedir?",
+      "secenekler": {
+        "a": "Onlara doğru yolu göstermek ve rehberlik etmek",
+        "b": "Sadece geçmiş olayları anlatmak",
+        "c": "Farklı dilleri öğretmek"
+      },
+      "dogru": "a",
+      "median_time_s": 20,
+      "ipucu": "İlahi kitapların varlık nedeni kılavuz olmaktır.",
+      "id": "s08.din.u04.k02.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: DKAB.8.4.2)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Aşağıdakilerden hangisi Kur’an-ı Kerim’in ele aldığı temel konulardan biri değildir?",
+      "secenekler": {
+        "a": "İman ve inanç esasları",
+        "b": "Teknoloji ve uzay bilimleri",
+        "c": "Ahlak ve güzel davranışlar"
+      },
+      "dogru": "b",
+      "median_time_s": 25,
+      "ipucu": "Kur'an bir fen bilgisi kitabı değildir.",
+      "id": "s08.din.u04.k02.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: DKAB.8.4.2)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.din.u04.k02",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.5-flash-lite",
+  "olusturma": "2026-12-20T01:39:42.391256+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: DKAB.8.4.2)",
+  "video": null
+}

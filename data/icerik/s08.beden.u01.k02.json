@@ -1,0 +1,84 @@
+{
+  "ozet": "Fiziksel uygunluk, günlük işlerimizi yorulmadan yapabilmemizi ve beklenmeyen durumlara karşı enerjik kalabilmemizi sağlayan vücut kapasitesidir. Bu kavram; kuvvet, dayanıklılık, esneklik ve vücut kompozisyonu gibi temel bileşenlerden oluşur. Örneğin, düzenli olarak ip atlamak veya tempolu yürüyüş yapmak hem kalp dayanıklılığımızı artırır hem de kaslarımızı güçlendirir. Bu süreçte sadece hızlı koşmaya odaklanıp esneme hareketlerini atlamak sık yapılan bir yanlıştır. Esneme yapmamak kasların sertleşmesine ve sakatlıklara yol açabilir. Sağlıklı bir yaşam için fiziksel aktiviteleri çeşitlendirmek ve vücudun tüm ihtiyaçlarını karşılamak gerekir. Böylece hem derslerde daha başarılı oluruz hem de gün boyu zinde kalırız.",
+  "sorular": [
+    {
+      "soru": "Zeynep, basketbol antrenmanlarında çabuk yorulduğunu fark etmiş ve fiziksel uygunluğunu geliştirmek istemiştir. Hangi haftalık plan Zeynep'in hem dayanıklılığını hem de esnekliğini geliştirmesine en uygun olur?",
+      "secenekler": {
+        "a": "Sadece ağır halter çalışmak ve esneme yapmamak",
+        "b": "Haftada üç gün tempolu koşu yapmak ve her gün antrenman sonu esneme hareketleri eklemek",
+        "c": "Sadece televizyon izlerken ayak bileklerini hareket ettirmek"
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Farklı fiziksel uygunluk bileşenlerini dengeli içeren seçenek doğrudur.",
+      "id": "s08.beden.u01.k02.orta.1",
+      "kaynak": "YZ taslağı (kazanım: BES.8.1.2)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Kerem okul bahçesinde arkadaşlarıyla futbol oynarken kısa sürede nefes nefese kalmakta ve bacaklarına kramp girmektedir. Kerem'in bu durumu çözmek için günlük rutinine hangisini eklemesi en doğrudur?",
+      "secenekler": {
+        "a": "Sadece su tüketimini artırmak ve sporu bırakmak",
+        "b": "Düzenli kardiyo çalışmaları ve yeterli su ile dengeli beslenme",
+        "c": "Sadece hızlı yemek yemek"
+      },
+      "dogru": "b",
+      "median_time_s": 40,
+      "ipucu": "Nefes nefese kalma dayanıklılık eksikliğini gösterir.",
+      "id": "s08.beden.u01.k02.orta.2",
+      "kaynak": "YZ taslağı (kazanım: BES.8.1.2)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Beden eğitimi dersinde öğretmen, öğrencilerden fiziksel uygunluk karnesi hazırlamalarını istemiştir. Elif, kuvvet ve esneklik testlerinde düşük puan almıştır. Elif hangi iki çalışmayı aynı anda yaparsa eksiklerini en iyi şekilde kapatır?",
+      "secenekler": {
+        "a": "Hafif ağırlık çalışmaları ve düzenli jimnastik esneme egzersizleri",
+        "b": "Sadece uzun süreli bilgisayar oyunu oynamak",
+        "c": "Sadece uyumak"
+      },
+      "dogru": "a",
+      "median_time_s": 35,
+      "ipucu": "Kuvvet ve esneklik için uygun iki farklı egzersiz türünü arayın.",
+      "id": "s08.beden.u01.k02.orta.3",
+      "kaynak": "YZ taslağı (kazanım: BES.8.1.2)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Aşağıdakilerden hangisi fiziksel uygunluğun temel bileşenlerinden biridir?",
+      "secenekler": {
+        "a": "Esneklik",
+        "b": "Televizyon izlemek",
+        "c": "Kitap okumak"
+      },
+      "dogru": "a",
+      "median_time_s": 20,
+      "ipucu": "Vücudun esnek olması fiziksel uygunlukla ilgilidir.",
+      "id": "s08.beden.u01.k02.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: BES.8.1.2)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Fiziksel uygunluğu geliştirmek için aşağıdakilerden hangisinin yapılması doğrudur?",
+      "secenekler": {
+        "a": "Sürekli hareketsiz oturmak",
+        "b": "Düzenli egzersiz yapmak",
+        "c": "Hiç su içmemek"
+      },
+      "dogru": "b",
+      "median_time_s": 15,
+      "ipucu": "Aktif olmak fiziksel uygunluğu artırır.",
+      "id": "s08.beden.u01.k02.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: BES.8.1.2)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.beden.u01.k02",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.5-flash-lite",
+  "olusturma": "2026-12-20T01:36:54.877749+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: BES.8.1.2)",
+  "video": null
+}

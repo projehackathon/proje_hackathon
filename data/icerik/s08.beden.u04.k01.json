@@ -1,0 +1,84 @@
+{
+  "ozet": "Spor organizasyonları, belirli kurallar ve planlar çerçevesinde gerçekleştirilen, katılımcıların ve izleyicilerin bir araya geldiği sportif etkinlikler bütünüdür. Bu organizasyonlar okul şenlikleri, turnuvalar veya yerel ligler şeklinde düzenlenebilir; örneğin, okulumuzda her bahar dönemi düzenlenen geleneksel futbol turnuvası kapsamlı bir spor organizasyonudur. Sık yapılan yanlışlardan biri, bu tür etkinliklerin sadece maç yapmaktan ibaret olduğunu düşünmektir; halbuki kayıt süreçleri, hakem yönetimi, malzeme temini ve ödül töreni gibi birçok aşama bu organizasyonun başarısında kritik rol oynar. Bu nedenle başarılı bir organizasyon için detaylı bir planlama ve görev dağılımı şarttır.",
+  "sorular": [
+    {
+      "soru": "Okulunda geleneksel bir bahar turnuvası düzenlemek isteyen Zeynep, turnuvanın ilk adımı olarak sınıf temsilcilerinden takımların isimlerini toplamış ve maç takvimini hazırlamıştır. Zeynep'in bu çalışmaları spor organizasyonunun hangi aşamasına örnektir?",
+      "secenekler": {
+        "a": "Planlama ve hazırlık",
+        "b": "Müsabaka ve ödüllendirme",
+        "c": "Temizlik ve kapanış"
+      },
+      "dogru": "a",
+      "median_time_s": 35,
+      "ipucu": "Maçlar başlamadan önce yapılan liste ve takvim oluşturma çalışmalarını düşün.",
+      "id": "s08.beden.u04.k01.orta.1",
+      "kaynak": "YZ taslağı (kazanım: BES.8.4.1)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir okul basketbol turnuvası final maçında, skor tablosunun bozulması nedeniyle maç geç başlamış ve izleyiciler tribünde sıkılmıştır. Bu durum spor organizasyonlarında hangi unsura dikkat edilmesi gerektiğini gösterir?",
+      "secenekler": {
+        "a": "Sadece sporcuların yeteneğine",
+        "b": "Teknik aksaklıklar ve zaman yönetimine",
+        "c": "Hava durumunun sürekli güneşli olmasına"
+      },
+      "dogru": "b",
+      "median_time_s": 40,
+      "ipucu": "Maçın gecikmesine sebep olan teknik arızaya odaklan.",
+      "id": "s08.beden.u04.k01.orta.2",
+      "kaynak": "YZ taslağı (kazanım: BES.8.4.1)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Belediyenin düzenlediği yaz spor şenliğinde görev alan Ahmet, etkinlik gününden önce spor salonunun ışıklandırmasını kontrol etmiş ve seyirciler için yönlendirme levhaları asmıştır. Ahmet'in yaptığı bu hazırlıklar organizasyonun kalitesini nasıl etkiler?",
+      "secenekler": {
+        "a": "Etkinliğin düzenli ve sorunsuz geçmesini sağlar",
+        "b": "Sadece sporcuların yorulmasına neden olur",
+        "c": "Maçların süresini kısaltır"
+      },
+      "dogru": "a",
+      "median_time_s": 30,
+      "ipucu": "Seyirciler ve sporcular için önceden yapılan hazırlıkların amacını düşün.",
+      "id": "s08.beden.u04.k01.orta.3",
+      "kaynak": "YZ taslağı (kazanım: BES.8.4.1)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Aşağıdakilerden hangisi bir okulda yapılabilecek spor organizasyonuna örnektir?",
+      "secenekler": {
+        "a": "Matematik sınavı çözmek",
+        "b": "Bahar şenliği futbol turnuvası",
+        "c": "Resim sergisi gezmek"
+      },
+      "dogru": "b",
+      "median_time_s": 15,
+      "ipucu": "Spor ile ilgili olan seçeneği bulmalısın.",
+      "id": "s08.beden.u04.k01.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: BES.8.4.1)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Spor şenlikleri ve turnuvalar düzenlenirken katılımcıların güvenliğini sağlamak için ilk olarak ne yapılmalıdır?",
+      "secenekler": {
+        "a": "Gerekli güvenlik ve sağlık önlemleri alınmalıdır",
+        "b": "Sadece müzik seçilmelidir",
+        "c": "Seyirci sayısı görmezden gelinmelidir"
+      },
+      "dogru": "a",
+      "median_time_s": 20,
+      "ipucu": "Her etkinlikte en önemli şey sağlığımız ve güvenliğimizdir.",
+      "id": "s08.beden.u04.k01.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: BES.8.4.1)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.beden.u04.k01",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.5-flash-lite",
+  "olusturma": "2026-12-20T01:37:50.651214+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: BES.8.4.1)",
+  "video": null
+}

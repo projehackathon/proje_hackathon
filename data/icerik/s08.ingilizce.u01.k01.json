@@ -1,0 +1,84 @@
+{
+  "ozet": "Okul hayati ve egitim unitesinde dinleme oncesi hazirlikcalismalari, okul etkinlikleri ve kutlamalarin konusulmasini kapsar. Okul etkinlikleri, ogrencilerin sosyal becerilerini gelistirmesi icin duzenlenen spor, muzik ve tiyatro gibi faaliyetleri ifade eder. Ornegin, okul bahcesinde yapilacak bir bahar senligi veya muzik kulubunun konseri dinleme metni icin harika birer on hazirlik konusudur. Bu konuda yapilan sik bir yanlis, dinleme metnini hic incelemeden ve gorsellere bakmadan dogrudan metni anlamaya calismaktir. Oysa dinleme oncesi basliklara ve resimlere goz atmak anlamayi buyuk olcude kolaylastirir. Milli gunler ve cevre gelistirme projeleri de bu unitenin diger onemli dinleme konularindandir. Ogrenciler bu etkinlikler sayesinde hem dil ogrenir hem de sosyal hayata aktif olarak katilir.",
+  "sorular": [
+    {
+      "soru": "Ayse ve arkadaslari gelecek hafta okulda yapilacak muzik ve tiyatro gosterileri icin bir dinleme etkinligi yapacaktir. Dinleme oncesi hazirlik asamasi icin hangisini yapmalidirlar?",
+      "secenekler": {
+        "a": "Gorsellere bakip konusmanin konusunu tahmin etmek",
+        "b": "Metni hic dinlemeden dogrudan soruları cevaplamak",
+        "c": "Sadece yabanci kelimeleri ezberlemek"
+      },
+      "dogru": "a",
+      "median_time_s": 45,
+      "ipucu": "Dinleme oncesi gorselleri incelemek konuyu tahmin etmeyi saglar.",
+      "id": "s08.ingilizce.u01.k01.orta.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.1.L1)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir okul dergisinde 'National Days and Celebrations' basligi altinda bir dinleme parcasi vardir. Bu parcanin iceriginde hangi konunun gecmesi beklenmez?",
+      "secenekler": {
+        "a": "Milli bayram kutlamalari",
+        "b": "Okul bahcesine fidan dikme",
+        "c": "Sinif ici matematik sinavi sonuclari"
+      },
+      "dogru": "c",
+      "median_time_s": 40,
+      "ipucu": "Milli gunler ve kutlamalar basligi ders basarisiyle degil, kutlama etkinlikleriyle ilgilidir.",
+      "id": "s08.ingilizce.u01.k01.orta.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.1.L1)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Ogretmen, ogrencilerine okul etkinlikleri hakkindaki dinleme metnini dinletmeden once onlara spor ve drama kulubu gorselleri gosteriyor. Bu calismanin temel amaci nedir?",
+      "secenekler": {
+        "a": "Ogrencilerin dinleme metnine hazir olmasini saglamak",
+        "b": "Ogrencilere sinav notu vermek",
+        "c": "Yeni kelimeleri sozlukten buldurmak"
+      },
+      "dogru": "a",
+      "median_time_s": 50,
+      "ipucu": "Dinleme oncesi calismalarin amaci ogrencinin dikkatini konuya cekmektir.",
+      "id": "s08.ingilizce.u01.k01.orta.3",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.1.L1)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Asagidakilerden hangisi 'school events' yani okul etkinlikleri kapsaminda yer alir?",
+      "secenekler": {
+        "a": "Matematik problemi cozmek",
+        "b": "Okulda tiyatro gosterisi duzenlemek",
+        "c": "Ev odevini kontrol etmek"
+      },
+      "dogru": "b",
+      "median_time_s": 25,
+      "ipucu": "Tiyatro sosyal bir okul etkinligidir.",
+      "id": "s08.ingilizce.u01.k01.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.1.L1)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Ingilizce dersinde 'sports and music' kelimeleri gectiginde asagidaki alanlardan hangisi akla gelmelidir?",
+      "secenekler": {
+        "a": "Okul etkinlikleri ve kutlamalar",
+        "b": "Yemek tarifi hazirlama",
+        "c": "Hava durumu raporu"
+      },
+      "dogru": "a",
+      "median_time_s": 20,
+      "ipucu": "Spor ve muzik okul etkinliklerinin bir parcasidir.",
+      "id": "s08.ingilizce.u01.k01.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.1.L1)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.ingilizce.u01.k01",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.5-flash-lite",
+  "olusturma": "2026-12-20T01:40:44.107669+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: ENG.8.1.L1)",
+  "video": null
+}

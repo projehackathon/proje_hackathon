@@ -1,0 +1,84 @@
+{
+  "ozet": "Secilen spor bransina iliskin hareket becerilerini sergileyebilme, bir spor dalinda ogrenilen teknikleri kurallara uygun ve dengeli bir sekilde uygulayabilme yetenegidir. Temel amac, sporcunun antrenmanlarda kazandigi fiziksel becerileri oyun veya musabaka ortamina basariyla aktarabilmesidir. Ornegin basketbol bransinda, oyuncunun topu kontrol ederek hizli kosmasi, dogru zamanda pas vermesi ve potaya isabetli sut atmasi bu becerilerin basarili bir gostergesidir. SIK yapilan yanlislardan biri, hizli hareket etmeye calisirken temel durus ve teknik kurallari tamamen unutmaktir. Oysa basarili bir hareket sergilemek icin once dogru teknik, ardindan hiz ve guc gelmelidir. Ogrenciler duzenli calisma yaparak bu becerileri gelistirebilir ve spor aktivitelerinden daha cok keyif alabilirler.",
+  "sorular": [
+    {
+      "soru": "Basketbol oynayan Deniz, hizli hucum sirasinda topu kontrol edememis ve adim kurali hatasi yapmistir. Deniz bu durumda hareket becerisini gelistirmek icin oncelikle ne yapmalidir?",
+      "secenekler": {
+        "a": "Hizini hic dusurmeden surekli sut denemeleri yapmalidir",
+        "b": "Top kontrolu ve temel adim calismalarina agirlik vermelidir",
+        "c": "Sadece mac sirasinda teknik ogrenmeye calismalidir"
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Temel teknik hatalarini duzeltmek icin once temel calismalara odaklanilmalidir.",
+      "id": "s08.beden.u02.k01.orta.1",
+      "kaynak": "YZ taslağı (kazanım: BES.8.2.1)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Voleybol macinda topu karsilamaya calisan Ayse, kollarini cok erken germis ve topuistedigi yere gonderememistir. Bu hatanin temel sebebi asagidakilerden hangisidir?",
+      "secenekler": {
+        "a": "Zamanlama ve pozisyon alma becerisinin eksikligi",
+        "b": "Yeterince hizli kosamamasi",
+        "c": "Topun cok hafif olmasi"
+      },
+      "dogru": "a",
+      "median_time_s": 50,
+      "ipucu": "Topla bulusma ani ve zamanlama voleybolda basariyi belirler.",
+      "id": "s08.beden.u02.k01.orta.2",
+      "kaynak": "YZ taslağı (kazanım: BES.8.2.1)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Futbol antrenmaninda pas calisan Mert, her pasinda topun cok yukari gitmesine neden olmaktadir. Mert bu sorunu cozmek icin vurus tekniginde neyi degistirmelidir?",
+      "secenekler": {
+        "a": "Ayak ici ile vurup vucut agirligini one vermelidir",
+        "b": "Sadece topun alt kismina cok sert vurmalidir",
+        "c": "Ayak ucunu yukari kaldirarak vurmamlidir"
+      },
+      "dogru": "a",
+      "median_time_s": 40,
+      "ipucu": "Alcak ve kontrollu paslar icin ayak ici kullanilir.",
+      "id": "s08.beden.u02.k01.orta.3",
+      "kaynak": "YZ taslağı (kazanım: BES.8.2.1)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Sehsi becerileri bir spor dalinda kurallara uygun sergilemeye ne ad verilir?",
+      "secenekler": {
+        "a": "Hareket becerisini sergileyebilme",
+        "b": "Sadece dinlenme",
+        "c": "Teorik sinav"
+      },
+      "dogru": "a",
+      "median_time_s": 20,
+      "ipucu": "Kazanimin basligi ile aynidir.",
+      "id": "s08.beden.u02.k01.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: BES.8.2.1)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Sporda hareket becerisi sergilenirken asagidakilerden hangisi onemlidir?",
+      "secenekler": {
+        "a": "Kurallara ve tekniklere uygun hareket etmek",
+        "b": "Kurallari hiçe saymak",
+        "c": "Hic calismamak"
+      },
+      "dogru": "a",
+      "median_time_s": 25,
+      "ipucu": "Dogru teknik basariyi getirir.",
+      "id": "s08.beden.u02.k01.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: BES.8.2.1)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.beden.u02.k01",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.5-flash-lite",
+  "olusturma": "2026-12-20T01:36:59.371090+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: BES.8.2.1)",
+  "video": null
+}

@@ -1,0 +1,84 @@
+{
+  "ozet": "Maun suresi, Kur'an-ı Kerim'in 107. suresidir ve kelime anlamı olarak yardım, zekat veya ev eşyası demektir. Bu sure, insanlara yardımlaşmanın önemini hatırlatır ve bencilliğin yanlış olduğunu vurgular. Temel kavram olarak bu sure, ibadetlerini sadece gösteriş için yapan ve yoksula yardım etmeyen kişileri eleştirir. Örneğin, okulda düzenlenen bir yardım kampanyasında sırf arkadaşlarımız bizi övsün diye bağış yapmak yerine, içtenlikle ve kimseyi incitmeden paylaşımda bulunmamız Maun suresinin ruhuna uygundur. Sık yapılan bir yanlış ise, sadece dini ibadetleri yerine getirmenin yeterli olduğunu düşünüp çevremizdeki yardıma muhtaç insanları görmezden gelmektir. Oysa gerçek inanç, ibadetlerin yanı sıra yetimi gözetmeyi ve yoksulu doyurmayı da gerektirir. Maun suresi, iman ile güzel ahlakın ve yardımlaşmanın ayrılmaz bir bütün olduğunu bizlere öğretir.",
+  "sorular": [
+    {
+      "soru": "Ahmet, mahalledeki çocuklara hep yardım eder, onları çok sever. Ancak bir gün okulda zengin arkadaşlarına hava atmak için \"Ben bugün yoksullara çok para bağışladım\" diye böbürlenir. Maun suresi bağlamında Ahmet'in bu davranışı hakkında ne söylenebilir?",
+      "secenekler": {
+        "a": "İyiliklerini herkese duyurduğu için doğru bir davranış sergilemiştir.",
+        "b": "Gösteriş amacıyla hareket ettiği için Maun suresinde eleştirilen tutuma örnek olmuştur.",
+        "c": "Yoksullara yardım ettiği için surenin övdüğü davranışları tam anlamıyla yapmıştır."
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Surenin gösteriş yapan (riya) insanları eleştiren kısmını hatırlayın.",
+      "id": "s08.din.u02.k04.orta.1",
+      "kaynak": "YZ taslağı (kazanım: DKAB.8.2.4)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir grup öğrenci, okul kütüphanesindeki kitapları arkadaşlarından saklamakta ve kimseyle paylaşmamaktadır. Maun suresindeki 'maun' kelimesinin ev eşyası veya yardımlaşma anlamı düşünüldüğünde, bu öğrencilerin tutumu hangi kavramla çelişir?",
+      "secenekler": {
+        "a": "Paylaşma ve yardımlaşma",
+        "b": "Bencillik ve yalnızlaşma",
+        "c": "Tasarruf yapma"
+      },
+      "dogru": "a",
+      "median_time_s": 40,
+      "ipucu": "Maun suresi, küçük iyiliklerin ve eşyaların bile paylaşılmasını teşvik eder.",
+      "id": "s08.din.u02.k04.orta.2",
+      "kaynak": "YZ taslağı (kazanım: DKAB.8.2.4)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Aşağıdakilerden hangisi Maun suresinin ana fikirlerinden biri olamaz?",
+      "secenekler": {
+        "a": "İbadetleri sadece insanlar görsün diye yapmak",
+        "b": "Yoksullara ve yetimlere merhametle yaklaşmak",
+        "c": "Yapılan iyilikleri içtenlikle ve sadece Allah rızası için yapmak"
+      },
+      "dogru": "a",
+      "median_time_s": 35,
+      "ipucu": "Sure gösterişi övmez, aksine eleştirir.",
+      "id": "s08.din.u02.k04.orta.3",
+      "kaynak": "YZ taslağı (kazanım: DKAB.8.2.4)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Maun suresi Kur'an-ı Kerim'in kaçıncı suresidir?",
+      "secenekler": {
+        "a": "100.",
+        "b": "107.",
+        "c": "114."
+      },
+      "dogru": "b",
+      "median_time_s": 20,
+      "ipucu": "Özet metninin ilk cümlesine bakın.",
+      "id": "s08.din.u02.k04.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: DKAB.8.2.4)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Maun suresinde aşağıdakilerden hangisi eleştirilen tutumlar arasında yer alır?",
+      "secenekler": {
+        "a": "Yoksulu doyurmaya teşvik etmemek",
+        "b": "Kitap okumak",
+        "c": "Arkadaşlarla oyun oynamak"
+      },
+      "dogru": "a",
+      "median_time_s": 25,
+      "ipucu": "Sure, yardıma engel olan veya yoksulu önemsemeyen kişilerden bahseder.",
+      "id": "s08.din.u02.k04.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: DKAB.8.2.4)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.din.u02.k04",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.5-flash-lite",
+  "olusturma": "2026-12-20T01:38:30.494927+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: DKAB.8.2.4)",
+  "video": null
+}

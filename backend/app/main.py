@@ -208,7 +208,7 @@ def student(student_id: str) -> dict:
         "mastery": dict(st.mastery),  # yalnızca dokunulan konular; diğerleri 0.5 sayılır
         "emotion": {"label": st.emotion_label, "confidence": st.emotion_conf},
         "profile": {"w_visual": st.w_visual, "w_verbal": st.w_verbal, "w_affective": st.w_affective,
-                    "mixed": st.profile_mixed},
+                    "mixed": st.profile_mixed, "dominant": st.dominant},
     }
 
 

@@ -1,0 +1,84 @@
+{
+  "ozet": "Adil oyun anlayışı, spor yaparken kurallara uymak, rakibe ve hakeme saygı duymak demektir. Bu kavram, oyunun ruhunu korumak ve herkesin eşit şartlarda yarışmasını sağlamak için temel bir kuraldır. Örneğin, basketbol maçında topu rakibinden dışarı çıkaran bir oyuncunun bunu hakeme dürüstçe söylemesi adil oyunun en güzel göstergesidir. Sık yapılan yanlışlardan biri ise, kazanmak için kuralları esnetmenin ya da hakem görmediğinde hile yapmanın mubah olduğunu düşünmektir. Oysa sporun asıl amacı dostluk ve dürüstlüktür. Adil oyun, sadece kazanmakla değil, nasıl mücadele ettiğimizle ölçülür. Bu anlayışı benimseyen sporcular, hem takım arkadaşları hem de rakipleri tarafından her zaman takdir edilirler. Unutulmamalıdır ki en güzel galibiyet, dürüstçe kazanılan zaferdir.",
+  "sorular": [
+    {
+      "soru": "Bir futbol maçında kaleciyle karşı karşıya kalan Kerem, topu kontrol etmeye çalışırken rakibine çarparak dışarı çıkmıştır. Hakem korner kararı vermiştir. Kerem'in, hakeme topun kendisinden çıktığını söylemesi hangi kavramla doğrudan ilişkilidir?",
+      "secenekler": {
+        "a": "Bireysel başarı",
+        "b": "Adil oyun anlayışı",
+        "c": "Taktiksel zeka"
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Kurallara bağlı kalarak dürüst davranmayı düşün.",
+      "id": "s08.beden.u02.k04.orta.1",
+      "kaynak": "YZ taslağı (kazanım: kod yok)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Voleybol okul takımında oynayan Deniz, antrenmanda rakip takım oyuncusunun sakatlandığını görünce oyunu durdurmuş ve yardım etmiştir. Bu davranış hakkında aşağıdakilerden hangisi söylenebilir?",
+      "secenekler": {
+        "a": "Sadece kazanmaya odaklanmıştır",
+        "b": "Rakibe ve oyuna saygı göstermiştir",
+        "c": "Oyunun temposunu düşürmüştür"
+      },
+      "dogru": "b",
+      "median_time_s": 40,
+      "ipucu": "Rakibin sağlığı her şeyden önce gelir.",
+      "id": "s08.beden.u02.k04.orta.2",
+      "kaynak": "YZ taslağı (kazanım: kod yok)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Hentbol maçında hakemin düdüğünü duymayan bir oyuncu oyuna devam etmek istemiştir ancak takım kaptanı Efe, kural gereği durmaları gerektiğini söyleyerek arkadaşını uyarmıştır. Efe'nin bu tutumu sporda neyi gösterir?",
+      "secenekler": {
+        "a": "Kaptanlık sorumluluğunu ve adil oyunu",
+        "b": "Hakemin kararını beğenmediğini",
+        "c": "Maçı kaybetme korkusunu"
+      },
+      "dogru": "b",
+      "median_time_s": 50,
+      "ipucu": "Takım arkadaşının doğru yönlendirmesine odaklan.",
+      "id": "s08.beden.u02.k04.orta.3",
+      "kaynak": "YZ taslağı (kazanım: kod yok)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Spor müsabakalarında kurallara uymak ve rakiplere saygılı davranmak hangi anlama gelir?",
+      "secenekler": {
+        "a": "Adil oyun",
+        "b": "Hızlı koşmak",
+        "c": "Sert savunma"
+      },
+      "dogru": "a",
+      "median_time_s": 20,
+      "ipucu": "Metnimizin ana konusuna bak.",
+      "id": "s08.beden.u02.k04.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: kod yok)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Hangisi sporcunun dürüst ve saygılı davranışlarından biridir?",
+      "secenekler": {
+        "a": "Rakiple dalga geçmek",
+        "b": "Maç sonunda rakiple tokalaşmak",
+        "c": "Hakeme itiraz etmek"
+      },
+      "dogru": "b",
+      "median_time_s": 25,
+      "ipucu": "Maç bitiminde dostluk nasıl gösterilir?",
+      "id": "s08.beden.u02.k04.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: kod yok)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.beden.u02.k04",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.5-flash-lite",
+  "olusturma": "2026-12-20T01:37:12.872419+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: kod yok)",
+  "video": null
+}

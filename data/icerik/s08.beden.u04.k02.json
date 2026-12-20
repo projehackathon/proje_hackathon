@@ -1,0 +1,84 @@
+{
+  "ozet": "Spor şenliği, öğrencilerin okul içinde birlikte eğlenmesi, hareket etmesi ve takım ruhunu geliştirmesi için düzenlenen harika bir etkinliktir. Bu tür organizasyonlarda başarılı bir sonuç alabilmek için her bireyin üstüne düşen görevi eksiksiz yerine getirmesi gerekir. Organizasyondaki sorumluluğuna uygun hareket edebilme kavramı, verilen bir görevi zamanında, özenle ve kurallara uygun şekilde yapmak demektir. Örneğin, okul turnuvasında maç saatinden önce sahayı hazırlamakla görevli bir öğrencinin, arkadaşlarıyla iş birliği yaparak malzemeleri eksiksiz yerleştirmesi bu duruma örnek oluşturur. Sık yapılan yanlışlardan biri, kişisel sorumlulukları önemsiz görerek başkalarının bu işi yapmasını beklemek veya görev saatine geç kalmaktır. Oysa sorumluluk bilinci, takımın başarısının temel taşıdır ve herkesin kurallara uymasını gerektirir.",
+  "sorular": [
+    {
+      "soru": "Okul basketbol turnuvasında görevli olan Kerem, maçların zamanında başlayabilmesi için skor tabelasını ayarlamakla sorumludur. Ancak Kerem maç saatinde arkadaşlarıyla sohbet etmeyi tercih etmiş ve maç gecikmiştir. Kerem'in bu davranışı hakkında aşağıdakilerden hangisi söylenebilir?",
+      "secenekler": {
+        "a": "Organizasyondaki sorumluluğuna uygun hareket etmiştir.",
+        "b": "Görevini ihmal ederek şenliğin akışını olumsuz etkilemiştir.",
+        "c": "Takım çalışmasına en uygun davranışı sergilemiştir."
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Kerem'in zamanında yapması gereken işi yapmadığını ve bunun sonucu düşünün.",
+      "id": "s08.beden.u04.k02.orta.1",
+      "kaynak": "YZ taslağı (kazanım: BES.8.4.2)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Geleneksel bahar şenliği yürüyüşünde en önde okul flamasını taşımakla görevlendirilen Ayşe, yürüyüş sırasında sıradan kopmuş ve kendi grubunu yalnız bırakmıştır. Ayşe'nin bu tutumu organizasyon için ne tür bir sorun yaratmıştır?",
+      "secenekler": {
+        "a": "Grubun düzenini bozarak sorumluluk bilincinden uzaklaşmıştır.",
+        "b": "Yürüyüşün daha hızlı bitmesini sağlamıştır.",
+        "c": "Kendi görevini başarıyla tamamlamıştır."
+      },
+      "dogru": "a",
+      "median_time_s": 40,
+      "ipucu": "Gruptan kopmak ve görevi aksatmak birlik duygusunu nasıl etkiler?",
+      "id": "s08.beden.u04.k02.orta.2",
+      "kaynak": "YZ taslağı (kazanım: BES.8.4.2)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Voleybol turnuvası final maçında hakem masasında puanları kaydetmekle görevli Deniz, skor karışıklığı olmasın diye tüm maçı dikkatle izlemiş ve kurallara tam uymuştur. Bu durum spor şenliği organizasyonuna nasıl katkı sağlamıştır?",
+      "secenekler": {
+        "a": "Maçın adil ve düzenli bir şekilde tamamlanmasını sağlamıştır.",
+        "b": "Maçın süresinin uzamasına neden olmuştur.",
+        "c": "Sadece kendi eğlenmesine odaklanmıştır."
+      },
+      "dogru": "a",
+      "median_time_s": 35,
+      "ipucu": "Dikkatli ve kuralına uygun görev yapmanın adalet üzerindeki etkisine bakın.",
+      "id": "s08.beden.u04.k02.orta.3",
+      "kaynak": "YZ taslağı (kazanım: BES.8.4.2)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Spor şenliğinde üstlendiğimiz görevi eksiksiz ve zamanında yerine getirmeye ne ad verilir?",
+      "secenekler": {
+        "a": "Sorumluluk bilinci",
+        "b": "Bireysel yarışma",
+        "c": "Rastgele hareket etme"
+      },
+      "dogru": "a",
+      "median_time_s": 20,
+      "ipucu": "Metinde geçen temel kavramı hatırlayınız.",
+      "id": "s08.beden.u04.k02.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: BES.8.4.2)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Okul spor şenliğinde görevli bir öğrencinin aşağıdakilerden hangisini yapması sorumluluğuna uygun hareket ettiğini gösterir?",
+      "secenekler": {
+        "a": "Verilen görevi zamanında ve özenle yapmak",
+        "b": "Görev saatinde okuldan kaçmak",
+        "c": "Arkadaşlarıyla kavga etmek"
+      },
+      "dogru": "a",
+      "median_time_s": 20,
+      "ipucu": "Olumlu ve doğru davranışı seçiniz.",
+      "id": "s08.beden.u04.k02.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: BES.8.4.2)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.beden.u04.k02",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.5-flash-lite",
+  "olusturma": "2026-12-20T01:37:55.185891+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: BES.8.4.2)",
+  "video": null
+}

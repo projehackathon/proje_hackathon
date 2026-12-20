@@ -1,0 +1,84 @@
+{
+  "ozet": "Fotoroman, hikayelerin fotoğraflar ve konuşma balonları aracılığıyla anlatıldığı yaratıcı bir görsel sanat türüdür. Bu anlatımda temel kavram, figür yani insan veya karakter ile mekân yani arka plan arasındaki görsel uyumdur; örneğin parkta bankta oturan bir öğrenci çizimi veya fotoğrafı figür-mekân ilişkisini net bir şekilde gösterir. Fotoroman oluştururken en sık yapılan yanlış, karakterleri arka plandaki detayları ve derinliği hesaba katmadan çok büyük ya da çok küçük yerleştirmektir. Öğrenciler bu süreçte kareleri planlarken hem hikayenin akışına dikkat etmeli hem de kameraların açılarını doğru seçmelidir. Böylece hem mekânın özellikleri anlaşılır hem de karakterin duygusu izleyiciye kolayca geçebilir. Görsel kompozisyonda dengeyi sağlamak için arka plan ve ön plandaki nesnelerin birbiriyle uyumlu olması gerekir.",
+  "sorular": [
+    {
+      "soru": "Okul bahçesinde geçen bir fotoroman sahnesi tasarlayan Ece, ana karakteri arka plandaki okul binasından çok daha büyük çizmiştir ve bu yüzden binanın görünmesi imkansız hale gelmiştir. Bu durumda Ece'nin yaptığı en temel hata nedir?",
+      "secenekler": {
+        "a": "Figür ve mekân arasındaki ölçek ve oran dengesini bozmuştur",
+        "b": "Konuşma balonlarını yanlış yere yerleştirmiştir",
+        "c": "Fotoğrafın renk tonlarını hatalı seçmiştir"
+      },
+      "dogru": "a",
+      "median_time_s": 45,
+      "ipucu": "Karakter ile arka planın büyüklük ilişkisini düşünün.",
+      "id": "s08.gorsel_sanatlar.u04.k01.orta.1",
+      "kaynak": "YZ taslağı (kazanım: GS.8.4.1)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir fotoroman karesinde kütüphanede araştırma yapan bir öğrenciyi anlatmak isteyen Can, karakteri boş ve renksiz bir duvara çok yakın yerleştirmiştir. Mekân algısının zayıf olduğunu fark eden Can, fotoromanı geliştirmek için aşağıdakilerden hangisini yapmalıdır?",
+      "secenekler": {
+        "a": "Karakterin kıyafet rengini değiştirmelidir",
+        "b": "Arka plana kitaplıklar ve raflar ekleyerek mekân ilişkisini güçlendirmelidir",
+        "c": "Konuşma balonlarının yazı tipini değiştirmelidir"
+      },
+      "dogru": "b",
+      "median_time_s": 50,
+      "ipucu": "Mekânı ve ortamı belirginleştiren detaylara odaklanın.",
+      "id": "s08.gorsel_sanatlar.u04.k01.orta.2",
+      "kaynak": "YZ taslağı (kazanım: GS.8.4.1)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Zeynep, markette alışveriş yapan birini anlatan üç karelik bir fotoroman hazırlar. İlk karede market reyonları görülürken, ikinci ve üçüncü karelerde sadece karakterin yüzüne çok yaklaşılmış ve arka plan tamamen kaybolmuştur. Bu durum fotoromanın ana kuralı açısından nasıl değerlendirilmelidir?",
+      "secenekler": {
+        "a": "Figür ile mekân bağı koparıldığı için fotoroman dili zayıflamıştır",
+        "b": "Hikaye anlatımı daha başarılı hale gelmiştir",
+        "c": "Konuşma balonları için yeterli alan kalmıştır"
+      },
+      "dogru": "a",
+      "median_time_s": 40,
+      "ipucu": "Fotoromanda mekânın devamlılığına dikkat edin.",
+      "id": "s08.gorsel_sanatlar.u04.k01.orta.3",
+      "kaynak": "YZ taslağı (kazanım: GS.8.4.1)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Fotoğraflar ve konuşma balonları kullanarak bir hikaye anlatma sanatına ne ad verilir?",
+      "secenekler": {
+        "a": "Fotoroman",
+        "b": "Heykel",
+        "c": "Mozaik"
+      },
+      "dogru": "a",
+      "median_time_s": 20,
+      "ipucu": "Fotoğraf ve roman kelimelerinin birleşiminden oluşur.",
+      "id": "s08.gorsel_sanatlar.u04.k01.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: GS.8.4.1)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Fotoroman yaparken hikayenin içinde yer alan insan veya karakterleri ifade eden temel kavram hangisidir?",
+      "secenekler": {
+        "a": "Mekân",
+        "b": "Figür",
+        "c": "Çerçeve"
+      },
+      "dogru": "b",
+      "median_time_s": 25,
+      "ipucu": "Canlı veya insan unsurunu temsil eder.",
+      "id": "s08.gorsel_sanatlar.u04.k01.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: GS.8.4.1)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.gorsel_sanatlar.u04.k01",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.5-flash-lite",
+  "olusturma": "2026-12-20T01:40:39.215337+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: GS.8.4.1)",
+  "video": null
+}

@@ -1,0 +1,84 @@
+{
+  "ozet": "Takımdaki sorumluluğuna uygun hareket edebilme, ortak bir amaca ulaşmak için her bireyin kendi görevini eksiksiz yerine getirmesi ve arkadaşlarının çabasına saygı duyması anlamına gelir. Bu kavram, takım sporlarında bireysel başarıdan ziyade grup uyumunu ve dayanışmayı ön plana çıkarır. Örneğin, okul basketbol takımında oynayan bir öğrencinin antrenmanlara zamanında gelmesi, pas vermesi ve savunmada görev paylaşımına uyması bu sorumluluğun bir göstergesidir. Takım arkadaşlarına pas atmak yerine sürekli kendisi şut çekmeye çalışan bir oyuncu ise sık yapılan bir yanlışı sergilemiş olur çünkü bu durum takımın oyun dengesini bozar. Sorumluluk bilinci, sadece maç sırasında değil, hazırlık sürecinde de takımın başarısını doğrudan etkileyen en önemli unsurlardan biridir. Birlikte hareket etmek, bireylerin birbirinin eksiklerini kapatmasını ve ortak bir sinerji yaratmasını sağlar. Bu nedenle her oyuncu, takımdaki rolünü sahiplenmeli ve üzerine düşen görevi en iyi şekilde yapmaya özen göstermelidir.",
+  "sorular": [
+    {
+      "soru": "Okul voleybol takımının kaptanı olan Deniz, maç sırasında takım arkadaşı Ayşe topu kaçırdığında ona bağırmak yerine moral vermeyi seçmiştir. Deniz'in bu davranışı takımdaki sorumluluk anlayışıyla nasıl ilişkilendirilebilir?",
+      "secenekler": {
+        "a": "Sadece kendi bireysel performansına odaklandığını gösterir",
+        "b": "Takım ruhunu koruma ve arkadaşını destekleme sorumluluğunu yerine getirdiğini gösterir",
+        "c": "Takımdaki diğer oyuncuların görevlerini de devralmak istediğini gösterir"
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Olumlu iletişimin ve moral vermenin takım başarısındaki rolünü düşünün.",
+      "id": "s08.beden.u02.k02.orta.1",
+      "kaynak": "YZ taslağı (kazanım: BES.8.2.2)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Futbol takımında oynayan Kerem, antrenmanlarda sık sık teknik direktörün taktiksel uyarılarını dikkate almamakta ve kendi bildiği gibi oynamaktadır. Kerem'in bu tutumu takımın ortak hedefine ulaşmasını nasıl etkiler?",
+      "secenekler": {
+        "a": "Takımın uyumunu bozarak ortak hedefe ulaşmayı zorlaştırır",
+        "b": "Takımın maç kazanma şansını her koşulda artırır",
+        "c": "Diğer oyuncuların da bireysel oynamasını teşvik ederek başarı getirir"
+      },
+      "dogru": "a",
+      "median_time_s": 40,
+      "ipucu": "Bireysel hareketlerin takım uyumu üzerindeki olumsuz etkilerini inceleyin.",
+      "id": "s08.beden.u02.k02.orta.2",
+      "kaynak": "YZ taslağı (kazanım: BES.8.2.2)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Basketbol takımında her oyuncunun sahada farklı bir görevi vardır. Oyun kurucu topu taşırken, pivot ise ribauntlar için mücadele eder. Bir pivotun kendi alanından çıkıp sürekli dış atış yapmaya çalışması neye yol açar?",
+      "secenekler": {
+        "a": "Takımın savunma ve hücum dengesinin bozulmasına",
+        "b": "Rakiplerin şaşırmasına ve maçın kazanılmasına",
+        "c": "Her oyuncunun kendi sorumluluğunu kusursuz yerine getirmesine"
+      },
+      "dogru": "a",
+      "median_time_s": 50,
+      "ipucu": "Herkesin kendi görev bölgesinde kalmasının önemini hatırlayın.",
+      "id": "s08.beden.u02.k02.orta.3",
+      "kaynak": "YZ taslağı (kazanım: BES.8.2.2)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Aşağıdakilerden hangisi takım sporlarında sorumluluğa uygun bir davranıştır?",
+      "secenekler": {
+        "a": "Antrenmanlara zamanında gelmek",
+        "b": "Sadece kendi sayılarına sevinmek",
+        "c": "Arkadaşlarının pas isteklerini görmezden gelmek"
+      },
+      "dogru": "a",
+      "median_time_s": 20,
+      "ipucu": "Zamanında gelmek bir görev bilincidir.",
+      "id": "s08.beden.u02.k02.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: BES.8.2.2)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Takım çalışmasında ortak amaca ulaşmak için aşağıdakilerden hangisi gereklidir?",
+      "secenekler": {
+        "a": "Bireysel olarak hareket etmek",
+        "b": "Birlik ve uyum içinde çalışmak",
+        "c": "Diğer oyuncularla hiç konuşmamak"
+      },
+      "dogru": "b",
+      "median_time_s": 20,
+      "ipucu": "Birlikte başarmak için uyum şarttır.",
+      "id": "s08.beden.u02.k02.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: BES.8.2.2)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.beden.u02.k02",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.5-flash-lite",
+  "olusturma": "2026-12-20T01:37:04.140685+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: BES.8.2.2)",
+  "video": null
+}

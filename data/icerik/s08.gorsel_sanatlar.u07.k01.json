@@ -1,0 +1,84 @@
+{
+  "ozet": "Kent kültürü, bir şehirde yaşayan insanların ortak değerlerini, geleneklerini ve yaşam tarzını ifade eder. Müzeler ise bu kültürel mirası koruyan, sergileyen ve gelecek nesillere aktaran önemli kurumlardır. Örneğin, bir sahil şehrindeki müzede sergilenen eski balıkçılık aletleri, o kentin denizle olan bağını ve kültürel kimliğini anlamamızı sağlar. Sık yapılan bir yanlış, müzelerin sadece eski ve kullanılmayan eşyaların toplandığı tozlu depolar olduğunu düşünmektir. Oysa müzeler, kent halkının geçmişiyle bugünü arasında köprü kuran canlı birer öğrenme ve kültür merkezidir.",
+  "sorular": [
+    {
+      "soru": "Bir belediye, kent merkezindeki tarihi bir fabrikayı sanayi müzesine dönüştürmüştür. Bu müzenin kent kültürüne katkısı aşağıdakilerden hangisiyle doğrudan açıklanabilir?",
+      "secenekler": {
+        "a": "Kentin sadece ekonomik gelirini artırmakla sınırlı kalması",
+        "b": "Şehrin sanayi geçmişini ve üretim kültürünü yeni nesillere tanıtması",
+        "c": "Fabrikanın boş kalmasını önleyerek yeni bir depo alanı yaratması"
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Müzelerin kültürel mirası aktarma işlevini düşün.",
+      "id": "s08.gorsel_sanatlar.u07.k01.orta.1",
+      "kaynak": "YZ taslağı (kazanım: GS.8.7.1)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Müzeleri ziyaret eden bir öğrenci, sergilenen kıyafetlerin ve ev eşyalarının yaşadığı şehrin eski geleneklerini yansıttığını fark etmiştir. Bu durum kent kültürü ve müze ilişkisi açısından neyi gösterir?",
+      "secenekler": {
+        "a": "Müzelerin kent halkının günlük yaşam izlerini sakladığını",
+        "b": "Eski eşyaların artık hiçbir anlam taşımadığını",
+        "c": "Sadece yabancı turistlerin müzeleri gezinmesi gerektiğini"
+      },
+      "dogru": "a",
+      "median_time_s": 40,
+      "ipucu": "Eşyaların insan yaşamı ve geleneklerle olan bağına odaklan.",
+      "id": "s08.gorsel_sanatlar.u07.k01.orta.2",
+      "kaynak": "YZ taslağı (kazanım: GS.8.7.1)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir kentin tarihi sokaklarında yer alan açık hava müzesi, o şehrin mimari yapısını ve geçmişteki sosyal yaşamını gözler önüne sermektedir. Buna göre, kent kültürü ile müze arasında nasıl bir bağ kurulabilir?",
+      "secenekler": {
+        "a": "Müzeler kent kültürünün aynası gibidir ve geçmişi bugünle buluşturur.",
+        "b": "Müzeler ve kent kültürü tamamen birbirinden bağımsız iki farklı konudur.",
+        "c": "Kent kültürü sadece modern binalarla ilgilidir, müzelerle alakası yoktur."
+      },
+      "dogru": "a",
+      "median_time_s": 50,
+      "ipucu": "Müzelerin şehre ait özellikleri yansıtma gücünü hatırla.",
+      "id": "s08.gorsel_sanatlar.u07.k01.orta.3",
+      "kaynak": "YZ taslağı (kazanım: GS.8.7.1)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Aşağıdakilerden hangisi müzelerin temel görevlerinden biri değildir?",
+      "secenekler": {
+        "a": "Kültürel mirası korumak",
+        "b": "Geçmişe ait eserleri sergilemek",
+        "c": "Eski eşyaları çöpe atmak"
+      },
+      "dogru": "c",
+      "median_time_s": 20,
+      "ipucu": "Müzeler koruma ve saklama amacıyla kurulur.",
+      "id": "s08.gorsel_sanatlar.u07.k01.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: GS.8.7.1)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Bir şehirde yaşayan insanların ortak değerlerini ve yaşam tarzını ifade eden kavram aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "a": "Kent kültürü",
+        "b": "Fabrika üretimi",
+        "c": "Trafik kuralı"
+      },
+      "dogru": "a",
+      "median_time_s": 15,
+      "ipucu": "Şehir ve yaşam kelimelerinin birleşiminden oluşur.",
+      "id": "s08.gorsel_sanatlar.u07.k01.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: GS.8.7.1)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.gorsel_sanatlar.u07.k01",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.5-flash-lite",
+  "olusturma": "2026-12-20T01:40:43.787667+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: GS.8.7.1)",
+  "video": null
+}

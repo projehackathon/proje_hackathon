@@ -1,0 +1,84 @@
+{
+  "ozet": "Modern sanat akımları, toplumsal ve kültürel değişimlerin birer aynası olarak ortaya çıkmıştır. Temel kavram olarak modern sanat, geleneksel kuralları bir kenara bırakarak sanatçıların kendi iç dünyalarını ve dünyada olup bitenleri farklı bakış açılarıyla yansıttığı bir dönemdir. Örneğin sanayi devrimi ve teknolojideki hızlı ilerlemeler, sanatçıların hareketli ve mekanik formları eserlerinde kullanmasına ilham vermiştir. Sık yapılan bir yanlışa göre ise modern sanat eserlerinin hiçbir kuralı olmadığını düşünmek ve rastgele yapıldığını sanmak tamamen hatalıdır. Oysa her modern sanat akımının arkasında derin bir toplumsal düşünce, felsefe ve estetik arayış yatar. Bu akımlar, insanların çevrelerini ve çağlarını sorgulamalarını sağlar.",
+  "sorular": [
+    {
+      "soru": "Bir sanatçı, yaşadığı şehirdeki hızlı fabrikalaşma ve dumanlı trenlerin insan yaşamını nasıl etkilediğini eleştirmek için eserinde gri tonları ve keskin metalik çizgileri öne çıkarmıştır. Bu durum aşağıdakilerden hangisiyle doğrudan ilişkilendirilebilir?",
+      "secenekler": {
+        "a": "Sanatçının sadece rastgele renk tercih etmesiyle",
+        "b": "Toplumsal ve teknolojik değişimlerin sanatın estetik dilini etkilemesiyle",
+        "c": "Geleneksel saray ressamlığı kurallarına sıkı sıkıya bağlı kalınmasıyla"
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Sanayileşme ve toplumsal değişimlerin sanat üzerindeki etkisine odaklan.",
+      "id": "s08.gorsel_sanatlar.u03.k01.orta.1",
+      "kaynak": "YZ taslağı (kazanım: GS.8.3.1)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Toplumda geleneksel değerlerin hızla değiştiği bir dönemde, bazı sanatçılar nesneleri olduğu gibi resmetmek yerine onları geometrik parçalara bölerek farklı açılardan göstermiştir. Bu yaklaşımın temel amacı aşağıdakilerden hangisi olabilir?",
+      "secenekler": {
+        "a": "Dönemin değişen bakış açısını ve çok yönlü düşünce yapısını görselleştirmek",
+        "b": "Eski dönemlere ait eserlerin birebir aynısını kopyalamak",
+        "c": "Resim yapmayı bırakıp heykel sanatına yönelmek"
+      },
+      "dogru": "a",
+      "median_time_s": 40,
+      "ipucu": "Geometrik parçalama ve çoklu bakış açısının değişimle ilişkisini düşün.",
+      "id": "s08.gorsel_sanatlar.u03.k01.orta.2",
+      "kaynak": "YZ taslağı (kazanım: GS.8.3.1)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir müze sergisinde, savaşların ve krizlerin yaşandığı bir döneme ait tablolarda bozuk formların ve karamsar renklerin kullanıldığı görülmüştür. Yıllar sonra barış döneminde yapılan tablolarda ise canlı renklerin ve huzurlu doğa manzaralarının yer aldığı fark edilmiştir. Bu durum bize sanat hakkında neyi gösterir?",
+      "secenekler": {
+        "a": "Sanatçıların yaşadıkları dönemin olaylarından ve toplumsal ruh halinden etkilendiğini",
+        "b": "Sanat eserlerinin içeriğinin her yüzyılda tamamen aynı kaldığını",
+        "c": "Renk seçimlerinin sadece boya üreticilerinin kararlarıyla belirlendiğini"
+      },
+      "dogru": "a",
+      "median_time_s": 50,
+      "ipucu": "Savaş ve barış dönemlerinin toplumsal etkilerini sanatla bağdaştır.",
+      "id": "s08.gorsel_sanatlar.u03.k01.orta.3",
+      "kaynak": "YZ taslağı (kazanım: GS.8.3.1)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Modern sanat akımlarının ortaya çıkmasında en önemli etkenlerden biri aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "a": "Toplumsal ve kültürel değişimler",
+        "b": "Yalnızca kağıt kalitenin artması",
+        "c": "Sadece eski kuralların aynen tekrarlanması"
+      },
+      "dogru": "a",
+      "median_time_s": 20,
+      "ipucu": "Metinde geçen temel değişim odaklarına dikkat et.",
+      "id": "s08.gorsel_sanatlar.u03.k01.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: GS.8.3.1)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Aşağıdakilerden hangisi modern sanatın yanlış bilinen özelliklerinden biridir?",
+      "secenekler": {
+        "a": "Derin bir düşünce barındırması",
+        "b": "Hiçbir kuralı olmayan rastgele karalamalar olması",
+        "c": "Farklı estetik yaklaşımlar sunması"
+      },
+      "dogru": "b",
+      "median_time_s": 25,
+      "ipucu": "Metinde bahsedilen 'sık yapılan yanlışa' göz at.",
+      "id": "s08.gorsel_sanatlar.u03.k01.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: GS.8.3.1)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.gorsel_sanatlar.u03.k01",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.5-flash-lite",
+  "olusturma": "2026-12-20T01:39:48.495002+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: GS.8.3.1)",
+  "video": null
+}

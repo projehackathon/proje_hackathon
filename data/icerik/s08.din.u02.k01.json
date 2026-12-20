@@ -1,0 +1,84 @@
+{
+  "ozet": "Zekat, dinimizde zengin sayılan kişilerin yılda bir kez mallarının belli bir miktarını ihtiyaç sahiplerine vermesi olarak tanımlanan temel bir ibadettir. Örneğin, elinde belirli bir miktar birikimi veya ticari malı olan bir kişinin bu malın kırkta birini bir yoksula vermesi zekat ibadetini yerine getirmesini sağlar. Günlük hayatta sık yapılan bir yanlış ise zekatın sadece ramazan ayında verilmesi gerektiğinin sanılmasıdır, oysa zekat malın ele geçmesinden itibaren üzerinden bir kameri yıl geçmesiyle farz olur. Bu ibadet toplumdaki yardımlaşma bilincini güçlendirir ve insanlar arasındaki sevgi bağlarını artırır. Zekat verirken ihtiyaç sahibinin onurunu zedelememek ve gizliliğe önem vermek çok önemlidir. Zekat verilen kişilerin kimler olduğu Kur'an-ı Kerim'de açıkça belirtilmiştir. Bu ibadeti yerine getiren bireyler toplumsal sorumluluk bilincini de geliştirmiş olurlar.",
+  "sorular": [
+    {
+      "soru": "Ahmet Bey, dükkanındaki ticaret mallarının zekatını hesaplarken sadece kasasındaki nakit parayı dikkate almıştır. Ahmet Bey'in bu yaklaşımı ile ilgili aşağıdakilerden hangisi söylenebilir?",
+      "secenekler": {
+        "a": "Doğru bir hesaplama yapmıştır çünkü zekat sadece nakitten verilir.",
+        "b": "Eksik bir hesaplama yapmıştır çünkü ticaret malları da zekata tabidir.",
+        "c": "Zekat verme vaktini ertelediği için ibadeti geçersiz olmuştur."
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Ticari amaçla elde bulundurulan malların da zekata tabi olduğunu hatırla.",
+      "id": "s08.din.u02.k01.orta.1",
+      "kaynak": "YZ taslağı (kazanım: DKAB.8.2.1)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Zeynep Hanım, zekatını mahallesindeki bir üniversite öğrencisinin okul masraflarını karşılamak için vermiştir. Zeynep Hanım'ın bu davranışı zekat ibadeti açısından nasıl değerlendirilmelidir?",
+      "secenekler": {
+        "a": "İhtiyaç sahibi bir öğrenciye verildiği için zekat yerine geçer.",
+        "b": "Zekat sadece akrabalara verilebileceği için geçersizdir.",
+        "c": "Eğitim masrafları zekat kapsamına girmediği için kabul olmaz."
+      },
+      "dogru": "a",
+      "median_time_s": 40,
+      "ipucu": "Öğrenciler de maddi durumları yetersiz olduğunda zekat alabilecek kişiler arasındadır.",
+      "id": "s08.din.u02.k01.orta.2",
+      "kaynak": "YZ taslağı (kazanım: DKAB.8.2.1)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir iş insanı, zekatını vereceği kişileri belirlerken önce kendi şirketinde çalışan en düşük maaşlı işçileri seçmiş ve onlara zekat olarak ödeme yapmıştır. Bu durumla ilgili hangi yorum yapılabilir?",
+      "secenekler": {
+        "a": "Çalışanların maaşı zekat yerine sayılacağı için işveren kar etmiştir.",
+        "b": "Normalde bakmakla yükümlü olunan kişilere zekat verilmez ancak bu özel durumda verilebilir.",
+        "c": "İşçilerin maaşı zaten onların hakkıdır, zekat temel maaşın dışındaki ihtiyaçlar için verilmelidir."
+      },
+      "dogru": "c",
+      "median_time_s": 50,
+      "ipucu": "Zekat, normal maaş ödemelerinin yerine geçemez, ek bir yardımdır.",
+      "id": "s08.din.u02.k01.orta.3",
+      "kaynak": "YZ taslağı (kazanım: DKAB.8.2.1)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Dinimizde zengin olan kişilerin mallarının belli bir miktarını ihtiyaç sahiplerine vermesine ne ad verilir?",
+      "secenekler": {
+        "a": "Zekat",
+        "b": "Hac",
+        "c": "Oruç"
+      },
+      "dogru": "a",
+      "median_time_s": 20,
+      "ipucu": "Yıl içinde belli bir zenginliğe ulaşanların malından verdiği paydır.",
+      "id": "s08.din.u02.k01.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: DKAB.8.2.1)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Aşağıdakilerden hangisi zekat verebilecek kişilerin sahip olması gereken özelliklerden biridir?",
+      "secenekler": {
+        "a": "Nisap miktarı zenginliğe sahip olmak",
+        "b": "Öğrenci olmak",
+        "c": "Çocuk olmak"
+      },
+      "dogru": "a",
+      "median_time_s": 25,
+      "ipucu": "Zekat kimlere farzdır sorusunu düşün.",
+      "id": "s08.din.u02.k01.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: DKAB.8.2.1)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.din.u02.k01",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.5-flash-lite",
+  "olusturma": "2026-12-20T01:38:17.176006+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: DKAB.8.2.1)",
+  "video": null
+}

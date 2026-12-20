@@ -1,0 +1,84 @@
+{
+  "ozet": "Zekat ve sadaka, İslam dininde yardımlaşma ve dayanışmanın temelini oluşturan iki önemli ibadettir. Zekat, dini ölçülere göre zengin olan kişilerin malının belirli bir miktarını yılda bir kez ihtiyaç sahiplerine vermesidir; sadaka ise insanlara güleryüz göstermekten maddi yardıma kadar her türlü iyiliği kapsar. Kültürümüzde bu ibadetler, yardımlaşma sandıkları, mahalle aralarında yapılan yardımlar ve komşuluk ilişkileriyle günlük hayata yansımıştır. Örneğin, esnafın incesaz geleneğiyle 'askıda ekmek' uygulaması veya bayramlarda çocuklara harçlık verilmesi bu kültürün canlı örnekleridir. Sık yapılan bir yanlış ise zekatın sadece Ramazan ayında verilmesi gereken bir vergi olduğunu düşünmektir, oysa zekat malın nisap miktarına ulaştığı tarihten itibaren yıl dönümünde verilir.",
+  "sorular": [
+    {
+      "soru": "Bir mahallede esnaf olan Ahmet Bey, her sabah dükkanının önündeki tezgahta 'askıda ekmek' uygulaması başlatmış ve kış aylarında ihtiyaç sahipleri için mont kampanyası düzenlemiştir. Ahmet Bey'in bu davranışları kültürümüze yansıyan hangi kavramla en doğrudan ilişkilidir?",
+      "secenekler": {
+        "a": "Yalnızca hac ibadetiyle",
+        "b": "Zekat ve sadaka kültürüyle",
+        "c": "Kurban ibadetiyle"
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "İhtiyaç sahiplerine yapılan karşılıksız yardımları ve toplumsal dayanışmayı düşün.",
+      "id": "s08.din.u02.k03.orta.1",
+      "kaynak": "YZ taslağı (kazanım: DKAB.8.2.3)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Osmanlı döneminde zengin kişilerin 'sadaka taşları' adı verilen yüksek taşların üzerine para bırakarak fakirlerin onurunu zedelemeden oradan ihtiyaçları kadar almalarını sağlayan bir gelenek vardı. Bu uygulamanın kültürümüzdeki temel amacı aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "a": "İhtiyaç sahibinin gururunu incitmeden yardımlaşmayı sağlamak",
+        "b": "Sadece bayram günlerinde yardımlaşma yapmak",
+        "c": "Devlete vergi ödemek"
+      },
+      "dogru": "a",
+      "median_time_s": 50,
+      "ipucu": "Yardım yapılırken alan kişinin onurunun korunması ilkesine odaklan.",
+      "id": "s08.din.u02.k03.orta.2",
+      "kaynak": "YZ taslağı (kazanım: DKAB.8.2.3)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Meltem Hanım, zekatını hesaplarken birikiminin üzerinden bir kameri yıl geçmesini beklemiş, nisap miktarına ulaştığını görmüş ve bunu mahallesindeki üniversite öğrencilerine burs olarak vermiştir. Bu durum zekat ve sadakanın toplumsal hayata hangi yönünü gösterir?",
+      "secenekler": {
+        "a": "Eğitime ve gençlerin desteklenmesine katkı sağladığını",
+        "b": "Sadece yaz aylarında yapılması gerektiğini",
+        "c": "Yalnızca akrabalara verilebileceğini"
+      },
+      "dogru": "a",
+      "median_time_s": 40,
+      "ipucu": "Paranın kime ve ne amaçla verildiğine dikkat et.",
+      "id": "s08.din.u02.k03.orta.3",
+      "kaynak": "YZ taslağı (kazanım: DKAB.8.2.3)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Zekat ibadeti ile ilgili aşağıdaki bilgilerden hangisi doğrudur?",
+      "secenekler": {
+        "a": "Dini ölçülere göre zengin olan kişilerin belirli bir miktar malı ihtiyaç sahiplerine vermesidir.",
+        "b": "Sadece Ramazan ayında oruç tutmakla yapılır.",
+        "c": "Her gün sabah namazından sonra kılınır."
+      },
+      "dogru": "a",
+      "median_time_s": 25,
+      "ipucu": "Zekatın maddi bir ibadet olduğunu hatırla.",
+      "id": "s08.din.u02.k03.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: DKAB.8.2.3)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Aşağıdakilerden hangisi kültürümüzdeki sadaka anlayışına örnek olarak gösterilemez?",
+      "secenekler": {
+        "a": "Yolda yürürken taşın insanlara zarar vermemesi için kenara çekilmesi",
+        "b": "Bir arkadaşına tebessüm etmek",
+        "c": "Sokaktaki insanlara karşı kaba davranmak"
+      },
+      "dogru": "c",
+      "median_time_s": 20,
+      "ipucu": "Sadakanın güzel davranışlar bütünü olduğunu düşün.",
+      "id": "s08.din.u02.k03.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: DKAB.8.2.3)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.din.u02.k03",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.5-flash-lite",
+  "olusturma": "2026-12-20T01:38:25.997900+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: DKAB.8.2.3)",
+  "video": null
+}

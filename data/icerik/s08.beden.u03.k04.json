@@ -1,0 +1,84 @@
+{
+  "ozet": "Adil oyun anlayışı, spor müsabakalarında kurallara uymayı, rakiplere ve hakemlere karşı dürüst, saygılı ve eşitlikçi bir tutum sergilemeyi ifade eder. Örneğin, okul basketbol turnuvasında rakibiniz yere düştüğünde oyunu durdurup elinizi uzatarak ona kalkmasında yardımcı olmak bu anlayışın en güzel göstergesidir. Sık yapılan bir yanlış ise kurallara sadece hakem görmediğinde uymamak veya yenilgiyi hazmedemeyerek rakiple tartışmaktır. Oysa turnuvalarda amaç sadece kazanmak değil, dostluk ve centilmenliği ön planda tutmaktır. Adil oyun, kazananı alkışlayabilme erdemini de beraberinde getirir. Unutulmamalıdır ki sporun gerçek ruhu her zaman fair-play yani adil oyun ilkeleriyle anlam kazanır.",
+  "sorular": [
+    {
+      "soru": "Okul futbol turnuvasında maçın son dakikasında takımınız öndeyken, rakip takım oyuncusu yanlışlıkla topu kendi kalesine atmak üzereyken hakem oyunu hatalı bir şekilde durdurmuştur. Kaptan olarak bu durumda hangi davranışı sergilemeniz adil oyun anlayışına en uygundur?",
+      "secenekler": {
+        "a": "Hakemin kararını eleştirmeden kabul etmek ve oyunun akışına saygı duymak.",
+        "b": "Hakeme giderek kararın hatalı olduğunu ve hakem atışıyla devam edilmesini önermek.",
+        "c": "Rakip takımın moralini bozmak için sevinç gösterisi yapmak."
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Rakiplerin hak hakkını gözetmek ve hatanın düzeltilmesine öncülük etmek gerekir.",
+      "id": "s08.beden.u03.k04.orta.1",
+      "kaynak": "YZ taslağı (kazanım: kod yok)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Voleybol turnuvasında smaç vururken rakip takım oyuncusunun fileye temas ettiğini hakem görmemiştir. Ancak siz topa vurmadan önce rakibin fileye değdiğini biliyorsunuzdur. Turnuvada fair-play ödülü almak isteyen bir öğrenci nasıl davranmalıdır?",
+      "secenekler": {
+        "a": "Hakeme durumu söylemeyip sayının takımına yazılmasını beklemek.",
+        "b": "Hakemi uyarmayarak oyunu kendi lehinize bitirmek.",
+        "c": "Hakeme durumu dürüstçe açıklayarak sayının karşı takıma verilmesini istemek."
+      },
+      "dogru": "c",
+      "median_time_s": 40,
+      "ipucu": "Dürüstlük her koşulda puan kazanmaktan daha değerlidir.",
+      "id": "s08.beden.u03.k04.orta.2",
+      "kaynak": "YZ taslağı (kazanım: kod yok)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Basketbol turnuvası final maçında takımınız hakem hataları yüzünden geriye düşmüştür. Bu durumda takım kaptanı olarak arkadaşlarınızla hangi iletişimi kurmanız adil oyun ilkeleriyle bağdaşır?",
+      "secenekler": {
+        "a": "Hakeme ve rakibe öfke püskürtüp maçı bırakmak.",
+        "b": "Mücadeleye devam edip skordan bağımsız olarak rakibe saygı duymak.",
+        "c": "Rakip oyunculara sert fauller yaparak karşılık vermek."
+      },
+      "dogru": "b",
+      "median_time_s": 35,
+      "ipucu": "Zor durumlarda dahi kontrolü kaybetmemek ve saygıyı korumak esastır.",
+      "id": "s08.beden.u03.k04.orta.3",
+      "kaynak": "YZ taslağı (kazanım: kod yok)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Aşağıdakilerden hangisi turnuvalarda adil oyun (fair-play) davranışına örnektir?",
+      "secenekler": {
+        "a": "Rakip oyuncuyu sakatlamak",
+        "b": "Maç sonunda rakip takımı tebrik etmek",
+        "c": "Hakemi aldatmaya yönelik hareket etmek"
+      },
+      "dogru": "b",
+      "median_time_s": 20,
+      "ipucu": "Maç sonu kutlamalarını düşünün.",
+      "id": "s08.beden.u03.k04.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: kod yok)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Turnuvada adil oyun anlayışına sahip bir sporcu aşağıdakilerden hangisinden kaçınmalıdır?",
+      "secenekler": {
+        "a": "Kurallara tam olarak uymaktan",
+        "b": "Rakibe ve hakeme saygı duymaktan",
+        "c": "Rakibin sakatlandığı pozisyonda oyunu devam ettirmekten"
+      },
+      "dogru": "c",
+      "median_time_s": 25,
+      "ipucu": "Sağlık ve güvenlik her şeyden önemlidir.",
+      "id": "s08.beden.u03.k04.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: kod yok)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.beden.u03.k04",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.5-flash-lite",
+  "olusturma": "2026-12-20T01:37:30.510123+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: kod yok)",
+  "video": null
+}

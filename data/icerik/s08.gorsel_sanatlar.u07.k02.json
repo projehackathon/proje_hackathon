@@ -1,0 +1,84 @@
+{
+  "ozet": "Kentin tarihi dokusunu yansıtan katalog yapabilme, bir yerleşim yerinin geçmişini, mimari özelliklerini ve kültürel zenginliklerini fotoğraflar, çizimler ve metinler aracılığıyla bir araya getirme sürecidir. Temel kavram olarak bu çalışma, müzelerin ve tarihi alanların belgelenmesini ve gelecek nesillere aktarılmasını sağlar. Örneğin, yaşadığınız şehrin eski taş köprülerini ve tarihi sokaklarını çekip yanlarına bilgi notları yazarak bir rehber kitapçık tasarlayabilirsiniz. Bu süreçte sık yapılan bir yanlış, katalog hazırlarken sadece rastgele fotoğraflar seçmek ve şehrin tarihi hikayesini bağlamından koparmaktır. Oysa başarılı bir çalışmada görseller ile tarihsel metinler uyum içinde olmalıdır. Katalog hazırlamak, öğrencilerin yaşadıkları çevrenin kültürel değerlerini fark etmesine yardımcı olur. Böylece kentin mimari kimliği estetik bir dille belgelenmiş olur. Tasarım aşamasında renk uyumuna ve okunabilirliğe dikkat etmek çalışmanın kalitesini artırır. Son olarak bu tür kataloglar, yerel kültürün korunmasında ve tanıtılmasında önemli bir rol oynar.",
+  "sorular": [
+    {
+      "soru": "Eylül, yaşadığı şehrin eski mahallesini tanıtan bir katalog hazırlamak istemektedir. Elinde mahalledeki tarihi çeşmeleri gösteren fotoğraflar ve bu çeşmelerin yapılış yıllarını anlatan metinler vardır. Eylül bu materyalleri bir araya getirirken en çok hangi unsura dikkat etmelidir?",
+      "secenekler": {
+        "a": "Fotoğrafları sadece en parlak renkleri seçerek düzenlemelidir",
+        "b": "Görseller ile metinler arasında tarihsel ve mekansal bir bağ kurmalıdır",
+        "c": "Sadece en popüler modern binaların fotoğraflarını kataloğa almalıdır"
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Katalog hazırlarken içeriklerin tarihi dokuyu yansıtması gerekir.",
+      "id": "s08.gorsel_sanatlar.u07.k02.orta.1",
+      "kaynak": "YZ taslağı (kazanım: GS.8.7.2)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir müze kulübü öğrencileri, kentlerinin tarihini yansıtan bir sergi kataloğu tasarlamaktadır. Öğrenciler tarihi evlerin fotoğraflarını kullanmış ancak altına hangi döneme ait olduklarını yazmamışlardır. Bu durum kataloğun amacına ulaşmasını nasıl engeller?",
+      "secenekler": {
+        "a": "Kataloğun sayfa sayısı gereğinden fazla artar",
+        "b": "Görsellerin estetik değeri tamamen ortadan kalkar",
+        "c": "Tarihi dokunun belgelenmesi ve bilgilendirici olma işlevi eksik kalır"
+      },
+      "dogru": "c",
+      "median_time_s": 50,
+      "ipucu": "Bilgilendirici metinler görselin tarihsel değerini anlamayı sağlar.",
+      "id": "s08.gorsel_sanatlar.u07.k02.orta.2",
+      "kaynak": "YZ taslağı (kazanım: GS.8.7.2)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Kentin tarihi dokusunu yansıtan bir katalog hazırlayan Kerem, şehrin surlarını, eski camilerini ve tarihi çarşısını farklı bölümlere ayırmıştır. Kerem'in bu sınıflandırma yöntemi kataloğa nasıl bir katkı sağlar?",
+      "secenekler": {
+        "a": "Okuyucunun kentin farklı tarihi unsurlarını düzenli ve anlaşılır şekilde incelemesini sağlar",
+        "b": "Kataloğun sadece renkli kapak tasarımına sahip olmasını sağlar",
+        "c": "Şehrin tarihi dokusunun zamanla yok olmasını engeller"
+      },
+      "dogru": "a",
+      "median_time_s": 40,
+      "ipucu": "Düzenli bir sınıflandırma bilgilerin daha kolay takip edilmesine yardımcı olur.",
+      "id": "s08.gorsel_sanatlar.u07.k02.orta.3",
+      "kaynak": "YZ taslağı (kazanım: GS.8.7.2)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Aşağıdakilerden hangisi kentin tarihi dokusunu yansıtan bir katalogda yer alması beklenen unsurlardan biridir?",
+      "secenekler": {
+        "a": "Şehrin eski tarihi yapılarına ait fotoğraflar ve çizimler",
+        "b": "Tamamen hayal ürünü olan uzay gemisi tasarımları",
+        "c": "Günlük alışveriş listeleri ve fiyatları"
+      },
+      "dogru": "a",
+      "median_time_s": 25,
+      "ipucu": "Kataloglar geçmişin izlerini ve tarihi yapıları tanıtır.",
+      "id": "s08.gorsel_sanatlar.u07.k02.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: GS.8.7.2)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Kentin tarihi dokusunu yansıtan katalog hazırlama çalışmasının temel amacı aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "a": "Şehrin kültürel ve tarihi mirasını belgelemek ve tanıtmak",
+        "b": "Yalnızca matematiksel hesaplamalar yapmak",
+        "c": "Moda trendlerini incelemek"
+      },
+      "dogru": "a",
+      "median_time_s": 30,
+      "ipucu": "Bu çalışmalar kültürün korunması ve paylaşılması içindir.",
+      "id": "s08.gorsel_sanatlar.u07.k02.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: GS.8.7.2)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.gorsel_sanatlar.u07.k02",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.5-flash-lite",
+  "olusturma": "2026-12-20T01:40:44.446853+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: GS.8.7.2)",
+  "video": null
+}

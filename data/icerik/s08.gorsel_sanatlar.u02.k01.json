@@ -1,0 +1,84 @@
+{
+  "ozet": "Dijital ekosistem, internet ve akıllı cihazlar aracılığıyla etrafımızı sarmış olan çevrim içi dünyadır. Bu dünyada karşılaştığımız her görsel, emoji, ikon veya reklam birer göstergedir ve bize belirli mesajlar iletmeyi amaçlar. Örneğin, bir alışveriş sitesindeki indirim sayaçları, kullanıcılarda acele etme hissi uyandırarak hızlı kararlar aldırmayı hedefler. Eleştirel bakış açısı ise bu görsellerin arkasındaki asıl amacı sorgulamamızı sağlar. Sık yapılan bir yanlış, dijital ekosistemdeki tüm görsellerin sadece süs amacıyla orada olduğunu düşünmektir. Oysa her renk, çizgi ve sembol bilinçli bir stratejinin parçasıdır.",
+  "sorular": [
+    {
+      "soru": "Bir sosyal medya uygulamasında paylaşılan oyun reklamında, karakterin üzgün olduğu ve hemen indirilmesi gerektiği belirtilmektedir. Bu görselin kullanıcılara hissettirmek istediği temel mesaj aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "a": "Kullanıcıda merak uyandırarak hemen harekete geçmesini sağlamak",
+        "b": "Oyunun teknik altyapısı hakkında detaylı bilgi vermek",
+        "c": "Sanatsal çizim tekniklerini dijital ortamda tanıtmak"
+      },
+      "dogru": "a",
+      "median_time_s": 45,
+      "ipucu": "Reklamın kullanıcıda uyandırdığı aciliyet duygusuna odaklan.",
+      "id": "s08.gorsel_sanatlar.u02.k01.orta.1",
+      "kaynak": "YZ taslağı (kazanım: GS.8.2.1)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Eda, telefonuna indirdiği bir hava durumu uygulamasında arka planın sürekli koyu gri bulutlarla kaplı olduğunu ve karamsar renkler kullanıldığını fark eder. Uygulamanın bu görsel dili seçmesinin temel nedeni ne olabilir?",
+      "secenekler": {
+        "a": "Sadece ekran pilini korumak",
+        "b": "Hava durumunun yağmurlu olduğunu görsel olarak hızlıca aktarmak",
+        "c": "Kullanıcının sanat tarihi hakkında bilgi edinmesini sağlamak"
+      },
+      "dogru": "b",
+      "median_time_s": 40,
+      "ipucu": "Görsellerin bilgi iletme hızını düşün.",
+      "id": "s08.gorsel_sanatlar.u02.k01.orta.2",
+      "kaynak": "YZ taslağı (kazanım: GS.8.2.1)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Dijital bir dergide yayınlanan infografikte, doğa dostu ürünlerin yeşil yaprak ikonlarıyla gösterilmesi hangi görsel okuma becerisiyle ilgilidir?",
+      "secenekler": {
+        "a": "Göstergelerin anlamlarını eleştirel bir gözle bağlamına göre okumak",
+        "b": "Sadece harf karakterlerinin boyutunu incelemek",
+        "c": "Rastgele seçilmiş renklerin estetiğini değerlendirmek"
+      },
+      "dogru": "a",
+      "median_time_s": 50,
+      "ipucu": "Yeşil rengin doğa ile kurduğu ortak simgesel bağı hatırla.",
+      "id": "s08.gorsel_sanatlar.u02.k01.orta.3",
+      "kaynak": "YZ taslağı (kazanım: GS.8.2.1)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Dijital ekosistemde sıkça karşılaştığımız emoji ve ikon gibi görsel unsurlara ne ad verilir?",
+      "secenekler": {
+        "a": "Gösterge",
+        "b": "Donanım",
+        "c": "Algoritma"
+      },
+      "dogru": "a",
+      "median_time_s": 20,
+      "ipucu": "Metinde geçen temel kavramı düşün.",
+      "id": "s08.gorsel_sanatlar.u02.k01.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: GS.8.2.1)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Görsellerin arkasındaki gizli mesajları ve amaçları sorgulama becerisine ne denir?",
+      "secenekler": {
+        "a": "Ezberci yaklaşım",
+        "b": "Eleştirel bakış açısı",
+        "c": "Rastgele tıklama"
+      },
+      "dogru": "b",
+      "median_time_s": 25,
+      "ipucu": "Sorgulayan ve derinlemesine düşünen bakış açısını bul.",
+      "id": "s08.gorsel_sanatlar.u02.k01.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: GS.8.2.1)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.gorsel_sanatlar.u02.k01",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.5-flash-lite",
+  "olusturma": "2026-12-20T01:39:43.978713+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: GS.8.2.1)",
+  "video": null
+}

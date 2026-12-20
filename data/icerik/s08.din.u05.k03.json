@@ -1,0 +1,84 @@
+{
+  "ozet": "Islam medeniyetinde bilim, aklin ve bilginin isiginda insanliga faydali olma amaciyla gelismistir. Temel kavram olarak ilim, Allah'in yarattigi evreni anlamak ve insanliga hizmet etmek icin yapilan calismalarin tumudur. Ornegin Harizmi, matematikte sifir rakamini ve cebir bilimini gelistirerek gunumuzdeki teknolojinin temellerini atmistir. SIK yapilan bir yanlis ise Musluman bilim insanlarinin sadece dini ilimlerle ilgilendigini dusunmektir; oysa onlar tip, astronomi ve fizik gibi fen bilimlerinde de çigir acmislardir. Bu sayede dunya kulturune kalici eserler birakmislar ve bilimin evrenselligine buyuk katkilar saglamislardir.",
+  "sorular": [
+    {
+      "soru": "Bir arastirmaci, Orta Cag'da Islam medeniyetinde yetisen bir bilim insaninin eserlerini incelerken bu kisinin hem tip hem de felsefe alaninda calismalar yaptigini gormustur. Bu bilim insaninin hastaliklarin bulasma yollarini inceledigi ve tibbin kanunlari adinda bir eser yazdigi bilinmektedir. Buna gore soz konusu bilim insani asagidakilerden hangisidir?",
+      "secenekler": {
+        "a": "Ibn Sina",
+        "b": "Biruni",
+        "c": "Farabi"
+      },
+      "dogru": "a",
+      "median_time_s": 45,
+      "ipucu": "Avrupa'da Avicenna olarak taninan ve tibbin unlu hukumdari bilinen bilgin.",
+      "id": "s08.din.u05.k03.orta.1",
+      "kaynak": "YZ taslağı (kazanım: DKAB.8.5.3)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Okul projesi icin Islam bilim tarihi arastiran Mert, bir bilginin gokyuzu arastirmalari yaptigini ve dunyanin donus hareketini hesaplamalarla destekledigini ogrenmistir. Bu kisinin ayni zamanda boylam ve enlem olcumlari uzerine calistigi bilinmektedir. Bu bilgiler dogrultusunda Mert'in inceledigi bilgin asagidakilerden hangisidir?",
+      "secenekler": {
+        "a": "Hazerfen Ahmet Celebi",
+        "b": "Biruni",
+        "c": "Cezeri"
+      },
+      "dogru": "b",
+      "median_time_s": 40,
+      "ipucu": "Gazneli Mahmut sarayinda calismis ve dunyanin capini hassas sekilde olcmus bilgindir.",
+      "id": "s08.din.u05.k03.orta.2",
+      "kaynak": "YZ taslağı (kazanım: DKAB.8.5.3)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Gunluk hayatta kullandigimiz otomatik makinelerin ve robotik sistemlerin temelleri gecmiste atilmistir. Su, disli carklar ve denge prensiplerini kullanarak calisan sifreli kilitler ve otomatlar tasarlayan bu unlu musluman bilgin muhendislik alaninin oncusudur. Bu tanitilan bilgin asagidakilerden hangisidir?",
+      "secenekler": {
+        "a": "Ibn Haldun",
+        "b": "Cezeri",
+        "c": "Mimar Sinan"
+      },
+      "dogru": "b",
+      "median_time_s": 35,
+      "ipucu": "Artuklu Sarayi'nda bas muhendislik yapmis ve makinelerin kitabi adli eseri yazmistir.",
+      "id": "s08.din.u05.k03.orta.3",
+      "kaynak": "YZ taslağı (kazanım: DKAB.8.5.3)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Matematik alaninda cebir biliminin kurucusu kabul edilen ve sifir rakamini matematik literaturune kazandiran unlu musluman bilim insani kimdir?",
+      "secenekler": {
+        "a": "Harizmi",
+        "b": "Ibn Rushed",
+        "c": "Aksemseddin"
+      },
+      "dogru": "a",
+      "median_time_s": 20,
+      "ipucu": "Adi algoritma kelimesine de ilham kaynaqı olan bilgindir.",
+      "id": "s08.din.u05.k03.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: DKAB.8.5.3)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Istanbul'un fethi sirasinda unlu padisah Fatih Sultan Mehmet'in hocasi olan, mikrobiyolojinin oncusu sayilan ve hastaligin mikroplarla bulustugunu ilk kez ifade eden bilgin kimdir?",
+      "secenekler": {
+        "a": "Ali Kuscu",
+        "b": "Aksemseddin",
+        "c": "Ibn Battuta"
+      },
+      "dogru": "b",
+      "median_time_s": 25,
+      "ipucu": "Tip alaninda arastirmalar yapmis ve istanbul'da vefat etmistir.",
+      "id": "s08.din.u05.k03.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: DKAB.8.5.3)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.din.u05.k03",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.5-flash-lite",
+  "olusturma": "2026-12-20T01:39:44.418002+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: DKAB.8.5.3)",
+  "video": null
+}

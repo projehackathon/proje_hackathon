@@ -1,12 +1,13 @@
 // Kitabım — Tam ekran karanlık stüdyo kabuğu (sol daraltılabilir menü + geniş çalışma alanı + Framer Motion).
 // DevPanel sunumda gizlidir; yalnızca adres çubuğunda ?dev=1 varken görünür.
-import { useCallback, useState } from 'react'
+import { useCallback, useEffect, useState } from 'react'
 import GradePicker from '../components/GradePicker.jsx'
 import KitabimLogo from '../components/KitabimLogo.jsx'
 import MoodCheckIn from '../components/MoodCheckIn.jsx'
 import { wellbeingService } from '../services/wellbeingService.js'
 import PretestRunner from '../pretest/PretestRunner.jsx'
 import { profileService } from '../services/profileService.js'
+import { syncProfile } from '../services/profileSync.js'
 import { gradeToTier } from '../utils/grade.js'
 import { AnimatePresence, motion } from 'framer-motion'
 import {
@@ -62,6 +63,8 @@ function StudioLab({ labId, onBack, onDone, onReward }) {
 
 export default function StudentApp() {
   const { logout, account } = useAuth()
+  // Backend bellek içi: her açılışta son Öğrenme Profili sonucunu motora yeniden bildir.
+  useEffect(() => { syncProfile(account.id) }, [account.id])
   const [mood, setMood] = useState(false)
   const [moodDismissed, setMoodDismissed] = useState(false)
   const [grade, setGradeState] = useState(() => profileService.getGrade(account.id)) // null → onboarding

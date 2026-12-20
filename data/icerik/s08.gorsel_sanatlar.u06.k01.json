@@ -1,0 +1,84 @@
+{
+  "ozet": "Bağımsızlık, bir milletin kendi iradesiyle karar alabilmesi ve başka bir devletin boyunduruğu altına girmemesi demektir. Bu kavram, uluslararası alanda barışın, adaletin ve eşitliğin temel yapı taşı olarak kabul edilir. Görsel sanatlar dersinde bu büyük değeri ifade ederken millî mücadele dönemi kahramanlıkları ve sembolleri sıkça kullanılır. Örneğin, bir öğrenci bağımsızlık temalı bir afiş tasarlarken Türk bayrağının renklerini, Kurtuluş Savaşı'nı simgeleyen çatı, meşale veya kağnı gibi figürleri bir arada kullanarak güçlü bir kompozisyon oluşturabilir. Bu süreçte sık yapılan bir yanlış, sadece düz bayrak çizip bırakmak ve eserin altına hiçbir sanatsal yorum veya duygu katmamaktır. Oysa başarılı bir sanat üretimi, tarihî olayı bugünün gözüyle yorumlayıp özgün çizgilerle birleştirmeyi gerektirir. Millî mücadele ruhunu yansıtan çizgiler, sadece geçmişi hatırlatmakla kalmaz, aynı zamanda geleceğe umutla bakmamızı sağlar. Öğrenciler bu ünitede renk uyumu ve kompozisyon kurallarına dikkat ederek eserlerini daha etkileyici hale getirebilirler.",
+  "sorular": [
+    {
+      "soru": "Uluslararası alanda bağımsızlığın önemini vurgulamak isteyen bir öğrenci, hangi görsel unsuru kullanırsa Millî Mücadele ruhunu en doğru şekilde yansıtmış olur?",
+      "secenekler": {
+        "a": "Sadece modern binaların yer aldığı soyut bir şehir manzarası",
+        "b": "Mücadele yılmazlığını simgeleyen kağnı kolu ve aydınlık yarınları temsil eden meşale",
+        "c": "Rastgele seçilmiş geometrik şekiller ve neon renkler"
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Millî mücadele dönemindeki fedakarlıkları ve geleceğe umudu düşünebilirsin.",
+      "id": "s08.gorsel_sanatlar.u06.k01.orta.1",
+      "kaynak": "YZ taslağı (kazanım: GS.8.6.1)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir afiş tasarımında bağımsızlık temasını işleyen Defne, uluslararası dayanışma ve özgürlük kavramını vurgulamak için aşağıdakilerden hangisini yapmalıdır?",
+      "secenekler": {
+        "a": "Eserde sadece karanlık tonlar kullanarak yalnızlık hissi vermek",
+        "b": "Farklı kültürlerin barış içinde yaşamasını simgeleyen evrensel barış güvercini ile millî unsurları birleştirmek",
+        "c": "Millî mücadele ile hiçbir ilgisi olmayan modern taşıtlar çizmek"
+      },
+      "dogru": "b",
+      "median_time_s": 50,
+      "ipucu": "Uluslararası önem ve evrensel barış kavramlarına odaklan.",
+      "id": "s08.gorsel_sanatlar.u06.k01.orta.2",
+      "kaynak": "YZ taslağı (kazanım: GS.8.6.1)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bağımsızlığın uluslararası değerini sanatsal bir dille aktaran bir resimde, renk seçiminin duygu üzerindeki etkisi nasıldır?",
+      "secenekler": {
+        "a": "Kırmızı ve beyaz gibi zıt ve güçlü renklerin dengeli kullanımı, millî heyecanı ve kararlılığı artırır",
+        "b": "Renklerin hiçbir önemi yoktur, sadece çizgi kalitesi önemlidir",
+        "c": "Sadece siyah renk kullanmak bağımsızlığı daha iyi açıklar"
+      },
+      "dogru": "a",
+      "median_time_s": 40,
+      "ipucu": "Türk bayrağının renklerinin duygusal etkisini hatırla.",
+      "id": "s08.gorsel_sanatlar.u06.k01.orta.3",
+      "kaynak": "YZ taslağı (kazanım: GS.8.6.1)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Millî mücadele değerlerini yansıtan bir sanat eserinde en temel amaç nedir?",
+      "secenekler": {
+        "a": "Bağımsızlık bilincini ve tarihî mirası sanatsal yolla yaşatmak",
+        "b": "Sadece boya tüketmek",
+        "c": "Matematiksel çizimler yapmak"
+      },
+      "dogru": "a",
+      "median_time_s": 20,
+      "ipucu": "Ünitenin temel adına dikkat et.",
+      "id": "s08.gorsel_sanatlar.u06.k01.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: GS.8.6.1)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Aşağıdakilerden hangisi Millî Mücadele dönemini anlatan görsel sanatlar çalışmalarında sıkça kullanılan bir öğedir?",
+      "secenekler": {
+        "a": "Uzay gemileri",
+        "b": "Kağnı arabaları ve bayrak",
+        "c": "Dinozor fosilleri"
+      },
+      "dogru": "b",
+      "median_time_s": 25,
+      "ipucu": "Kurtuluş Savaşı dönemindeki taşımacılık ve sembolleri düşün.",
+      "id": "s08.gorsel_sanatlar.u06.k01.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: GS.8.6.1)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.gorsel_sanatlar.u06.k01",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.5-flash-lite",
+  "olusturma": "2026-12-20T01:40:43.191723+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: GS.8.6.1)",
+  "video": null
+}

@@ -1,0 +1,84 @@
+{
+  "ozet": "Turnuvaya katılım sürecinde, seçilen spor branşına ilişkin hareket becerilerini sergileyebilme büyük bir önem taşır. Bu beceri, bireyin bir spor dalının kurallarına uygun olarak temel teknikleri doğru ve etkili bir şekilde uygulayabilmesi anlamına gelir. Örneğin, basketbol turnuvasına katılan bir öğrencinin topu rakibe kaptırmadan doğru teknikle sürmesi ve dengeli bir şekilde pas atması bu duruma örnektir. Bu süreçte sık yapılan yanlışlardan biri, takım arkadaşının pozisyonunu dikkate almadan sadece bireysel hareket etmektir. Oysa takım sporlarında hareket becerileri, ortak bir amaç doğrultusunda diğer oyuncularla uyum içinde sergilenmelidir. Sporcular, antrenmanlarda öğrendikleri bu teknikleri maç ortamına aktararak performanslarını artırırlar. Böylece hem bireysel olarak gelişirler hem de takımlarının başarısına katkı sağlarlar. Turnuva heyecanını yönetmek ve kurallara uymak da becerilerin sergilenmesini kolaylaştırır.",
+  "sorular": [
+    {
+      "soru": "Okul basketbol turnuvasına katılan Can, maç sırasında topu sürerken sürekli yere bakmakta ve bu yüzden takım arkadaşlarının boş pozisyonlarını fark edememektedir. Can'ın bu maçta hareket becerilerini daha iyi sergileyebilmesi için öncelikle hangi değişikliği yapması beklenir?",
+      "secenekler": {
+        "a": "Topu sadece sağ el ile sürmeye çalışmak",
+        "b": "Başını kaldırarak çevreyi kontrol etmek ve takım arkadaşlarıyla pas alışverişi yapmak",
+        "c": "Rakip oyuncuların yanından hızla kaçarak bireysel şut denemek"
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Takım sporlarında çevre kontrolü ve paslaşma başarının anahtarıdır.",
+      "id": "s08.beden.u03.k01.orta.1",
+      "kaynak": "YZ taslağı (kazanım: BES.8.3.1)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Voleybol turnuvasında oynayan Zeynep, gelen topu karşılamak için kollarını erken gerginleştirmekte ve topu istediği yöne gönderememektedir. Zeynep'in bu teknik hatayı düzeltmek için yapması gereken en doğru yorum aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "a": "Top yaklaşırken dizlerini bükerek esnek bir duruş sergilemeli ve kollarını doğru zamanda uzatmalıdır",
+        "b": "Topa sadece tek eliyle vurarak daha sert bir şut çıkarmalıdır",
+        "c": "Topun tam olarak kafasına gelmesini beklemelidir"
+      },
+      "dogru": "a",
+      "median_time_s": 50,
+      "ipucu": "Voleybolda manşet tekniğinde bacakların esnekliği ve doğru zamanlama önemlidir.",
+      "id": "s08.beden.u03.k01.orta.2",
+      "kaynak": "YZ taslağı (kazanım: BES.8.3.1)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Futbol turnuvasında maç yapan Mert, takımının atağında topu kontrol ettikten sonra aceleyle ve dengesini sağlamadan şut çekmiş, bu yüzden top kaleyi bulmamıştır. Mert'in bu pozisyonda hareket becerisini doğru sergileyebilmesi için hangi aşamaları izlemesi gerekir?",
+      "secenekler": {
+        "a": "Önce dengesini sağlamalı, ardından hedefi belirleyerek kontrollü bir vuruş yapmalıdır",
+        "b": "Topa hiç bakmadan en güçlü olduğu ayağıyla gelişigüzel vurmalıdır",
+        "c": "Topu hemen rakip oyuncuya vererek savunmaya çekilmelidir"
+      },
+      "dogru": "a",
+      "median_time_s": 40,
+      "ipucu": "Şut çekerken vücut dengesi ve hedef odaklı vuruş başarıyı getirir.",
+      "id": "s08.beden.u03.k01.orta.3",
+      "kaynak": "YZ taslağı (kazanım: BES.8.3.1)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Seçilen spor branşına ilişkin temel hareket becerilerini sergilemek ne anlama gelir?",
+      "secenekler": {
+        "a": "Spor dalının kurallarına uygun teknikleri doğru şekilde uygulayabilmek",
+        "b": "Sadece maçları izleyerek kuralları ezberlemek",
+        "c": "Turnuvada sadece hakem kararlarına itiraz etmek"
+      },
+      "dogru": "a",
+      "median_time_s": 20,
+      "ipucu": "Hareket becerisi uygulamaya yöneliktir.",
+      "id": "s08.beden.u03.k01.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: BES.8.3.1)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Turnuvaya katılan bir öğrencinin takım sporlarında dikkat etmesi gereken en önemli temel kural nedir?",
+      "secenekler": {
+        "a": "Sadece kendi sayılarına odaklanmak",
+        "b": "Takım arkadaşlarıyla uyumlu hareket etmek",
+        "c": "Rakip takımla hiç konuşmamak"
+      },
+      "dogru": "b",
+      "median_time_s": 25,
+      "ipucu": "Takım sporları birlikte yapmayı gerektirir.",
+      "id": "s08.beden.u03.k01.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: BES.8.3.1)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.beden.u03.k01",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.5-flash-lite",
+  "olusturma": "2026-12-20T01:37:17.800756+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: BES.8.3.1)",
+  "video": null
+}

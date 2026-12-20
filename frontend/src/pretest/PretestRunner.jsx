@@ -4,6 +4,7 @@ import { AnimatePresence, motion } from 'framer-motion'
 import { ArrowRight, Accessibility, Ear, Eye, MessageSquareText, Play } from 'lucide-react'
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react'
 import { pretestService } from '../services/pretestService.js'
+import { syncProfile } from '../services/profileSync.js'
 import { gradeToTier, tierLabel } from '../utils/grade.js'
 import AudioPlayer from './AudioPlayer.jsx'
 import { questionsForTier } from './bank/index.js'
@@ -48,6 +49,7 @@ export default function PretestRunner({ grade, studentId, onLearn }) {
     }
     const res = scoreSession(questions, all)
     pretestService.save(studentId, { grade, tier, channels: res.channels, dominant: res.dominant, overallPct: res.overallPct, details: res.details })
+    syncProfile(studentId, grade)
     setResult(res)
     setStage('result')
   }, [choice, answers, q, i, questions, studentId, grade, tier])

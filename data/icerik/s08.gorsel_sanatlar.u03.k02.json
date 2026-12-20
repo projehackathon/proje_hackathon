@@ -1,0 +1,84 @@
+{
+  "ozet": "Görsel sanatlar dünyasında farklı akımlar, sanatçıların dünyayı görme biçimlerini tamamen değiştirmiştir. Fovizm, canlı ve gerçek dışı renklerin cesurca kullanıldığı bir akımdır; örneğin doğadaki bir ağaç kırmızı veya sarı boyanabilir. Kübizm ise nesneleri geometrik şekillere bölerek aynı anda farklı açılardan gösterir. Pop sanat ise günlük hayattaki nesneleri, reklamları ve ünlü kişileri sanatın merkezine taşır. Sık yapılan bir yanlış, bu üç akımın sadece rastgele boyama tekniklerinden ibaret olduğunu sanmaktır; oysa her birinin derin birer düşünce altyapısı vardır. Akımların temel özelliklerini kavramak eserleri anlamayı kolaylaştırır. Öğrenciler renklerin ve biçimlerin gücünü bu akımlarla keşfederler.",
+  "sorular": [
+    {
+      "soru": "Bir müzede sergilenen tablolardan birinde gökyüzünün neon pembe, atın ise yeşil renkte boyandığı görülmektedir. Sanatçı bu eserde doğayı birebir kopyalamak yerine içsel duygularını ön plana çıkarmıştır. Bu tablo hangi sanat akımının özelliklerini taşımaktadır?",
+      "secenekler": {
+        "a": "Kübizm",
+        "b": "Fovizm",
+        "c": "Pop sanat"
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Renklerin doğadaki gerçek hallerinden bağımsız ve cesurca kullanıldığı akımı hatırla.",
+      "id": "s08.gorsel_sanatlar.u03.k02.orta.1",
+      "kaynak": "YZ taslağı (kazanım: GS.8.3.2)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Mert, yaptığı resimde bir gitarı hem önden hem de profilden görünen parçalara ayırarak üst üste çizmiştir. Bu eserin hangi akımdan etkilendiği söylenebilir?",
+      "secenekler": {
+        "a": "Fovizm",
+        "b": "Pop sanat",
+        "c": "Kübizm"
+      },
+      "dogru": "c",
+      "median_time_s": 50,
+      "ipucu": "Nesneleri geometrik formlara bölüp farklı açıları tek yüzde birleştiren akımı düşün.",
+      "id": "s08.gorsel_sanatlar.u03.k02.orta.2",
+      "kaynak": "YZ taslağı (kazanım: GS.8.3.2)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Selin, odasını süslemek için en sevdiği çikolata paketinin ambalajını büyük bir tuvale aktararak tablo yapmıştır. Pop sanat akımını inceleyen bir öğretmen bu çalışmayı hangi gerekçeyle övmelidir?",
+      "secenekler": {
+        "a": "Günlük tüketim nesnelerini sanatın bir parçası haline getirdiği için",
+        "b": "Doğadaki renkleri tamamen değiştirip soyutladığı için",
+        "c": "Sadece antik dönem mitolojik kahramanları resmettiği için"
+      },
+      "dogru": "a",
+      "median_time_s": 60,
+      "ipucu": "Pop sanatın kitle kültürü ve günlük nesnelerle ilişkisine odaklan.",
+      "id": "s08.gorsel_sanatlar.u03.k02.orta.3",
+      "kaynak": "YZ taslağı (kazanım: GS.8.3.2)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Aşağıdakilerden hangisi Pop sanat akımının ana konularından biridir?",
+      "secenekler": {
+        "a": "Tarihsel savaş sahneleri",
+        "b": "Günlük tüketim ürünleri ve reklamlar",
+        "c": "Mitolojik tanrılar"
+      },
+      "dogru": "b",
+      "median_time_s": 25,
+      "ipucu": "Pop kelimesi popüler kültürden gelir.",
+      "id": "s08.gorsel_sanatlar.u03.k02.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: GS.8.3.2)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Kübizm akımının en belirgin görsel özelliği aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "a": "Geometrik şekillerin ve farklı açıların kullanılması",
+        "b": "Canlı ve parlak renklerin vahşice sürülmesi",
+        "c": "Yalnızca pastel tonların tercih edilmesi"
+      },
+      "dogru": "a",
+      "median_time_s": 30,
+      "ipucu": "Küpsü formları ve açıları hatırla.",
+      "id": "s08.gorsel_sanatlar.u03.k02.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: GS.8.3.2)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.gorsel_sanatlar.u03.k02",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.5-flash-lite",
+  "olusturma": "2026-12-20T01:40:38.989002+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: GS.8.3.2)",
+  "video": null
+}

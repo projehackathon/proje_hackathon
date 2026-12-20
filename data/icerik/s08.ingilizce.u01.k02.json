@@ -1,0 +1,84 @@
+{
+  "ozet": "Okul hayati ve egitim unitesi, ogrencilerin okul etkinlikleri, kutlamalar ve sosyal faaliyetler hakkindaki bilgileri bir araya getirmesini amaclar. Bu kapsamda spor turnuvalari, muzik dinletileri ve milli bayram kutlamalari gibi etkinlikler dinleme ve anlama calismalarinin temelini olusturur. Temel kavram olarak, okul etkinliklerini dinlerken ana fikirleri ve detaylari ayirt edebilme becerisi hedeflenir. Ornegin, bir okul radyosunda duyurulan tiyatro kulubu toplantisi ve spor musabakasi tarihlerini dogru sekilde not almak bu becerinin pratik bir gostergesidir. SIK yapilan bir yanlis ise dinlenen metindeki tum kelimeleri tek tek cevirerek anlama calismak ve etkinliklerin genel amacini kacirmaktir. Bunun yerine konusmanin ana temasina odaklanilmalidir. Ogrenciler bu sayede okul ici ve disi etkinlikleri kolayca takip edebilirler. Gunluk hayatta karsilastigimiz bu dinleme metinleri dil ogrenimimizi guclendirir.",
+  "sorular": [
+    {
+      "soru": "Listen to the announcement about the school events. Which event takes place in the school garden?",
+      "secenekler": {
+        "a": "The chess tournament in the library",
+        "b": "The spring music concert in the garden",
+        "c": "The drama club meeting in the hall"
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Bahcede gerceklesen etkinligi belirten ipucuna dikkat et.",
+      "id": "s08.ingilizce.u01.k02.orta.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.1.L2)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "According to the dialogue about national celebrations, what should students prepare for Republic Day?",
+      "secenekler": {
+        "a": "A poetry reading and flag decorations",
+        "b": "A science project about space",
+        "c": "A basketball match announcement"
+      },
+      "dogru": "a",
+      "median_time_s": 50,
+      "ipucu": "Milli bayramlar icin yapilan susleme ve etkinliklere odaklan.",
+      "id": "s08.ingilizce.u01.k02.orta.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.1.L2)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Teacher: What are we going to do for environmental week? Tom: We are going to plant trees and clean the school yard. According to the dialogue, what is the main goal?",
+      "secenekler": {
+        "a": "To organize a sports competition",
+        "b": "To improve and protect the school environment",
+        "c": "To practice music instruments"
+      },
+      "dogru": "b",
+      "median_time_s": 40,
+      "ipucu": "Cevre haftasi ve yapilan calismalarin ortak amacini dusun.",
+      "id": "s08.ingilizce.u01.k02.orta.3",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.1.L2)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Which one is a school event related to sports?",
+      "secenekler": {
+        "a": "Football tournament",
+        "b": "Math exam",
+        "c": "Science lesson"
+      },
+      "dogru": "a",
+      "median_time_s": 20,
+      "ipucu": "Spor ile ilgili kelimeyi arayin.",
+      "id": "s08.ingilizce.u01.k02.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.1.L2)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "What do students usually do during national celebrations at school?",
+      "secenekler": {
+        "a": "Sing songs and recite poems",
+        "b": "Write computer codes",
+        "c": "Do physics experiments"
+      },
+      "dogru": "a",
+      "median_time_s": 25,
+      "ipucu": "Bayram kutlamalarindaki geleneksel etkinlikleri hatirla.",
+      "id": "s08.ingilizce.u01.k02.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.1.L2)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.ingilizce.u01.k02",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.5-flash-lite",
+  "olusturma": "2026-12-20T01:40:46.711453+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: ENG.8.1.L2)",
+  "video": null
+}

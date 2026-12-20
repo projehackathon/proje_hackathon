@@ -1,0 +1,84 @@
+{
+  "ozet": "Tebbet suresi Kur'an-ı Kerim'in kısa surelerinden biridir ve İslamiyet'in ilk dönemlerinde nazil olmuştur. Surede Hz. Muhammed'e karşı çıkan ve düşmanlık eden Ebu Leheb ile eşinin tutumları ele alınmaktadır. Tebbet suresinin temel mesajı, kişinin haksızlık, kötülük ve inkarcı tutumları karşısında kötü bir sonla karşılaşacağıdır. Örneğin, günlük hayatta da başkalarına zarar veren, iyiliğe engel olan kişilerin zamanla yalnızlaşacağı ve yaptıklarının karşılığını göreceği ifade edilir. Bu surenin yorumlanmasında sık yapılan bir yanlış, surenin sadece geçmişteki belirli kişileri hedef aldığını düşünerek bugünkü evrensel ahlaki derslerini göz ardı etmektir. Oysa sure, her dönemde haksızlığa karşı durmanın ve kötülükten sakınmanın önemini hatırlatır.",
+  "sorular": [
+    {
+      "soru": "Tebbet suresinde geçen olaylar ve mesajlar göz önüne alındığında, surenin vurguladığı temel düşünce aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "a": "Kötülükte ısrar eden ve hakikate karşı çıkanların hüsrana uğrayacağı",
+        "b": "Maddi zenginliğin insanı her durumda mutlu edeceği",
+        "c": "Sadece geçmişteki toplumsal olayların hatırlatılması gerektiği"
+      },
+      "dogru": "a",
+      "median_time_s": 45,
+      "ipucu": "Surenin sonundaki hüsran ve başarısızlık vurgusuna dikkat et.",
+      "id": "s08.din.u01.k04.orta.1",
+      "kaynak": "YZ taslağı (kazanım: DKAB.8.1.4)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Okulda arkadaşlarına sürekli haksızlık eden ve onların iyiliğini çekemeyen bir öğrenciye öğretmenleri Tebbet suresinin ana fikrini hatırlatmıştır. Buna göre bu sure hangi davranışın yanlışlığını göstermektedir?",
+      "secenekler": {
+        "a": "Yardımlaşma ve paylaşma bilinciyle hareket etmek",
+        "b": "İyiliğe engel olmak ve düşmanca tutum sergilemek",
+        "c": "Zor durumlarda sabırlı ve kararlı olmak"
+      },
+      "dogru": "b",
+      "median_time_s": 40,
+      "ipucu": "Surenin kimin tutumunu eleştirdiğini düşün.",
+      "id": "s08.din.u01.k04.orta.2",
+      "kaynak": "YZ taslağı (kazanım: DKAB.8.1.4)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir grup öğrenci Tebbet suresi üzerine araştırma yaparken şu sonuca varmıştır: 'Bu sure sadece bir dönemin tarihini anlatmaz, aynı zamanda kötü tutumların sonuçları hakkında evrensel bir uyarıdır.' Öğrencilerin bu yorumu yapmasında surenin hangi özelliği etkili olmuştur?",
+      "secenekler": {
+        "a": "Ahlaki dersler içermesi ve evrensel bir mesaj barındırması",
+        "b": "Sadece maddi konulara değinmesi",
+        "c": "Gelecekteki bilimsel gelişmeleri önceden haber vermesi"
+      },
+      "dogru": "a",
+      "median_time_s": 50,
+      "ipucu": "Surelerin sadece tarihte kalmadığı, bugüne de seslendiği yönüne odaklan.",
+      "id": "s08.din.u01.k04.orta.3",
+      "kaynak": "YZ taslağı (kazanım: DKAB.8.1.4)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Tebbet suresi Kur'an-ı Kerim'in kaçıncı cüzünde veya neresinde yer alır sorusundan ziyade, surenin adını aldığı kişi kimdir?",
+      "secenekler": {
+        "a": "Ebu Leheb",
+        "b": "Hz. Ebubekir",
+        "c": "Hz. Ömer"
+      },
+      "dogru": "a",
+      "median_time_s": 20,
+      "ipucu": "Surede adı geçen ve Peygamberimize karşı çıkan kişidir.",
+      "id": "s08.din.u01.k04.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: DKAB.8.1.4)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Tebbet kelimesi sözlük anlamı olarak aşağıdakilerden hangisini ifade eder?",
+      "secenekler": {
+        "a": "Kurumak, helak olmak veya hüsrana uğramak",
+        "b": "Zenginleşmek ve kazanç elde etmek",
+        "c": "Barışmak ve dost olmak"
+      },
+      "dogru": "a",
+      "median_time_s": 25,
+      "ipucu": "Surenin ana temasındaki olumsuz sonuca bakın.",
+      "id": "s08.din.u01.k04.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: DKAB.8.1.4)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.din.u01.k04",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.5-flash-lite",
+  "olusturma": "2026-12-20T01:38:12.900810+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: DKAB.8.1.4)",
+  "video": null
+}
