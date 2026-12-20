@@ -1,0 +1,84 @@
+{
+  "ozet": "Okul hayatı ve eğitim ünitesi, öğrencilerin günlük okul deneyimlerini, etkinliklerini ve kutlamalarını anlamalarını sağlar. Bu ünitede spor turnuvaları, müzik kulüpleri, tiyatro gösterileri, çevre düzenleme çalışmaları ve milli bayram kutlamaları gibi konular işlenir. Temel amaç, metin okumadan önce görsellerden ve başlıklardan yola çıkarak tahmin yürütme becerisini geliştirmektir. Örneğin, üzerinde müzik aletleri ve sahne olan bir afiş gördüğümüzde, metnin bir okul konseri veya tiyatro gösterisi hakkında olacağını tahmin edebiliriz. Sık yapılan bir yanlış, metni okumadan önce başlık ve görsellere hiç dikkat etmeden doğrudan tüm kelimeleri tek tek çevirmeye çalışmaktır; oysa ön okuma stratejileri anlamayı çok daha kolaylaştırır.",
+  "sorular": [
+    {
+      "soru": "Ayşe, okulun web sitesinde 'Spring Concert and Drama Club' başlığını ve gitar çalan öğrenci fotoğraflarını görür. Metni okumadan önce bunun ne hakkında olacağını düşünür. Aşağıdakilerden hangisi Ayşe'nin bu görsellere bakarak yapacağı en doğru ön tahmin olabilir?",
+      "secenekler": {
+        "a": "Okul bahçesine yeni ağaç dikme kampanyası",
+        "b": "Müzik ve tiyatro kulübünün bahar etkinlikleri",
+        "c": "Matematik ve fen bilgisi proje ödevleri"
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Başlıktaki anahtar kelimelere ve fotoğraflardaki detaylara dikkat et.",
+      "id": "s08.ingilizce.u01.k06.orta.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.1.R1)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir okul dergisinde 'National Sovereignty and Children's Day Celebrations' başlıklı bir sayfa açılmıştır. Sayfada şiir okuyan öğrenciler ve bayraklarla süslenmiş bir sınıf resmi vardır. Bu ipuçlarına göre metnin içeriği için aşağıdakilerden hangisi söylenemez?",
+      "secenekler": {
+        "a": "Milli bir bayramın okuldaki kutlama hazırlıklarını anlatır.",
+        "b": "Öğrencilerin hazırladığı gösterilerden bahseder.",
+        "c": "Fen laboratuvarındaki deney sonuçlarını açıklar."
+      },
+      "dogru": "c",
+      "median_time_s": 50,
+      "ipucu": "Başlıktaki 'Children's Day' ifadesi ve bayrak görselleri sana neyi hatırlatıyor?",
+      "id": "s08.ingilizce.u01.k06.orta.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.1.R1)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Kerem, okul dergisinde 'Green School Project' başlıklı bir yazı okumadan önce inceleme yapmaktadır. Yazının yanında toprak kazan öğrenciler ve geri dönüşüm kutuları resmi vardır. Bu görsel ve başlık ilişkisi Kerem'e metnin ana fikri hakkında neyi ipucu olarak verir?",
+      "secenekler": {
+        "a": "Okul çevresini geliştirme ve doğayı koruma çalışmalarını",
+        "b": "Okul tiyatro salonunun perde tasarımını",
+        "c": "Geleneksel yıl sonu müzik yarışmasını"
+      },
+      "dogru": "a",
+      "median_time_s": 40,
+      "ipucu": "Green kelimesi ve toprakla uğraşan öğrenciler hangi çevre konusunu işaret eder?",
+      "id": "s08.ingilizce.u01.k06.orta.3",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.1.R1)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Okul hayatı ve eğitim ünitesinde işlenen 'Sports Club' terimi Türkçe'de hangi anlama gelir?",
+      "secenekler": {
+        "a": "Spor kulübü",
+        "b": "Yemekhane",
+        "c": "Kütüphane"
+      },
+      "dogru": "a",
+      "median_time_s": 20,
+      "ipucu": "Sports kelimesinin anlamını düşün.",
+      "id": "s08.ingilizce.u01.k06.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.1.R1)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Metin okumadan önce başlık ve resimlere bakarak ne hakkında olduğunu tahmin etme çalışmasına ne ad verilir?",
+      "secenekler": {
+        "a": "Ön okuma ve tahmin etme",
+        "b": "Sadece yabancı kelime ezberleme",
+        "c": "Metni sesli okuma"
+      },
+      "dogru": "a",
+      "median_time_s": 25,
+      "ipucu": "Okumaya hazırlık aşamasıdır.",
+      "id": "s08.ingilizce.u01.k06.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.1.R1)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.ingilizce.u01.k06",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.5-flash-lite",
+  "olusturma": "2026-12-20T01:41:38.947629+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: ENG.8.1.R1)",
+  "video": null
+}

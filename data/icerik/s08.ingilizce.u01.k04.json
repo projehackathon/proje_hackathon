@@ -1,0 +1,84 @@
+{
+  "ozet": "Okul yaşamı ve eğitim ünitesinde dinleme ve izleme çalışmaları, okul etkinlikleri ve kutlamaları hakkında bilgi sahibi olmamızı sağlar. Temel kavram, dinlediğimiz veya izlediğimiz içeriklerdeki olaylar, duygular ve fikirler üzerinde kendi yaşamımızla bağ kurarak düşünmektir. Örneğin, okulumuzda düzenlenen bir müzik festivali veya ulusal egemenlik kutlaması ile ilgili bir video izledikten sonra, bu etkinliklerin bize hissettirdiklerini kendi anılarımızla karşılaştırıp ifade edebiliriz. Sık yapılan bir yanlış, dinlenen materyali sadece kelime anlamıyla çevirip geçmek, içerikteki duygu ve düşünceleri kendi deneyimlerimizle ilişkilendirmemektir. Oysa bu süreç, başkalarının okul deneyimlerini anlamamıza ve kendi okulumuzdaki etkinliklere farklı bir bakış açısıyla yaklaşmamıza yardımcı olur. Bu sayede hem dil becerilerimizi geliştirir hem de sosyal bağlarımızı güçlendiririz.",
+  "sorular": [
+    {
+      "soru": "Ayşe okul radyosunda ulusal bir kutlama ile ilgili yapılan bir konuşmayı dinlemiştir. Konuşmacı, bayram hazırlıklarının öğrencileri nasıl bir araya getirdiğinden ve herkesin ortak bir heyecan paylaştığından bahsetmiştir. Buna göre, Ayşe bu dinleme metniyle ilgili kendi hayatı arasında nasıl bir bağ kurmalıdır?",
+      "secenekler": {
+        "a": "Kendi okulundaki törenlerde yaşadığı birlik ve heyecan duygusunu hatırlayarak karşılaştırma yapmalıdır",
+        "b": "Sadece konuşmada geçen yabancı kelimelerin Türkçe anlamlarını ezberlemelidir",
+        "c": "Konuşmacının ses tonunu eleştirerek törenlerin gereksiz olduğunu düşünmelidir"
+      },
+      "dogru": "a",
+      "median_time_s": 45,
+      "ipucu": "Kendi deneyimlerinle ortak duyguları eşleştirmeye odaklan.",
+      "id": "s08.ingilizce.u01.k04.orta.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.1.L4)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Mehmet, okul dergisi için spor kulübünün düzenlediği turnuva hakkında bir ses kaydı dinlemiştir. Kayıtta, takım çalışmasının öğrencilerin çevre bilincini nasıl geliştirdiği anlatılmaktadır. Bu içerik dinlendikten sonra Mehmet'in yapması gereken en uygun yansıtma hangisidir?",
+      "secenekler": {
+        "a": "Sadece turnuvanın hangi gün yapıldığını bir yere not etmek",
+        "b": "Kendi katıldığı bir etkinlikte takım olarak çevreye nasıl katkı sağladıklarını düşünmek",
+        "c": "Turnuvayı kazanan takımın oyuncularının isimlerini ezberlemek"
+      },
+      "dogru": "b",
+      "median_time_s": 40,
+      "ipucu": "Dinlenen bilgiyi kendi yaşamınla ilişkilendirmelisin.",
+      "id": "s08.ingilizce.u01.k04.orta.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.1.L4)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Zeynep, okul tiyatro kulübünün sahneye koyduğu oyunun hazırlık sürecini anlatan bir video izlemiştir. Videoda öğrencilerin prova yaparken yaşadıkları zorluklar ve bu zorlukları birlikte nasıl aştıkları vurgulanmaktadır. Zeynep'in bu izleme sürecinden sonra çıkaracağı en anlamlı sonuç ne olmalıdır?",
+      "secenekler": {
+        "a": "Tiyatro oyunlarında ezber yapmanın çok zor olduğu",
+        "b": "Okul etkinliklerinin sadece eğlence amaçlı yapıldığı",
+        "c": "Ortak bir hedef için çalışmanın ve yardımlaşmanın zorlukları yenmeyi sağladığı"
+      },
+      "dogru": "c",
+      "median_time_s": 50,
+      "ipucu": "İçeriğin ana fikri ile kendi sosyal deneyimlerini birleştir.",
+      "id": "s08.ingilizce.u01.k04.orta.3",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.1.L4)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Okul hayatı ve kutlamalarla ilgili bir dinleme metninde temel amaç aşağıdakilerden hangisidir?",
+      "secenekler": {
+        "a": "Dinlenen içerikle ilgili duygu, düşünce ve deneyimleri fark etmek",
+        "b": "Metindeki tüm kelimeleri kusursuz bir şekilde ezberlemek",
+        "c": "Sadece konuşmacının ses tonunu değerlendirmek"
+      },
+      "dogru": "a",
+      "median_time_s": 25,
+      "ipucu": "Metni dinledikten sonra kendimizle nasıl bir bağ kurduğumuzu düşün.",
+      "id": "s08.ingilizce.u01.k04.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.1.L4)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Okulumuzda düzenlenen ulusal gün kutlamaları ve spor etkinlikleri bize neyi kazandırmayı amaçlar?",
+      "secenekler": {
+        "a": "Yalnızca ders çalışmayı unutturmayı",
+        "b": "Ortak duyguları paylaşmayı ve okul ortamını geliştirmeyi",
+        "c": "Sadece yabancı dil sınavlarına hazırlanmayı"
+      },
+      "dogru": "b",
+      "median_time_s": 20,
+      "ipucu": "Etkinliklerin sosyal ve duygusal yönüne odaklan.",
+      "id": "s08.ingilizce.u01.k04.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.1.L4)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.ingilizce.u01.k04",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.5-flash-lite",
+  "olusturma": "2026-12-20T01:41:40.177987+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: ENG.8.1.L4)",
+  "video": null
+}

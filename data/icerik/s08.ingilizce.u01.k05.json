@@ -1,0 +1,84 @@
+{
+  "ozet": "Okul hayatı ve eğitim, günlük yaşamımızın en renkli ve öğretici parçalarından biridir. Bu ünitede öğrenciler, okul etkinlikleri ve kutlamaları gibi konularda doğru telaffuz ve tonlama yapmayı öğrenirler. Örneğin, bir kutlama sırasında 'The school concert is on Monday' cümlesini kurarken doğru vurguyu yapmak iletişimi güçlendirir. Sık yapılan bir yanlışı ise kelimeleri tek tek ve vurgusuz okuyarak robotik bir ses tonu kullanmaktır. Doğal bir akış yakalamak için cümle içindeki anahtar kelimelere dikkat edilmelidir.",
+  "sorular": [
+    {
+      "soru": "Ayşe okulda düzenlenecek tiyatro kulübü etkinliği için arkadaşına davetiye hazırlamaktadır. Arkadaşına cümlenin hangi bölümünü vurgulaması gerektiğini söylerken dikkatli olmalıdır? 'Our school drama club will stage a great play on Friday.' cümlesinde ana kutlama gününü vurgulamak isteyen Ayşe hangi kelimenin tonlamasını artırmalıdır?",
+      "secenekler": {
+        "a": "drama",
+        "b": "Friday",
+        "c": "club"
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Kutlamanın veya etkinliğin yapıldığı zaman bildiren kelimeye odaklan.",
+      "id": "s08.ingilizce.u01.k05.orta.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.1.P1)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir okul kutlaması sırasında karşılıklı konuşma yapan iki öğrenciden biri, 'The national day celebration starts at ten.' derken saat bilgisini net bir şekilde aktarmak istemektedir. Bu durumda öğrenci hangi ses bilgisi unsuruna özellikle dikkat etmelidir?",
+      "secenekler": {
+        "a": "Cümlenin sonundaki sesin düşmesine",
+        "b": "Saat bildiren sayı kelimesindeki tonlamaya",
+        "c": "Özne grubunun çok hızlı söylenmesine"
+      },
+      "dogru": "b",
+      "median_time_s": 40,
+      "ipucu": "Karşı tarafa net olarak iletilmek istenen kritik bilgi zamandır.",
+      "id": "s08.ingilizce.u01.k05.orta.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.1.P1)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Okul bahçesini çevre dostu yapmak için düzenlenen bir etkinlikte öğrenciler slogan atmaktadır. 'Let us clean our green school yard!' cümlesini coşkulu ve doğal bir intonasyonla söylemek isteyen bir grup, ses tonunu nasıl ayarlamalıdır?",
+      "secenekler": {
+        "a": "Düz ve fısıltı halinde okumalıdır",
+        "b": "Heyecanı ve eylemi belirten kelimelerde ses tonunu yükseltmelidir",
+        "c": "Sadece son kelimeyi uzatarak okumalıdır"
+      },
+      "dogru": "b",
+      "median_time_s": 50,
+      "ipucu": "Coşkulu kutlama ve etkinlik cümlelerinde duygu tonlaması önemlidir.",
+      "id": "s08.ingilizce.u01.k05.orta.3",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.1.P1)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "İngilizcede bir kelimeyi veya cümleyi söylerken sesin alçalması veya yükselmesi olayına ne ad verilir?",
+      "secenekler": {
+        "a": "Intonation",
+        "b": "Spelling",
+        "c": "Writing"
+      },
+      "dogru": "a",
+      "median_time_s": 20,
+      "ipucu": "Tonlama kelimesinin İngilizce karşılığını düşün.",
+      "id": "s08.ingilizce.u01.k05.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.1.P1)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "Okul etkinlikleri ile ilgili bir kelime grubunu seslendirirken doğru sesletim yapabilmek için öncelikle ne yapılmalıdır?",
+      "secenekler": {
+        "a": "Kelimenin anlamını hiç önemsemeden hızlıca okunmalıdır",
+        "b": "Kelimelerin bağlamdaki doğru telaffuzu dinlenip uygulanmalıdır",
+        "c": "Sadece sessiz harfler bastırılarak okunmalıdır"
+      },
+      "dogru": "b",
+      "median_time_s": 25,
+      "ipucu": "Doğru telaffuz için önce dinlemek ve akılda tutmak gerekir.",
+      "id": "s08.ingilizce.u01.k05.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.1.P1)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.ingilizce.u01.k05",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.5-flash-lite",
+  "olusturma": "2026-12-20T01:41:42.895079+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: ENG.8.1.P1)",
+  "video": null
+}

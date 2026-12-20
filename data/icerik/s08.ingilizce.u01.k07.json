@@ -1,0 +1,84 @@
+{
+  "ozet": "Okul hayati ve egitim, sadece dersliklerdeki calismalardan ibaret olmayip okul etkinlikleri ve kutlamalarla zenginlesen sosyal bir surectir. Bu kavram, ogrencilerin spor, muzik, tiyatro gibi etkinliklerle birlikte calisma becerilerini gelistirmesini ve cevre bilinci kazanmasini ifade eder. Ayni zamanda milli bayramlar ve kutlamalar gibi toplumsal degerleri de kapsar. Ornegin, okulda duzenlenen bir bahar senligi veya 23 Nisan kutlamasi bu kapsamda degerlendirilir. Okuma metinlerinde goz gezdirme ve hizli tarama gibi yontemler kullanarak ana fikre hizlica ulasmak mumkundur. Ogrenciler metin icindeki temel bilgileri bir araya getirerek genel bir degerlendirme yapabilirler. SIK yapilan bir yanlis ise, metinleri anlamadan sadece kelime cevirisi yapmaya calismaktir; oysa onemli olan metnin butunundeki amaci kavramaktir.",
+  "sorular": [
+    {
+      "soru": "Ayse, okul dergisinde 'School Events and Celebrations' baslikli bir yazi okumaktadir. Yazida ogrencilerin tiyatro kulubu kurdugu, agac dikme etkinlikleri yaptigi ve milli bayramlar icin koro calistigi anlatilmaktadir. Bu metne gore asagidakilerden hangisi ogrencilerin ortak amaci olamaz?",
+      "secenekler": {
+        "a": "Sosyal ve cevresel etkinliklerle okul hayatini renklendirmek",
+        "b": "Sadece sinav notlarini yukseltmek icin bireysel calismak",
+        "c": "Kulturel ve sportif faaliyetlerde birlikte rol almak"
+      },
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Metinde bahsedilen etkinliklerin sosyal ve toplumsal yonune odaklanin.",
+      "id": "s08.ingilizce.u01.k07.orta.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.1.R2)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Bir okulda duzenlenen 'Environmental Week' kapsaminda ogrenciler okul bahcesini temizlemis ve yeni fidanlar dikmistir. Bu durum asagidaki konulardan hangisiyle dogrudan iliskilidir?",
+      "secenekler": {
+        "a": "Developing the environment",
+        "b": "Musical performances",
+        "c": "National days"
+      },
+      "dogru": "a",
+      "median_time_s": 35,
+      "ipucu": "Cevre bilinci ve agac dikme gibi faaliyetlerin ingilizce karsiligini dusunun.",
+      "id": "s08.ingilizce.u01.k07.orta.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.1.R2)",
+      "zorluk": "orta"
+    },
+    {
+      "soru": "Mehmet, okul dergisindeki uzun bir metni hizlica tarayarak spor turnuvalari ile ilgili kisimlari bulmak istemektedir. Hangi okuma yontemini kullanmalidir?",
+      "secenekler": {
+        "a": "Skimming",
+        "b": "Scanning",
+        "c": "Translating word by word"
+      },
+      "dogru": "b",
+      "median_time_s": 40,
+      "ipucu": "Belirli bir bilgiyi metin icinde arayip bulma tekniginin adini hatirlayin.",
+      "id": "s08.ingilizce.u01.k07.orta.3",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.1.R2)",
+      "zorluk": "orta"
+    }
+  ],
+  "kolay_sorular": [
+    {
+      "soru": "Asagidakilerden hangisi okul kutlamalari ve etkinlikleri kapsaminda yer almaz?",
+      "secenekler": {
+        "a": "Sports tournaments",
+        "b": "Math exams",
+        "c": "Music festivals"
+      },
+      "dogru": "b",
+      "median_time_s": 20,
+      "ipucu": "Etkinlik ve kutlama ile sinav arasindaki farki dusunun.",
+      "id": "s08.ingilizce.u01.k07.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.1.R2)",
+      "zorluk": "kolay"
+    },
+    {
+      "soru": "National days and celebrations ifadesinin Turkce karsiligi hangisidir?",
+      "secenekler": {
+        "a": "Milli gunler ve kutlamalar",
+        "b": "Sinif ici kurallar",
+        "c": "Haftalik ders programi"
+      },
+      "dogru": "a",
+      "median_time_s": 15,
+      "ipucu": "National kelimesinin milli anlamina odaklanin.",
+      "id": "s08.ingilizce.u01.k07.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: ENG.8.1.R2)",
+      "zorluk": "kolay"
+    }
+  ],
+  "node_id": "s08.ingilizce.u01.k07",
+  "uretim": "llm",
+  "dogrulandi": false,
+  "model": "gemini-3.5-flash-lite",
+  "olusturma": "2026-12-20T01:41:39.164403+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: ENG.8.1.R2)",
+  "video": null
+}
