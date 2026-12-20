@@ -44,6 +44,7 @@ class Engine:
         self.pretest_loader = pretest_loader  # sınıf -> ön-test maddeleri (bant dosyası)
         self.students: dict[str, StudentState] = {}
         self.alerts: list[dict] = []
+        self.store = None  # callable(ev, kaynak): kalıcı kayıt (main.py bağlar); yeniden oynatmada None
 
     def state(self, student_id: str) -> StudentState:
         if student_id not in self.students:
@@ -67,6 +68,32 @@ class Engine:
 
     # ------------------------------------------------------------------ ana giriş
     def process(self, ev: dict) -> list[dict]:
+        """Olayı işler; kayıt açıksa gelen olayı ve türetilenleri veritabanına yazar."""
+        if self.store is None:
+            return self._process(ev)
+        ev = {**ev, "timestamp": ev.get("timestamp") or _now().isoformat()}
+        self.store(ev, "ui")
+        out = self._process(ev)
+        for d in out:
+            self.store(d, "turetilmis")
+        return out
+
+    def replay(self, events: list[dict]) -> int:
+        """Kayıtlı arayüz olaylarını yeniden oynatıp bellek içi durumu kurar (kayıt yapmadan)."""
+        store, self.store = self.store, None
+        n = 0
+        try:
+            for ev in events:
+                try:
+                    self._process(ev)
+                    n += 1
+                except Exception:  # noqa: BLE001 - bozuk/eski bir olay açılışı engellemesin
+                    continue
+        finally:
+            self.store = store
+        return n
+
+    def _process(self, ev: dict) -> list[dict]:
         sid, et, p = ev["student_id"], ev["event_type"], ev.get("payload", {})
         sess = ev.get("session_id")
         st = self.state(sid)

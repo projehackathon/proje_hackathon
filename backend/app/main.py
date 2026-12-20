@@ -11,7 +11,7 @@ from fastapi.middleware.cors import CORSMiddleware
 from fastapi.responses import JSONResponse
 from pydantic import BaseModel, Field
 
-from . import demo
+from . import db, demo
 from .content import get_content
 from .curriculum import Curriculum
 from .engine import risk as risk_mod
@@ -42,6 +42,9 @@ def build_engine() -> Engine:
 
 
 engine = build_engine()
+# Kalıcılık: açılışta kayıtlı olaylardan durumu geri kur, sonra yeni olayları kaydet.
+RESTORED = engine.replay(db.ui_events())
+engine.store = db.record_event
 app = FastAPI(title="MindGraph", version="1.0.0")
 app.add_middleware(
     CORSMiddleware,
@@ -129,7 +132,18 @@ def coach(body: CoachIn) -> dict:
         reply = _COACH_LOCAL[emo].format(konu=konu)
     if risk_level == "red" and "kolay" not in reply.lower():
         reply += " İstersen sıradaki adımı daha kolay bir soruyla başlatalım."
+    if body.student_id:
+        from datetime import datetime, timezone
+
+        db.record_chat(body.student_id, body.message, reply, emo, risk_level, body.konu,
+                       datetime.now(timezone.utc).isoformat(), source)
     return {"reply": reply, "source": source, "emotion": emo, "risk_level": risk_level}
+
+
+@app.get("/students/{student_id}/history")
+def student_history(student_id: str, limit: int = 200) -> dict:
+    """Kalıcı geçmiş: koç sohbeti, duygu/risk sinyalleri ve öğretmen uyarıları (en yeni önce)."""
+    return {"student_id": student_id, **db.history(student_id, max(1, min(limit, 1000)))}
 
 
 # ----------------------------------------------------------------------- genel
@@ -217,6 +231,7 @@ def student(student_id: str) -> dict:
 @app.post("/students/{student_id}/reset")
 def reset(student_id: str) -> dict:
     engine.reset(student_id)
+    db.forget(student_id)
     return {"ok": True}
 
 
