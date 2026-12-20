@@ -2,6 +2,7 @@
 from __future__ import annotations
 
 import json
+import os
 import re
 from pathlib import Path
 
@@ -106,7 +107,8 @@ def coach(body: CoachIn) -> dict:
     risk_level = risk_mod.level(st.risk) if st else "green"
     konu = body.konu or "bu konu"
     reply, source = None, "local"
-    if llm.configured():
+    # Koç varsayılan olarak yerel yanıt verir (LLM kotası içeriğe kalsın). COACH_PROVIDER=llm ile Gemini açılır.
+    if os.getenv("COACH_PROVIDER", "local") == "llm" and llm.configured():
         prompt = (
             "Sen 1-12. sınıf öğrencilerine yardım eden sıcak, kısa konuşan bir öğrenme koçusun. "
             "Türkçe, en çok 3 cümle yaz. Cevabı doğrudan verme; ipucu ve yönlendirici soru ver. "

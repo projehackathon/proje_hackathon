@@ -46,6 +46,7 @@ def main() -> None:
     ap = argparse.ArgumentParser(description=__doc__)
     ap.add_argument("--siniflar", default="8")
     ap.add_argument("--hepsi", action="store_true")
+    ap.add_argument("--bekle", action="store_true", help="kota dolunca durma; 30 dk bekleyip tekrar dene (en çok 12 saat)")
     ap.add_argument("--isci", type=int, default=4, help="eşzamanlı istek (LLM_RPM sınırı yine geçerli)")
     a = ap.parse_args()
     order = [int(x) for x in a.siniflar.split(",") if x]
@@ -71,9 +72,15 @@ def main() -> None:
                 st["failed"] += 1
                 st["streak"] += 1
                 log(f"HATA {nid}: {str(exc)[:120]}")
-                if st["streak"] >= 12:
-                    st["stop"] = True
-                    log(f"DURDU: art arda {st['streak']} hata (kota olabilir). Yeni: {st['made']}")
+                if st["streak"] >= 12 and not st["stop"]:
+                    if a.bekle and st.get("waited", 0) < 24:
+                        st["waited"] = st.get("waited", 0) + 1
+                        log(f"Kota/bağlantı: 30 dk bekleniyor ({st['waited']}/24). Yeni: {st['made']}")
+                        time.sleep(1800)
+                        st["streak"] = 0
+                    else:
+                        st["stop"] = True
+                        log(f"DURDU: art arda {st['streak']} hata (kota olabilir). Yeni: {st['made']}")
         except Exception as exc:  # noqa: BLE001 - tek konu işi durdurmasın
             with lock:
                 st["failed"] += 1
