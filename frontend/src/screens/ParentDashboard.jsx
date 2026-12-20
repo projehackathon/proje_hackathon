@@ -41,6 +41,7 @@ export default function ParentDashboard({ student, onMessage, viewer = 'Ebeveyn'
   const [period, setPeriod] = useState(28)
   const [tick, setTick] = useState(0)
   const live = useLive(student.studentId)
+  const liveEmo = live?.emotion ?? null
 
   useEffect(() => {
     const on = () => setTick((t) => t + 1)
@@ -52,16 +53,16 @@ export default function ParentDashboard({ student, onMessage, viewer = 'Ebeveyn'
   const d = useMemo(() => {
     void tick
     return {
-      series: progressService.series(id, period),
+      series: progressService.series(id, period, liveEmo),
       profile: progressService.profile(id),
-      alert: wellbeingService.alert(id),
+      alert: wellbeingService.alert(id, liveEmo),
       focus: wellbeingService.focus(id),
       overall: progressService.overall(id),
       week: progressService.weeklyStudyMin(id),
       units: progressService.units(),
       today: wellbeingService.series(id, 1)[0],
     }
-  }, [id, period, tick])
+  }, [id, period, tick, liveEmo])
 
   const labels = d.series.map((x) => fmt(x.date))
   const dom = d.profile.dominant === 'dengeli' ? 'Dengeli' : CHANNELS[d.profile.dominant]

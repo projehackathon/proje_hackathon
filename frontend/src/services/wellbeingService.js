@@ -6,13 +6,26 @@ import { pretestService } from './pretestService.js'
 
 const key = (id) => `mg.wellbeing.${id}`
 const read = (id) => { try { return JSON.parse(localStorage.getItem(key(id))) ?? {} } catch { return {} } }
+const LIVE_EFFECT = {
+  motivasyonlu: (d) => ({ motivation: Math.max(d.motivation, 4), stress: Math.min(d.stress, 2) }),
+  kaygı: (d) => ({ stress: Math.max(d.stress, 4) }),
+  bıkkınlık: (d) => ({ motivation: Math.min(d.motivation, 2), energy: Math.min(d.energy, 3) }),
+  kafa_karışıklığı: (d) => ({ stress: Math.max(d.stress, 3), motivation: Math.min(d.motivation, 3) }),
+}
 const avg = (a) => (a.length ? a.reduce((x, y) => x + y, 0) / a.length : 0)
 
 export const wellbeingService = {
   /** Son `days` günün birleşik serisi (seed + check-in). */
-  series(studentId, days = 28) {
+  series(studentId, days = 28, live = null) {
     const mine = read(studentId)
-    return seedDays(28).map((d) => ({ ...d, ...(mine[d.date] ?? {}), checkedIn: !!mine[d.date] })).slice(-days)
+    const out = seedDays(28).map((d) => ({ ...d, ...(mine[d.date] ?? {}), checkedIn: !!mine[d.date] }))
+    // Canlı sohbet duygusu bugünün noktasına yansır; öğrencinin kendi check-in'i (öz-beyan) varsa o kazanır.
+    const today = out.at(-1)
+    if (live && today && !today.checkedIn && live.confidence >= 0.6) {
+      const adj = LIVE_EFFECT[live.label]
+      if (adj) Object.assign(today, adj(today), { fromChat: true })
+    }
+    return out.slice(-days)
   },
   checkedInToday: (studentId) => !!read(studentId)[dayKey(Date.now())],
   addCheckIn(studentId, { energy, stress, motivation }) {
@@ -23,8 +36,8 @@ export const wellbeingService = {
   },
 
   /** Anlamlı stres artışı / motivasyon düşüşü: son 5 gün vs önceki 7 gün. */
-  alert(studentId) {
-    const s = this.series(studentId, 28)
+  alert(studentId, live = null) {
+    const s = this.series(studentId, 28, live)
     const recent = s.slice(-5), before = s.slice(-12, -5)
     const stress = avg(recent.map((d) => d.stress)), mot = avg(recent.map((d) => d.motivation))
     const stressUp = stress - avg(before.map((d) => d.stress)), motDown = avg(before.map((d) => d.motivation)) - mot
@@ -49,7 +62,7 @@ export const wellbeingService = {
 }
 
 export const progressService = {
-  series: (id, days = 28) => wellbeingService.series(id, days),
+  series: (id, days = 28, live = null) => wellbeingService.series(id, days, live),
   overall: (id) => wellbeingService.series(id, 28).at(-1).progress,
   weeklyStudyMin(id) { return wellbeingService.series(id, 7).reduce((a, d) => a + d.studyMin, 0) },
   units: () => SEED_UNITS,
