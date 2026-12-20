@@ -81,6 +81,7 @@ def main() -> None:
                         st["waited"] = st.get("waited", 0) + 1
                         log(f"Kota/bağlantı: 30 dk bekleniyor ({st['waited']}/24). Yeni: {st['made']}")
                         time.sleep(1800)
+                        llm._exhausted.clear()  # kota sıfırlanmış olabilir: modelleri yeniden dene
                         st["streak"] = 0
                     else:
                         st["stop"] = True
@@ -90,10 +91,17 @@ def main() -> None:
                 st["failed"] += 1
                 log(f"ATLANDI {nid}: {type(exc).__name__}: {str(exc)[:120]}")
 
-    with ThreadPoolExecutor(a.isci) as pool:
-        for _ in pool.map(work, todo(order, a.hepsi, a.yenile)):
-            if st["stop"]:
-                break
+    for round_ in range(1, 4):  # atlanan konular için en çok 3 tur
+        before = st["made"]
+        with ThreadPoolExecutor(a.isci) as pool:
+            for _ in pool.map(work, todo(order, a.hepsi, a.yenile)):
+                if st["stop"]:
+                    break
+        if st["stop"] or not any(True for _ in todo(order, a.hepsi, a.yenile)):
+            break
+        if st["made"] == before and not a.bekle:
+            break
+        log(f"Tur {round_} bitti, eksik konular için yeni tur")
     log(f"BİTTİ: {st['made']} yeni içerik, {st['failed']} hata")
 
 
