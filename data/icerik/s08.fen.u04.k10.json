@@ -1,44 +1,57 @@
 {
-  "ozet": "Temizlik ürünleri birbirine karıştırıldığında tehlikeli gazlar oluşabilir. Etiketsiz bir temizlik ürünü gören çocuk en güvenli davranış olarak uzak durup yetişkine haber verir.",
+  "ozet": "Temizlik malzemeleri günlük hayatta asit veya baz özelliklerini taşıyan maddelerden oluşur. Örneğin, banyodaki kireç çözücüler asit, lavabo açıcılar ise güçlü bazlardır. Bu maddeleri kullanırken doğrudan temas etmemeli ve asla farklı temizlik ürünlerini birbirine karıştırmamalısın. En sık yapılan hata, bir lekeyi çıkarmak için farklı iki temizleyiciyi karıştırarak daha etkili bir sonuç beklemektir; oysa bu durum zehirli gazların açığa çıkmasına neden olabilir. Güvenli bir temizlik için her zaman eldiven kullanmalı ve ortamı havalandırmalısın.",
   "sorular": [
     {
-      "soru": "Boşluğu hangi ifade tamamlar? Etiketsiz bir temizlik ürünü gören çocuk en güvenli davranış olarak ….",
+      "soru": "Bir evde banyo temizliği yapan Ali, kireçleri sökmek için bir asit, lavaboyu açmak için ise bir baz kullanıyor. Ali'nin bu iki maddeyi aynı kova içinde karıştırarak kullanması durumunda aşağıdakilerden hangisinin gerçekleşmesi en beklenmedik ve tehlikeli sonuçtur?",
       "secenekler": {
-        "a": "uzak durup yetişkine haber verir",
-        "b": "kendi başına kullanır",
-        "c": "kokusunu inceler"
+        "a": "Temizlik maddelerinin birbirini nötrlemesi",
+        "b": "Zehirli gazların açığa çıkması",
+        "c": "Temizlik maddesinin etkisinin artması"
       },
-      "dogru": "a",
-      "median_time_s": 35,
-      "ipucu": "Önce verilen durumu incele. Konu: Temizlik ürünlerinde güvenlik.",
+      "dogru": "b",
+      "median_time_s": 90,
+      "ipucu": "Kimyasal maddelerin karışması her zaman daha iyi sonuç vermez.",
+      "aciklama": "Asit ve bazların karıştırılması beklenmedik kimyasal tepkimelere ve zehirli gaz çıkışına yol açabilir.",
       "id": "s08.fen.u04.k10.orta.1",
       "kaynak": "YZ taslağı (kazanım: F.8.4.4.6)",
       "zorluk": "orta"
     },
     {
-      "soru": "Hangi ifade doğrudur?",
+      "soru": "Aşağıdaki temizlik sırasında uygulanacak güvenlik adımları incelendiğinde, hangisi yanlış bir önlemdir?",
       "secenekler": {
-        "a": "Temizlik ürünleri birbirine karıştırıldığında tehlikeli gazlar asla oluşmaz.",
-        "b": "Temizlik ürünleri birbirine karıştırıldığında tehlikeli gazlar yok olmak zorundadır.",
-        "c": "Temizlik ürünleri birbirine karıştırıldığında tehlikeli gazlar oluşabilir."
+        "a": "Temizlik sırasında kapı ve pencereleri açmak",
+        "b": "Asit içeren maddeleri kullanırken eldiven takmak",
+        "c": "Daha hızlı temizlik için asit ve bazları karıştırmak"
       },
       "dogru": "c",
-      "median_time_s": 30,
-      "ipucu": "Seçeneklerde değişen sözcüğe dikkat et.",
+      "median_time_s": 60,
+      "ipucu": "Farklı maddeleri birleştirmek tehlikeli olabilir.",
+      "aciklama": "Farklı temizlik maddelerini karıştırmak kimyasal tepkimeler sonucunda zararlı gazlar oluşturabilir.",
+      "gorsel": {
+        "tur": "adimlar",
+        "baslik": "Güvenli Temizlik Adımları",
+        "adimlar": [
+          "Eldiven ve maske tak",
+          "Ortamı havalandır",
+          "Maddeleri tek tek kullan",
+          "İşlem sonrası ellerini yıka"
+        ]
+      },
       "id": "s08.fen.u04.k10.orta.2",
       "kaynak": "YZ taslağı (kazanım: F.8.4.4.6)",
       "zorluk": "orta"
     },
     {
-      "soru": "Bu örnek en çok hangi başlıkla ilgilidir? Etiketsiz bir temizlik ürünü gören çocuk en güvenli davranış olarak uzak durup yetişkine haber verir.",
+      "soru": "Bir temizlik malzemesinin etiketinde 'Tahriş edici ve yakıcıdır' ifadesi yer almaktadır. Bu uyarıyı okuyan bir öğrenci, aşağıdaki davranışlardan hangisini yapmalıdır?",
       "secenekler": {
-        "a": "Temizlik ürünlerinde güvenlik",
-        "b": "Buharlaşma ve soğuma",
-        "c": "Hâl değişimi için gereken ısı"
+        "a": "Maddenin kokusunu kontrol etmek için yakından koklamalıdır",
+        "b": "Maddeleri doğrudan çıplak elle temas ettirmeden kullanmalıdır",
+        "c": "Maddenin içine su ekleyerek daha güvenli hale getirmelidir"
       },
-      "dogru": "a",
-      "median_time_s": 30,
-      "ipucu": "Örneğin hangi kavramı açıkladığını düşün.",
+      "dogru": "b",
+      "median_time_s": 75,
+      "ipucu": "Etiket uyarıları vücudumuzu korumak içindir.",
+      "aciklama": "Tahriş edici maddeler cilde zarar verebileceği için koruyucu ekipman kullanılmalıdır.",
       "id": "s08.fen.u04.k10.orta.3",
       "kaynak": "YZ taslağı (kazanım: F.8.4.4.6)",
       "zorluk": "orta"
@@ -46,39 +59,111 @@
   ],
   "kolay_sorular": [
     {
-      "soru": "Eksik sözü seç. Temizlik ürünleri birbirine karıştırıldığında tehlikeli gazlar ….",
+      "soru": "Temizlik malzemelerini kullanırken cildimize temas etmemesi için aşağıdakilerden hangisini kullanmalıyız?",
       "secenekler": {
-        "a": "yok olmak zorundadır",
-        "b": "asla oluşmaz",
-        "c": "oluşabilir"
+        "a": "Eldiven",
+        "b": "Gözlük",
+        "c": "Şapka"
       },
-      "dogru": "c",
-      "median_time_s": 20,
-      "ipucu": "Özetteki ilk bilgiye bak.",
+      "dogru": "a",
+      "median_time_s": 30,
+      "ipucu": "Ellerimizi koruyan eşyayı düşün.",
+      "aciklama": "Eldiven, kimyasal maddelerin cilde doğrudan temasını engeller.",
       "id": "s08.fen.u04.k10.kolay.1",
       "kaynak": "YZ taslağı (kazanım: F.8.4.4.6)",
       "zorluk": "kolay"
     },
     {
-      "soru": "Hangi örnek özetteki bilgiye uygundur?",
+      "soru": "Asit ve baz içeren temizlik maddelerini kullanırken ortamın ne durumda olması güvenliği artırır?",
       "secenekler": {
-        "a": "Etiketsiz bir temizlik ürünü gören çocuk en güvenli davranış olarak kokusunu inceler.",
-        "b": "Etiketsiz bir temizlik ürünü gören çocuk en güvenli davranış olarak kendi başına kullanır.",
-        "c": "Etiketsiz bir temizlik ürünü gören çocuk en güvenli davranış olarak uzak durup yetişkine haber verir."
+        "a": "Kapalı ve havasız",
+        "b": "Nemli ve sıcak",
+        "c": "Havalandırılmış ve açık"
       },
       "dogru": "c",
-      "median_time_s": 20,
-      "ipucu": "Örnekteki sonucu hatırla.",
+      "median_time_s": 30,
+      "ipucu": "Temiz hava her zaman iyidir.",
+      "aciklama": "Havalandırma, oluşabilecek gazların ortamdan uzaklaşmasını sağlar.",
       "id": "s08.fen.u04.k10.kolay.2",
       "kaynak": "YZ taslağı (kazanım: F.8.4.4.6)",
       "zorluk": "kolay"
     }
   ],
+  "kavram_haritasi": {
+    "dugumler": [
+      "Temizlik Malzemeleri",
+      "Asitler",
+      "Bazlar",
+      "Tehlikeler",
+      "Güvenlik Önlemleri"
+    ],
+    "baglar": [
+      {
+        "kaynak": "Temizlik Malzemeleri",
+        "hedef": "Asitler",
+        "etiket": "içerebilir"
+      },
+      {
+        "kaynak": "Temizlik Malzemeleri",
+        "hedef": "Bazlar",
+        "etiket": "içerebilir"
+      },
+      {
+        "kaynak": "Asitler",
+        "hedef": "Tehlikeler",
+        "etiket": "yaratabilir"
+      },
+      {
+        "kaynak": "Bazlar",
+        "hedef": "Tehlikeler",
+        "etiket": "yaratabilir"
+      },
+      {
+        "kaynak": "Tehlikeler",
+        "hedef": "Güvenlik Önlemleri",
+        "etiket": "için gereklidir"
+      }
+    ]
+  },
+  "kartlar": [
+    {
+      "ikon": "🧤",
+      "baslik": "Koruyucu Ekipman",
+      "metin": "Eldiven kullanarak cildini koru."
+    },
+    {
+      "ikon": "🪟",
+      "baslik": "Havalandırma",
+      "metin": "Pencereleri aç, temiz hava al."
+    },
+    {
+      "ikon": "🚫",
+      "baslik": "Karıştırma!",
+      "metin": "Asit ve bazları asla karıştırma."
+    }
+  ],
+  "sesli_anlatim": "Selam! Temizlik yaparken evdeki bazı maddeler aslında çok güçlü kimyasallardır. Mesela kireç çözücüler asit, lavabo açıcılar ise bazdır. Peki, bunları kullanırken neden dikkatli olmalısın biliyor musun? Çünkü yanlış bir hareket, zehirli gazların çıkmasına neden olabilir. Bu yüzden her zaman eldiven takmalı ve pencereleri açık tutmalısın. Unutma, temizlik yaparken en önemli şey senin güvenliğindir!",
+  "hatirlatici": "Asit baz karışınca, gaz çıkar tehlike başa!",
+  "terimler": [
+    {
+      "terim": "Asit",
+      "tanim": "Ekşi tadı olan ve bazı temizlik maddelerinde bulunan korozif maddeler."
+    },
+    {
+      "terim": "Baz",
+      "tanim": "Kayganlık hissi veren ve temizlikte sıkça kullanılan maddeler."
+    },
+    {
+      "terim": "Tahriş Edici",
+      "tanim": "Cilt veya göz üzerinde kızarıklık ve yanma yapan madde."
+    }
+  ],
+  "neden": "Temizlik maddeleri güçlü kimyasal özelliklere sahiptir; bu yüzden yanlış kullanıldıklarında vücuda veya solunum sistemine zarar verebilirler.",
   "node_id": "s08.fen.u04.k10",
   "uretim": "llm",
   "dogrulandi": false,
-  "model": "GPT-6",
-  "olusturma": "2026-12-19T16:45:38.749635+00:00",
+  "model": "gemma-4-31b-it",
+  "olusturma": "2026-12-20T05:28:26.526162+00:00",
   "ozet_kaynak": "YZ taslağı (kazanım: F.8.4.4.6)",
   "video": null
 }

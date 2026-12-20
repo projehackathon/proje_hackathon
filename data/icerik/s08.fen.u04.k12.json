@@ -1,44 +1,77 @@
 {
-  "ozet": "Aynı cins maddenin kütlesi arttıkça aynı sıcaklık artışı için gereken ısı artar. Isı kaybı ve hâl değişimi yoksa eşit ısı verilen 100 g ve 200 g sudan 100 g olanın sıcaklık artışı daha fazladır.",
+  "ozet": "Isınma, bir maddenin sıcaklığını artırmak için gereken ısı enerjisi miktarıdır. Bu miktar; maddenin cinsine, kütlesine ve ulaşılmak istenen sıcaklık değişimine bağlı olarak farklılık gösterir. Örneğin, aynı ocakta ısıtılan bir bardak su, büyük bir tencere suya göre çok daha hızlı ısınır çünkü kütlesi daha azdır. Benzer şekilde, aynı miktardaki su ile demir aynı ısıya maruz kaldığında demir daha hızlı ısınır çünkü maddelerin cinsleri farklıdır. Sık yapılan bir hata, ısı ile sıcaklığı aynı kavram sanmaktır; ancak ısı bir enerji türü, sıcaklık ise bu enerjinin bir ölçüsüdür. Isınma hızı, bu üç temel değişkene göre belirlenir.",
   "sorular": [
     {
-      "soru": "Boşluğu hangi ifade tamamlar? Isı kaybı ve hâl değişimi yoksa eşit ısı verilen 100 g ve 200 g sudan … sıcaklık artışı daha fazladır.",
+      "soru": "Aynı ocakta, aynı süreyle ısıtılan 100 gram su ve 100 gram zeytinyağının sıcaklık değişimleri incelendiğinde zeytinyağının sıcaklığının daha fazla arttığı gözlemlenmiştir. Bu deneyden çıkarılabilecek en doğru sonuç aşağıdakilerden hangisidir?",
       "secenekler": {
-        "a": "200 g olanın",
-        "b": "100 g olanın",
-        "c": "iki örnekte de aynı oranda"
+        "a": "Maddelerin kütleleri arttıkça ısınma hızı artar.",
+        "b": "Isınma miktarı, maddenin cinsine bağlı olarak değişir.",
+        "c": "Sıcaklık değişimi sadece maddenin kütlesine bağlıdır."
       },
       "dogru": "b",
-      "median_time_s": 35,
-      "ipucu": "Önce verilen durumu incele. Konu: Isı ve sıcaklık değişimi.",
+      "median_time_s": 45,
+      "ipucu": "Kütleler aynı olmasına rağmen sonuçlar farklıysa, sebep madde türüdür.",
+      "aciklama": "Sıvıların kütleleri eşit olmasına rağmen farklı sıcaklık artışları göstermesi, ısınmanın madde cinsine bağlı olduğunu kanıtlar.",
+      "gorsel": {
+        "tur": "tablo",
+        "baslik": "Isıtma Deneyi Sonuçları",
+        "basliklar": [
+          "Madde",
+          "Kütle (g)",
+          "Sıcaklık Artışı"
+        ],
+        "satirlar": [
+          [
+            "Su",
+            "100",
+            "10°C"
+          ],
+          [
+            "Zeytinyağı",
+            "100",
+            "25°C"
+          ]
+        ]
+      },
       "id": "s08.fen.u04.k12.orta.1",
       "kaynak": "YZ taslağı (kazanım: F.8.4.5.1)",
       "zorluk": "orta"
     },
     {
-      "soru": "Hangi ifade doğrudur?",
+      "soru": "Bir öğrenci, aynı ocakta önce 200 ml suyun, ardından 500 ml suyun sıcaklığını 20°C'den 80°C'ye çıkarmak istiyor. İkinci deneyle ilgili aşağıdaki yorumlardan hangisi doğrudur?",
       "secenekler": {
-        "a": "Aynı cins maddenin kütlesi arttıkça aynı sıcaklık artışı için gereken ısı azalır.",
-        "b": "Aynı cins maddenin kütlesi arttıkça aynı sıcaklık artışı için gereken ısı artar.",
-        "c": "Aynı cins maddenin kütlesi arttıkça aynı sıcaklık artışı için gereken ısı değişmez."
+        "a": "Sıcaklık değişimi aynı olduğu için ısıtma süresi değişmez.",
+        "b": "Kütle arttığı için daha fazla ısı enerjisine ve zamana ihtiyaç duyulur.",
+        "c": "Maddenin cinsi aynı olduğu için daha kısa sürede ısınır."
       },
       "dogru": "b",
-      "median_time_s": 30,
-      "ipucu": "Seçeneklerde değişen sözcüğe dikkat et.",
+      "median_time_s": 50,
+      "ipucu": "Su miktarı arttığında, ısıtılması gereken tanecik sayısı da artar.",
+      "aciklama": "Maddenin cinsi ve sıcaklık farkı sabitken, kütle artışı gereken ısı miktarını ve dolayısıyla süreyi artırır.",
+      "gorsel": {
+        "tur": "adimlar",
+        "baslik": "Isıtma Süreci",
+        "adimlar": [
+          "1. Deney: 200 ml su ısıtılır.",
+          "2. Deney: 500 ml su ısıtılır.",
+          "3. Karşılaştırma: Isıtma süreleri ölçülür."
+        ]
+      },
       "id": "s08.fen.u04.k12.orta.2",
       "kaynak": "YZ taslağı (kazanım: F.8.4.5.1)",
       "zorluk": "orta"
     },
     {
-      "soru": "Bu örnek en çok hangi başlıkla ilgilidir? Isı kaybı ve hâl değişimi yoksa eşit ısı verilen 100 g ve 200 g sudan 100 g olanın sıcaklık artışı daha fazladır.",
+      "soru": "Aynı maddeden yapılmış iki farklı kapta, birincisinde 10°C artış, ikincisinde 30°C artış hedeflenmektedir. Kütleler eşit olduğuna göre, ikinci kabın ısınma süreci hakkında ne söylenebilir?",
       "secenekler": {
-        "a": "pH ölçeği",
-        "b": "Temizlik ürünlerinde güvenlik",
-        "c": "Isı ve sıcaklık değişimi"
+        "a": "Daha düşük sıcaklık farkı olduğu için daha hızlı ısınır.",
+        "b": "Isınma miktarı sadece kütleye bağlı olduğu için süre aynı kalır.",
+        "c": "Hedeflenen sıcaklık değişimi daha fazla olduğu için daha çok ısı gerekir."
       },
       "dogru": "c",
-      "median_time_s": 30,
-      "ipucu": "Örneğin hangi kavramı açıkladığını düşün.",
+      "median_time_s": 40,
+      "ipucu": "Sıcaklık farkı arttıkça maddenin almaya başladığı enerji miktarı nasıl değişir?",
+      "aciklama": "Isınma, sıcaklık değişimine bağlıdır; daha yüksek bir sıcaklık artışı sağlamak için daha fazla ısı enerjisi verilmelidir.",
       "id": "s08.fen.u04.k12.orta.3",
       "kaynak": "YZ taslağı (kazanım: F.8.4.5.1)",
       "zorluk": "orta"
@@ -46,39 +79,106 @@
   ],
   "kolay_sorular": [
     {
-      "soru": "Eksik sözü seç. Aynı cins maddenin kütlesi arttıkça aynı sıcaklık artışı için gereken ısı ….",
+      "soru": "Aşağıdakilerden hangisi bir maddenin ısınma miktarını etkileyen faktörlerden biri değildir?",
       "secenekler": {
-        "a": "artar",
-        "b": "azalır",
-        "c": "değişmez"
+        "a": "Maddenin kütlesi",
+        "b": "Maddenin rengi",
+        "c": "Maddenin cinsi"
       },
-      "dogru": "a",
+      "dogru": "b",
       "median_time_s": 20,
-      "ipucu": "Özetteki ilk bilgiye bak.",
+      "ipucu": "Renk, maddenin ısıyı absorbe etme hızını etkilese de temel ısınma kanunları kütle ve cinsle ilgilidir.",
+      "aciklama": "Isınma miktarı; kütle, madde cinsi ve sıcaklık değişimi ile belirlenir; renk temel bir belirleyici değildir.",
       "id": "s08.fen.u04.k12.kolay.1",
       "kaynak": "YZ taslağı (kazanım: F.8.4.5.1)",
       "zorluk": "kolay"
     },
     {
-      "soru": "Hangi örnek özetteki bilgiye uygundur?",
+      "soru": "Aynı maddeden yapılmış, farklı kütlelerdeki iki örneğe eşit miktarda ısı verildiğinde hangisinin sıcaklığı daha çok artar?",
       "secenekler": {
-        "a": "Isı kaybı ve hâl değişimi yoksa eşit ısı verilen 100 g ve 200 g sudan iki örnekte de aynı oranda sıcaklık artışı daha fazladır.",
-        "b": "Isı kaybı ve hâl değişimi yoksa eşit ısı verilen 100 g ve 200 g sudan 100 g olanın sıcaklık artışı daha fazladır.",
-        "c": "Isı kaybı ve hâl değişimi yoksa eşit ısı verilen 100 g ve 200 g sudan 200 g olanın sıcaklık artışı daha fazladır."
+        "a": "Kütlesi küçük olan",
+        "b": "Kütlesi büyük olan",
+        "c": "Kütlesi etkisizdir, ikisi de aynı artar"
       },
-      "dogru": "b",
-      "median_time_s": 20,
-      "ipucu": "Örnekteki sonucu hatırla.",
+      "dogru": "a",
+      "median_time_s": 25,
+      "ipucu": "Küçük bir parça mı yoksa büyük bir parça mı daha çabuk ısınır?",
+      "aciklama": "Kütle azaldıkça, aynı miktar ısı ile sağlanabilecek sıcaklık artışı daha fazla olur.",
       "id": "s08.fen.u04.k12.kolay.2",
       "kaynak": "YZ taslağı (kazanım: F.8.4.5.1)",
       "zorluk": "kolay"
     }
   ],
+  "kavram_haritasi": {
+    "dugumler": [
+      "Isınma",
+      "Kütle",
+      "Madde Cinsi",
+      "Sıcaklık Değişimi",
+      "Isı Enerjisi"
+    ],
+    "baglar": [
+      {
+        "kaynak": "Isınma",
+        "hedef": "Kütle",
+        "etiket": "bağımlıdır"
+      },
+      {
+        "kaynak": "Isınma",
+        "hedef": "Madde Cinsi",
+        "etiket": "bağımlıdır"
+      },
+      {
+        "kaynak": "Isınma",
+        "hedef": "Sıcaklık Değişimi",
+        "etiket": "bağımlıdır"
+      },
+      {
+        "kaynak": "Isı Enerjisi",
+        "hedef": "Isınma",
+        "etiket": "etki eder"
+      }
+    ]
+  },
+  "kartlar": [
+    {
+      "ikon": "⚖️",
+      "baslik": "Kütle Etkisi",
+      "metin": "Kütle arttıkça ısınma süresi ve gereken ısı artar."
+    },
+    {
+      "ikon": "🧪",
+      "baslik": "Madde Cinsi",
+      "metin": "Farklı maddeler aynı ısıda farklı hızda ısınır."
+    },
+    {
+      "ikon": "🌡️",
+      "baslik": "Sıcaklık Farkı",
+      "metin": "Sıcaklık değişimi arttıkça gereken enerji miktarı artar."
+    }
+  ],
+  "sesli_anlatim": "Selam! Isınmanın sırrını keşfetmeye hazır mısın? Şöyle düşün: Bir bardak suyla bir tencere suyu aynı ocakta ısıtsan hangisi önce ısınır? Tabii ki bardaktaki su! Çünkü kütlesi daha az. Peki ya madde değişirse? Demirle su aynı ısıda aynı hızda ısınmaz. Çünkü her maddenin ısıyı tutma kapasitesi farklıdır. Yani ısınma; kütleye, maddenin cinsine ve ne kadar sıcaklık artışı istediğimize bağlıdır. Anladın mı? Süper!",
+  "hatirlatici": "Kütle, cins ve sıcaklık; ısıyı belirler tek bir ortaklık!",
+  "terimler": [
+    {
+      "terim": "Öz Isı",
+      "tanim": "Birim kütleli bir maddenin sıcaklığını 1 derece artırmak için gereken ısı miktarı."
+    },
+    {
+      "terim": "Kütle",
+      "tanim": "Maddenin sahip olduğu toplam madde miktarı."
+    },
+    {
+      "terim": "Isı Enerjisi",
+      "tanim": "Sıcaklık farkı nedeniyle transfer edilen enerji."
+    }
+  ],
+  "neden": "Maddelerin tanecik yapıları ve miktarları farklı olduğu için aynı ısı enerjisi her maddede aynı etkiyi yaratmaz. Bu nedenle ısınma miktarı; madde miktarına, türüne ve sıcaklık hedefine göre değişkenlik gösterir.",
   "node_id": "s08.fen.u04.k12",
   "uretim": "llm",
   "dogrulandi": false,
-  "model": "GPT-6",
-  "olusturma": "2026-12-19T16:45:38.752796+00:00",
+  "model": "gemma-4-31b-it",
+  "olusturma": "2026-12-20T05:29:49.127265+00:00",
   "ozet_kaynak": "YZ taslağı (kazanım: F.8.4.5.1)",
   "video": null
 }

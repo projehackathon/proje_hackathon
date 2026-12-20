@@ -1,44 +1,79 @@
 {
-  "ozet": "Fosil yakıt kullanımı atmosferdeki karbondioksit miktarını artırabilir. Kara buzullarının erimesi deniz seviyesinin yükselmesine katkı sağlar.",
+  "ozet": "Küresel iklim değişikliği, atmosferdeki sera gazlarının artması sonucu Dünya'nın ortalama sıcaklığının yükselmesidir. Örneğin, fosil yakıt kullanımı sonucu artan karbondioksit miktarı, güneş ısısının uzaya geri kaçmasını engelleyerek dünyayı ısıtır. Birçok kişi iklim değişikliğinin sadece havanın biraz ısınması olduğunu sanır, ancak bu durum buzulların erimesinden deniz seviyelerinin yükselmesine kadar çok geniş çaplı etkiler yaratır.",
   "sorular": [
     {
-      "soru": "Boşluğu hangi ifade tamamlar? Kara buzullarının erimesi deniz seviyesinin … katkı sağlar.",
+      "soru": "Aşağıdaki tabloda farklı bölgelerdeki yıllık ortalama sıcaklık değişimleri verilmiştir. Tablo incelendiğinde, küresel iklim değişikliğinin doğrudan etkisi olarak hangisi söylenebilir?",
       "secenekler": {
-        "a": "değişmemesine",
-        "b": "yükselmesine",
-        "c": "alçalmasına"
+        "a": "Sıcaklıkların her bölgede aynı oranda artması",
+        "b": "Bazı bölgelerde ekstrem sıcaklık artışlarının yaşanması",
+        "c": "Sıcaklıkların tüm dünyada azalmaya başlaması"
       },
       "dogru": "b",
-      "median_time_s": 35,
-      "ipucu": "Önce verilen durumu incele. Konu: İklim değişikliği.",
+      "median_time_s": 60,
+      "ipucu": "Tablodaki artış miktarının her bölgede farklı olduğunu fark et.",
+      "aciklama": "İklim değişikliği tüm dünyayı etkilese de, her bölgedeki sıcaklık artışı miktarı ve etkisi farklılık gösterebilir.",
+      "gorsel": {
+        "tur": "tablo",
+        "baslik": "Bölgesel Sıcaklık Değişim Tablosu",
+        "basliklar": [
+          "Bölge Adı",
+          "Değişim Miktarı"
+        ],
+        "satirlar": [
+          [
+            "Kutup Bölgeleri",
+            "+3.5 Derece"
+          ],
+          [
+            "Ekvatoral Bölge",
+            "+1.2 Derece"
+          ],
+          [
+            "Ilıman Kuşak",
+            "+2.1 Derece"
+          ]
+        ]
+      },
       "id": "s08.fen.u06.k07.orta.1",
       "kaynak": "YZ taslağı (kazanım: F.8.6.3.3)",
       "zorluk": "orta"
     },
     {
-      "soru": "Hangi ifade doğrudur?",
+      "soru": "Küresel ısınmaya neden olan sera gazlarının atmosferde birikmesiyle ilgili olarak aşağıdakilerden hangisi sürecin bir sonucu olarak gösterilebilir?",
       "secenekler": {
-        "a": "Fosil yakıt kullanımı atmosferdeki karbondioksit miktarını sıfırlar.",
-        "b": "Fosil yakıt kullanımı atmosferdeki karbondioksit miktarını daima azaltır.",
-        "c": "Fosil yakıt kullanımı atmosferdeki karbondioksit miktarını artırabilir."
+        "a": "Okyanuslardaki buzulların erimesi ve deniz seviyesinin yükselmesi",
+        "b": "Atmosferdeki oksijen miktarının aşırı derecede artması",
+        "c": "Güneş ışınlarının dünyaya daha az ulaşmaya başlaması"
       },
-      "dogru": "c",
-      "median_time_s": 30,
-      "ipucu": "Seçeneklerde değişen sözcüğe dikkat et.",
+      "dogru": "a",
+      "median_time_s": 50,
+      "ipucu": "Isınan dünyanın buzullar üzerindeki etkisini düşün.",
+      "aciklama": "Artan sıcaklıklar kutuplardaki buzları eriterek deniz seviyelerinin yükselmesine neden olur.",
       "id": "s08.fen.u06.k07.orta.2",
       "kaynak": "YZ taslağı (kazanım: F.8.6.3.3)",
       "zorluk": "orta"
     },
     {
-      "soru": "Bu örnek en çok hangi başlıkla ilgilidir? Kara buzullarının erimesi deniz seviyesinin yükselmesine katkı sağlar.",
+      "soru": "Bir şehirde son yıllarda beklenmedik şiddette yağışlar ve ani kuraklıklar yaşandığı gözlemlenmiştir. Bu durum iklim değişikliği ile nasıl ilişkilendirilebilir?",
       "secenekler": {
-        "a": "İklim değişikliği",
-        "b": "Tasarruf projesi",
-        "c": "Su döngüsü"
+        "a": "Hava olaylarının daha düzenli hale gelmesiyle",
+        "b": "Atmosferdeki enerji dengesinin bozulmasıyla",
+        "c": "Güneş enerjisinin azalmasıyla"
       },
-      "dogru": "a",
-      "median_time_s": 30,
-      "ipucu": "Örneğin hangi kavramı açıkladığını düşün.",
+      "dogru": "b",
+      "median_time_s": 70,
+      "ipucu": "Sera gazlarının atmosferdeki ısı dengesini nasıl etkilediğini hatırla.",
+      "aciklama": "Sera gazları ısıyı tuttuğu için atmosferdeki enerji dengesi bozulur, bu da ekstrem hava olaylarına yol açar.",
+      "gorsel": {
+        "tur": "adimlar",
+        "baslik": "İklim Değişikliği Döngüsü",
+        "adimlar": [
+          "Sera gazlarının artması",
+          "Isının atmosferde hapsolması",
+          "Küresel sıcaklık artışı",
+          "Ekstrem hava olayları"
+        ]
+      },
       "id": "s08.fen.u06.k07.orta.3",
       "kaynak": "YZ taslağı (kazanım: F.8.6.3.3)",
       "zorluk": "orta"
@@ -46,39 +81,106 @@
   ],
   "kolay_sorular": [
     {
-      "soru": "Eksik sözü seç. Fosil yakıt kullanımı atmosferdeki karbondioksit miktarını ….",
+      "soru": "Aşağıdakilerden hangisi küresel iklim değişikliğine neden olan temel faktörlerden biridir?",
       "secenekler": {
-        "a": "artırabilir",
-        "b": "sıfırlar",
-        "c": "daima azaltır"
+        "a": "Sera gazlarının artması",
+        "b": "Ağaçlandırmanın artması",
+        "c": "Güneşin parlaklığının azalması"
       },
       "dogru": "a",
       "median_time_s": 20,
-      "ipucu": "Özetteki ilk bilgiye bak.",
+      "ipucu": "Hangi durum dünyayı daha çok ısıtır?",
+      "aciklama": "Sera gazları ısıyı tutarak küresel ısınmaya neden olur.",
       "id": "s08.fen.u06.k07.kolay.1",
       "kaynak": "YZ taslağı (kazanım: F.8.6.3.3)",
       "zorluk": "kolay"
     },
     {
-      "soru": "Hangi örnek özetteki bilgiye uygundur?",
+      "soru": "Küresel iklim değişikliği sonucu hangisinin yaşanması beklenmez?",
       "secenekler": {
-        "a": "Kara buzullarının erimesi deniz seviyesinin değişmemesine katkı sağlar.",
-        "b": "Kara buzullarının erimesi deniz seviyesinin alçalmasına katkı sağlar.",
-        "c": "Kara buzullarının erimesi deniz seviyesinin yükselmesine katkı sağlar."
+        "a": "Buzulların erimesi",
+        "b": "Deniz seviyesinin yükselmesi",
+        "c": "Hava sıcaklıklarının düşmesi"
       },
       "dogru": "c",
-      "median_time_s": 20,
-      "ipucu": "Örnekteki sonucu hatırla.",
+      "median_time_s": 25,
+      "ipucu": "İklim değişikliği sıcaklıkları artırır mı azaltır mı?",
+      "aciklama": "Küresel iklim değişikliği genel olarak sıcaklık artışıyla karakterizedir.",
       "id": "s08.fen.u06.k07.kolay.2",
       "kaynak": "YZ taslağı (kazanım: F.8.6.3.3)",
       "zorluk": "kolay"
     }
   ],
+  "kavram_haritasi": {
+    "dugumler": [
+      "Küresel İklim Değişikliği",
+      "Sera Gazları",
+      "Fosil Yakıtlar",
+      "Sıcaklık Artışı",
+      "Buzulların Erimesi"
+    ],
+    "baglar": [
+      {
+        "kaynak": "Küresel İklim Değişikliği",
+        "hedef": "Sera Gazları",
+        "etiket": "nedeni"
+      },
+      {
+        "kaynak": "Fosil Yakıtlar",
+        "hedef": "Sera Gazları",
+        "etiket": "oluşturur"
+      },
+      {
+        "kaynak": "Sera Gazları",
+        "hedef": "Sıcaklık Artışı",
+        "etiket": "yol açar"
+      },
+      {
+        "kaynak": "Sıcaklık Artışı",
+        "hedef": "Buzulların Erimesi",
+        "etiket": "neden olur"
+      }
+    ]
+  },
+  "kartlar": [
+    {
+      "ikon": "🏭",
+      "baslik": "Fosil Yakıtlar",
+      "metin": "Kömür ve petrol kullanımı sera gazlarını artırarak ısınmaya neden olur."
+    },
+    {
+      "ikon": "🌡️",
+      "baslik": "Küresel Isınma",
+      "metin": "Dünya genelindeki ortalama sıcaklıkların sürekli yükselmesi durumudur."
+    },
+    {
+      "ikon": "🧊",
+      "baslik": "Buzul Kaybı",
+      "metin": "Artan ısı nedeniyle kutuplardaki buzların eriyip denizleri yükseltmesidir."
+    }
+  ],
+  "sesli_anlatim": "Merhaba! Bugün seninle dünyamızın neden ısındığını konuşacağız. Hiç düşündün mü, neden havalar eskisinden daha sıcak veya neden bazen çok aşırı yağmurlar yağıyor? İşte bunun sebebi, atmosferimizdeki sera gazlarının bir battaniye gibi dünyayı sarması. Bu battaniye çok kalınlaşınca dünyamız fazla ısınıyor. Sence bu ısınmayı durdurmak için neler yapabiliriz?",
+  "hatirlatici": "Sera gazı artarsa, sıcaklık yükselir, buzlar erir!",
+  "terimler": [
+    {
+      "terim": "Sera Etkisi",
+      "tanim": "Atmosferdeki gazların güneş ısısını tutarak dünyayı ısıtması."
+    },
+    {
+      "terim": "Fosil Yakıt",
+      "tanim": "Kömür, petrol ve doğal gaz gibi yanınca sera gazı salan enerji kaynakları."
+    },
+    {
+      "terim": "Küresel Isınma",
+      "tanim": "Dünya yüzeyindeki ortalama sıcaklıkların artması süreci."
+    }
+  ],
+  "neden": "İnsan faaliyetleri sonucu salınan sera gazları, güneşten gelen ısının uzaya geri kaçmasını engeller. Bu durum atmosferin ısınmasına, dolayısıyla iklim dengelerinin bozulmasına yol açar.",
   "node_id": "s08.fen.u06.k07",
   "uretim": "llm",
   "dogrulandi": false,
-  "model": "GPT-6",
-  "olusturma": "2026-12-19T16:45:38.775961+00:00",
+  "model": "gemma-4-31b-it",
+  "olusturma": "2026-12-20T05:34:13.833766+00:00",
   "ozet_kaynak": "YZ taslağı (kazanım: F.8.6.3.3)",
   "video": null
 }

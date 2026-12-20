@@ -1,44 +1,90 @@
 {
-  "ozet": "Akraba bireylerin aynı çekinik aleli taşıma olasılığı daha yüksek olabilir. İki taşıyıcının çocuğunda çekinik bir özelliğin ortaya çıkması olasılıktır.",
+  "ozet": "Akraba evliliği, aralarında kan bağı bulunan bireylerin gerçekleştirdiği evliliklerdir. İnsanlarda birçok kalıtsal hastalık, genetik yapıda çekinik aleller tarafından nesilden nesile taşınır. Ortak ataları olan akrabaların genetik benzerlikleri toplumdaki diğer bireylere göre çok daha fazladır. Örneğin fenilketonüri gibi çekinik taşınan bir hastalık geni, ortak soydan gelen hem annede hem de babada gizli kalmış olabilir. Bu iki birey evlendiğinde, çekinik zararlı alellerin döllenmede bir araya gelme olasılığı belirgin şekilde artar. Toplumda yaygın olan bir yanlış inanış, akraba evliliği yapan herkesin çocuğunun kesinlikle hasta doğacağı yönündedir. Oysa bu evliliklerde çocukların tamamen sağlıklı veya taşıyıcı olma ihtimali de mevcuttur. Akraba evliliği yeni bir hastalık geni oluşturmaz; sadece var olan çekinik genlerin fenotipte ortaya çıkma riskini artırır.",
   "sorular": [
     {
-      "soru": "Boşluğu hangi ifade tamamlar? İki taşıyıcının çocuğunda çekinik bir özelliğin ortaya çıkması ….",
+      "soru": "Yukarıdaki tabloda çekinik bir genle aktarılan kalıtsal hastalığa yönelik farklı çiftlerin genotipleri verilmiştir. Bu tabloya ve genetik kurallara göre akraba evlilikleriyle ilgili yapılan hangi çıkarım doğrudur?",
       "secenekler": {
-        "a": "kesindir",
-        "b": "imkânsızdır",
-        "c": "olasılıktır"
+        "a": "Akraba evliliği yapan taşıyıcı ebeveynlerin çocuklarının hasta olma olasılığı kesinlikle %100'dür.",
+        "b": "Akraba evliliği hastalık yapıcı çekinik genlerin yan yana gelme ihtimalini artırır.",
+        "c": "Akraba evliliği yapmayan bireylerin hiçbirinin geninde çekinik hastalık geni bulunamaz."
       },
-      "dogru": "c",
-      "median_time_s": 35,
-      "ipucu": "Önce verilen durumu incele. Konu: Çekinik özelliklerin aktarımı.",
+      "dogru": "b",
+      "median_time_s": 65,
+      "ipucu": "Akrabalık genetik benzerliği artırır, ancak her durumda mutlak hastalık garantisi vermez.",
+      "aciklama": "Akraba evlilikleri yeni hastalık üretmez; sadece ailedeki mevcut çekinik alellerin yan yana gelerek fenotipte ortaya çıkma ihtimalini artırır.",
+      "gorsel": {
+        "tur": "tablo",
+        "baslik": "Farklı Evlilik Türlerinde Taşıyıcı Ebeveyn Durumları",
+        "basliklar": [
+          "Ebeveyn Grubu",
+          "Anne Genotipi",
+          "Baba Genotipi",
+          "Hasta Çocuk Olasılığı"
+        ],
+        "satirlar": [
+          [
+            "1. Çift (Taşıyıcı Akraba)",
+            "Aa",
+            "Aa",
+            "%25"
+          ],
+          [
+            "2. Çift (Biri Taşıyıcı)",
+            "AA",
+            "Aa",
+            "%0"
+          ],
+          [
+            "3. Çift (İkisi Sağlıklı)",
+            "AA",
+            "AA",
+            "%0"
+          ]
+        ]
+      },
       "id": "s08.fen.u02.k06.orta.1",
       "kaynak": "YZ taslağı (kazanım: F.8.2.2.3)",
       "zorluk": "orta"
     },
     {
-      "soru": "Hangi ifade doğrudur?",
+      "soru": "Grafikte akraba evliliği ile toplum geneli evliliklerde çekinik bir kalıtsal hastalığın bebeklerde görülme oranları karşılaştırılmıştır. Bu veriye göre aşağıdaki yargılardan hangisine ulaşılabilir?",
       "secenekler": {
-        "a": "Akraba bireylerin aynı çekinik aleli taşıma olasılığı her zaman sıfır olabilir.",
-        "b": "Akraba bireylerin aynı çekinik aleli taşıma olasılığı daha düşük olabilir.",
-        "c": "Akraba bireylerin aynı çekinik aleli taşıma olasılığı daha yüksek olabilir."
+        "a": "Akraba evliliğinde hastalık görülme riski diğer evliliklere göre daha yüksektir.",
+        "b": "Toplum genelinde yapılan evliliklerde kalıtsal hastalık görülme riski tamamen sıfırdır.",
+        "c": "Akraba evliliği yapan bireylerin tüm çocukları kesinlikle hasta doğmuştur."
       },
-      "dogru": "c",
-      "median_time_s": 30,
-      "ipucu": "Seçeneklerde değişen sözcüğe dikkat et.",
+      "dogru": "a",
+      "median_time_s": 60,
+      "ipucu": "Grafikteki yüzdelik sütunların oranını karşılaştırınız.",
+      "aciklama": "Grafik, akraba evliliğinde çekinik hastalığın ortaya çıkma olasılığının toplum geneline göre anlamlı düzeyde daha yüksek olduğunu gösterir.",
+      "gorsel": {
+        "tur": "cubuk",
+        "baslik": "Evlilik Türlerine Göre Kalıtsal Hastalık Görülme Oranı",
+        "etiketler": [
+          "Akraba Evliliği",
+          "Genel Toplum"
+        ],
+        "degerler": [
+          8.5,
+          2.5
+        ],
+        "birim": "%"
+      },
       "id": "s08.fen.u02.k06.orta.2",
       "kaynak": "YZ taslağı (kazanım: F.8.2.2.3)",
       "zorluk": "orta"
     },
     {
-      "soru": "Bu örnek en çok hangi başlıkla ilgilidir? İki taşıyıcının çocuğunda çekinik bir özelliğin ortaya çıkması olasılıktır.",
+      "soru": "Ali ve Ayşe teyze çocuklarıdır. Her ikisi de görünüşte tamamen sağlıklı olmalarına rağmen, ailelerinde geçmişte çekinik genle aktarılan orak hücreli anemi hastalığı görülmüştür. Bu durumla ilgili yapılan bilimsel değerlendirmelerden hangisi doğrudur?",
       "secenekler": {
-        "a": "Biyoteknoloji",
-        "b": "Çekinik özelliklerin aktarımı",
-        "c": "Genotip ve fenotip"
+        "a": "İkisi de sağlıklı göründüğü için genlerinde bu hastalığa ait çekinik geni taşımaları imkansızdır.",
+        "b": "Kan bağları olduğundan aynı çekinik zararlı geni taşıyor olma olasılıkları toplum ortalamasından yüksektir.",
+        "c": "Evlendiklerinde doğacak tüm çocukları mutlaka orak hücreli anemi hastası olacaktır."
       },
       "dogru": "b",
-      "median_time_s": 30,
-      "ipucu": "Örneğin hangi kavramı açıkladığını düşün.",
+      "median_time_s": 55,
+      "ipucu": "Dış görünüşün sağlıklı olması taşıyıcı olunmadığı anlamına gelmez.",
+      "aciklama": "Akrabalar ortak atadan geldikleri için fenotipleri sağlıklı olsa dahi aynı çekinik hastalık alelini taşıyıcı olarak bulundurma riskleri yüksektir.",
       "id": "s08.fen.u02.k06.orta.3",
       "kaynak": "YZ taslağı (kazanım: F.8.2.2.3)",
       "zorluk": "orta"
@@ -46,39 +92,100 @@
   ],
   "kolay_sorular": [
     {
-      "soru": "Eksik sözü seç. Akraba bireylerin aynı çekinik aleli taşıma olasılığı … olabilir.",
+      "soru": "Akraba evliliklerinin kalıtsal hastalıklar açısından riskli kabul edilmesinin temel nedeni aşağıdakilerden hangisidir?",
       "secenekler": {
-        "a": "daha yüksek",
-        "b": "daha düşük",
-        "c": "her zaman sıfır"
+        "a": "Akraba bireylerin kan gruplarının her zaman aynı olması",
+        "b": "Ortak atadan gelen çekinik zararlı genlerin bir araya gelme olasılığının artması",
+        "c": "Akraba evliliklerinde DNA zincirinin tamamen kopup yok olması"
       },
-      "dogru": "a",
-      "median_time_s": 20,
-      "ipucu": "Özetteki ilk bilgiye bak.",
+      "dogru": "b",
+      "median_time_s": 35,
+      "ipucu": "Kalıtsal hastalıkların çoğu çekinik genlerle aktarılır.",
+      "aciklama": "Akrabalık bağı genetik benzerliği artırarak çekinik hastalık alellerinin döllenmede bir araya gelme ihtimalini yükseltir.",
       "id": "s08.fen.u02.k06.kolay.1",
       "kaynak": "YZ taslağı (kazanım: F.8.2.2.3)",
       "zorluk": "kolay"
     },
     {
-      "soru": "Hangi örnek özetteki bilgiye uygundur?",
+      "soru": "Akraba evliliği yapmış olan bir çiftin doğacak çocukları hakkında hangisi söylenebilir?",
       "secenekler": {
-        "a": "İki taşıyıcının çocuğunda çekinik bir özelliğin ortaya çıkması olasılıktır.",
-        "b": "İki taşıyıcının çocuğunda çekinik bir özelliğin ortaya çıkması kesindir.",
-        "c": "İki taşıyıcının çocuğunda çekinik bir özelliğin ortaya çıkması imkânsızdır."
+        "a": "Doğacak çocukların tamamı kesinlikle hasta doğar.",
+        "b": "Akraba evliliği sadece sağlıklı çocukların doğmasını sağlar.",
+        "c": "Doğacak çocukların sağlıklı olma ihtimali de hasta olma riski de vardır."
       },
-      "dogru": "a",
-      "median_time_s": 20,
-      "ipucu": "Örnekteki sonucu hatırla.",
+      "dogru": "c",
+      "median_time_s": 30,
+      "ipucu": "Genetik çaprazlamalarda kesinlik değil olasılıklar geçerlidir.",
+      "aciklama": "Akraba evliliği kesin hastalık anlamına gelmez; sağlıklı, taşıyıcı veya hasta çocuk doğma olasılığı vardır ancak risk artmıştır.",
       "id": "s08.fen.u02.k06.kolay.2",
       "kaynak": "YZ taslağı (kazanım: F.8.2.2.3)",
       "zorluk": "kolay"
     }
   ],
+  "kavram_haritasi": {
+    "dugumler": [
+      "Akraba Evliliği",
+      "Genetik Benzerlik",
+      "Çekinik Genler",
+      "Kalıtsal Hastalık Riski"
+    ],
+    "baglar": [
+      {
+        "kaynak": "Akraba Evliliği",
+        "hedef": "Genetik Benzerlik",
+        "etiket": "artırır"
+      },
+      {
+        "kaynak": "Genetik Benzerlik",
+        "hedef": "Çekinik Genler",
+        "etiket": "bulundurma ihtimalini yükseltir"
+      },
+      {
+        "kaynak": "Çekinik Genler",
+        "hedef": "Kalıtsal Hastalık Riski",
+        "etiket": "yan yana gelirse artırır"
+      }
+    ]
+  },
+  "kartlar": [
+    {
+      "ikon": "🧬",
+      "baslik": "Kan Bağı ve Genler",
+      "metin": "Akrabalar aynı atadan geldikleri için genetik yapıları birbirine çok benzerdir."
+    },
+    {
+      "ikon": "⚠️",
+      "baslik": "Gizlenen Çekinik Genler",
+      "metin": "Çekinik hastalık alelleri akrabalarda yan yana gelerek fenotipte hastalık ortaya çıkarabilir."
+    },
+    {
+      "ikon": "📊",
+      "baslik": "Kesinlik Değil Olasılık",
+      "metin": "Akraba evliliği kesin hastalık demek değildir sadece hastalıklı doğum ihtimalini artırır."
+    }
+  ],
+  "sesli_anlatim": "Merhaba arkadaşım! Hiç merak ettin mi, neden akraba evlilikleri genetik açıdan daha riskli görülür? Çünkü aynı aileden gelen bireyler, ortak dede ve ninelerinden benzer genetik miras alırlar. Eğer ailede gizlenmiş çekinik bir hastalık geni varsa, akraba iki kişinin de bu geni taşıma ihtimali toplumdaki diğer kişilere göre çok daha yüksektir. Bu iki kişi evlendiğinde çekinik genlerin bir araya gelip çocuğu hasta etme olasılığı katlanır. Yani bu kesin bir kural değil, yalnızca riskin artması durumudur.",
+  "hatirlatici": "Akrabada gen benzerliği boldur, çekinik hastalık riski yoldur!",
+  "terimler": [
+    {
+      "terim": "Akraba Evliliği",
+      "tanim": "Aralarında kan bağı bulunan bireylerin evlenmesi durumudur."
+    },
+    {
+      "terim": "Taşıyıcı Birey",
+      "tanim": "Genotipinde çekinik hastalık aleli taşıyan ancak kendisi hasta olmayan kişidir."
+    },
+    {
+      "terim": "Çekinik Gen",
+      "tanim": "Etkisini fenotipte yalnızca saf döl durumunda gösterebilen gendir."
+    }
+  ],
+  "neden": "Akrabaların ortak atadan gelmesi, gen dizilimlerindeki benzerlik oranını belirgin şekilde artırır. Kalıtsal çekinik hastalık genleri toplumda genellikle gizli kalırken, bu benzerlik alellerin yan yana gelme olasılığını katlar. Bunun sonucunda kalıtsal hastalıklı bireylerin doğma sıklığı istatistiksel olarak yükselir.",
   "node_id": "s08.fen.u02.k06",
   "uretim": "llm",
   "dogrulandi": false,
-  "model": "GPT-6",
-  "olusturma": "2026-12-19T16:45:38.704182+00:00",
+  "model": "gemini-3.7-flash",
+  "olusturma": "2026-12-20T05:17:12.211949+00:00",
   "ozet_kaynak": "YZ taslağı (kazanım: F.8.2.2.3)",
   "video": null
 }

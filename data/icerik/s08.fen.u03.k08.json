@@ -1,44 +1,78 @@
 {
-  "ozet": "Açık kaplarda aynı sıvının aynı derinlikteki basıncı kabın şeklinden bağımsızdır. Aynı sıvıyı taşıyan, üstleri açık ve birbirine bağlı geniş kollarda durgun sıvı yüzeyleri aynı hizadadır.",
+  "ozet": "Sıvı basıncı, bir sıvının kendi ağırlığı nedeniyle tabanına ve yan duvarlarına uyguladığı dik kuvvettir. Sıvı basıncının büyüklüğü sadece sıvının yoğunluğuna ve derinliğine bağlıdır. Kabın şekli veya içindeki sıvının toplam miktarı basıncı etkilemez. Örneğin, dar bir tüp ile geniş bir kapta aynı yükseklikteki su, tabana aynı basıncı uygular. Birbirine bağlı kaplarda, yani bileşik kaplarda sıvı seviyesi, kabın şekli ne olursa olsun her zaman aynı hizada dengelenir. Öğrenciler genellikle kabın genişlemesinin basıncı azaltacağını düşünürler ancak bu yanlıştır. Önemli olan sadece sıvı sütununun yüksekliğidir.",
   "sorular": [
     {
-      "soru": "Boşluğu hangi ifade tamamlar? Aynı sıvıyı taşıyan, üstleri açık ve birbirine bağlı geniş kollarda durgun sıvı yüzeyleri ….",
+      "soru": "Birbirine bağlı üç farklı kapta bulunan sıvının seviyeleri aşağıdaki tabloda verilmiştir. Sistem dengedeyken A kabına su eklenirse ne gerçekleşir?",
       "secenekler": {
-        "a": "geniş kolda daha alçaktır",
-        "b": "dar kolda daha alçaktır",
-        "c": "aynı hizadadır"
+        "a": "Sadece A kabındaki seviye yükselir.",
+        "b": "B ve C kaplarındaki seviye azalır.",
+        "c": "Tüm kaplardaki sıvı seviyesi aynı oranda yükselir."
       },
       "dogru": "c",
-      "median_time_s": 35,
-      "ipucu": "Önce verilen durumu incele. Konu: Kap şekli ve basınç.",
+      "median_time_s": 60,
+      "ipucu": "Bileşik kapların seviye dengesini düşün.",
+      "aciklama": "Bileşik kaplarda sıvı seviyeleri her zaman eşitlenmeye çalışır, bu yüzden birindeki artış hepsini etkiler.",
+      "gorsel": {
+        "tur": "tablo",
+        "baslik": "Kaplardaki Sıvı Seviyeleri",
+        "basliklar": [
+          "Kap Adı",
+          "Sıvı Seviyesi (cm)"
+        ],
+        "satirlar": [
+          [
+            "Kap A",
+            "15"
+          ],
+          [
+            "Kap B",
+            "15"
+          ],
+          [
+            "Kap C",
+            "15"
+          ]
+        ]
+      },
       "id": "s08.fen.u03.k08.orta.1",
       "kaynak": "YZ taslağı (kazanım: F.8.3.1.2)",
       "zorluk": "orta"
     },
     {
-      "soru": "Hangi ifade doğrudur?",
+      "soru": "Bir deneyde önce kaplara su doldurulmuş, ardından üst kısımlara zeytinyağı eklenmiştir. Deney basamakları incelendiğinde sıvıların davranışı nasıl olur?",
       "secenekler": {
-        "a": "Açık kaplarda aynı sıvının aynı derinlikteki basıncı kabın şeklinden ötürü daima azalır.",
-        "b": "Açık kaplarda aynı sıvının aynı derinlikteki basıncı kabın şeklinden bağımsızdır.",
-        "c": "Açık kaplarda aynı sıvının aynı derinlikteki basıncı kabın şeklinden ötürü daima artar."
+        "a": "Sadece su seviyeleri tüm kaplarda eşit olur.",
+        "b": "Yağ ve su toplam yüksekliği her kapta farklı olur.",
+        "c": "Yağ seviyeleri suyun yoğunluğuna göre değişir."
       },
-      "dogru": "b",
-      "median_time_s": 30,
-      "ipucu": "Seçeneklerde değişen sözcüğe dikkat et.",
+      "dogru": "a",
+      "median_time_s": 90,
+      "ipucu": "Aynı cins sıvıların davranışına odaklan.",
+      "aciklama": "Farklı yoğunluktaki sıvılar üst üste geldiğinde, aynı cins olanlar kendi aralarında aynı seviyede dengelenir.",
+      "gorsel": {
+        "tur": "adimlar",
+        "baslik": "Deney Basamakları",
+        "adimlar": [
+          "Farklı şekilli kaplar birbirine bağlanır.",
+          "Kaplara eşit seviyeye kadar su doldurulur.",
+          "Üst kısma dikkatlice zeytinyağı eklenir."
+        ]
+      },
       "id": "s08.fen.u03.k08.orta.2",
       "kaynak": "YZ taslağı (kazanım: F.8.3.1.2)",
       "zorluk": "orta"
     },
     {
-      "soru": "Bu örnek en çok hangi başlıkla ilgilidir? Aynı sıvıyı taşıyan, üstleri açık ve birbirine bağlı geniş kollarda durgun sıvı yüzeyleri aynı hizadadır.",
+      "soru": "Bir bahçe sulama sisteminde farklı çaplardaki borular birbirine bağlanmıştır. Boruların tabanlarındaki sıvı basınçlarının birbirine eşit olması için temel şart nedir?",
       "secenekler": {
-        "a": "Kap şekli ve basınç",
-        "b": "Atmosfer basıncı",
-        "c": "Kar ayakkabısı"
+        "a": "Boruların tamamının aynı genişlikte olması",
+        "b": "Sıvı seviyelerinin aynı hizada olması",
+        "c": "Boruların toplam hacimlerinin eşit olması"
       },
-      "dogru": "a",
-      "median_time_s": 30,
-      "ipucu": "Örneğin hangi kavramı açıkladığını düşün.",
+      "dogru": "b",
+      "median_time_s": 70,
+      "ipucu": "Sıvı basıncını etkileyen değişkenleri hatırla.",
+      "aciklama": "Sıvı basıncı kabın şekline veya çapına değil, sadece derinliğe ve yoğunluğa bağlıdır.",
       "id": "s08.fen.u03.k08.orta.3",
       "kaynak": "YZ taslağı (kazanım: F.8.3.1.2)",
       "zorluk": "orta"
@@ -46,39 +80,111 @@
   ],
   "kolay_sorular": [
     {
-      "soru": "Eksik sözü seç. Açık kaplarda aynı sıvının aynı derinlikteki basıncı kabın şeklinden ….",
+      "soru": "Sıvı basıncının büyüklüğünü etkileyen temel değişkenler aşağıdakilerden hangisidir?",
       "secenekler": {
-        "a": "ötürü daima azalır",
-        "b": "ötürü daima artar",
-        "c": "bağımsızdır"
+        "a": "Kabın genişliği ve derinlik",
+        "b": "Sıvının yoğunluğu ve derinlik",
+        "c": "Sıvının toplam hacmi ve kabın şekli"
       },
-      "dogru": "c",
-      "median_time_s": 20,
-      "ipucu": "Özetteki ilk bilgiye bak.",
+      "dogru": "b",
+      "median_time_s": 30,
+      "ipucu": "Sıvının cinsi ve yüksekliği önemlidir.",
+      "aciklama": "Sıvı basıncı, derinlik ve yoğunluk ile doğru orantılı olarak artar.",
       "id": "s08.fen.u03.k08.kolay.1",
       "kaynak": "YZ taslağı (kazanım: F.8.3.1.2)",
       "zorluk": "kolay"
     },
     {
-      "soru": "Hangi örnek özetteki bilgiye uygundur?",
+      "soru": "Aynı cins sıvı ile doldurulmuş, farklı şekillere sahip kapların sıvı seviyeleri aynı ise taban basınçları hakkında ne söylenebilir?",
       "secenekler": {
-        "a": "Aynı sıvıyı taşıyan, üstleri açık ve birbirine bağlı geniş kollarda durgun sıvı yüzeyleri geniş kolda daha alçaktır.",
-        "b": "Aynı sıvıyı taşıyan, üstleri açık ve birbirine bağlı geniş kollarda durgun sıvı yüzeyleri aynı hizadadır.",
-        "c": "Aynı sıvıyı taşıyan, üstleri açık ve birbirine bağlı geniş kollarda durgun sıvı yüzeyleri dar kolda daha alçaktır."
+        "a": "Geniş kapta basınç daha fazladır.",
+        "b": "Dar kapta basınç daha fazladır.",
+        "c": "Tüm kaplarda basınçlar eşittir."
       },
-      "dogru": "b",
-      "median_time_s": 20,
-      "ipucu": "Örnekteki sonucu hatırla.",
+      "dogru": "c",
+      "median_time_s": 30,
+      "ipucu": "Kabın şeklinin basınca etkisi var mıdır?",
+      "aciklama": "Sıvı basıncı kabın şekline bağlı olmadığı için aynı derinlikte basınçlar eşittir.",
       "id": "s08.fen.u03.k08.kolay.2",
       "kaynak": "YZ taslağı (kazanım: F.8.3.1.2)",
       "zorluk": "kolay"
     }
   ],
+  "kavram_haritasi": {
+    "dugumler": [
+      "Sıvı Basıncı",
+      "Derinlik",
+      "Yoğunluk",
+      "Kabın Şekli",
+      "Bileşik Kaplar"
+    ],
+    "baglar": [
+      {
+        "kaynak": "Sıvı Basıncı",
+        "hedef": "Derinlik",
+        "etiket": "etkilenir"
+      },
+      {
+        "kaynak": "Sıvı Basıncı",
+        "hedef": "Yoğunluk",
+        "etiket": "etkilenir"
+      },
+      {
+        "kaynak": "Sıvı Basıncı",
+        "hedef": "Kabın Şekli",
+        "etiket": "etkilenmez"
+      },
+      {
+        "kaynak": "Kabın Şekli",
+        "hedef": "Bileşik Kaplar",
+        "etiket": "belirler"
+      }
+    ]
+  },
+  "kartlar": [
+    {
+      "ikon": "💧",
+      "baslik": "Sıvı Yoğunluğu",
+      "metin": "Sıvının cinsi değiştikçe basınç da değişir."
+    },
+    {
+      "ikon": "📏",
+      "baslik": "Sıvı Derinliği",
+      "metin": "Aşağı indikçe sıvı basıncı her zaman artar."
+    },
+    {
+      "ikon": "🏺",
+      "baslik": "Kabın Şekli",
+      "metin": "Şekil veya genişlik basıncı etkilemez."
+    },
+    {
+      "ikon": "⚖️",
+      "baslik": "Seviye Dengesi",
+      "metin": "Bileşik kaplarda sıvı seviyesi hep eşittir."
+    }
+  ],
+  "sesli_anlatim": "Merhaba! Bugün seninle sıvı basıncının gizemli dünyasına bakalım. Sence kabın şekli basıncı değiştirir mi? Aslında hayır, değiştirmez! Önemli olan sadece sıvının yoğunluğu ve ne kadar derine indiğindir. Farklı şekillerdeki kapları birbirine bağlasan bile, sıvı hep aynı seviyede durur. Şaşırtıcı değil mi?",
+  "hatirlatici": "Şekle bakma, derinliğe bak; basıncı orada yakala!",
+  "terimler": [
+    {
+      "terim": "Sıvı Basıncı",
+      "tanim": "Sıvıların ağırlıkları nedeniyle temas ettikleri yüzeylere uyguladıkları dik kuvvettir."
+    },
+    {
+      "terim": "Bileşik Kaplar",
+      "tanim": "Tabanları birbirine bağlı olan ve içindeki sıvının seviyesi her kapta eşit olan sistemlerdir."
+    },
+    {
+      "terim": "Yoğunluk",
+      "tanim": "Maddenin birim hacmindeki kütle miktarıdır."
+    }
+  ],
+  "neden": "Sıvılar akışkan oldukları için her yöne basınç iletirler. Basınç sadece dikey sıvı sütununa bağlı olduğu için kabın genişliği sonucu değiştirmez. Bu durum, bileşik kaplarda sıvı seviyelerinin eşitlenmesinin temel nedenidir.",
   "node_id": "s08.fen.u03.k08",
   "uretim": "llm",
   "dogrulandi": false,
-  "model": "GPT-6",
-  "olusturma": "2026-12-19T16:45:38.732542+00:00",
+  "model": "gemma-4-31b-it",
+  "olusturma": "2026-12-20T05:24:12.769509+00:00",
   "ozet_kaynak": "YZ taslağı (kazanım: F.8.3.1.2)",
   "video": null
 }

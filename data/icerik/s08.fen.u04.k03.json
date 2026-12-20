@@ -1,44 +1,78 @@
 {
-  "ozet": "Maddenin kimliği değişmeden yalnız biçimi değişirse bu bir fiziksel değişim olur. Demir paslanınca yeni madde oluşur. Bu olay kimyasal değişimdir.",
+  "ozet": "Maddenin geçirdiği değişimleri fiziksel ve kimyasal olarak ikiye ayırırız. Fiziksel değişimlerde maddenin sadece dış görünüşü, şekli veya hali değişir; maddenin iç yapısı (kimliği) aynı kalır. Örneğin, bir kağıdı yırttığında o hala kağıttır. Kimyasal değişimlerde ise maddenin iç yapısı değişir ve yeni maddeler oluşur. Mesela, kağıdı yaktığında kül ve duman gibi tamamen farklı maddeler oluşur. En sık yapılan hata, erime olayını kimyasal değişim sanmaktır; oysa eriyen buz hala sudur.",
   "sorular": [
     {
-      "soru": "Boşluğu hangi ifade tamamlar? Demir paslanınca yeni madde oluşur. Bu olay ….",
+      "soru": "Aşağıdaki olaylardan hangisi gerçekleşirken maddenin iç yapısı değişerek yeni bir madde oluşumu gözlenir?",
       "secenekler": {
-        "a": "fiziksel değişimdir",
-        "b": "yalnızca hâl değişimidir",
-        "c": "kimyasal değişimdir"
+        "a": "Şekerin suda çözünmesi",
+        "b": "Demirin paslanması",
+        "c": "Camın kırılması"
       },
-      "dogru": "c",
-      "median_time_s": 35,
-      "ipucu": "Önce verilen durumu incele. Konu: Fiziksel ve kimyasal değişim.",
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Maddenin rengi veya yapısı kalıcı olarak değişiyor mu?",
+      "aciklama": "Demirin paslanması sonucunda demir, oksijenle tepkimeye girerek farklı kimyasal özelliklere sahip pas maddesine dönüşür.",
       "id": "s08.fen.u04.k03.orta.1",
       "kaynak": "YZ taslağı (kazanım: F.8.4.2.1)",
       "zorluk": "orta"
     },
     {
-      "soru": "Hangi ifade doğrudur?",
+      "soru": "Bir aşçı, mutfakta çeşitli işlemler yapmaktadır. Aşağıdaki adımlardan hangisinde gerçekleşen değişim türü diğerlerinden farklıdır?",
       "secenekler": {
-        "a": "Maddenin kimliği değişmeden yalnız biçimi değişirse bu bir fiziksel değişim olur.",
-        "b": "Maddenin kimliği değişmeden yalnız biçimi değişirse bu bir kimyasal tepkime olur.",
-        "c": "Maddenin kimliği değişmeden yalnız biçimi değişirse bu bir yanma olur."
+        "a": "Domateslerin dilimlenmesi",
+        "b": "Sütün ekşimesi",
+        "c": "Tuzun suda çözülmesi"
       },
-      "dogru": "a",
-      "median_time_s": 30,
-      "ipucu": "Seçeneklerde değişen sözcüğe dikkat et.",
+      "dogru": "b",
+      "median_time_s": 50,
+      "ipucu": "Hangi işlemde yeni bir madde ortaya çıkıyor?",
+      "aciklama": "Domates dilimleme ve tuz çözme fiziksel değişimken, sütün ekşimesi kimyasal bir değişimdir.",
+      "gorsel": {
+        "tur": "tablo",
+        "baslik": "Mutfaktaki İşlemler",
+        "basliklar": [
+          "İşlem",
+          "Değişim Türü"
+        ],
+        "satirlar": [
+          [
+            "Dilimleme",
+            "Fiziksel"
+          ],
+          [
+            "Ekşime",
+            "Kimyasal"
+          ],
+          [
+            "Çözünme",
+            "Fiziksel"
+          ]
+        ]
+      },
       "id": "s08.fen.u04.k03.orta.2",
       "kaynak": "YZ taslağı (kazanım: F.8.4.2.1)",
       "zorluk": "orta"
     },
     {
-      "soru": "Bu örnek en çok hangi başlıkla ilgilidir? Demir paslanınca yeni madde oluşur. Bu olay kimyasal değişimdir.",
+      "soru": "Aşağıdaki değişim aşamalarını incelediğimizde, hangi sıralama kimyasal bir değişim sürecini temsil eder?",
       "secenekler": {
-        "a": "Fiziksel ve kimyasal değişim",
-        "b": "Bileşik oluşumu",
-        "c": "pH ölçeği"
+        "a": "Odun -> Talaş -> Kül",
+        "b": "Kağıt -> Parçalanmış Kağıt -> Yanmış Kağıt",
+        "c": "Su -> Buz -> Su Buharı"
       },
-      "dogru": "a",
-      "median_time_s": 30,
-      "ipucu": "Örneğin hangi kavramı açıkladığını düşün.",
+      "dogru": "b",
+      "median_time_s": 55,
+      "ipucu": "Son aşamada madde eski haline dönebiliyor mu?",
+      "aciklama": "Kağıdın yanması sonucunda maddenin yapısı değişir ve kül oluşur, bu da kimyasal bir değişimdir.",
+      "gorsel": {
+        "tur": "adimlar",
+        "baslik": "Kağıdın Dönüşümü",
+        "adimlar": [
+          "Kağıt bütün halde",
+          "Kağıt parçalandı (Fiziksel)",
+          "Kağıt yakıldı (Kimyasal)"
+        ]
+      },
       "id": "s08.fen.u04.k03.orta.3",
       "kaynak": "YZ taslağı (kazanım: F.8.4.2.1)",
       "zorluk": "orta"
@@ -46,39 +80,102 @@
   ],
   "kolay_sorular": [
     {
-      "soru": "Eksik sözü seç. Maddenin kimliği değişmeden yalnız biçimi değişirse bu bir … olur.",
+      "soru": "Buzun eriyerek su haline gelmesi ne tür bir değişimdir?",
       "secenekler": {
-        "a": "yanma",
-        "b": "kimyasal tepkime",
-        "c": "fiziksel değişim"
+        "a": "Fiziksel",
+        "b": "Kimyasal",
+        "c": "Her ikisi de"
       },
-      "dogru": "c",
+      "dogru": "a",
       "median_time_s": 20,
-      "ipucu": "Özetteki ilk bilgiye bak.",
+      "ipucu": "Maddenin cinsi değişti mi?",
+      "aciklama": "Hal değişimleri maddenin sadece dış görünüşünü değiştirir, yani fizikseldir.",
       "id": "s08.fen.u04.k03.kolay.1",
       "kaynak": "YZ taslağı (kazanım: F.8.4.2.1)",
       "zorluk": "kolay"
     },
     {
-      "soru": "Hangi örnek özetteki bilgiye uygundur?",
+      "soru": "Hangisi fiziksel bir değişime örnektir?",
       "secenekler": {
-        "a": "Demir paslanınca yeni madde oluşur. Bu olay yalnızca hâl değişimidir.",
-        "b": "Demir paslanınca yeni madde oluşur. Bu olay kimyasal değişimdir.",
-        "c": "Demir paslanınca yeni madde oluşur. Bu olay fiziksel değişimdir."
+        "a": "Yemeğin bozulması",
+        "b": "Kağıdın yırtılması",
+        "c": "Demirin çürümesi"
       },
       "dogru": "b",
-      "median_time_s": 20,
-      "ipucu": "Örnekteki sonucu hatırla.",
+      "median_time_s": 25,
+      "ipucu": "Sadece şekil mi değişti yoksa madde mi?",
+      "aciklama": "Kağıdın yırtılması sadece şekil değişikliğidir, kağıdın yapısı aynı kalır.",
       "id": "s08.fen.u04.k03.kolay.2",
       "kaynak": "YZ taslağı (kazanım: F.8.4.2.1)",
       "zorluk": "kolay"
     }
   ],
+  "kavram_haritasi": {
+    "dugumler": [
+      "Madde Değişimleri",
+      "Fiziksel Değişim",
+      "Kimyasal Değişim",
+      "Hal Değişimi",
+      "Yeni Madde Oluşumu"
+    ],
+    "baglar": [
+      {
+        "kaynak": "Madde Değişimleri",
+        "hedef": "Fiziksel Değişim",
+        "etiket": "ayrılır"
+      },
+      {
+        "kaynak": "Madde Değişimleri",
+        "hedef": "Kimyasal Değişim",
+        "etiket": "ayrılır"
+      },
+      {
+        "kaynak": "Fiziksel Değişim",
+        "hedef": "Hal Değişimi",
+        "etiket": "içerir"
+      },
+      {
+        "kaynak": "Kimyasal Değişim",
+        "hedef": "Yeni Madde Oluşumu",
+        "etiket": "sonucudur"
+      }
+    ]
+  },
+  "kartlar": [
+    {
+      "ikon": "❄️",
+      "baslik": "Fiziksel Değişim",
+      "metin": "Sadece dış görünüş değişir, madde aynı kalır."
+    },
+    {
+      "ikon": "🔥",
+      "baslik": "Kimyasal Değişim",
+      "metin": "Maddenin yapısı değişir, yeni madde oluşur."
+    },
+    {
+      "ikon": "🧪",
+      "baslik": "Dikkat!",
+      "metin": "Hal değişimleri asla kimyasal değişim değildir."
+    }
+  ],
+  "sesli_anlatim": "Merhaba! Bugün maddenin nasıl değiştiğini keşfedeceğiz. Hiç düşündün mü, bir kağıdı yırttığında mı yoksa yaktığında mı onu tamamen değiştirmiş olursun? Evet, doğru! Yırttığında sadece şekli değişir, yani fizikseldir. Ama yaktığında artık o kağıt değil, küldür; yani kimyasaldır. Peki, buzun erimesi sence hangisidir?",
+  "hatirlatici": "Şekil değişirse fiziksel, yapı değişirse kimyasal!",
+  "terimler": [
+    {
+      "terim": "Fiziksel Değişim",
+      "tanim": "Maddenin kimliğini değiştirmeyen dış değişimler."
+    },
+    {
+      "terim": "Kimyasal Değişim",
+      "tanim": "Maddenin iç yapısının değişerek yeni maddeler oluşturması."
+    }
+  ],
+  "neden": "Fiziksel değişimlerde atomlar arası bağlar değişmezken, kimyasal değişimlerde atomlar arası bağlar kopar veya yeni bağlar oluşur.",
   "node_id": "s08.fen.u04.k03",
   "uretim": "llm",
   "dogrulandi": false,
-  "model": "GPT-6",
-  "olusturma": "2026-12-19T16:45:38.741489+00:00",
+  "model": "gemma-4-31b-it",
+  "olusturma": "2026-12-20T05:25:41.685534+00:00",
   "ozet_kaynak": "YZ taslağı (kazanım: F.8.4.2.1)",
   "video": null
 }

@@ -1,80 +1,185 @@
 {
-  "node_id": "s08.fen.u03.k03",
-  "ozet": "Basınç, bir yüzeye dik etki eden kuvvetin o yüzeyin birim alanına düşen kısmıdır. Kuvvet aynı kalırsa yüzey büyüdükçe basınç azalır; yüzey küçüldükçe basınç artar. Örnek: Kar ayakkabısı yüzeyi büyütür, kişi kara batmaz.",
-  "ozet_kaynak": "Ekip tarafından yazıldı (örnek)",
-  "video": null,
+  "ozet": "Katı basıncı, bir katı maddenin temas ettiği yüzeye birim alanda uyguladığı dik kuvvettir. Örneğin, karda yürürken geniş tabanlı botlar giydiğimizde ağırlığımız daha geniş bir alana yayılır ve batmamız engellenir. Birçok öğrenci ağırlık ile basıncı birbiriyle karıştırır ancak bunlar farklı kavramlardır. Ağırlık cismin toplam kuvvetiyken, basınç bu kuvvetin yüzeye nasıl dağıldığı ile ilgilidir. Temas yüzeyi küçüldükçe basınç artar. Benzer şekilde, yüzey alanı sabitken ağırlık artarsa basınç da artar. Bu değişkenleri deneylerle gözlemleyerek basınç etkisini keşfedebiliriz.",
   "sorular": [
     {
-      "id": "q_k03_1",
-      "zorluk": "orta",
-      "median_time_s": 25,
-      "soru": "Aynı kişi önce topuklu ayakkabıyla, sonra spor ayakkabıyla yumuşak toprağa basıyor. Hangisinde daha çok batar?",
+      "soru": "Bir öğrenci, dikdörtgenler prizması şeklindeki bir silgiyi farklı yüzeyleri üzerine koyarak kumaş bir zemine bastırıyor. Hangi durumda kumaşta en derin iz oluşur?",
       "secenekler": {
-        "a": "Topuklu",
-        "b": "Spor",
-        "c": "İkisi aynı"
+        "a": "En büyük yüzey alanı üzerine konulduğunda",
+        "b": "Orta yüzey alanı üzerine konulduğunda",
+        "c": "En küçük yüzey alanı üzerine konulduğunda"
       },
-      "dogru": "a",
-      "ipucu": "Hangisinin yere değen yüzeyi daha küçük?",
-      "kaynak": "Ekip tarafından yazıldı (örnek)"
+      "dogru": "c",
+      "median_time_s": 60,
+      "ipucu": "Derin iz, yüzeye uygulanan basıncın yüksek olduğu anlamına gelir.",
+      "aciklama": "Yüzey alanı küçüldükçe, aynı kuvvet daha dar bir bölgeye odaklanır ve basınç artar.",
+      "gorsel": {
+        "tur": "tablo",
+        "baslik": "Silgi Yüzey Alanları",
+        "basliklar": [
+          "Yüzey",
+          "Alan (cm2)"
+        ],
+        "satirlar": [
+          [
+            "En Küçük",
+            "2"
+          ],
+          [
+            "Orta",
+            "5"
+          ],
+          [
+            "En Büyük",
+            "10"
+          ]
+        ]
+      },
+      "id": "s08.fen.u03.k03.orta.1",
+      "kaynak": "YZ taslağı (kazanım: F.8.3.1.1)",
+      "zorluk": "orta"
     },
     {
-      "id": "q_k03_2",
-      "zorluk": "orta",
-      "median_time_s": 25,
-      "soru": "Bıçağın keskin tarafı neden kolay keser?",
+      "soru": "Masanın üzerine konulan bir tuğlanın üzerine ek olarak başka tuğlalar ekleniyor. Bu işlem sırasında tuğlanın masaya uyguladığı basınçla ilgili ne söylenebilir?",
       "secenekler": {
-        "a": "Yüzeyi küçük olduğu için basınç büyüktür",
-        "b": "Ağırlığı fazla olduğu için",
-        "c": "Yüzeyi büyük olduğu için"
+        "a": "Basınç, toplam kuvvet arttığı için artar",
+        "b": "Basınç, yüzey alanı değiştiği için azalır",
+        "c": "Basınç değişmez çünkü tuğlanın taban alanı aynıdır"
       },
       "dogru": "a",
-      "ipucu": "Kuvvet aynı, yüzey küçülürse basınca ne olur?",
-      "kaynak": "Ekip tarafından yazıldı (örnek)"
+      "median_time_s": 60,
+      "ipucu": "Üzerine eklenen her tuğla, zemine etki eden toplam ağırlığı artırır.",
+      "aciklama": "Yüzey alanı sabit tutulup uygulanan kuvvet artırıldığında basınç doğru orantılı olarak artar.",
+      "gorsel": {
+        "tur": "adimlar",
+        "baslik": "Deney Süreci",
+        "adimlar": [
+          "1. Masaya tek bir tuğla konur.",
+          "2. Üzerine ikinci tuğla eklenir.",
+          "3. Üzerine üçüncü tuğla eklenir."
+        ]
+      },
+      "id": "s08.fen.u03.k03.orta.2",
+      "kaynak": "YZ taslağı (kazanım: F.8.3.1.1)",
+      "zorluk": "orta"
     },
     {
-      "id": "q_k03_3",
-      "soru": "60 N ağırlığındaki bir sandık 2 m² yüzeye düzgün basıyor. Basınç kaç Pa olur?",
-      "zorluk": "orta",
-      "median_time_s": 30,
+      "soru": "Bir çivinin ucunun sivri, baş kısmının ise geniş tasarlanması basınç prensipleriyle nasıl açıklanır?",
       "secenekler": {
-        "a": "120",
-        "b": "30",
-        "c": "62"
+        "a": "Sivri uç, alanı artırarak çivinin daha kolay girmesini sağlar",
+        "b": "Sivri uç, alanı azaltarak basıncı artırır ve girmeyi kolaylaştırır",
+        "c": "Geniş baş kısım, basıncı artırarak çivinin sabit kalmasını sağlar"
       },
       "dogru": "b",
-      "ipucu": "Kuvveti alana böl.",
-      "kaynak": "YZ taslağı (kazanım: F.8.3.1.1)"
+      "median_time_s": 60,
+      "ipucu": "Çiviyi çakarken kuvvetin çok küçük bir noktada toplanması gerektiğini düşün.",
+      "aciklama": "Kuvveti çok küçük bir yüzey alanına odaklamak, basıncı maksimize ederek malzemenin delinmesini sağlar.",
+      "id": "s08.fen.u03.k03.orta.3",
+      "kaynak": "YZ taslağı (kazanım: F.8.3.1.1)",
+      "zorluk": "orta"
     }
   ],
   "kolay_sorular": [
     {
-      "id": "e_k03_1",
-      "zorluk": "kolay",
-      "median_time_s": 15,
-      "soru": "Yüzey alanı büyürse (kuvvet aynıyken) basınç ne olur?",
+      "soru": "Katı basıncını tanımlayan en doğru ifade aşağıdakilerden hangisidir?",
       "secenekler": {
-        "a": "Azalır",
-        "b": "Artar"
+        "a": "Birim yüzeye etki eden dik kuvvet",
+        "b": "Cismin sahip olduğu toplam ağırlık",
+        "c": "Yüzeyin toplam genişliği"
       },
       "dogru": "a",
-      "kaynak": "Ekip tarafından yazıldı (örnek)"
+      "median_time_s": 30,
+      "ipucu": "Tanımda 'birim' ifadesinin geçmesine dikkat et.",
+      "aciklama": "Basınç, kuvvetin yüzey alanına bölünmesiyle elde edilen birim alandaki etkidir.",
+      "id": "s08.fen.u03.k03.kolay.1",
+      "kaynak": "YZ taslağı (kazanım: F.8.3.1.1)",
+      "zorluk": "kolay"
     },
     {
-      "id": "e_k03_2",
-      "zorluk": "kolay",
-      "median_time_s": 15,
-      "soru": "Kar ayakkabısı neden geniştir?",
+      "soru": "Aynı yüzey alanına sahip iki kutudan ağırlığı daha fazla olanın zemine uyguladığı basınç nasıl değişir?",
       "secenekler": {
-        "a": "Basıncı azaltıp batmamak için",
-        "b": "Daha hızlı koşmak için"
+        "a": "Azalır",
+        "b": "Değişmez",
+        "c": "Artar"
       },
-      "dogru": "a",
-      "kaynak": "Ekip tarafından yazıldı (örnek)"
+      "dogru": "c",
+      "median_time_s": 30,
+      "ipucu": "Daha ağır bir cisim zemine daha fazla baskı yapar.",
+      "aciklama": "Yüzey alanı sabitken uygulanan kuvvet artarsa basınç da artar.",
+      "id": "s08.fen.u03.k03.kolay.2",
+      "kaynak": "YZ taslağı (kazanım: F.8.3.1.1)",
+      "zorluk": "kolay"
     }
   ],
+  "kavram_haritasi": {
+    "dugumler": [
+      "Katı Basıncı",
+      "Kuvvet",
+      "Yüzey Alanı",
+      "Basınç Artışı",
+      "Basınç Azalışı"
+    ],
+    "baglar": [
+      {
+        "kaynak": "Katı Basıncı",
+        "hedef": "Kuvvet",
+        "etiket": "etkilenir"
+      },
+      {
+        "kaynak": "Katı Basıncı",
+        "hedef": "Yüzey Alanı",
+        "etiket": "etkilenir"
+      },
+      {
+        "kaynak": "Kuvvet",
+        "hedef": "Basınç Artışı",
+        "etiket": "artarsa olur"
+      },
+      {
+        "kaynak": "Yüzey Alanı",
+        "hedef": "Basınç Azalışı",
+        "etiket": "artarsa olur"
+      }
+    ]
+  },
+  "kartlar": [
+    {
+      "ikon": "👟",
+      "baslik": "Yüzey Alanı",
+      "metin": "Zemine temas eden kısmın büyüklüğüdür."
+    },
+    {
+      "ikon": "📦",
+      "baslik": "Kuvvet/Ağırlık",
+      "metin": "Cismin yere uyguladığı toplam dik kuvvettir."
+    },
+    {
+      "ikon": "📌",
+      "baslik": "Basınç",
+      "metin": "Birim alana düşen dik kuvvet miktarıdır."
+    }
+  ],
+  "sesli_anlatim": "Merhaba! Bugün katı basıncını keşfediyoruz. Hiç düşündün mü, neden topuklu ayakkabılar yumuşak zemine daha çok batar? Çünkü tüm ağırlık çok küçük bir noktada toplanır. Yani yüzey alanı azaldığında basınç artar. Peki, basıncı artırmak için başka ne yapabiliriz? Tabii ki ya ağırlığı artırırız ya da temas alanını küçültürüz!",
+  "hatirlatici": "Alan daralır basınç artar, alan genişler basınç azalır.",
+  "terimler": [
+    {
+      "terim": "Basınç",
+      "tanim": "Birim yüzeye etki eden dik kuvvet."
+    },
+    {
+      "terim": "Yüzey Alanı",
+      "tanim": "Katının zemine değen kısmının büyüklüğü."
+    },
+    {
+      "terim": "Kuvvet",
+      "tanim": "Yerçekiminin etkisiyle cismin zemine uyguladığı baskı."
+    }
+  ],
+  "neden": "Kuvvet arttığında yüzeye binen yük artar, bu da basıncı yükseltir. Yüzey alanı küçüldüğünde ise aynı kuvvet daha dar bir bölgeye odaklandığı için basınç artmış olur.",
+  "node_id": "s08.fen.u03.k03",
   "uretim": "llm",
-  "model": "GPT-6",
   "dogrulandi": false,
-  "olusturma": "2026-12-19T00:00:00Z"
+  "model": "gemma-4-31b-it",
+  "olusturma": "2026-12-20T05:22:15.097855+00:00",
+  "ozet_kaynak": "YZ taslağı (kazanım: F.8.3.1.1)",
+  "video": null
 }

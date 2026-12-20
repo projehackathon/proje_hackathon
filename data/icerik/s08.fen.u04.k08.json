@@ -1,44 +1,69 @@
 {
-  "ozet": "Oda sıcaklığında pH değeri 7 olan saf su nötrdür. pH değerleri 3, 7 ve 9 olan üç çözeltiden en asidik olanın pH değeri 3 olur.",
+  "ozet": "Maddelerin asitlik veya bazlık derecelerini ölçmek için pH ölçeğini kullanırız. pH değeri 0 ile 14 arasında değişen bir ölçektir. pH değeri 7'den küçük olan maddeler asit, 7'den büyük olanlar ise baz özellik gösterir. Örneğin, limon suyunun pH değeri düşükken, sabunlu suyun pH değeri yüksektir. Unutma, pH değeri 7 olan maddeler nötrdür ve asit ya da baz değildir. Çok sık yapılan bir hata, pH değeri yükseldikçe asitliğin arttığını sanmaktır; oysa pH arttıkça bazlık artar.",
   "sorular": [
     {
-      "soru": "Boşluğu hangi ifade tamamlar? pH değerleri 3, 7 ve 9 olan üç çözeltiden en asidik olanın pH değeri … olur.",
+      "soru": "Bir laboratuvarda bulunan X sıvısının pH değeri 3, Y sıvısının pH değeri ise 11 olarak ölçülmüştür. Buna göre X ve Y sıvıları için aşağıdakilerden hangisi doğrudur?",
       "secenekler": {
-        "a": "3",
-        "b": "7",
-        "c": "9"
+        "a": "X asit, Y bazdır.",
+        "b": "X baz, Y asittir.",
+        "c": "Her ikisi de nötrdür."
       },
       "dogru": "a",
-      "median_time_s": 35,
-      "ipucu": "Önce verilen durumu incele. Konu: pH ölçeği.",
+      "median_time_s": 45,
+      "ipucu": "pH 7'nin altı asit, üstü bazdır.",
+      "aciklama": "pH 3 değeri 7'den küçük olduğu için asit, pH 11 değeri 7'den büyük olduğu için bazdır.",
       "id": "s08.fen.u04.k08.orta.1",
       "kaynak": "YZ taslağı (kazanım: F.8.4.4.4)",
       "zorluk": "orta"
     },
     {
-      "soru": "Hangi ifade doğrudur?",
+      "soru": "Aşağıdaki tabloda üç farklı temizlik maddesinin pH değerleri verilmiştir. Maddelerin asitlik/bazlık durumlarına göre sıralaması nasıl olmalıdır?",
       "secenekler": {
-        "a": "Oda sıcaklığında pH değeri 7 olan saf su baziktir.",
-        "b": "Oda sıcaklığında pH değeri 7 olan saf su asidiktir.",
-        "c": "Oda sıcaklığında pH değeri 7 olan saf su nötrdür."
+        "a": "A: Baz, B: Asit, C: Nötr",
+        "b": "A: Asit, B: Baz, C: Nötr",
+        "c": "A: Nötr, B: Asit, C: Baz"
       },
-      "dogru": "c",
-      "median_time_s": 30,
-      "ipucu": "Seçeneklerde değişen sözcüğe dikkat et.",
+      "dogru": "b",
+      "median_time_s": 50,
+      "ipucu": "Tablodaki değerleri 7 ile kıyasla.",
+      "aciklama": "A maddesi (pH 2) asit, B maddesi (pH 12) baz ve C maddesi (pH 7) nötrdür.",
+      "gorsel": {
+        "tur": "tablo",
+        "baslik": "Temizlik Maddesi pH Değerleri",
+        "basliklar": [
+          "Madde",
+          "pH Değeri"
+        ],
+        "satirlar": [
+          [
+            "A Maddesi",
+            "2"
+          ],
+          [
+            "B Maddesi",
+            "12"
+          ],
+          [
+            "C Maddesi",
+            "7"
+          ]
+        ]
+      },
       "id": "s08.fen.u04.k08.orta.2",
       "kaynak": "YZ taslağı (kazanım: F.8.4.4.4)",
       "zorluk": "orta"
     },
     {
-      "soru": "Bu örnek en çok hangi başlıkla ilgilidir? pH değerleri 3, 7 ve 9 olan üç çözeltiden en asidik olanın pH değeri 3 olur.",
+      "soru": "Bir bahçıvan, toprağın asitlik durumunu ölçtüğünde pH değerinin 5 olduğunu görmüştür. Toprağın bazlık özelliğini artırmak için hangi tür madde kullanması daha mantıklıdır?",
       "secenekler": {
-        "a": "Fiziksel ve kimyasal değişim",
-        "b": "pH ölçeği",
-        "c": "Hâl değişimi için gereken ısı"
+        "a": "Asit içeren bir sıvı",
+        "b": "Baz içeren bir madde",
+        "c": "Saf su"
       },
       "dogru": "b",
-      "median_time_s": 30,
-      "ipucu": "Örneğin hangi kavramı açıkladığını düşün.",
+      "median_time_s": 55,
+      "ipucu": "Asitliği azaltmak için zıt kutbu kullanmalısın.",
+      "aciklama": "pH 5 asidiktir; bazlık özelliğini artırmak için pH değeri 7'den büyük olan bazik maddeler eklenmelidir.",
       "id": "s08.fen.u04.k08.orta.3",
       "kaynak": "YZ taslağı (kazanım: F.8.4.4.4)",
       "zorluk": "orta"
@@ -46,39 +71,131 @@
   ],
   "kolay_sorular": [
     {
-      "soru": "Eksik sözü seç. Oda sıcaklığında pH değeri 7 olan saf su ….",
+      "soru": "pH ölçeğinde 7 değeri neyi temsil eder?",
       "secenekler": {
-        "a": "nötrdür",
-        "b": "asidiktir",
-        "c": "baziktir"
+        "a": "Güçlü asit",
+        "b": "Güçlü baz",
+        "c": "Nötr madde"
       },
-      "dogru": "a",
+      "dogru": "c",
       "median_time_s": 20,
-      "ipucu": "Özetteki ilk bilgiye bak.",
+      "ipucu": "7 tam orta noktadır.",
+      "aciklama": "pH ölçeğinde 7 değeri asitlik ve bazlığın bulunmadığı nötr durumu gösterir.",
+      "gorsel": {
+        "tur": "sayi_dogrusu",
+        "baslik": "pH Ölçeği",
+        "min": 0.0,
+        "max": 14.0,
+        "isaretler": [
+          {
+            "deger": 0.0,
+            "etiket": "Güçlü Asit"
+          },
+          {
+            "deger": 7.0,
+            "etiket": "Nötr"
+          },
+          {
+            "deger": 14.0,
+            "etiket": "Güçlü Baz"
+          }
+        ],
+        "birim": ""
+      },
       "id": "s08.fen.u04.k08.kolay.1",
       "kaynak": "YZ taslağı (kazanım: F.8.4.4.4)",
       "zorluk": "kolay"
     },
     {
-      "soru": "Hangi örnek özetteki bilgiye uygundur?",
+      "soru": "pH değeri 12 olan bir madde aşağıdakilerden hangisidir?",
       "secenekler": {
-        "a": "pH değerleri 3, 7 ve 9 olan üç çözeltiden en asidik olanın pH değeri 7 olur.",
-        "b": "pH değerleri 3, 7 ve 9 olan üç çözeltiden en asidik olanın pH değeri 9 olur.",
-        "c": "pH değerleri 3, 7 ve 9 olan üç çözeltiden en asidik olanın pH değeri 3 olur."
+        "a": "Baz",
+        "b": "Asit",
+        "c": "Nötr"
       },
-      "dogru": "c",
-      "median_time_s": 20,
-      "ipucu": "Örnekteki sonucu hatırla.",
+      "dogru": "a",
+      "median_time_s": 15,
+      "ipucu": "7'den büyük mü küçük mü?",
+      "aciklama": "pH 7'den büyük olan tüm değerler baz özelliğindedir.",
       "id": "s08.fen.u04.k08.kolay.2",
       "kaynak": "YZ taslağı (kazanım: F.8.4.4.4)",
       "zorluk": "kolay"
     }
   ],
+  "kavram_haritasi": {
+    "dugumler": [
+      "pH Ölçeği",
+      "Asitler",
+      "Bazlar",
+      "Nötr Maddeler",
+      "pH Değeri"
+    ],
+    "baglar": [
+      {
+        "kaynak": "pH Ölçeği",
+        "hedef": "pH Değeri",
+        "etiket": "ölçer"
+      },
+      {
+        "kaynak": "pH Değeri",
+        "hedef": "Asitler",
+        "etiket": "0-7 arası"
+      },
+      {
+        "kaynak": "pH Değeri",
+        "hedef": "Bazlar",
+        "etiket": "7-14 arası"
+      },
+      {
+        "kaynak": "pH Değeri",
+        "hedef": "Nötr Maddeler",
+        "etiket": "7 değeri"
+      }
+    ]
+  },
+  "kartlar": [
+    {
+      "ikon": "🍋",
+      "baslik": "Asitler",
+      "metin": "pH değeri 7'den küçük olan maddelerdir."
+    },
+    {
+      "ikon": "🧼",
+      "baslik": "Bazlar",
+      "metin": "pH değeri 7'den büyük olan maddelerdir."
+    },
+    {
+      "ikon": "💧",
+      "baslik": "Nötr",
+      "metin": "pH değeri tam olarak 7 olan maddelerdir."
+    }
+  ],
+  "sesli_anlatim": "Selam! Bugün maddelerin gizemli dünyasına, yani pH değerlerine bakıyoruz. Hiç düşündün mü, limon neden ekşidir ya da sabun neden kaygan hissedilir? İşte bunun cevabı pH ölçeğinde saklı! pH ölçeğini 0'dan 14'e kadar bir yol gibi düşün. Yolun başındaki düşük sayılar asitleri, yolun sonundaki yüksek sayılar ise bazları temsil eder. Peki, tam ortadaki 7 sayısı neyi anlatır? Tabii ki nötr, yani ne asit ne de baz olan maddeleri! Hazırsan şimdi sorularla kendini test etmeye ne dersin?",
+  "hatirlatici": "Sıfır altı asit, yedi nötr, yedi üstü bazdır, bilgi kesin kanıttır!",
+  "terimler": [
+    {
+      "terim": "pH",
+      "tanim": "Bir çözeltinin asitlik veya bazlık derecesini gösteren sayısal değerdir."
+    },
+    {
+      "terim": "Nötr",
+      "tanim": "Asitlik ve bazlık özelliği göstermeyen, pH değeri 7 olan durumdur."
+    },
+    {
+      "terim": "Asit",
+      "tanim": "pH değeri 7'den küçük olan maddelerdir."
+    },
+    {
+      "terim": "Baz",
+      "tanim": "pH değeri 7'den büyük olan maddelerdir."
+    }
+  ],
+  "neden": "Maddelerin kimyasal yapısındaki hidrojen iyonu yoğunluğu, onların asit veya baz olarak davranmasına neden olur ve biz bunu pH ölçeğiyle ölçeriz.",
   "node_id": "s08.fen.u04.k08",
   "uretim": "llm",
   "dogrulandi": false,
-  "model": "GPT-6",
-  "olusturma": "2026-12-19T16:45:38.746415+00:00",
+  "model": "gemma-4-31b-it",
+  "olusturma": "2026-12-20T05:27:10.584789+00:00",
   "ozet_kaynak": "YZ taslağı (kazanım: F.8.4.4.4)",
   "video": null
 }

@@ -1,44 +1,82 @@
 {
-  "ozet": "Bitkiler ışık enerjisiyle su ve karbondioksitten besin üretir. Fotosentez sırasında çevreye verilen gaz oksijen olabilir.",
+  "ozet": "Fotosentez, bitkilerin güneş ışığını kullanarak kendi besinlerini üretme sürecidir. Bitkiler, güneş enerjisini kimyasal bağ enerjisine dönüştürerek hem kendileri büyür hem de dünyadaki yaşam için gerekli olan besin zincirinin temelini oluştururlar. Örneğin, bir papatyanın güneş ışığı altında yapraklarında şeker üretmesi bir fotosentez örneğidir. Yaygın bir hata, bitkilerin besinlerini topraktan aldığını düşünmektir; oysa toprak bitkiye sadece su ve mineraller sağlar, asıl besin güneş ve karbondioksit ile üretilir.",
   "sorular": [
     {
-      "soru": "Boşluğu hangi ifade tamamlar? Fotosentez sırasında çevreye verilen gaz … olabilir.",
+      "soru": "Bir araştırmacı, kapalı bir cam fanusun içine bir bitki ve bir fare koyuyor. Fanusun içindeki ışık miktarı azaldığında sistemde ne gibi bir değişim beklenir?",
       "secenekler": {
-        "a": "oksijen",
-        "b": "hidrojen",
-        "c": "helyum"
+        "a": "Bitki daha fazla besin üretir.",
+        "b": "Besin üretimi azalır ve oksijen miktarı düşer.",
+        "c": "Farenin enerji ihtiyacı azalır."
       },
-      "dogru": "a",
-      "median_time_s": 35,
-      "ipucu": "Önce verilen durumu incele. Konu: Fotosentez.",
+      "dogru": "b",
+      "median_time_s": 75,
+      "ipucu": "Işık, fotosentezin ana enerji kaynağıdır.",
+      "aciklama": "Işık azaldığında fotosentez hızı düşer, bu da besin ve oksijen üretimini azaltır.",
       "id": "s08.fen.u06.k02.orta.1",
       "kaynak": "YZ taslağı (kazanım: F.8.6.2.1)",
       "zorluk": "orta"
     },
     {
-      "soru": "Hangi ifade doğrudur?",
+      "soru": "Aşağıdaki tablo bitkinin farklı ışık yoğunluklarındaki besin üretim miktarını göstermektedir. Işık şiddeti artarken üretim miktarındaki değişim nasıldır?",
       "secenekler": {
-        "a": "Bitkiler ışık enerjisiyle su ve karbondioksitten besin üretir.",
-        "b": "Bitkiler ışık enerjisiyle su ve karbondioksitten azot gazı üretir.",
-        "c": "Bitkiler ışık enerjisiyle su ve karbondioksitten toprak üretir."
+        "a": "Üretim miktarı sürekli artmaktadır.",
+        "b": "Üretim miktarı önce artar, sonra sabitlenir.",
+        "c": "Üretim miktarı önce azalır, sonra artar."
       },
-      "dogru": "a",
-      "median_time_s": 30,
-      "ipucu": "Seçeneklerde değişen sözcüğe dikkat et.",
+      "dogru": "b",
+      "median_time_s": 60,
+      "ipucu": "Işık miktarı bir noktaya kadar süreci hızlandırır.",
+      "aciklama": "Işık miktarı artışı üretimi artırır ancak bitkinin kapasitesine ulaşıldığında üretim sabit kalır.",
+      "gorsel": {
+        "tur": "tablo",
+        "baslik": "Işık Şiddeti ve Besin Üretimi",
+        "basliklar": [
+          "Işık Şiddeti (Lüks)",
+          "Besin Miktarı (mg)"
+        ],
+        "satirlar": [
+          [
+            "100",
+            "10"
+          ],
+          [
+            "200",
+            "20"
+          ],
+          [
+            "300",
+            "30"
+          ],
+          [
+            "400",
+            "30"
+          ]
+        ]
+      },
       "id": "s08.fen.u06.k02.orta.2",
       "kaynak": "YZ taslağı (kazanım: F.8.6.2.1)",
       "zorluk": "orta"
     },
     {
-      "soru": "Bu örnek en çok hangi başlıkla ilgilidir? Fotosentez sırasında çevreye verilen gaz oksijen olabilir.",
+      "soru": "Fotosentez sürecinde kullanılan maddelerin miktarı ile üretilen maddelerin miktarı arasındaki ilişkiyi hangi adım sırası en iyi açıklar?",
       "secenekler": {
-        "a": "Madde döngülerinin önemi",
-        "b": "Fotosentez",
-        "c": "Kimya alanında meslekler"
+        "a": "Güneş ışığı + Karbondioksit + Su -> Besin + Oksijen",
+        "b": "Güneş ışığı + Oksijen + Besin -> Karbondioksit + Su",
+        "c": "Besin + Su + Oksijen -> Karbondioksit + Güneş"
       },
-      "dogru": "b",
-      "median_time_s": 30,
-      "ipucu": "Örneğin hangi kavramı açıkladığını düşün.",
+      "dogru": "a",
+      "median_time_s": 50,
+      "ipucu": "Girdiler ve çıktılar arasındaki farka dikkat et.",
+      "aciklama": "Bitkiler karbondioksit ve suyu kullanarak güneş ışığı yardımıyla besin ve oksijen üretirler.",
+      "gorsel": {
+        "tur": "adimlar",
+        "baslik": "Fotosentez Döngüsü",
+        "adimlar": [
+          "Güneş enerjisi yakalanır",
+          "Su ve karbondioksit alınır",
+          "Besin ve oksijen üretilir"
+        ]
+      },
       "id": "s08.fen.u06.k02.orta.3",
       "kaynak": "YZ taslağı (kazanım: F.8.6.2.1)",
       "zorluk": "orta"
@@ -46,39 +84,112 @@
   ],
   "kolay_sorular": [
     {
-      "soru": "Eksik sözü seç. Bitkiler ışık enerjisiyle su ve karbondioksitten … üretir.",
+      "soru": "Bitkilerin besin üretmek için güneş ışığına ihtiyaç duymasının temel sebebi nedir?",
       "secenekler": {
-        "a": "azot gazı",
-        "b": "besin",
-        "c": "toprak"
+        "a": "Enerji sağlamak",
+        "b": "Su taşımak",
+        "c": "Renk vermek"
       },
-      "dogru": "b",
-      "median_time_s": 20,
-      "ipucu": "Özetteki ilk bilgiye bak.",
+      "dogru": "a",
+      "median_time_s": 30,
+      "ipucu": "Güneş bir enerji kaynağıdır.",
+      "aciklama": "Güneş ışığı, fotosentez tepkimesini başlatmak için gereken enerjiyi sağlar.",
       "id": "s08.fen.u06.k02.kolay.1",
       "kaynak": "YZ taslağı (kazanım: F.8.6.2.1)",
       "zorluk": "kolay"
     },
     {
-      "soru": "Hangi örnek özetteki bilgiye uygundur?",
+      "soru": "Fotosentez sonucunda atmosfere verilen gaz aşağıdakilerden hangisidir?",
       "secenekler": {
-        "a": "Fotosentez sırasında çevreye verilen gaz oksijen olabilir.",
-        "b": "Fotosentez sırasında çevreye verilen gaz helyum olabilir.",
-        "c": "Fotosentez sırasında çevreye verilen gaz hidrojen olabilir."
+        "a": "Karbondioksit",
+        "b": "Oksijen",
+        "c": "Azot"
       },
-      "dogru": "a",
-      "median_time_s": 20,
-      "ipucu": "Örnekteki sonucu hatırla.",
+      "dogru": "b",
+      "median_time_s": 25,
+      "ipucu": "Nefes alırken kullandığımız gazdır.",
+      "aciklama": "Fotosentez sırasında yan ürün olarak oksijen açığa çıkar ve havaya verilir.",
       "id": "s08.fen.u06.k02.kolay.2",
       "kaynak": "YZ taslağı (kazanım: F.8.6.2.1)",
       "zorluk": "kolay"
     }
   ],
+  "kavram_haritasi": {
+    "dugumler": [
+      "Fotosentez",
+      "Güneş Işığı",
+      "Karbondioksit",
+      "Su",
+      "Besin",
+      "Oksijen"
+    ],
+    "baglar": [
+      {
+        "kaynak": "Güneş Işığı",
+        "hedef": "Fotosentez",
+        "etiket": "enerji sağlar"
+      },
+      {
+        "kaynak": "Karbondioksit",
+        "hedef": "Fotosentez",
+        "etiket": "gereklidir"
+      },
+      {
+        "kaynak": "Su",
+        "hedef": "Fotosentez",
+        "etiket": "gereklidir"
+      },
+      {
+        "kaynak": "Fotosentez",
+        "hedef": "Besin",
+        "etiket": "üretir"
+      },
+      {
+        "kaynak": "Fotosentez",
+        "hedef": "Oksijen",
+        "etiket": "açığa çıkarır"
+      }
+    ]
+  },
+  "kartlar": [
+    {
+      "ikon": "☀️",
+      "baslik": "Enerji Kaynağı",
+      "metin": "Güneş ışığı fotosentezin temel enerji kaynağıdır."
+    },
+    {
+      "ikon": "🍃",
+      "baslik": "Besin Üretimi",
+      "metin": "Bitkiler kendi besinlerini kendileri üretirler."
+    },
+    {
+      "ikon": "🌬️",
+      "baslik": "Oksijen",
+      "metin": "Fotosentez sayesinde atmosferdeki oksijen dengelenir."
+    }
+  ],
+  "sesli_anlatim": "Selam! Hiç düşündün mü, ağaçlar yemek yemeden nasıl bu kadar kocaman büyüyorlar? Aslında onlar çok yetenekli birer aşçı! Güneş ışığını, havadan aldıkları karbondioksiti ve topraktaki suyu kullanarak harika bir yemek hazırlıyorlar: Besin! Bu yemek yapılırken bir de yan ürün olarak bize nefes almamız için oksijen veriyorlar. Sence bitkiler olmasaydı biz nefes alabilir miydik?",
+  "hatirlatici": "Güneş, su ve karbondioksit; besin ve oksijen, işte bu fotosentez!",
+  "terimler": [
+    {
+      "terim": "Fotosentez",
+      "tanim": "Bitkilerin ışık enerjisiyle besin üretmesi süreci."
+    },
+    {
+      "terim": "Klorofil",
+      "tanim": "Bitkilere yeşil renk veren ve ışığı emen madde."
+    },
+    {
+      "terim": "Besin",
+      "tanim": "Canlıların büyümesi için gereken organik maddeler."
+    }
+  ],
+  "neden": "Bitkiler güneş ışığını kullanarak inorganik maddeleri organik besine dönüştürür; bu süreç hem bitkinin büyümesini sağlar hem de ekosisteme enerji ve oksijen aktarır.",
   "node_id": "s08.fen.u06.k02",
   "uretim": "llm",
   "dogrulandi": false,
-  "model": "GPT-6",
-  "olusturma": "2026-12-19T16:45:38.766393+00:00",
+  "model": "gemma-4-31b-it",
+  "olusturma": "2026-12-20T05:30:49.720110+00:00",
   "ozet_kaynak": "YZ taslağı (kazanım: F.8.6.2.1)",
   "video": null
 }

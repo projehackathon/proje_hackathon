@@ -1,44 +1,75 @@
 {
-  "ozet": "Pipetle içerken pipetin içindeki hava basıncı azalır. Bardaktaki sıvıyı pipette yukarı iten etken dış hava basıncı olur.",
+  "ozet": "Gaz basıncı, kapalı bir kaptaki gaz taneciklerinin iç yüzeye uyguladığı kuvvetlerin toplamıdır. Günlük hayatta bu basınç sayesinde vantuzlar duvarlara tutunur, pipetlerle içecekler çekilir veya enjektörlerle ilaç alınır. Örneğin, bir pipetin üst kısmından hava çekildiğinde o bölgedeki gaz basıncı azalır ve dış basınç içeceği yukarı iter. Sık yapılan bir hata, vakumun bir 'çekme' gücü olduğunu düşünmektir; aslında olan şey dış basıncın fark yaratarak itmesidir.",
   "sorular": [
     {
-      "soru": "Boşluğu hangi ifade tamamlar? Bardaktaki sıvıyı pipette yukarı iten etken … olur.",
+      "soru": "Bir çocuk pipet kullanarak meyve suyu içmektedir. Pipetin üst kısmından hava çekildiğinde pipetin içindeki gaz basıncı ile dış ortamdaki atmosfer basıncı arasındaki ilişki aşağıdakilerden hangisidir?",
       "secenekler": {
-        "a": "sıvının rengi",
-        "b": "dış hava basıncı",
-        "c": "pipetin ağırlığı"
+        "a": "Pipet içindeki basınç, dış basınçtan büyüktür.",
+        "b": "Pipet içindeki basınç, dış basınçtan küçüktür.",
+        "c": "İki basınç birbirine eşittir."
       },
       "dogru": "b",
-      "median_time_s": 35,
-      "ipucu": "Önce verilen durumu incele. Konu: Basınç farkı.",
+      "median_time_s": 45,
+      "ipucu": "Sıvının yukarı çıkması için içeride bir 'alan' açılması gerekir.",
+      "aciklama": "Hava çekildiğinde pipet içindeki basınç düşer, böylece dışarıdaki yüksek basınç sıvıyı yukarı iter.",
       "id": "s08.fen.u03.k11.orta.1",
       "kaynak": "YZ taslağı (kazanım: F.8.3.1.3)",
       "zorluk": "orta"
     },
     {
-      "soru": "Hangi ifade doğrudur?",
+      "soru": "Aşağıdaki tabloda farklı koşullarda bir vantuzun tutunma gücüyle ilgili gözlemler verilmiştir. Buna göre vantuzun duvara daha sıkı tutunması için hangi işlem yapılmalıdır?",
       "secenekler": {
-        "a": "Pipetle içerken pipetin içindeki hava basıncı azalır.",
-        "b": "Pipetle içerken pipetin içindeki hava basıncı değişmez.",
-        "c": "Pipetle içerken pipetin içindeki hava basıncı artar."
+        "a": "Vantuzun içindeki hava miktarı artırılmalıdır.",
+        "b": "Vantuzun içindeki hava basıncı artırılmalıdır.",
+        "c": "Vantuzun içindeki hava basıncı azaltılmalıdır."
       },
-      "dogru": "a",
-      "median_time_s": 30,
-      "ipucu": "Seçeneklerde değişen sözcüğe dikkat et.",
+      "dogru": "c",
+      "median_time_s": 55,
+      "ipucu": "Vantuzun içindeki basınç ne kadar az olursa, dışarıdaki basınç o kadar etkili olur.",
+      "aciklama": "İç basınç azaltıldığında dış basınç farkı artar ve vantuz duvara daha güçlü bastırılır.",
+      "gorsel": {
+        "tur": "tablo",
+        "baslik": "Vantuz Basınç Deneyi",
+        "basliklar": [
+          "İç Basınç Durumu",
+          "Tutunma Gücü"
+        ],
+        "satirlar": [
+          [
+            "Yüksek Basınç",
+            "Zayıf"
+          ],
+          [
+            "Düşük Basınç",
+            "Güçlü"
+          ]
+        ]
+      },
       "id": "s08.fen.u03.k11.orta.2",
       "kaynak": "YZ taslağı (kazanım: F.8.3.1.3)",
       "zorluk": "orta"
     },
     {
-      "soru": "Bu örnek en çok hangi başlıkla ilgilidir? Bardaktaki sıvıyı pipette yukarı iten etken dış hava basıncı olur.",
+      "soru": "Bir enjektörün pistonu geriye doğru çekildiğinde enjektörün içindeki gazın durumu ve sıvının hareketi hakkında ne söylenebilir?",
       "secenekler": {
-        "a": "Basınç farkı",
-        "b": "Kaldırma kuvveti",
-        "c": "Periyodik tablonun düzeni"
+        "a": "İç basınç artar, sıvı aşağı iner.",
+        "b": "İç basınç azalır, sıvı yukarı çıkar.",
+        "c": "Basınç değişmez, sıvı sabit kalır."
       },
-      "dogru": "a",
-      "median_time_s": 30,
-      "ipucu": "Örneğin hangi kavramı açıkladığını düşün.",
+      "dogru": "b",
+      "median_time_s": 50,
+      "ipucu": "Pistonu çekmek içeride daha fazla boşluk/hacim yaratır.",
+      "aciklama": "Piston çekilince hacim artar, basınç düşer ve dış basınç sıvıyı içeri iter.",
+      "gorsel": {
+        "tur": "adimlar",
+        "baslik": "Enjektör Çalışma Prensibi",
+        "adimlar": [
+          "Piston geriye çekilir",
+          "İç hacim genişler",
+          "Gaz basıncı düşer",
+          "Sıvı içeri çekilir"
+        ]
+      },
       "id": "s08.fen.u03.k11.orta.3",
       "kaynak": "YZ taslağı (kazanım: F.8.3.1.3)",
       "zorluk": "orta"
@@ -46,39 +77,111 @@
   ],
   "kolay_sorular": [
     {
-      "soru": "Eksik sözü seç. Pipetle içerken pipetin içindeki hava basıncı ….",
+      "soru": "Aşağıdakilerden hangisi gaz basıncı uygulamalarına bir örnek olarak gösterilemez?",
       "secenekler": {
-        "a": "değişmez",
-        "b": "azalır",
-        "c": "artar"
+        "a": "Pipetle sıvı içmek",
+        "b": "Vantuzun duvara yapışması",
+        "c": "Taşın yere düşmesi"
       },
-      "dogru": "b",
+      "dogru": "c",
       "median_time_s": 20,
-      "ipucu": "Özetteki ilk bilgiye bak.",
+      "ipucu": "Diğerleri hava basıncıyla ilgilidir.",
+      "aciklama": "Taşın düşmesi yerçekimi ile ilgilidir, gaz basıncıyla doğrudan bir bağlantısı yoktur.",
       "id": "s08.fen.u03.k11.kolay.1",
       "kaynak": "YZ taslağı (kazanım: F.8.3.1.3)",
       "zorluk": "kolay"
     },
     {
-      "soru": "Hangi örnek özetteki bilgiye uygundur?",
+      "soru": "Bir pipetle sıvı içerken sıvının yukarı çıkmasını sağlayan temel kuvvet nedir?",
       "secenekler": {
-        "a": "Bardaktaki sıvıyı pipette yukarı iten etken dış hava basıncı olur.",
-        "b": "Bardaktaki sıvıyı pipette yukarı iten etken pipetin ağırlığı olur.",
-        "c": "Bardaktaki sıvıyı pipette yukarı iten etken sıvının rengi olur."
+        "a": "Dış ortamın gaz basıncı",
+        "b": "Sıvının kendi ağırlığı",
+        "c": "Pipetin çekim gücü"
       },
       "dogru": "a",
-      "median_time_s": 20,
-      "ipucu": "Örnekteki sonucu hatırla.",
+      "median_time_s": 25,
+      "ipucu": "Hava çekildiğinde bir dengesizlik oluşur.",
+      "aciklama": "Dış basınç, pipet içindeki düşük basınçlı bölgeye sıvıyı iter.",
       "id": "s08.fen.u03.k11.kolay.2",
       "kaynak": "YZ taslağı (kazanım: F.8.3.1.3)",
       "zorluk": "kolay"
     }
   ],
+  "kavram_haritasi": {
+    "dugumler": [
+      "Gaz Basıncı",
+      "Pipet",
+      "Vantuz",
+      "Enjektör",
+      "Basınç Farkı"
+    ],
+    "baglar": [
+      {
+        "kaynak": "Gaz Basıncı",
+        "hedef": "Pipet",
+        "etiket": "uygulamasıdır"
+      },
+      {
+        "kaynak": "Gaz Basıncı",
+        "hedef": "Vantuz",
+        "etiket": "uygulamasıdır"
+      },
+      {
+        "kaynak": "Gaz Basıncı",
+        "hedef": "Enjektör",
+        "etiket": "uygulamasıdır"
+      },
+      {
+        "kaynak": "Pipet",
+        "hedef": "Basınç Farkı",
+        "etiket": "oluşturur"
+      },
+      {
+        "kaynak": "Vantuz",
+        "hedef": "Basınç Farkı",
+        "etiket": "kullanır"
+      }
+    ]
+  },
+  "kartlar": [
+    {
+      "ikon": "🥤",
+      "baslik": "Pipet",
+      "metin": "İç basınç azalınca sıvı yukarı itilir."
+    },
+    {
+      "ikon": "🧲",
+      "baslik": "Vantuz",
+      "metin": "Dış basınç sayesinde yüzeye tutunur."
+    },
+    {
+      "ikon": "💉",
+      "baslik": "Enjektör",
+      "metin": "Hacim artışı basıncı düşürür."
+    }
+  ],
+  "sesli_anlatim": "Merhaba! Hiç pipetle meyve suyu içerken aslında havanın gücünü kullandığını düşündün mü? Pipetin üstünden hava çektiğinde, içerideki gaz taneciklerini azaltırsın. Böylece içerideki basınç düşer. Dışarıdaki güçlü hava ise 'Hey, burada boşluk var!' diyerek içeceği hızla yukarı iter. Yani aslında biz çekmiyoruz, dışarıdaki hava itiyor! Anladın mı?",
+  "hatirlatici": "Basınç azaldıysa, dış basınç sıvıyı yukarı itti!",
+  "terimler": [
+    {
+      "terim": "Gaz Basıncı",
+      "tanim": "Gaz taneciklerinin kap çeperlerine yaptığı kuvvet."
+    },
+    {
+      "terim": "Atmosfer Basıncı",
+      "tanim": "Dünya üzerindeki hava tabakasının uyguladığı basınç."
+    },
+    {
+      "terim": "Vakum",
+      "tanim": "Basıncın çok düşük olduğu ortam."
+    }
+  ],
+  "neden": "Gaz basıncı uygulamalarında temel mantık, bir bölgedeki basıncı düşürerek dış ortamdaki yüksek basıncın fark yaratan o bölgeye doğru itme yapmasını sağlamaktır.",
   "node_id": "s08.fen.u03.k11",
   "uretim": "llm",
   "dogrulandi": false,
-  "model": "GPT-6",
-  "olusturma": "2026-12-19T16:45:38.737031+00:00",
+  "model": "gemma-4-31b-it",
+  "olusturma": "2026-12-20T05:24:01.577110+00:00",
   "ozet_kaynak": "YZ taslağı (kazanım: F.8.3.1.3)",
   "video": null
 }

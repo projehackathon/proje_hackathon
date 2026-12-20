@@ -1,44 +1,65 @@
 {
-  "ozet": "Bir bölgenin uzun yıllardaki hava koşullarını iklim anlatır. “Yarın yağmur bekleniyor” ifadesi hava durumunu anlatır.",
+  "ozet": "İklim, bir bölgede uzun yıllar boyunca gözlemlenen hava olaylarının ortalamasıdır ve geniş bir alanı kapsar. Örneğin, Antalya'nın yazlarının sıcak ve kurak olması bir iklim özelliğidir. Hava olayları ise dar bir alanda, kısa süreli gerçekleşen atmosfer olaylarıdır; örneğin bugün İstanbul'da yağmur yağması bir hava olayıdır. Sık yapılan bir hata, günlük hava durumuna bakarak bir bölgenin genel ikliminden bahsedilebileceğini düşünmektir. İklim genel bir durumdur, hava durumu ise anlık değişimdir.",
   "sorular": [
     {
-      "soru": "Boşluğu hangi ifade tamamlar? “Yarın yağmur bekleniyor” ifadesi … anlatır.",
+      "soru": "Aşağıdaki tabloya göre, bir bölgeye ait veriler incelendiğinde hangisi 'iklim' ile ilgili bir çıkarım yapmamızı sağlar?",
       "secenekler": {
-        "a": "otuz yıllık ortalamayı",
-        "b": "hava durumunu",
-        "c": "iklimi"
+        "a": "Bugün şehirde rüzgarlı bir hava bekleniyor.",
+        "b": "Bu bölgede her mevsim yağışlı geçer.",
+        "c": "Öğleden sonra aniden fırtına çıkacak."
       },
       "dogru": "b",
-      "median_time_s": 35,
-      "ipucu": "Önce verilen durumu incele. Konu: İklim ve hava durumu.",
+      "median_time_s": 45,
+      "ipucu": "Uzun süreli ve genel bir durumu ara.",
+      "aciklama": "Bir bölgede mevsimlerin genel karakteri iklimi belirtir.",
+      "gorsel": {
+        "tur": "tablo",
+        "baslik": "Bölge Verileri",
+        "basliklar": [
+          "Zaman Aralığı",
+          "Durum Tipi"
+        ],
+        "satirlar": [
+          [
+            "30 Yıl",
+            "Genel Karakter"
+          ],
+          [
+            "2 Saat",
+            "Anlık Değişim"
+          ]
+        ]
+      },
       "id": "s08.fen.u01.k02.orta.1",
       "kaynak": "YZ taslağı (kazanım: F.8.1.2.1)",
       "zorluk": "orta"
     },
     {
-      "soru": "Hangi ifade doğrudur?",
+      "soru": "Bir meteoroloji uzmanı 'Bu yıl bölgede kuraklık bekleniyor' dediğinde, hangi kavram üzerinden tahmin yürütmektedir?",
       "secenekler": {
-        "a": "Bir bölgenin uzun yıllardaki hava koşullarını iklim anlatır.",
-        "b": "Bir bölgenin uzun yıllardaki hava koşullarını rüzgâr yönü anlatır.",
-        "c": "Bir bölgenin uzun yıllardaki hava koşullarını hava tahmini anlatır."
+        "a": "Hava olayları",
+        "b": "İklim",
+        "c": "Nem oranı"
       },
-      "dogru": "a",
-      "median_time_s": 30,
-      "ipucu": "Seçeneklerde değişen sözcüğe dikkat et.",
+      "dogru": "b",
+      "median_time_s": 40,
+      "ipucu": "Yıllık bir süreçten bahsediliyor.",
+      "aciklama": "Kuraklık gibi uzun vadeli durumlar iklimsel bir süreçtir.",
       "id": "s08.fen.u01.k02.orta.2",
       "kaynak": "YZ taslağı (kazanım: F.8.1.2.1)",
       "zorluk": "orta"
     },
     {
-      "soru": "Bu örnek en çok hangi başlıkla ilgilidir? “Yarın yağmur bekleniyor” ifadesi hava durumunu anlatır.",
+      "soru": "Hava olayları ile iklim arasındaki farkı en iyi hangisi açıklar?",
       "secenekler": {
-        "a": "DNA eşlenmesi",
-        "b": "Klimatoloji",
-        "c": "İklim ve hava durumu"
+        "a": "İklim geniştir, hava olayları dardır.",
+        "b": "İklim değişkendir, hava olayları sabittir.",
+        "c": "İklim kısa sürelidir, hava olayları uzundur."
       },
-      "dogru": "c",
+      "dogru": "a",
       "median_time_s": 30,
-      "ipucu": "Örneğin hangi kavramı açıkladığını düşün.",
+      "ipucu": "Kapsam alanlarını düşün.",
+      "aciklama": "İklim geniş bölgeleri ve uzun zamanı, hava olayları ise dar alanları ve kısa süreyi kapsar.",
       "id": "s08.fen.u01.k02.orta.3",
       "kaynak": "YZ taslağı (kazanım: F.8.1.2.1)",
       "zorluk": "orta"
@@ -46,39 +67,108 @@
   ],
   "kolay_sorular": [
     {
-      "soru": "Eksik sözü seç. Bir bölgenin uzun yıllardaki hava koşullarını … anlatır.",
+      "soru": "Günlük olarak gördüğümüz yağmur, kar, rüzgar gibi olaylara ne denir?",
       "secenekler": {
-        "a": "hava tahmini",
-        "b": "iklim",
-        "c": "rüzgâr yönü"
+        "a": "Hava olayı",
+        "b": "İklim",
+        "c": "Mevsim"
       },
-      "dogru": "b",
-      "median_time_s": 20,
-      "ipucu": "Özetteki ilk bilgiye bak.",
+      "dogru": "a",
+      "median_time_s": 15,
+      "ipucu": "Kısa süreli değişimlere odaklan.",
+      "aciklama": "Yağmur ve rüzgar gibi anlık olaylar hava olayıdır.",
       "id": "s08.fen.u01.k02.kolay.1",
       "kaynak": "YZ taslağı (kazanım: F.8.1.2.1)",
       "zorluk": "kolay"
     },
     {
-      "soru": "Hangi örnek özetteki bilgiye uygundur?",
+      "soru": "Aşağıdakilerden hangisi bir iklim özelliğidir?",
       "secenekler": {
-        "a": "“Yarın yağmur bekleniyor” ifadesi hava durumunu anlatır.",
-        "b": "“Yarın yağmur bekleniyor” ifadesi otuz yıllık ortalamayı anlatır.",
-        "c": "“Yarın yağmur bekleniyor” ifadesi iklimi anlatır."
+        "a": "Yarın kar yağacak.",
+        "b": "Erzurum soğuk bir iklime sahiptir.",
+        "c": "Şu an hava çok güneşli."
       },
-      "dogru": "a",
+      "dogru": "b",
       "median_time_s": 20,
-      "ipucu": "Örnekteki sonucu hatırla.",
+      "ipucu": "Genel bir bölge özelliğini seç.",
+      "aciklama": "Bir bölgenin genel karakteri iklimdir.",
       "id": "s08.fen.u01.k02.kolay.2",
       "kaynak": "YZ taslağı (kazanım: F.8.1.2.1)",
       "zorluk": "kolay"
     }
   ],
+  "kavram_haritasi": {
+    "dugumler": [
+      "Atmosfer",
+      "Hava Olayları",
+      "İklim",
+      "Kısa Süre",
+      "Uzun Süre",
+      "Dar Alan"
+    ],
+    "baglar": [
+      {
+        "kaynak": "Atmosfer",
+        "hedef": "Hava Olayları",
+        "etiket": "oluşur"
+      },
+      {
+        "kaynak": "Atmosfer",
+        "hedef": "İklim",
+        "etiket": "tanımlanır"
+      },
+      {
+        "kaynak": "Hava Olayları",
+        "hedef": "Kısa Süre",
+        "etiket": "gerçekleşir"
+      },
+      {
+        "kaynak": "Hava Olayları",
+        "hedef": "Dar Alan",
+        "etiket": "etkiler"
+      },
+      {
+        "kaynak": "İklim",
+        "hedef": "Uzun Süre",
+        "etiket": "gözlemlenir"
+      }
+    ]
+  },
+  "kartlar": [
+    {
+      "ikon": "☀️",
+      "baslik": "Hava Olayı",
+      "metin": "Anlık değişimler: Güneşli, yağmurlu veya rüzgarlı olmasıdır."
+    },
+    {
+      "ikon": "🌍",
+      "baslik": "İklim",
+      "metin": "Uzun yılların ortalaması: Bölgenin genel karakteridir."
+    },
+    {
+      "ikon": "⏳",
+      "baslik": "Zaman Farkı",
+      "metin": "Hava kısa süreli, iklim çok uzun sürelidir."
+    }
+  ],
+  "sesli_anlatim": "Merhaba! Bugün hava durumuna mı bakıyorsun yoksa tatil planı için iklime mi? Eğer bugün yağmur yağıyorsa bu bir hava olayıdır; ama gideceğin yer hep sıcaksa bu iklimdir. Karıştırmış mısın? Merak etme, iklim geniş bir resim gibidir, hava olayı ise o resimdeki küçük bir detaydır. Şimdi söyle bakalım, 'Bugün çok rüzgar var' dediğimizde iklimden mi yoksa hava olayından mı bahsediyoruz?",
+  "hatirlatici": "Hava değişkendir anlık, İklim ise uzun yıllar sabit ve kalıcı!",
+  "terimler": [
+    {
+      "terim": "İklim",
+      "tanim": "Geniş bir bölgede uzun yıllar boyunca görülen hava olaylarının ortalaması."
+    },
+    {
+      "terim": "Hava Olayı",
+      "tanim": "Atmosferde kısa süreli meydana gelen sıcaklık, basınç ve nem değişimleri."
+    }
+  ],
+  "neden": "Hava olayları atmosferdeki anlık değişimlerden kaynaklanırken, iklim bu değişimlerin çok uzun yıllar boyunca istatistiksel olarak birikmesiyle oluşur.",
   "node_id": "s08.fen.u01.k02",
   "uretim": "llm",
   "dogrulandi": false,
-  "model": "GPT-6",
-  "olusturma": "2026-12-19T16:45:38.677824+00:00",
+  "model": "gemma-4-31b-it",
+  "olusturma": "2026-12-20T05:17:15.798274+00:00",
   "ozet_kaynak": "YZ taslağı (kazanım: F.8.1.2.1)",
   "video": null
 }

@@ -1,44 +1,78 @@
 {
-  "ozet": "Bir yeniliğin yararları kadar olası riskleri de değerlendirilir. Yeni bir tarım ürününde verimle birlikte çevreye etkisini incelemek dengeli bir değerlendirme sağlar.",
+  "ozet": "Biyoteknoloji, canlıların veya canlı parçalarının insan yararına ürünler elde etmek için kullanıldığı teknolojidir. Örneğin, diyabet hastaları için bakteriler aracılığıyla insülin üretilmesi biyoteknolojik bir uygulamadır. Bu yöntemler hem sağlıkta hem de tarımda hayatı kolaylaştırarak birçok soruna çözüm sunar. Ancak, genetiği değiştirilmiş organizmaların doğal dengeye etkisi gibi bazı tartışmalar ve etik ikilemler yaratır. Sık yapılan bir hata, biyoteknolojinin sadece zararlı kimyasallarla yapıldığını sanmaktır; aslında temelinde biyolojik süreçler vardır. Bu nedenle uygulamaların hem yararları hem de olası riskleri dikkatle değerlendirilmelidir.",
   "sorular": [
     {
-      "soru": "Boşluğu hangi ifade tamamlar? Yeni bir tarım ürününde verimle birlikte … incelemek dengeli bir değerlendirme sağlar.",
+      "soru": "Bir çiftçi, kuraklığa dayanıklı GDO'lu tohumlar kullanarak ürün verimini artırmıştır. Ancak zamanla bu bitkilerin çevredeki yabani bitkileri etkilediği ve doğal çeşitliliği azalttığı fark edilmiştir. Bu durum biyoteknolojinin hangi yönüyle ilgilidir?",
       "secenekler": {
-        "a": "reklam süresini",
-        "b": "etiket rengini",
-        "c": "çevreye etkisini"
+        "a": "Üretim maliyetlerini düşürmesiyle",
+        "b": "Ekosisteme verebileceği olası zararlarla",
+        "c": "Tohumların daha hızlı büyümesiyle"
       },
-      "dogru": "c",
-      "median_time_s": 35,
-      "ipucu": "Önce verilen durumu incele. Konu: Biyoteknolojide etik.",
+      "dogru": "b",
+      "median_time_s": 80,
+      "ipucu": "Doğal çeşitliliğin azalması çevreyi nasıl etkiler?",
+      "aciklama": "GDO'lu ürünlerin çevreye yayılması, yabani türlerin yok olmasına ve doğal dengenin bozulmasına neden olabilir.",
+      "gorsel": {
+        "tur": "tablo",
+        "baslik": "Tohum Karşılaştırması",
+        "basliklar": [
+          "Tohum Türü",
+          "Verim",
+          "Doğa Etkisi"
+        ],
+        "satirlar": [
+          [
+            "Geleneksel",
+            "Orta",
+            "Dengeli"
+          ],
+          [
+            "GDO'lu",
+            "Yüksek",
+            "Riskli"
+          ]
+        ]
+      },
       "id": "s08.fen.u02.k12.orta.1",
       "kaynak": "YZ taslağı (kazanım: F.8.2.5.2)",
       "zorluk": "orta"
     },
     {
-      "soru": "Hangi ifade doğrudur?",
+      "soru": "Bir laboratuvarda nadir bir proteinin üretilmesi için aşağıdaki adımlar izlenmektedir. Eğer bu süreçte proteinin yapısı insan sağlığına beklenmedik etkiler yapabilecek şekilde değişirse, hangi alan bu durumun uygunluğunu tartışır?",
       "secenekler": {
-        "a": "Bir yeniliğin yararları kadar yalnızca adı de değerlendirilir.",
-        "b": "Bir yeniliğin yararları kadar yalnızca rengi de değerlendirilir.",
-        "c": "Bir yeniliğin yararları kadar olası riskleri de değerlendirilir."
+        "a": "Biyoetik",
+        "b": "Sadece Ekonomi",
+        "c": "Mühendislik"
       },
-      "dogru": "c",
-      "median_time_s": 30,
-      "ipucu": "Seçeneklerde değişen sözcüğe dikkat et.",
+      "dogru": "a",
+      "median_time_s": 75,
+      "ipucu": "Bilimsel uygulamaların ahlaki ve insani sınırlarını kim belirler?",
+      "aciklama": "Biyoetik, biyoteknolojik gelişmelerin insanlık ve çevre üzerindeki ahlaki etkilerini inceleyen bilim dalıdır.",
+      "gorsel": {
+        "tur": "adimlar",
+        "baslik": "Protein Üretim Süreci",
+        "adimlar": [
+          "Gen Seçimi",
+          "Bakteriye Aktarım",
+          "Hücre Çoğaltma",
+          "Protein Saflaştırma"
+        ]
+      },
       "id": "s08.fen.u02.k12.orta.2",
       "kaynak": "YZ taslağı (kazanım: F.8.2.5.2)",
       "zorluk": "orta"
     },
     {
-      "soru": "Bu örnek en çok hangi başlıkla ilgilidir? Yeni bir tarım ürününde verimle birlikte çevreye etkisini incelemek dengeli bir değerlendirme sağlar.",
+      "soru": "Biyoteknolojik yöntemlerle üretilen ilaçlar, geleneksel yöntemlere göre daha hızlı ve saf bir şekilde elde edilebilmektedir. Buna rağmen bazı insanlar bu ilaçlara şüpheyle yaklaşmaktadır. Bu durumla ilgili aşağıdakilerden hangisi söylenebilir?",
       "secenekler": {
-        "a": "Çevreye uyum",
-        "b": "Temas alanı",
-        "c": "Biyoteknolojide etik"
+        "a": "Biyoteknoloji her zaman zararlıdır.",
+        "b": "Hız ve verimlilik, etik kaygıları tamamen ortadan kaldırır.",
+        "c": "Yararlar ve riskler arasındaki denge, kişisel ve bilimsel bir tartışma konusudur."
       },
       "dogru": "c",
-      "median_time_s": 30,
-      "ipucu": "Örneğin hangi kavramı açıkladığını düşün.",
+      "median_time_s": 90,
+      "ipucu": "Bir şeyin faydalı olması, tüm risklerinin yok olduğu anlamına gelir mi?",
+      "aciklama": "Biyoteknolojinin getirdiği avantajlar (hız, saflık) olsa da, uzun vadeli etkilerle ilgili etik tartışmalar devam etmektedir.",
       "id": "s08.fen.u02.k12.orta.3",
       "kaynak": "YZ taslağı (kazanım: F.8.2.5.2)",
       "zorluk": "orta"
@@ -46,39 +80,112 @@
   ],
   "kolay_sorular": [
     {
-      "soru": "Eksik sözü seç. Bir yeniliğin yararları kadar … de değerlendirilir.",
+      "soru": "Canlıların veya canlı parçalarının insan yararına ürünler elde etmek amacıyla kullanılmasına ne ad verilir?",
       "secenekler": {
-        "a": "yalnızca adı",
-        "b": "yalnızca rengi",
-        "c": "olası riskleri"
+        "a": "Fosil yakıtlar",
+        "b": "Biyoteknoloji",
+        "c": "Kimyasal sentez"
       },
-      "dogru": "c",
-      "median_time_s": 20,
-      "ipucu": "Özetteki ilk bilgiye bak.",
+      "dogru": "b",
+      "median_time_s": 30,
+      "ipucu": "Kelime 'biyo' (canlı) ve 'teknoloji' sözcüklerinin birleşimidir.",
+      "aciklama": "Canlı sistemlerin teknolojik amaçlarla kullanılması biyoteknolojinin tanımıdır.",
       "id": "s08.fen.u02.k12.kolay.1",
       "kaynak": "YZ taslağı (kazanım: F.8.2.5.2)",
       "zorluk": "kolay"
     },
     {
-      "soru": "Hangi örnek özetteki bilgiye uygundur?",
+      "soru": "Aşağıdakilerden hangisi biyoteknolojinin sağlık alanındaki bir uygulamasına örnektir?",
       "secenekler": {
-        "a": "Yeni bir tarım ürününde verimle birlikte çevreye etkisini incelemek dengeli bir değerlendirme sağlar.",
-        "b": "Yeni bir tarım ürününde verimle birlikte etiket rengini incelemek dengeli bir değerlendirme sağlar.",
-        "c": "Yeni bir tarım ürününde verimle birlikte reklam süresini incelemek dengeli bir değerlendirme sağlar."
+        "a": "Toprağa gübre atmak",
+        "b": "Bakterilerle insülin üretmek",
+        "c": "Güneş panelleri kurmak"
       },
-      "dogru": "a",
-      "median_time_s": 20,
-      "ipucu": "Örnekteki sonucu hatırla.",
+      "dogru": "b",
+      "median_time_s": 35,
+      "ipucu": "Hangi seçenek doğrudan insan sağlığı ve ilaçla ilgilidir?",
+      "aciklama": "İnsülin üretimi, diyabet tedavisinde kullanılan tıbbi bir biyoteknoloji uygulamasıdır.",
       "id": "s08.fen.u02.k12.kolay.2",
       "kaynak": "YZ taslağı (kazanım: F.8.2.5.2)",
       "zorluk": "kolay"
     }
   ],
+  "kavram_haritasi": {
+    "dugumler": [
+      "Biyoteknoloji",
+      "Yararlar",
+      "Zararlar",
+      "Sağlık",
+      "Tarım",
+      "Biyoetik"
+    ],
+    "baglar": [
+      {
+        "kaynak": "Biyoteknoloji",
+        "hedef": "Yararlar",
+        "etiket": "sağlar"
+      },
+      {
+        "kaynak": "Biyoteknoloji",
+        "hedef": "Zararlar",
+        "etiket": "risk oluşturur"
+      },
+      {
+        "kaynak": "Yararlar",
+        "hedef": "Sağlık",
+        "etiket": "örnektir"
+      },
+      {
+        "kaynak": "Yararlar",
+        "hedef": "Tarım",
+        "etiket": "örnektir"
+      },
+      {
+        "kaynak": "Biyoteknoloji",
+        "hedef": "Biyoetik",
+        "etiket": "denetlenir"
+      }
+    ]
+  },
+  "kartlar": [
+    {
+      "ikon": "🧬",
+      "baslik": "Gen Tedavisi",
+      "metin": "Hastalık yapan genlerin sağlıklı olanlarla değiştirilmesidir."
+    },
+    {
+      "ikon": "🌽",
+      "baslik": "GDO'lu Ürünler",
+      "metin": "Dayanıklılığı artırılmış, genetiği değiştirilmiş bitkilerdir."
+    },
+    {
+      "ikon": "⚖️",
+      "baslik": "Biyoetik",
+      "metin": "Biyoteknolojik çalışmaların ahlaki ve toplumsal sınırlarıdır."
+    }
+  ],
+  "sesli_anlatim": "Selam! Bugün seninle biyoteknolojiyi konuşalım. Canlıları kullanarak yeni ürünler yapmaya biyoteknoloji deniyor. Mesela, ilaç üretmek için bakterileri kullanabilir miyiz? Evet, kullanabiliriz! Ama sence her yenilik tamamen güvenli midir? İşte burada etik tartışmalar başlar. Yararlarını ve risklerini tartmak çok önemlidir.",
+  "hatirlatici": "Canlıdan ürün, bilime çözüm; biyoteknolojiyle gelir gelişim!",
+  "terimler": [
+    {
+      "terim": "Biyoteknoloji",
+      "tanim": "Canlıların ürün elde etmek için kullanılması."
+    },
+    {
+      "terim": "GDO",
+      "tanim": "Gen yapısı insan eliyle değiştirilmiş canlı."
+    },
+    {
+      "terim": "Biyoetik",
+      "tanim": "Biyolojik araştırmaların ahlaki sınırlarını inceleyen alan."
+    }
+  ],
+  "neden": "Biyoteknoloji, insan yaşamını iyileştirmek ve hastalıkları tedavi etmek için geliştirilmiştir. Ancak genetik müdahaleler doğal dengeyi bozabileceği için etik tartışmalar yaratır. Bu yüzden bilimsel ilerleme ile ahlaki değerler arasında bir denge kurulması gerekir.",
   "node_id": "s08.fen.u02.k12",
   "uretim": "llm",
   "dogrulandi": false,
-  "model": "GPT-6",
-  "olusturma": "2026-12-19T16:45:38.721370+00:00",
+  "model": "gemma-4-31b-it",
+  "olusturma": "2026-12-20T05:20:08.687112+00:00",
   "ozet_kaynak": "YZ taslağı (kazanım: F.8.2.5.2)",
   "video": null
 }

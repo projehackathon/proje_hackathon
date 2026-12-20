@@ -1,44 +1,73 @@
 {
-  "ozet": "Madde döngüleri karbon ve azot gibi elementlerin yeniden kullanılmasını sağlar. Ayrıştırıcılar azaldığında organik atıklardaki maddelerin toprağa dönüşü yavaşlar.",
+  "ozet": "Madde döngüleri, dünyadaki temel elementlerin canlılar ve cansız çevre arasında sürekli olarak devirdaim yapmasıdır. Örneğin, atmosferdeki karbon bitkiler tarafından alınır, hayvanlar tarafından tüketilir ve ayrıştırıcılar sayesinde tekrar toprağa veya havaya döner. Bu süreç sayesinde yaşam için gerekli olan kaynaklar tükenmeden sürekli olarak yenilenir. Sık yapılan bir yanlış, maddelerin dünyada yok olduğunu veya tamamen bittiğini düşünmektir; oysa madde sadece biçim değiştirir ve döngüye devam eder.",
   "sorular": [
     {
-      "soru": "Boşluğu hangi ifade tamamlar? Ayrıştırıcılar azaldığında organik atıklardaki maddelerin toprağa dönüşü ….",
+      "soru": "Bir ormanlık alanda ayrıştırıcı canlıların (mantar ve bakteriler) tamamen yok olduğu varsayılıyor. Bu durumun madde döngüsü üzerindeki etkisi aşağıdakilerden hangisidir?",
       "secenekler": {
-        "a": "daima aynı kalır",
-        "b": "hızlanır",
-        "c": "yavaşlar"
+        "a": "Topraktaki besin miktarı artar.",
+        "b": "Maddeler canlılar arasında devirdaim yapamaz.",
+        "c": "Bitkiler daha hızlı büyümeye başlar."
       },
-      "dogru": "c",
-      "median_time_s": 35,
-      "ipucu": "Önce verilen durumu incele. Konu: Madde döngülerinin önemi.",
+      "dogru": "b",
+      "median_time_s": 55,
+      "ipucu": "Ayrıştırıcıların görevi ölü organizmaları parçalayıp toprağa geri kazandırmaktır.",
+      "aciklama": "Ayrıştırıcılar olmazsa organik maddeler parçalanamaz ve döngü durma noktasına gelir.",
       "id": "s08.fen.u06.k06.orta.1",
       "kaynak": "YZ taslağı (kazanım: F.8.6.3.2)",
       "zorluk": "orta"
     },
     {
-      "soru": "Hangi ifade doğrudur?",
+      "soru": "Aşağıdaki tabloda bir ekosistemdeki karbonun hareket yolları verilmiştir. Tabloya göre karbonun döngüsünü tamamlaması için hangi sürecin gerçekleşmesi şarttır?",
       "secenekler": {
-        "a": "Madde döngüleri karbon ve azot gibi elementlerin yok olmasını sağlar.",
-        "b": "Madde döngüleri karbon ve azot gibi elementlerin ışıktan üretilmesini sağlar.",
-        "c": "Madde döngüleri karbon ve azot gibi elementlerin yeniden kullanılmasını sağlar."
+        "a": "Bitkilerin fotosentez yapması",
+        "b": "Hayvanların solunum yapması",
+        "c": "Ayrıştırıcıların organik maddeleri parçalaması"
       },
       "dogru": "c",
-      "median_time_s": 30,
-      "ipucu": "Seçeneklerde değişen sözcüğe dikkat et.",
+      "median_time_s": 50,
+      "ipucu": "Karbonun tekrar atmosfere veya toprağa karışması gerekir.",
+      "aciklama": "Karbonun döngüyü tamamlaması için canlı kalıntılarının ayrıştırıcılarca parçalanması gerekir.",
+      "gorsel": {
+        "tur": "tablo",
+        "baslik": "Karbonun Hareket Yolları",
+        "basliklar": [
+          "Kaynak",
+          "Hedef",
+          "Süreç"
+        ],
+        "satirlar": [
+          [
+            "Atmosfer",
+            "Bitki",
+            "Fotosentez"
+          ],
+          [
+            "Bitki",
+            "Hayvan",
+            "Beslenme"
+          ],
+          [
+            "Hayvan",
+            "Toprak/Hava",
+            "Ayrışma"
+          ]
+        ]
+      },
       "id": "s08.fen.u06.k06.orta.2",
       "kaynak": "YZ taslağı (kazanım: F.8.6.3.2)",
       "zorluk": "orta"
     },
     {
-      "soru": "Bu örnek en çok hangi başlıkla ilgilidir? Ayrıştırıcılar azaldığında organik atıklardaki maddelerin toprağa dönüşü yavaşlar.",
+      "soru": "Bir göldeki su döngüsünü inceleyen bir öğrenci, suyun buharlaşma hızının aşırı arttığını gözlemlemiştir. Bu durumun madde döngüsü üzerindeki doğrudan sonucu nedir?",
       "secenekler": {
-        "a": "Madde döngülerinin önemi",
-        "b": "Besin zinciri",
-        "c": "Hücresel solunum"
+        "a": "Su miktarının azalması ve döngü dengesinin bozulması",
+        "b": "Suyun tatlı su miktarının artması",
+        "c": "Su moleküllerinin yok olması"
       },
       "dogru": "a",
-      "median_time_s": 30,
-      "ipucu": "Örneğin hangi kavramı açıkladığını düşün.",
+      "median_time_s": 60,
+      "ipucu": "Buharlaşma miktarının aşırı artması dengeleri etkiler.",
+      "aciklama": "Aşırı buharlaşma suyun yer değiştirmesini hızlandırır ancak göldeki su miktarını azaltarak döngü dengesini bozar.",
       "id": "s08.fen.u06.k06.orta.3",
       "kaynak": "YZ taslağı (kazanım: F.8.6.3.2)",
       "zorluk": "orta"
@@ -46,39 +75,111 @@
   ],
   "kolay_sorular": [
     {
-      "soru": "Eksik sözü seç. Madde döngüleri karbon ve azot gibi elementlerin … sağlar.",
+      "soru": "Dünyadaki madde döngüsü sayesinde maddeler ne olur?",
       "secenekler": {
-        "a": "ışıktan üretilmesini",
-        "b": "yeniden kullanılmasını",
-        "c": "yok olmasını"
+        "a": "Tüketilip biter.",
+        "b": "Sürekli devirdaim yapar.",
+        "c": "Uzaya kaçar."
       },
       "dogru": "b",
       "median_time_s": 20,
-      "ipucu": "Özetteki ilk bilgiye bak.",
+      "ipucu": "Döngü kelimesinin anlamını düşün.",
+      "aciklama": "Madde döngüsü, maddelerin canlılar arasında sürekli dönmesini sağlar.",
       "id": "s08.fen.u06.k06.kolay.1",
       "kaynak": "YZ taslağı (kazanım: F.8.6.3.2)",
       "zorluk": "kolay"
     },
     {
-      "soru": "Hangi örnek özetteki bilgiye uygundur?",
+      "soru": "Aşağıdakilerden hangisi bir madde döngüsü örneğidir?",
       "secenekler": {
-        "a": "Ayrıştırıcılar azaldığında organik atıklardaki maddelerin toprağa dönüşü daima aynı kalır.",
-        "b": "Ayrıştırıcılar azaldığında organik atıklardaki maddelerin toprağa dönüşü yavaşlar.",
-        "c": "Ayrıştırıcılar azaldığında organik atıklardaki maddelerin toprağa dönüşü hızlanır."
+        "a": "Su döngüsü",
+        "b": "Işık döngüsü",
+        "c": "Ses döngüsü"
       },
-      "dogru": "b",
-      "median_time_s": 20,
-      "ipucu": "Örnekteki sonucu hatırla.",
+      "dogru": "a",
+      "median_time_s": 15,
+      "ipucu": "Doğada sürekli dönen temel maddeleri hatırla.",
+      "aciklama": "Su, karbon ve azot gibi maddeler doğada döngü halindedir.",
       "id": "s08.fen.u06.k06.kolay.2",
       "kaynak": "YZ taslağı (kazanım: F.8.6.3.2)",
       "zorluk": "kolay"
     }
   ],
+  "kavram_haritasi": {
+    "dugumler": [
+      "Madde Döngüsü",
+      "Canlılar",
+      "Cansız Çevre",
+      "Ayrıştırıcılar",
+      "Besin Zinciri"
+    ],
+    "baglar": [
+      {
+        "kaynak": "Madde Döngüsü",
+        "hedef": "Canlılar",
+        "etiket": "içerir"
+      },
+      {
+        "kaynak": "Madde Döngüsü",
+        "hedef": "Cansız Çevre",
+        "etiket": "içerir"
+      },
+      {
+        "kaynak": "Canlılar",
+        "hedef": "Ayrıştırıcılar",
+        "etiket": "parçalanır"
+      },
+      {
+        "kaynak": "Ayrıştırıcılar",
+        "hedef": "Cansız Çevre",
+        "etiket": "madde sağlar"
+      },
+      {
+        "kaynak": "Cansız Çevre",
+        "hedef": "Canlılar",
+        "etiket": "besler"
+      }
+    ]
+  },
+  "kartlar": [
+    {
+      "ikon": "♻️",
+      "baslik": "Sürekli Döngü",
+      "metin": "Maddeler dünyada yok olmaz, sadece form değiştirir."
+    },
+    {
+      "ikon": "🍄",
+      "baslik": "Ayrıştırıcılar",
+      "metin": "Ölüleri parçalayıp maddeleri doğaya geri kazandırırlar."
+    },
+    {
+      "ikon": "💧",
+      "baslik": "Su Döngüsü",
+      "metin": "Su buharlaşır, bulut olur ve tekrar yağışla döner."
+    }
+  ],
+  "sesli_anlatim": "Selam! Hiç düşündün mü, bugün içtiğin su, milyonlarca yıl önce bir dinozorun içtiği suyla aynı olabilir mi? Evet, doğru tahmin ettin! Çünkü dünyadaki madde döngüsü sayesinde su, karbon ve azot gibi maddeler sürekli olarak canlılar ve çevre arasında gezer durur. Peki, bu döngü durursa ne olur dersin? Eğer maddeler geri dönmezse, yaşam için gerekli kaynaklar tükenir. Yani doğanın muhteşem bir geri dönüşüm sistemi var, farkında mısın?",
+  "hatirlatici": "Madde döngüsü durmaz, yaşam bu sayede var olur!",
+  "terimler": [
+    {
+      "terim": "Ayrıştırıcı",
+      "tanim": "Ölü organizmaları parçalayarak maddeleri tekrar çevreye kazandıran canlılar."
+    },
+    {
+      "terim": "Fotosentez",
+      "tanim": "Bitkilerin güneş enerjisi kullanarak inorganik maddelerden organik madde üretmesi."
+    },
+    {
+      "terim": "Madde Döngüsü",
+      "tanim": "Elementlerin ekosistem içinde sürekli devirdaim etmesi süreci."
+    }
+  ],
+  "neden": "Madde döngüleri sayesinde sınırlı sayıdaki temel elementler, sürekli devirdaim yaparak tüm canlıların yaşamını sürdürmesini sağlar.",
   "node_id": "s08.fen.u06.k06",
   "uretim": "llm",
   "dogrulandi": false,
-  "model": "GPT-6",
-  "olusturma": "2026-12-19T16:45:38.774536+00:00",
+  "model": "gemma-4-31b-it",
+  "olusturma": "2026-12-20T05:33:38.374960+00:00",
   "ozet_kaynak": "YZ taslağı (kazanım: F.8.6.3.2)",
   "video": null
 }

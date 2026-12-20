@@ -1,44 +1,65 @@
 {
-  "ozet": "Ortamın asitliğine göre renk değiştiren maddelere ayraç denir. Mor lahana suyunun farklı ortamlarda farklı renk alması onun ayraç olarak kullanılabileceğini gösterir.",
+  "ozet": "İndikatörler, bir maddenin asit mi yoksa baz mı olduğunu anlamamızı sağlayan renk değiştiren maddelerdir. Günlük hayatta bulabileceğimiz mor lahana, zerdeçal ve gül yaprağı gibi malzemeler doğal indikatör olarak kullanılabilir. Örneğin, mor lahana suyu limon gibi asidik bir maddeyle karşılaştığında kırmızıya, sabunlu su gibi bazik bir maddeyle karşılaştığında ise yeşile döner. Bu sayede laboratuvar ortamı olmadan da maddelerin özelliğini tahmin edebiliriz. Sık yapılan bir hata, tüm doğal indikatörlerin asitlerde aynı renge dönüştüğünü sanmaktır. Oysa her indikatörün renk tepkimesi kendine özgüdür.",
   "sorular": [
     {
-      "soru": "Boşluğu hangi ifade tamamlar? Mor lahana suyunun farklı ortamlarda farklı renk alması onun … gösterir.",
+      "soru": "Bir öğrenci, elindeki üç farklı şeffaf sıvının cinsini belirlemek için mor lahana suyu kullanıyor. Elde ettiği sonuçlar tabloda verilmiştir. Buna göre sıvılar hakkında ne söylenebilir?",
       "secenekler": {
-        "a": "mutlaka nötr olduğunu",
-        "b": "elektrik ürettiğini",
-        "c": "ayraç olarak kullanılabileceğini"
+        "a": "Sıvı X bazik, Sıvı Y asidiktir.",
+        "b": "Sıvı X asidik, Sıvı Y baziktir.",
+        "c": "Her iki sıvı da nötr özelliktedir."
       },
-      "dogru": "c",
-      "median_time_s": 35,
-      "ipucu": "Önce verilen durumu incele. Konu: Doğal ayraçlar.",
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Mor lahana suyunun asitlerde kırmızı, bazlarda yeşil olduğunu hatırla.",
+      "aciklama": "Mor lahana suyu asidik ortamlarda kırmızıya, bazik ortamlarda ise yeşil/maviye döner.",
+      "gorsel": {
+        "tur": "tablo",
+        "baslik": "Mor Lahana Suyu Deneyi Sonuçları",
+        "basliklar": [
+          "Sıvı",
+          "Renk Değişimi"
+        ],
+        "satirlar": [
+          [
+            "Sıvı X",
+            "Kırmızı"
+          ],
+          [
+            "Sıvı Y",
+            "Yeşil"
+          ]
+        ]
+      },
       "id": "s08.fen.u04.k07.orta.1",
       "kaynak": "YZ taslağı (kazanım: F.8.4.4.3)",
       "zorluk": "orta"
     },
     {
-      "soru": "Hangi ifade doğrudur?",
+      "soru": "Zerdeçal doğal bir indikatördür ve sadece bazik ortamlarda renk değiştirerek kırmızımsı bir renk alır. Bir kaptaki çözeltiye zerdeçal eklendiğinde renk sarı kalıyorsa, bu çözelti hakkında hangi yorum yapılır?",
       "secenekler": {
-        "a": "Ortamın asitliğine göre renk değiştiren maddelere yalıtkan denir.",
-        "b": "Ortamın asitliğine göre renk değiştiren maddelere ayraç denir.",
-        "c": "Ortamın asitliğine göre renk değiştiren maddelere iletken denir."
+        "a": "Çözelti kesinlikle baziktir.",
+        "b": "Çözelti asidik veya nötr olabilir.",
+        "c": "Çözelti sadece saf sudur."
       },
       "dogru": "b",
-      "median_time_s": 30,
-      "ipucu": "Seçeneklerde değişen sözcüğe dikkat et.",
+      "median_time_s": 50,
+      "ipucu": "Zerdeçalın sadece bazlarda renk değiştirdiğini düşün.",
+      "aciklama": "Zerdeçal bazlarda kırmızıya döner; renk değişmeyip sarı kalıyorsa madde baz değildir, yani asit veya nötrdür.",
       "id": "s08.fen.u04.k07.orta.2",
       "kaynak": "YZ taslağı (kazanım: F.8.4.4.3)",
       "zorluk": "orta"
     },
     {
-      "soru": "Bu örnek en çok hangi başlıkla ilgilidir? Mor lahana suyunun farklı ortamlarda farklı renk alması onun ayraç olarak kullanılabileceğini gösterir.",
+      "soru": "Bir kaba önce mor lahana suyu eklenmiş ve renk yeşil olmuştur. Ardından bu kaba yavaş yavaş limon suyu damlatıldığında rengin tekrar kırmızıya döndüğü gözlemlenmiştir. Bu durumun sebebi nedir?",
       "secenekler": {
-        "a": "Asitlerin yüzeylere etkisi",
-        "b": "Günlük hayatta asit ve baz",
-        "c": "Doğal ayraçlar"
+        "a": "Limon suyu bazik olduğu için rengi değiştirmiştir.",
+        "b": "Kaptaki ilk madde asidiktir, limon onu baz yapmıştır.",
+        "c": "Başlangıçta bazik olan ortama asidik limon suyu eklenerek ortamın özelliği değiştirilmiştir."
       },
       "dogru": "c",
-      "median_time_s": 30,
-      "ipucu": "Örneğin hangi kavramı açıkladığını düşün.",
+      "median_time_s": 60,
+      "ipucu": "Yeşil renk bazik, kırmızı renk asidik ortamı temsil eder.",
+      "aciklama": "Başlangıçtaki yeşil renk ortamın bazik olduğunu, limon suyu eklenince kırmızının oluşması ise ortamın asidik hale geldiğini gösterir.",
       "id": "s08.fen.u04.k07.orta.3",
       "kaynak": "YZ taslağı (kazanım: F.8.4.4.3)",
       "zorluk": "orta"
@@ -46,39 +67,102 @@
   ],
   "kolay_sorular": [
     {
-      "soru": "Eksik sözü seç. Ortamın asitliğine göre renk değiştiren maddelere … denir.",
+      "soru": "Aşağıdakilerden hangisi günlük hayatta ulaşılabilecek doğal bir asit-baz ayracıdır?",
       "secenekler": {
-        "a": "yalıtkan",
-        "b": "ayraç",
-        "c": "iletken"
+        "a": "Tuzlu su",
+        "b": "Mor lahana suyu",
+        "c": "Şekerli su"
       },
       "dogru": "b",
       "median_time_s": 20,
-      "ipucu": "Özetteki ilk bilgiye bak.",
+      "ipucu": "Renk değiştiren sebzeleri düşün.",
+      "aciklama": "Mor lahana, asit ve bazlarla etkileşime girerek renk değiştirdiği için doğal bir indikatördür.",
       "id": "s08.fen.u04.k07.kolay.1",
       "kaynak": "YZ taslağı (kazanım: F.8.4.4.3)",
       "zorluk": "kolay"
     },
     {
-      "soru": "Hangi örnek özetteki bilgiye uygundur?",
+      "soru": "İndikatörlerin temel görevi nedir?",
       "secenekler": {
-        "a": "Mor lahana suyunun farklı ortamlarda farklı renk alması onun mutlaka nötr olduğunu gösterir.",
-        "b": "Mor lahana suyunun farklı ortamlarda farklı renk alması onun ayraç olarak kullanılabileceğini gösterir.",
-        "c": "Mor lahana suyunun farklı ortamlarda farklı renk alması onun elektrik ürettiğini gösterir."
+        "a": "Maddelerin sıcaklığını ölçmek",
+        "b": "Maddenin asit mi baz mı olduğunu belirlemek",
+        "c": "Maddeleri birbirine karıştırmak"
       },
       "dogru": "b",
       "median_time_s": 20,
-      "ipucu": "Örnekteki sonucu hatırla.",
+      "ipucu": "Ayracı ne için kullanırız?",
+      "aciklama": "İndikatörler, ortamın pH durumuna göre renk değiştirerek maddenin türünü tanımlamamızı sağlar.",
       "id": "s08.fen.u04.k07.kolay.2",
       "kaynak": "YZ taslağı (kazanım: F.8.4.4.3)",
       "zorluk": "kolay"
     }
   ],
+  "kavram_haritasi": {
+    "dugumler": [
+      "İndikatör",
+      "Doğal İndikatörler",
+      "Renk Değişimi",
+      "Asit",
+      "Baz"
+    ],
+    "baglar": [
+      {
+        "kaynak": "İndikatör",
+        "hedef": "Doğal İndikatörler",
+        "etiket": "örnekleri vardır"
+      },
+      {
+        "kaynak": "Doğal İndikatörler",
+        "hedef": "Renk Değişimi",
+        "etiket": "sağlar"
+      },
+      {
+        "kaynak": "Renk Değişimi",
+        "hedef": "Asit",
+        "etiket": "farklı renk verir"
+      },
+      {
+        "kaynak": "Renk Değişimi",
+        "hedef": "Baz",
+        "etiket": "farklı renk verir"
+      }
+    ]
+  },
+  "kartlar": [
+    {
+      "ikon": "🧃",
+      "baslik": "Mor Lahana",
+      "metin": "Asitte kırmızı, bazda yeşil renk alır."
+    },
+    {
+      "ikon": "💛",
+      "baslik": "Zerdeçal",
+      "metin": "Sadece bazik ortamlarda kırmızıya döner."
+    },
+    {
+      "ikon": "🧪",
+      "baslik": "İndikatör",
+      "metin": "Asit ve bazları ayırt eden maddelerdir."
+    }
+  ],
+  "sesli_anlatim": "Selam! Etrafındaki maddelerin asit mi yoksa baz mı olduğunu merak ettin mi? Aslında mutfağın senin için küçük bir laboratuvar olabilir! Mesela mor lahana suyuyla harika bir deney yapabilirsin. Peki, sence mor lahana suyu limonla karşılaştığında ne renk olur? Tabii ki kırmızı! Eğer sabunlu suya eklersen yeşil olduğunu göreceksin. Hadi, sen de evdeki güvenli malzemelerle bunu dene!",
+  "hatirlatici": "Mor lahana kırmızıysa asit, yeşilse bazdır kesin!",
+  "terimler": [
+    {
+      "terim": "İndikatör",
+      "tanim": "Ortamın asitlik veya bazlık durumuna göre renk değiştiren madde."
+    },
+    {
+      "terim": "Doğal İndikatör",
+      "tanim": "Bitkilerden elde edilen doğal renk değiştiriciler."
+    }
+  ],
+  "neden": "Bazı bitkiler içerdikleri özel pigmentler sayesinde asit ve bazlarla etkileşime girer. Bu etkileşim sonucunda maddenin kimyasal yapısı değişir ve farklı renkler ortaya çıkar.",
   "node_id": "s08.fen.u04.k07",
   "uretim": "llm",
   "dogrulandi": false,
-  "model": "GPT-6",
-  "olusturma": "2026-12-19T16:45:38.745397+00:00",
+  "model": "gemma-4-31b-it",
+  "olusturma": "2026-12-20T05:27:42.444690+00:00",
   "ozet_kaynak": "YZ taslağı (kazanım: F.8.4.4.3)",
   "video": null
 }

@@ -1,44 +1,79 @@
 {
-  "ozet": "Ürünlerin bileşimini laboratuvarda incelemek bir kimyagerin çalışma alanına girer. Atıkları azaltan üretim süreçleri tasarlamak yeşil kimya alanıyla ilişkilidir.",
+  "ozet": "Kimya endüstrisi, doğal kaynakları kullanarak günlük hayatımızda ihtiyaç duyduğumuz maddelerin fabrikalarda üretilmesidir. Bu sektörde kimya mühendisleri, eczacılar ve kimyagerler gibi farklı uzmanlar birlikte çalışır. Örneğin, kullandığın diş macununun formülünün hazırlanması ve seri üretimi kimya endüstrisinin bir parçasıdır. Birçok kişi kimyayı sadece laboratuvarla sınırlı sanır ancak bu alan devasa fabrikaları ve geniş araştırma merkezlerini kapsar. Gelecekte ise çevre dostu malzemeler üreten 'Yeşil Kimya Uzmanları' gibi yeni meslekler ön plana çıkacaktır. Teknolojinin gelişmesiyle kimya, biyoloji ve bilgisayar bilimleri iç içe geçerek yeni iş kolları oluşturacaktır.",
   "sorular": [
     {
-      "soru": "Boşluğu hangi ifade tamamlar? Atıkları azaltan üretim süreçleri tasarlamak … alanıyla ilişkilidir.",
+      "soru": "Aşağıdaki tabloya göre, laboratuvarda geliştirilen bir deterjan formülünün tonlarca üretilmesi için hangi uzmanın desteği öncelikle gereklidir?",
       "secenekler": {
-        "a": "yeşil kimya",
-        "b": "gök bilimi",
-        "c": "dil bilimi"
+        "a": "Kimyager",
+        "b": "Kimya Mühendisi",
+        "c": "Eczacı"
       },
-      "dogru": "a",
-      "median_time_s": 35,
-      "ipucu": "Önce verilen durumu incele. Konu: Kimya alanında meslekler.",
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Üretimin ölçeğini artırmak ve fabrika sistemlerini kurmak kimin işidir?",
+      "aciklama": "Kimya mühendisleri, laboratuvar ölçeğindeki çalışmaları endüstriyel boyuta taşıyarak üretim süreçlerini tasarlar.",
+      "gorsel": {
+        "tur": "tablo",
+        "baslik": "Kimya Meslekleri Karşılaştırması",
+        "basliklar": [
+          "Meslek",
+          "Temel Odak Noktası"
+        ],
+        "satirlar": [
+          [
+            "Kimyager",
+            "Madde analizleri ve yeni formüller"
+          ],
+          [
+            "Kimya Mühendisi",
+            "Fabrika tasarımı ve seri üretim"
+          ],
+          [
+            "Eczacı",
+            "İlaç hazırlama ve sağlık danışmanlığı"
+          ]
+        ]
+      },
       "id": "s08.fen.u04.k17.orta.1",
       "kaynak": "YZ taslağı (kazanım: F.8.4.6.2)",
       "zorluk": "orta"
     },
     {
-      "soru": "Hangi ifade doğrudur?",
+      "soru": "Bir ürünün üretim aşamaları aşağıdaki gibi sıralanmıştır. Buna göre 2. adımda görev alan kişi hangi mesleğe sahiptir?",
       "secenekler": {
-        "a": "Ürünlerin bileşimini laboratuvarda incelemek bir haritacının çalışma alanına girer.",
-        "b": "Ürünlerin bileşimini laboratuvarda incelemek bir mimarın çalışma alanına girer.",
-        "c": "Ürünlerin bileşimini laboratuvarda incelemek bir kimyagerin çalışma alanına girer."
+        "a": "Kimya Mühendisi",
+        "b": "Kimyager",
+        "c": "Eczacı"
       },
-      "dogru": "c",
-      "median_time_s": 30,
-      "ipucu": "Seçeneklerde değişen sözcüğe dikkat et.",
+      "dogru": "a",
+      "median_time_s": 50,
+      "ipucu": "Süreç tasarımını ve tesis kurulumunu düşün.",
+      "aciklama": "Üretim tesisinin tasarlanması ve sürecin optimize edilmesi kimya mühendislerinin temel görevidir.",
+      "gorsel": {
+        "tur": "adimlar",
+        "baslik": "Üretim Süreç Akışı",
+        "adimlar": [
+          "Yeni madde formülünün laboratuvarda bulunması",
+          "Üretim tesisinin ve makinelerin tasarlanması",
+          "Ürünün kalite kontrolünün yapılması",
+          "Paketlenip dağıtıma gönderilmesi"
+        ]
+      },
       "id": "s08.fen.u04.k17.orta.2",
       "kaynak": "YZ taslağı (kazanım: F.8.4.6.2)",
       "zorluk": "orta"
     },
     {
-      "soru": "Bu örnek en çok hangi başlıkla ilgilidir? Atıkları azaltan üretim süreçleri tasarlamak yeşil kimya alanıyla ilişkilidir.",
+      "soru": "Gelecekte plastiklerin doğada tamamen çözünmesi ve karbon salınımının sıfıra indirilmesi hedeflenmektedir. Bu hedef doğrultusunda ortaya çıkması en muhtemel yeni meslek dalı aşağıdakilerden hangisidir?",
       "secenekler": {
-        "a": "Besin zinciri",
-        "b": "Kimya alanında meslekler",
-        "c": "Isı ve sıcaklık değişimi"
+        "a": "Klasik İlaç Geliştiricisi",
+        "b": "Geleneksel Boya Uzmanı",
+        "c": "Sürdürülebilir Materyal Tasarımcısı"
       },
-      "dogru": "b",
-      "median_time_s": 30,
-      "ipucu": "Örneğin hangi kavramı açıkladığını düşün.",
+      "dogru": "c",
+      "median_time_s": 40,
+      "ipucu": "Doğa dostu ve sürdürülebilir kelimelerine odaklan.",
+      "aciklama": "Çevresel sorunların çözümü için doğaya zarar vermeyen yeni malzemeler geliştiren uzmanlara ihtiyaç artacaktır.",
       "id": "s08.fen.u04.k17.orta.3",
       "kaynak": "YZ taslağı (kazanım: F.8.4.6.2)",
       "zorluk": "orta"
@@ -46,39 +81,116 @@
   ],
   "kolay_sorular": [
     {
-      "soru": "Eksik sözü seç. Ürünlerin bileşimini laboratuvarda incelemek bir … çalışma alanına girer.",
+      "soru": "İlaçların hazırlanması, doğru dozların ayarlanması ve hastaların ilaç kullanımı konusunda bilgilendirilmesiyle ilgilenen meslek dalı hangisidir?",
       "secenekler": {
-        "a": "kimyagerin",
-        "b": "haritacının",
-        "c": "mimarın"
+        "a": "Eczacı",
+        "b": "Kimya Mühendisi",
+        "c": "Metalurji Mühendisi"
       },
       "dogru": "a",
       "median_time_s": 20,
-      "ipucu": "Özetteki ilk bilgiye bak.",
+      "ipucu": "İlaç ve sağlık dendiğinde akla gelen kişiyi düşün.",
+      "aciklama": "Eczacılar, ilaçların hazırlanması ve dağıtımı konusunda uzmanlaşmış sağlık profesyonelleridir.",
       "id": "s08.fen.u04.k17.kolay.1",
       "kaynak": "YZ taslağı (kazanım: F.8.4.6.2)",
       "zorluk": "kolay"
     },
     {
-      "soru": "Hangi örnek özetteki bilgiye uygundur?",
+      "soru": "Laboratuvar ortamında maddelerin yapısını inceleyen, analizler yapan ve yeni kimyasal bileşikler keşfeden kişiye ne ad verilir?",
       "secenekler": {
-        "a": "Atıkları azaltan üretim süreçleri tasarlamak dil bilimi alanıyla ilişkilidir.",
-        "b": "Atıkları azaltan üretim süreçleri tasarlamak yeşil kimya alanıyla ilişkilidir.",
-        "c": "Atıkları azaltan üretim süreçleri tasarlamak gök bilimi alanıyla ilişkilidir."
+        "a": "Fabrika İşçisi",
+        "b": "Kimyager",
+        "c": "Eczacı"
       },
       "dogru": "b",
       "median_time_s": 20,
-      "ipucu": "Örnekteki sonucu hatırla.",
+      "ipucu": "Araştırma ve analiz yapan bilim insanıdır.",
+      "aciklama": "Kimyagerler maddelerin bileşimini araştırır ve yeni maddeler sentezlemek için laboratuvarda çalışırlar.",
       "id": "s08.fen.u04.k17.kolay.2",
       "kaynak": "YZ taslağı (kazanım: F.8.4.6.2)",
       "zorluk": "kolay"
     }
   ],
+  "kavram_haritasi": {
+    "dugumler": [
+      "Kimya Endüstrisi",
+      "Kimyager",
+      "Kimya Mühendisi",
+      "Eczacı",
+      "Geleceğin Meslekleri"
+    ],
+    "baglar": [
+      {
+        "kaynak": "Kimya Endüstrisi",
+        "hedef": "Kimyager",
+        "etiket": "istihdam eder"
+      },
+      {
+        "kaynak": "Kimya Endüstrisi",
+        "hedef": "Kimya Mühendisi",
+        "etiket": "istihdam eder"
+      },
+      {
+        "kaynak": "Kimya Endüstrisi",
+        "hedef": "Eczacı",
+        "etiket": "istihdam eder"
+      },
+      {
+        "kaynak": "Kimya Endüstrisi",
+        "hedef": "Geleceğin Meslekleri",
+        "etiket": "evrilir"
+      },
+      {
+        "kaynak": "Kimya Mühendisi",
+        "hedef": "Kimyager",
+        "etiket": "iş birliği yapar"
+      }
+    ]
+  },
+  "kartlar": [
+    {
+      "ikon": "🧪",
+      "baslik": "Kimyager",
+      "metin": "Laboratuvarda araştırma yapar ve yeni maddeler geliştirir."
+    },
+    {
+      "ikon": "⚙️",
+      "baslik": "Kimya Mühendisi",
+      "metin": "Üretim süreçlerini planlar ve fabrikaları yönetir."
+    },
+    {
+      "ikon": "💊",
+      "baslik": "Eczacı",
+      "metin": "İlaçların hazırlanması ve doğru kullanımıyla ilgilenir."
+    },
+    {
+      "ikon": "🌱",
+      "baslik": "Yeşil Kimyacı",
+      "metin": "Doğaya zarar vermeyen, çevreci kimyasal ürünler tasarlar."
+    }
+  ],
+  "sesli_anlatim": "Selam! Hiç düşündün mü, her gün kullandığın şampuan ya da diş macunu nasıl üretiliyor? İşte burada kimya endüstrisi devreye giriyor. Peki, kimyager ile kimya mühendisi arasındaki fark nedir? Şöyle düşün: Kimyager laboratuvarda küçük bir kapta formülü bulur, kimya mühendisi ise bu formülü dev kazanlarda, milyonlarca adet üretmek için fabrikayı kurar. Peki, sen gelecekte doğayı koruyan yeni maddeler tasarlayan bir uzman olmak ister miydin?",
+  "hatirlatici": "Kimyager bulur formülü, mühendis kurar fabrikayı!",
+  "terimler": [
+    {
+      "terim": "Kimyager",
+      "tanim": "Maddelerin yapısını araştıran ve analiz eden bilim insanıdır."
+    },
+    {
+      "terim": "Kimya Mühendisi",
+      "tanim": "Kimyasal süreçleri endüstriyel boyuta taşıyan ve üretim tesislerini tasarlayan kişidir."
+    },
+    {
+      "terim": "Endüstriyel Kimya",
+      "tanim": "Kimyasal maddelerin ticari ölçekte üretimiyle ilgilenen bilim dalıdır."
+    }
+  ],
+  "neden": "İnsan nüfusu arttıkça ilaç, temizlik ve enerji gibi ihtiyaçlar da artmıştır. Bu ihtiyaçların hızlı, ucuz ve güvenli şekilde karşılanması için kimyasal araştırmaların fabrikalarda seri üretime dönüştürülmesi zorunlu hale gelmiştir.",
   "node_id": "s08.fen.u04.k17",
   "uretim": "llm",
   "dogrulandi": false,
-  "model": "GPT-6",
-  "olusturma": "2026-12-19T16:45:38.760643+00:00",
+  "model": "gemma-4-31b-it",
+  "olusturma": "2026-12-20T05:31:31.640638+00:00",
   "ozet_kaynak": "YZ taslağı (kazanım: F.8.4.6.2)",
   "video": null
 }

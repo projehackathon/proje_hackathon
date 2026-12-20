@@ -1,44 +1,78 @@
 {
-  "ozet": "Bazı asitler mermerdeki kalsiyum karbonatla tepkimeye girer. Asitli yağış altında kalan mermer heykelin yüzeyinde zamanla aşınma beklenir.",
+  "ozet": "Asitler ve bazlar, kimyasal özelliklerine göre maddeleri farklı şekillerde etkileyen iki temel grup oluşturur. Asitler genellikle keskin kokulu ve aşındırıcıdır; örneğin, limon suyundaki asit metal bir kaşığa zarar verebilir. Bazlar ise ele kayganlık hissi verir ve temizlik ürünlerinde sıkça kullanılır. Sık yapılan bir hata, sadece tadına bakarak maddeyi tanımlamaya çalışmaktır, bu çok tehlikeli olabilir. Maddelerin bu etkilerini gözlemlemek için pH kağıtları gibi güvenli yöntemler kullanılır.",
   "sorular": [
     {
-      "soru": "Boşluğu hangi ifade tamamlar? Asitli yağış altında kalan mermer heykelin yüzeyinde zamanla … beklenir.",
+      "soru": "Bir temizlik şirketinde çalışan Ali, elindeki maddenin aşındırıcı etkisini test etmek istiyor. Ali'nin kullandığı sıvı, metal yüzeyleri zamanla aşındırıyor ve mavi turnusol kağıdını kırmızıya çeviriyor. Bu bilgilere göre Ali'nin kullandığı maddenin özelliği aşağıdakilerden hangisidir?",
       "secenekler": {
-        "a": "düzenli büyüme",
-        "b": "aşınma",
-        "c": "mıknatıslanma"
+        "a": "Bazik özelliktedir ve metali korur.",
+        "b": "Asidik özelliktedir ve metali aşındırır.",
+        "c": "Nötr özelliktedir ve metale zarar vermez."
       },
       "dogru": "b",
-      "median_time_s": 35,
-      "ipucu": "Önce verilen durumu incele. Konu: Asitlerin yüzeylere etkisi.",
+      "median_time_s": 50,
+      "ipucu": "Turnusol kağıdının renk değişimini hatırla!",
+      "aciklama": "Asitler mavi turnusol kağıdını kırmızıya çevirir ve metallerle tepkimeye girerek onları aşındırabilirler.",
+      "gorsel": {
+        "tur": "adimlar",
+        "baslik": "Madde Test Süreci",
+        "adimlar": [
+          "Sıvı bir metal yüzeye damlatılır.",
+          "Metal yüzeydeki değişim gözlemlenir.",
+          "Turnusol kağıdı sıvıya daldırılır.",
+          "Renk değişimi kaydedilir."
+        ]
+      },
       "id": "s08.fen.u04.k09.orta.1",
       "kaynak": "YZ taslağı (kazanım: F.8.4.4.5)",
       "zorluk": "orta"
     },
     {
-      "soru": "Hangi ifade doğrudur?",
+      "soru": "Aşağıdaki maddelerin asit veya baz olma durumları dikkate alındığında, hangi eşleştirme yanlıştır?",
       "secenekler": {
-        "a": "Bazı asitler mermerdeki kalsiyum karbonatla çekim kuvvetini yok eder.",
-        "b": "Bazı asitler mermerdeki kalsiyum karbonatla tepkimeye girer.",
-        "c": "Bazı asitler mermerdeki kalsiyum karbonatla mıknatıs oluşturur."
+        "a": "Limon Suyu -> Asit",
+        "b": "Sabunlu Su -> Baz",
+        "c": "Sirke -> Baz"
       },
-      "dogru": "b",
+      "dogru": "c",
       "median_time_s": 30,
-      "ipucu": "Seçeneklerde değişen sözcüğe dikkat et.",
+      "ipucu": "Sirkenin tadını düşün.",
+      "aciklama": "Sirke, asidik özellik gösteren bir maddedir, baz değildir.",
       "id": "s08.fen.u04.k09.orta.2",
       "kaynak": "YZ taslağı (kazanım: F.8.4.4.5)",
       "zorluk": "orta"
     },
     {
-      "soru": "Bu örnek en çok hangi başlıkla ilgilidir? Asitli yağış altında kalan mermer heykelin yüzeyinde zamanla aşınma beklenir.",
+      "soru": "Bir laboratuvarda bulunan iki farklı sıvı için aşağıdaki veriler elde edilmiştir: \nSıvı A: Metal kapları aşındırıyor. \nSıvı B: Ele kayganlık hissi veriyor. \nBuna göre bu sıvıların pH değerleri için aşağıdakilerden hangisi söylenebilir?",
       "secenekler": {
-        "a": "Asitlerin yüzeylere etkisi",
-        "b": "Asit ve bazların özellikleri",
-        "c": "Temizlik ürünlerinde güvenlik"
+        "a": "A < 7, B > 7",
+        "b": "A > 7, B < 7",
+        "c": "A = 7, B = 7"
       },
       "dogru": "a",
-      "median_time_s": 30,
-      "ipucu": "Örneğin hangi kavramı açıkladığını düşün.",
+      "median_time_s": 45,
+      "ipucu": "pH cetvelinde 7'nin altı ve üstü neyi temsil eder?",
+      "aciklama": "Asitlerin pH değeri 7'den küçüktür, bazların pH değeri ise 7'den büyüktür.",
+      "gorsel": {
+        "tur": "sayi_dogrusu",
+        "baslik": "pH Değer Aralığı",
+        "min": 0.0,
+        "max": 14.0,
+        "isaretler": [
+          {
+            "deger": 0.0,
+            "etiket": "Güçlü Asit"
+          },
+          {
+            "deger": 7.0,
+            "etiket": "Nötr"
+          },
+          {
+            "deger": 14.0,
+            "etiket": "Güçlü Baz"
+          }
+        ],
+        "birim": ""
+      },
       "id": "s08.fen.u04.k09.orta.3",
       "kaynak": "YZ taslağı (kazanım: F.8.4.4.5)",
       "zorluk": "orta"
@@ -46,39 +80,106 @@
   ],
   "kolay_sorular": [
     {
-      "soru": "Eksik sözü seç. Bazı asitler mermerdeki kalsiyum karbonatla ….",
+      "soru": "Aşağıdaki maddelerden hangisi bazik özellik gösterir?",
       "secenekler": {
-        "a": "çekim kuvvetini yok eder",
-        "b": "mıknatıs oluşturur",
-        "c": "tepkimeye girer"
+        "a": "Limon suyu",
+        "b": "Çamaşır suyu",
+        "c": "Elma sirkesi"
       },
-      "dogru": "c",
+      "dogru": "b",
       "median_time_s": 20,
-      "ipucu": "Özetteki ilk bilgiye bak.",
+      "ipucu": "Temizlik maddelerine odaklan.",
+      "aciklama": "Çamaşır suyu, temizlikte kullanılan yaygın bir bazdır.",
       "id": "s08.fen.u04.k09.kolay.1",
       "kaynak": "YZ taslağı (kazanım: F.8.4.4.5)",
       "zorluk": "kolay"
     },
     {
-      "soru": "Hangi örnek özetteki bilgiye uygundur?",
+      "soru": "Asitlerin turnusol kağıdı üzerindeki etkisi nedir?",
       "secenekler": {
-        "a": "Asitli yağış altında kalan mermer heykelin yüzeyinde zamanla mıknatıslanma beklenir.",
-        "b": "Asitli yağış altında kalan mermer heykelin yüzeyinde zamanla aşınma beklenir.",
-        "c": "Asitli yağış altında kalan mermer heykelin yüzeyinde zamanla düzenli büyüme beklenir."
+        "a": "Mavi turnusolu kırmızı yapar.",
+        "b": "Kırmızı turnusolu mavi yapar.",
+        "c": "Rengi değiştirmez."
       },
-      "dogru": "b",
-      "median_time_s": 20,
-      "ipucu": "Örnekteki sonucu hatırla.",
+      "dogru": "a",
+      "median_time_s": 15,
+      "ipucu": "Asit denince akla 'ekşi/keskin' gelir, renk değişimini hatırla.",
+      "aciklama": "Asitler mavi turnusol kağıdını kırmızıya çevirerek karakteristik bir özellik gösterir.",
       "id": "s08.fen.u04.k09.kolay.2",
       "kaynak": "YZ taslağı (kazanım: F.8.4.4.5)",
       "zorluk": "kolay"
     }
   ],
+  "kavram_haritasi": {
+    "dugumler": [
+      "Asitler",
+      "Bazlar",
+      "pH Değeri",
+      "Aşındırma",
+      "Kayganlık"
+    ],
+    "baglar": [
+      {
+        "kaynak": "Asitler",
+        "hedef": "Aşındırma",
+        "etiket": "yapabilir"
+      },
+      {
+        "kaynak": "Bazlar",
+        "hedef": "Kayganlık",
+        "etiket": "verir"
+      },
+      {
+        "kaynak": "Asitler",
+        "hedef": "pH Değeri",
+        "etiket": "sahiptir"
+      },
+      {
+        "kaynak": "Bazlar",
+        "hedef": "pH Değeri",
+        "etiket": "sahiptir"
+      }
+    ]
+  },
+  "kartlar": [
+    {
+      "ikon": "🍋",
+      "baslik": "Asitler",
+      "metin": "Ekşi tadı olan ve mavi turnusolu kırmızı yapan maddelerdir."
+    },
+    {
+      "ikon": "🧼",
+      "baslik": "Bazlar",
+      "metin": "Ele kayganlık veren ve kırmızı turnusolu mavi yapan maddelerdir."
+    },
+    {
+      "ikon": "🌡️",
+      "baslik": "pH Ölçeği",
+      "metin": "Maddelerin asitlik veya bazlık derecesini ölçen cetveldir."
+    }
+  ],
+  "sesli_anlatim": "Merhaba! Bugün asitler ve bazların dünyasına kısa bir yolculuk yapıyoruz. Etrafındaki maddelerin aslında birer kimlik kartı olduğunu biliyor muydun? Mesela, limonun ekşiliği bir asit özelliğidir. Peki, sabunun neden ele kaygan geldiğini hiç düşündün mü? İşte bu bir baz özelliğidir! Sence bir maddeye sadece tadına bakarak asit mi yoksa baz mı olduğunu anlayabilir miyiz? Tabii ki hayır, bu çok tehlikeli olurdu! Bu yüzden biz pH kağıtlarını kullanırız.",
+  "hatirlatici": "Asit maviye kırmızı, baz kırmızıya mavi der!",
+  "terimler": [
+    {
+      "terim": "Asit",
+      "tanim": "pH değeri 7'den küçük olan, mavi turnusolu kırmızıya çeviren madde."
+    },
+    {
+      "terim": "Baz",
+      "tanim": "pH değeri 7'den büyük olan, kırmızı turnusolu maviye çeviren madde."
+    },
+    {
+      "terim": "pH",
+      "tanim": "Bir çözeltinin asitlik veya bazlık derecesini gösteren sayısal değer."
+    }
+  ],
+  "neden": "Asitlerin ve bazların farklı kimyasal yapılara sahip olması, onların maddelerle farklı şekillerde (aşındırma veya kayganlık gibi) etkileşime girmesine neden olur.",
   "node_id": "s08.fen.u04.k09",
   "uretim": "llm",
   "dogrulandi": false,
-  "model": "GPT-6",
-  "olusturma": "2026-12-19T16:45:38.748522+00:00",
+  "model": "gemma-4-31b-it",
+  "olusturma": "2026-12-20T05:32:34.346695+00:00",
   "ozet_kaynak": "YZ taslağı (kazanım: F.8.4.4.5)",
   "video": null
 }

@@ -1,44 +1,79 @@
 {
-  "ozet": "Dünya’yı saran havanın ağırlığı yüzeylerde basınç oluşturur. Hava basıncını ölçmek isteyen gözlemci barometre kullanır.",
+  "ozet": "Açık hava basıncı, etrafımızı saran hava moleküllerinin her yöne uyguladığı kuvvetin sonucudur. Yerçekimi nedeniyle hava molekülleri yere doğru çekilir ve bu da her yerdeki yüzeylere bir basınç uygular. Örneğin, bir pipetle meyve suyu içerken ağzımızdaki basıncı azaltarak dışarıdaki açık hava basıncının sıvıyı yukarı itmesini sağlarız. Sık yapılan hata, basıncın sadece yukarı doğru uygulandığını sanmaktır; oysa hava basıncı her yöne etki eder.",
   "sorular": [
     {
-      "soru": "Boşluğu hangi ifade tamamlar? Hava basıncını ölçmek isteyen gözlemci … kullanır.",
+      "soru": "Bir vakum makinesiyle paketlenen gıdaların paketlerinin büzüşmesinin temel sebebi aşağıdakilerden hangisidir?",
       "secenekler": {
-        "a": "barometre",
-        "b": "termometre",
-        "c": "kronometre"
+        "a": "Paketin içindeki havanın basıncının artması",
+        "b": "Dışarıdaki açık hava basıncının pakete baskı yapması",
+        "c": "Paketin içindeki sıvının çekilmesi"
       },
-      "dogru": "a",
-      "median_time_s": 35,
-      "ipucu": "Önce verilen durumu incele. Konu: Atmosfer basıncı.",
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Paketin içindeki hava boşaltıldığında içerideki basınç düşer.",
+      "aciklama": "Paket içindeki hava boşaltılınca iç basınç azalır ve dışarıdaki açık hava basıncı paketi sıkıştırır.",
       "id": "s08.fen.u03.k09.orta.1",
       "kaynak": "YZ taslağı (kazanım: F.8.3.1.3)",
       "zorluk": "orta"
     },
     {
-      "soru": "Hangi ifade doğrudur?",
+      "soru": "Deniz seviyesinden yükseğe doğru çıkıldığında açık hava basıncındaki değişim aşağıdakilerden hangisidir?",
       "secenekler": {
-        "a": "Dünya’yı saran havanın ağırlığı yüzeylerde basınç oluşturur.",
-        "b": "Dünya’yı saran havanın ağırlığı yüzeylerde manyetizma oluşturur.",
-        "c": "Dünya’yı saran havanın ağırlığı yüzeylerde elektrik yükü oluşturur."
+        "a": "Hava tabakası azaldığı için basınç azalır",
+        "b": "Hava tabakası kalınlaştığı için basınç artar",
+        "c": "Yükseklik basıncı hiçbir şekilde etkilemez"
       },
       "dogru": "a",
-      "median_time_s": 30,
-      "ipucu": "Seçeneklerde değişen sözcüğe dikkat et.",
+      "median_time_s": 50,
+      "ipucu": "Üst üste binen hava moleküllerini düşün.",
+      "aciklama": "Yükseldikçe üzerimizdeki hava sütunu kısalır, bu da basıncın azalmasına neden olur.",
+      "gorsel": {
+        "tur": "adimlar",
+        "baslik": "Yükseklik ve Basınç İlişkisi",
+        "adimlar": [
+          "Deniz seviyesinden başla",
+          "Yükseğe doğru tırman",
+          "Hava moleküllerinin azaldığını gör",
+          "Basıncın düştüğünü fark et"
+        ]
+      },
       "id": "s08.fen.u03.k09.orta.2",
       "kaynak": "YZ taslağı (kazanım: F.8.3.1.3)",
       "zorluk": "orta"
     },
     {
-      "soru": "Bu örnek en çok hangi başlıkla ilgilidir? Hava basıncını ölçmek isteyen gözlemci barometre kullanır.",
+      "soru": "Aşağıdaki tabloda bir deneydeki veriler verilmiştir. Deneyde açık hava basıncı ile ilgili ne söylenebilir?",
       "secenekler": {
-        "a": "Kap şekli ve basınç",
-        "b": "Element sınıfları",
-        "c": "Atmosfer basıncı"
+        "a": "Basınç sadece dikey yönde hareket eder",
+        "b": "Basınç her yöne eşit şekilde etki eder",
+        "c": "Basınç sadece sıvıların etkisiyle oluşur"
       },
-      "dogru": "c",
-      "median_time_s": 30,
-      "ipucu": "Örneğin hangi kavramı açıkladığını düşün.",
+      "dogru": "b",
+      "median_time_s": 55,
+      "ipucu": "Balonun her tarafının şişmesini düşün.",
+      "aciklama": "Hava basıncı her yöne uygulanan bir kuvvettir.",
+      "gorsel": {
+        "tur": "tablo",
+        "baslik": "Basınç Yönü Gözlemi",
+        "basliklar": [
+          "Yön",
+          "Etki Durumu"
+        ],
+        "satirlar": [
+          [
+            "Yukarı",
+            "Var"
+          ],
+          [
+            "Aşağı",
+            "Var"
+          ],
+          [
+            "Yana",
+            "Var"
+          ]
+        ]
+      },
       "id": "s08.fen.u03.k09.orta.3",
       "kaynak": "YZ taslağı (kazanım: F.8.3.1.3)",
       "zorluk": "orta"
@@ -46,39 +81,106 @@
   ],
   "kolay_sorular": [
     {
-      "soru": "Eksik sözü seç. Dünya’yı saran havanın ağırlığı yüzeylerde … oluşturur.",
+      "soru": "Havanın uyguladığı basınca ne ad verilir?",
       "secenekler": {
-        "a": "manyetizma",
-        "b": "elektrik yükü",
-        "c": "basınç"
+        "a": "Sıvı basıncı",
+        "b": "Açık hava basıncı",
+        "c": "Katı basıncı"
       },
-      "dogru": "c",
-      "median_time_s": 20,
-      "ipucu": "Özetteki ilk bilgiye bak.",
+      "dogru": "b",
+      "median_time_s": 15,
+      "ipucu": "Konumuzun ana başlığını düşün.",
+      "aciklama": "Atmosferdeki gazların yaptığı basınca açık hava basıncı denir.",
       "id": "s08.fen.u03.k09.kolay.1",
       "kaynak": "YZ taslağı (kazanım: F.8.3.1.3)",
       "zorluk": "kolay"
     },
     {
-      "soru": "Hangi örnek özetteki bilgiye uygundur?",
+      "soru": "Açık hava basıncı aşağıdakilerden hangisiyle ölçülür?",
       "secenekler": {
-        "a": "Hava basıncını ölçmek isteyen gözlemci termometre kullanır.",
-        "b": "Hava basıncını ölçmek isteyen gözlemci barometre kullanır.",
-        "c": "Hava basıncını ölçmek isteyen gözlemci kronometre kullanır."
+        "a": "Termometre",
+        "b": "Barometre",
+        "c": "Dereceli termometre"
       },
       "dogru": "b",
       "median_time_s": 20,
-      "ipucu": "Örnekteki sonucu hatırla.",
+      "ipucu": "Hava durumunu tahmin ederken kullanılır.",
+      "aciklama": "Açık hava basıncını ölçen araca barometre denir.",
       "id": "s08.fen.u03.k09.kolay.2",
       "kaynak": "YZ taslağı (kazanım: F.8.3.1.3)",
       "zorluk": "kolay"
     }
   ],
+  "kavram_haritasi": {
+    "dugumler": [
+      "Açık Hava Basıncı",
+      "Hava Molekülleri",
+      "Yerçekimi",
+      "Her Yöne Etki",
+      "Yükseklik"
+    ],
+    "baglar": [
+      {
+        "kaynak": "Açık Hava Basıncı",
+        "hedef": "Hava Molekülleri",
+        "etiket": "oluşur"
+      },
+      {
+        "kaynak": "Hava Molekülleri",
+        "hedef": "Yerçekimi",
+        "etiket": "çekilir"
+      },
+      {
+        "kaynak": "Açık Hava Basıncı",
+        "hedef": "Her Yöne Etki",
+        "etiket": "uygular"
+      },
+      {
+        "kaynak": "Yükseklik",
+        "hedef": "Açık Hava Basıncı",
+        "etiket": "etkiler"
+      }
+    ]
+  },
+  "kartlar": [
+    {
+      "ikon": "☁️",
+      "baslik": "Atmosfer",
+      "metin": "Dünyayı saran gaz tabakasıdır."
+    },
+    {
+      "ikon": "📏",
+      "baslik": "Barometre",
+      "metin": "Basıncı ölçen alettir."
+    },
+    {
+      "ikon": "🎈",
+      "baslik": "Her Yöne",
+      "metin": "Basınç tüm yönlere etki eder."
+    }
+  ],
+  "sesli_anlatim": "Selam! Hiç düşündün mü, şu an üzerimizde aslında devasa bir hava kütlesi var. Ama neden ezilmiyoruz? Çünkü vücudumuzun içi de bu basınca karşı bir denge kuruyor. Peki, bir dağın tepesine çıktığında neden kulakların tıkanır biliyor musun? Çünkü üzerindeki hava azalıyor ve basınç düşüyor! Sence basınç sadece aşağı mı bastırır? Hayır, her yöne! Hadi şimdi sorulara geçelim.",
+  "hatirlatici": "Hava basınca, her yöne, yükseğe çıkınca, azalır basınç!",
+  "terimler": [
+    {
+      "terim": "Atmosfer",
+      "tanim": "Dünya'yı çevreleyen gaz tabakası."
+    },
+    {
+      "terim": "Barometre",
+      "tanim": "Açık hava basıncını ölçen araç."
+    },
+    {
+      "terim": "Basınç",
+      "tanim": "Birim yüzeye dik olarak etki eden kuvvet."
+    }
+  ],
+  "neden": "Hava molekülleri yerçekimi ile yere çekildiği için üst üste binerler ve bu yoğunluk her yüzeye kuvvet uygular.",
   "node_id": "s08.fen.u03.k09",
   "uretim": "llm",
   "dogrulandi": false,
-  "model": "GPT-6",
-  "olusturma": "2026-12-19T16:45:38.733363+00:00",
+  "model": "gemma-4-31b-it",
+  "olusturma": "2026-12-20T05:25:57.272273+00:00",
   "ozet_kaynak": "YZ taslağı (kazanım: F.8.3.1.3)",
   "video": null
 }

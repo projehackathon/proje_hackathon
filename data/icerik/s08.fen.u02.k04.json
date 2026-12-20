@@ -1,44 +1,79 @@
 {
-  "ozet": "Bir özelliğe ait alel birleşimi genotiptir. Gözlenebilen özelliğe fenotip denir. Mor rengin baskın olduğu bezelyede Mm gösterimi genotipi bildirir.",
+  "ozet": "Kalıtım, anne ve babadan çocuklara özelliklerin aktarılması sürecidir. Bu aktarımı sağlayan temel birimler genlerdir ve bu genlerin varyasyonlarına alel denir. Örneğin, göz renginin anne veya babadan gelmesi bir kalıtım örneğidir. Birçok kişi gen ile genotip kavramını karıştırır; ancak gen bir yapı birimiyken, genotip canlının sahip olduğu genlerin tamamıdır.",
   "sorular": [
     {
-      "soru": "Boşluğu hangi ifade tamamlar? Mor rengin baskın olduğu bezelyede Mm gösterimi … bildirir.",
+      "soru": "Bir bezelye bitkisinde mor çiçek rengi baskın, beyaz çiçek rengi çekinik bir özelliktir. Bir tabloya göre mor çiçekli bitkilerin genotip çeşitliliği aşağıdakilerden hangisidir?",
       "secenekler": {
-        "a": "genotipi",
-        "b": "çiçeğin kokusunu",
-        "c": "bitkinin boyunu"
+        "a": "Sadece homozigot baskın olabilir.",
+        "b": "Hem homozigot hem heterozigot olabilir.",
+        "c": "Sadece heterozigot olabilir."
       },
-      "dogru": "a",
-      "median_time_s": 35,
-      "ipucu": "Önce verilen durumu incele. Konu: Genotip ve fenotip.",
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Baskın özellik, çekinik gen yanındayken de kendini gösterir.",
+      "aciklama": "Mor çiçek hem AA hem de Aa genotipine sahip olduğunda mor görünür.",
+      "gorsel": {
+        "tur": "tablo",
+        "baslik": "Çiçek Rengi Genotipleri",
+        "basliklar": [
+          "Genotip",
+          "Fenotip"
+        ],
+        "satirlar": [
+          [
+            "AA",
+            "Mor"
+          ],
+          [
+            "Aa",
+            "Mor"
+          ],
+          [
+            "aa",
+            "Beyaz"
+          ]
+        ]
+      },
       "id": "s08.fen.u02.k04.orta.1",
       "kaynak": "YZ taslağı (kazanım: F.8.2.2.1)",
       "zorluk": "orta"
     },
     {
-      "soru": "Hangi ifade doğrudur?",
+      "soru": "Bir öğrenci, genotip ve fenotip arasındaki farkı anlamak için bir araştırma yapmaktadır. Araştırmasında elde ettiği verilere göre aşağıdakilerden hangisi fenotip ile doğrudan ilgilidir?",
       "secenekler": {
-        "a": "Bir özelliğe ait alel birleşimi genotiptir. Gözlenebilen özelliğe genotip denir.",
-        "b": "Bir özelliğe ait alel birleşimi genotiptir. Gözlenebilen özelliğe nükleotid denir.",
-        "c": "Bir özelliğe ait alel birleşimi genotiptir. Gözlenebilen özelliğe fenotip denir."
+        "a": "Canlının DNA dizilimindeki baz sıralaması.",
+        "b": "Canlının sahip olduğu çekinik genlerin varlığı.",
+        "c": "Canlının saç rengi ve göz şekli gibi dış görünüşü."
       },
       "dogru": "c",
-      "median_time_s": 30,
-      "ipucu": "Seçeneklerde değişen sözcüğe dikkat et.",
+      "median_time_s": 35,
+      "ipucu": "Fenotip, canlının dışarıdan gözlemlenebilen özellikleridir.",
+      "aciklama": "Fenotip, genetik yapı ile çevrenin etkisiyle ortaya çıkan dış görünüştür.",
       "id": "s08.fen.u02.k04.orta.2",
       "kaynak": "YZ taslağı (kazanım: F.8.2.2.1)",
       "zorluk": "orta"
     },
     {
-      "soru": "Bu örnek en çok hangi başlıkla ilgilidir? Mor rengin baskın olduğu bezelyede Mm gösterimi genotipi bildirir.",
+      "soru": "Bir çaprazlama sonucunda oluşan yavruların özelliklerini inceleyen bir bilim insanı, yavruların bir kısmının anne ile aynı, bir kısmının babaya benzediğini görmüştür. Bu durumun temel sebebi aşağıdakilerden hangisidir?",
       "secenekler": {
-        "a": "Genetik ve çevresel değişim",
-        "b": "Genotip ve fenotip",
-        "c": "Klimatoloji"
+        "a": "Genlerin ebeveynlerden rastgele aktarılması.",
+        "b": "Çevresel faktörlerin genleri değiştirmesi.",
+        "c": "Canlıların sadece tek bir genle yönetilmesi."
       },
-      "dogru": "b",
-      "median_time_s": 30,
-      "ipucu": "Örneğin hangi kavramı açıkladığını düşün.",
+      "dogru": "a",
+      "median_time_s": 50,
+      "ipucu": "Kalıtım sırasında genler ebeveynlerden çocuklara karışarak geçer.",
+      "aciklama": "Ebeveynlerden gelen alellerin birleşimi yavrunun genotipini belirler.",
+      "gorsel": {
+        "tur": "adimlar",
+        "baslik": "Kalıtım Süreci",
+        "adimlar": [
+          "Ebeveynlerden gamet oluşumu",
+          "Gametlerin birleşmesi",
+          "Yeni genotipin oluşumu",
+          "Fenotipin ortaya çıkması"
+        ]
+      },
       "id": "s08.fen.u02.k04.orta.3",
       "kaynak": "YZ taslağı (kazanım: F.8.2.2.1)",
       "zorluk": "orta"
@@ -46,39 +81,110 @@
   ],
   "kolay_sorular": [
     {
-      "soru": "Eksik sözü seç. Bir özelliğe ait alel birleşimi genotiptir. Gözlenebilen özelliğe … denir.",
+      "soru": "Anne ve babadan geçen özelliklerin tamamına ne ad verilir?",
       "secenekler": {
-        "a": "fenotip",
-        "b": "genotip",
-        "c": "nükleotid"
+        "a": "Kalıtım",
+        "b": "Mutasyon",
+        "c": "Adaptasyon"
       },
       "dogru": "a",
-      "median_time_s": 20,
-      "ipucu": "Özetteki ilk bilgiye bak.",
+      "median_time_s": 15,
+      "ipucu": "Özelliklerin nesilden nesile aktarılmasıdır.",
+      "aciklama": "Kalıtım, genetik özelliklerin kuşaklar arası geçişidir.",
       "id": "s08.fen.u02.k04.kolay.1",
       "kaynak": "YZ taslağı (kazanım: F.8.2.2.1)",
       "zorluk": "kolay"
     },
     {
-      "soru": "Hangi örnek özetteki bilgiye uygundur?",
+      "soru": "Bir canlının sahip olduğu genlerin tamamı aşağıdakilerden hangisidir?",
       "secenekler": {
-        "a": "Mor rengin baskın olduğu bezelyede Mm gösterimi bitkinin boyunu bildirir.",
-        "b": "Mor rengin baskın olduğu bezelyede Mm gösterimi genotipi bildirir.",
-        "c": "Mor rengin baskın olduğu bezelyede Mm gösterimi çiçeğin kokusunu bildirir."
+        "a": "Fenotip",
+        "b": "Genotip",
+        "c": "Kromozom"
       },
       "dogru": "b",
       "median_time_s": 20,
-      "ipucu": "Örnekteki sonucu hatırla.",
+      "ipucu": "Genetik yapı ile ilgili bir terimdir.",
+      "aciklama": "Genotip, bir canlının sahip olduğu genlerin tamamını ifade eder.",
       "id": "s08.fen.u02.k04.kolay.2",
       "kaynak": "YZ taslağı (kazanım: F.8.2.2.1)",
       "zorluk": "kolay"
     }
   ],
+  "kavram_haritasi": {
+    "dugumler": [
+      "Kalıtım",
+      "Gen",
+      "Alel",
+      "Genotip",
+      "Fenotip"
+    ],
+    "baglar": [
+      {
+        "kaynak": "Kalıtım",
+        "hedef": "Gen",
+        "etiket": "temel birimi"
+      },
+      {
+        "kaynak": "Gen",
+        "hedef": "Alel",
+        "etiket": "varyasyonları"
+      },
+      {
+        "kaynak": "Gen",
+        "hedef": "Genotip",
+        "etiket": "toplamı"
+      },
+      {
+        "kaynak": "Genotip",
+        "hedef": "Fenotip",
+        "etiket": "oluşturur"
+      }
+    ]
+  },
+  "kartlar": [
+    {
+      "ikon": "🧬",
+      "baslik": "Gen",
+      "metin": "Kalıtsal özelliklerin aktarılmasını sağlayan temel birimdir."
+    },
+    {
+      "ikon": "🎭",
+      "baslik": "Fenotip",
+      "metin": "Canlının dışarıdan görünen tüm fiziksel özellikleridir."
+    },
+    {
+      "ikon": "🗂️",
+      "baslik": "Genotip",
+      "metin": "Canlının sahip olduğu genlerin tamamını ifade eder."
+    }
+  ],
+  "sesli_anlatim": "Selam! Bugün seninle kalıtımın gizemli dünyasına yolculuk yapacağız. Hiç düşündün mü, neden bazen annene bazen de babana benziyorsun? İşte bunun sebebi kalıtım! Genler dediğimiz küçük paketçikler, ebeveynlerinden sana özel birer miras bırakıyor. Peki, genotip ve fenotip arasındaki farkı biliyor musun? Genotip senin gizli kodun, fenotip ise aynadaki görüntündür. Hazırsan başlayalım!",
+  "hatirlatici": "Genotip kodun, fenotip dış görünüşün!",
+  "terimler": [
+    {
+      "terim": "Gen",
+      "tanim": "Kalıtsal özelliklerin taşındığı DNA parçası."
+    },
+    {
+      "terim": "Alel",
+      "tanim": "Bir genin farklı formları veya çeşitleri."
+    },
+    {
+      "terim": "Baskın Gen",
+      "tanim": "Etkisini her durumda gösteren gen türü."
+    },
+    {
+      "terim": "Çekinik Gen",
+      "tanim": "Sadece baskın gen olmadığında etkisini gösteren gen."
+    }
+  ],
+  "neden": "Genler ebeveynlerden gelen bilgiler içerir; bu bilgiler belirli kurallara göre birleşerek canlının hem iç yapısını hem de dış görünüşünü oluşturur.",
   "node_id": "s08.fen.u02.k04",
   "uretim": "llm",
   "dogrulandi": false,
-  "model": "GPT-6",
-  "olusturma": "2026-12-19T16:45:38.699552+00:00",
+  "model": "gemma-4-31b-it",
+  "olusturma": "2026-12-20T05:17:37.768386+00:00",
   "ozet_kaynak": "YZ taslağı (kazanım: F.8.2.2.1)",
   "video": null
 }

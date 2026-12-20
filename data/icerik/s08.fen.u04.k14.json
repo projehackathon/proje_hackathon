@@ -1,44 +1,83 @@
 {
-  "ozet": "Sabit basınçta saf bir madde erirken sıcaklığı sabit kalır. Bir buz örneği erirken aldığı enerji hâl değişimine gider.",
+  "ozet": "Hâl değişimi, bir maddenin ısı alarak veya vererek katı, sıvı ve gaz durumları arasında geçiş yapmasıdır. Örneğin, dondurucudan çıkarılan bir buz küpünün oda sıcaklığında eriyerek suya dönüşmesi bir hâl değişimi örneğidir. Öğrenciler genellikle hâl değişimi sırasında sıcaklığın artmaya devam ettiğini düşünürler, ancak bu yaygın bir yanlıştır. Saf maddelerde hâl değişimi gerçekleşirken madde ısı almaya devam etse bile sıcaklık sabit kalır. Isınma grafiklerinde bu durum, sıcaklığın değişmediği düz çizgiler (platolar) şeklinde görülür. Bu sabit sıcaklık bölgeleri, maddenin erime veya kaynama noktalarını temsil eder.",
   "sorular": [
     {
-      "soru": "Boşluğu hangi ifade tamamlar? Bir buz örneği erirken aldığı enerji … gider.",
+      "soru": "Bir öğrenci, saf bir maddeyi ısıtırken elde ettiği verileri aşağıdaki tabloda kaydetmiştir. Buna göre, maddenin hangi zaman aralığında hâl değiştirdiği söylenebilir?",
       "secenekler": {
-        "a": "yeni element oluşumuna",
-        "b": "hâl değişimine",
-        "c": "kütle artışına"
+        "a": "0-2. dakikalar arası",
+        "b": "2-5. dakikalar arası",
+        "c": "5-8. dakikalar arası"
       },
       "dogru": "b",
-      "median_time_s": 35,
-      "ipucu": "Önce verilen durumu incele. Konu: Isınma grafikleri.",
+      "median_time_s": 60,
+      "ipucu": "Sıcaklığın değişmediği aralığa odaklan.",
+      "aciklama": "2. ve 5. dakikalar arasında sıcaklık 40°C'de sabit kaldığı için madde bu sürede hâl değiştirmiştir.",
+      "gorsel": {
+        "tur": "tablo",
+        "baslik": "Zaman-Sıcaklık Verileri",
+        "basliklar": [
+          "Zaman (dk)",
+          "Sıcaklık (°C)"
+        ],
+        "satirlar": [
+          [
+            "0",
+            "20"
+          ],
+          [
+            "2",
+            "40"
+          ],
+          [
+            "5",
+            "40"
+          ],
+          [
+            "8",
+            "60"
+          ]
+        ]
+      },
       "id": "s08.fen.u04.k14.orta.1",
       "kaynak": "YZ taslağı (kazanım: F.8.4.5.3)",
       "zorluk": "orta"
     },
     {
-      "soru": "Hangi ifade doğrudur?",
+      "soru": "Aynı miktarda ısı alan X ve Y maddelerinin ısınma grafiklerinde, X maddesinin erime platosu Y maddesine göre daha uzun sürmüştür. Bu gözlemle ilgili hangi yorum doğrudur?",
       "secenekler": {
-        "a": "Sabit basınçta saf bir madde erirken sıcaklığı sabit kalır.",
-        "b": "Sabit basınçta saf bir madde erirken sıcaklığı sürekli azalır.",
-        "c": "Sabit basınçta saf bir madde erirken sıcaklığı sürekli artar."
+        "a": "X maddesinin erime sıcaklığı Y'den daha yüksektir.",
+        "b": "X maddesi, Y maddesine göre daha fazla ısı enerjisi alarak erimiştir.",
+        "c": "Y maddesinin kütlesi X maddesinden daha fazladır."
       },
-      "dogru": "a",
-      "median_time_s": 30,
-      "ipucu": "Seçeneklerde değişen sözcüğe dikkat et.",
+      "dogru": "b",
+      "median_time_s": 75,
+      "ipucu": "Platonun uzunluğu, hal değişimi için gereken süre ve enerji ile ilgilidir.",
+      "aciklama": "Sabit sıcaklık süresi (plato) ne kadar uzunsa, maddenin o hâl değişimini tamamlaması için o kadar çok enerjiye ihtiyacı vardır.",
       "id": "s08.fen.u04.k14.orta.2",
       "kaynak": "YZ taslağı (kazanım: F.8.4.5.3)",
       "zorluk": "orta"
     },
     {
-      "soru": "Bu örnek en çok hangi başlıkla ilgilidir? Bir buz örneği erirken aldığı enerji hâl değişimine gider.",
+      "soru": "Bir buz kütlesinin ısıtılma aşamaları aşağıda verilmiştir. Bu süreçte sıcaklığın sabit kaldığı anlar hangileridir?",
       "secenekler": {
-        "a": "Isı ve sıcaklık değişimi",
-        "b": "Isınma grafikleri",
-        "c": "Temizlik ürünlerinde güvenlik"
+        "a": "Sadece 1. ve 3. adımlar",
+        "b": "Sadece 2. ve 4. adımlar",
+        "c": "Tüm adımlar boyunca"
       },
       "dogru": "b",
-      "median_time_s": 30,
-      "ipucu": "Örneğin hangi kavramı açıkladığını düşün.",
+      "median_time_s": 50,
+      "ipucu": "Sıcaklık ne zaman artmayı bırakır?",
+      "aciklama": "Madde erirken (2. adım) ve kaynarken (4. adım) sıcaklık sabit kalır.",
+      "gorsel": {
+        "tur": "adimlar",
+        "baslik": "Isıtma Süreci",
+        "adimlar": [
+          "Buzun sıcaklığının artması",
+          "Buzun eriyerek suya dönüşmesi",
+          "Suyun sıcaklığının artması",
+          "Suyun kaynayarak buharlaşması"
+        ]
+      },
       "id": "s08.fen.u04.k14.orta.3",
       "kaynak": "YZ taslağı (kazanım: F.8.4.5.3)",
       "zorluk": "orta"
@@ -46,39 +85,106 @@
   ],
   "kolay_sorular": [
     {
-      "soru": "Eksik sözü seç. Sabit basınçta saf bir madde erirken sıcaklığı ….",
+      "soru": "Isınma grafiklerinde sıcaklığın sabit kaldığı düz çizgiler neyi ifade eder?",
       "secenekler": {
-        "a": "sabit kalır",
-        "b": "sürekli azalır",
-        "c": "sürekli artar"
+        "a": "Maddenin soğuduğunu",
+        "b": "Maddenin hâl değiştirdiğini",
+        "c": "Isı kaynağının kapatıldığını"
       },
-      "dogru": "a",
-      "median_time_s": 20,
-      "ipucu": "Özetteki ilk bilgiye bak.",
+      "dogru": "b",
+      "median_time_s": 30,
+      "ipucu": "Sıcaklık artmıyor ama ısı verilmeye devam ediliyorsa ne olur?",
+      "aciklama": "Isınma grafiklerinde yatay çizgiler maddenin hâl değiştirdiğini gösterir.",
       "id": "s08.fen.u04.k14.kolay.1",
       "kaynak": "YZ taslağı (kazanım: F.8.4.5.3)",
       "zorluk": "kolay"
     },
     {
-      "soru": "Hangi örnek özetteki bilgiye uygundur?",
+      "soru": "Sıvı bir maddenin ısı verilerek gaz hâline geçmesine ne ad verilir?",
       "secenekler": {
-        "a": "Bir buz örneği erirken aldığı enerji hâl değişimine gider.",
-        "b": "Bir buz örneği erirken aldığı enerji yeni element oluşumuna gider.",
-        "c": "Bir buz örneği erirken aldığı enerji kütle artışına gider."
+        "a": "Erime",
+        "b": "Donma",
+        "c": "Buharlaşma"
       },
-      "dogru": "a",
+      "dogru": "c",
       "median_time_s": 20,
-      "ipucu": "Örnekteki sonucu hatırla.",
+      "ipucu": "Sıvıdan gaza geçişi düşün.",
+      "aciklama": "Sıvı maddelerin ısı alarak gaz hâline geçmesine buharlaşma denir.",
       "id": "s08.fen.u04.k14.kolay.2",
       "kaynak": "YZ taslağı (kazanım: F.8.4.5.3)",
       "zorluk": "kolay"
     }
   ],
+  "kavram_haritasi": {
+    "dugumler": [
+      "Isınma Grafiği",
+      "Sıcaklık",
+      "Hâl Değişimi",
+      "Erime",
+      "Buharlaşma"
+    ],
+    "baglar": [
+      {
+        "kaynak": "Isınma Grafiği",
+        "hedef": "Sıcaklık",
+        "etiket": "gösterir"
+      },
+      {
+        "kaynak": "Sıcaklık",
+        "hedef": "Hâl Değişimi",
+        "etiket": "belirler"
+      },
+      {
+        "kaynak": "Hâl Değişimi",
+        "hedef": "Erime",
+        "etiket": "bir türüdür"
+      },
+      {
+        "kaynak": "Hâl Değişimi",
+        "hedef": "Buharlaşma",
+        "etiket": "bir türüdür"
+      }
+    ]
+  },
+  "kartlar": [
+    {
+      "ikon": "🧊",
+      "baslik": "Erime",
+      "metin": "Katı maddenin ısı alarak sıvıya dönüşmesidir."
+    },
+    {
+      "ikon": "💧",
+      "baslik": "Buharlaşma",
+      "metin": "Sıvı maddenin ısı alarak gaza dönüşmesidir."
+    },
+    {
+      "ikon": "🌡️",
+      "baslik": "Sabit Sıcaklık",
+      "metin": "Hâl değişimi süresince sıcaklık değişmez."
+    }
+  ],
+  "sesli_anlatim": "Selam! Maddelerin ısıtılma yolculuğuna beraber bakalım mı? Bir buz kalıbını ısıttığında, önce sıcaklığının yükseldiğini görürsün. Ama tam erime başladığında garip bir şey olur: Isı vermene rağmen sıcaklık artmaz! Peki, bu enerji nereye gidiyor? Aslında bu enerji, sıcaklığı artırmak yerine buzun içindeki bağları koparmak ve onu sıvıya dönüştürmek için kullanılır. Yani sıcaklık sabitken madde aslında kabuk değiştiriyordur, diyebiliriz!",
+  "hatirlatici": "Isı girer, sıcaklık durur; madde yeni haline kavuşur!",
+  "terimler": [
+    {
+      "terim": "Erime Noktası",
+      "tanim": "Katı bir maddenin sıvıya dönüştüğü sabit sıcaklık."
+    },
+    {
+      "terim": "Kaynama Noktası",
+      "tanim": "Sıvı bir maddenin gaz haline geçtiği sabit sıcaklık."
+    },
+    {
+      "terim": "Plato",
+      "tanim": "Grafikte sıcaklığın sabit kaldığı düz bölge."
+    }
+  ],
+  "neden": "Isı enerjisi, önce taneciklerin hızını artırarak sıcaklığı yükseltir. Ancak madde erime veya kaynama noktasına ulaştığında, gelen enerji tanecikler arası çekim kuvvetlerini kırmak için harcandığından sıcaklık sabit kalır.",
   "node_id": "s08.fen.u04.k14",
   "uretim": "llm",
   "dogrulandi": false,
-  "model": "GPT-6",
-  "olusturma": "2026-12-19T16:45:38.755519+00:00",
+  "model": "gemma-4-31b-it",
+  "olusturma": "2026-12-20T05:30:02.835177+00:00",
   "ozet_kaynak": "YZ taslağı (kazanım: F.8.4.5.3)",
   "video": null
 }

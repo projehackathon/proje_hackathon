@@ -1,44 +1,68 @@
 {
-  "ozet": "Sıvının cisme uyguladığı basınç derinlikle artar. Bunun sonucunda net sıvı kuvveti yukarı yönlüdür. Suda durgun biçimde yüzen bir tekneye etkiyen kaldırma kuvveti teknenin ağırlığına eşittir.",
+  "ozet": "Sıvıların üzerine bırakılan bir cismin, sıvının uyguladığı yukarı yönlü kuvvete maruz kalmasına kaldırma kuvveti denir. Örneğin, havuzda suyun içinde dururken kendinizi daha hafif hissetmenizin sebebi suyun size yukarı doğru destek olmasıdır. Sık yapılan bir hata, sadece yoğunluğu fazla olan cisimlerin batacağını düşünmektir; oysa cismin kaldırma kuvveti ile ağırlığı arasındaki ilişki belirleyicidir.",
   "sorular": [
     {
-      "soru": "Boşluğu hangi ifade tamamlar? Suda durgun biçimde yüzen bir tekneye etkiyen kaldırma kuvveti teknenin ağırlığına ….",
+      "soru": "Bir kaptaki suyun içine bırakılan bir cismin ağırlığı, suyun içindeki ağırlığından daha fazladır. Buna göre cismin durumuyla ilgili aşağıdakilerden hangisi kesinlikle söylenebilir?",
       "secenekler": {
-        "a": "eşittir",
-        "b": "göre daha küçüktür",
-        "c": "göre daha büyüktür"
+        "a": "Cisim suyun içinde yüzmektedir.",
+        "b": "Cisim suyun dibine batmıştır.",
+        "c": "Cisim suyun içinde askıda kalmıştır."
       },
-      "dogru": "a",
-      "median_time_s": 35,
-      "ipucu": "Önce verilen durumu incele. Konu: Kaldırma kuvveti.",
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Ağırlık, kaldırma kuvvetinden büyükse cisim ne yapar?",
+      "aciklama": "Cismin ağırlığı kaldırma kuvvetinden büyükse, yerçekimi etkisiyle dibe doğru hareket eder ve batar.",
       "id": "s08.fen.u03.k12.orta.1",
       "kaynak": "YZ taslağı (kazanım: kod yok)",
       "zorluk": "orta"
     },
     {
-      "soru": "Hangi ifade doğrudur?",
+      "soru": "Aşağıdaki tabloda iki farklı cismin sıvı içerisindeki durumları verilmiştir. Buna göre hangisi doğrudur?",
       "secenekler": {
-        "a": "Sıvının cisme uyguladığı basınç derinlikle artar. Bunun sonucunda net sıvı kuvveti yatay yönlüdür.",
-        "b": "Sıvının cisme uyguladığı basınç derinlikle artar. Bunun sonucunda net sıvı kuvveti yukarı yönlüdür.",
-        "c": "Sıvının cisme uyguladığı basınç derinlikle artar. Bunun sonucunda net sıvı kuvveti aşağı yönlüdür."
+        "a": "1. cisim yüzüyor, 2. cisim batıyor.",
+        "b": "1. cisim batıyor, 2. cisim yüzüyor.",
+        "c": "Her iki cisim de askıda kalıyor."
       },
-      "dogru": "b",
-      "median_time_s": 30,
-      "ipucu": "Seçeneklerde değişen sözcüğe dikkat et.",
+      "dogru": "a",
+      "median_time_s": 50,
+      "ipucu": "Tablodaki ağırlık ve kaldırma kuvveti değerlerini karşılaştır.",
+      "aciklama": "1. cisim için ağırlık kaldırma kuvvetinden küçükse yüzer, 2. cisim için ağırlık büyükse batar.",
+      "gorsel": {
+        "tur": "tablo",
+        "baslik": "Cisimlerin Durum Tablosu",
+        "basliklar": [
+          "Cisim",
+          "Ağırlık (N)",
+          "Kaldırma Kuvveti (N)"
+        ],
+        "satirlar": [
+          [
+            "Cisim 1",
+            "5",
+            "8"
+          ],
+          [
+            "Cisim 2",
+            "12",
+            "7"
+          ]
+        ]
+      },
       "id": "s08.fen.u03.k12.orta.2",
       "kaynak": "YZ taslağı (kazanım: kod yok)",
       "zorluk": "orta"
     },
     {
-      "soru": "Bu örnek en çok hangi başlıkla ilgilidir? Suda durgun biçimde yüzen bir tekneye etkiyen kaldırma kuvveti teknenin ağırlığına eşittir.",
+      "soru": "Bir gemi büyük bir kütleye sahip olmasına rağmen suda yüzebilirken, küçük bir demir parçası batmaktadır. Bu durumun temel sebebi nedir?",
       "secenekler": {
-        "a": "Bileşik oluşumu",
-        "b": "Element sınıfları",
-        "c": "Kaldırma kuvveti"
+        "a": "Geminin ağırlığının kaldırma kuvvetinden küçük olması.",
+        "b": "Geminin hacminin çok büyük olması.",
+        "c": "Demirin yoğunluğunun sudan daha az olması."
       },
-      "dogru": "c",
-      "median_time_s": 30,
-      "ipucu": "Örneğin hangi kavramı açıkladığını düşün.",
+      "dogru": "a",
+      "median_time_s": 55,
+      "ipucu": "Yüzme şartını hatırla: Ağırlık ve kaldırma kuvveti ilişkisi.",
+      "aciklama": "Bir cismin yüzmesi için ağırlığının, yerini değiştirdiği sıvının kaldırma kuvvetinden küçük veya ona eşit olması gerekir.",
       "id": "s08.fen.u03.k12.orta.3",
       "kaynak": "YZ taslağı (kazanım: kod yok)",
       "zorluk": "orta"
@@ -46,39 +70,106 @@
   ],
   "kolay_sorular": [
     {
-      "soru": "Eksik sözü seç. Sıvının cisme uyguladığı basınç derinlikle artar. Bunun sonucunda net sıvı kuvveti … yönlüdür.",
+      "soru": "Sıvı tarafından cisimlere uygulanan yukarı yönlü kuvvete ne ad verilir?",
       "secenekler": {
-        "a": "yatay",
-        "b": "aşağı",
-        "c": "yukarı"
+        "a": "Basınç",
+        "b": "Kaldırma Kuvveti",
+        "c": "Yerçekimi"
       },
-      "dogru": "c",
-      "median_time_s": 20,
-      "ipucu": "Özetteki ilk bilgiye bak.",
+      "dogru": "b",
+      "median_time_s": 15,
+      "ipucu": "Konumuzun adı neydi?",
+      "aciklama": "Sıvıların yukarı doğru uyguladığı itme kuvvetinin adı kaldırma kuvvetidir.",
       "id": "s08.fen.u03.k12.kolay.1",
       "kaynak": "YZ taslağı (kazanım: kod yok)",
       "zorluk": "kolay"
     },
     {
-      "soru": "Hangi örnek özetteki bilgiye uygundur?",
+      "soru": "Aşağıdakilerden hangisi bir sıvının kaldırma kuvvetini etkileyen temel unsurlardan biridir?",
       "secenekler": {
-        "a": "Suda durgun biçimde yüzen bir tekneye etkiyen kaldırma kuvveti teknenin ağırlığına eşittir.",
-        "b": "Suda durgun biçimde yüzen bir tekneye etkiyen kaldırma kuvveti teknenin ağırlığına göre daha küçüktür.",
-        "c": "Suda durgun biçimde yüzen bir tekneye etkiyen kaldırma kuvveti teknenin ağırlığına göre daha büyüktür."
+        "a": "Cismin rengi",
+        "b": "Sıvının yoğunluğu",
+        "c": "Kabın şekli"
       },
-      "dogru": "a",
+      "dogru": "b",
       "median_time_s": 20,
-      "ipucu": "Örnekteki sonucu hatırla.",
+      "ipucu": "Sıvıların özelliği kaldırma kuvvetini nasıl değiştirir?",
+      "aciklama": "Sıvının yoğunluğu arttıkça, cisimlere uyguladığı kaldırma kuvveti de artar.",
       "id": "s08.fen.u03.k12.kolay.2",
       "kaynak": "YZ taslağı (kazanım: kod yok)",
       "zorluk": "kolay"
     }
   ],
+  "kavram_haritasi": {
+    "dugumler": [
+      "Kaldırma Kuvveti",
+      "Ağırlık",
+      "Sıvı Yoğunluğu",
+      "Batma Durumu",
+      "Yüzme Durumu"
+    ],
+    "baglar": [
+      {
+        "kaynak": "Kaldırma Kuvveti",
+        "hedef": "Batma Durumu",
+        "etiket": "belirler"
+      },
+      {
+        "kaynak": "Kaldırma Kuvveti",
+        "hedef": "Yüzme Durumu",
+        "etiket": "belirler"
+      },
+      {
+        "kaynak": "Sıvı Yoğunluğu",
+        "hedef": "Kaldırma Kuvveti",
+        "etiket": "etkiler"
+      },
+      {
+        "kaynak": "Ağırlık",
+        "hedef": "Kaldırma Kuvveti",
+        "etiket": "karşılaştırılır"
+      }
+    ]
+  },
+  "kartlar": [
+    {
+      "ikon": "🌊",
+      "baslik": "Kaldırma Kuvveti",
+      "metin": "Sıvının cismi yukarı itme gücüdür."
+    },
+    {
+      "ikon": "⚓",
+      "baslik": "Batma",
+      "metin": "Ağırlık kaldırma kuvvetinden büyükse batar."
+    },
+    {
+      "ikon": "🚢",
+      "baslik": "Yüzme",
+      "metin": "Ağırlık kaldırma kuvvetine eşit veya küçükse yüzer."
+    }
+  ],
+  "sesli_anlatim": "Hey, hiç denizde yüzerken sanki bir el seni yukarı doğru itiyormuş gibi hissettin mi? İşte o his, sıvının sana uyguladığı kaldırma kuvvetidir! Peki, neden bazı şeyler yüzerken bazıları hemen dibe çöküyor? Çünkü her şey cismin ağırlığı ile sıvının ona verdiği destek arasındaki yarışa bağlıdır. Eğer ağırlık galip gelirse cisim batar, ama destek daha güçlüyse cisim suyun üstünde kalır. Hazırsan bu yarışı keşfetmeye devam edelim!",
+  "hatirlatici": "Ağırlık büyükse batar, kaldırma kuvveti büyükse yüzer!",
+  "terimler": [
+    {
+      "terim": "Kaldırma Kuvveti",
+      "tanim": "Sıvıların cisimlere uyguladığı yukarı yönlü kuvvet."
+    },
+    {
+      "terim": "Askıda Kalma",
+      "tanim": "Kaldırma kuvvetinin cismin ağırlığına eşit olması durumu."
+    },
+    {
+      "terim": "Yoğunluk",
+      "tanim": "Birim hacimdeki madde miktarı."
+    }
+  ],
+  "neden": "Bir cismin sıvı içindeki hareketi, yerçekiminin aşağı çekme kuvveti ile sıvının yukarı itme kuvveti arasındaki dengeye bağlıdır.",
   "node_id": "s08.fen.u03.k12",
   "uretim": "llm",
   "dogrulandi": false,
-  "model": "GPT-6",
-  "olusturma": "2026-12-19T16:45:38.737921+00:00",
+  "model": "gemma-4-31b-it",
+  "olusturma": "2026-12-20T05:23:43.048392+00:00",
   "ozet_kaynak": "YZ taslağı (kazanım: kod yok)",
   "video": null
 }

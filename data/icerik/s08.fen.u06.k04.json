@@ -1,44 +1,78 @@
 {
-  "ozet": "Hücreler besinlerdeki enerjinin bir kısmını ATP biçiminde kullanıma hazırlar. Gece ışık almayan canlı bitki hücrelerinde solunum sürer.",
+  "ozet": "Canlılarda solunum, hücrelerin yaşamsal faaliyetlerini sürdürebilmesi için gerekli olan enerjiyi üretme sürecidir. Besinlerden gelen kimyasal bağ enerjisinin ATP adı verilen moleküle dönüştürülmesi işlemidir. Örneğin, koşan bir sporcu, kaslarının hareket etmesi için hücrelerinde çok daha hızlı solunum yaparak enerji üretir. Sık yapılan bir hata, solunumu sadece akciğerlerle nefes alıp vermek sanmaktır; oysa asıl olay hücre içindeki enerji üretimidir.",
   "sorular": [
     {
-      "soru": "Boşluğu hangi ifade tamamlar? Gece ışık almayan canlı bitki hücrelerinde ….",
+      "soru": "Bir bitki hücresinde besinlerin parçalanarak enerji elde edilmesi süreciyle ilgili aşağıdaki bilgilerden hangisi doğrudur?",
       "secenekler": {
-        "a": "tüm enerji ihtiyacı biter",
-        "b": "fotosentez hızlanır",
-        "c": "solunum sürer"
+        "a": "Bu süreçte sadece oksijen tüketilir.",
+        "b": "Temel amaç hücrenin kullanabileceği enerji üretmektir.",
+        "c": "Besinler solunum sayesinde doğrudan büyümeye dönüşür."
       },
-      "dogru": "c",
-      "median_time_s": 35,
-      "ipucu": "Önce verilen durumu incele. Konu: Hücresel solunum.",
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Solunumun nihai amacı nedir?",
+      "aciklama": "Solunumun temel amacı, besinlerdeki kimyasal enerjiyi hücrenin kullanabileceği ATP formuna dönüştürmektir.",
       "id": "s08.fen.u06.k04.orta.1",
       "kaynak": "YZ taslağı (kazanım: F.8.6.2.3)",
       "zorluk": "orta"
     },
     {
-      "soru": "Hangi ifade doğrudur?",
+      "soru": "Aşağıdaki tabloda iki farklı hücre tipinin solunum sırasında gösterdiği aktivite verilmiştir. Tabloya göre hangi çıkarım yapılabilir?",
       "secenekler": {
-        "a": "Hücreler besinlerdeki enerjinin bir kısmını ışık ışını biçiminde kullanıma hazırlar.",
-        "b": "Hücreler besinlerdeki enerjinin bir kısmını maden biçiminde kullanıma hazırlar.",
-        "c": "Hücreler besinlerdeki enerjinin bir kısmını ATP biçiminde kullanıma hazırlar."
+        "a": "Hızlı hareket eden hücre daha fazla enerji üretir.",
+        "b": "Bitki hücreleri solunum yapamaz.",
+        "c": "Solunum hızı besin miktarına bağlı değildir."
       },
-      "dogru": "c",
-      "median_time_s": 30,
-      "ipucu": "Seçeneklerde değişen sözcüğe dikkat et.",
+      "dogru": "a",
+      "median_time_s": 55,
+      "ipucu": "Tablodaki değerler arasındaki farka odaklan.",
+      "aciklama": "Daha fazla enerji ihtiyacı olan hücreler, daha yoğun solunum yaparak enerji üretimini artırır.",
+      "gorsel": {
+        "tur": "tablo",
+        "baslik": "Hücre Aktivite Karşılaştırması",
+        "basliklar": [
+          "Hücre Tipi",
+          "Enerji İhtiyacı",
+          "Solunum Hızı"
+        ],
+        "satirlar": [
+          [
+            "Kas Hücresi",
+            "Yüksek",
+            "Hızlı"
+          ],
+          [
+            "Deri Hücresi",
+            "Düşük",
+            "Yavaş"
+          ]
+        ]
+      },
       "id": "s08.fen.u06.k04.orta.2",
       "kaynak": "YZ taslağı (kazanım: F.8.6.2.3)",
       "zorluk": "orta"
     },
     {
-      "soru": "Bu örnek en çok hangi başlıkla ilgilidir? Gece ışık almayan canlı bitki hücrelerinde solunum sürer.",
+      "soru": "Bir canlı, dinlenme halindeyken ile yoğun egzersiz halindeyken hücrelerinde gerçekleşen solunum süreciyle ilgili hangi yorum yapılabilir?",
       "secenekler": {
-        "a": "Hücresel solunum",
-        "b": "Madde döngülerinin önemi",
-        "c": "Fotosentez hızının ölçülmesi"
+        "a": "Egzersiz anında solunum hızı azalır.",
+        "b": "Egzersiz sırasında enerji ihtiyacı arttığı için solunum artar.",
+        "c": "Dinlenme halinde hücreler enerji üretmeyi durdurur."
       },
-      "dogru": "a",
-      "median_time_s": 30,
-      "ipucu": "Örneğin hangi kavramı açıkladığını düşün.",
+      "dogru": "b",
+      "median_time_s": 50,
+      "ipucu": "Egzersiz yaparken vücudun neye ihtiyacı olur?",
+      "aciklama": "Egzersiz sırasında kaslar daha fazla enerji harcadığı için hücreler daha hızlı solunum yaparak enerji üretir.",
+      "gorsel": {
+        "tur": "adimlar",
+        "baslik": "Egzersiz ve Enerji İlişkisi",
+        "adimlar": [
+          "Egzersiz ile hareket artar",
+          "Enerji ihtiyacı yükselir",
+          "Hücresel solunum hızlanır",
+          "ATP üretimi artar"
+        ]
+      },
       "id": "s08.fen.u06.k04.orta.3",
       "kaynak": "YZ taslağı (kazanım: F.8.6.2.3)",
       "zorluk": "orta"
@@ -46,39 +80,106 @@
   ],
   "kolay_sorular": [
     {
-      "soru": "Eksik sözü seç. Hücreler besinlerdeki enerjinin bir kısmını … biçiminde kullanıma hazırlar.",
+      "soru": "Canlıların yaşamlarını sürdürmek için hücrelerinde gerçekleştirdikleri enerji üretme sürecine ne denir?",
       "secenekler": {
-        "a": "ATP",
-        "b": "ışık ışını",
-        "c": "maden"
+        "a": "Solunum",
+        "b": "Beslenme",
+        "c": "Boşaltım"
       },
       "dogru": "a",
       "median_time_s": 20,
-      "ipucu": "Özetteki ilk bilgiye bak.",
+      "ipucu": "Konumuz olan temel kavramı düşün.",
+      "aciklama": "Hücrelerin enerji üretmek için besinleri parçalaması solunum olarak tanımlanır.",
       "id": "s08.fen.u06.k04.kolay.1",
       "kaynak": "YZ taslağı (kazanım: F.8.6.2.3)",
       "zorluk": "kolay"
     },
     {
-      "soru": "Hangi örnek özetteki bilgiye uygundur?",
+      "soru": "Aşağıdakilerden hangisi tüm canlı hücrelerde gerçekleşen bir olaydır?",
       "secenekler": {
-        "a": "Gece ışık almayan canlı bitki hücrelerinde tüm enerji ihtiyacı biter.",
-        "b": "Gece ışık almayan canlı bitki hücrelerinde fotosentez hızlanır.",
-        "c": "Gece ışık almayan canlı bitki hücrelerinde solunum sürer."
+        "a": "Nefes alıp verme",
+        "b": "Hücresel solunum",
+        "c": "Terleme"
       },
-      "dogru": "c",
-      "median_time_s": 20,
-      "ipucu": "Örnekteki sonucu hatırla.",
+      "dogru": "b",
+      "median_time_s": 25,
+      "ipucu": "Akciğerlerle ilgili olmayan, hücre içindeki süreci seç.",
+      "aciklama": "Nefes alıp verme organlarla ilgilidir ancak hücresel solunum tüm canlıların temel enerji kaynağıdır.",
       "id": "s08.fen.u06.k04.kolay.2",
       "kaynak": "YZ taslağı (kazanım: F.8.6.2.3)",
       "zorluk": "kolay"
     }
   ],
+  "kavram_haritasi": {
+    "dugumler": [
+      "Solunum",
+      "Besin",
+      "Enerji",
+      "Hücre",
+      "ATP"
+    ],
+    "baglar": [
+      {
+        "kaynak": "Solunum",
+        "hedef": "Hücre",
+        "etiket": "gerçekleşir"
+      },
+      {
+        "kaynak": "Solunum",
+        "hedef": "Besin",
+        "etiket": "kullanır"
+      },
+      {
+        "kaynak": "Solunum",
+        "hedef": "Enerji",
+        "etiket": "üretir"
+      },
+      {
+        "kaynak": "Enerji",
+        "hedef": "ATP",
+        "etiket": "dönüşür"
+      }
+    ]
+  },
+  "kartlar": [
+    {
+      "ikon": "🔋",
+      "baslik": "Enerji Kaynağı",
+      "metin": "Solunum ile besinlerden enerji üretilir."
+    },
+    {
+      "ikon": "🧬",
+      "baslik": "Hücrenin Mutfağı",
+      "metin": "Enerji üretimi hücre içinde gerçekleşir."
+    },
+    {
+      "ikon": "🏃",
+      "baslik": "Hareket ve Güç",
+      "metin": "Daha çok hareket, daha çok solunum demektir."
+    }
+  ],
+  "sesli_anlatim": "Selam! Hiç merak ettin mi, neden sürekli yemek yiyoruz ve hareket etmek için neden yoruluyoruz? Aslında vücudun içinde, her bir hücrende minik fabrikalar çalışıyor gibi düşün. Bu fabrikaların adı hücresel solunum. Yediğin besinler bu fabrikalara yakıt olarak giriyor ve sonunda sana hareket etmen için gerekli olan enerjiyi sağlıyor. Yani solunum sadece nefes almak değil, hücrelerinin enerji üretme dansıdır! Sence çok koştuğunda neden daha hızlı nefes alırsın?",
+  "hatirlatici": "Besin yakılır, enerji çıkar, hücre hayat bulur!",
+  "terimler": [
+    {
+      "terim": "Hücresel Solunum",
+      "tanim": "Hücre içinde besinlerin parçalanarak enerji elde edilmesi süreci."
+    },
+    {
+      "terim": "ATP",
+      "tanim": "Hücrelerin doğrudan kullanabildiği temel enerji molekülü."
+    },
+    {
+      "terim": "Besin",
+      "tanim": "Solunum sırasında enerji üretmek için kullanılan madde."
+    }
+  ],
+  "neden": "Canlılar hareket etmek, büyümek ve hayatta kalmak için enerjiye ihtiyaç duyar. Solunum, besinlerdeki gizli enerjiyi açığa çıkararak bu ihtiyacı karşılar.",
   "node_id": "s08.fen.u06.k04",
   "uretim": "llm",
   "dogrulandi": false,
-  "model": "GPT-6",
-  "olusturma": "2026-12-19T16:45:38.772167+00:00",
+  "model": "gemma-4-31b-it",
+  "olusturma": "2026-12-20T05:31:33.811218+00:00",
   "ozet_kaynak": "YZ taslağı (kazanım: F.8.6.2.3)",
   "video": null
 }

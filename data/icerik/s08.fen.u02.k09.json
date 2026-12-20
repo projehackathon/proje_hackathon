@@ -1,44 +1,83 @@
 {
-  "ozet": "Mutasyon ile modifikasyonu ayırmak için önce kalıtsal materyalin değişimine bakılır. Antrenmanla kasların gelişmesi modifikasyon örneğidir.",
+  "ozet": "Genetik değişimler, canlıların özelliklerinde meydana gelen farklılaşmalardır. Mutasyon, DNA diziliminde meydana gelen kalıcı değişimlerdir ve hücre bölünmesiyle sonraki nesillere aktarılabilir. Modifikasyon ise sadece genlerin işleyişinde meydana gelen geçici değişimlerdir. Örneğin, spor yapan birinin kaslarının gelişmesi bir modifikasyondur. Ancak doğuştan gelen albinoluk bir mutasyon örneğidir. Sık yapılan bir hata, çevresel tüm etkilerin kalıcı olduğunu sanmaktır. Modifikasyonlar DNA yapısını bozmaz, sadece dış görünüşü değiştirir.",
   "sorular": [
     {
-      "soru": "Boşluğu hangi ifade tamamlar? Antrenmanla kasların gelişmesi … örneğidir.",
+      "soru": "Bir sporcunun düzenli antrenmanlar sonucu kas kütlesinin artması ile bir kişinin doğuştan altı parmaklı olması karşılaştırıldığında, bu durumların temel farkı nedir?",
       "secenekler": {
-        "a": "DNA dizisinin silinmesi",
-        "b": "mutasyon",
-        "c": "modifikasyon"
+        "a": "Birincisi kalıcı, ikincisi geçicidir.",
+        "b": "Birincisi gen işleyişiyle, ikincisi DNA yapısıyla ilgilidir.",
+        "c": "Her iki durum da DNA dizilimini değiştirmiştir."
       },
-      "dogru": "c",
-      "median_time_s": 35,
-      "ipucu": "Önce verilen durumu incele. Konu: Genetik ve çevresel değişim.",
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Kas gelişimi çevreyle ilgilidir, parmak sayısı ise genetik kodla.",
+      "aciklama": "Kas gelişimi modifikasyondur (gen işleyişi), altı parmaklılık ise mutasyondur (DNA yapısı).",
       "id": "s08.fen.u02.k09.orta.1",
       "kaynak": "YZ taslağı (kazanım: F.8.2.3.3)",
       "zorluk": "orta"
     },
     {
-      "soru": "Hangi ifade doğrudur?",
+      "soru": "Aşağıdaki tabloda verilen özelliklerden hangileri mutasyon örneğidir?",
       "secenekler": {
-        "a": "Mutasyon ile modifikasyonu ayırmak için önce ortamın rengine bakılır.",
-        "b": "Mutasyon ile modifikasyonu ayırmak için önce kalıtsal materyalin değişimine bakılır.",
-        "c": "Mutasyon ile modifikasyonu ayırmak için önce canlının yaşına bakılır."
+        "a": "Sadece 1 ve 3",
+        "b": "Sadece 2 ve 4",
+        "c": "Sadece 1, 2 ve 3"
       },
-      "dogru": "b",
-      "median_time_s": 30,
-      "ipucu": "Seçeneklerde değişen sözcüğe dikkat et.",
+      "dogru": "a",
+      "median_time_s": 60,
+      "ipucu": "Kalıcı ve yapısal olanları seçmelisin.",
+      "aciklama": "Albinoluk ve altı parmaklılık kalıcı genetik değişimlerdir, yani mutasyondur.",
+      "gorsel": {
+        "tur": "tablo",
+        "baslik": "Özellikler Listesi",
+        "basliklar": [
+          "Sayı",
+          "Özellik"
+        ],
+        "satirlar": [
+          [
+            "1",
+            "Albinoluk"
+          ],
+          [
+            "2",
+            "Güneşten Bronzlaşma"
+          ],
+          [
+            "3",
+            "Altı Parmaklılık"
+          ],
+          [
+            "4",
+            "Kas Gelişimi"
+          ]
+        ]
+      },
       "id": "s08.fen.u02.k09.orta.2",
       "kaynak": "YZ taslağı (kazanım: F.8.2.3.3)",
       "zorluk": "orta"
     },
     {
-      "soru": "Bu örnek en çok hangi başlıkla ilgilidir? Antrenmanla kasların gelişmesi modifikasyon örneğidir.",
+      "soru": "Bir bitkinin sıcaklık değişimi nedeniyle çiçek renginin değişmesi ile radyasyon nedeniyle yaprak yapısının kalıcı olarak bozulması süreçleri karşılaştırıldığında hangisi doğrudur?",
       "secenekler": {
-        "a": "Genetik ve çevresel değişim",
-        "b": "Çevreye uyum",
-        "c": "Biyoteknolojide etik"
+        "a": "İkisi de modifikasyondur.",
+        "b": "Birincisi geçici, ikincisi kalıcı bir değişimdir.",
+        "c": "Sıcaklık etkisi DNA dizilimini değiştirmiştir."
       },
-      "dogru": "a",
-      "median_time_s": 30,
-      "ipucu": "Örneğin hangi kavramı açıkladığını düşün.",
+      "dogru": "b",
+      "median_time_s": 50,
+      "ipucu": "Sıcaklık gen işleyişini, radyasyon ise DNA yapısını etkiler.",
+      "aciklama": "Sıcaklığa bağlı renk değişimi modifikasyon, radyasyona bağlı yapı bozulması mutasyondur.",
+      "gorsel": {
+        "tur": "adimlar",
+        "baslik": "Mutasyon Oluşum Süreci",
+        "adimlar": [
+          "Radyasyon veya kimyasal etki",
+          "DNA diziliminde bozulma",
+          "Hücre bölünmesiyle aktarım",
+          "Kalıcı özellik"
+        ]
+      },
       "id": "s08.fen.u02.k09.orta.3",
       "kaynak": "YZ taslağı (kazanım: F.8.2.3.3)",
       "zorluk": "orta"
@@ -46,39 +85,102 @@
   ],
   "kolay_sorular": [
     {
-      "soru": "Eksik sözü seç. Mutasyon ile modifikasyonu ayırmak için önce … bakılır.",
+      "soru": "DNA diziliminde meydana gelen ve kalıcı olan değişimlere ne ad verilir?",
       "secenekler": {
-        "a": "kalıtsal materyalin değişimine",
-        "b": "ortamın rengine",
-        "c": "canlının yaşına"
+        "a": "Mutasyon",
+        "b": "Modifikasyon",
+        "c": "Adaptasyon"
       },
       "dogru": "a",
       "median_time_s": 20,
-      "ipucu": "Özetteki ilk bilgiye bak.",
+      "ipucu": "Kalıcı olan değişimdir.",
+      "aciklama": "DNA yapısındaki kalıcı değişimlerin tanımı mutasyondur.",
       "id": "s08.fen.u02.k09.kolay.1",
       "kaynak": "YZ taslağı (kazanım: F.8.2.3.3)",
       "zorluk": "kolay"
     },
     {
-      "soru": "Hangi örnek özetteki bilgiye uygundur?",
+      "soru": "Aşağıdakilerden hangisi bir modifikasyon örneğidir?",
       "secenekler": {
-        "a": "Antrenmanla kasların gelişmesi mutasyon örneğidir.",
-        "b": "Antrenmanla kasların gelişmesi modifikasyon örneğidir.",
-        "c": "Antrenmanla kasların gelişmesi DNA dizisinin silinmesi örneğidir."
+        "a": "Albinoluk",
+        "b": "Güneşten bronzlaşmak",
+        "c": "Down sendromu"
       },
       "dogru": "b",
       "median_time_s": 20,
-      "ipucu": "Örnekteki sonucu hatırla.",
+      "ipucu": "Sadece dış görünüşte geçici bir değişim ara.",
+      "aciklama": "Bronzlaşma, güneş ışığı nedeniyle gen işleyişinin değişmesidir ve geçicidir.",
       "id": "s08.fen.u02.k09.kolay.2",
       "kaynak": "YZ taslağı (kazanım: F.8.2.3.3)",
       "zorluk": "kolay"
     }
   ],
+  "kavram_haritasi": {
+    "dugumler": [
+      "Genetik Değişim",
+      "Mutasyon",
+      "Modifikasyon",
+      "DNA Yapısı",
+      "Gen İşleyişi"
+    ],
+    "baglar": [
+      {
+        "kaynak": "Genetik Değişim",
+        "hedef": "Mutasyon",
+        "etiket": "türüdür"
+      },
+      {
+        "kaynak": "Genetik Değişim",
+        "hedef": "Modifikasyon",
+        "etiket": "türüdür"
+      },
+      {
+        "kaynak": "Mutasyon",
+        "hedef": "DNA Yapısı",
+        "etiket": "değiştirir"
+      },
+      {
+        "kaynak": "Modifikasyon",
+        "hedef": "Gen İşleyişi",
+        "etiket": "değiştirir"
+      }
+    ]
+  },
+  "kartlar": [
+    {
+      "ikon": "☀️",
+      "baslik": "Bronzlaşma",
+      "metin": "Modifikasyondur. Güneş etkisiyle gen işleyişi değişir, geçicidir."
+    },
+    {
+      "ikon": "🧬",
+      "baslik": "Mutasyon",
+      "metin": "Kalıcı değişimdir. DNA'nın yapısı veya dizilimi bozulur."
+    },
+    {
+      "ikon": "💪",
+      "baslik": "Kas Gelişimi",
+      "metin": "Modifikasyondur. Çalışma sonucu oluşur, DNA'yı değiştirmez."
+    }
+  ],
+  "sesli_anlatim": "Selam! DNA'mızdaki değişimleri merak ediyor musun? Bazı değişimler sadece dış görünüşümüzle ilgilidir, buna modifikasyon diyoruz. Peki, ya DNA'nın kendisi değişirse? İşte o zaman mutasyon gerçekleşmiş olur. Sence güneş altında bronzlaşmak kalıcı mıdır? Tabii ki hayır, o yüzden bu bir modifikasyondur!",
+  "hatirlatici": "Mutasyon kalıcı, gen yapısı sarsılır; modifikasyon geçici, görünüşle sınırlı kalır.",
+  "terimler": [
+    {
+      "terim": "Mutasyon",
+      "tanim": "DNA diziliminde meydana gelen kalıcı değişimler."
+    },
+    {
+      "terim": "Modifikasyon",
+      "tanim": "Çevresel etkilerle genlerin işleyişinde meydana gelen geçici değişimler."
+    }
+  ],
+  "neden": "Çevresel etkiler genlerin işleyişini değiştirirse modifikasyon oluşur. Ancak radyasyon veya kimyasallar DNA yapısını bozarsa mutasyon meydana gelir. Bu durum, değişimin kalıcı olup olmadığını belirler.",
   "node_id": "s08.fen.u02.k09",
   "uretim": "llm",
   "dogrulandi": false,
-  "model": "GPT-6",
-  "olusturma": "2026-12-19T16:45:38.714181+00:00",
+  "model": "gemma-4-31b-it",
+  "olusturma": "2026-12-20T05:18:02.877573+00:00",
   "ozet_kaynak": "YZ taslağı (kazanım: F.8.2.3.3)",
   "video": null
 }

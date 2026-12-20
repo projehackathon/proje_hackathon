@@ -1,44 +1,74 @@
 {
-  "ozet": "Deniz yüzeyindeki sıvı su, buharlaşarak atmosfere geçer. Soğuyan su buharının damlacıklara dönüşmesine yoğuşma denir.",
+  "ozet": "Madde döngüsü, doğadaki elementlerin canlılar ve cansız çevre arasında sürekli olarak yer değiştirmesidir. Örneğin, karbon döngüsünde bitkiler havadan karbondioksit alırken, hayvanlar nefes alarak bu karbondioksiti tekrar havaya bırakır. Bu süreç sayesinde yaşam için gerekli olan maddeler tükenmeden tekrar kullanılabilir. Sık yapılan bir hata, döngülerin doğrusal bir çizgi gibi başladığı ve bittiği sanılmasıdır; oysa döngüler sürekli ve kapalı bir sistemdir.",
   "sorular": [
     {
-      "soru": "Boşluğu hangi ifade tamamlar? Soğuyan su buharının damlacıklara dönüşmesine … denir.",
+      "soru": "Bir göl ekosisteminde suyun buharlaşması, bulut oluşumu ve yağmur olarak geri dönmesi hangi döngüsel sürecin bir parçasıdır?",
       "secenekler": {
-        "a": "erime",
-        "b": "yoğuşma",
-        "c": "süblimleşme"
+        "a": "Azot döngüsü",
+        "b": "Su döngüsü",
+        "c": "Karbon döngüsü"
       },
       "dogru": "b",
-      "median_time_s": 35,
-      "ipucu": "Önce verilen durumu incele. Konu: Su döngüsü.",
+      "median_time_s": 45,
+      "ipucu": "Buharlaşma ve yağmur kelimelerine odaklan.",
+      "aciklama": "Buharlaşma, yoğunlaşma ve yağış aşamaları su döngüsünün temel adımlarıdır.",
       "id": "s08.fen.u06.k05.orta.1",
       "kaynak": "YZ taslağı (kazanım: F.8.6.3.1)",
       "zorluk": "orta"
     },
     {
-      "soru": "Hangi ifade doğrudur?",
+      "soru": "Aşağıdaki adımları inceleyerek madde döngüsünün doğru yönünü bulun.",
       "secenekler": {
-        "a": "Deniz yüzeyindeki sıvı su, buharlaşarak magmaya geçer.",
-        "b": "Deniz yüzeyindeki sıvı su, buharlaşarak uzay boşluğuna geçer.",
-        "c": "Deniz yüzeyindeki sıvı su, buharlaşarak atmosfere geçer."
+        "a": "Bitki -> Hayvan -> Toprak -> Bitki",
+        "b": "Toprak -> Bitki -> Hayvan -> Toprak",
+        "c": "Hayvan -> Bitki -> Toprak -> Hayvan"
       },
-      "dogru": "c",
-      "median_time_s": 30,
-      "ipucu": "Seçeneklerde değişen sözcüğe dikkat et.",
+      "dogru": "b",
+      "median_time_s": 55,
+      "ipucu": "Maddeler topraktan bitkiye, bitkiden hayvana, hayvandan tekrar toprağa döner.",
+      "aciklama": "Besin zinciri ve ayrıştırıcılar sayesinde maddeler topraktan başlayarak döngüye katılır.",
+      "gorsel": {
+        "tur": "adimlar",
+        "baslik": "Madde Geçiş Süreci",
+        "adimlar": [
+          "Bitki topraktan mineralleri alır",
+          "Hayvan bitkiyi yiyerek minerali alır",
+          "Ayrıştırıcılar canlıları toprağa geri kazandırır"
+        ]
+      },
       "id": "s08.fen.u06.k05.orta.2",
       "kaynak": "YZ taslağı (kazanım: F.8.6.3.1)",
       "zorluk": "orta"
     },
     {
-      "soru": "Bu örnek en çok hangi başlıkla ilgilidir? Soğuyan su buharının damlacıklara dönüşmesine yoğuşma denir.",
+      "soru": "Aşağıdaki tabloda bir ekosistemdeki karbon miktarı incelenmiştir. Karbon döngüsünün dengede kalması için ne olmalıdır?",
       "secenekler": {
-        "a": "İklim değişikliği",
-        "b": "Su döngüsü",
-        "c": "Su tasarrufu"
+        "a": "Fotosentez hızı artmalıdır",
+        "b": "Fosil yakıt kullanımı artmalıdır",
+        "c": "Ormanlık alanlar azaltılmalıdır"
       },
-      "dogru": "b",
-      "median_time_s": 30,
-      "ipucu": "Örneğin hangi kavramı açıkladığını düşün.",
+      "dogru": "a",
+      "median_time_s": 60,
+      "ipucu": "Karbonu havadan çeken canlıları düşün.",
+      "aciklama": "Fotosentez, atmosferdeki karbondioksiti azaltarak döngünün dengelenmesine yardımcı olur.",
+      "gorsel": {
+        "tur": "tablo",
+        "baslik": "Karbon Kaynakları ve Havaya Veriş",
+        "basliklar": [
+          "Kaynak",
+          "Miktar"
+        ],
+        "satirlar": [
+          [
+            "Bitkiler (Çekiş)",
+            "10 birim"
+          ],
+          [
+            "Solunum (Veriş)",
+            "8 birim"
+          ]
+        ]
+      },
       "id": "s08.fen.u06.k05.orta.3",
       "kaynak": "YZ taslağı (kazanım: F.8.6.3.1)",
       "zorluk": "orta"
@@ -46,39 +76,112 @@
   ],
   "kolay_sorular": [
     {
-      "soru": "Eksik sözü seç. Deniz yüzeyindeki sıvı su, buharlaşarak … geçer.",
+      "soru": "Doğadaki maddelerin sürekli olarak yeniden kullanılmasına ne ad verilir?",
       "secenekler": {
-        "a": "uzay boşluğuna",
-        "b": "magmaya",
-        "c": "atmosfere"
+        "a": "Madde döngüsü",
+        "b": "Madde kaybı",
+        "c": "Madde üretimi"
       },
-      "dogru": "c",
+      "dogru": "a",
       "median_time_s": 20,
-      "ipucu": "Özetteki ilk bilgiye bak.",
+      "ipucu": "Maddelerin bir çember gibi dönmesini düşün.",
+      "aciklama": "Maddelerin çevrede sürekli dolaşması döngü kavramıyla ifade edilir.",
       "id": "s08.fen.u06.k05.kolay.1",
       "kaynak": "YZ taslağı (kazanım: F.8.6.3.1)",
       "zorluk": "kolay"
     },
     {
-      "soru": "Hangi örnek özetteki bilgiye uygundur?",
+      "soru": "Su döngüsünde suyun bulut haline gelmesi olayına ne denir?",
       "secenekler": {
-        "a": "Soğuyan su buharının damlacıklara dönüşmesine erime denir.",
-        "b": "Soğuyan su buharının damlacıklara dönüşmesine yoğuşma denir.",
-        "c": "Soğuyan su buharının damlacıklara dönüşmesine süblimleşme denir."
+        "a": "Buharlaşma",
+        "b": "Yoğunlaşma",
+        "c": "Terleme"
       },
       "dogru": "b",
-      "median_time_s": 20,
-      "ipucu": "Örnekteki sonucu hatırla.",
+      "median_time_s": 25,
+      "ipucu": "Gaz halindeki buharın sıvıya dönüşmesi.",
+      "aciklama": "Gaz halindeki su buharının soğuyarak damlacıklara dönüşmesi yoğunlaşmadır.",
       "id": "s08.fen.u06.k05.kolay.2",
       "kaynak": "YZ taslağı (kazanım: F.8.6.3.1)",
       "zorluk": "kolay"
     }
   ],
+  "kavram_haritasi": {
+    "dugumler": [
+      "Madde Döngüsü",
+      "Su Döngüsü",
+      "Karbon Döngüsü",
+      "Azot Döngüsü",
+      "Canlılar",
+      "Cansız Çevre"
+    ],
+    "baglar": [
+      {
+        "kaynak": "Madde Döngüsü",
+        "hedef": "Su Döngüsü",
+        "etiket": "içerir"
+      },
+      {
+        "kaynak": "Madde Döngüsü",
+        "hedef": "Karbon Döngüsü",
+        "etiket": "içerir"
+      },
+      {
+        "kaynak": "Madde Döngüsü",
+        "hedef": "Azot Döngüsü",
+        "etiket": "içerir"
+      },
+      {
+        "kaynak": "Canlılar",
+        "hedef": "Cansız Çevre",
+        "etiket": "madde aktarır"
+      },
+      {
+        "kaynak": "Cansız Çevre",
+        "hedef": "Canlılar",
+        "etiket": "madde sağlar"
+      }
+    ]
+  },
+  "kartlar": [
+    {
+      "ikon": "💧",
+      "baslik": "Su Döngüsü",
+      "metin": "Suyun buharlaşma, yoğunlaşma ve yağış süreçleridir."
+    },
+    {
+      "ikon": "🌱",
+      "baslik": "Karbon Döngüsü",
+      "metin": "Karbonun bitkiler ve atmosfer arasında hareketi."
+    },
+    {
+      "ikon": "🦠",
+      "baslik": "Ayrıştırıcılar",
+      "metin": "Ölü maddeleri parçalayarak döngüyü sürdürürler."
+    }
+  ],
+  "sesli_anlatim": "Merhaba! Hiç düşündün mü, bugün içtiğin su, milyonlarca yıl önce bir dinozorun içtiği suyla aynı olabilir mi? Evet, doğru duydun! Çünkü doğada madde döngüsü dediğimiz harika bir sistem var. Maddeler hiç yok olmaz, sadece yer değiştirirler. Peki, bu döngüdeki en önemli kahramanlar kimler dersin? Hadi, şimdi kavram haritamıza birlikte bakalım!",
+  "hatirlatici": "Döngü durmaz, madde asla yok olmaz!",
+  "terimler": [
+    {
+      "terim": "Ayrıştırıcı",
+      "tanim": "Ölü organizmaları parçalayarak maddeleri tekrar toprağa kazandıran canlılar."
+    },
+    {
+      "terim": "Fotosentez",
+      "tanim": "Bitkilerin güneş ışığı kullanarak karbondioksit ve suyu besine dönüştürmesi."
+    },
+    {
+      "terim": "Yoğunlaşma",
+      "tanim": "Gaz halindeki maddenin sıvı hale geçmesi süreci."
+    }
+  ],
+  "neden": "Doğadaki kaynaklar sınırlıdır; madde döngüleri sayesinde elementler sürekli geri dönerek yaşamın devamlılığını sağlar.",
   "node_id": "s08.fen.u06.k05",
   "uretim": "llm",
   "dogrulandi": false,
-  "model": "GPT-6",
-  "olusturma": "2026-12-19T16:45:38.773544+00:00",
+  "model": "gemma-4-31b-it",
+  "olusturma": "2026-12-20T05:32:08.961459+00:00",
   "ozet_kaynak": "YZ taslağı (kazanım: F.8.6.3.1)",
   "video": null
 }

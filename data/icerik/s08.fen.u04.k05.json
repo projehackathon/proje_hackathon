@@ -1,44 +1,69 @@
 {
-  "ozet": "Sulu çözeltide mavi turnusolü kırmızıya çeviren madde asidik özellik gösterir. Bazik bir çözeltide kırmızı turnusolün rengi maviye döner.",
+  "ozet": "Asitler ve bazlar, maddelerin kimyasal özelliklerini belirleyen iki temel grup olarak bilinir. Asitler, tatları genellikle ekşidir ve mavi turnusol kağıdını kırmızıya çevirirler; örneğin limondaki asit buna iyi bir örnektir. Bazlar ise tatları acıdır ve kırmızı turnusol kağıdını maviye çevirirler; örneğin sabun bazik bir yapıya sahiptir. En sık yapılan hata, tüm sıvıların asit veya baz olduğunu sanmaktır, oysa bazı sıvılar nötr olabilir. Maddelerin bu özelliklerini öğrenmek, günlük hayatta kullandığımız temizlik ve gıda ürünlerini tanımamıza yardımcı olur.",
   "sorular": [
     {
-      "soru": "Boşluğu hangi ifade tamamlar? Bazik bir çözeltide kırmızı turnusolün rengi ….",
+      "soru": "Bir öğrenci, mutfaktaki bazı maddelerin tadına bakarak asit ve baz ayrımı yapmak istemektedir. Maddelerin tadına bakmanın riskli olduğu bilindiğine göre, öğrenci hangi yöntemle en güvenilir sonucu alır?\nA) Turnusol kağıdı kullanarak\nB) Renk değişimi gözlemleyerek\nC) Kokusundan tahmin ederek",
       "secenekler": {
-        "a": "maviye döner",
-        "b": "sarıya döner",
-        "c": "kırmızı kalır"
+        "a": "Turnusol kağıdı kullanarak",
+        "b": "Renk değişimi gözlemleyerek",
+        "c": "Kokusundan tahmin ederek"
       },
       "dogru": "a",
-      "median_time_s": 35,
-      "ipucu": "Önce verilen durumu incele. Konu: Asit ve bazların özellikleri.",
+      "median_time_s": 45,
+      "ipucu": "Tadına bakmak tehlikelidir, güvenli bir test arıyoruz.",
+      "aciklama": "Turnusol kağıdı asit ve bazları ayırt etmek için kullanılan en güvenli ve bilimsel yöntemdir.",
       "id": "s08.fen.u04.k05.orta.1",
       "kaynak": "YZ taslağı (kazanım: F.8.4.4.1)",
       "zorluk": "orta"
     },
     {
-      "soru": "Hangi ifade doğrudur?",
+      "soru": "Aşağıdaki tablo, deney tüplerindeki maddelerin turnusol kağıdı üzerindeki etkilerini göstermektedir.\n\n| Madde | Turnusol Rengi |\n| :--- | :--- |\n| X | Kırmızı |\n| Y | Mavi |\n| Z | Değişim Yok |\n\nBuna göre X ve Y maddeleri için aşağıdakilerden hangisi doğrudur?\nAlogen X asit, Y bazdır.\nB) X baz, Y asittir.\nC) Her ikisi de nötrdür.",
       "secenekler": {
-        "a": "Sulu çözeltide mavi turnusolü kırmızıya çeviren madde bazik özellik gösterir.",
-        "b": "Sulu çözeltide mavi turnusolü kırmızıya çeviren madde asidik özellik gösterir.",
-        "c": "Sulu çözeltide mavi turnusolü kırmızıya çeviren madde nötr özellik gösterir."
+        "a": "X asit, Y bazdır.",
+        "b": "X baz, Y asittir.",
+        "c": "Her ikisi de nötrdür."
       },
-      "dogru": "b",
-      "median_time_s": 30,
-      "ipucu": "Seçeneklerde değişen sözcüğe dikkat et.",
+      "dogru": "a",
+      "median_time_s": 60,
+      "ipucu": "Kırmızı yapan asit, mavi yapan bazdır.",
+      "aciklama": "Asitler turnusolu kırmızıya, bazlar ise maviye çevirir.",
+      "gorsel": {
+        "tur": "tablo",
+        "baslik": "Turnusol Testi Sonuçları",
+        "basliklar": [
+          "Madde",
+          "Turnusol Rengi"
+        ],
+        "satirlar": [
+          [
+            "X",
+            "Kırmızı"
+          ],
+          [
+            "Y",
+            "Mavi"
+          ],
+          [
+            "Z",
+            "Değişim Yok"
+          ]
+        ]
+      },
       "id": "s08.fen.u04.k05.orta.2",
       "kaynak": "YZ taslağı (kazanım: F.8.4.4.1)",
       "zorluk": "orta"
     },
     {
-      "soru": "Bu örnek en çok hangi başlıkla ilgilidir? Bazik bir çözeltide kırmızı turnusolün rengi maviye döner.",
+      "soru": "Temizlik malzemeleri içeren bir kutuda bulunan maddelerin özelliklerini inceleyen bir araştırmacı, maddelerin dokunulduğunda kayganlık hissi verdiğini gözlemlemiştir. Bu durum araştırmacının hangi madde grubu üzerinde çalıştığını kanıtlar?\nA) Asitler\nB) Bazlar\nC) Nötr maddeler",
       "secenekler": {
-        "a": "Element sınıfları",
-        "b": "Asit ve bazların özellikleri",
-        "c": "Doğal ayraçlar"
+        "a": "Asitler",
+        "b": "Bazlar",
+        "c": "Nötr maddeler"
       },
       "dogru": "b",
-      "median_time_s": 30,
-      "ipucu": "Örneğin hangi kavramı açıkladığını düşün.",
+      "median_time_s": 50,
+      "ipucu": "Kayganlık hissi hangi gruba özgüdür?",
+      "aciklama": "Bazların en belirgin fiziksel özelliklerinden biri ele kayganlık hissi vermeleridir.",
       "id": "s08.fen.u04.k05.orta.3",
       "kaynak": "YZ taslağı (kazanım: F.8.4.4.1)",
       "zorluk": "orta"
@@ -46,39 +71,112 @@
   ],
   "kolay_sorular": [
     {
-      "soru": "Eksik sözü seç. Sulu çözeltide mavi turnusolü kırmızıya çeviren madde … özellik gösterir.",
+      "soru": "Limon suyunun tadı ekşidir. Bu bilgiye göre limon suyu aşağıdakilerden hangisine örnektir?\nA) Asit\nB) Baz\nC) Nötr",
       "secenekler": {
-        "a": "asidik",
-        "b": "nötr",
-        "c": "bazik"
+        "a": "Asit",
+        "b": "Baz",
+        "c": "Nötr"
       },
       "dogru": "a",
       "median_time_s": 20,
-      "ipucu": "Özetteki ilk bilgiye bak.",
+      "ipucu": "Ekşi tadı asitlerin özelliğidir.",
+      "aciklama": "Ekşi tat, asitlerin karakteristik bir özelliğidir.",
       "id": "s08.fen.u04.k05.kolay.1",
       "kaynak": "YZ taslağı (kazanım: F.8.4.4.1)",
       "zorluk": "kolay"
     },
     {
-      "soru": "Hangi örnek özetteki bilgiye uygundur?",
+      "soru": "Aşağıdaki maddelerden hangisi bazik özellik gösterir?\nA) Sirke\nB) Sabun\nC) Limon suyu",
       "secenekler": {
-        "a": "Bazik bir çözeltide kırmızı turnusolün rengi kırmızı kalır.",
-        "b": "Bazik bir çözeltide kırmızı turnusolün rengi maviye döner.",
-        "c": "Bazik bir çözeltide kırmızı turnusolün rengi sarıya döner."
+        "a": "Sirke",
+        "b": "Sabun",
+        "c": "Limon suyu"
       },
       "dogru": "b",
-      "median_time_s": 20,
-      "ipucu": "Örnekteki sonucu hatırla.",
+      "median_time_s": 25,
+      "ipucu": "Temizlik maddelerini düşün.",
+      "aciklama": "Sabun, temizlikte kullanılan ve bazik özellik gösteren bir maddedir.",
       "id": "s08.fen.u04.k05.kolay.2",
       "kaynak": "YZ taslağı (kazanım: F.8.4.4.1)",
       "zorluk": "kolay"
     }
   ],
+  "kavram_haritasi": {
+    "dugumler": [
+      "Asitler",
+      "Bazlar",
+      "Ekşi Tat",
+      "Acı Tat",
+      "Turnusol Kağıdı",
+      "Kayganlık"
+    ],
+    "baglar": [
+      {
+        "kaynak": "Asitler",
+        "hedef": "Ekşi Tat",
+        "etiket": "sahiptir"
+      },
+      {
+        "kaynak": "Asitler",
+        "hedef": "Turnusol Kağıdı",
+        "etiket": "kırmızı yapar"
+      },
+      {
+        "kaynak": "Bazlar",
+        "hedef": "Acı Tat",
+        "etiket": "sahiptir"
+      },
+      {
+        "kaynak": "Bazlar",
+        "hedef": "Kayganlık",
+        "etiket": "verir"
+      },
+      {
+        "kaynak": "Bazlar",
+        "hedef": "Turnusol Kağıdı",
+        "etiket": "mavi yapar"
+      }
+    ]
+  },
+  "kartlar": [
+    {
+      "ikon": "🍋",
+      "baslik": "Asitler",
+      "metin": "Ekşi tadı vardır ve turnusolu kırmızı yapar."
+    },
+    {
+      "ikon": "🧼",
+      "baslik": "Bazlar",
+      "metin": "Acı tadı vardır ve kayganlık hissi verir."
+    },
+    {
+      "ikon": "🔵",
+      "baslik": "Turnusol",
+      "metin": "Asit-baz ayrımı yapmak için kullanılır."
+    }
+  ],
+  "sesli_anlatim": "Selam! Bugün seninle asitleri ve bazları keşfedeceğiz. Hiç limonun tadına baktın mı? O ekşi tat aslında bir asidin habercisidir! Peki ya sabun? Elini yıkarken o kayganlık hissini fark ettin mi? İşte o da bir bazın özelliğidir. Merak etme, asit ve bazları ayırt etmek için tadına bakmana gerek yok, turnusol kağıdı senin en iyi dostun olacak. Hazırsan başlayalım mı?",
+  "hatirlatici": "Asit kırmızı, baz mavi; ayırt eder turnusol bizi!",
+  "terimler": [
+    {
+      "terim": "Asit",
+      "tanim": "Ekşi tadı olan ve turnusolu kırmızıya çeviren maddeler."
+    },
+    {
+      "terim": "Baz",
+      "tanim": "Acı tadı olan, kayganlık hissi veren ve turnusolu maviye çeviren maddeler."
+    },
+    {
+      "terim": "Turnusol",
+      "tanim": "Asit ve bazları belirlemek için kullanılan renk değiştiren kağıt."
+    }
+  ],
+  "neden": "Maddelerin kimyasal yapıları, onların tat, doku ve renk değiştirme gibi fiziksel davranışlarını belirler; bu yüzden asit ve baz ayrımı yapılır.",
   "node_id": "s08.fen.u04.k05",
   "uretim": "llm",
   "dogrulandi": false,
-  "model": "GPT-6",
-  "olusturma": "2026-12-19T16:45:38.743160+00:00",
+  "model": "gemma-4-31b-it",
+  "olusturma": "2026-12-20T05:25:29.542360+00:00",
   "ozet_kaynak": "YZ taslağı (kazanım: F.8.4.4.1)",
   "video": null
 }

@@ -1,44 +1,83 @@
 {
-  "ozet": "Kalıtsal materyaldeki kalıcı değişime mutasyon denir. DNA dizisinde bir bazın başka bir bazla değişmesi mutasyona örnektir.",
+  "ozet": "Mutasyon, bir canlının genetik yapısında meydana gelen ani ve kalıcı değişimlerdir. DNA dizilimindeki bu değişiklikler, hücre bölünmesi sırasında yeni hücrelere de aktarılabilir. Örneğin, bir bitkinin yaprak renginin beklenmedik şekilde değişmesi bir mutasyon örneği olabilir. Genellikle çevre faktörlerinin etkisiyle oluşur. Mutasyon denildiğinde sadece hastalıklar akla gelmemelidir; bazen canlıya yeni özellikler de kazandırabilir. Yaygın bir hata, mutasyonların her zaman zararlı olduğunu düşünmektir; oysa bazen evrimsel süreçte faydalı etkiler de yaratabilirler.",
   "sorular": [
     {
-      "soru": "Boşluğu hangi ifade tamamlar? DNA dizisinde bir bazın başka bir bazla değişmesi … örnektir.",
+      "soru": "Bir araştırmacı, güneş ışığına fazla maruz kalan bitkilerin DNA yapısında bazı değişiklikler gözlemlemiştir. Bu değişimler bitkinin çiçek rengini değiştirmiştir. Buna göre yapılan gözlemle ilgili aşağıdakilerden hangisi söylenebilir?",
       "secenekler": {
-        "a": "terlemeye",
-        "b": "mutasyona",
-        "c": "buharlaşmaya"
+        "a": "Çiçek rengindeki değişim bir mutasyondur.",
+        "b": "Bitki sadece beslenme eksikliği yaşamıştır.",
+        "c": "Güneş ışığı genetik yapıyı değiştirmez."
       },
-      "dogru": "b",
-      "median_time_s": 35,
-      "ipucu": "Önce verilen durumu incele. Konu: Mutasyon.",
+      "dogru": "a",
+      "median_time_s": 45,
+      "ipucu": "DNA yapısındaki ani değişimlere ne deniyordu?",
+      "aciklama": "DNA dizilimindeki ani değişimler mutasyon olarak adlandırılır ve bu durum fiziksel özelliklere yansıyabilir.",
       "id": "s08.fen.u02.k07.orta.1",
       "kaynak": "YZ taslağı (kazanım: F.8.2.3.1)",
       "zorluk": "orta"
     },
     {
-      "soru": "Hangi ifade doğrudur?",
+      "soru": "Aşağıdaki tablo, farklı canlı türlerinde gözlenen bazı özellik değişimlerini göstermektedir. Tabloya göre hangi canlıdaki değişim bir mutasyon örneği olarak değerlendirilebilir?",
       "secenekler": {
-        "a": "Kalıtsal materyaldeki kalıcı değişime mutasyon denir.",
-        "b": "Kalıtsal materyaldeki kalıcı değişime modifikasyon denir.",
-        "c": "Kalıtsal materyaldeki kalıcı değişime fotosentez denir."
+        "a": "A canlısı: Kan grubu değişimi",
+        "b": "B canlısı: Boy uzunluğu artışı",
+        "c": "C canlısı: Kanat yapısında farklılık"
       },
-      "dogru": "a",
-      "median_time_s": 30,
-      "ipucu": "Seçeneklerde değişen sözcüğe dikkat et.",
+      "dogru": "c",
+      "median_time_s": 55,
+      "ipucu": "Genetik yapıda kalıcı ve yapısal fark yaratan değişime odaklan.",
+      "aciklama": "Kanat yapısındaki yapısal değişim, genetik kodun değiştiğini gösteren kalıcı bir mutasyon belirtisidir.",
+      "gorsel": {
+        "tur": "tablo",
+        "baslik": "Canlı Özellik Değişimleri",
+        "basliklar": [
+          "Canlı Türü",
+          "Gözlenen Değişim",
+          "Değişim Türü"
+        ],
+        "satirlar": [
+          [
+            "A Türü",
+            "Beslenme Şekli",
+            "Geçici"
+          ],
+          [
+            "B Türü",
+            "Boy Uzunluğu",
+            "Çevresel"
+          ],
+          [
+            "C Türü",
+            "Kanat Yapısı",
+            "Kalıcı"
+          ]
+        ]
+      },
       "id": "s08.fen.u02.k07.orta.2",
       "kaynak": "YZ taslağı (kazanım: F.8.2.3.1)",
       "zorluk": "orta"
     },
     {
-      "soru": "Bu örnek en çok hangi başlıkla ilgilidir? DNA dizisinde bir bazın başka bir bazla değişmesi mutasyona örnektir.",
+      "soru": "Bir hücrede DNA zincirindeki baz sıralamasında bir hata meydana gelmiştir. Bu hatanın hücre bölünmesi sonrası oluşan yeni hücrelerde de görülme olasılığı nedir ve sebebi nedir?",
       "secenekler": {
-        "a": "Mutasyon",
-        "b": "Modifikasyon",
-        "c": "Biyoteknolojide etik"
+        "a": "Görülmez, çünkü mutasyon sadece eski hücrede kalır.",
+        "b": "Görülür, çünkü DNA yeni hücrelere kopyalanarak aktarılır.",
+        "c": "Sadece rastlantısal olarak görülür."
       },
-      "dogru": "a",
-      "median_time_s": 30,
-      "ipucu": "Örneğin hangi kavramı açıkladığını düşün.",
+      "dogru": "b",
+      "median_time_s": 60,
+      "ipucu": "Hücre bölünmesi sırasında DNA ne yapar?",
+      "aciklama": "DNA kendini eşleyerek yeni hücrelere aktardığı için mutasyonlar da yeni hücrelere geçer.",
+      "gorsel": {
+        "tur": "adimlar",
+        "baslik": "Mutasyonun Aktarılma Süreci",
+        "adimlar": [
+          "DNA diziliminde hata oluşur",
+          "DNA kendini eşler",
+          "Hata yeni DNA zincirine geçer",
+          "Hücre bölünür ve mutasyon aktarılır"
+        ]
+      },
       "id": "s08.fen.u02.k07.orta.3",
       "kaynak": "YZ taslağı (kazanım: F.8.2.3.1)",
       "zorluk": "orta"
@@ -46,39 +85,106 @@
   ],
   "kolay_sorular": [
     {
-      "soru": "Eksik sözü seç. Kalıtsal materyaldeki kalıcı değişime … denir.",
+      "soru": "DNA yapısında meydana gelen ani değişimlere ne ad verilir?",
       "secenekler": {
-        "a": "mutasyon",
-        "b": "fotosentez",
-        "c": "modifikasyon"
+        "a": "Adaptasyon",
+        "b": "Mutasyon",
+        "c": "Seleksiyon"
       },
-      "dogru": "a",
+      "dogru": "b",
       "median_time_s": 20,
-      "ipucu": "Özetteki ilk bilgiye bak.",
+      "ipucu": "Konumuzun anahtar kelimesi.",
+      "aciklama": "Genetik yapıda meydana gelen ani değişikliklerin bilimsel adı mutasyondur.",
       "id": "s08.fen.u02.k07.kolay.1",
       "kaynak": "YZ taslağı (kazanım: F.8.2.3.1)",
       "zorluk": "kolay"
     },
     {
-      "soru": "Hangi örnek özetteki bilgiye uygundur?",
+      "soru": "Aşağıdakilerden hangisi bir mutasyon sonucu oluşabilecek durumdur?",
       "secenekler": {
-        "a": "DNA dizisinde bir bazın başka bir bazla değişmesi mutasyona örnektir.",
-        "b": "DNA dizisinde bir bazın başka bir bazla değişmesi buharlaşmaya örnektir.",
-        "c": "DNA dizisinde bir bazın başka bir bazla değişmesi terlemeye örnektir."
+        "a": "Vücut sıcaklığının artması",
+        "b": "Göz renginin farklı olması",
+        "c": "Acıkma hissi"
       },
-      "dogru": "a",
-      "median_time_s": 20,
-      "ipucu": "Örnekteki sonucu hatırla.",
+      "dogru": "b",
+      "median_time_s": 25,
+      "ipucu": "Kalıtsal ve yapısal bir özellik seç.",
+      "aciklama": "Göz rengi genetik bir özelliktir ve mutasyonla değişebilir.",
       "id": "s08.fen.u02.k07.kolay.2",
       "kaynak": "YZ taslağı (kazanım: F.8.2.3.1)",
       "zorluk": "kolay"
     }
   ],
+  "kavram_haritasi": {
+    "dugumler": [
+      "Mutasyon",
+      "DNA Yapısı",
+      "Genetik Kod",
+      "Ani Değişim",
+      "Canlı Özellikleri"
+    ],
+    "baglar": [
+      {
+        "kaynak": "Mutasyon",
+        "hedef": "DNA Yapısı",
+        "etiket": "etkiler"
+      },
+      {
+        "kaynak": "Mutasyon",
+        "hedef": "Ani Değişim",
+        "etiket": "tanımı budur"
+      },
+      {
+        "kaynak": "DNA Yapısı",
+        "hedef": "Genetik Kod",
+        "etiket": "oluşturur"
+      },
+      {
+        "kaynak": "Mutasyon",
+        "hedef": "Canlı Özellikleri",
+        "etiket": "değiştirir"
+      }
+    ]
+  },
+  "kartlar": [
+    {
+      "ikon": "🧬",
+      "baslik": "Mutasyon Nedir?",
+      "metin": "DNA diziliminde meydana gelen ani ve kalıcı değişimlerdir."
+    },
+    {
+      "ikon": "☀️",
+      "baslik": "Nedenleri",
+      "metin": "Radyasyon, kimyasallar ve yüksek sıcaklık mutasyona yol açabilir."
+    },
+    {
+      "ikon": "🦋",
+      "baslik": "Sonuçları",
+      "metin": "Zararlı, yararlı veya etkisiz olabilir."
+    }
+  ],
+  "sesli_anlatim": "Merhaba! Bugün seninle DNA'nın küçük ama çok önemli bir sırrını keşfedeceğiz: Mutasyonlar. Düşünsene, vücudundaki hücrelerin içindeki o devasa bilgi kütüphanesinde, yani DNA'da bir harfin yanlış yazıldığını hayal et. İşte biz buna mutasyon diyoruz. Bu değişim bazen bir çiçeğin rengini bambaşka yapar, bazen de canlının yapısını değiştirir. Peki, sence mutasyonlar her zaman kötü müdür? Hayır, aslında bazen doğaya yepyeni ve harika özellikler de kazandırabilirler. Unutma, her değişim bir hata değil, bazen yeni bir başlangıçtır!",
+  "hatirlatici": "DNA'da harf değişti, genetik kod hep değişti!",
+  "terimler": [
+    {
+      "terim": "Mutasyon",
+      "tanim": "Genetik yapıda meydana gelen ani değişim."
+    },
+    {
+      "terim": "DNA",
+      "tanim": "Canlıların kalıtsal bilgilerini taşıyan molekül."
+    },
+    {
+      "terim": "Genetik Kod",
+      "tanim": "DNA üzerindeki kalıtsal bilgi dizilimi."
+    }
+  ],
+  "neden": "DNA'daki baz diziliminin değişmesi, hücrenin protein sentezleme talimatlarını bozar. Bu talimat değişikliği de canlının fiziksel özelliklerinde yeni ve farklı bir görünüm ortaya çıkmasına neden olur.",
   "node_id": "s08.fen.u02.k07",
   "uretim": "llm",
   "dogrulandi": false,
-  "model": "GPT-6",
-  "olusturma": "2026-12-19T16:45:38.709947+00:00",
+  "model": "gemma-4-31b-it",
+  "olusturma": "2026-12-20T05:19:12.824224+00:00",
   "ozet_kaynak": "YZ taslağı (kazanım: F.8.2.3.1)",
   "video": null
 }

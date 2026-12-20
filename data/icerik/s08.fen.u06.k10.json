@@ -1,44 +1,70 @@
 {
-  "ozet": "Kâğıt, metal ve camı türlerine göre ayırmak geri dönüşümü kolaylaştırır. Temiz bir cam kavanoz uygun toplama noktasında cam kutusuna bırakılır.",
+  "ozet": "Katı atıkların ayrıştırılması, çöplerin cam, kağıt, plastik ve metal gibi türlerine göre farklı kutulara toplanması işlemidir. Örneğin, bitmiş bir su şişesini plastik kutusuna, eski bir gazeteyi ise kağıt kutusuna atmak ayrıştırmadır. Bu işlem sayesinde maddeler kirlenmeden toplandığı için yeniden işlenmeleri çok daha kolay olur. Sık yapılan bir hata, yağlı bir pizza kutusunun kağıt geri dönüşümüne atılmasıdır; ancak kirli maddeler diğer temiz kağıtları da bozarak geri dönüşümü engeller. Doğru ayrıştırma, doğal kaynakların tükenmesini önleyerek dünyamızı korur. Bu sayede daha az enerji harcayarak yeni ürünler elde edebiliriz.",
   "sorular": [
     {
-      "soru": "Boşluğu hangi ifade tamamlar? Temiz bir cam kavanoz uygun toplama noktasında … kutusuna bırakılır.",
+      "soru": "Bir okulda geri dönüşüm kutuları konulmuş ancak öğrencilere ayrıştırma eğitimi verilmemiştir. Bir süre sonra kağıt kutusunda yemek artıkları ve ıslak mendiller olduğu görülmüştür. Bu durum geri dönüşüm sürecini nasıl etkiler?",
       "secenekler": {
-        "a": "tekstil",
-        "b": "kâğıt",
-        "c": "cam"
+        "a": "Sadece yemek artıkları ayıklanır, kağıtlar yine dönüştürülür.",
+        "b": "Islak ve kirli maddeler kağıtları kontamine ederek geri dönüşümü imkansız hale getirir.",
+        "c": "Yemek artıkları kağıdın kalitesini artırarak daha sağlam ürünler oluşmasını sağlar."
       },
-      "dogru": "c",
-      "median_time_s": 35,
-      "ipucu": "Önce verilen durumu incele. Konu: Atıkların ayrılması.",
+      "dogru": "b",
+      "median_time_s": 60,
+      "ipucu": "Kirli maddelerin temiz maddelerle karışmasına ne olur?",
+      "aciklama": "Geri dönüştürülebilir maddeler yabancı maddelerle kirlendiğinde (kontaminasyon), işleme süreçleri bozulur ve madde geri kazanılamaz.",
+      "gorsel": {
+        "tur": "adimlar",
+        "baslik": "Hatalı Ayrıştırma Süreci",
+        "adimlar": [
+          "Kağıt kutusuna yemek artığı atılması",
+          "Kağıtların ıslanması ve kirlenmesi",
+          "Geri dönüşüm fabrikasında reddedilme",
+          "Çöp depolama alanına gitme"
+        ]
+      },
       "id": "s08.fen.u06.k10.orta.1",
       "kaynak": "YZ taslağı (kazanım: F.8.6.4.3)",
       "zorluk": "orta"
     },
     {
-      "soru": "Hangi ifade doğrudur?",
+      "soru": "Aşağıdaki grafikte bir alüminyum kutunun üretiminde kullanılan enerji miktarları gösterilmiştir. Ayrıştırma işlemi yapılmaz ve yeni maden çıkarılırsa çevreye etkisi ne olur?",
       "secenekler": {
-        "a": "Kâğıt, metal ve camı türlerine göre ayırmak geri dönüşümü imkânsız kılar.",
-        "b": "Kâğıt, metal ve camı türlerine göre ayırmak geri dönüşümü gereksiz kılar.",
-        "c": "Kâğıt, metal ve camı türlerine göre ayırmak geri dönüşümü kolaylaştırır."
+        "a": "Enerji tasarrufu sağlanacağı için hava kirliliği azalır.",
+        "b": "Daha az enerji harcandığı için doğal kaynaklar korunur.",
+        "c": "Çok daha fazla enerji harcanacağı için karbon salınımı artar."
       },
       "dogru": "c",
-      "median_time_s": 30,
-      "ipucu": "Seçeneklerde değişen sözcüğe dikkat et.",
+      "median_time_s": 50,
+      "ipucu": "Sıfır hammadde ile geri dönüştürülmüş hammadde arasındaki enerji farkına bak.",
+      "aciklama": "Geri dönüştürülmüş metal kullanmak, maden çıkarmaya göre çok daha az enerji gerektirir; ayrıştırma olmazsa bu enerji avantajı kaybedilir.",
+      "gorsel": {
+        "tur": "cubuk",
+        "baslik": "Üretim Enerjisi Karşılaştırması",
+        "etiketler": [
+          "Sıfır Maden",
+          "Geri Dönüşüm"
+        ],
+        "degerler": [
+          100.0,
+          5.0
+        ],
+        "birim": "Enerji Birimi"
+      },
       "id": "s08.fen.u06.k10.orta.2",
       "kaynak": "YZ taslağı (kazanım: F.8.6.4.3)",
       "zorluk": "orta"
     },
     {
-      "soru": "Bu örnek en çok hangi başlıkla ilgilidir? Temiz bir cam kavanoz uygun toplama noktasında cam kutusuna bırakılır.",
+      "soru": "Belediyeler atık toplama araçlarında farklı bölmeler kullanmaktadır. Eğer tüm atıklar tek bir bölmede toplansaydı, geri dönüşüm tesislerindeki ayrıştırma makinelerinin performansı nasıl etkilenirdi?",
       "secenekler": {
-        "a": "Tasarruf projesi",
-        "b": "Elektriklenme çeşitleri",
-        "c": "Atıkların ayrılması"
+        "a": "Makineler daha hızlı çalışır çünkü tüm çöpler bir aradadır.",
+        "b": "Ayrıştırma yükü artar, hata payı yükselir ve maliyetler artar.",
+        "c": "Hiçbir değişiklik olmaz çünkü makineler her şeyi otomatik ayırır."
       },
-      "dogru": "c",
-      "median_time_s": 30,
-      "ipucu": "Örneğin hangi kavramı açıkladığını düşün.",
+      "dogru": "b",
+      "median_time_s": 60,
+      "ipucu": "Karışık bir yığınla düzenli bir yığını ayıklamak hangisi daha zordur?",
+      "aciklama": "Kaynakta ayrıştırma yapılmadığında, tesisteki makinelerin iş yükü artar ve kirlenmiş ürünlerin ayrılması zorlaşır.",
       "id": "s08.fen.u06.k10.orta.3",
       "kaynak": "YZ taslağı (kazanım: F.8.6.4.3)",
       "zorluk": "orta"
@@ -46,39 +72,111 @@
   ],
   "kolay_sorular": [
     {
-      "soru": "Eksik sözü seç. Kâğıt, metal ve camı türlerine göre ayırmak geri dönüşümü ….",
+      "soru": "Geri dönüşümün ilk ve en önemli adımı aşağıdakilerden hangisidir?",
       "secenekler": {
-        "a": "kolaylaştırır",
-        "b": "imkânsız kılar",
-        "c": "gereksiz kılar"
+        "a": "Atıkları yakmak",
+        "b": "Atıkları türlerine göre ayrıştırmak",
+        "c": "Atıkları toprağa gömmek"
       },
-      "dogru": "a",
-      "median_time_s": 20,
-      "ipucu": "Özetteki ilk bilgiye bak.",
+      "dogru": "b",
+      "median_time_s": 30,
+      "ipucu": "Sürecin en başında ne yapmalıyız?",
+      "aciklama": "Doğru geri dönüşüm için atıkların önce türlerine göre ayrılması gerekir.",
       "id": "s08.fen.u06.k10.kolay.1",
       "kaynak": "YZ taslağı (kazanım: F.8.6.4.3)",
       "zorluk": "kolay"
     },
     {
-      "soru": "Hangi örnek özetteki bilgiye uygundur?",
+      "soru": "Aşağıdakilerden hangisi geri dönüştürülebilir katı atıklardan biridir?",
       "secenekler": {
-        "a": "Temiz bir cam kavanoz uygun toplama noktasında tekstil kutusuna bırakılır.",
-        "b": "Temiz bir cam kavanoz uygun toplama noktasında cam kutusuna bırakılır.",
-        "c": "Temiz bir cam kavanoz uygun toplama noktasında kâğıt kutusuna bırakılır."
+        "a": "Cam şişe",
+        "b": "Yemek artığı",
+        "c": "Kullanılmış peçete"
       },
-      "dogru": "b",
+      "dogru": "a",
       "median_time_s": 20,
-      "ipucu": "Örnekteki sonucu hatırla.",
+      "ipucu": "Sert ve yeniden eritilebilen bir madde ara.",
+      "aciklama": "Cam, plastik, metal ve kağıt geri dönüştürülebilirken organik atıklar kompost olur.",
       "id": "s08.fen.u06.k10.kolay.2",
       "kaynak": "YZ taslağı (kazanım: F.8.6.4.3)",
       "zorluk": "kolay"
     }
   ],
+  "kavram_haritasi": {
+    "dugumler": [
+      "Katı Atıklar",
+      "Ayrıştırma",
+      "Geri Dönüşüm",
+      "Doğal Kaynaklar",
+      "Enerji Tasarrufu"
+    ],
+    "baglar": [
+      {
+        "kaynak": "Katı Atıklar",
+        "hedef": "Ayrıştırma",
+        "etiket": "gerektirir"
+      },
+      {
+        "kaynak": "Ayrıştırma",
+        "hedef": "Geri Dönüşüm",
+        "etiket": "olanak sağlar"
+      },
+      {
+        "kaynak": "Geri Dönüşüm",
+        "hedef": "Doğal Kaynaklar",
+        "etiket": "korur"
+      },
+      {
+        "kaynak": "Geri Dönüşüm",
+        "hedef": "Enerji Tasarrufu",
+        "etiket": "getirir"
+      }
+    ]
+  },
+  "kartlar": [
+    {
+      "ikon": "♻️",
+      "baslik": "Geri Dönüşüm",
+      "metin": "Atıkların işlenerek yeniden kullanılabilir hale getirilmesidir."
+    },
+    {
+      "ikon": "🗑️",
+      "baslik": "Ayrıştırma",
+      "metin": "Çöpleri türüne göre farklı kutulara ayırma işlemidir."
+    },
+    {
+      "ikon": "🌲",
+      "baslik": "Doğal Kaynaklar",
+      "metin": "Ağaçlar ve madenler gibi doğadan gelen zenginliklerdir."
+    },
+    {
+      "ikon": "⚡",
+      "baslik": "Enerji Tasarrufu",
+      "metin": "Dönüşüm sayesinde yeni üretimde daha az enerji harcanmasıdır."
+    }
+  ],
+  "sesli_anlatim": "Selam! Hiç düşündün mü, elindeki plastik şişeyi rastgele çöpe attığında ne oluyor? Eğer onu plastik kutusuna atarsan, o şişe belki ileride senin giyeceğin bir tişörte dönüşebilir! Peki, neden hepsini tek bir kutuya atmıyoruz? Çünkü karışmış çöpler kirlenir ve onları tekrar ayıklamak çok zordur. Sen de bugün evdeki çöpleri ayırarak doğaya bir iyilik yapmaya ne dersin?",
+  "hatirlatici": "Ayır atığı, kurtar doğayı; dönüştür dünyayı!",
+  "terimler": [
+    {
+      "terim": "Katı Atık",
+      "tanim": "Günlük yaşamda ortaya çıkan plastik, cam, kâğıt ve metal gibi maddeler."
+    },
+    {
+      "terim": "Kontaminasyon",
+      "tanim": "Geri dönüştürülebilir maddelerin kirli maddelerle karışarak kirlenmesi."
+    },
+    {
+      "terim": "Hammadde",
+      "tanim": "Bir ürünün üretiminde kullanılan temel madde."
+    }
+  ],
+  "neden": "Ayrıştırma yapılmadığında geri dönüştürülebilir maddeler kirlenir ve ekonomik değerini kaybeder. Bu durum daha fazla doğal kaynağın tüketilmesine ve üretim sırasında çok daha fazla enerji harcanmasına neden olur.",
   "node_id": "s08.fen.u06.k10",
   "uretim": "llm",
   "dogrulandi": false,
-  "model": "GPT-6",
-  "olusturma": "2026-12-19T16:45:38.782103+00:00",
+  "model": "gemma-4-31b-it",
+  "olusturma": "2026-12-20T05:34:38.799527+00:00",
   "ozet_kaynak": "YZ taslağı (kazanım: F.8.6.4.3)",
   "video": null
 }

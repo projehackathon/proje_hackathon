@@ -1,44 +1,65 @@
 {
-  "ozet": "Limon suyunun içerdiği sitrik asit ona asidik özellik verir. Karbonatın sudaki çözeltisi hafif bazik özellik gösterir.",
+  "ozet": "Asitler ve bazlar, günlük hayatta her an karşılaştığımız maddelerin kimyasal özelliklerini belirleyen iki temel gruptur. Asitler genellikle ekşi tadı olan ve suda çözündüğünde H+ iyonu veren maddelerdir; örneğin limon suyu bir asittir. Bazlar ise acı tada sahip olup, dokunulduğunda kayganlık hissi veren ve OH- iyonu veren maddelerdir; örneğin sabun bir bazdır. Sık yapılan bir hata, tüm sıvıların asit veya baz olduğunu düşünmektir; saf su gibi nötr maddeler de bulunur.",
   "sorular": [
     {
-      "soru": "Boşluğu hangi ifade tamamlar? Karbonatın sudaki çözeltisi hafif … özellik gösterir.",
+      "soru": "Bir aşçı, yemek yaparken tadına baktığı ürünün ekşi olduğunu fark ediyor. Bu ürünün kimyasal sınıfı aşağıdakilerden hangisi olabilir?",
       "secenekler": {
-        "a": "nötr",
-        "b": "bazik",
-        "c": "asidik"
+        "a": "Baz",
+        "b": "Asit",
+        "c": "Nötr"
       },
       "dogru": "b",
-      "median_time_s": 35,
-      "ipucu": "Önce verilen durumu incele. Konu: Günlük hayatta asit ve baz.",
+      "median_time_s": 45,
+      "ipucu": "Ekşi tat asitlerin karakteristik özelliğidir.",
+      "aciklama": "Limon, sirke gibi ekşi tat veren maddeler asit özelliğine sahiptir.",
       "id": "s08.fen.u04.k06.orta.1",
       "kaynak": "YZ taslağı (kazanım: F.8.4.4.2)",
       "zorluk": "orta"
     },
     {
-      "soru": "Hangi ifade doğrudur?",
+      "soru": "Aşağıdaki maddelerin temizlik özelliklerini inceleyelim:",
       "secenekler": {
-        "a": "Limon suyunun içerdiği sitrik asit ona asidik özellik verir.",
-        "b": "Limon suyunun içerdiği sitrik asit ona nötr özellik verir.",
-        "c": "Limon suyunun içerdiği sitrik asit ona bazik özellik verir."
+        "a": "Sabun ve deterjan bazdır",
+        "b": "Sirke ve limon asittir",
+        "c": "Her ikisi de doğrudur"
       },
-      "dogru": "a",
-      "median_time_s": 30,
-      "ipucu": "Seçeneklerde değişen sözcüğe dikkat et.",
+      "dogru": "c",
+      "median_time_s": 60,
+      "ipucu": "Hem temizlik maddelerini hem de gıda örneklerini düşün.",
+      "aciklama": "Sabun bazik, sirke ise asidiktir; her iki bilgi de doğrudur.",
+      "gorsel": {
+        "tur": "tablo",
+        "baslik": "Günlük Maddeler Listesi",
+        "basliklar": [
+          "Madde Adı",
+          "Karakteristik"
+        ],
+        "satirlar": [
+          [
+            "Sabun",
+            "Kaygan"
+          ],
+          [
+            "Limon",
+            "Ekşi"
+          ]
+        ]
+      },
       "id": "s08.fen.u04.k06.orta.2",
       "kaynak": "YZ taslağı (kazanım: F.8.4.4.2)",
       "zorluk": "orta"
     },
     {
-      "soru": "Bu örnek en çok hangi başlıkla ilgilidir? Karbonatın sudaki çözeltisi hafif bazik özellik gösterir.",
+      "soru": "Temizlik sırasında elimize bulaşan sabunlu suyun dokusu kaygan gelmektedir. Bu durum sabunun hangi sınıfa ait olduğunu kanıtlar?",
       "secenekler": {
-        "a": "Günlük hayatta asit ve baz",
-        "b": "Asit yağmuru",
-        "c": "Periyodik tablonun düzeni"
+        "a": "Asit olduğunu",
+        "b": "Baz olduğunu",
+        "c": "Nötr olduğunu"
       },
-      "dogru": "a",
-      "median_time_s": 30,
-      "ipucu": "Örneğin hangi kavramı açıkladığını düşün.",
+      "dogru": "b",
+      "median_time_s": 50,
+      "ipucu": "Kayganlık hissi bazlara özgü bir özelliktir.",
+      "aciklama": "Bazlar ele kayganlık hissi verir, bu yüzden sabun bir bazdır.",
       "id": "s08.fen.u04.k06.orta.3",
       "kaynak": "YZ taslağı (kazanım: F.8.4.4.2)",
       "zorluk": "orta"
@@ -46,39 +67,118 @@
   ],
   "kolay_sorular": [
     {
-      "soru": "Eksik sözü seç. Limon suyunun içerdiği sitrik asit ona … özellik verir.",
+      "soru": "Aşağıdakilerden hangisi tipik bir asit örneğidir?",
       "secenekler": {
-        "a": "nötr",
-        "b": "bazik",
-        "c": "asidik"
+        "a": "Limon",
+        "b": "Sabun",
+        "c": "Çamaşır Suyu"
       },
-      "dogru": "c",
+      "dogru": "a",
       "median_time_s": 20,
-      "ipucu": "Özetteki ilk bilgiye bak.",
+      "ipucu": "Ekşi olanı seç.",
+      "aciklama": "Limon asidik bir meyvedir.",
       "id": "s08.fen.u04.k06.kolay.1",
       "kaynak": "YZ taslağı (kazanım: F.8.4.4.2)",
       "zorluk": "kolay"
     },
     {
-      "soru": "Hangi örnek özetteki bilgiye uygundur?",
+      "soru": "Bazlar dokunulduğunda nasıl bir his bırakır?",
       "secenekler": {
-        "a": "Karbonatın sudaki çözeltisi hafif nötr özellik gösterir.",
-        "b": "Karbonatın sudaki çözeltisi hafif asidik özellik gösterir.",
-        "c": "Karbonatın sudaki çözeltisi hafif bazik özellik gösterir."
+        "a": "Acı",
+        "b": "Kaygan",
+        "c": "Sert"
       },
-      "dogru": "c",
-      "median_time_s": 20,
-      "ipucu": "Örnekteki sonucu hatırla.",
+      "dogru": "b",
+      "median_time_s": 15,
+      "ipucu": "Sabunu düşün.",
+      "aciklama": "Bazlar cilt üzerinde kaygan bir his oluşturur.",
       "id": "s08.fen.u04.k06.kolay.2",
       "kaynak": "YZ taslağı (kazanım: F.8.4.4.2)",
       "zorluk": "kolay"
     }
   ],
+  "kavram_haritasi": {
+    "dugumler": [
+      "Madde Sınıfları",
+      "Asit",
+      "Baz",
+      "Ekşi Tat",
+      "Kayganlık",
+      "Limon",
+      "Sabun"
+    ],
+    "baglar": [
+      {
+        "kaynak": "Madde Sınıfları",
+        "hedef": "Asit",
+        "etiket": "içerir"
+      },
+      {
+        "kaynak": "Madde Sınıfları",
+        "hedef": "Baz",
+        "etiket": "içerir"
+      },
+      {
+        "kaynak": "Asit",
+        "hedef": "Ekşi Tat",
+        "etiket": "sahiptir"
+      },
+      {
+        "kaynak": "Asit",
+        "hedef": "Limon",
+        "etiket": "örneğidir"
+      },
+      {
+        "kaynak": "Baz",
+        "hedef": "Kayganlık",
+        "etiket": "verir"
+      },
+      {
+        "kaynak": "Baz",
+        "hedef": "Sabun",
+        "etiket": "örneğidir"
+      }
+    ]
+  },
+  "kartlar": [
+    {
+      "ikon": "🍋",
+      "baslik": "Asit Dünyası",
+      "metin": "Ekşi tadı vardır ve H+ iyonu içerir."
+    },
+    {
+      "ikon": "🧼",
+      "baslik": "Baz Dünyası",
+      "metin": "Acı tadı ve kaygan yapısı vardır."
+    },
+    {
+      "ikon": "⚖️",
+      "baslik": "pH Dengesi",
+      "metin": "Maddeler asit, baz veya nötr olabilir."
+    }
+  ],
+  "sesli_anlatim": "Hey, farkında mısın? Mutfaktaki limon aslında küçük bir asit fabrikası gibi çalışıyor! Tadı ekşi geldiğinde onun bir asit olduğunu hemen anlayabilirsin. Peki ya banyodaki sabun? Elini yıkarken o kayganlığı hissettiğinde, işte o bir bazın imzasıdır. Sen de çevrendeki maddelere bakarken; tadı ekşiyse asit, dokusu kaygansa baz diyebilirsin. Çok kolay değil mi?",
+  "hatirlatici": "Ekşi ise asit, kaygan ise baz; bu ikisini bilmek çok basit!",
+  "terimler": [
+    {
+      "terim": "Asit",
+      "tanim": "Suda çözündüğünde H+ iyonu veren, ekşi tatlı maddeler."
+    },
+    {
+      "terim": "Baz",
+      "tanim": "Suda çözündüğünde OH- iyonu veren, kaygan yapılı maddeler."
+    },
+    {
+      "terim": "Nötr",
+      "tanim": "Ne asit ne de baz özelliği gösteren maddeler."
+    }
+  ],
+  "neden": "Maddelerin kimyasal yapısındaki iyonlar, onların tadını ve dokusunu belirleyerek günlük hayatta hangi maddeyle karşılaştığımızı anlamamızı sağlar.",
   "node_id": "s08.fen.u04.k06",
   "uretim": "llm",
   "dogrulandi": false,
-  "model": "GPT-6",
-  "olusturma": "2026-12-19T16:45:38.743876+00:00",
+  "model": "gemma-4-31b-it",
+  "olusturma": "2026-12-20T05:25:41.041128+00:00",
   "ozet_kaynak": "YZ taslağı (kazanım: F.8.4.4.2)",
   "video": null
 }

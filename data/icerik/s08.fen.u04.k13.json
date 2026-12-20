@@ -1,44 +1,75 @@
 {
-  "ozet": "Erime sıcaklığındaki aynı cins madde için gereken erime ısısı miktarı kütleyle artar. Erime sıcaklığındaki iki özdeş buz küpünü tamamen eritmek için tek küpe göre iki kat ısı gerekir.",
+  "ozet": "Maddelerin hal değiştirmesi için gereken ısı enerjisi, maddenin türüne ve kütlesine bağlı olarak farklılık gösterir. Örneğin, bir bardak suyu kaynatmak için gereken ısı ile bir tencere suyu kaynatmak için gereken ısı aynı değildir; çünkü kütle arttıkça gereken ısı da artar. Ayrıca, suyun buharlaşması için gereken enerji ile alkolün buharlaşması için gereken enerji de farklıdır, çünkü maddelerin cinsi farklıdır. Sık yapılan bir hata, tüm maddelerin aynı miktarda ısı verildiğinde aynı sürede hal değiştireceğini düşünmektir. Oysa kütle ve madde türü bu süreci doğrudan etkiler.",
   "sorular": [
     {
-      "soru": "Boşluğu hangi ifade tamamlar? Erime sıcaklığındaki iki özdeş buz küpünü tamamen eritmek için tek küpe göre … ısı gerekir.",
+      "soru": "Aşağıdaki tabloda iki farklı maddenin belirli bir miktar ısı verilerek hal değiştirme süreleri gösterilmiştir. Tabloya göre hangi çıkarım yapılabilir?",
       "secenekler": {
-        "a": "yarısı kadar",
-        "b": "iki kat",
-        "c": "aynı miktarda"
+        "a": "Maddelerin kütleleri aynıdır.",
+        "b": "Isı miktarı aynı olmasına rağmen madde türü süreyi etkilemektedir.",
+        "c": "Süre sadece kütleye bağlıdır."
       },
       "dogru": "b",
-      "median_time_s": 35,
-      "ipucu": "Önce verilen durumu incele. Konu: Hâl değişimi için gereken ısı.",
+      "median_time_s": 45,
+      "ipucu": "Tablodaki madde isimlerine ve süre farkına dikkat et.",
+      "aciklama": "Isı miktarı sabitken farklı maddelerin (A ve B) sürelerinin farklı olması, madde cinsinin etkisini gösterir.",
+      "gorsel": {
+        "tur": "tablo",
+        "baslik": "Hal Değişim Süreleri",
+        "basliklar": [
+          "Madde Türü",
+          "Süre (sn)"
+        ],
+        "satirlar": [
+          [
+            "Madde A",
+            "120"
+          ],
+          [
+            "Madde B",
+            "200"
+          ]
+        ]
+      },
       "id": "s08.fen.u04.k13.orta.1",
       "kaynak": "YZ taslağı (kazanım: F.8.4.5.2)",
       "zorluk": "orta"
     },
     {
-      "soru": "Hangi ifade doğrudur?",
+      "soru": "Bir laboratuvar ortamında 100 gram buz ile 200 gram buz aynı anda ısıtılmaya başlanıyor. Buzların tamamen erimesi için gereken ısı miktarları arasındaki ilişki nedir?",
       "secenekler": {
-        "a": "Erime sıcaklığındaki aynı cins madde için gereken erime ısısı miktarı kütleden bağımsızdır.",
-        "b": "Erime sıcaklığındaki aynı cins madde için gereken erime ısısı miktarı kütleyle artar.",
-        "c": "Erime sıcaklığındaki aynı cins madde için gereken erime ısısı miktarı kütleyle azalır."
+        "a": "200 gram buz, 100 gram buza göre daha az ısı gerektirir.",
+        "b": "Her iki buz kütlesi için de gereken ısı miktarı eşittir.",
+        "c": "200 gram buz, 100 gram buza göre daha fazla ısı gerektirir."
       },
-      "dogru": "b",
-      "median_time_s": 30,
-      "ipucu": "Seçeneklerde değişen sözcüğe dikkat et.",
+      "dogru": "c",
+      "median_time_s": 40,
+      "ipucu": "Kütle arttıkça ihtiyaç duyulan toplam enerji miktarını düşün.",
+      "aciklama": "Kütle arttıkça maddenin hal değiştirmesi için gereken toplam ısı enerjisi de doğru orantılı olarak artar.",
       "id": "s08.fen.u04.k13.orta.2",
       "kaynak": "YZ taslağı (kazanım: F.8.4.5.2)",
       "zorluk": "orta"
     },
     {
-      "soru": "Bu örnek en çok hangi başlıkla ilgilidir? Erime sıcaklığındaki iki özdeş buz küpünü tamamen eritmek için tek küpe göre iki kat ısı gerekir.",
+      "soru": "Aşağıdaki deney adımlarını inceleyelim:\n1. İki özdeş kap içerisine eşit miktarda su konulur.\n2. Kaplardan birine 50g, diğerine 100g su konulur.\n3. Her iki kaba da aynı ısı verilir.\nBu deneyin sonucunda hangi gözlem yapılmalıdır?",
       "secenekler": {
-        "a": "Buharlaşma ve soğuma",
-        "b": "Türkiye’de kimya sanayisi",
-        "c": "Hâl değişimi için gereken ısı"
+        "a": "100g su içeren kap daha hızlı ısınır.",
+        "b": "50g su içeren kap daha hızlı hal değiştirir.",
+        "c": "Her iki kap da aynı anda hal değiştirir."
       },
-      "dogru": "c",
-      "median_time_s": 30,
-      "ipucu": "Örneğin hangi kavramı açıkladığını düşün.",
+      "dogru": "b",
+      "median_time_s": 50,
+      "ipucu": "Daha az kütleyi ısıtmak daha mı kolaydır?",
+      "aciklama": "Kütlesi az olan madde, aynı ısı miktarı ile daha kısa sürede hal değiştirir.",
+      "gorsel": {
+        "tur": "adimlar",
+        "baslik": "Deney Süreci",
+        "adimlar": [
+          "Kapları hazırla",
+          "Farklı kütlelerde su ekle",
+          "Isı uygula",
+          "Süreleri ölç"
+        ]
+      },
       "id": "s08.fen.u04.k13.orta.3",
       "kaynak": "YZ taslağı (kazanım: F.8.4.5.2)",
       "zorluk": "orta"
@@ -46,39 +77,100 @@
   ],
   "kolay_sorular": [
     {
-      "soru": "Eksik sözü seç. Erime sıcaklığındaki aynı cins madde için gereken erime ısısı miktarı ….",
+      "soru": "Bir maddenin hal değiştirmesi için ısı verilmesi durumunda, kütle miktarı artarsa gereken ısı miktarı nasıl değişir?",
       "secenekler": {
-        "a": "kütleyle artar",
-        "b": "kütleyle azalır",
-        "c": "kütleden bağımsızdır"
+        "a": "Azalır",
+        "b": "Artar",
+        "c": "Değişmez"
       },
-      "dogru": "a",
+      "dogru": "b",
       "median_time_s": 20,
-      "ipucu": "Özetteki ilk bilgiye bak.",
+      "ipucu": "Daha çok maddeyi ısıtmak için ne gerekir?",
+      "aciklama": "Kütle ile gereken ısı miktarı doğru orantılıdır.",
       "id": "s08.fen.u04.k13.kolay.1",
       "kaynak": "YZ taslağı (kazanım: F.8.4.5.2)",
       "zorluk": "kolay"
     },
     {
-      "soru": "Hangi örnek özetteki bilgiye uygundur?",
+      "soru": "Aşağıdakilerden hangisi maddenin hal değişimini etkileyen faktörlerden biri değildir?",
       "secenekler": {
-        "a": "Erime sıcaklığındaki iki özdeş buz küpünü tamamen eritmek için tek küpe göre aynı miktarda ısı gerekir.",
-        "b": "Erime sıcaklığındaki iki özdeş buz küpünü tamamen eritmek için tek küpe göre iki kat ısı gerekir.",
-        "c": "Erime sıcaklığındaki iki özdeş buz küpünü tamamen eritmek için tek küpe göre yarısı kadar ısı gerekir."
+        "a": "Maddenin cinsi",
+        "b": "Maddenin kütlesi",
+        "c": "Maddenin rengi"
       },
-      "dogru": "b",
-      "median_time_s": 20,
-      "ipucu": "Örnekteki sonucu hatırla.",
+      "dogru": "c",
+      "median_time_s": 15,
+      "ipucu": "Renk, ısı enerjisiyle ilgili bir özellik midir?",
+      "aciklama": "Maddenin rengi, hal değişimi için gereken enerji miktarını etkilemez.",
       "id": "s08.fen.u04.k13.kolay.2",
       "kaynak": "YZ taslağı (kazanım: F.8.4.5.2)",
       "zorluk": "kolay"
     }
   ],
+  "kavram_haritasi": {
+    "dugumler": [
+      "Hal Değişimi",
+      "Isı Miktarı",
+      "Madde Cinsi",
+      "Kütle"
+    ],
+    "baglar": [
+      {
+        "kaynak": "Hal Değişimi",
+        "hedef": "Isı Miktarı",
+        "etiket": "gerektirir"
+      },
+      {
+        "kaynak": "Isı Miktarı",
+        "hedef": "Madde Cinsi",
+        "etiket": "bağlıdır"
+      },
+      {
+        "kaynak": "Isı Miktarı",
+        "hedef": "Kütle",
+        "etiket": "bağlıdır"
+      }
+    ]
+  },
+  "kartlar": [
+    {
+      "ikon": "⚖️",
+      "baslik": "Kütle Etkisi",
+      "metin": "Kütle artarsa, hal değişimi için gereken ısı da artar."
+    },
+    {
+      "ikon": "🧪",
+      "baslik": "Madde Cinsi",
+      "metin": "Her maddenin hal değiştirmesi için gereken enerji farklıdır."
+    },
+    {
+      "ikon": "🔥",
+      "baslik": "Isı İhtiyacı",
+      "metin": "Isı, maddenin fiziksel halini değiştirmek için kullanılır."
+    }
+  ],
+  "sesli_anlatim": "Selam! Hiç düşündün mü, neden bir bardak suyu ısıtmak çok kısa sürerken, kocaman bir kazandaki suyu ısıtmak saatler alıyor? İşte bu konunun sırrı kütlede saklı! Kütle yani madde miktarı ne kadar çoksa, o maddeyi ısıtmak için o kadar çok enerjiye ihtiyacın olur. Bir de işin içinde maddenin cinsi var; mesela suyun erimesiyle alkolün buharlaşması aynı hızda olmaz. Yani bir şeyi ısıtırken hem ne kadar çok olduğu hem de ne olduğu çok önemli! Sence kütle artsaydı süre ne olurdu? Evet, kesinlikle uzardı!",
+  "hatirlatici": "Kütle artarsa ısı artar, madde değişirse süre değişir!",
+  "terimler": [
+    {
+      "terim": "Kütle",
+      "tanim": "Bir maddenin değişmeyen madde miktarı."
+    },
+    {
+      "terim": "Hal Değişimi",
+      "tanim": "Maddenin fiziksel halinin (katı, sıvı, gaz) değişmesi."
+    },
+    {
+      "terim": "Isı",
+      "tanim": "Sıcaklık farkından dolayı transfer edilen enerji."
+    }
+  ],
+  "neden": "Maddenin kütlesi arttıkça, tüm molekülleri hareket ettirmek için daha fazla enerji gerekir. Madde cinsi değiştiğinde ise moleküller arasındaki bağların gücü değiştiği için gereken ısı miktarı da farklılaşır.",
   "node_id": "s08.fen.u04.k13",
   "uretim": "llm",
   "dogrulandi": false,
-  "model": "GPT-6",
-  "olusturma": "2026-12-19T16:45:38.754080+00:00",
+  "model": "gemma-4-31b-it",
+  "olusturma": "2026-12-20T05:29:07.191028+00:00",
   "ozet_kaynak": "YZ taslağı (kazanım: F.8.4.5.2)",
   "video": null
 }

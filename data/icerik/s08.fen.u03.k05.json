@@ -1,44 +1,78 @@
 {
-  "ozet": "Aynı ağırlığı geniş alana yaymak zemine uygulanan basıncı azaltır. Yumuşak karda daha az batmak isteyen kişi geniş tabanlı ayakkabı seçer.",
+  "ozet": "Katı basıncı, bir katı cismin temas ettiği yüzeye uyguladığı dik kuvvettir. Basınç, uygulanan kuvvetin yüzey alanına bölünmesiyle hesaplanır. Örneğin, kar ayakkabıları yüzey alanını artırarak basıncı düşürür ve batmayı önler. Bıçakların ağzının keskin olması ise alanı küçültüp basıncı artırarak daha kolay kesmesini sağlar. Sık yapılan bir hata, basıncı sadece ağırlıkla karıştırmaktır; oysa yüzey alanı sonucu doğrudan etkiler. Bu nedenle aynı ağırlıktaki bir cismin ince uçlu hali daha fazla basınç uygular. Bu prensip günlük hayatta birçok teknolojik aletin tasarımında kullanılır.",
   "sorular": [
     {
-      "soru": "Boşluğu hangi ifade tamamlar? Yumuşak karda daha az batmak isteyen kişi … ayakkabı seçer.",
+      "soru": "Elif, aynı ağırlıktaki üç farklı bloğu (A, B, C) masaya koyuyor. Blokların masayla temas eden yüzey alanları tabloda verilmiştir. Buna göre hangi blok masaya en fazla basınç uygular?",
       "secenekler": {
-        "a": "sivri tabanlı",
-        "b": "geniş tabanlı",
-        "c": "dar topuklu"
+        "a": "A bloğu",
+        "b": "B bloğu",
+        "c": "C bloğu"
       },
-      "dogru": "b",
-      "median_time_s": 35,
-      "ipucu": "Önce verilen durumu incele. Konu: Kar ayakkabısı.",
+      "dogru": "a",
+      "median_time_s": 60,
+      "ipucu": "Ağırlıklar aynıyken yüzey alanı ile basınç arasındaki ilişkiyi düşün.",
+      "aciklama": "Kuvvetler eşit olduğunda, yüzey alanı en küçük olan A bloğu zemine en yüksek basıncı uygular.",
+      "gorsel": {
+        "tur": "tablo",
+        "baslik": "Blokların Yüzey Alanları",
+        "basliklar": [
+          "Blok Adı",
+          "Yüzey Alanı (cm²)"
+        ],
+        "satirlar": [
+          [
+            "A",
+            "10"
+          ],
+          [
+            "B",
+            "20"
+          ],
+          [
+            "C",
+            "30"
+          ]
+        ]
+      },
       "id": "s08.fen.u03.k05.orta.1",
       "kaynak": "YZ taslağı (kazanım: F.8.3.1.3)",
       "zorluk": "orta"
     },
     {
-      "soru": "Hangi ifade doğrudur?",
+      "soru": "Bir çivinin duvara çakılma süreci inceleniyor. Süreçteki adımlar şöyledir: 1. Çivinin ucuna kuvvet uygulanır. 2. Sivri uç nedeniyle küçük bir alanla temas kurulur. 3. Yüksek basınç oluşur ve çivi duvara girer. Bu süreçte çivinin duvara kolayca girmesini sağlayan temel faktör nedir?",
       "secenekler": {
-        "a": "Aynı ağırlığı geniş alana yaymak zemine uygulanan basıncı artırır.",
-        "b": "Aynı ağırlığı geniş alana yaymak zemine uygulanan basıncı değiştirmez.",
-        "c": "Aynı ağırlığı geniş alana yaymak zemine uygulanan basıncı azaltır."
+        "a": "Kuvvetin yönünün değişmesi",
+        "b": "Temas yüzeyinin çok küçük olması",
+        "c": "Çivinin toplam uzunluğunun fazla olması"
       },
-      "dogru": "c",
-      "median_time_s": 30,
-      "ipucu": "Seçeneklerde değişen sözcüğe dikkat et.",
+      "dogru": "b",
+      "median_time_s": 70,
+      "ipucu": "Basıncı artırmak için alanı nasıl değiştirmeliyiz?",
+      "aciklama": "Sivri uç yüzey alanını minimuma indirerek, uygulanan kuvvetin çok daha yüksek bir basınç oluşturmasını sağlar.",
+      "gorsel": {
+        "tur": "adimlar",
+        "baslik": "Çivileme Süreci",
+        "adimlar": [
+          "Uca kuvvet uygulanması",
+          "Küçük alanla temas",
+          "Yüksek basınçla giriş"
+        ]
+      },
       "id": "s08.fen.u03.k05.orta.2",
       "kaynak": "YZ taslağı (kazanım: F.8.3.1.3)",
       "zorluk": "orta"
     },
     {
-      "soru": "Bu örnek en çok hangi başlıkla ilgilidir? Yumuşak karda daha az batmak isteyen kişi geniş tabanlı ayakkabı seçer.",
+      "soru": "Kar üzerinde yürürken batan bir kişinin, ayaklarının altına geniş tahtalar koyarak batmamayı başardığı gözlemlenmiştir. Bu durumun bilimsel açıklaması aşağıdakilerden hangisidir?",
       "secenekler": {
-        "a": "Atmosfer basıncı",
-        "b": "Yükselti ve basınç",
-        "c": "Kar ayakkabısı"
+        "a": "Tahtalar kişinin toplam ağırlığını azalttığı için",
+        "b": "Yüzey alanı artırılarak birim yüzeye düşen basınç azaltıldığı için",
+        "c": "Tahtalar kar ile ayak arasındaki sürtünmeyi artırdığı için"
       },
-      "dogru": "c",
-      "median_time_s": 30,
-      "ipucu": "Örneğin hangi kavramı açıkladığını düşün.",
+      "dogru": "b",
+      "median_time_s": 60,
+      "ipucu": "Geniş tabanlı yüzeyler basıncı nasıl etkiler?",
+      "aciklama": "Geniş tahtalar temas yüzeyini artırır, böylece ağırlık daha geniş bir alana yayılır ve basınç düşer.",
       "id": "s08.fen.u03.k05.orta.3",
       "kaynak": "YZ taslağı (kazanım: F.8.3.1.3)",
       "zorluk": "orta"
@@ -46,39 +80,106 @@
   ],
   "kolay_sorular": [
     {
-      "soru": "Eksik sözü seç. Aynı ağırlığı geniş alana yaymak zemine uygulanan basıncı ….",
+      "soru": "Aşağıdakilerden hangisi katı basıncını artırmak için yapılan bir uygulamadır?",
       "secenekler": {
-        "a": "artırır",
-        "b": "değiştirmez",
-        "c": "azaltır"
+        "a": "Kar ayakkabısı kullanmak",
+        "b": "Çivinin ucunu sivritmek",
+        "c": "Geniş tabanlı ayakkabı giymek"
       },
-      "dogru": "c",
-      "median_time_s": 20,
-      "ipucu": "Özetteki ilk bilgiye bak.",
+      "dogru": "b",
+      "median_time_s": 30,
+      "ipucu": "Basıncı artırmak için yüzey alanını küçültmelisin.",
+      "aciklama": "Çivinin ucunun sivri olması yüzey alanını azaltarak basıncı artırır.",
       "id": "s08.fen.u03.k05.kolay.1",
       "kaynak": "YZ taslağı (kazanım: F.8.3.1.3)",
       "zorluk": "kolay"
     },
     {
-      "soru": "Hangi örnek özetteki bilgiye uygundur?",
+      "soru": "Katı basıncı hangi değişkenlere bağlı olarak değişir?",
       "secenekler": {
-        "a": "Yumuşak karda daha az batmak isteyen kişi geniş tabanlı ayakkabı seçer.",
-        "b": "Yumuşak karda daha az batmak isteyen kişi dar topuklu ayakkabı seçer.",
-        "c": "Yumuşak karda daha az batmak isteyen kişi sivri tabanlı ayakkabı seçer."
+        "a": "Sadece uygulanan kuvvete",
+        "b": "Sadece yüzey alanına",
+        "c": "Hem uygulanan kuvvete hem de yüzey alanına"
       },
-      "dogru": "a",
-      "median_time_s": 20,
-      "ipucu": "Örnekteki sonucu hatırla.",
+      "dogru": "c",
+      "median_time_s": 30,
+      "ipucu": "Basınç formülünü (Kuvvet/Alan) hatırla.",
+      "aciklama": "Katı basıncı, uygulanan dik kuvvet arttıkça artar, yüzey alanı arttıkça azalır.",
       "id": "s08.fen.u03.k05.kolay.2",
       "kaynak": "YZ taslağı (kazanım: F.8.3.1.3)",
       "zorluk": "kolay"
     }
   ],
+  "kavram_haritasi": {
+    "dugumler": [
+      "Katı Basıncı",
+      "Kuvvet",
+      "Yüzey Alanı",
+      "Basınç Artışı",
+      "Basınç Azalışı"
+    ],
+    "baglar": [
+      {
+        "kaynak": "Katı Basıncı",
+        "hedef": "Kuvvet",
+        "etiket": "etkilenir"
+      },
+      {
+        "kaynak": "Katı Basıncı",
+        "hedef": "Yüzey Alanı",
+        "etiket": "etkilenir"
+      },
+      {
+        "kaynak": "Kuvvet",
+        "hedef": "Basınç Artışı",
+        "etiket": "artarsa"
+      },
+      {
+        "kaynak": "Yüzey Alanı",
+        "hedef": "Basınç Azalışı",
+        "etiket": "artarsa"
+      }
+    ]
+  },
+  "kartlar": [
+    {
+      "ikon": "❄️",
+      "baslik": "Kar Ayakkabısı",
+      "metin": "Geniş alan, düşük basınç, karla batmayı önler."
+    },
+    {
+      "ikon": "🔪",
+      "baslik": "Keskin Bıçak",
+      "metin": "Küçük alan, yüksek basınç, kolayca kesme sağlar."
+    },
+    {
+      "ikon": "📌",
+      "baslik": "Sivri Çivi",
+      "metin": "Sivri uç, yüksek basınç, yüzeye kolayca saplanır."
+    }
+  ],
+  "sesli_anlatim": "Selam! Bugün katı basıncını keşfedelim. Sence neden kumsalda ince topuklu ayakkabılarla yürümek çok zordur? Çünkü tüm ağırlığın çok küçük bir noktaya biner ve basınç artar, böylece kuma batarsın. Eğer geniş tabanlı bir terlik giyersen, ağırlığın yayılır ve basınç azalır. Yani alanı küçültürsen basıncı artırırsın, alanı büyütürsen basıncı azaltırsın. Çok basit, değil mi?",
+  "hatirlatici": "Alan artarsa basınç düşer, alan azalırsa basınç yükselir!",
+  "terimler": [
+    {
+      "terim": "Katı Basıncı",
+      "tanim": "Katıların ağırlıkları nedeniyle temas ettikleri yüzeye yaptıkları dik baskı."
+    },
+    {
+      "terim": "Yüzey Alanı",
+      "tanim": "Cismin zeminle temas eden kısmının büyüklüğü."
+    },
+    {
+      "terim": "Kuvvet",
+      "tanim": "Katılarda basıncı oluşturan, genellikle cismin ağırlığına eşit olan etki."
+    }
+  ],
+  "neden": "Kuvvet sabitken yüzey alanı küçüldüğünde, kuvvet daha dar bir bölgeye odaklandığı için basınç artar. Alan büyüdüğünde ise kuvvet yayıldığı için basınç azalır.",
   "node_id": "s08.fen.u03.k05",
   "uretim": "llm",
   "dogrulandi": false,
-  "model": "GPT-6",
-  "olusturma": "2026-12-19T16:45:38.728816+00:00",
+  "model": "gemma-4-31b-it",
+  "olusturma": "2026-12-20T05:22:30.596241+00:00",
   "ozet_kaynak": "YZ taslağı (kazanım: F.8.3.1.3)",
   "video": null
 }

@@ -1,44 +1,74 @@
 {
-  "ozet": "Canlı sistemlerden yararlanarak ürün geliştiren alan biyoteknolojidir. Genetik mühendisliği bazı biyoteknoloji çalışmalarına kalıtsal bilgi üzerine uzmanlık sunar.",
+  "ozet": "Genetik mühendisliği, canlıların DNA yapısı üzerinde doğrudan değişiklikler yapmayı amaçlayan bilim dalıdır. Biyoteknoloji ise bu genetik bilgileri kullanarak insanlık yararına yeni ürünler geliştirme sürecidir. Örneğin, bir bakterinin DNA'sına insan insülini geni eklenmesi genetik mühendisliği çalışmasıdır; bu genin kullanılarak ilaç üretilmesi ise biyoteknolojidir. Sık yapılan bir hata, genetik mühendisliğini sadece canlıyı değiştirmek, biyoteknolojiyi ise sadece ilaç yapmak sanmaktır; oysa bunlar birbirini tamamlayan süreçlerdir.",
   "sorular": [
     {
-      "soru": "Boşluğu hangi ifade tamamlar? Genetik mühendisliği bazı biyoteknoloji çalışmalarına … üzerine uzmanlık sunar.",
+      "soru": "Bir tarım laboratuvarında, soğuğa daha dayanıklı olması için mısır bitkisinin gen dizilimi değiştiriliyor ve ardından bu mısır bitkisinden daha besleyici bir mısır yağı elde ediliyor. Bu süreçteki aşamalarla ilgili aşağıdakilerden hangisi doğrudur?",
       "secenekler": {
-        "a": "hava basıncı",
-        "b": "kalıtsal bilgi",
-        "c": "gezegen hareketleri"
+        "a": "Gen dizilimi değişikliği biyoteknoloji, yeni yağ üretimi genetik mühendisliğidir.",
+        "b": "Gen dizilimi değişikliği genetik mühendisliği, yeni yağ üretimi biyoteknolojidir.",
+        "c": "Her iki işlem de sadece genetik mühendisliği kapsamına girer."
       },
       "dogru": "b",
-      "median_time_s": 35,
-      "ipucu": "Önce verilen durumu incele. Konu: Biyoteknoloji.",
+      "median_time_s": 55,
+      "ipucu": "DNA üzerinde yapılan işlem mühendislik, sonuçtan ürün elde etmek teknolojidir.",
+      "aciklama": "DNA yapısına müdahale etmek genetik mühendisliğinin, bu bilgiyle yeni bir ürün üretmek ise biyoteknolojinin alanıdır.",
       "id": "s08.fen.u02.k11.orta.1",
       "kaynak": "YZ taslağı (kazanım: F.8.2.5.1)",
       "zorluk": "orta"
     },
     {
-      "soru": "Hangi ifade doğrudur?",
+      "soru": "Aşağıdaki tabloda genetik mühendisliği ve biyoteknoloji çalışmalarına ait bazı örnekler verilmiştir.",
       "secenekler": {
-        "a": "Canlı sistemlerden yararlanarak ürün geliştiren alan astronomidir.",
-        "b": "Canlı sistemlerden yararlanarak ürün geliştiren alan klimatolojidir.",
-        "c": "Canlı sistemlerden yararlanarak ürün geliştiren alan biyoteknolojidir."
+        "a": "Sadece genetik mühendisliği",
+        "b": "Sadece biyoteknoloji",
+        "c": "Her ikisi de"
       },
       "dogru": "c",
-      "median_time_s": 30,
-      "ipucu": "Seçeneklerde değişen sözcüğe dikkat et.",
+      "median_time_s": 45,
+      "ipucu": "Tabloyu dikkatli incele; birinde gen aktarımı diğerinde ürün elde etme var.",
+      "aciklama": "Gen aktarımı mühendislik, bu aktarımla elde edilen ürünün kullanımı teknolojidir.",
+      "gorsel": {
+        "tur": "tablo",
+        "baslik": "Uygulama Örnekleri",
+        "basliklar": [
+          "Uygulama",
+          "İşlem Türü"
+        ],
+        "satirlar": [
+          [
+            "Gen aktarımı",
+            "Mühendislik"
+          ],
+          [
+            "İlaç üretimi",
+            "Teknoloji"
+          ]
+        ]
+      },
       "id": "s08.fen.u02.k11.orta.2",
       "kaynak": "YZ taslağı (kazanım: F.8.2.5.1)",
       "zorluk": "orta"
     },
     {
-      "soru": "Bu örnek en çok hangi başlıkla ilgilidir? Genetik mühendisliği bazı biyoteknoloji çalışmalarına kalıtsal bilgi üzerine uzmanlık sunar.",
+      "soru": "Genetik mühendisliği ile biyoteknoloji arasındaki ilişkiyi en iyi hangi süreç açıklar?",
       "secenekler": {
-        "a": "Modifikasyon",
-        "b": "Genetik ve çevresel değişim",
-        "c": "Biyoteknoloji"
+        "a": "Biyoteknoloji, genetik mühendisliğinin kullandığı araçları sağlayan bir laboratuvar ortamıdır.",
+        "b": "Genetik mühendisliği, biyoteknolojinin temelinde yer alan genetik bilgi üzerinde değişiklik yapar.",
+        "c": "Genetik mühendisliği ve biyoteknoloji birbirinden tamamen bağımsız iki farklı bilim dalıdır."
       },
-      "dogru": "c",
-      "median_time_s": 30,
-      "ipucu": "Örneğin hangi kavramı açıkladığını düşün.",
+      "dogru": "b",
+      "median_time_s": 50,
+      "ipucu": "Biri diğerinin temelini oluşturur.",
+      "aciklama": "Genetik mühendisliği DNA'yı değiştirir, biyoteknoloji bu değişikliği kullanarak faydalı sonuçlar üretir.",
+      "gorsel": {
+        "tur": "adimlar",
+        "baslik": "Süreç Akışı",
+        "adimlar": [
+          "Genin tespiti",
+          "Genin değiştirilmesi (Mühendislik)",
+          "Yeni ürün elde edilmesi (Teknoloji)"
+        ]
+      },
       "id": "s08.fen.u02.k11.orta.3",
       "kaynak": "YZ taslağı (kazanım: F.8.2.5.1)",
       "zorluk": "orta"
@@ -46,39 +76,106 @@
   ],
   "kolay_sorular": [
     {
-      "soru": "Eksik sözü seç. Canlı sistemlerden yararlanarak ürün geliştiren alan ….",
+      "soru": "Canlıların DNA yapısını doğrudan değiştiren bilim dalı aşağıdakilerden hangisidir?",
       "secenekler": {
-        "a": "astronomidir",
-        "b": "biyoteknolojidir",
-        "c": "klimatolojidir"
+        "a": "Genetik mühendisliği",
+        "b": "Astronomi",
+        "c": "Jeoloji"
       },
-      "dogru": "b",
+      "dogru": "a",
       "median_time_s": 20,
-      "ipucu": "Özetteki ilk bilgiye bak.",
+      "ipucu": "DNA kelimesine odaklan.",
+      "aciklama": "DNA üzerinde değişiklik yapan dal genetik mühendisliğidir.",
       "id": "s08.fen.u02.k11.kolay.1",
       "kaynak": "YZ taslağı (kazanım: F.8.2.5.1)",
       "zorluk": "kolay"
     },
     {
-      "soru": "Hangi örnek özetteki bilgiye uygundur?",
+      "soru": "Genetik mühendisliği sayesinde elde edilen bilgilerle yeni ürünler (ilaç, gıda vb.) üretilmesine ne denir?",
       "secenekler": {
-        "a": "Genetik mühendisliği bazı biyoteknoloji çalışmalarına kalıtsal bilgi üzerine uzmanlık sunar.",
-        "b": "Genetik mühendisliği bazı biyoteknoloji çalışmalarına gezegen hareketleri üzerine uzmanlık sunar.",
-        "c": "Genetik mühendisliği bazı biyoteknoloji çalışmalarına hava basıncı üzerine uzmanlık sunar."
+        "a": "Biyoloji",
+        "b": "Biyoteknoloji",
+        "c": "Fizik"
       },
-      "dogru": "a",
+      "dogru": "b",
       "median_time_s": 20,
-      "ipucu": "Örnekteki sonucu hatırla.",
+      "ipucu": "Biyo- (canlı) ve Teknoloji (ürün) kelimelerini birleştir.",
+      "aciklama": "Genetik bilgiyi kullanarak yararlı ürünler üretme sürecine biyoteknoloji denir.",
       "id": "s08.fen.u02.k11.kolay.2",
       "kaynak": "YZ taslağı (kazanım: F.8.2.5.1)",
       "zorluk": "kolay"
     }
   ],
+  "kavram_haritasi": {
+    "dugumler": [
+      "Genetik Mühendisliği",
+      "DNA Yapısı",
+      "Biyoteknoloji",
+      "Yeni Ürünler",
+      "Gen Aktarımı"
+    ],
+    "baglar": [
+      {
+        "kaynak": "Genetik Mühendisliği",
+        "hedef": "DNA Yapısı",
+        "etiket": "değiştirir"
+      },
+      {
+        "kaynak": "Genetik Mühendisliği",
+        "hedef": "Gen Aktarımı",
+        "etiket": "yapar"
+      },
+      {
+        "kaynak": "Gen Aktarımı",
+        "hedef": "Biyoteknoloji",
+        "etiket": "besler"
+      },
+      {
+        "kaynak": "Biyoteknoloji",
+        "hedef": "Yeni Ürünler",
+        "etiket": "üretir"
+      }
+    ]
+  },
+  "kartlar": [
+    {
+      "ikon": "🧬",
+      "baslik": "Genetik Mühendisliği",
+      "metin": "DNA yapısını doğrudan değiştiren bilim dalıdır."
+    },
+    {
+      "ikon": "🧪",
+      "baslik": "Biyoteknoloji",
+      "metin": "Genetik bilgilerle faydalı ürünler üretme sürecidir."
+    },
+    {
+      "ikon": "🌽",
+      "baslik": "Uygulama",
+      "metin": "Dayanıklı mısır üretimi her iki alanın birleşimidir."
+    }
+  ],
+  "sesli_anlatim": "Merhaba! Bugün DNA dünyasında harika bir yolculuğa çıkıyoruz. Hiç düşündün mü, bir bakteriye nasıl insülin ürettirebiliyoruz? İşte burada genetik mühendisliği ve biyoteknoloji devreye giriyor. Genetik mühendisliği, DNA'nın o gizemli şifresini değiştiren bir cerrah gibidir. Biyoteknoloji ise bu değişikliği kullanarak sana ilaç veya daha sağlıklı gıdalar hazırlayan bir mutfaktır. Yani mühendislik şifreyi değiştirir, teknoloji ise o şifreden bir ürün ortaya çıkarır. Hazırsan, bu süreci pekiştirmek için sorularımıza geçelim!",
+  "hatirlatici": "Genle değiştir, teknolojiyle ürün elde et!",
+  "terimler": [
+    {
+      "terim": "Genetik Mühendisliği",
+      "tanim": "Canlıların genetik materyali üzerinde değişiklik yapma bilimi."
+    },
+    {
+      "terim": "Biyoteknoloji",
+      "tanim": "Genetik bilgilerin kullanarak biyolojik sistemlerden ürün elde etme."
+    },
+    {
+      "terim": "Gen Aktarımı",
+      "tanim": "Bir canlıdan alınan genin başka bir canlıya aktarılması."
+    }
+  ],
+  "neden": "Genetik mühendisliği DNA'yı değiştirerek yeni özellikler kazandırır; biyoteknoloji ise bu yeni özelliklere sahip canlılardan insanlık için faydalı ürünler üretir.",
   "node_id": "s08.fen.u02.k11",
   "uretim": "llm",
   "dogrulandi": false,
-  "model": "GPT-6",
-  "olusturma": "2026-12-19T16:45:38.718107+00:00",
+  "model": "gemma-4-31b-it",
+  "olusturma": "2026-12-20T05:21:39.266608+00:00",
   "ozet_kaynak": "YZ taslağı (kazanım: F.8.2.5.1)",
   "video": null
 }

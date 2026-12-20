@@ -1,44 +1,88 @@
 {
-  "ozet": "Işığın etkisini araştırırken yalnızca ışık şiddeti değiştirilir. Diğer koşullar aynıysa bir su bitkisinin fotosentez hızını karşılaştırmak için bir dakikada çıkan oksijen miktarı ölçülebilir.",
+  "ozet": "Fotosentez, bitkilerin güneş ışığını kullanarak besin ve oksijen üretme sürecidir. Bu sürecin hızı; ışık şiddeti, ışığın rengi, karbondioksit miktarı ve sıcaklık gibi çevresel faktörlere bağlı olarak değişir. Örneğin, bir bitkiyi daha karanlık bir odaya koyarsan fotosentez hızı azalacaktır. Yaygın bir yanlış, ışık şiddeti sonsuza kadar artarsa fotosentezin de sonsuza kadar artacağını düşünmektir; oysa bir noktadan sonra hız sabitlenir.",
   "sorular": [
     {
-      "soru": "Boşluğu hangi ifade tamamlar? Diğer koşullar aynıysa bir su bitkisinin fotosentez hızını karşılaştırmak için … ölçülebilir.",
+      "soru": "Bir araştırmacı, farklı sıcaklıklarda aynı ışık ve karbondioksit miktarıyla bitki büyümesini gözlemlemiştir. Deney sonuçlarına göre fotosentez hızı 25°C'de en yüksek, 5°C ve 50°C'de ise düşük çıkmıştır. Buna göre fotosentez hızı ile sıcaklık arasındaki ilişki için hangisi söylenebilir?",
       "secenekler": {
-        "a": "masanın boyu",
-        "b": "bir dakikada çıkan oksijen miktarı",
-        "c": "kabın rengi"
+        "a": "Sıcaklık arttıkça hız her zaman artar.",
+        "b": "Sıcaklık belirli bir noktaya kadar hızı artırır, sonra düşürür.",
+        "c": "Sıcaklığın fotosentez hızı üzerinde bir etkisi yoktur."
       },
       "dogru": "b",
-      "median_time_s": 35,
-      "ipucu": "Önce verilen durumu incele. Konu: Fotosentez hızının ölçülmesi.",
+      "median_time_s": 55,
+      "ipucu": "Sıcaklığın çok düşük veya çok yüksek olması bitkiyi etkiler.",
+      "aciklama": "Enzimlerin çalışması için uygun bir sıcaklık aralığı gereklidir; aşırı sıcaklık veya soğukluk hızı düşürür.",
+      "gorsel": {
+        "tur": "cubuk",
+        "baslik": "Sıcaklığa Bağlı Fotosentez Hızı",
+        "etiketler": [
+          "5 Derece",
+          "25 Derece",
+          "50 Derece"
+        ],
+        "degerler": [
+          20.0,
+          100.0,
+          30.0
+        ],
+        "birim": "Hız Birimi"
+      },
       "id": "s08.fen.u06.k03.orta.1",
       "kaynak": "YZ taslağı (kazanım: F.8.6.2.2)",
       "zorluk": "orta"
     },
     {
-      "soru": "Hangi ifade doğrudur?",
+      "soru": "Aşağıdaki tabloda bir bitki hücresindeki fotosentez hızı verileri verilmiştir. Tabloya göre hangi faktörün değiştirilmesi fotosentez hızını en çok artırır?",
       "secenekler": {
-        "a": "Işığın etkisini araştırırken yalnızca ışık şiddeti değiştirilir.",
-        "b": "Işığın etkisini araştırırken yalnızca su miktarı değiştirilir.",
-        "c": "Işığın etkisini araştırırken yalnızca toprak türü değiştirilir."
+        "a": "Karbondioksit miktarını artırmak",
+        "b": "Işık şiddetini artırmak",
+        "c": "Sıcaklığı artırmak"
       },
       "dogru": "a",
-      "median_time_s": 30,
-      "ipucu": "Seçeneklerde değişen sözcüğe dikkat et.",
+      "median_time_s": 50,
+      "ipucu": "Tablodaki değişim miktarlarına bakmalısın.",
+      "aciklama": "Karbondioksit artışı, hızı en büyük farkla yukarı taşımaktadır.",
+      "gorsel": {
+        "tur": "tablo",
+        "baslik": "Deney Sonuçları",
+        "basliklar": [
+          "Faktör",
+          "Değişim",
+          "Hız Farkı"
+        ],
+        "satirlar": [
+          [
+            "Işık",
+            "Azaltıldı",
+            "10"
+          ],
+          [
+            "CO2",
+            "Artırıldı",
+            "40"
+          ],
+          [
+            "Isı",
+            "Artırıldı",
+            "15"
+          ]
+        ]
+      },
       "id": "s08.fen.u06.k03.orta.2",
       "kaynak": "YZ taslağı (kazanım: F.8.6.2.2)",
       "zorluk": "orta"
     },
     {
-      "soru": "Bu örnek en çok hangi başlıkla ilgilidir? Diğer koşullar aynıysa bir su bitkisinin fotosentez hızını karşılaştırmak için bir dakikada çıkan oksijen miktarı ölçülebilir.",
+      "soru": "Bir sera içerisinde bitkilerin daha hızlı büyümesi istenmektedir. Sera içindeki ışık miktarı ve karbondioksit seviyesi zaten yeterli düzeydedir. Bu durumda fotosentez hızını artırmak için aşağıdakilerden hangisi yapılmalıdır?",
       "secenekler": {
-        "a": "İklim değişikliği",
-        "b": "Fotosentez hızının ölçülmesi",
-        "c": "Madde döngülerinin önemi"
+        "a": "Sıcaklık kontrol edilerek uygun seviyeye getirilmelidir.",
+        "b": "Bitkiler daha karanlık bir yere taşınmalıdır.",
+        "c": "Karbondioksit miktarı azaltılmalıdır."
       },
-      "dogru": "b",
-      "median_time_s": 30,
-      "ipucu": "Örneğin hangi kavramı açıkladığını düşün.",
+      "dogru": "a",
+      "median_time_s": 45,
+      "ipucu": "Diğer faktörler tamamsa, geriye hangi temel faktör kaldı?",
+      "aciklama": "Işık ve CO2 yeterliyse, sıcaklık hızın belirlenmesinde kritik bir sonraki faktördür.",
       "id": "s08.fen.u06.k03.orta.3",
       "kaynak": "YZ taslağı (kazanım: F.8.6.2.2)",
       "zorluk": "orta"
@@ -46,39 +90,106 @@
   ],
   "kolay_sorular": [
     {
-      "soru": "Eksik sözü seç. Işığın etkisini araştırırken yalnızca … değiştirilir.",
+      "soru": "Fotosentez hızını doğrudan etkileyen faktörlerden biri aşağıdakilerden hangisidir?",
       "secenekler": {
-        "a": "toprak türü",
-        "b": "ışık şiddeti",
-        "c": "su miktarı"
+        "a": "Işık şiddeti",
+        "b": "Toprak rengi",
+        "c": "Bitki boyu"
       },
-      "dogru": "b",
+      "dogru": "a",
       "median_time_s": 20,
-      "ipucu": "Özetteki ilk bilgiye bak.",
+      "ipucu": "Güneş ışığına odaklan.",
+      "aciklama": "Işık, fotosentezin gerçekleşmesi için gerekli olan temel enerji kaynağıdır.",
       "id": "s08.fen.u06.k03.kolay.1",
       "kaynak": "YZ taslağı (kazanım: F.8.6.2.2)",
       "zorluk": "kolay"
     },
     {
-      "soru": "Hangi örnek özetteki bilgiye uygundur?",
+      "soru": "Bitkiler fotosentez yaparken hangi gazı kullanarak besin üretirler?",
       "secenekler": {
-        "a": "Diğer koşullar aynıysa bir su bitkisinin fotosentez hızını karşılaştırmak için kabın rengi ölçülebilir.",
-        "b": "Diğer koşullar aynıysa bir su bitkisinin fotosentez hızını karşılaştırmak için masanın boyu ölçülebilir.",
-        "c": "Diğer koşullar aynıysa bir su bitkisinin fotosentez hızını karşılaştırmak için bir dakikada çıkan oksijen miktarı ölçülebilir."
+        "a": "Oksijen",
+        "b": "Karbondioksit",
+        "c": "Azot"
       },
-      "dogru": "c",
+      "dogru": "b",
       "median_time_s": 20,
-      "ipucu": "Örnekteki sonucu hatırla.",
+      "ipucu": "Havadan aldıkları gazı düşün.",
+      "aciklama": "Fotosentez reaksiyonlarında karbondioksit, besin üretimi için kullanılır.",
       "id": "s08.fen.u06.k03.kolay.2",
       "kaynak": "YZ taslağı (kazanım: F.8.6.2.2)",
       "zorluk": "kolay"
     }
   ],
+  "kavram_haritasi": {
+    "dugumler": [
+      "Fotosentez Hızı",
+      "Işık Şiddeti",
+      "Karbondioksit",
+      "Sıcaklık",
+      "Işık Rengi"
+    ],
+    "baglar": [
+      {
+        "kaynak": "Fotosentez Hızı",
+        "hedef": "Işık Şiddeti",
+        "etiket": "etkilenir"
+      },
+      {
+        "kaynak": "Fotosentez Hızı",
+        "hedef": "Karbondioksit",
+        "etiket": "etkilenir"
+      },
+      {
+        "kaynak": "Fotosentez Hızı",
+        "hedef": "Sıcaklık",
+        "etiket": "etkilenir"
+      },
+      {
+        "kaynak": "Fotosentez Hızı",
+        "hedef": "Işık Rengi",
+        "etiket": "etkilenir"
+      }
+    ]
+  },
+  "kartlar": [
+    {
+      "ikon": "☀️",
+      "baslik": "Işık Gücü",
+      "metin": "Işık şiddeti arttıkça fotosentez hızı belirli bir noktaya kadar artar."
+    },
+    {
+      "ikon": "🌡️",
+      "baslik": "Sıcaklık",
+      "metin": "En uygun sıcaklıkta fotosentez en yüksek hızda gerçekleşir."
+    },
+    {
+      "ikon": "☁️",
+      "baslik": "Karbondioksit",
+      "metin": "CO2 miktarı arttıkça besin üretimi hızlanır."
+    }
+  ],
+  "sesli_anlatim": "Selam! Bugün bitkilerin mutfağına, yani fotosenteze yakından bakıyoruz. Hiç düşündün mü, bitkiler neden güneşli ve sıcak yerleri daha çok sever? Çünkü ışık, karbondioksit ve sıcaklık arttıkça onlar daha hızlı yemek pişirirler! Peki, sence bir bitkiye çok fazla ışık vermek onu sonsuza kadar daha hızlı mı yapar? Hayır, bir noktadan sonra bitki 'tamam, bu kadar yeter' der ve hız sabit kalır. Unutma, denge çok önemli!",
+  "hatirlatici": "Işık, ısı ve CO2; arttıkça hızlanır bitki!",
+  "terimler": [
+    {
+      "terim": "Fotosentez",
+      "tanim": "Bitkilerin ışık enerjisini kullanarak besin üretmesi."
+    },
+    {
+      "terim": "Işık Şiddeti",
+      "tanim": "Birim yüzeye düşen ışık miktarı."
+    },
+    {
+      "terim": "Karbondioksit",
+      "tanim": "Fotosentezde ham madde olarak kullanılan gaz."
+    }
+  ],
+  "neden": "Işık, karbondioksit ve sıcaklık gibi faktörler bitkinin gerekli ham maddeleri ve enerjiyi ne kadar hızlı kullanacağını belirler.",
   "node_id": "s08.fen.u06.k03",
   "uretim": "llm",
   "dogrulandi": false,
-  "model": "GPT-6",
-  "olusturma": "2026-12-19T16:45:38.769180+00:00",
+  "model": "gemma-4-31b-it",
+  "olusturma": "2026-12-20T05:32:56.045070+00:00",
   "ozet_kaynak": "YZ taslağı (kazanım: F.8.6.2.2)",
   "video": null
 }

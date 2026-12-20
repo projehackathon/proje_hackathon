@@ -1,44 +1,90 @@
 {
-  "ozet": "Basınç, dik kuvvetin temas alanına oranıdır. Alan sabitken kuvvet iki katına çıkarsa basınç iki katına çıkar. Bir bloğun 12 N ağırlığı 3 m² alana eşit yayılırsa basınç 4 Pa olur.",
+  "ozet": "Katı basıncı, bir katı cismin yüzeyine uyguladığı dik kuvvetin, temas ettiği yüzey alanına oranıdır. Örneğin, karlı bir yolda yürürken karın içine batmamak için geniş tabanlı botlar tercih ederiz; çünkü geniş taban kuvveti yayarak basıncı azaltır. Birçok öğrenci basınç ile kuvveti karıştırır; oysa kuvvet artarsa basınç artar, ancak yüzey alanı artarsa basınç azalır. Yani basıncı etkileyen iki temel değişken vardır: Uygulanan kuvvet ve temas edilen yüzey alanı.",
   "sorular": [
     {
-      "soru": "Boşluğu hangi ifade tamamlar? Bir bloğun 12 N ağırlığı 3 m² alana eşit yayılırsa basınç … olur.",
+      "soru": "Bir kutu, aynı yükseklikteki iki farklı zemine yerleştiriliyor. Kutunun taban alanı A zemini için 10 cm², B zemini için 20 cm²'dir. Kutunun ağırlığı değişmediğine göre, basınç durumları hakkında ne söylenebilir?",
       "secenekler": {
-        "a": "9 Pa",
-        "b": "36 Pa",
-        "c": "4 Pa"
+        "a": "A zemininde basınç, B zeminindekinin iki katıdır.",
+        "b": "B zemininde basınç, A zeminindekinin iki katıdır.",
+        "c": "Her iki zeminde de basınçlar eşittir."
       },
-      "dogru": "c",
-      "median_time_s": 35,
-      "ipucu": "Önce verilen durumu incele. Konu: Katı basıncını karşılaştırma.",
+      "dogru": "a",
+      "median_time_s": 50,
+      "ipucu": "Yüzey alanı küçüldükçe basıncın nasıl değiştiğini hatırla.",
+      "aciklama": "Kuvvet sabitken yüzey alanı azaldığı için A zeminindeki basınç daha büyüktür.",
+      "gorsel": {
+        "tur": "tablo",
+        "baslik": "Zemin Karşılaştırması",
+        "basliklar": [
+          "Zemin Tipi",
+          "Yüzey Alanı",
+          "Basınç Durumu"
+        ],
+        "satirlar": [
+          [
+            "A Zemini",
+            "10 cm²",
+            "Yüksek"
+          ],
+          [
+            "B Zemini",
+            "20 cm²",
+            "Düşük"
+          ]
+        ]
+      },
       "id": "s08.fen.u03.k04.orta.1",
       "kaynak": "YZ taslağı (kazanım: F.8.3.1.1)",
       "zorluk": "orta"
     },
     {
-      "soru": "Hangi ifade doğrudur?",
+      "soru": "Aşağıdaki tabloda bir bloğun farklı yüzey alanlarıyla yaptığı basınç değerleri verilmiştir. Tabloya göre bloğun ağırlığı ile ilgili çıkarım nedir?",
       "secenekler": {
-        "a": "Basınç, dik kuvvetin temas alanına oranıdır. Alan sabitken kuvvet iki katına çıkarsa basınç değişmez.",
-        "b": "Basınç, dik kuvvetin temas alanına oranıdır. Alan sabitken kuvvet iki katına çıkarsa basınç iki katına çıkar.",
-        "c": "Basınç, dik kuvvetin temas alanına oranıdır. Alan sabitken kuvvet iki katına çıkarsa basınç yarıya iner."
+        "a": "Blok büyütülmüştür.",
+        "b": "Blok sabit tutulmuştur.",
+        "c": "Blok ağırlaştırılmıştır."
       },
       "dogru": "b",
-      "median_time_s": 30,
-      "ipucu": "Seçeneklerde değişen sözcüğe dikkat et.",
+      "median_time_s": 60,
+      "ipucu": "Alan arttıkça basınç azalmış, bu da kuvvetin sabit olduğunu gösterir.",
+      "aciklama": "Alan ile basınç ters orantılı olduğu için ağırlık (kuvvet) sabit kalmıştır.",
+      "gorsel": {
+        "tur": "tablo",
+        "baslik": "Basınç ve Alan Verileri",
+        "basliklar": [
+          "Alan (cm²)",
+          "Basınç (Pa)"
+        ],
+        "satirlar": [
+          [
+            "5",
+            "100"
+          ],
+          [
+            "10",
+            "50"
+          ],
+          [
+            "20",
+            "25"
+          ]
+        ]
+      },
       "id": "s08.fen.u03.k04.orta.2",
       "kaynak": "YZ taslağı (kazanım: F.8.3.1.1)",
       "zorluk": "orta"
     },
     {
-      "soru": "Bu örnek en çok hangi başlıkla ilgilidir? Bir bloğun 12 N ağırlığı 3 m² alana eşit yayılırsa basınç 4 Pa olur.",
+      "soru": "Bir kamyonun tekerlek sayısı artırıldığında, kamyonun zemine uyguladığı basıncın azalmasının temel sebebi nedir?",
       "secenekler": {
-        "a": "Temas alanı",
-        "b": "Katı basıncını karşılaştırma",
-        "c": "Geleceğin biyoteknolojisi"
+        "a": "Toplam ağırlığın azalması",
+        "b": "Yüzey alanının artması",
+        "c": "Kuvvetin azalması"
       },
       "dogru": "b",
-      "median_time_s": 30,
-      "ipucu": "Örneğin hangi kavramı açıkladığını düşün.",
+      "median_time_s": 45,
+      "ipucu": "Tekerlek sayısının zemine temas eden kısmını düşün.",
+      "aciklama": "Tekerlek sayısı arttıkça toplam temas yüzey alanı büyür, bu da basıncı düşürür.",
       "id": "s08.fen.u03.k04.orta.3",
       "kaynak": "YZ taslağı (kazanım: F.8.3.1.1)",
       "zorluk": "orta"
@@ -46,39 +92,106 @@
   ],
   "kolay_sorular": [
     {
-      "soru": "Eksik sözü seç. Basınç, dik kuvvetin temas alanına oranıdır. Alan sabitken kuvvet iki katına çıkarsa basınç ….",
+      "soru": "Katı basıncı artırmak için aşağıdakilerden hangisi yapılmalıdır?",
       "secenekler": {
-        "a": "değişmez",
-        "b": "iki katına çıkar",
-        "c": "yarıya iner"
+        "a": "Yüzey alanını büyütmek",
+        "b": "Kuvveti azaltmak",
+        "c": "Yüzey alanını küçültmek"
       },
-      "dogru": "b",
+      "dogru": "c",
       "median_time_s": 20,
-      "ipucu": "Özetteki ilk bilgiye bak.",
+      "ipucu": "Basıncı artırmak için alanı nasıl daraltabilirsin?",
+      "aciklama": "Yüzey alanı küçüldüğünde, aynı kuvvet daha küçük bir alana bindiği için basınç artar.",
       "id": "s08.fen.u03.k04.kolay.1",
       "kaynak": "YZ taslağı (kazanım: F.8.3.1.1)",
       "zorluk": "kolay"
     },
     {
-      "soru": "Hangi örnek özetteki bilgiye uygundur?",
+      "soru": "Aşağıdakilerden hangisi katı basıncını etkileyen faktörlerden biri değildir?",
       "secenekler": {
-        "a": "Bir bloğun 12 N ağırlığı 3 m² alana eşit yayılırsa basınç 9 Pa olur.",
-        "b": "Bir bloğun 12 N ağırlığı 3 m² alana eşit yayılırsa basınç 4 Pa olur.",
-        "c": "Bir bloğun 12 N ağırlığı 3 m² alana eşit yayılırsa basınç 36 Pa olur."
+        "a": "Yüzey alanı",
+        "b": "Sıvı derinliği",
+        "c": "Uygulanan kuvvet"
       },
       "dogru": "b",
-      "median_time_s": 20,
-      "ipucu": "Örnekteki sonucu hatırla.",
+      "median_time_s": 15,
+      "ipucu": "Biz şu an sadece katılar konusunu işliyoruz.",
+      "aciklama": "Sıvı derinliği sıvı basıncı ile ilgilidir, katı basıncı ile değil.",
       "id": "s08.fen.u03.k04.kolay.2",
       "kaynak": "YZ taslağı (kazanım: F.8.3.1.1)",
       "zorluk": "kolay"
     }
   ],
+  "kavram_haritasi": {
+    "dugumler": [
+      "Katı Basıncı",
+      "Kuvvet",
+      "Yüzey Alanı",
+      "Doğru Orantı",
+      "Ters Orantı"
+    ],
+    "baglar": [
+      {
+        "kaynak": "Katı Basıncı",
+        "hedef": "Kuvvet",
+        "etiket": "etkilenir"
+      },
+      {
+        "kaynak": "Katı Basıncı",
+        "hedef": "Yüzey Alanı",
+        "etiket": "etkilenir"
+      },
+      {
+        "kaynak": "Kuvvet",
+        "hedef": "Doğru Orantı",
+        "etiket": "ilişkilidir"
+      },
+      {
+        "kaynak": "Yüzey Alanı",
+        "hedef": "Ters Orantı",
+        "etiket": "ilişkilidir"
+      }
+    ]
+  },
+  "kartlar": [
+    {
+      "ikon": "⚖️",
+      "baslik": "Kuvvet",
+      "metin": "Basınçla doğru orantılıdır; kuvvet artarsa basınç da artar."
+    },
+    {
+      "ikon": "📐",
+      "baslik": "Yüzey Alanı",
+      "metin": "Basınçla ters orantılıdır; alan artarsa basınç azalır."
+    },
+    {
+      "ikon": "📍",
+      "baslik": "Basınç",
+      "metin": "Birim yüzeye düşen dik kuvvettir."
+    }
+  ],
+  "sesli_anlatim": "Selam! Bugün seninle katıların basıncını keşfedeceğiz. Hiç düşündün mü, neden kar üzerinde yürürken geniş tabanlı ayakkabılar giyeriz? Çünkü yüzey alanını artırarak basıncı azaltırız ve batmayız! Peki, bir cismi daha sert bastırırsan ne olur? Tabii ki basınç artar! Yani basınç hem kuvvetle hem de alanla oynanan bir oyun gibidir. Hazırsan başlayalım mı?",
+  "hatirlatici": "Kuvvet artarsa basınç coşar, alan artarsa basınç durur!",
+  "terimler": [
+    {
+      "terim": "Basınç",
+      "tanim": "Birim yüzeye etki eden dik kuvvettir."
+    },
+    {
+      "terim": "Yüzey Alanı",
+      "tanim": "Bir cismin diğer nesneyle temas eden dış kısmıdır."
+    },
+    {
+      "terim": "Kuvvet",
+      "tanim": "Bir cismi iten veya çeken etkidir."
+    }
+  ],
+  "neden": "Bir cismin ağırlığı (kuvvet) arttıkça zemine daha çok yük biner, bu da basıncı artırır. Ancak bu ağırlık daha geniş bir alana yayılırsa, birim yüzeye düşen yük azalacağı için basınç düşer.",
   "node_id": "s08.fen.u03.k04",
   "uretim": "llm",
   "dogrulandi": false,
-  "model": "GPT-6",
-  "olusturma": "2026-12-19T16:45:38.726005+00:00",
+  "model": "gemma-4-31b-it",
+  "olusturma": "2026-12-20T05:21:00.052135+00:00",
   "ozet_kaynak": "YZ taslağı (kazanım: F.8.3.1.1)",
   "video": null
 }

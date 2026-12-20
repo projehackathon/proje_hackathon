@@ -1,44 +1,87 @@
 {
-  "ozet": "Kükürt ve azot oksitleri havadaki suyla tepkimelere girerek asit yağmuruna yol açabilir. Fabrikalarda uygun baca gazı arıtımı bu gazların atmosfere salınmasını azaltır.",
+  "ozet": "Asit yağmurları, atmosferdeki kirletici gazların su buharıyla birleşerek yağışlarla yere inmesidir. Örneğin, fabrikaların bacasından çıkan kükürt dioksit gazı gökyüzündeki bulutlarla etkileşime girerek asitli yağmurlar oluşturabilir. Birçok kişi sadece araç egzozlarının buna sebep olduğunu düşünür ancak sanayi tesisleri ve enerji santralleri çok daha büyük bir etkiye sahiptir. Bu yağmurları önlemek için temiz enerji kaynaklarını kullanmalı ve fabrika filtrelerini düzenli çalıştırmalıyız.",
   "sorular": [
     {
-      "soru": "Boşluğu hangi ifade tamamlar? Fabrikalarda uygun baca gazı arıtımı bu gazların atmosfere salınmasını ….",
+      "soru": "Bir şehirde son yıllarda tarihi binaların yüzeylerinin aşındığı ve göllerdeki balık ölümlerinin arttığı gözlemlenmiştir. Bu durumun asit yağmurlarıyla ilişkisi düşünüldüğünde, bu sorunu azaltmak için hangisi en etkili çözüm olur?",
       "secenekler": {
-        "a": "artırır",
-        "b": "hiç etkilemez",
-        "c": "azaltır"
+        "a": "Daha fazla kömür yakarak enerji üretmek",
+        "b": "Sanayi tesislerinde filtre kullanımını artırmak",
+        "c": "Şehir merkezine daha fazla araç trafiği eklemek"
       },
-      "dogru": "c",
-      "median_time_s": 35,
-      "ipucu": "Önce verilen durumu incele. Konu: Asit yağmuru.",
+      "dogru": "b",
+      "median_time_s": 60,
+      "ipucu": "Kirletici gazların atmosfere karışmasını engellemeliyiz.",
+      "aciklama": "Filtreler, asit yağmurlarına neden olan kükürt ve azot oksitlerin bacadan çıkışını engeller.",
+      "gorsel": {
+        "tur": "tablo",
+        "baslik": "Fabrika Emisyon Kontrolü",
+        "basliklar": [
+          "Yöntem",
+          "Etki Düzeyi"
+        ],
+        "satirlar": [
+          [
+            "Filtre Kullanımı",
+            "Yüksek"
+          ],
+          [
+            "Kömür Yakımı",
+            "Düşük"
+          ],
+          [
+            "Doğal Gaz Kullanımı",
+            "Orta"
+          ]
+        ]
+      },
       "id": "s08.fen.u04.k11.orta.1",
       "kaynak": "YZ taslağı (kazanım: F.8.4.4.7)",
       "zorluk": "orta"
     },
     {
-      "soru": "Hangi ifade doğrudur?",
+      "soru": "Aşağıdaki tabloda iki farklı bölgedeki hava kirletici miktarları verilmiştir. Bu verilere göre asit yağmuru riskini azaltmak için hangi bölgedeki enerji üretim yöntemi değiştirilmelidir?",
       "secenekler": {
-        "a": "Kükürt ve azot oksitleri havadaki suyla tepkimelere girerek depreme yol açabilir.",
-        "b": "Kükürt ve azot oksitleri havadaki suyla tepkimelere girerek asit yağmuruna yol açabilir.",
-        "c": "Kükürt ve azot oksitleri havadaki suyla tepkimelere girerek gelgite yol açabilir."
+        "a": "A Bölgesi",
+        "b": "B Bölgesi",
+        "c": "Her iki bölge de"
       },
-      "dogru": "b",
-      "median_time_s": 30,
-      "ipucu": "Seçeneklerde değişen sözcüğe dikkat et.",
+      "dogru": "a",
+      "median_time_s": 50,
+      "ipucu": "Hangi bölgede daha fazla kirletici gaz var?",
+      "aciklama": "A bölgesindeki kükürt dioksit miktarı daha yüksek olduğu için asit yağmuru riski de daha fazladır.",
+      "gorsel": {
+        "tur": "tablo",
+        "baslik": "Bölgesel Gaz Miktarları",
+        "basliklar": [
+          "Bölge",
+          "Kükürt Dioksit (ppm)"
+        ],
+        "satirlar": [
+          [
+            "A Bölgesi",
+            "45"
+          ],
+          [
+            "B Bölgesi",
+            "12"
+          ]
+        ]
+      },
       "id": "s08.fen.u04.k11.orta.2",
       "kaynak": "YZ taslağı (kazanım: F.8.4.4.7)",
       "zorluk": "orta"
     },
     {
-      "soru": "Bu örnek en çok hangi başlıkla ilgilidir? Fabrikalarda uygun baca gazı arıtımı bu gazların atmosfere salınmasını azaltır.",
+      "soru": "Güneş ve rüzgar enerjisi gibi yenilenebilir enerji kaynaklarına geçiş yapılması asit yağmurlarını nasıl etkiler?",
       "secenekler": {
-        "a": "Asit yağmuru",
-        "b": "Asitlerin yüzeylere etkisi",
-        "c": "pH ölçeği"
+        "a": "Asit yağmurlarını artırır",
+        "b": "Asit yağmurlarını önlemeye yardımcı olur",
+        "c": "Yağış miktarını değiştirir"
       },
-      "dogru": "a",
-      "median_time_s": 30,
-      "ipucu": "Örneğin hangi kavramı açıkladığını düşün.",
+      "dogru": "b",
+      "median_time_s": 40,
+      "ipucu": "Bu enerji kaynakları yakıt yakarak gaz üretir mi?",
+      "aciklama": "Yenilenebilir enerji kaynakları fosil yakıtlar gibi kirletici gaz salımı yapmadıkları için asit yağmurlarını azaltırlar.",
       "id": "s08.fen.u04.k11.orta.3",
       "kaynak": "YZ taslağı (kazanım: F.8.4.4.7)",
       "zorluk": "orta"
@@ -46,39 +89,112 @@
   ],
   "kolay_sorular": [
     {
-      "soru": "Eksik sözü seç. Kükürt ve azot oksitleri havadaki suyla tepkimelere girerek … yol açabilir.",
+      "soru": "Asit yağmurlarının oluşumunu engellemek için aşağıdakilerden hangisi yapılmalıdır?",
       "secenekler": {
-        "a": "depreme",
-        "b": "asit yağmuruna",
-        "c": "gelgite"
+        "a": "Fosil yakıt kullanımını azaltmak",
+        "b": "Ormanları kesmek",
+        "c": "Fabrika sayısını artırmak"
       },
-      "dogru": "b",
-      "median_time_s": 20,
-      "ipucu": "Özetteki ilk bilgiye bak.",
+      "dogru": "a",
+      "median_time_s": 25,
+      "ipucu": "Kirletici gazları azaltan bir seçenek seç.",
+      "aciklama": "Fosil yakıtların azalması, havaya salınan asit yapıcı gazların azalması demektir.",
       "id": "s08.fen.u04.k11.kolay.1",
       "kaynak": "YZ taslağı (kazanım: F.8.4.4.7)",
       "zorluk": "kolay"
     },
     {
-      "soru": "Hangi örnek özetteki bilgiye uygundur?",
+      "soru": "Asit yağmurları en çok hangi canlı grubunu doğrudan etkiler?",
       "secenekler": {
-        "a": "Fabrikalarda uygun baca gazı arıtımı bu gazların atmosfere salınmasını hiç etkilemez.",
-        "b": "Fabrikalarda uygun baca gazı arıtımı bu gazların atmosfere salınmasını azaltır.",
-        "c": "Fabrikalarda uygun baca gazı arıtımı bu gazların atmosfere salınmasını artırır."
+        "a": "Bitkiler ve su canlıları",
+        "b": "Sadece insanlar",
+        "c": "Sadece taş yapılar"
       },
-      "dogru": "b",
+      "dogru": "a",
       "median_time_s": 20,
-      "ipucu": "Örnekteki sonucu hatırla.",
+      "ipucu": "Doğadaki ekosistemi düşün.",
+      "aciklama": "Asitli yağışlar bitkilerin yapraklarına ve suyun pH dengesine zarar verir.",
       "id": "s08.fen.u04.k11.kolay.2",
       "kaynak": "YZ taslağı (kazanım: F.8.4.4.7)",
       "zorluk": "kolay"
     }
   ],
+  "kavram_haritasi": {
+    "dugumler": [
+      "Asit Yağmurları",
+      "Fosil Yakıtlar",
+      "Kirletici Gazlar",
+      "Çözüm Önerileri",
+      "Yenilenebilir Enerji",
+      "Filtre Kullanımı"
+    ],
+    "baglar": [
+      {
+        "kaynak": "Fosil Yakıtlar",
+        "hedef": "Kirletici Gazlar",
+        "etiket": "üretir"
+      },
+      {
+        "kaynak": "Kirletici Gazlar",
+        "hedef": "Asit Yağmurları",
+        "etiket": "neden olur"
+      },
+      {
+        "kaynak": "Çözüm Önerileri",
+        "hedef": "Yenilenebilir Enerji",
+        "etiket": "içerir"
+      },
+      {
+        "kaynak": "Çözüm Önerileri",
+        "hedef": "Filtre Kullanımı",
+        "etiket": "içerir"
+      },
+      {
+        "kaynak": "Yenilenebilir Enerji",
+        "hedef": "Asit Yağmurları",
+        "etiket": "azaltır"
+      }
+    ]
+  },
+  "kartlar": [
+    {
+      "ikon": "🏭",
+      "baslik": "Filtreleme",
+      "metin": "Fabrika bacalarına takılan filtreler kirli gazları tutar."
+    },
+    {
+      "ikon": "☀️",
+      "baslik": "Temiz Enerji",
+      "metin": "Güneş ve rüzgar enerjisi asit yağmurlarını önler."
+    },
+    {
+      "ikon": "🚗",
+      "baslik": "Az Egzoz",
+      "metin": "Toplu taşıma kullanarak araç emisyonlarını azaltabilirsin."
+    }
+  ],
+  "sesli_anlatim": "Selam! Bugün dünyamızı korumak için çok önemli bir konuyu konuşuyoruz: Asit yağmurları. Hiç düşündün mü, gökyüzünden yağan yağmur neden bazen bitkilere zarar veriyor? Çünkü fabrikalardan çıkan o gri dumanlar bulutlarla birleşip asitli bir yağmura dönüşüyor. Peki, bunu nasıl durdurabiliriz? Çok basit; temiz enerji kullanabiliriz ve fabrikalarda filtreleri ihmal etmeyebiliriz. Sen de çevreni korumak için toplu taşımayı tercih etmeye ne dersin?",
+  "hatirlatici": "Filtreyi tak, temiz enerjiyi yak, asit yağmurunu durdurarak doğaya bak!",
+  "terimler": [
+    {
+      "terim": "Fosil Yakıt",
+      "tanim": "Kömür, petrol gibi yanınca kirletici gaz salan yakıtlar."
+    },
+    {
+      "terim": "Emisyon",
+      "tanim": "Bacadan veya egzozdan havaya salınan atık gazlar."
+    },
+    {
+      "terim": "Yenilenebilir Enerji",
+      "tanim": "Doğal kaynaklardan elde edilen temiz enerji türleri."
+    }
+  ],
+  "neden": "Fosil yakıtların yanması sonucu oluşan kükürt ve azot oksit gazları atmosfere karışır. Bu gazlar su buharıyla tepkimeye girerek asitli hale gelir ve yağışlarla yere inerek doğaya zarar verir.",
   "node_id": "s08.fen.u04.k11",
   "uretim": "llm",
   "dogrulandi": false,
-  "model": "GPT-6",
-  "olusturma": "2026-12-19T16:45:38.751172+00:00",
+  "model": "gemma-4-31b-it",
+  "olusturma": "2026-12-20T05:28:43.257284+00:00",
   "ozet_kaynak": "YZ taslağı (kazanım: F.8.4.4.7)",
   "video": null
 }

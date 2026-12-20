@@ -1,44 +1,83 @@
 {
-  "ozet": "Cam, boya ve gübre üretimi kimya sanayisi ile ilişkilidir. Türkiye’deki cam üretiminin zamanla nasıl değiştiğini anlamak için yıllara göre üretim verileri kullanılır.",
+  "ozet": "Kimya endüstrisi, ham maddelerin işlenerek kullanışlı ürünlere dönüştürülmesi sürecidir. Türkiye, geçmişte daha çok temel kimyasalların ithalatına dayanırken, zamanla kendi fabrikalarını kurarak üretim kapasitesini artırmıştır. Örneğin, boya veya sabun gibi günlük ürünlerin yerli fabrikalarda üretilmesi bu gelişimin bir parçasıdır. Bazı öğrenciler kimya endüstrisini sadece laboratuvar araştırmaları sanır, ancak fabrikadaki büyük ölçekli üretim asıl endüstriyel süreçtir.",
   "sorular": [
     {
-      "soru": "Boşluğu hangi ifade tamamlar? Türkiye’deki cam üretiminin zamanla nasıl değiştiğini anlamak için … kullanılır.",
+      "soru": "Türkiye'deki kimya endüstrisinin gelişim sürecine bakıldığında, yerli üretimin artmasıyla ilgili aşağıdakilerden hangisi en doğru yorumdur?",
       "secenekler": {
-        "a": "yıllara göre üretim verileri",
-        "b": "günlük hava tahmini",
-        "c": "tek bir ürün fotoğrafı"
+        "a": "Dışa bağımlılık tamamen sona ermiştir.",
+        "b": "Katma değerli ürün üretimi ve ekonomik bağımsızlık güçlenmiştir.",
+        "c": "Sadece laboratuvar çalışmaları yapılmaya başlanmıştır."
       },
-      "dogru": "a",
-      "median_time_s": 35,
-      "ipucu": "Önce verilen durumu incele. Konu: Türkiye’de kimya sanayisi.",
+      "dogru": "b",
+      "median_time_s": 50,
+      "ipucu": "Üretimin ülkemizde yapılması ekonomiyi nasıl etkiler?",
+      "aciklama": "Yerli üretim, dışarıdan alınan ürün miktarını azaltarak ekonomiye katkı sağlar.",
       "id": "s08.fen.u04.k16.orta.1",
       "kaynak": "YZ taslağı (kazanım: F.8.4.6.1)",
       "zorluk": "orta"
     },
     {
-      "soru": "Hangi ifade doğrudur?",
+      "soru": "Aşağıdaki tabloda Türkiye'deki bazı kimyasal ürünlerin üretim trendleri verilmiştir. Tabloya göre hangisi çıkarılabilir?",
       "secenekler": {
-        "a": "Cam, boya ve gübre üretimi kimya sanayisi ile ilişkilidir.",
-        "b": "Cam, boya ve gübre üretimi astronomi ile ilişkilidir.",
-        "c": "Cam, boya ve gübre üretimi haritacılık ile ilişkilidir."
+        "a": "Temel kimyasallarda üretim her geçen yıl azalmaktadır.",
+        "b": "Sanayinin gelişmesiyle birlikte plastik ve boya üretimi artmıştır.",
+        "c": "Kimya endüstrisi sadece tarım alanında kullanılmaktadır."
       },
-      "dogru": "a",
-      "median_time_s": 30,
-      "ipucu": "Seçeneklerde değişen sözcüğe dikkat et.",
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Tablodaki artış eğilimlerine dikkat et.",
+      "aciklama": "Sanayileşme ile birlikte sanayi ürünlerine olan talep artmış ve üretim de buna paralel yükselmiştir.",
+      "gorsel": {
+        "tur": "tablo",
+        "baslik": "Üretim Kapasitesi Değişimi (Temsili)",
+        "basliklar": [
+          "Ürün Grubu",
+          "1980 Yılı",
+          "2020 Yılı"
+        ],
+        "satirlar": [
+          [
+            "Temel Kimyasallar",
+            "Düşük",
+            "Yüksek"
+          ],
+          [
+            "Plastik Ürünler",
+            "Az",
+            "Çok"
+          ],
+          [
+            "Boya ve Kaplama",
+            "Orta",
+            "Yüksek"
+          ]
+        ]
+      },
       "id": "s08.fen.u04.k16.orta.2",
       "kaynak": "YZ taslağı (kazanım: F.8.4.6.1)",
       "zorluk": "orta"
     },
     {
-      "soru": "Bu örnek en çok hangi başlıkla ilgilidir? Türkiye’deki cam üretiminin zamanla nasıl değiştiğini anlamak için yıllara göre üretim verileri kullanılır.",
+      "soru": "Türkiye'de kimya endüstrisinin büyüme aşamalarını inceleyen bir araştırmacı, üretimdeki teknolojik dönüşümü nasıl gözlemlemelidir?",
       "secenekler": {
-        "a": "Buharlaşma ve soğuma",
-        "b": "Türkiye’de kimya sanayisi",
-        "c": "Makine tasarımı"
+        "a": "Sadece ham madde miktarına bakarak.",
+        "b": "Üretim yöntemlerinin otomasyona ve modern tesislere geçişine bakarak.",
+        "c": "Sadece kullanılan su miktarına bakarak."
       },
       "dogru": "b",
-      "median_time_s": 30,
-      "ipucu": "Örneğin hangi kavramı açıkladığını düşün.",
+      "median_time_s": 60,
+      "ipucu": "Teknoloji gelişimini ne gösterir?",
+      "aciklama": "Modern tesisler ve otomasyon, endüstrinin teknolojik olarak geliştiğinin en büyük göstergesidir.",
+      "gorsel": {
+        "tur": "adimlar",
+        "baslik": "Endüstriyel Gelişim Süreci",
+        "adimlar": [
+          "Ham madde tedariği",
+          "Temel kimyasal üretimi",
+          "Teknolojik modernizasyon",
+          "Yüksek katma değerli ürün"
+        ]
+      },
       "id": "s08.fen.u04.k16.orta.3",
       "kaynak": "YZ taslağı (kazanım: F.8.4.6.1)",
       "zorluk": "orta"
@@ -46,39 +85,106 @@
   ],
   "kolay_sorular": [
     {
-      "soru": "Eksik sözü seç. Cam, boya ve gübre üretimi … ile ilişkilidir.",
+      "soru": "Kimya endüstrisi aşağıdakilerden hangisi ile ilgilenir?",
       "secenekler": {
-        "a": "astronomi",
-        "b": "haritacılık",
-        "c": "kimya sanayisi"
+        "a": "Kimyasal maddelerin sanayide üretilmesi",
+        "b": "Sadece bitkilerin büyümesi",
+        "c": "Gök cisimlerinin hareketi"
       },
-      "dogru": "c",
+      "dogru": "a",
       "median_time_s": 20,
-      "ipucu": "Özetteki ilk bilgiye bak.",
+      "ipucu": "Endüstri kelimesinin anlamını düşün.",
+      "aciklama": "Endüstri, maddelerin fabrikalarda büyük miktarlarda üretilme sürecidir.",
       "id": "s08.fen.u04.k16.kolay.1",
       "kaynak": "YZ taslağı (kazanım: F.8.4.6.1)",
       "zorluk": "kolay"
     },
     {
-      "soru": "Hangi örnek özetteki bilgiye uygundur?",
+      "soru": "Türkiye'nin kimya alanındaki gelişimi aşağıdakilerden hangisiyle ifade edilebilir?",
       "secenekler": {
-        "a": "Türkiye’deki cam üretiminin zamanla nasıl değiştiğini anlamak için günlük hava tahmini kullanılır.",
-        "b": "Türkiye’deki cam üretiminin zamanla nasıl değiştiğini anlamak için tek bir ürün fotoğrafı kullanılır.",
-        "c": "Türkiye’deki cam üretiminin zamanla nasıl değiştiğini anlamak için yıllara göre üretim verileri kullanılır."
+        "a": "Üretimin azalması",
+        "b": "Yerli fabrikaların ve üretimin artması",
+        "c": "Kimya biliminin tamamen terk edilmesi"
       },
-      "dogru": "c",
-      "median_time_s": 20,
-      "ipucu": "Örnekteki sonucu hatırla.",
+      "dogru": "b",
+      "median_time_s": 25,
+      "ipucu": "Ülke gelişirken üretim ne olur?",
+      "aciklama": "Türkiye, yerli üretim kapasitesini artırarak kimya sektöründe büyümüştür.",
       "id": "s08.fen.u04.k16.kolay.2",
       "kaynak": "YZ taslağı (kazanım: F.8.4.6.1)",
       "zorluk": "kolay"
     }
   ],
+  "kavram_haritasi": {
+    "dugumler": [
+      "Kimya Endüstrisi",
+      "Ham Madde",
+      "Üretim",
+      "Yerli Fabrikalar",
+      "Ekonomik Katkı"
+    ],
+    "baglar": [
+      {
+        "kaynak": "Kimya Endüstrisi",
+        "hedef": "Ham Madde",
+        "etiket": "kullanır"
+      },
+      {
+        "kaynak": "Kimya Endüstrisi",
+        "hedef": "Üretim",
+        "etiket": "gerçekleştirir"
+      },
+      {
+        "kaynak": "Üretim",
+        "hedef": "Yerli Fabrikalar",
+        "etiket": "yer alır"
+      },
+      {
+        "kaynak": "Yerli Fabrikalar",
+        "hedef": "Ekonomik Katkı",
+        "etiket": "sağlar"
+      }
+    ]
+  },
+  "kartlar": [
+    {
+      "ikon": "🏭",
+      "baslik": "Endüstri",
+      "metin": "Kimyasal maddelerin fabrikalarda seri üretimidir."
+    },
+    {
+      "ikon": "🇹🇷",
+      "baslik": "Yerli Üretim",
+      "metin": "Türkiye'nin kendi kimya ürünlerini üretmesidir."
+    },
+    {
+      "ikon": "📈",
+      "baslik": "Gelişim",
+      "metin": "Üretim teknolojisinin ve kapasitesinin artmasıdır."
+    }
+  ],
+  "sesli_anlatim": "Selam! Bugün seninle Türkiye'deki kimya endüstrisinin nasıl dev bir sektöre dönüştüğünü konuşacağız. Hiç düşündün mü, kullandığın deterjan veya boya nereden geliyor? Eskiden çoğu şeyi dışarıdan alırdık ama şimdi kendi fabrikalarımızla çok daha güçlüyüz. Peki, sence bir ülkenin kendi kimya ürünlerini üretmesi neden önemlidir? Evet, doğru bildin! Çünkü bu durum ekonomimizi güçlendirir ve bizi dışa bağımlılıktan kurtarır.",
+  "hatirlatici": "Ham madde işlenir, fabrika üretir, ekonomi gelişir!",
+  "terimler": [
+    {
+      "terim": "Endüstri",
+      "tanim": "Hammaddelerin işlenerek ürün haline getirilmesi süreci."
+    },
+    {
+      "terim": "Katma Değer",
+      "tanim": "Bir ürünün işlenerek daha değerli hale gelmesi."
+    },
+    {
+      "terim": "Ham Madde",
+      "tanim": "Üretim yapmak için kullanılan temel doğal madde."
+    }
+  ],
+  "neden": "Türkiye, temel ihtiyaçlarını karşılamak ve ekonomik bağımsızlığını korumak için kimya endüstrisini geliştirmek zorundadır; bu da yerli üretimin artmasıyla sonuçlanmıştır.",
   "node_id": "s08.fen.u04.k16",
   "uretim": "llm",
   "dogrulandi": false,
-  "model": "GPT-6",
-  "olusturma": "2026-12-19T16:45:38.759041+00:00",
+  "model": "gemma-4-31b-it",
+  "olusturma": "2026-12-20T05:29:39.682884+00:00",
   "ozet_kaynak": "YZ taslağı (kazanım: F.8.4.6.1)",
   "video": null
 }

@@ -1,44 +1,83 @@
 {
-  "ozet": "Bilimsel bir gelecek tahmini kanıtlara dayanır. Kuraklık arttığında daha az su isteyen bitkilere duyulan ihtiyaç artabilir.",
+  "ozet": "Genetik mühendisliği ve biyoteknoloji, canlıların genetik yapılarını değiştirerek insanlığın yararına yeni çözümler geliştirme bilimidir. Örneğin, gelecekte kuraklığa ve zararlılara karşı çok daha dayanıklı bitkiler üretilerek dünya genelindeki açlık sorunu azaltılabilir. Ayrıca, gen terapileri sayesinde bazı kalıtsal hastalıkların henüz bebeklik evresinde tedavi edilmesi mümkün olabilir. Sık yapılan bir hata, genetik mühendisliği ile biyoteknolojinin tamamen aynı şey olduğunu düşünmektir; aslında genetik mühendisliği genlerle çalışırken, biyoteknoloji bu bilgileri pratik ürünlere dönüştürür. Bu çalışmalar yaşam kalitesini artırmayı ve çevresel sorunlara çözüm bulmayı hedefler. Bilimsel araştırmalar sonucunda doğanın dengesini bozmadan yenilikler yapmak temel amaçtır.",
   "sorular": [
     {
-      "soru": "Boşluğu hangi ifade tamamlar? Kuraklık arttığında daha az su isteyen bitkilere duyulan ihtiyaç ….",
+      "soru": "Bir bilim insanı üç farklı mısır türü üzerinde çalışma yapmış ve şu tabloyu oluşturmuştur. Bu verilere dayanarak bilim insanının genetik mühendisliği ile ulaşmak istediği temel hedef ne olabilir?",
       "secenekler": {
-        "a": "kesinlikle biter",
-        "b": "daima sıfır kalır",
-        "c": "artabilir"
+        "a": "Tüm mısır türlerini yok ederek yeni bir bitki türü yaratmak",
+        "b": "Mısır A'nın su ihtiyacını artırıp verimini düşürmek",
+        "c": "Mısır B'nin dayanıklılık özelliğini Mısır C'nin yüksek verimiyle birleştirmek"
       },
       "dogru": "c",
-      "median_time_s": 35,
-      "ipucu": "Önce verilen durumu incele. Konu: Geleceğin biyoteknolojisi.",
+      "median_time_s": 60,
+      "ipucu": "Tablodaki düşük su ihtiyacı ve yüksek verim özelliklerine odaklan.",
+      "aciklama": "Biyoteknolojide amaç, farklı canlıların en iyi özelliklerini bir araya getirerek daha faydalı türler geliştirmektir.",
+      "gorsel": {
+        "tur": "tablo",
+        "baslik": "Mısır Türleri Özellik Tablosu",
+        "basliklar": [
+          "Tür",
+          "Su İhtiyacı",
+          "Verim"
+        ],
+        "satirlar": [
+          [
+            "Mısır A",
+            "Yüksek",
+            "Yüksek"
+          ],
+          [
+            "Mısır B",
+            "Düşük",
+            "Düşük"
+          ],
+          [
+            "Mısır C",
+            "Yüksek",
+            "Çok Yüksek"
+          ]
+        ]
+      },
       "id": "s08.fen.u02.k13.orta.1",
       "kaynak": "YZ taslağı (kazanım: F.8.2.5.3)",
       "zorluk": "orta"
     },
     {
-      "soru": "Hangi ifade doğrudur?",
+      "soru": "Gelecekteki bir tedavi yöntemini şu adımlarla planlayan bir doktorun amacı nedir?",
       "secenekler": {
-        "a": "Bilimsel bir gelecek tahmini tesadüfi sayılara dayanır.",
-        "b": "Bilimsel bir gelecek tahmini kanıtlara dayanır.",
-        "c": "Bilimsel bir gelecek tahmini söylentilere dayanır."
+        "a": "Vücuttaki tüm genleri tamamen değiştirmek",
+        "b": "Hatalı genleri onararak kalıtsal bir hastalığı tedavi etmek",
+        "c": "Canlının DNA yapısını tamamen silerek yeni bir tür oluşturmak"
       },
       "dogru": "b",
-      "median_time_s": 30,
-      "ipucu": "Seçeneklerde değişen sözcüğe dikkat et.",
+      "median_time_s": 50,
+      "ipucu": "Hatalı geni belirleme ve sağlıklı geni aktarma adımlarına dikkat et.",
+      "aciklama": "Gen terapisi, bozuk genlerin sağlıklı olanlarla değiştirilmesi işlemidir.",
+      "gorsel": {
+        "tur": "adimlar",
+        "baslik": "Gen Tedavi Süreci",
+        "adimlar": [
+          "Hastanın DNA'sının analiz edilmesi",
+          "Hatalı genin tespit edilmesi",
+          "Sağlıklı gen kopyasının hazırlanması",
+          "Sağlıklı genin hücreye aktarılması"
+        ]
+      },
       "id": "s08.fen.u02.k13.orta.2",
       "kaynak": "YZ taslağı (kazanım: F.8.2.5.3)",
       "zorluk": "orta"
     },
     {
-      "soru": "Bu örnek en çok hangi başlıkla ilgilidir? Kuraklık arttığında daha az su isteyen bitkilere duyulan ihtiyaç artabilir.",
+      "soru": "Dünya nüfusunun hızla artması ve ekilebilir alanların azalması durumunda, biyoteknolojinin nasıl bir çözüm sunması beklenir?",
       "secenekler": {
-        "a": "Geleceğin biyoteknolojisi",
-        "b": "Genetik ve çevresel değişim",
-        "c": "Modifikasyon"
+        "a": "Tarımsal üretimi tamamen durdurarak",
+        "b": "Daha az kaynakla daha yüksek verim veren bitkiler geliştirerek",
+        "c": "Bitkilerin büyüme hızını yavaşlatarak"
       },
-      "dogru": "a",
-      "median_time_s": 30,
-      "ipucu": "Örneğin hangi kavramı açıkladığını düşün.",
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Nüfus artışı daha fazla gıda ihtiyacı anlamına gelir.",
+      "aciklama": "Biyoteknoloji, kısıtlı alanlarda maksimum verim almayı sağlayarak gıda krizini önlemeyi amaçlar.",
       "id": "s08.fen.u02.k13.orta.3",
       "kaynak": "YZ taslağı (kazanım: F.8.2.5.3)",
       "zorluk": "orta"
@@ -46,39 +85,110 @@
   ],
   "kolay_sorular": [
     {
-      "soru": "Eksik sözü seç. Bilimsel bir gelecek tahmini … dayanır.",
+      "soru": "Aşağıdakilerden hangisi biyoteknoloji uygulamalarının gelecekteki olası hedeflerinden biridir?",
       "secenekler": {
-        "a": "tesadüfi sayılara",
-        "b": "söylentilere",
-        "c": "kanıtlara"
+        "a": "Sadece eski kitapları dijitalleştirmek",
+        "b": "Kalıtsal hastalıkların genlerle tedavi edilmesi",
+        "c": "Hava durumunu manuel olarak değiştirmek"
       },
-      "dogru": "c",
-      "median_time_s": 20,
-      "ipucu": "Özetteki ilk bilgiye bak.",
+      "dogru": "b",
+      "median_time_s": 30,
+      "ipucu": "Genler ve sağlık arasındaki ilişkiyi düşün.",
+      "aciklama": "Gen terapileri biyoteknolojinin en önemli gelecekteki uygulama alanlarından biridir.",
       "id": "s08.fen.u02.k13.kolay.1",
       "kaynak": "YZ taslağı (kazanım: F.8.2.5.3)",
       "zorluk": "kolay"
     },
     {
-      "soru": "Hangi örnek özetteki bilgiye uygundur?",
+      "soru": "Canlıların gen yapısını değiştirerek onlara yeni özellikler kazandırma işlemine ne ad verilir?",
       "secenekler": {
-        "a": "Kuraklık arttığında daha az su isteyen bitkilere duyulan ihtiyaç daima sıfır kalır.",
-        "b": "Kuraklık arttığında daha az su isteyen bitkilere duyulan ihtiyaç artabilir.",
-        "c": "Kuraklık arttığında daha az su isteyen bitkilere duyulan ihtiyaç kesinlikle biter."
+        "a": "Genetik mühendisliği",
+        "b": "Kimyasal analiz",
+        "c": "Fiziksel değişim"
       },
-      "dogru": "b",
-      "median_time_s": 20,
-      "ipucu": "Örnekteki sonucu hatırla.",
+      "dogru": "a",
+      "median_time_s": 25,
+      "ipucu": "DNA ve gen kelimelerini içeren tanımı ara.",
+      "aciklama": "Genetik mühendisliği, genlerin yapısını değiştirme tekniğidir.",
       "id": "s08.fen.u02.k13.kolay.2",
       "kaynak": "YZ taslağı (kazanım: F.8.2.5.3)",
       "zorluk": "kolay"
     }
   ],
+  "kavram_haritasi": {
+    "dugumler": [
+      "Genetik Mühendisliği",
+      "Biyoteknoloji",
+      "Tıp",
+      "Tarım",
+      "Çevre"
+    ],
+    "baglar": [
+      {
+        "kaynak": "Genetik Mühendisliği",
+        "hedef": "Biyoteknoloji",
+        "etiket": "temel oluşturur"
+      },
+      {
+        "kaynak": "Biyoteknoloji",
+        "hedef": "Tıp",
+        "etiket": "ilaç geliştirir"
+      },
+      {
+        "kaynak": "Biyoteknoloji",
+        "hedef": "Tarım",
+        "etiket": "verim artırır"
+      },
+      {
+        "kaynak": "Biyoteknoloji",
+        "hedef": "Çevre",
+        "etiket": "kirliliği önler"
+      }
+    ]
+  },
+  "kartlar": [
+    {
+      "ikon": "🌱",
+      "baslik": "Süper Bitkiler",
+      "metin": "Kuraklığa ve zararlılara dayanıklı, yüksek verimli yeni bitki türleri."
+    },
+    {
+      "ikon": "💊",
+      "baslik": "Kişisel Tıp",
+      "metin": "Kişinin genetik yapısına özel olarak üretilen etkili ilaçlar."
+    },
+    {
+      "ikon": "🧬",
+      "baslik": "Gen Tamiri",
+      "metin": "Hatalı genlerin onarılarak kalıtsal hastalıkların ortadan kaldırılması."
+    }
+  ],
+  "sesli_anlatim": "Selam! Hiç gelecekteki dünyayı hayal ettin mi? Belki de sadece birkaç damla kanla sana özel ilaçlar üretilecek veya çölde yetişen mısırlar göreceğiz. Peki, sence bu nasıl olacak? Tabii ki genetik mühendisliği ve biyoteknoloji sayesinde! Bu bilim dalları, canlıların kodlarını okuyup onları daha iyi hale getirmeyi amaçlıyor. Haydi, sen de gelecekte neler değişebilir bir düşün!",
+  "hatirlatici": "Genleri değiştir, verimi artır; biyoteknolojiyle geleceği yakala!",
+  "terimler": [
+    {
+      "terim": "Genetik Mühendisliği",
+      "tanim": "Canlıların genetik yapısını değiştirme tekniğidir."
+    },
+    {
+      "terim": "Biyoteknoloji",
+      "tanim": "Biyolojik sistemlerin teknolojiyle birleşip faydalı ürünler oluşturmasıdır."
+    },
+    {
+      "terim": "Gen Terapisi",
+      "tanim": "Hatalı genlerin düzeltilmesi veya sağlıklı genlerin eklenmesi işlemidir."
+    },
+    {
+      "terim": "Klonlama",
+      "tanim": "Bir canlının genetik olarak aynısının üretilmesidir."
+    }
+  ],
+  "neden": "Dünya nüfusunun artması ve iklim değişikliği gibi sorunlar gıda ve sağlık krizlerine yol açabilir. Bu nedenle bilim insanları, genetik mühendisliği ile daha dayanıklı ürünler ve kesin tedavi yöntemleri geliştirerek yaşam kalitesini artırmayı amaçlar.",
   "node_id": "s08.fen.u02.k13",
   "uretim": "llm",
   "dogrulandi": false,
-  "model": "GPT-6",
-  "olusturma": "2026-12-19T16:45:38.722911+00:00",
+  "model": "gemma-4-31b-it",
+  "olusturma": "2026-12-20T05:20:19.404940+00:00",
   "ozet_kaynak": "YZ taslağı (kazanım: F.8.2.5.3)",
   "video": null
 }

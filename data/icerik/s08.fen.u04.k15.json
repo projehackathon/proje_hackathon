@@ -1,44 +1,69 @@
 {
-  "ozet": "Buharlaşan sıvı çevresinden ısı alır. Denizden çıkan kişinin rüzgârda serinlemesi, derisindeki suyun buharlaşması ile açıklanır.",
+  "ozet": "Madde, ısı alışverişi yaparak fiziksel hâller arasında geçiş yapabilir. Isı alan bir madde katıdan sıvıya veya sıvıdan gaza geçerek hâl değiştirir. Örneğin, buzun dışarıdaki sıcak havadan ısı alarak erimesi bir hâl değişimidir. Yaygın bir yanlış, maddenin hâl değiştirirken sıcaklığının sabit kaldığını unutmaktır; hâl değişimi sırasında madde ısı almaya devam eder ancak sıcaklık artmaz.",
   "sorular": [
     {
-      "soru": "Boşluğu hangi ifade tamamlar? Denizden çıkan kişinin rüzgârda serinlemesi, derisindeki suyun … ile açıklanır.",
+      "soru": "Bir bardak suyun içine buz küpleri atıldığında, bir süre sonra buzların eridiği ve suyun sıcaklığının yükselmediği gözlemleniyor. Bu durumun temel sebebi aşağıdakilerden hangisidir?",
       "secenekler": {
-        "a": "yoğuşması",
-        "b": "buharlaşması",
-        "c": "donması"
+        "a": "Buzun ortamdan ısı alarak erimesidir.",
+        "b": "Suyun ortamdan ısı vererek soğumasıdır.",
+        "c": "Isı alışverişinin tamamen durmuş olmasıdır."
       },
-      "dogru": "b",
-      "median_time_s": 35,
-      "ipucu": "Önce verilen durumu incele. Konu: Buharlaşma ve soğuma.",
+      "dogru": "a",
+      "median_time_s": 50,
+      "ipucu": "Buzun erimesi için ısı alması gerekir.",
+      "aciklama": "Buz erirken ortamdan ısı alır, bu süreçte sıcaklık sabit kalır.",
       "id": "s08.fen.u04.k15.orta.1",
       "kaynak": "YZ taslağı (kazanım: F.8.4.5.4)",
       "zorluk": "orta"
     },
     {
-      "soru": "Hangi ifade doğrudur?",
+      "soru": "Aşağıdaki tablo, bir maddenin farklı zamanlardaki ısı alışverişini göstermektedir. Tablodaki verilere göre maddenin hangi hâl değişimi gerçekleşmiştir?",
       "secenekler": {
-        "a": "Buharlaşan sıvı çevresinden yalnızca ses alır.",
-        "b": "Buharlaşan sıvı çevresinden ısı alır.",
-        "c": "Buharlaşan sıvı çevresinden ısı verir."
+        "a": "Donma",
+        "b": "Buharlaşma",
+        "c": "Yoğuşma"
       },
       "dogru": "b",
-      "median_time_s": 30,
-      "ipucu": "Seçeneklerde değişen sözcüğe dikkat et.",
+      "median_time_s": 65,
+      "ipucu": "Isı alışverişi pozitif yöndeyse madde enerji kazanıyordur.",
+      "aciklama": "Madde ısı alarak sıvı halden gaz haline geçiyorsa bu buharlaşmadır.",
+      "gorsel": {
+        "tur": "tablo",
+        "baslik": "Isı Değişim Tablosu",
+        "basliklar": [
+          "Zaman",
+          "Alınan Isı (J)"
+        ],
+        "satirlar": [
+          [
+            "1. Dakika",
+            "100"
+          ],
+          [
+            "2. Dakika",
+            "200"
+          ],
+          [
+            "3. Dakika",
+            "300"
+          ]
+        ]
+      },
       "id": "s08.fen.u04.k15.orta.2",
       "kaynak": "YZ taslağı (kazanım: F.8.4.5.4)",
       "zorluk": "orta"
     },
     {
-      "soru": "Bu örnek en çok hangi başlıkla ilgilidir? Denizden çıkan kişinin rüzgârda serinlemesi, derisindeki suyun buharlaşması ile açıklanır.",
+      "soru": "Sıcak bir yaz gününde, buzdolabından çıkarılan soğuk bir içecek şişesinin dış yüzeyinde su damlacıklarının oluştuğu gözleniyor. Bu olaydaki ısı alışverişi ve hâl değişimi ilişkisi aşağıdakilerden hangisidir?",
       "secenekler": {
-        "a": "Isı ve sıcaklık değişimi",
-        "b": "Hâl değişimi için gereken ısı",
-        "c": "Buharlaşma ve soğuma"
+        "a": "Gaz halindeki su, ısı vererek sıvı hale geçer.",
+        "b": "Sıvı haldeki su, ısı alarak gaz hale geçer.",
+        "c": "Gaz halindeki su, ısı alarak sıvı hale geçer."
       },
-      "dogru": "c",
-      "median_time_s": 30,
-      "ipucu": "Örneğin hangi kavramı açıkladığını düşün.",
+      "dogru": "a",
+      "median_time_s": 55,
+      "ipucu": "Havadaki nem (gaz) soğuk yüzeye çarptığında ne olur?",
+      "aciklama": "Havadaki su buharı (gaz), şişeye ısı vererek sıvı hale dönüşür (yoğuşma).",
       "id": "s08.fen.u04.k15.orta.3",
       "kaynak": "YZ taslağı (kazanım: F.8.4.5.4)",
       "zorluk": "orta"
@@ -46,39 +71,112 @@
   ],
   "kolay_sorular": [
     {
-      "soru": "Eksik sözü seç. Buharlaşan sıvı çevresinden ….",
+      "soru": "Maddenin sıvı halden gaz hale geçmesine ne ad verilir?",
       "secenekler": {
-        "a": "ısı alır",
-        "b": "yalnızca ses alır",
-        "c": "ısı verir"
+        "a": "Donma",
+        "b": "Buharlaşma",
+        "c": "Erime"
       },
-      "dogru": "a",
+      "dogru": "b",
       "median_time_s": 20,
-      "ipucu": "Özetteki ilk bilgiye bak.",
+      "ipucu": "Sıvıdan gaz haline geçişi düşün.",
+      "aciklama": "Sıvıların ısı alarak gaz haline geçmesi buharlaşmadır.",
       "id": "s08.fen.u04.k15.kolay.1",
       "kaynak": "YZ taslağı (kazanım: F.8.4.5.4)",
       "zorluk": "kolay"
     },
     {
-      "soru": "Hangi örnek özetteki bilgiye uygundur?",
+      "soru": "Katı bir maddenin ısı alarak sıvı hale geçmesi hangisidir?",
       "secenekler": {
-        "a": "Denizden çıkan kişinin rüzgârda serinlemesi, derisindeki suyun yoğuşması ile açıklanır.",
-        "b": "Denizden çıkan kişinin rüzgârda serinlemesi, derisindeki suyun donması ile açıklanır.",
-        "c": "Denizden çıkan kişinin rüzgârda serinlemesi, derisindeki suyun buharlaşması ile açıklanır."
+        "a": "Erime",
+        "b": "Yoğuşma",
+        "c": "Donma"
       },
-      "dogru": "c",
+      "dogru": "a",
       "median_time_s": 20,
-      "ipucu": "Örnekteki sonucu hatırla.",
+      "ipucu": "Buzun erimesini hatırla.",
+      "aciklama": "Katıların ısı alarak sıvılaşması erime olayıdır.",
       "id": "s08.fen.u04.k15.kolay.2",
       "kaynak": "YZ taslağı (kazanım: F.8.4.5.4)",
       "zorluk": "kolay"
     }
   ],
+  "kavram_haritasi": {
+    "dugumler": [
+      "Isı Alışverişi",
+      "Hâl Değişimi",
+      "Erime",
+      "Buharlaşma",
+      "Donma",
+      "Yoğuşma"
+    ],
+    "baglar": [
+      {
+        "kaynak": "Isı Alışverişi",
+        "hedef": "Hâl Değişimi",
+        "etiket": "tetikler"
+      },
+      {
+        "kaynak": "Hâl Değişimi",
+        "hedef": "Erime",
+        "etiket": "içerir"
+      },
+      {
+        "kaynak": "Hâl Değişimi",
+        "hedef": "Buharlaşma",
+        "etiket": "içerir"
+      },
+      {
+        "kaynak": "Hâl Değişimi",
+        "hedef": "Donma",
+        "etiket": "içerir"
+      },
+      {
+        "kaynak": "Hâl Değişimi",
+        "hedef": "Yoğuşma",
+        "etiket": "içerir"
+      }
+    ]
+  },
+  "kartlar": [
+    {
+      "ikon": "🔥",
+      "baslik": "Isı Alan",
+      "metin": "Madde ısı alarak katıdan sıvıya veya sıvıdan gaza geçer."
+    },
+    {
+      "ikon": "❄️",
+      "baslik": "Isı Veren",
+      "metin": "Madde ısı vererek gazdan sıvıya veya sıvıdan katıya geçer."
+    },
+    {
+      "ikon": "🌡️",
+      "baslik": "Sabit Sıcaklık",
+      "metin": "Hâl değişimi sırasında maddenin sıcaklığı değişmez."
+    }
+  ],
+  "sesli_anlatim": "Selam! Maddenin nasıl şekil değiştirdiğini hiç merak ettin mi? Mesela bir buz küpünü masaya bıraktığında ne olur? Evet, erir! İşte bunun sebebi buzun ortamdan ısı almasıdır. Peki, sıcak bir çay içtiğinde bardağın etrafında buhar görmen ne anlama gelir? Bu da sıvının ısı alıp gaz olmasıdır. Unutma, madde ısı alırsa genellikle daha enerjik bir hale geçer, ısı verirse daha sakin bir hale geçer. Sen de çevrendeki bu değişimleri fark etmeye hazır mısın?",
+  "hatirlatici": "Isı alan erir, buharlaşır; ısı veren donar, yoğuşur!",
+  "terimler": [
+    {
+      "terim": "Erime",
+      "tanim": "Katı maddenin ısı alarak sıvı hale geçmesi."
+    },
+    {
+      "terim": "Yoğuşma",
+      "tanim": "Gaz halindeki maddenin ısı vererek sıvı hale geçmesi."
+    },
+    {
+      "terim": "Donma",
+      "tanim": "Sıvı maddenin ısı vererek katı hale geçmesi."
+    }
+  ],
+  "neden": "Madde ısı alışverişi yaptığında taneciklerinin hareketliliği değişir. Isı alan tanecikler hızlanır ve aralarındaki bağlar zayıflayarak yeni bir hâle geçerler.",
   "node_id": "s08.fen.u04.k15",
   "uretim": "llm",
   "dogrulandi": false,
-  "model": "GPT-6",
-  "olusturma": "2026-12-19T16:45:38.756660+00:00",
+  "model": "gemma-4-31b-it",
+  "olusturma": "2026-12-20T05:29:23.857499+00:00",
   "ozet_kaynak": "YZ taslağı (kazanım: F.8.4.5.4)",
   "video": null
 }

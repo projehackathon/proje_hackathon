@@ -1,44 +1,69 @@
 {
-  "ozet": "Bitkiler kendi besinlerini üretir. Otla beslenen tavşan tüketicidir. Ölü yaprakları parçalayarak maddelerin toprağa dönmesine yardım eden mantarlar ayrıştırıcı rolündedir.",
+  "ozet": "Doğadaki tüm canlılar hayatta kalmak için enerjiye ihtiyaç duyar ve bu enerji besin zinciri yoluyla aktarılır. Üreticiler, güneş enerjisini kullanarak kendi besinlerini üreten bitkilerdir; tüketiciler ise besinlerini diğer canlılardan alan hayvanlardır; ayrıştırıcılar ise ölü organizmaları parçalayarak toprağa geri kazandıran mantar ve bakterilerdir. Örneğin, bir çimen (üretici) tavşanı (tüketici) yer, tavşan da kurdu (tüketici) besler. En son tüm bu canlılar öldüğünde ayrıştırıcılar devreye girer. Sık yapılan bir hata, hayvanların da kendi besinini ürettiğini sanmaktır; oysa hayvanlar sadece tüketici konumundadır.",
   "sorular": [
     {
-      "soru": "Boşluğu hangi ifade tamamlar? Ölü yaprakları parçalayarak maddelerin toprağa dönmesine yardım eden mantarlar … rolündedir.",
+      "soru": "Bir ekosistemde bitkilerin tamamı yok olursa, besin zincirindeki diğer basamaklarda ne gibi bir değişim beklenir?",
       "secenekler": {
-        "a": "üretici",
-        "b": "otçul",
-        "c": "ayrıştırıcı"
+        "a": "Tüketiciler sayıca artar.",
+        "b": "Enerji akışı durur ve canlılar azalır.",
+        "c": "Ayrıştırıcılar daha çok üretici olur."
       },
-      "dogru": "c",
-      "median_time_s": 35,
-      "ipucu": "Önce verilen durumu incele. Konu: Besin zinciri.",
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Besin zincirinin başlangıç noktasını düşün.",
+      "aciklama": "Bitkiler üretici oldukları için zincirin enerji kaynağıdır; onlar yok olursa diğerleri besin bulamaz.",
       "id": "s08.fen.u06.k01.orta.1",
       "kaynak": "YZ taslağı (kazanım: F.8.6.1.1)",
       "zorluk": "orta"
     },
     {
-      "soru": "Hangi ifade doğrudur?",
+      "soru": "Aşağıdaki besin zinciri basamaklarını inceleyelim:\n\n| Canlı Türü | Beslenme Tipi |\n| :--- | :--- |\n| Papatya | Kendi besinini üretir |\n| Çekirge | Bitkiyle beslenir |\n| Kurbağa | Böcek yer |\n\nBu zincire göre, enerjinin kaynağı olan canlı hangisidir?",
       "secenekler": {
-        "a": "Bitkiler kendi besinlerini üretir. Otla beslenen tavşan tüketicidir.",
-        "b": "Bitkiler kendi besinlerini üretir. Otla beslenen tavşan ayrıştırıcıdır.",
-        "c": "Bitkiler kendi besinlerini üretir. Otla beslenen tavşan üreticidir."
+        "a": "Papatya",
+        "b": "Çekirge",
+        "c": "Kurbağa"
       },
       "dogru": "a",
-      "median_time_s": 30,
-      "ipucu": "Seçeneklerde değişen sözcüğe dikkat et.",
+      "median_time_s": 35,
+      "ipucu": "Tablodaki beslenme tipine dikkat et.",
+      "aciklama": "Papatya kendi besinini ürettiği için üreticidir ve enerjinin kaynağıdır.",
+      "gorsel": {
+        "tur": "tablo",
+        "baslik": "Besin Zinciri Basamakları",
+        "basliklar": [
+          "Canlı Türü",
+          "Beslenme Tipi"
+        ],
+        "satirlar": [
+          [
+            "Papatya",
+            "Kendi besinini üretir"
+          ],
+          [
+            "Çekirge",
+            "Bitkiyle beslenir"
+          ],
+          [
+            "Kurbağa",
+            "Böcek yer"
+          ]
+        ]
+      },
       "id": "s08.fen.u06.k01.orta.2",
       "kaynak": "YZ taslağı (kazanım: F.8.6.1.1)",
       "zorluk": "orta"
     },
     {
-      "soru": "Bu örnek en çok hangi başlıkla ilgilidir? Ölü yaprakları parçalayarak maddelerin toprağa dönmesine yardım eden mantarlar ayrıştırıcı rolündedir.",
+      "soru": "Doğadaki madde döngüsünde ayrıştırıcıların görevini yerine getirmemesi durumunda ne olur?",
       "secenekler": {
-        "a": "Basit makinelerde iş",
-        "b": "Besin zinciri",
-        "c": "Buharlaşma ve soğuma"
+        "a": "Üreticiler daha hızlı çoğalır.",
+        "b": "Atıklar birikir ve topraktaki mineraller azalır.",
+        "c": "Tüketiciler daha fazla enerji bulur."
       },
       "dogru": "b",
-      "median_time_s": 30,
-      "ipucu": "Örneğin hangi kavramı açıkladığını düşün.",
+      "median_time_s": 50,
+      "ipucu": "Ayrıştırıcılar ölüleri neye dönüştürür?",
+      "aciklama": "Ayrıştırıcılar ölü organizmaları parçalayarak mineralleri toprağa geri verir; onlar olmazsa döngü kırılır.",
       "id": "s08.fen.u06.k01.orta.3",
       "kaynak": "YZ taslağı (kazanım: F.8.6.1.1)",
       "zorluk": "orta"
@@ -46,39 +71,118 @@
   ],
   "kolay_sorular": [
     {
-      "soru": "Eksik sözü seç. Bitkiler kendi besinlerini üretir. Otla beslenen tavşan ….",
+      "soru": "Güneş enerjisini kullanarak kendi besinini üreten canlılara ne ad verilir?",
       "secenekler": {
-        "a": "tüketicidir",
-        "b": "ayrıştırıcıdır",
-        "c": "üreticidir"
+        "a": "Üretici",
+        "b": "Tüketici",
+        "c": "Ayrıştırıcı"
       },
       "dogru": "a",
-      "median_time_s": 20,
-      "ipucu": "Özetteki ilk bilgiye bak.",
+      "median_time_s": 15,
+      "ipucu": "Başlangıç basamağını hatırla.",
+      "aciklama": "Bitkiler güneş yardımıyla kendi besinlerini ürettikleri için üreticidir.",
       "id": "s08.fen.u06.k01.kolay.1",
       "kaynak": "YZ taslağı (kazanım: F.8.6.1.1)",
       "zorluk": "kolay"
     },
     {
-      "soru": "Hangi örnek özetteki bilgiye uygundur?",
+      "soru": "Mantarlar ve bazı bakteriler hangi grupta yer alır?",
       "secenekler": {
-        "a": "Ölü yaprakları parçalayarak maddelerin toprağa dönmesine yardım eden mantarlar ayrıştırıcı rolündedir.",
-        "b": "Ölü yaprakları parçalayarak maddelerin toprağa dönmesine yardım eden mantarlar üretici rolündedir.",
-        "c": "Ölü yaprakları parçalayarak maddelerin toprağa dönmesine yardım eden mantarlar otçul rolündedir."
+        "a": "Üretici",
+        "b": "Tüketici",
+        "c": "Ayrıştırıcı"
       },
-      "dogru": "a",
+      "dogru": "c",
       "median_time_s": 20,
-      "ipucu": "Örnekteki sonucu hatırla.",
+      "ipucu": "Ölü maddeleri parçalayanları düşün.",
+      "aciklama": "Mantarlar ve bakteriler organik atıkları ayrıştırdıkları için ayrıştırıcıdır.",
       "id": "s08.fen.u06.k01.kolay.2",
       "kaynak": "YZ taslağı (kazanım: F.8.6.1.1)",
       "zorluk": "kolay"
     }
   ],
+  "kavram_haritasi": {
+    "dugumler": [
+      "Besin Zinciri",
+      "Üreticiler",
+      "Tüketiciler",
+      "Ayrıştırıcılar",
+      "Bitkiler",
+      "Hayvanlar",
+      "Mantarlar"
+    ],
+    "baglar": [
+      {
+        "kaynak": "Besin Zinciri",
+        "hedef": "Üreticiler",
+        "etiket": "oluşur"
+      },
+      {
+        "kaynak": "Besin Zinciri",
+        "hedef": "Tüketiciler",
+        "etiket": "oluşur"
+      },
+      {
+        "kaynak": "Besin Zinciri",
+        "hedef": "Ayrıştırıcılar",
+        "etiket": "oluşur"
+      },
+      {
+        "kaynak": "Üreticiler",
+        "hedef": "Bitkiler",
+        "etiket": "örnektir"
+      },
+      {
+        "kaynak": "Tüketiciler",
+        "hedef": "Hayvanlar",
+        "etiket": "örnektir"
+      },
+      {
+        "kaynak": "Ayrıştırıcılar",
+        "hedef": "Mantarlar",
+        "etiket": "örnektir"
+      }
+    ]
+  },
+  "kartlar": [
+    {
+      "ikon": "🌱",
+      "baslik": "Üreticiler",
+      "metin": "Güneş ışığıyla kendi besinini hazırlayan bitkilerdir."
+    },
+    {
+      "ikon": "🦁",
+      "baslik": "Tüketiciler",
+      "metin": "Besin için diğer canlıları yiyen hayvanlardır."
+    },
+    {
+      "ikon": "🍄",
+      "baslik": "Ayrıştırıcılar",
+      "metin": "Ölü organizmaları parçalayıp toprağa karıştıranlardır."
+    }
+  ],
+  "sesli_anlatim": "Selam! Hiç düşündün mü, yediğin bir elma veya bir parça ekmek doğadaki o büyük döngünün neresinde? Doğada her şey bir zincirin halkası gibi birbirine bağlıdır. Önce bitkiler güneşten enerji alıp yemeklerini yaparlar, yani onlar üreticidir. Sonra biz veya diğer hayvanlar onları yeriz, yani tüketici oluruz. En sonunda ise doğa temizlikçileri olan ayrıştırıcılar gelir ve her şeyi toprağa geri kazandırır. Peki, sence ayrıştırıcılar olmasaydı dünya nasıl bir yer olurdu? Tahmin et bakalım, cevap bir sonraki adımda!",
+  "hatirlatici": "Üretir bitki, tüketir hayvan, ayrıştırıcı temizler her an!",
+  "terimler": [
+    {
+      "terim": "Üretici",
+      "tanim": "Kendi besinini inorganik maddelerden üreten canlılar."
+    },
+    {
+      "terim": "Tüketici",
+      "tanim": "Besin ihtiyacını diğer canlıları yiyerek karşılayan canlılar."
+    },
+    {
+      "terim": "Ayrıştırıcı",
+      "tanim": "Ölü organizmaları parçalayarak mineral haline getiren canlılar."
+    }
+  ],
+  "neden": "Besin zincirindeki her basamak, enerjinin bir sonraki canlıya aktarılmasını ve maddelerin döngü halinde doğada kalmasını sağlar.",
   "node_id": "s08.fen.u06.k01",
   "uretim": "llm",
   "dogrulandi": false,
-  "model": "GPT-6",
-  "olusturma": "2026-12-19T16:45:38.763925+00:00",
+  "model": "gemma-4-31b-it",
+  "olusturma": "2026-12-20T05:30:36.401050+00:00",
   "ozet_kaynak": "YZ taslağı (kazanım: F.8.6.1.1)",
   "video": null
 }

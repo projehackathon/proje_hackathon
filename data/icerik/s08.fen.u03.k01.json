@@ -1,44 +1,69 @@
 {
-  "ozet": "Dünya’nın cisme uyguladığı çekim kuvvetine ağırlık denir. Bir dinamometrede okunan 10 N değeri bir kuvvet ölçüsüdür.",
+  "ozet": "Katı basıncı, bir katı cismin yüzeyine uyguladığı dik kuvvetin, temas ettiği yüzey alanına bölünmesiyle oluşur. Örneğin, karlı bir yolda yürürken geniş tabanlı kar ayakkabıları giymek, ağırlığını daha geniş bir alana yayarak zemine yapılan basıncı azaltır. Sık yapılan bir hata, basınç ile basınç kuvvetini karıştırmaktır; basınç birim alana düşen kuvvettir, kuvvet ise toplam etkidir.",
   "sorular": [
     {
-      "soru": "Boşluğu hangi ifade tamamlar? Bir dinamometrede okunan 10 N değeri bir … ölçüsüdür.",
+      "soru": "Bir kutu, yüzey alanı farklı olan üç farklı masa üzerine bırakılıyor. Kutunun ağırlığı değişmediğine göre, en küçük yüzey alanına sahip masada uygulanan basınç ile ilgili aşağıdakilerden hangisi doğrudur?",
       "secenekler": {
-        "a": "kuvvet",
-        "b": "sıcaklık",
-        "c": "alan"
+        "a": "Basınç daha fazladır.",
+        "b": "Basınç daha azdır.",
+        "c": "Basınç değişmez."
       },
       "dogru": "a",
-      "median_time_s": 35,
-      "ipucu": "Önce verilen durumu incele. Konu: Ağırlık.",
+      "median_time_s": 45,
+      "ipucu": "Yüzey alanı küçüldükçe kuvvetin dağıldığı yer daralır.",
+      "aciklama": "Yüzey alanı azaldıkça aynı kuvvet aynı dar alana bindiği için basınç artar.",
       "id": "s08.fen.u03.k01.orta.1",
       "kaynak": "YZ taslağı (kazanım: F.8.3.1.1)",
       "zorluk": "orta"
     },
     {
-      "soru": "Hangi ifade doğrudur?",
+      "soru": "Aşağıdaki tabloda bir cismin farklı yüzeylerde oluşturduğu basınç değerleri verilmiştir. Bu cisimle ilgili hangi çıkarım yapılabilir?",
       "secenekler": {
-        "a": "Dünya’nın cisme uyguladığı çekim kuvvetine hacim denir.",
-        "b": "Dünya’nın cisme uyguladığı çekim kuvvetine kütle denir.",
-        "c": "Dünya’nın cisme uyguladığı çekim kuvvetine ağırlık denir."
+        "a": "Cisim daha geniş yüzeyde daha çok basınç uygular.",
+        "b": "Cisim aynı ağırlıkla daha küçük alanda daha çok basınç uygular.",
+        "c": "Yüzey alanı basıncı etkilemez."
       },
-      "dogru": "c",
-      "median_time_s": 30,
-      "ipucu": "Seçeneklerde değişen sözcüğe dikkat et.",
+      "dogru": "b",
+      "median_time_s": 50,
+      "ipucu": "Tablodaki alan ve basınç değerleri arasındaki ilişkiye bak.",
+      "aciklama": "Alan küçüldükçe basınç değeri büyüyorsa, basınç alanla ters orantılıdır.",
+      "gorsel": {
+        "tur": "tablo",
+        "baslik": "Yüzey Alanı ve Basınç İlişkisi",
+        "basliklar": [
+          "Yüzey Alanı (cm²)",
+          "Basınç (Pa)"
+        ],
+        "satirlar": [
+          [
+            "10",
+            "50"
+          ],
+          [
+            "20",
+            "25"
+          ],
+          [
+            "50",
+            "10"
+          ]
+        ]
+      },
       "id": "s08.fen.u03.k01.orta.2",
       "kaynak": "YZ taslağı (kazanım: F.8.3.1.1)",
       "zorluk": "orta"
     },
     {
-      "soru": "Bu örnek en çok hangi başlıkla ilgilidir? Bir dinamometrede okunan 10 N değeri bir kuvvet ölçüsüdür.",
+      "soru": "Bir inşaat işçisi, ağır malzemeleri taşırken zemine batmamak için geniş tabanlı plakalar üzerinde yürüyor. Bu durumun temel sebebi nedir?",
       "secenekler": {
-        "a": "Ağırlık",
-        "b": "Çevreye uyum",
-        "c": "Katı basıncını karşılaştırma"
+        "a": "Ağırlığı azaltmak.",
+        "b": "Basınç kuvvetini artırmak.",
+        "c": "Yüzey alanını artırarak basıncı azaltmak."
       },
-      "dogru": "a",
-      "median_time_s": 30,
-      "ipucu": "Örneğin hangi kavramı açıkladığını düşün.",
+      "dogru": "c",
+      "median_time_s": 40,
+      "ipucu": "Geniş taban neyi değiştirir?",
+      "aciklama": "Geniş yüzey alanı, ağırlığın (kuvvetin) daha geniş alana yayılmasını ve zemine baskının azalmasını sağlar.",
       "id": "s08.fen.u03.k01.orta.3",
       "kaynak": "YZ taslağı (kazanım: F.8.3.1.1)",
       "zorluk": "orta"
@@ -46,39 +71,106 @@
   ],
   "kolay_sorular": [
     {
-      "soru": "Eksik sözü seç. Dünya’nın cisme uyguladığı çekim kuvvetine … denir.",
+      "soru": "Katı basıncı hangi iki temel değişkenin etkileşimiyle oluşur?",
       "secenekler": {
-        "a": "hacim",
-        "b": "ağırlık",
-        "c": "kütle"
+        "a": "Hız ve zaman.",
+        "b": "Kuvvet ve yüzey alanı.",
+        "c": "Sıcaklık ve hacim."
       },
       "dogru": "b",
       "median_time_s": 20,
-      "ipucu": "Özetteki ilk bilgiye bak.",
+      "ipucu": "Formülü hatırla: Basınç = Kuvvet / Alan",
+      "aciklama": "Katı basıncı, ağırlık (kuvvet) ve temas eden alanın etkisindedir.",
       "id": "s08.fen.u03.k01.kolay.1",
       "kaynak": "YZ taslağı (kazanım: F.8.3.1.1)",
       "zorluk": "kolay"
     },
     {
-      "soru": "Hangi örnek özetteki bilgiye uygundur?",
+      "soru": "Aşağıdakilerden hangisi katı basıncını artırmak için yapılabilir?",
       "secenekler": {
-        "a": "Bir dinamometrede okunan 10 N değeri bir alan ölçüsüdür.",
-        "b": "Bir dinamometrede okunan 10 N değeri bir kuvvet ölçüsüdür.",
-        "c": "Bir dinamometrede okunan 10 N değeri bir sıcaklık ölçüsüdür."
+        "a": "Yüzey alanını büyütmek.",
+        "b": "Yüzey alanını küçültmek.",
+        "c": "Ağırlığı azaltmak."
       },
       "dogru": "b",
-      "median_time_s": 20,
-      "ipucu": "Örnekteki sonucu hatırla.",
+      "median_time_s": 25,
+      "ipucu": "Basıncı artırmak için kuvveti dar bir yere odaklamalısın.",
+      "aciklama": "Yüzey alanı küçüldüğünde aynı kuvvet daha dar bir alana uygulandığı için basınç artar.",
       "id": "s08.fen.u03.k01.kolay.2",
       "kaynak": "YZ taslağı (kazanım: F.8.3.1.1)",
       "zorluk": "kolay"
     }
   ],
+  "kavram_haritasi": {
+    "dugumler": [
+      "Katı Basıncı",
+      "Kuvvet",
+      "Yüzey Alanı",
+      "Ağırlık",
+      "Basınç Artışı"
+    ],
+    "baglar": [
+      {
+        "kaynak": "Katı Basıncı",
+        "hedef": "Kuvvet",
+        "etiket": "etkilenir"
+      },
+      {
+        "kaynak": "Katı Basıncı",
+        "hedef": "Yüzey Alanı",
+        "etiket": "etkilenir"
+      },
+      {
+        "kaynak": "Kuvvet",
+        "hedef": "Ağırlık",
+        "etiket": "eşittir"
+      },
+      {
+        "kaynak": "Yüzey Alanı",
+        "hedef": "Basınç Artışı",
+        "etiket": "azalırsa"
+      }
+    ]
+  },
+  "kartlar": [
+    {
+      "ikon": "⚖️",
+      "baslik": "Kuvvet",
+      "metin": "Basıncı oluşturmak için uygulanan dik etkidir."
+    },
+    {
+      "ikon": "📐",
+      "baslik": "Alan",
+      "metin": "Basıncın yayıldığı yüzey genişliğidir."
+    },
+    {
+      "ikon": "📉",
+      "baslik": "Ters Orantı",
+      "metin": "Alan büyürse basınç azalır."
+    }
+  ],
+  "sesli_anlatim": "Selam! Hiç düşündün mü, neden kışın karın üzerinde yürürken geniş kar ayakkabıları giyeriz? Aslında bu çok basit bir fizik kuralına dayanıyor. Bir cismin ağırlığı, yani uyguladığı kuvvet, yere ne kadar geniş bir alandan temas ederse, yere o kadar az zarar verir. Yani alan büyüdükçe basınç düşer. Şimdi söyle bakalım, sivri bir çivi mi yoksa küt uçlu bir çivi mi ahşaba daha kolay girer? Tabii ki sivri olan, çünkü alanı çok küçüktür!",
+  "hatirlatici": "Alan büyürse basınç düşer, alan küçülürse basınç artar!",
+  "terimler": [
+    {
+      "terim": "Basınç",
+      "tanim": "Birim yüzeye düşen dik kuvvet."
+    },
+    {
+      "terim": "Yüzey Alanı",
+      "tanim": "Cismin temas ettiği dış yüzeyin ölçüsü."
+    },
+    {
+      "terim": "Basınç Kuvveti",
+      "tanim": "Yüzeye dik olarak etki eden toplam kuvvet."
+    }
+  ],
+  "neden": "Bir katı cismin ağırlığı değişmediğinde, bu ağırlığın daha küçük bir alana odaklanması birim alana düşen kuvveti yani basıncı artırır.",
   "node_id": "s08.fen.u03.k01",
   "uretim": "llm",
   "dogrulandi": false,
-  "model": "GPT-6",
-  "olusturma": "2026-12-19T16:45:38.723988+00:00",
+  "model": "gemma-4-31b-it",
+  "olusturma": "2026-12-20T05:19:58.670089+00:00",
   "ozet_kaynak": "YZ taslağı (kazanım: F.8.3.1.1)",
   "video": null
 }

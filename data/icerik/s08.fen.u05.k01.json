@@ -1,44 +1,80 @@
 {
-  "ozet": "Sürtünmesiz bir düzende kuvvetten kazanç varsa kuvvetin uygulandığı yoldan kayıp olur. Yükü aynı yüksekliğe daha uzun bir rampadan çıkarmak için gereken kuvvet azalır.",
+  "ozet": "Basit makineler, iş yapma kolaylığı sağlayan araçlardır. Bu araçlar toplamda yapılan iş miktarını değiştirmezler ancak kuvvetten kazanç sağlayarak ağır yüklerin daha rahat taşınmasını sağlarlar. Örneğin, yüksek bir yere yük çıkarmak için dik bir yol yerine eğik bir rampa kullanmak, daha az kuvvet harcamamıza yardımcı olur. Ancak kuvvetten ne kadar kazanırsak, katedilen yol o kadar artar, buna yol kaybı denir. Sık yapılan bir hata, basit makinelerin işi azalttığını düşünmektir; aslında sadece işin yapılış şekli değişir. Böylece fiziksel gücümüzün yetmediği durumlarda bile işlerimizi tamamlayabiliriz.",
   "sorular": [
     {
-      "soru": "Boşluğu hangi ifade tamamlar? Yükü aynı yüksekliğe daha uzun bir rampadan çıkarmak için gereken kuvvet ….",
+      "soru": "Bir depo görevlisi, 100 kg'lık bir kasayı kamyona çıkarmak için iki farklı rampa seçeneğine sahiptir. Tablodaki verilere göre, görevlinin daha az yorulması için hangi rampayı seçmesi gerekir ve bunun sebebi nedir?",
       "secenekler": {
-        "a": "sabit kalır",
-        "b": "azalır",
-        "c": "artar"
+        "a": "Rampa 1; çünkü yol kısa olduğu için iş daha hızlı biter.",
+        "b": "Rampa 2; çünkü yol uzadıkça kuvvetten kazanç artar.",
+        "c": "Fark etmez; her iki rampada da yapılan toplam iş aynıdır."
       },
       "dogru": "b",
-      "median_time_s": 35,
-      "ipucu": "Önce verilen durumu incele. Konu: Basit makinelerde iş.",
+      "median_time_s": 60,
+      "ipucu": "Yol uzunluğu ile uygulanan kuvvet arasındaki ilişkiyi düşün.",
+      "aciklama": "Rampa 2'de yol daha uzun olduğu için aynı yüksekliğe çıkarken daha az kuvvet uygulanır.",
+      "gorsel": {
+        "tur": "tablo",
+        "baslik": "Rampa Özellikleri",
+        "basliklar": [
+          "Rampa",
+          "Yükseklik",
+          "Yol Uzunluğu",
+          "Uygulanan Kuvvet"
+        ],
+        "satirlar": [
+          [
+            "Rampa 1",
+            "1 metre",
+            "2 metre",
+            "200 N"
+          ],
+          [
+            "Rampa 2",
+            "1 metre",
+            "4 metre",
+            "100 N"
+          ]
+        ]
+      },
       "id": "s08.fen.u05.k01.orta.1",
       "kaynak": "YZ taslağı (kazanım: F.8.5.1.1)",
       "zorluk": "orta"
     },
     {
-      "soru": "Hangi ifade doğrudur?",
+      "soru": "Bir bahçıvan, ağır bir kaya parçasını yerinden oynatmak için uzun bir demir çubuk ve küçük bir taş kullanıyor. Görseldeki adımları uygulayan bahçıvanın kuvvet kazancını artırmak için yapması gereken en mantıklı işlem nedir?",
       "secenekler": {
-        "a": "Sürtünmesiz bir düzende kuvvetten kazanç varsa kuvvetin uygulandığı yoldan kayıp olur.",
-        "b": "Sürtünmesiz bir düzende kuvvetten kazanç varsa kuvvetin uygulandığı yoldan kazanç olur.",
-        "c": "Sürtünmesiz bir düzende kuvvetten kazanç varsa kuvvetin uygulandığı yoldan etkilenilmez."
+        "a": "Destek noktasını yüke daha da yaklaştırmak.",
+        "b": "Kuvveti uyguladığı noktayı destek noktasına yaklaştırmak.",
+        "c": "Kullandığı demir çubuğu daha kısa bir çubukla değiştirmek."
       },
       "dogru": "a",
-      "median_time_s": 30,
-      "ipucu": "Seçeneklerde değişen sözcüğe dikkat et.",
+      "median_time_s": 75,
+      "ipucu": "Kuvvet kolu ile yük kolu arasındaki dengeye odaklan.",
+      "aciklama": "Destek yükten uzaklaşıp kuvvet kolu uzadığında, daha az kuvvetle daha ağır yükler kaldırılabilir.",
+      "gorsel": {
+        "tur": "adimlar",
+        "baslik": "Kaldıraç Uygulama Süreci",
+        "adimlar": [
+          "Demir çubuğun altına destek taşını yerleştir",
+          "Çubuğun bir ucunu kayanın altına sok",
+          "Diğer uçtan aşağı doğru bastır"
+        ]
+      },
       "id": "s08.fen.u05.k01.orta.2",
       "kaynak": "YZ taslağı (kazanım: F.8.5.1.1)",
       "zorluk": "orta"
     },
     {
-      "soru": "Bu örnek en çok hangi başlıkla ilgilidir? Yükü aynı yüksekliğe daha uzun bir rampadan çıkarmak için gereken kuvvet azalır.",
+      "soru": "Kuyu ağzına yerleştirilmiş sabit bir makara sistemi kullanılarak su çekilmektedir. Bu sistemin sağladığı temel avantaj ile ilgili hangisi doğrudur?",
       "secenekler": {
-        "a": "Besin zinciri",
-        "b": "Isınma grafikleri",
-        "c": "Basit makinelerde iş"
+        "a": "Yükü yukarı çekmek için gereken kuvvet miktarını azaltır.",
+        "b": "Kuvvetin yönünü değiştirerek iş yapmayı kolaylaştırır.",
+        "c": "Su kovasını yukarı çıkarmak için gereken toplam işi azaltır."
       },
-      "dogru": "c",
-      "median_time_s": 30,
-      "ipucu": "Örneğin hangi kavramı açıkladığını düşün.",
+      "dogru": "b",
+      "median_time_s": 50,
+      "ipucu": "Sabit makaralarda kuvvetten kazanç olup olmadığını hatırla.",
+      "aciklama": "Sabit makaralar kuvvetten kazanç sağlamaz, sadece kuvvetin yönünü değiştirerek ergonomik kolaylık sunar.",
       "id": "s08.fen.u05.k01.orta.3",
       "kaynak": "YZ taslağı (kazanım: F.8.5.1.1)",
       "zorluk": "orta"
@@ -46,39 +82,106 @@
   ],
   "kolay_sorular": [
     {
-      "soru": "Eksik sözü seç. Sürtünmesiz bir düzende kuvvetten kazanç varsa kuvvetin uygulandığı yoldan ….",
+      "soru": "Basit makinelerin temel amacı aşağıdakilerden hangisidir?",
       "secenekler": {
-        "a": "kazanç olur",
-        "b": "kayıp olur",
-        "c": "etkilenilmez"
+        "a": "Toplam iş miktarını azaltmak.",
+        "b": "Enerjiyi yok ederek işi bitirmek.",
+        "c": "İş yapmayı daha kolay hale getirmek."
       },
-      "dogru": "b",
-      "median_time_s": 20,
-      "ipucu": "Özetteki ilk bilgiye bak.",
+      "dogru": "c",
+      "median_time_s": 30,
+      "ipucu": "Makineler işi yok eder mi yoksa kolaylaştırır mı?",
+      "aciklama": "Basit makineler işi azaltmaz, sadece kuvvetten kazanç veya yön değiştirme ile kolaylık sağlar.",
       "id": "s08.fen.u05.k01.kolay.1",
       "kaynak": "YZ taslağı (kazanım: F.8.5.1.1)",
       "zorluk": "kolay"
     },
     {
-      "soru": "Hangi örnek özetteki bilgiye uygundur?",
+      "soru": "Aşağıdakilerden hangisi kuvvetten kazanç sağlayan bir basit makine örneğidir?",
       "secenekler": {
-        "a": "Yükü aynı yüksekliğe daha uzun bir rampadan çıkarmak için gereken kuvvet azalır.",
-        "b": "Yükü aynı yüksekliğe daha uzun bir rampadan çıkarmak için gereken kuvvet sabit kalır.",
-        "c": "Yükü aynı yüksekliğe daha uzun bir rampadan çıkarmak için gereken kuvvet artar."
+        "a": "Sadece sabit bir makara",
+        "b": "Eğik düzlem (rampa)",
+        "c": "Basit bir aynalı sistem"
       },
-      "dogru": "a",
-      "median_time_s": 20,
-      "ipucu": "Örnekteki sonucu hatırla.",
+      "dogru": "b",
+      "median_time_s": 30,
+      "ipucu": "Hangi araçla ağır bir şeyi daha az kuvvetle yukarı taşırsın?",
+      "aciklama": "Eğik düzlemler yolu uzatarak kuvvetten kazanç sağlar.",
       "id": "s08.fen.u05.k01.kolay.2",
       "kaynak": "YZ taslağı (kazanım: F.8.5.1.1)",
       "zorluk": "kolay"
     }
   ],
+  "kavram_haritasi": {
+    "dugumler": [
+      "Basit Makineler",
+      "Kuvvet Kazancı",
+      "Yol Kaybı",
+      "İş",
+      "Kolaylık"
+    ],
+    "baglar": [
+      {
+        "kaynak": "Basit Makineler",
+        "hedef": "Kolaylık",
+        "etiket": "sağlar"
+      },
+      {
+        "kaynak": "Basit Makineler",
+        "hedef": "Kuvvet Kazancı",
+        "etiket": "sunabilir"
+      },
+      {
+        "kaynak": "Kuvvet Kazancı",
+        "hedef": "Yol Kaybı",
+        "etiket": "getirir"
+      },
+      {
+        "kaynak": "Basit Makineler",
+        "hedef": "İş",
+        "etiket": "miktarını değiştirmez"
+      }
+    ]
+  },
+  "kartlar": [
+    {
+      "ikon": "🏗️",
+      "baslik": "Kuvvet Kazancı",
+      "metin": "Ağır yükleri daha az kuvvetle hareket ettirebilmektir."
+    },
+    {
+      "ikon": "📏",
+      "baslik": "Yol Kaybı",
+      "metin": "Kuvvet azaldığında kat edilen mesafenin artmasıdır."
+    },
+    {
+      "ikon": "⚖️",
+      "baslik": "İş Sabitliği",
+      "metin": "Basit makineler işi azaltmaz, sadece uygulama şeklini değiştirir."
+    }
+  ],
+  "sesli_anlatim": "Selam! Hiç çok ağır bir koliyi merdivenlerden çıkarmaya çalıştın mı? İşte burada basit makineler devreye giriyor. Peki, basit makineler işi azaltır mı? Hayır, toplam iş miktarı asla değişmez ama biz daha az kuvvet harcayarak yorulmadan işi bitiririz. Sen de çevrendeki makas, pense veya rampalara bak; hepsinin amacı seni rahatlatmak!",
+  "hatirlatici": "Kuvvetten kazanç, yoldan kayıp; iş hep aynı, kalmasın kayıp!",
+  "terimler": [
+    {
+      "terim": "Kuvvet Kazancı",
+      "tanim": "Bir yükü kaldırmak için gereken kuvvetin azaltılması durumudur."
+    },
+    {
+      "terim": "Yol Kaybı",
+      "tanim": "Kuvvetten kazanç sağlandığında yükün taşındığı mesafenin artmasıdır."
+    },
+    {
+      "terim": "Basit Makine",
+      "tanim": "İnsan gücünün etkisini artıran veya yönünü değiştiren araçlardır."
+    }
+  ],
+  "neden": "Ağır nesneleri taşımak insan gücünü zorladığı için kuvvetten kazanç sağlayan araçlara ihtiyaç duyulur. Kuvvet azaldığında fiziksel dengeyi korumak için yol uzar, böylece kapasitemizi aşan işleri başarabiliriz.",
   "node_id": "s08.fen.u05.k01",
   "uretim": "llm",
   "dogrulandi": false,
-  "model": "GPT-6",
-  "olusturma": "2026-12-19T16:45:38.761416+00:00",
+  "model": "gemma-4-31b-it",
+  "olusturma": "2026-12-20T05:31:23.808186+00:00",
   "ozet_kaynak": "YZ taslağı (kazanım: F.8.5.1.1)",
   "video": null
 }

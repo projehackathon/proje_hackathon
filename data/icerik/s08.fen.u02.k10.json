@@ -1,44 +1,69 @@
 {
-  "ozet": "Bir ortamda yaşama ve üreme başarısını artıran kalıtsal özelliklere adaptasyon denir. Kaktüslerde yaprakların diken biçiminde olması su kaybını azaltır.",
+  "ozet": "Canlıların bulundukları ortamda hayatta kalabilmek için kazandıkları kalıcı özelliklere adaptasyon veya uyum denir. Örneğin, kutup ayılarının vücutlarındaki kalın yağ tabakası, dondurucu soğuklardan korunmalarını sağlar. Bir canlı, çevresindeki fiziksel veya biyolojik şartlara uyum sağlayarak neslini devam ettirir. Sık yapılan bir yanlış, canlıların çevreye sonradan bilinçli olarak şekil değiştirdiğini sanmaktır; oysa uyum, nesiller boyu süren bir süreçtir.",
   "sorular": [
     {
-      "soru": "Boşluğu hangi ifade tamamlar? Kaktüslerde yaprakların diken biçiminde olması ….",
+      "soru": "Bir çöl bitkisinin yapraklarının iğne şeklinde olması ve köklerinin çok derinlere inmesi ile ilgili aşağıdakilerden hangisi doğrudur?",
       "secenekler": {
-        "a": "su kaybını artırır",
-        "b": "su kaybını azaltır",
-        "c": "yağış oluşturur"
+        "a": "Bitki su kaybını azaltmak için uyum sağlamıştır.",
+        "b": "Bitki daha fazla güneş ışığı almak için uyum sağlamıştır.",
+        "c": "Bitki toprağın sıcaklığını düşürmek için uyum sağlamıştır."
       },
-      "dogru": "b",
-      "median_time_s": 35,
-      "ipucu": "Önce verilen durumu incele. Konu: Çevreye uyum.",
+      "dogru": "a",
+      "median_time_s": 50,
+      "ipucu": "İğne yapraklar suyun buharlaşmasını zorlaştırır.",
+      "aciklama": "İğne şeklindeki yapraklar yüzey alanını azaltarak su kaybını önler, derin kökler ise suya ulaşımı sağlar.",
       "id": "s08.fen.u02.k10.orta.1",
       "kaynak": "YZ taslağı (kazanım: F.8.2.4.1)",
       "zorluk": "orta"
     },
     {
-      "soru": "Hangi ifade doğrudur?",
+      "soru": "Aşağıdaki tablo, farklı ortamdaki canlıların fiziksel özelliklerini göstermektedir. Tabloya göre hangi eşleştirme yanlıştır?",
       "secenekler": {
-        "a": "Bir ortamda yaşama ve üreme başarısını artıran kalıtsal özelliklere buharlaşma denir.",
-        "b": "Bir ortamda yaşama ve üreme başarısını artıran kalıtsal özelliklere eşlenme denir.",
-        "c": "Bir ortamda yaşama ve üreme başarısını artıran kalıtsal özelliklere adaptasyon denir."
+        "a": "Kutup Tilkisi - Kalın Kürk",
+        "b": "Deve - Uzun Kirpikler",
+        "c": "Balık - Kalın Yağ Tabakası"
       },
       "dogru": "c",
-      "median_time_s": 30,
-      "ipucu": "Seçeneklerde değişen sözcüğe dikkat et.",
+      "median_time_s": 45,
+      "ipucu": "Balıkların su altında hareket etmesini sağlayan yapılar incelenmelidir.",
+      "aciklama": "Kalın yağ tabakası genellikle soğuk iklimlerde yaşayan memelilerde (balina gibi) bulunur, balıkların temel uyumu solungaç ve yüzgeçlerdir.",
+      "gorsel": {
+        "tur": "tablo",
+        "baslik": "Ortam ve Özellik Eşleşmesi",
+        "basliklar": [
+          "Canlı",
+          "Adaptasyon Özelliği"
+        ],
+        "satirlar": [
+          [
+            "Kutup Tilkisi",
+            "Kalın Kürk"
+          ],
+          [
+            "Deve",
+            "Uzun Kirpikler"
+          ],
+          [
+            "Balık",
+            "Solungaç"
+          ]
+        ]
+      },
       "id": "s08.fen.u02.k10.orta.2",
       "kaynak": "YZ taslağı (kazanım: F.8.2.4.1)",
       "zorluk": "orta"
     },
     {
-      "soru": "Bu örnek en çok hangi başlıkla ilgilidir? Kaktüslerde yaprakların diken biçiminde olması su kaybını azaltır.",
+      "soru": "Bir tür kuşun gagası, bulunduğu adadaki sadece sert kabuklu tohumlarla beslenebilmektedir. Zamanla bu kuşların gaga yapısının değişmesi neyin sonucudur?",
       "secenekler": {
-        "a": "Ağırlık",
-        "b": "Çevreye uyum",
-        "c": "Temas alanı"
+        "a": "Çevresel koşullara uyum sağlanması",
+        "b": "Kuşların daha hızlı uçması",
+        "c": "Tohumların daha yumuşak hale gelmesi"
       },
-      "dogru": "b",
-      "median_time_s": 30,
-      "ipucu": "Örneğin hangi kavramı açıkladığını düşün.",
+      "dogru": "a",
+      "median_time_s": 55,
+      "ipucu": "Besin kaynağı ile vücut yapısı arasındaki ilişkiye odaklan.",
+      "aciklama": "Gaga yapısındaki değişim, kuşun mevcut besin kaynağı olan sert tohumları daha kolay tüketebilmesi için gerçekleşen bir uyumdur.",
       "id": "s08.fen.u02.k10.orta.3",
       "kaynak": "YZ taslağı (kazanım: F.8.2.4.1)",
       "zorluk": "orta"
@@ -46,39 +71,102 @@
   ],
   "kolay_sorular": [
     {
-      "soru": "Eksik sözü seç. Bir ortamda yaşama ve üreme başarısını artıran kalıtsal özelliklere … denir.",
+      "soru": "Canlıların yaşadıkları ortama uyum sağlamasına ne denir?",
       "secenekler": {
-        "a": "eşlenme",
-        "b": "adaptasyon",
-        "c": "buharlaşma"
+        "a": "Adaptasyon",
+        "b": "Solunum",
+        "c": "Beslenme"
       },
-      "dogru": "b",
+      "dogru": "a",
       "median_time_s": 20,
-      "ipucu": "Özetteki ilk bilgiye bak.",
+      "ipucu": "Konunun temel adı.",
+      "aciklama": "Canlıların çevreye uyum sağlaması biyolojide adaptasyon olarak tanımlanır.",
       "id": "s08.fen.u02.k10.kolay.1",
       "kaynak": "YZ taslağı (kazanım: F.8.2.4.1)",
       "zorluk": "kolay"
     },
     {
-      "soru": "Hangi örnek özetteki bilgiye uygundur?",
+      "soru": "Aşağıdakilerden hangisi bir uyum örneğidir?",
       "secenekler": {
-        "a": "Kaktüslerde yaprakların diken biçiminde olması su kaybını azaltır.",
-        "b": "Kaktüslerde yaprakların diken biçiminde olması yağış oluşturur.",
-        "c": "Kaktüslerde yaprakların diken biçiminde olması su kaybını artırır."
+        "a": "Kaktüsün dikenli olması",
+        "b": "İnsanın kitap okuması",
+        "c": "Arabanın hızlanması"
       },
       "dogru": "a",
-      "median_time_s": 20,
-      "ipucu": "Örnekteki sonucu hatırla.",
+      "median_time_s": 25,
+      "ipucu": "Doğal bir canlı özelliği seçmelisin.",
+      "aciklama": "Kaktüslerin dikenleri, çöl ortamında su kaybını önlemek için gelişmiş doğal bir uyum özelliğidir.",
       "id": "s08.fen.u02.k10.kolay.2",
       "kaynak": "YZ taslağı (kazanım: F.8.2.4.1)",
       "zorluk": "kolay"
     }
   ],
+  "kavram_haritasi": {
+    "dugumler": [
+      "Adaptasyon",
+      "Çevresel Şartlar",
+      "Hayatta Kalma",
+      "Neslin Devamı",
+      "Fiziksel Özellikler"
+    ],
+    "baglar": [
+      {
+        "kaynak": "Adaptasyon",
+        "hedef": "Çevresel Şartlar",
+        "etiket": "sağlanır"
+      },
+      {
+        "kaynak": "Adaptasyon",
+        "hedef": "Hayatta Kalma",
+        "etiket": "sağlar"
+      },
+      {
+        "kaynak": "Hayatta Kalma",
+        "hedef": "Neslin Devamı",
+        "etiket": "yol açar"
+      },
+      {
+        "kaynak": "Adaptasyon",
+        "hedef": "Fiziksel Özellikler",
+        "etiket": "oluşturur"
+      }
+    ]
+  },
+  "kartlar": [
+    {
+      "ikon": "🌵",
+      "baslik": "Çöl Uyumu",
+      "metin": "Kaktüsler su tutmak için dikenli yapılar kullanır."
+    },
+    {
+      "ikon": "❄️",
+      "baslik": "Soğuk Uyumu",
+      "metin": "Kutup hayvanları ısıyı korumak için kalın yağlıdır."
+    },
+    {
+      "ikon": "🐫",
+      "baslik": "Kum Uyumu",
+      "metin": "Develerin uzun kirpikleri kumdan korunmayı sağlar."
+    }
+  ],
+  "sesli_anlatim": "Selam! Hiç düşündün mü, neden kutup ayıları beyazdır da ormandaki tavşanlar kahverengidir? Çünkü her canlı, yaşadığı yere en uygun 'kıyafetlere' ve özelliklere sahip olmak zorundadır. Eğer bir canlı yaşadığı yere uyum sağlayamazsa, hayatta kalması çok zorlaşır. Peki, sence bir balık neden karada yaşayamaz? Çünkü onun vücut yapısı sadece suyun içindeki yaşam şartlarına uyumludur. Unutma, uyum bir seçim değil, doğanın sunduğu bir hayatta kalma sanatıdır!",
+  "hatirlatici": "Ortama uyum sağla, neslini koru her an!",
+  "terimler": [
+    {
+      "terim": "Adaptasyon",
+      "tanim": "Canlının yaşama ve üreme şansını artıran kalıcı özellikler."
+    },
+    {
+      "terim": "Çevre",
+      "tanim": "Canlının içinde yaşadığı tüm fiziksel ve biyolojik ortam."
+    }
+  ],
+  "neden": "Canlılar, çevredeki değişken şartlara (sıcaklık, su, besin) uyum sağlayarak enerji tasarrufu yapar ve nesillerini devam ettirirler.",
   "node_id": "s08.fen.u02.k10",
   "uretim": "llm",
   "dogrulandi": false,
-  "model": "GPT-6",
-  "olusturma": "2026-12-19T16:45:38.717141+00:00",
+  "model": "gemma-4-31b-it",
+  "olusturma": "2026-12-20T05:21:41.388786+00:00",
   "ozet_kaynak": "YZ taslağı (kazanım: F.8.2.4.1)",
   "video": null
 }

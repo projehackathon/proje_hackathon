@@ -1,44 +1,78 @@
 {
-  "ozet": "Bir rampanın eğimini azaltmak için aynı yükseklikte rampanın uzunluğu artırılır. Yük taşımayı kolaylaştıran iki rampayı karşılaştırmak için aynı yükle çekme kuvveti ölçülür.",
+  "ozet": "Basit makineler, günlük hayatta iş yapma kolaylığı sağlayan araçlardır. Bu araçlar enerji üretmez veya toplam iş miktarını azaltmaz, sadece kuvvetin yönünü veya büyüklüğünü değiştirerek işi kolaylaştırırlar. Örneğin, ağır bir valizi kamyona yüklerken dik kaldırmak yerine bir rampa (eğik düzlem) kullanmak, daha az kuvvetle işi tamamlamamızı sağlar. Sık yapılan en büyük hata, basit makinelerin işten kazanç sağladığını düşünmektir; aslında kuvvetten kazanç sağlandığında yoldan kayıp yaşanır. Tasarım yaparken hangi makinenin hangi avantajı sunduğunu belirlemek gerekir. Böylece daha verimli düzenekler kurulabilir.",
   "sorular": [
     {
-      "soru": "Boşluğu hangi ifade tamamlar? Yük taşımayı kolaylaştıran iki rampayı karşılaştırmak için aynı yükle … ölçülür.",
+      "soru": "Bir depo görevlisi, 100 kg'lık kasaları kamyona yüklemek için iki farklı rampa tasarlamıştır. Tablodaki verilere göre hangi rampa ile kasa daha az kuvvetle yüklenir?",
       "secenekler": {
-        "a": "rampa rengi",
-        "b": "ortam sıcaklığı",
-        "c": "çekme kuvveti"
+        "a": "Rampa A",
+        "b": "Rampa B",
+        "c": "Her iki rampada kuvvet aynıdır"
       },
-      "dogru": "c",
-      "median_time_s": 35,
-      "ipucu": "Önce verilen durumu incele. Konu: Makine tasarımı.",
+      "dogru": "b",
+      "median_time_s": 60,
+      "ipucu": "Eğik düzlemde yol uzarsa kuvvet azalır.",
+      "aciklama": "Rampa B'nin boyu daha uzun olduğu için kuvvet kazancı daha fazladır, dolayısıyla daha az kuvvet gerekir.",
+      "gorsel": {
+        "tur": "tablo",
+        "baslik": "Rampa Karşılaştırması",
+        "basliklar": [
+          "Rampa",
+          "Yükseklik",
+          "Rampa Boyu"
+        ],
+        "satirlar": [
+          [
+            "Rampa A",
+            "1 metre",
+            "2 metre"
+          ],
+          [
+            "Rampa B",
+            "1 metre",
+            "4 metre"
+          ]
+        ]
+      },
       "id": "s08.fen.u05.k02.orta.1",
       "kaynak": "YZ taslağı (kazanım: F.8.5.1.2)",
       "zorluk": "orta"
     },
     {
-      "soru": "Hangi ifade doğrudur?",
+      "soru": "Ağır bir piyanoyu üst kata çıkarmak isteyen bir nakliyeci, aşağıdaki işlem adımlarından hangisini uyguladığında kuvvetten en fazla kazanç sağlar?",
       "secenekler": {
-        "a": "Bir rampanın eğimini azaltmak için aynı yükseklikte rampanın uzunluğu sabit tutulur.",
-        "b": "Bir rampanın eğimini azaltmak için aynı yükseklikte rampanın uzunluğu artırılır.",
-        "c": "Bir rampanın eğimini azaltmak için aynı yükseklikte rampanın uzunluğu azaltılır."
+        "a": "Piyanoyu merdivenlerden direkt taşımak",
+        "b": "Sabit bir makara kullanmak",
+        "c": "Hareketli makaralardan oluşan bir sistem kurmak"
       },
-      "dogru": "b",
-      "median_time_s": 30,
-      "ipucu": "Seçeneklerde değişen sözcüğe dikkat et.",
+      "dogru": "c",
+      "median_time_s": 70,
+      "ipucu": "Sabit makaralar sadece yön değiştirir, hareketli makaralar kuvveti azaltır.",
+      "aciklama": "Hareketli makaralar yükü paylaştırdığı için kuvvetten kazanç sağlar.",
+      "gorsel": {
+        "tur": "adimlar",
+        "baslik": "Taşıma Yöntemleri",
+        "adimlar": [
+          "Yükü belirle",
+          "Yöntem seç (Merdiven, Sabit Makara, Hareketli Makara)",
+          "Yükü yukarı çek",
+          "Hedefe yerleştir"
+        ]
+      },
       "id": "s08.fen.u05.k02.orta.2",
       "kaynak": "YZ taslağı (kazanım: F.8.5.1.2)",
       "zorluk": "orta"
     },
     {
-      "soru": "Bu örnek en çok hangi başlıkla ilgilidir? Yük taşımayı kolaylaştıran iki rampayı karşılaştırmak için aynı yükle çekme kuvveti ölçülür.",
+      "soru": "Bir kaldıraç düzeneğinde destek noktasını, yüke doğru yaklaştırırsak düzenekte ne gibi bir değişiklik meydana gelir?",
       "secenekler": {
-        "a": "Basit makinelerde iş",
-        "b": "Makine tasarımı",
-        "c": "Su döngüsü"
+        "a": "Kuvvetten kazanç artar ancak kuvvet kolu kısalır",
+        "b": "Kuvvetten kazanç azalır",
+        "c": "Yapılan toplam iş miktarı artar"
       },
-      "dogru": "b",
-      "median_time_s": 30,
-      "ipucu": "Örneğin hangi kavramı açıkladığını düşün.",
+      "dogru": "a",
+      "median_time_s": 60,
+      "ipucu": "Kuvvet kolu ne kadar uzun olursa iş o kadar kolaylaşır.",
+      "aciklama": "Destek yüke yaklaştığında kuvvet kolu uzar, bu da daha az kuvvetle yükü kaldırmayı sağlar.",
       "id": "s08.fen.u05.k02.orta.3",
       "kaynak": "YZ taslağı (kazanım: F.8.5.1.2)",
       "zorluk": "orta"
@@ -46,39 +80,106 @@
   ],
   "kolay_sorular": [
     {
-      "soru": "Eksik sözü seç. Bir rampanın eğimini azaltmak için aynı yükseklikte rampanın uzunluğu ….",
+      "soru": "Aşağıdakilerden hangisi basit makinelerin temel amacıdır?",
       "secenekler": {
-        "a": "artırılır",
-        "b": "sabit tutulur",
-        "c": "azaltılır"
+        "a": "İş miktarını azaltmak",
+        "b": "İş yapma kolaylığı sağlamak",
+        "c": "Sürtünmeyi tamamen yok etmek"
       },
-      "dogru": "a",
-      "median_time_s": 20,
-      "ipucu": "Özetteki ilk bilgiye bak.",
+      "dogru": "b",
+      "median_time_s": 30,
+      "ipucu": "Basit makineler enerjiyi yok etmez, sadece kullanımını kolaylaştırır.",
+      "aciklama": "Basit makineler işten kazanç sağlamaz, sadece kuvvetten veya yoldan kazanç sağlayarak işi kolaylaştırır.",
       "id": "s08.fen.u05.k02.kolay.1",
       "kaynak": "YZ taslağı (kazanım: F.8.5.1.2)",
       "zorluk": "kolay"
     },
     {
-      "soru": "Hangi örnek özetteki bilgiye uygundur?",
+      "soru": "Evde kullanılan makas, basit makinelerden hangisine örnektir?",
       "secenekler": {
-        "a": "Yük taşımayı kolaylaştıran iki rampayı karşılaştırmak için aynı yükle ortam sıcaklığı ölçülür.",
-        "b": "Yük taşımayı kolaylaştıran iki rampayı karşılaştırmak için aynı yükle rampa rengi ölçülür.",
-        "c": "Yük taşımayı kolaylaştıran iki rampayı karşılaştırmak için aynı yükle çekme kuvveti ölçülür."
+        "a": "Kaldıraç",
+        "b": "Makara",
+        "c": "Eğik düzlem"
       },
-      "dogru": "c",
-      "median_time_s": 20,
-      "ipucu": "Örnekteki sonucu hatırla.",
+      "dogru": "a",
+      "median_time_s": 30,
+      "ipucu": "Destek, kuvvet ve yük noktaları olan araçları düşün.",
+      "aciklama": "Makas, destek noktası ortada olan bir kaldıraç sistemidir.",
       "id": "s08.fen.u05.k02.kolay.2",
       "kaynak": "YZ taslağı (kazanım: F.8.5.1.2)",
       "zorluk": "kolay"
     }
   ],
+  "kavram_haritasi": {
+    "dugumler": [
+      "Basit Makineler",
+      "İş Kolaylığı",
+      "Kaldıraç",
+      "Makara",
+      "Eğik Düzlem"
+    ],
+    "baglar": [
+      {
+        "kaynak": "Basit Makineler",
+        "hedef": "İş Kolaylığı",
+        "etiket": "sağlar"
+      },
+      {
+        "kaynak": "Basit Makineler",
+        "hedef": "Kaldıraç",
+        "etiket": "örneğidir"
+      },
+      {
+        "kaynak": "Basit Makineler",
+        "hedef": "Makara",
+        "etiket": "örneğidir"
+      },
+      {
+        "kaynak": "Basit Makineler",
+        "hedef": "Eğik Düzlem",
+        "etiket": "örneğidir"
+      }
+    ]
+  },
+  "kartlar": [
+    {
+      "ikon": "🛠️",
+      "baslik": "Kaldıraç",
+      "metin": "Destek noktası etrafında dönen sert çubuklar."
+    },
+    {
+      "ikon": "🎡",
+      "baslik": "Makara",
+      "metin": "İp ve kasnak yardımıyla yük taşıyan düzenek."
+    },
+    {
+      "ikon": "📐",
+      "baslik": "Eğik Düzlem",
+      "metin": "Yükleri yükseltmek için kullanılan eğimli yüzey."
+    }
+  ],
+  "sesli_anlatim": "Selam! Bugün işleri nasıl kolaylaştırırız onu konuşalım. Hiç çok ağır bir kutuyu kaldırmakta zorlandın mı? İşte tam burada basit makineler imdadımıza yetişiyor. Peki, sence bu makineler işi tamamen yok eder mi? Tabii ki hayır! Sadece işi yapma şeklimizi değiştirerek bizi daha az yormayı hedeflerler. Yani kuvvetten kazandığımızda, biraz daha fazla yol gitmeyi kabul ederiz. Hadi, çevrendeki basit makineleri keşfetmeye ne dersin?",
+  "hatirlatici": "Kuvvet azalırsa yol uzar, basit makine işi kolaylaştırır!",
+  "terimler": [
+    {
+      "terim": "Kuvvet Kazancı",
+      "tanim": "Yükü kaldırmak için gereken kuvvetin azaltılması durumu."
+    },
+    {
+      "terim": "İş",
+      "tanim": "Bir kuvvetin etkisiyle cismin kuvvet doğrultusunda yol alması."
+    },
+    {
+      "terim": "Kuvvet Kolu",
+      "tanim": "Kuvvetin uygulandığı noktanın destek noktasına olan uzaklığı."
+    }
+  ],
+  "neden": "Ağır nesneleri taşımak fiziksel olarak zor olduğu için kuvveti azaltma ihtiyacı duyarız. Enerjinin korunumu yasası gereği, kuvvet azaldığında yol uzar; böylece aynı iş daha az zorlanarak tamamlanır.",
   "node_id": "s08.fen.u05.k02",
   "uretim": "llm",
   "dogrulandi": false,
-  "model": "GPT-6",
-  "olusturma": "2026-12-19T16:45:38.762404+00:00",
+  "model": "gemma-4-31b-it",
+  "olusturma": "2026-12-20T05:32:15.912672+00:00",
   "ozet_kaynak": "YZ taslağı (kazanım: F.8.5.1.2)",
   "video": null
 }
