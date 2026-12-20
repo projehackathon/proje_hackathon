@@ -13,6 +13,7 @@ export function describeCell(c) {
   if (c.shape === 'dots') return `noktalar: ${c.marks.map((m) => (m ? 'dolu' : 'boş')).join(', ')}`
   if (c.shape === 'heights') return `kule yükseklikleri: ${c.heights.map((r) => r.join('-')).join(' / ')}`
   if (c.shape === 'bars') return `sütun yükseklikleri: ${c.heights.join(', ')}`
+  if (c.shape === 'pips') return `${c.n} nokta`
   const rot = c.shape === 'arrow' ? `, ${c.rot} derece döndürülmüş` : c.rot ? `, ${c.rot} derece` : ''
   return `${c.count} adet ${COLOR_TR[c.color]} ${FILL_TR[c.fill]} ${SHAPE_TR[c.shape]}${rot}`
 }

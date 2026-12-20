@@ -50,6 +50,17 @@ export default function ShapeToken({ c }) {
       </g>
     )
   }
+  if (c.shape === 'pips') {
+    // n adet nokta, 4x4 ızgarada (sayıyı rakam olmadan, görsel olarak gösterir)
+    const n = Math.max(0, Math.min(16, c.n))
+    return (
+      <g>
+        {Array.from({ length: n }, (_, i) => (
+          <circle key={i} cx={20 + (i % 4) * 20} cy={20 + Math.floor(i / 4) * 20} r="7" fill={COLORS[c.color] ?? COLORS.blue} />
+        ))}
+      </g>
+    )
+  }
   if (c.shape === 'bars') {
     const max = 4
     return (

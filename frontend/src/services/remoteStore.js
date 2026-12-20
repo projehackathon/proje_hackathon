@@ -11,9 +11,10 @@ const EVENT_OF = (k) =>
       : k.startsWith('mg.wellbeing') ? 'mg:wellbeing'
         : k.startsWith('mg.grade') ? 'mg:grade' : 'mg:store'
 const pending = new Map()
+const denied = new Set() // bu kullanıcının yazma yetkisi olmayan anahtarlar (403): tekrar gönderme
 
 export function push(key) {
-  if (MOCK || !getToken() || LOCAL_ONLY.has(key) || !key.startsWith(PREFIX)) return
+  if (MOCK || !getToken() || denied.has(key) || LOCAL_ONLY.has(key) || !key.startsWith(PREFIX)) return
   clearTimeout(pending.get(key))
   pending.set(key, setTimeout(async () => {
     pending.delete(key)
@@ -23,6 +24,7 @@ export function push(key) {
       const r = await fetch(`/api/kv/${encodeURIComponent(key)}`, {
         method: 'PUT', headers: { 'Content-Type': 'application/json', ...authHeaders() }, body: JSON.stringify({ value }),
       })
+      if (r.status === 403) denied.add(key)
       if (r.ok && key === 'mg.messages') {
         const { value: merged } = await r.json() // sunucu iki sekmenin mesajlarını birleştirir
         apply(key, merged)

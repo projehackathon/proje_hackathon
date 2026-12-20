@@ -7,7 +7,8 @@ import { pretestService } from '../services/pretestService.js'
 import { syncProfile } from '../services/profileSync.js'
 import { gradeToTier, tierLabel } from '../utils/grade.js'
 import AudioPlayer from './AudioPlayer.jsx'
-import { questionsForTier } from './bank/index.js'
+import { questionsForTier, seedOf } from './bank/index.js'
+import { PREFERENCE, preferenceScores } from './bank/preference.js'
 import { scoreSession } from './engine/scoring.js'
 import ResultReport from './ResultReport.jsx'
 import MatrixGrid from './svg/MatrixGrid.jsx'
@@ -19,13 +20,17 @@ const A11Y_KEY = 'mg.a11y.audio'
 
 export default function PretestRunner({ grade, studentId, onLearn }) {
   const tier = gradeToTier(grade)
-  const questions = useMemo(() => questionsForTier(tier), [tier])
+  // Her öğrenci ve her denemede eşdeğer soruların farklı biçimleri gelir.
+  const [attempt, setAttempt] = useState(() => pretestService.history(studentId).length)
+  const questions = useMemo(() => questionsForTier(tier, seedOf(`${studentId}:${attempt}`)), [tier, studentId, attempt])
   const [stage, setStage] = useState('intro')
   const [accessible, setAccessible] = useState(() => localStorage.getItem(A11Y_KEY) === '1')
   const [i, setI] = useState(0)
   const [choice, setChoice] = useState(null)
   const [answers, setAnswers] = useState({})
   const [result, setResult] = useState(null)
+  const [picks, setPicks] = useState({})
+  const [pi, setPi] = useState(0)
   const t0 = useRef(0)
   const listens = useRef(0)
 
@@ -47,12 +52,19 @@ export default function PretestRunner({ grade, studentId, onLearn }) {
       setChoice(null)
       return
     }
-    const res = scoreSession(questions, all)
-    pretestService.save(studentId, { grade, tier, channels: res.channels, dominant: res.dominant, overallPct: res.overallPct, details: res.details })
+    setStage('pref') // performans soruları bitti; kısa tercih anketi
+  }, [choice, answers, q, i, questions])
+
+  function pick(channel) {
+    const all = { ...picks, [PREFERENCE[pi].id]: channel }
+    setPicks(all)
+    if (pi + 1 < PREFERENCE.length) return setPi(pi + 1)
+    const res = { ...scoreSession(questions, answers), preference: preferenceScores(all) }
+    pretestService.save(studentId, { grade, tier, channels: res.channels, dominant: res.dominant, overallPct: res.overallPct, details: res.details, preference: res.preference })
     syncProfile(studentId, grade)
     setResult(res)
     setStage('result')
-  }, [choice, answers, q, i, questions, studentId, grade, tier])
+  }
 
   useEffect(() => {
     if (stage !== 'quiz') return undefined
@@ -66,7 +78,25 @@ export default function PretestRunner({ grade, studentId, onLearn }) {
   }, [stage, q, choice, next])
 
   function restart() {
-    setAnswers({}); setI(0); setChoice(null); setResult(null); setStage('intro')
+    setAnswers({}); setI(0); setChoice(null); setResult(null); setPicks({}); setPi(0); setAttempt((a) => a + 1); setStage('intro')
+  }
+
+  if (stage === 'pref') {
+    const item = PREFERENCE[pi]
+    return (
+      <div className="pretest-wrap">
+        <section className="card stack">
+          <span className="pill lab-pill">Kısa anket · {pi + 1}/{PREFERENCE.length}</span>
+          <p className="muted small">Doğru ya da yanlış cevap yok; sana en yakın olanı seç.</p>
+          <h3 style={{ margin: 0 }}>{item.q}</h3>
+          <div className="opt-grid text" role="radiogroup" aria-label="Tercih">
+            {Object.entries(item.o).map(([ch, text]) => (
+              <button key={ch} className="opt" onClick={() => pick(ch)}>{text}</button>
+            ))}
+          </div>
+        </section>
+      </div>
+    )
   }
 
   if (stage === 'result') return <ResultReport result={result} questions={questions} grade={grade} onRetry={restart} onLearn={onLearn} />
@@ -77,7 +107,7 @@ export default function PretestRunner({ grade, studentId, onLearn }) {
         <section className="card stack">
           <span className="pill lab-pill">Bilişsel Eğilim ve Öğrenme Profili</span>
           <h2 style={{ margin: 0 }}>{tierLabel(grade)} testi</h2>
-          <p className="muted">12 soru: 4 görsel, 4 işitsel, 4 sözel. IQ testi formatından ilham alınmış soru tipleri kullanılır. Süre baskısı yoktur; zor sorular daha çok puan getirir.</p>
+          <p className="muted">{questions.length} soru ve 6 soruluk kısa bir anket. {questions.some((x) => x.group) ? 'Aynı tür sorular görsel, sesli ya da yazılı olarak karışık gelir; hangi biçimde daha iyi çözdüğünü görürüz.' : '4 görsel, 4 işitsel, 4 sözel soru.'} Süre baskısı yoktur; zor sorular daha çok puan getirir.</p>
           <ul className="muted small intro-list">
             <li><Eye size={14} /> Görsel: örüntü ve matris soruları</li>
             <li><Ear size={14} /> İşitsel: sesi dinleyip cevapla (kulaklık önerilir). Her soruda 2 tekrar dinleme hakkın var.</li>

@@ -2942,3 +2942,7 @@ pre {
 .login-form label { display: grid; gap: 4px; font-size: .9em; font-weight: 600; }
 .login-form input { padding: 10px 12px; border-radius: 10px; border: 1px solid var(--border-strong, #ccc); background: var(--surface, #fff); color: inherit; font: inherit; }
 .login-pass { margin-top: 10px; } .login-pass summary { cursor: pointer; color: var(--text-soft, #555); font-size: .9em; } .login-pass form { margin-top: 10px; }
+
+.pref-compare { padding: 12px; border-radius: 12px; background: var(--surface-alt, #f4f1ec); }
+.pref-grid { display: grid; grid-template-columns: auto 1fr 1fr; gap: 8px 12px; align-items: center; }
+.res-track.sm { height: 10px; }

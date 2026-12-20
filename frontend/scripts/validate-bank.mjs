@@ -32,6 +32,17 @@ for (const [tier, qs] of Object.entries(BANK)) {
     if (JSON.stringify(q).match(/https?:\/\//)) err(`${at}: harici bağlantı yasak`)
   }
 }
+// Eşdeğer üçlüler: her grupta görsel+işitsel+sözel, aynı cevap, aynı seçenek sayısı, aynı zorluk
+for (const [tier, qs] of Object.entries(BANK)) {
+  const groups = Map.groupBy ? Map.groupBy(qs.filter((q) => q.group), (q) => q.group) : new Map()
+  for (const [g, items] of groups) {
+    const chs = items.map((q) => q.channel).sort().join(',')
+    if (chs !== 'audio,verbal,visual') err(`${tier}/${g}: üç kanal eksik (${chs})`)
+    if (new Set(items.map((q) => q.answer)).size !== 1) err(`${tier}/${g}: kanallar arasında cevap farklı`)
+    if (new Set(items.map((q) => q.options.length)).size !== 1) err(`${tier}/${g}: seçenek sayısı farklı`)
+    if (new Set(items.map((q) => q.difficulty)).size !== 1) err(`${tier}/${g}: zorluk farklı`)
+  }
+}
 const total = Object.values(BANK).reduce((a, q) => a + q.length, 0)
 console.log(`${total} soru, ${ids.size} benzersiz id`)
 if (errs.length) { console.error(errs.join('\n')); process.exit(1) }
