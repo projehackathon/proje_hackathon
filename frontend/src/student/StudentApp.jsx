@@ -7,6 +7,7 @@ import MoodCheckIn from '../components/MoodCheckIn.jsx'
 import { wellbeingService } from '../services/wellbeingService.js'
 import PretestRunner from '../pretest/PretestRunner.jsx'
 import { profileService } from '../services/profileService.js'
+import { pretestService } from '../services/pretestService.js'
 import { syncProfile } from '../services/profileSync.js'
 import { gradeToTier } from '../utils/grade.js'
 import { AnimatePresence, motion } from 'framer-motion'
@@ -101,6 +102,8 @@ export default function StudentApp() {
     setStartRec(null)
     setLessonStart(null)
     setActiveLabId(null)
+    // İlk giriş: sınıf seçildi ve henüz Öğrenme Profili testi yok → testi hemen aç.
+    if (!grade && !pretestService.latest(account.id)) setTab('pretest')
   }
 
   function handleStartSession(sess, rec) {
