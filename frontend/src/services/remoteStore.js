@@ -1,7 +1,7 @@
 // Arayüz verilerini backend veritabanıyla eşitler (mesajlar, check-in, profil testi geçmişi, sınıf, veli eşleşmeleri).
 // Servisler okumayı yine anında localStorage'dan yapar; yazınca burası backend'e gönderir,
 // açılışta ve birkaç saniyede bir backend'den çekip yerel kopyayı günceller (başka cihaz/tarayıcı değişiklikleri).
-import { MOCK } from '../api.js'
+import { MOCK, authHeaders, getToken } from '../api.js'
 
 const PREFIX = 'mg.'
 const LOCAL_ONLY = new Set(['mg.session', 'mg.a11y.audio'])
@@ -13,7 +13,7 @@ const EVENT_OF = (k) =>
 const pending = new Map()
 
 export function push(key) {
-  if (MOCK || LOCAL_ONLY.has(key) || !key.startsWith(PREFIX)) return
+  if (MOCK || !getToken() || LOCAL_ONLY.has(key) || !key.startsWith(PREFIX)) return
   clearTimeout(pending.get(key))
   pending.set(key, setTimeout(async () => {
     pending.delete(key)
@@ -21,7 +21,7 @@ export function push(key) {
     try { value = JSON.parse(value) } catch { /* düz metin */ }
     try {
       const r = await fetch(`/api/kv/${encodeURIComponent(key)}`, {
-        method: 'PUT', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ value }),
+        method: 'PUT', headers: { 'Content-Type': 'application/json', ...authHeaders() }, body: JSON.stringify({ value }),
       })
       if (r.ok && key === 'mg.messages') {
         const { value: merged } = await r.json() // sunucu iki sekmenin mesajlarını birleştirir
@@ -40,9 +40,9 @@ function apply(key, value) {
 }
 
 export async function pull() {
-  if (MOCK) return
+  if (MOCK || !getToken()) return
   try {
-    const r = await fetch(`/api/kv?prefix=${PREFIX}`)
+    const r = await fetch(`/api/kv?prefix=${PREFIX}`, { headers: authHeaders() })
     if (!r.ok) return
     const { items } = await r.json()
     const remote = new Set(Object.keys(items))

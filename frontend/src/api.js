@@ -10,13 +10,19 @@ export function setStudentId(id) {
 }
 const SESSION_ID = `sess_${Date.now()}`
 
+const TOKEN_KEY = 'mg.token'
+export const getToken = () => sessionStorage.getItem(TOKEN_KEY)
+export const setToken = (t) => (t ? sessionStorage.setItem(TOKEN_KEY, t) : sessionStorage.removeItem(TOKEN_KEY))
+export const authHeaders = () => (getToken() ? { Authorization: `Bearer ${getToken()}` } : {})
+
 /** Ham istek: { status, body } döner (202 gibi durumları ayırt etmek için). */
 async function raw(path, options = {}) {
   if (MOCK) {
     const { mockFetch } = await import('./mock/server.js')
     return mockFetch(path, options)
   }
-  const r = await fetch(`/api${path}`, { headers: { 'Content-Type': 'application/json' }, ...options })
+  const r = await fetch(`/api${path}`, { ...options, headers: { 'Content-Type': 'application/json', ...authHeaders(), ...(options.headers ?? {}) } })
+  if (r.status === 401 && getToken()) window.dispatchEvent(new CustomEvent('mg:unauthorized'))
   const text = await r.text()
   let body = null
   try {
@@ -85,3 +91,11 @@ export async function askCoach({ message, student_id, sinif, ders, konu }) {
   if (MOCK) return { reply: 'Birlikte düşünelim: konuyu kendi cümlelerinle anlatır mısın?', source: 'local' }
   return req('/coach', { method: 'POST', body: JSON.stringify({ message, student_id, sinif, ders, konu }) })
 }
+
+/** Giriş: { token, account }. Parola yalnızca bu isteğe gider, saklanmaz. */
+export async function apiLogin(kullanici, parola) {
+  const { status, body } = await raw('/auth/login', { method: 'POST', body: JSON.stringify({ kullanici, parola }) })
+  if (status !== 200) throw new Error(body?.detail ?? 'Giriş başarısız')
+  return body
+}
+export const apiLogout = () => raw('/auth/logout', { method: 'POST' }).catch(() => null)

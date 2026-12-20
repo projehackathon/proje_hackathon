@@ -1,0 +1,9 @@
+{
+  "_aciklama": "Demo hesapları (seed). Parolalar yalnızca demo içindir; veritabanına açılışta tuzlu PBKDF2 özetiyle yazılır. Gerçek kullanımda bu dosya kaldırılır ve hesaplar kayıt akışıyla oluşturulur.",
+  "siniflar": [{ "id": "8A", "ad": "8/A", "sinif": 8, "ogrenciler": ["ayse"] }],
+  "hesaplar": [
+    { "id": "ayse", "rol": "student", "ad": "Ayşe", "tam_ad": "Ayşe Yılmaz", "sinif": 8, "link_kodu": "AYSE-2026", "ogrenci_kimligi": "Ayşe", "parola": "ayse2026" },
+    { "id": "fatma", "rol": "parent", "ad": "Fatma Hanım", "tam_ad": "Fatma Yılmaz (Ayşe'nin annesi)", "cocuklar": ["ayse"], "parola": "fatma2026" },
+    { "id": "mehmet-ogr", "rol": "teacher", "ad": "Mehmet Öğretmen", "tam_ad": "Mehmet Kaya · 8/A Sınıf Öğretmeni", "siniflar": ["8A"], "parola": "mehmet2026" }
+  ]
+}

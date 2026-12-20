@@ -35,6 +35,8 @@ Destek kartı (kolay adım, deney, mola)        Veli / öğretmen paneli (canlı
 | Destek kartı | Kolay adım / deney / 2 dk mola / konuya dön | `components/SupportChoice.jsx` | Öneri motorunun geri adım kararı |
 | Sanal laboratuvarlar | 30+ etkileşimli deney | `frontend/src/labs/` | Konu eşleşmesi, ders yolunda adım |
 | Veli & öğretmen paneli | Gelişim, profil, iyi oluş, canlı duygu/risk, mesajlaşma | `screens/ParentDashboard.jsx`, `layouts/` | Profil testi, check-in, canlı motor |
+| Giriş ve yetki | Parolalı giriş, oturum belirteci; öğrenci kendi, veli çocuğunun, öğretmen sınıfının verisini görür | `backend/app/auth.py`, `screens/Login.jsx` | Demo hesaplar: `data/hesaplar.json` |
+| Veritabanı | Olaylar, duygu/risk, koç sohbeti, mesajlar, check-in, profil geçmişi, sınıf, hesaplar, oturumlar | `backend/app/db.py` → `data/kitabim.db` | Açılışta olaylardan durum geri kurulur |
 
 ## İçerik durumu
 
@@ -44,7 +46,6 @@ Destek kartı (kolay adım, deney, mola)        Veli / öğretmen paneli (canlı
 
 ## Bilinen sınırlar
 
-- Giriş demo hesaplarla; backend durumu bellek içi (yeniden başlatınca canlı risk/duygu sıfırlanır).
+- Hesaplar demo seed'den gelir (kayıt ekranı yok); demo parolaları `data/hesaplar.json` içinde.
 - Üretilen içerik öğretmen onayından geçmiyor; bağımsız doğrulayıcı yok, hata olabilir.
 - Duygu analizi eğitilmiş model değil; küçük, bizim yazdığımız örneklerle sınandı.
-- Motor, öğrencinin hangi konuda olduğunu ilk cevap/içerik olayından öğrenir; konu açılır açılmaz değil.

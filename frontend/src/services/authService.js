@@ -1,5 +1,6 @@
 // Kimlik ve eşleşme servisi. Şimdilik localStorage; arayüz sabit kalır, sonra FastAPI'ye bağlanır.
 // TODO(backend): parola/oturum belirteci, gerçek kullanıcı tablosu, KVKK onayı.
+import { apiLogin, apiLogout, getToken, MOCK, setToken } from '../api.js'
 import { push } from './remoteStore.js'
 import { DEMO_ACCOUNTS, DEMO_CLASSES } from '../data/demoAccounts.js'
 
@@ -17,15 +18,28 @@ export const authService = {
 
   currentAccount() {
     const id = sessionStorage.getItem(SESSION_KEY)
+    if (!MOCK && !getToken()) return null // belirteç yoksa oturum yok
     return id ? byId(id) : null
   },
-  login(accountId) {
-    const acc = byId(accountId)
+  /** Backend'de parola doğrulanır; dönen belirteç sekme oturumunda tutulur. */
+  async login(accountId, password) {
+    const id = String(accountId).trim()
+    if (!MOCK) {
+      const { token, account } = await apiLogin(id, password)
+      setToken(token)
+      sessionStorage.setItem(SESSION_KEY, account.id)
+      return byId(account.id) ?? { id: account.id, role: account.rol, name: account.ad, fullName: account.tam_ad }
+    }
+    const acc = byId(id)
     if (!acc) throw new Error('Hesap bulunamadı')
-    sessionStorage.setItem(SESSION_KEY, accountId)
+    sessionStorage.setItem(SESSION_KEY, id)
     return acc
   },
-  logout() { sessionStorage.removeItem(SESSION_KEY) },
+  logout() {
+    apiLogout()
+    setToken(null)
+    sessionStorage.removeItem(SESSION_KEY)
+  },
 
   // Ebeveyn ↔ öğrenci: seed bağlantıları + öğrenci eşleşme koduyla eklenenler
   linkedStudents(parentId) {

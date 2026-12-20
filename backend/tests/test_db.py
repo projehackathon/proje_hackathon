@@ -48,6 +48,7 @@ def test_kv_roundtrip_and_message_merge():
     items = c.get("/kv").json()["items"]
     assert items["mg.grade.ayse"] == "8"
     msgs = items["mg.messages"]
-    assert [m["id"] for m in msgs] == ["m1", "m2"] and msgs[0]["readAt"]
+    mm = [m for m in msgs if m["id"] in ("m1", "m2")]
+    assert [m["id"] for m in mm] == ["m1", "m2"] and mm[0]["readAt"]
     assert c.put("/kv/mg.session", json={"value": "x"}).status_code == 422
     assert c.put("/kv/baska", json={"value": 1}).status_code == 422

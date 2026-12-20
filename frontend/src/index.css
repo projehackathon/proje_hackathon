@@ -2938,3 +2938,6 @@ pre {
 .ch-rel { list-style: none; margin: 0; padding: 0; display: grid; gap: 6px; }
 .ch-rel li { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; }
 .ch-arrow { font-size: .85em; color: var(--text-soft, #555); font-style: italic; }
+
+.login-form label { display: grid; gap: 4px; font-size: .9em; font-weight: 600; }
+.login-form input { padding: 10px 12px; border-radius: 10px; border: 1px solid var(--border-strong, #ccc); background: var(--surface, #fff); color: inherit; font: inherit; }

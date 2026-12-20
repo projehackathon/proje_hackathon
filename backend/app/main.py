@@ -6,12 +6,12 @@ import os
 import re
 from pathlib import Path
 
-from fastapi import FastAPI, HTTPException
+from fastapi import Depends, FastAPI, Header, HTTPException
 from fastapi.middleware.cors import CORSMiddleware
 from fastapi.responses import JSONResponse
 from pydantic import BaseModel, Field
 
-from . import db, demo
+from . import auth, db, demo
 from .content import get_content
 from .curriculum import Curriculum
 from .engine import risk as risk_mod
@@ -43,7 +43,9 @@ def build_engine() -> Engine:
 
 engine = build_engine()
 # Kalıcılık: açılışta kayıtlı olaylardan durumu geri kur, sonra yeni olayları kaydet.
+auth.setup()
 RESTORED = engine.replay(db.ui_events())
+DEMO_NAMES = {name for name, _ in demo.SEED}  # öğretmen panelindeki hazır demo öğrencileri
 engine.store = db.record_event
 app = FastAPI(title="MindGraph", version="1.0.0")
 app.add_middleware(
@@ -100,11 +102,13 @@ _COACH_LOCAL = {
 
 
 @app.post("/coach")
-def coach(body: CoachIn) -> dict:
+def coach(body: CoachIn, u: dict = Depends(auth.current)) -> dict:
     """Öğrenme koçu. Duygu ve kopma riski motor durumundan okunur; üslup buna göre seçilir.
     LLM yoksa ya da hata verirse aynı duyguya uygun yerel yanıt döner."""
     from .content import llm
 
+    if body.student_id:
+        auth.require_student(u, body.student_id)
     st = engine.state(body.student_id) if body.student_id else None
     emo = st.emotion_label if st and st.emotion_conf >= 0.6 else "nötr"
     risk_level = risk_mod.level(st.risk) if st else "green"
@@ -149,28 +153,90 @@ class KvIn(BaseModel):
 
 
 @app.get("/kv")
-def kv_list(prefix: str = "mg.") -> dict:
-    """Arayüzün kalıcı verileri (mesajlar, check-in, profil testi geçmişi, sınıf, veli eşleşmeleri)."""
+def kv_list(prefix: str = "mg.", u: dict = Depends(auth.current)) -> dict:
+    """Arayüzün kalıcı verileri; yalnızca kullanıcının görebildikleri döner."""
     if not prefix.startswith("mg."):
         raise HTTPException(422, "Önek mg. ile başlamalı")
-    return {"items": db.kv_all(prefix)}
+    items = {k: v for k, v in db.kv_all(prefix).items() if _kv_can(u, k, write=False)}
+    if "mg.messages" in items and u["rol"] != "system":
+        items["mg.messages"] = [m for m in items["mg.messages"] if _in_conv(u, m)]
+    return {"items": items}
+
+
+PER_STUDENT = ("mg.grade.", "mg.pretestHistory.", "mg.wellbeing.")
+
+
+def _in_conv(u: dict, m: dict) -> bool:
+    return isinstance(m, dict) and u["id"] in str(m.get("convId", "")).split(":")
+
+
+def _kv_can(u: dict, key: str, write: bool) -> bool:
+    if u["rol"] == "system":
+        return True
+    for pre in PER_STUDENT:
+        if key.startswith(pre):
+            acc = key[len(pre):]
+            return acc == u["id"] if write else acc in auth.visible_accounts(u)
+    if key in ("mg.messages", "mg.messages.seeded"):
+        return u["rol"] in ("parent", "teacher")
+    if key == "mg.parentLinks":
+        return u["rol"] in ("parent", "teacher") and (not write or u["rol"] == "parent")
+    return False
 
 
 @app.put("/kv/{key}")
-def kv_set(key: str, body: KvIn) -> dict:
+def kv_set(key: str, body: KvIn, u: dict = Depends(auth.current)) -> dict:
     if not KV_KEY.fullmatch(key) or key == "mg.session":
         raise HTTPException(422, "Geçersiz anahtar")
+    if not _kv_can(u, key, write=True):
+        raise HTTPException(403, "Bu veriyi değiştirme yetkin yok")
+    value = body.value
+    if key == "mg.messages" and u["rol"] != "system" and isinstance(value, list):
+        # Yalnızca kendi konuşmaları; yeni mesajın göndereni kendisi olmalı (başkası adına yazamaz).
+        old = {m.get("id"): m for m in db.kv_all("mg.messages").get("mg.messages", []) or []}
+        value = [m for m in value if _in_conv(u, m)
+                 and (m.get("id") in old or (m.get("from") or {}).get("id") == u["id"])]
+    if key == "mg.parentLinks" and u["rol"] == "parent" and isinstance(value, dict):
+        merged = db.kv_all("mg.parentLinks").get("mg.parentLinks", {}) or {}
+        merged[u["id"]] = value.get(u["id"], [])
+        value = merged
     if len(json.dumps(body.value, ensure_ascii=False)) > KV_MAX:
         raise HTTPException(413, "Değer çok büyük")
     from datetime import datetime, timezone
 
-    return {"key": key, "value": db.kv_put(key, body.value, datetime.now(timezone.utc).isoformat())}
+    saved = db.kv_put(key, value, datetime.now(timezone.utc).isoformat())
+    if key == "mg.messages" and u["rol"] != "system":
+        saved = [m for m in saved if _in_conv(u, m)]
+    return {"key": key, "value": saved}
 
 
 @app.get("/students/{student_id}/history")
-def student_history(student_id: str, limit: int = 200) -> dict:
+def student_history(student_id: str, limit: int = 200, u: dict = Depends(auth.current)) -> dict:
+    auth.require_student(u, student_id, DEMO_NAMES)
     """Kalıcı geçmiş: koç sohbeti, duygu/risk sinyalleri ve öğretmen uyarıları (en yeni önce)."""
     return {"student_id": student_id, **db.history(student_id, max(1, min(limit, 1000)))}
+
+
+class LoginIn(BaseModel):
+    kullanici: str = Field(min_length=1, max_length=80)
+    parola: str = Field(min_length=1, max_length=200)
+
+
+@app.post("/auth/login")
+def auth_login(body: LoginIn) -> dict:
+    token, account = auth.login(body.kullanici.strip(), body.parola)
+    return {"token": token, "account": account}
+
+
+@app.get("/auth/me")
+def auth_me(u: dict = Depends(auth.current)) -> dict:
+    return {"account": u}
+
+
+@app.post("/auth/logout")
+def auth_logout(authorization: str | None = Header(default=None), u: dict = Depends(auth.current)) -> dict:
+    auth.logout((authorization or "").removeprefix("Bearer ").strip())
+    return {"ok": True}
 
 
 # ----------------------------------------------------------------------- genel
@@ -220,8 +286,10 @@ def pretest(sinif: int = 8) -> dict:
 
 # ----------------------------------------------------------------------- olaylar
 @app.post("/events")
-def post_event(ev: EventIn) -> dict:
-    """Arayüz olayını işler; türetilmiş olayları ('derived') döner."""
+def post_event(ev: EventIn, u: dict = Depends(auth.current)) -> dict:
+    """Arayüz olayını işler; türetilmiş olayları ('derived') döner. Öğrenci yalnızca kendi adına olay gönderir."""
+    if u["rol"] != "system" and not (u["rol"] == "student" and u.get("ogrenci_kimligi") == ev.student_id):
+        raise HTTPException(403, "Yalnızca öğrenci kendi adına olay gönderebilir")
     if ev.event_type not in UI_EVENTS:
         raise HTTPException(422, f"Arayüz bu olayı gönderemez: {ev.event_type}")
     p = ev.payload
@@ -243,7 +311,8 @@ def post_event(ev: EventIn) -> dict:
 
 # ----------------------------------------------------------------------- öğrenci / öğretmen
 @app.get("/students/{student_id}")
-def student(student_id: str) -> dict:
+def student(student_id: str, u: dict = Depends(auth.current)) -> dict:
+    auth.require_student(u, student_id, DEMO_NAMES)
     st = engine.state(student_id)
     return {
         "student_id": st.student_id, "sinif": st.sinif, "ders_id": st.ders_id,
@@ -256,19 +325,24 @@ def student(student_id: str) -> dict:
 
 
 @app.post("/students/{student_id}/reset")
-def reset(student_id: str) -> dict:
+def reset(student_id: str, u: dict = Depends(auth.current)) -> dict:
+    auth.require_role(u, "teacher", "student")
+    auth.require_student(u, student_id, DEMO_NAMES)
     engine.reset(student_id)
     db.forget(student_id)
     return {"ok": True}
 
 
 @app.get("/teacher/overview")
-def teacher_overview(sinif: int | None = None, ders_id: str | None = None) -> dict:
-    return {"students": engine.overview(sinif, ders_id)}
+def teacher_overview(sinif: int | None = None, ders_id: str | None = None, u: dict = Depends(auth.current)) -> dict:
+    auth.require_role(u, "teacher")
+    rows = engine.overview(sinif, ders_id)
+    return {"students": [r for r in rows if auth.can_see_student(u, r["student_id"], DEMO_NAMES)]}
 
 
 @app.post("/demo/seed")
-def demo_seed() -> dict:
+def demo_seed(u: dict = Depends(auth.current)) -> dict:
     """Öğretmen paneli için 4-5 hazır öğrenci (gerçek olaylarla üretilir). Canlı demo öğrencisi etkilenmez."""
+    auth.require_role(u, "teacher")
     names = set(demo.seed(engine))
     return {"students": [r for r in engine.overview() if r["student_id"] in names]}

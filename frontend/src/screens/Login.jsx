@@ -12,11 +12,25 @@ const ICON = { student: GraduationCap, parent: Heart, teacher: Presentation }
 export default function Login({ go }) {
   const { login } = useAuth()
   const [role, setRole] = useState('student')
+  const [user, setUser] = useState('')
+  const [pass, setPass] = useState('')
+  const [err, setErr] = useState('')
+  const [busy, setBusy] = useState(false)
   const accounts = authService.accountsByRole(role)
 
-  function enter(id) {
-    const acc = login(id)
-    go(ROLES[acc.role].home, { replace: true })
+  async function submit(e) {
+    e.preventDefault()
+    if (!user.trim() || !pass) return setErr('Kullanıcı adı ve parola gerekli.')
+    setBusy(true)
+    setErr('')
+    try {
+      const acc = await login(user, pass)
+      go(ROLES[acc.role].home, { replace: true })
+    } catch (ex) {
+      setErr(ex.message || 'Giriş başarısız')
+    } finally {
+      setBusy(false)
+    }
   }
 
   return (
@@ -42,16 +56,27 @@ export default function Login({ go }) {
           })}
         </div>
 
+        <form className="stack login-form" onSubmit={submit}>
+          <label>Kullanıcı adı
+            <input value={user} onChange={(e) => setUser(e.target.value)} autoComplete="username" placeholder="ör. ayse" />
+          </label>
+          <label>Parola
+            <input type="password" value={pass} onChange={(e) => setPass(e.target.value)} autoComplete="current-password" />
+          </label>
+          {err && <p className="banner warn small" role="alert">{err}</p>}
+          <button className="primary big" disabled={busy}>{busy ? 'Giriş yapılıyor…' : 'Giriş yap'}</button>
+        </form>
+
         <h3 className="login-sub">Demo hesabı ({ROLES[role].label})</h3>
         <div className="stack">
           {accounts.map((a) => (
-            <button key={a.id} className="demo-account" onClick={() => enter(a.id)}>
+            <button key={a.id} type="button" className="demo-account" onClick={() => { setUser(a.id); setErr('') }}>
               <span className="avatar" aria-hidden="true">{a.name.charAt(0)}</span>
-              <span className="demo-meta"><strong>{a.fullName}</strong><small>Tek tıkla giriş yap</small></span>
+              <span className="demo-meta"><strong>{a.fullName}</strong><small>Kullanıcı adı: {a.id}</small></span>
             </button>
           ))}
         </div>
-        <p className="muted small login-note">Demo: öğrenci, bağlı velisi ve sınıf öğretmeni aynı veriyi paylaşır.</p>
+        <p className="muted small login-note">Demo parolaları proje içindeki <code>data/hesaplar.json</code> dosyasında. Öğrenci, bağlı velisi ve sınıf öğretmeni aynı veriyi paylaşır.</p>
       </motion.div>
     </div>
   )
