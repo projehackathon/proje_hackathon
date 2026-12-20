@@ -81,7 +81,9 @@ export default function ParentDashboard({ student, onMessage, viewer = 'Ebeveyn'
         <Kpi icon={BookOpen} label="Genel akademik ilerleme" value={`%${d.overall}`} sub="demo verisi" />
         <Kpi icon={Clock} label="Haftalık çalışma süresi" value={`${Math.floor(d.week / 60)} sa ${d.week % 60} dk`} />
         <Kpi icon={Activity} label="Baskın öğrenme profili" value={dom} sub={d.profile.live ? 'son testten (canlı)' : 'örnek profil: test çözülmedi'} />
-        <Kpi icon={HeartPulse} label="Check-in iyi oluş / motivasyon" value={`Motivasyon ${MOOD[last.motivation]}`} sub={`Enerji ${MOOD[last.energy]} · Stres ${MOOD[last.stress]}`} tone={d.alert ? 'warn' : ''} />
+        {live && live.emotion.confidence >= 0.6
+          ? <Kpi icon={HeartPulse} label="Güncel iyi oluş / motivasyon" value={EMO[live.emotion.label] ?? live.emotion.label} sub={`canlı: son sohbet/ders · güven %${Math.round(live.emotion.confidence * 100)}`} tone={['kaygı', 'bıkkınlık', 'kafa_karışıklığı'].includes(live.emotion.label) ? 'warn' : ''} />
+          : <Kpi icon={HeartPulse} label="Güncel iyi oluş / motivasyon" value={`Motivasyon ${MOOD[last.motivation]}`} sub={`check-in/demo · Enerji ${MOOD[last.energy]} · Stres ${MOOD[last.stress]}`} tone={d.alert ? 'warn' : ''} />}
       </div>
 
       <section className="card stack">
