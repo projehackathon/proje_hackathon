@@ -27,10 +27,15 @@ def log(msg: str) -> None:
         f.write(line + "\n")
 
 
+FIRST: list[str] = []  # önce üretilecek dersler (--once fen,matematik)
+
+
 def lessons(order: list[int], all_rest: bool):
     grades = order + ([g for g in range(1, 13) if g not in order] if all_rest else [])
     for g in grades:
-        for f in sorted((DATA / "mufredat" / f"s{g:02}").glob("*.json")):
+        files = sorted((DATA / "mufredat" / f"s{g:02}").glob("*.json"))
+        files.sort(key=lambda f: (FIRST.index(f.stem) if f.stem in FIRST else len(FIRST)))
+        for f in files:
             yield read(f)
 
 
@@ -49,9 +54,11 @@ def main() -> None:
     ap.add_argument("--hepsi", action="store_true")
     ap.add_argument("--bekle", action="store_true", help="kota dolunca durma; 30 dk bekleyip tekrar dene (en çok 12 saat)")
     ap.add_argument("--yenile", action="store_true", help="görsel/işitsel/sözel katmanı olmayan içerikleri yeniden üret")
+    ap.add_argument("--once", default="", help="önce üretilecek dersler, virgüllü (ör. fen,matematik)")
     ap.add_argument("--isci", type=int, default=4, help="eşzamanlı istek (LLM_RPM sınırı yine geçerli)")
     a = ap.parse_args()
     order = [int(x) for x in a.siniflar.split(",") if x]
+    FIRST[:] = [d for d in a.once.split(",") if d]
     lock = threading.Lock()
     st = {"made": 0, "failed": 0, "streak": 0, "stop": False}
 

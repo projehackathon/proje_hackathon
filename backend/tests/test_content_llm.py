@@ -15,6 +15,7 @@ def test_request_retry(monkeypatch):
     monkeypatch.setenv("LLM_API_KEY", "fake")
     monkeypatch.setenv("LLM_PROVIDER", "gemini")
     monkeypatch.setenv("LLM_MODEL", "test-model")
+    monkeypatch.setenv("LLM_FALLBACK_MODELS", "")  # tek model davranışı sınanıyor
     monkeypatch.setattr(llm, "throttle", Mock())
     monkeypatch.setattr(llm.time, "sleep", Mock())
     answer = {"candidates": [{"content": {"parts": [{"text": '{"ok":true}'}]}}]}

@@ -75,6 +75,10 @@ def generate(prompt: str, schema: dict) -> dict:
         except QuotaExhausted as exc:
             _exhausted.add(m)
             last = exc
+        except InvalidResponse:
+            raise  # biçim hatası: üretici yeniden ister
+        except LLMError as exc:  # 503 yoğunluk / bağlantı: aynı istekte sıradaki modeli dene
+            last = exc
     raise last or LLMError("Tüm modellerin günlük kotası doldu")
 
 
@@ -93,13 +97,22 @@ def _generate(prompt: str, schema: dict, name: str) -> dict:
     except ValueError:
         raise LLMError("Geçersiz LLM_RPM veya LLM_TIMEOUT_S") from None
     url = f"https://generativelanguage.googleapis.com/v1beta/models/{name}:generateContent"
-    body = {
-        "contents": [{"parts": [{"text": prompt}]}],
-        "generationConfig": {
-            "responseMimeType": "application/json",
-            "responseJsonSchema": schema,
-        },
-    }
+    if name.startswith("gemma"):
+        # Gemma karmaşık şemayla kısıtlı üretimi desteklemiyor: şemayı metin olarak ver, çıktıyı biz doğrularız.
+        body = {
+            "contents": [{"parts": [{"text": prompt + "\n\nYanıtı YALNIZCA aşağıdaki JSON şemasına uyan tek bir JSON "
+                                      "nesnesi olarak ver; açıklama ya da kod bloğu ekleme.\nŞEMA: "
+                                      + json.dumps(schema, ensure_ascii=False, separators=(",", ":"))}]}],
+            "generationConfig": {"responseMimeType": "application/json"},
+        }
+    else:
+        body = {
+            "contents": [{"parts": [{"text": prompt}]}],
+            "generationConfig": {
+                "responseMimeType": "application/json",
+                "responseJsonSchema": schema,
+            },
+        }
     for attempt in range(2):
         throttle(rpm)
         try:
@@ -115,9 +128,12 @@ def _generate(prompt: str, schema: dict, name: str) -> dict:
             if response.is_success:
                 try:
                     parts = response.json()["candidates"][0]["content"]["parts"]
-                    result = json.loads(
-                        "".join(p["text"] for p in parts if not p.get("thought"))
-                    )
+                    text = "".join(p["text"] for p in parts if not p.get("thought")).strip()
+                    if text.startswith("```"):
+                        text = text.strip("`").removeprefix("json").strip()
+                    if not text.startswith("{") and "{" in text:
+                        text = text[text.index("{"): text.rindex("}") + 1]
+                    result = json.loads(text)
                     if isinstance(result, dict):
                         return result
                 except (ValueError, KeyError, IndexError, TypeError, AttributeError):
