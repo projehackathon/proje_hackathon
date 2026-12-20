@@ -74,6 +74,9 @@ def recommend(g: ConceptGraph, st: StudentState) -> dict:
     if backstep:
         st.returning_to = cur if node_id != cur else None
         package = [c for c in BACKSTEP_PACKAGE if c in g.nodes[node_id]["icerik_turleri"]] or [content]
+        # Sıkılan öğrenciye önce baskısız bir deney (varsa), sonra özet ve kolay soru: hep soru değil, çeşitli adım.
+        if st.emotion_label == "bıkkınlık" and st.emotion_conf >= 0.6 and g.nodes[node_id].get("lab_id"):
+            package = ["lab", "ozet", "kolay_soru", "kolay_soru"]
         # Önkoşul başka bir sınıftaysa (dis_onkosullar) bunu açıkça söyle: "7. sınıf konusu: ..."
         where = f"{sinif_of(node_id)}. sınıf konusu " if sinif_of(node_id) != sinif_of(cur) else ""
         reason = (f"Risk {st.risk:.2f} / duygu '{st.emotion_label}': önce önkoşul "

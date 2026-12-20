@@ -8,6 +8,7 @@ import { HintDrawer, ProgressRing, SparkleBurst, StreakBar } from '../components
 import LabRunner from '../labs/LabRunner.jsx'
 import { getLab, getLabMeta, labForTopic } from '../labs/index.js'
 import { subjectVars } from '../theme/subjects.js'
+import SupportChoice from '../components/SupportChoice.jsx'
 import Chat from './Chat.jsx'
 
 const TYPE_LABEL = {
@@ -335,6 +336,10 @@ export default function Lesson({ session, start, xp = 0, streak = 0, onReward, o
     }
   }, [])
 
+  const transitionLab = transition
+    ? labForTopic({ topicTitle: transition.node_name ?? '', dersId: session?.ders_id ?? '', nodeLabId: transition.lab_id ?? null })
+    : null
+
   const openRec = (c) => {
     setRec(c)
     setLoadedName(null)
@@ -379,17 +384,13 @@ export default function Lesson({ session, start, xp = 0, streak = 0, onReward, o
             initial={{ opacity: 0, scale: 0.96 }}
             animate={{ opacity: 1, scale: 1 }}
           >
-            <h2>Hadi önce şunu toparlayalım 💪</h2>
-            <p className="ozet">
-              Biraz zorlandığını fark ettik, bu çok normal. Önce <b>{transition.node_name}</b> konusuna kısaca bakalım,
-              ardından kaldığın yere çok daha güçlü döneceksin.
-            </p>
-            {transition.reason && <p className="muted small">{transition.reason}</p>}
-            <div className="toolbar">
-              <button className="primary big" onClick={() => openRec(transition)}>
-                Hadi Başlayalım <ArrowRight size={17} />
-              </button>
-            </div>
+            <SupportChoice
+              transition={transition}
+              lab={transitionLab}
+              onEasy={() => openRec(transition)}
+              onLab={() => openRec({ ...transition, package: ['lab', 'kolay_soru'], lab_id: transitionLab.id })}
+              onKeep={() => setTransition(null)}
+            />
           </motion.div>
         ) : finished ? (
           <motion.div className="card stack" initial={{ opacity: 0, y: 10 }} animate={{ opacity: 1, y: 0 }}>

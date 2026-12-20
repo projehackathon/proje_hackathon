@@ -2882,3 +2882,10 @@ pre {
     min-width: 100%;
   }
 }
+
+/* Destek seçenekleri + mola */
+.support-grid { display: grid; gap: 10px; max-width: 520px; }
+.support-grid .big { justify-content: center; }
+.breath { width: 120px; height: 120px; border-radius: 50%; margin: 10px auto; background: radial-gradient(circle, var(--primary-glow, rgba(99,102,241,.35)), transparent 70%); border: 2px solid var(--primary, #6366f1); animation: breath 8s ease-in-out infinite; }
+@keyframes breath { 0%, 100% { transform: scale(.7); } 50% { transform: scale(1.1); } }
+@media (prefers-reduced-motion: reduce) { .breath { animation: none; } }
