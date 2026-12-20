@@ -21,3 +21,7 @@ Thumbs.db
 
 # LLM ile talep anında üretilen içerik önbelleği (commit edilmez)
 data/.cache/
+
+# Kitap veritabanı ve PDF'leri (yerel)
+data/kitabim.db
+data/kitaplar/
