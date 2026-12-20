@@ -99,3 +99,8 @@ export async function apiLogin(kullanici, parola) {
   return body
 }
 export const apiLogout = () => raw('/auth/logout', { method: 'POST' }).catch(() => null)
+export async function apiDemoLogin(kullanici) {
+  const { status, body } = await raw('/auth/demo', { method: 'POST', body: JSON.stringify({ kullanici }) })
+  if (status !== 200) throw new Error(body?.detail ?? 'Giriş başarısız')
+  return body
+}

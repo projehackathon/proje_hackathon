@@ -1,6 +1,6 @@
 // Kimlik ve eşleşme servisi. Şimdilik localStorage; arayüz sabit kalır, sonra FastAPI'ye bağlanır.
 // TODO(backend): parola/oturum belirteci, gerçek kullanıcı tablosu, KVKK onayı.
-import { apiLogin, apiLogout, getToken, MOCK, setToken } from '../api.js'
+import { apiDemoLogin, apiLogin, apiLogout, getToken, MOCK, setToken } from '../api.js'
 import { push } from './remoteStore.js'
 import { DEMO_ACCOUNTS, DEMO_CLASSES } from '../data/demoAccounts.js'
 
@@ -25,7 +25,8 @@ export const authService = {
   async login(accountId, password) {
     const id = String(accountId).trim()
     if (!MOCK) {
-      const { token, account } = await apiLogin(id, password)
+      // Parola verilmezse tanıtım girişi (demo hesaplar, parolasız).
+      const { token, account } = password ? await apiLogin(id, password) : await apiDemoLogin(id)
       setToken(token)
       sessionStorage.setItem(SESSION_KEY, account.id)
       return byId(account.id) ?? { id: account.id, role: account.rol, name: account.ad, fullName: account.tam_ad }

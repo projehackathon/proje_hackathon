@@ -98,6 +98,30 @@ def login(uid: str, password: str) -> tuple[str, dict]:
     return token, json.loads(row[1])
 
 
+def demo_enabled() -> bool:
+    """Tanıtım modu: demo hesaplara parolasız tek tıkla giriş (DEMO_GIRIS=0 ile kapatılır)."""
+    return os.getenv("DEMO_GIRIS", "1") != "0"
+
+
+def demo_login(uid: str) -> tuple[str, dict]:
+    if not demo_enabled():
+        raise HTTPException(403, "Tanıtım girişi kapalı")
+    seed = json.loads(SEED.read_text(encoding="utf-8")) if SEED.exists() else {}
+    if uid not in {h["id"] for h in seed.get("hesaplar", [])}:
+        raise HTTPException(404, "Demo hesabı bulunamadı")
+    with db._lock:
+        row = db.con().execute("SELECT veri FROM kullanici WHERE id=?", (uid,)).fetchone()
+    if not row:
+        raise HTTPException(404, "Demo hesabı bulunamadı")
+    token = secrets.token_urlsafe(32)
+    until = (datetime.now(timezone.utc) + TTL).isoformat()
+    with db._lock:
+        c = db.con()
+        c.execute("INSERT INTO oturum (belirtec, kullanici, bitis) VALUES (?,?,?)", (token, uid, until))
+        c.commit()
+    return token, json.loads(row[0])
+
+
 def logout(token: str) -> None:
     with db._lock:
         c = db.con()

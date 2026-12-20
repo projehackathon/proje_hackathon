@@ -60,3 +60,14 @@ def test_kv_rules_and_messages(c):
     assert [m["id"] for m in saved if m["id"].startswith("k")] == ["k1"]
     assert any(m["id"] == "k1" for m in c.get("/kv", headers=ht).json()["items"]["mg.messages"])
     assert "mg.messages" not in c.get("/kv", headers=hs).json()["items"]  # öğrenci veli-öğretmen yazışmasını görmez
+
+
+def test_demo_login_without_password_keeps_role_rules(c, monkeypatch):
+    r = c.post("/auth/demo", json={"kullanici": "fatma"})
+    assert r.status_code == 200
+    h = {"Authorization": f"Bearer {r.json()['token']}"}
+    assert c.get("/students/Ayşe", headers=h).status_code == 200
+    assert c.post("/events", headers=h, json={"event_type": "CHAT_MESSAGE_SENT", "student_id": "Ayşe", "payload": {"text": "x"}}).status_code == 403
+    assert c.post("/auth/demo", json={"kullanici": "yok"}).status_code == 404
+    monkeypatch.setenv("DEMO_GIRIS", "0")
+    assert c.post("/auth/demo", json={"kullanici": "fatma"}).status_code == 403

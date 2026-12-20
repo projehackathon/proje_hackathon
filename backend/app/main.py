@@ -228,6 +228,22 @@ def auth_login(body: LoginIn) -> dict:
     return {"token": token, "account": account}
 
 
+class DemoIn(BaseModel):
+    kullanici: str = Field(min_length=1, max_length=80)
+
+
+@app.post("/auth/demo")
+def auth_demo(body: DemoIn) -> dict:
+    """Tanıtım için demo hesaplara parolasız giriş. Yetki kuralları aynen geçerli."""
+    token, account = auth.demo_login(body.kullanici.strip())
+    return {"token": token, "account": account}
+
+
+@app.get("/auth/demo")
+def auth_demo_status() -> dict:
+    return {"acik": auth.demo_enabled()}
+
+
 @app.get("/auth/me")
 def auth_me(u: dict = Depends(auth.current)) -> dict:
     return {"account": u}
