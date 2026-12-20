@@ -25,8 +25,26 @@ class InvalidResponse(LLMError):
     """Biçim hatasında üretici tek bir yeni taslak isteyebilir."""
 
 
+_exhausted: set[str] = set()  # günlük kotası bu süreçte dolan modeller
+
+
+class QuotaExhausted(LLMError):
+    """Modelin günlük ücretsiz kotası doldu; sıradaki modele geçilir."""
+
+
+def models():
+    """Birincil model + LLM_FALLBACK_MODELS (virgüllü). Her modelin kendi kotası vardır."""
+    names = [os.getenv("LLM_MODEL", "gemini-3.5-flash-lite").split()[0]]
+    names += [m.strip() for m in os.getenv("LLM_FALLBACK_MODELS", "").split(",") if m.strip()]
+    return list(dict.fromkeys(names))
+
+
 def model():
-    return os.getenv("LLM_MODEL", "gemini-3.5-flash-lite")
+    """Şu an kullanılacak model: kotası dolmamış ilk model."""
+    for m in models():
+        if m not in _exhausted:
+            return m
+    return models()[0]
 
 
 def configured():
@@ -47,11 +65,25 @@ def throttle(rpm):
 
 
 def generate(prompt: str, schema: dict) -> dict:
+    """Kotası dolan modeli atlayıp sıradakini dener."""
+    last = None
+    for m in models():
+        if m in _exhausted:
+            continue
+        try:
+            return _generate(prompt, schema, m)
+        except QuotaExhausted as exc:
+            _exhausted.add(m)
+            last = exc
+    raise last or LLMError("Tüm modellerin günlük kotası doldu")
+
+
+def _generate(prompt: str, schema: dict, name: str) -> dict:
     if not configured():
         raise LLMError("LLM_API_KEY eksik. Proje kökünde .env ayarlayın.")
     if os.getenv("LLM_PROVIDER", "gemini").lower() != "gemini":
         raise LLMError("Desteklenen sağlayıcı: gemini")
-    if not re.fullmatch(r"[a-zA-Z0-9._-]+", model()):
+    if not re.fullmatch(r"[a-zA-Z0-9._-]+", name):
         raise LLMError("Geçersiz LLM_MODEL")
     try:
         rpm = int(os.getenv("LLM_RPM", "10"))
@@ -60,7 +92,7 @@ def generate(prompt: str, schema: dict) -> dict:
             raise ValueError
     except ValueError:
         raise LLMError("Geçersiz LLM_RPM veya LLM_TIMEOUT_S") from None
-    url = f"https://generativelanguage.googleapis.com/v1beta/models/{model()}:generateContent"
+    url = f"https://generativelanguage.googleapis.com/v1beta/models/{name}:generateContent"
     body = {
         "contents": [{"parts": [{"text": prompt}]}],
         "generationConfig": {
@@ -92,6 +124,8 @@ def generate(prompt: str, schema: dict) -> dict:
                     pass
                 raise InvalidResponse("Gemini geçerli JSON nesnesi döndürmedi")
             message = f"Gemini HTTP {response.status_code}"
+            if response.status_code == 429 and "PerDay" in response.text:
+                raise QuotaExhausted(f"{name}: günlük kota doldu")
             if response.status_code not in (408, 429) and response.status_code < 500:
                 break
         if not attempt:

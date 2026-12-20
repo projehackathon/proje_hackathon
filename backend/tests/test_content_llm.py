@@ -38,3 +38,23 @@ def test_minute_limit(monkeypatch):
     monkeypatch.setattr(llm.time, "sleep", Mock())
     llm.throttle(1)
     llm.time.sleep.assert_called_once_with(56)
+
+
+def test_daily_quota_falls_back_to_next_model(monkeypatch):
+    from app.content import llm as L
+    monkeypatch.setenv("LLM_MODEL", "m1")
+    monkeypatch.setenv("LLM_FALLBACK_MODELS", "m2")
+    L._exhausted.clear()
+    calls = []
+
+    def fake(prompt, schema, name):
+        calls.append(name)
+        if name == "m1":
+            raise L.QuotaExhausted("m1 dolu")
+        return {"ok": name}
+
+    monkeypatch.setattr(L, "_generate", fake)
+    assert L.generate("p", {}) == {"ok": "m2"}
+    assert L.model() == "m2" and L.generate("p", {}) == {"ok": "m2"}
+    assert calls == ["m1", "m2", "m2"]
+    L._exhausted.clear()
