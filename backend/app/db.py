@@ -40,6 +40,9 @@ def con() -> sqlite3.Connection:
                 mesaj TEXT NOT NULL, yanit TEXT NOT NULL, duygu TEXT, risk TEXT, konu TEXT, yanit_kaynagi TEXT
             );
             CREATE INDEX IF NOT EXISTS sohbet_ogrenci ON sohbet (ogrenci, id);
+            CREATE TABLE IF NOT EXISTS kayit (
+                anahtar TEXT PRIMARY KEY, deger TEXT NOT NULL, guncelleme TEXT NOT NULL
+            );
             """
         )
     return _con
@@ -99,3 +102,44 @@ def forget(ogrenci: str) -> None:
         c.execute("DELETE FROM olay WHERE ogrenci=?", (ogrenci,))
         c.execute("DELETE FROM sohbet WHERE ogrenci=?", (ogrenci,))
         c.commit()
+
+
+# ------------------------------------------------------------------ arayüz verileri (anahtar-değer)
+# Veli-öğretmen mesajları, günlük check-in, Öğrenme Profili geçmişi, sınıf seçimi, veli eşleşmeleri.
+MERGE_BY_ID = {"mg.messages"}  # aynı anda iki sekmeden yazılan mesajlar kaybolmasın
+
+
+def _merge_messages(old: list, new: list) -> list:
+    by = {m.get("id"): m for m in old if isinstance(m, dict)}
+    for m in new:
+        if not isinstance(m, dict):
+            continue
+        prev = by.get(m.get("id"))
+        if prev and prev.get("readAt") and not m.get("readAt"):
+            m = {**m, "readAt": prev["readAt"]}  # okundu bilgisi geri alınmaz
+        by[m.get("id")] = m
+    return sorted(by.values(), key=lambda m: m.get("at", ""))
+
+
+def kv_put(key: str, value, zaman: str):
+    with _lock:
+        c = con()
+        if key in MERGE_BY_ID and isinstance(value, list):
+            row = c.execute("SELECT deger FROM kayit WHERE anahtar=?", (key,)).fetchone()
+            if row:
+                value = _merge_messages(json.loads(row[0]), value)
+        c.execute(
+            "INSERT INTO kayit (anahtar, deger, guncelleme) VALUES (?,?,?) "
+            "ON CONFLICT(anahtar) DO UPDATE SET deger=excluded.deger, guncelleme=excluded.guncelleme",
+            (key, json.dumps(value, ensure_ascii=False), zaman),
+        )
+        c.commit()
+    return value
+
+
+def kv_all(prefix: str = "mg.") -> dict:
+    with _lock:
+        rows = con().execute(
+            "SELECT anahtar, deger FROM kayit WHERE substr(anahtar, 1, ?) = ?", (len(prefix), prefix)
+        ).fetchall()
+    return {k: json.loads(v) for k, v in rows}

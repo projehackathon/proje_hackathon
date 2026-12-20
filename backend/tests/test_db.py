@@ -36,3 +36,18 @@ def test_chat_history_and_reset(monkeypatch):
     assert any(s["tur"] == "EMOTION_DETECTED" for s in h["sinyaller"])
     c.post(f"/students/{sid}/reset")
     assert c.get(f"/students/{sid}/history").json()["olay_sayisi"] == 0
+
+
+def test_kv_roundtrip_and_message_merge():
+    c = TestClient(main.app)
+    assert c.put("/kv/mg.grade.ayse", json={"value": "8"}).status_code == 200
+    a = {"id": "m1", "convId": "x", "text": "a", "at": "2026-01-01T00:00:00", "readAt": "2026-01-01T00:05:00"}
+    b = {"id": "m2", "convId": "x", "text": "b", "at": "2026-01-01T00:01:00", "readAt": None}
+    c.put("/kv/mg.messages", json={"value": [a]})
+    c.put("/kv/mg.messages", json={"value": [{**a, "readAt": None}, b]})  # başka sekme eski kopyayla yazdı
+    items = c.get("/kv").json()["items"]
+    assert items["mg.grade.ayse"] == "8"
+    msgs = items["mg.messages"]
+    assert [m["id"] for m in msgs] == ["m1", "m2"] and msgs[0]["readAt"]
+    assert c.put("/kv/mg.session", json={"value": "x"}).status_code == 422
+    assert c.put("/kv/baska", json={"value": 1}).status_code == 422

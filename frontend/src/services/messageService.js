@@ -1,6 +1,7 @@
 // Veli ↔ öğretmen mesajlaşma servisi. Şimdilik localStorage + 'storage' olayı (sekmeler arası anlık senkron).
 // Aynı arayüz sonradan WebSocket/Supabase gerçeklemesiyle değiştirilebilir.
 // TODO(backend): sunucuda saklama, kimlik doğrulamalı WebSocket, uçtan uca KVKK uyumlu erişim kaydı.
+import { push } from './remoteStore.js'
 import { authService } from './authService.js'
 
 const KEY = 'mg.messages'
@@ -8,6 +9,7 @@ const SEEDED = 'mg.messages.seeded'
 const read = () => { try { return JSON.parse(localStorage.getItem(KEY)) ?? [] } catch { return [] } }
 const write = (list) => {
   localStorage.setItem(KEY, JSON.stringify(list))
+  push(KEY)
   window.dispatchEvent(new CustomEvent('mg:messages')) // aynı sekme; diğer sekmeler 'storage' ile haberdar olur
 }
 const uid = () => `m_${Date.now().toString(36)}${Math.random().toString(36).slice(2, 7)}`
@@ -23,6 +25,8 @@ function seed() {
     { id: uid(), convId: id, from: { id: 'mehmet-ogr', role: 'teacher' }, text: 'Evet, son günlerde derste de biraz çekingendi. Kısa mola ve tekrar planı yapalım, ben de ilgileneceğim.', at: t(60 * 20), readAt: null },
   ])))
   localStorage.setItem(SEEDED, '1')
+  push(KEY)
+  push(SEEDED)
 }
 
 export const messageService = {

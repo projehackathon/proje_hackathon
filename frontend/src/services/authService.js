@@ -1,5 +1,6 @@
 // Kimlik ve eşleşme servisi. Şimdilik localStorage; arayüz sabit kalır, sonra FastAPI'ye bağlanır.
 // TODO(backend): parola/oturum belirteci, gerçek kullanıcı tablosu, KVKK onayı.
+import { push } from './remoteStore.js'
 import { DEMO_ACCOUNTS, DEMO_CLASSES } from '../data/demoAccounts.js'
 
 // Oturum sekme bazlıdır (sessionStorage): aynı tarayıcıda bir sekme veli, diğeri öğretmen olabilir. Yenilemede korunur.
@@ -38,6 +39,7 @@ export const authService = {
     const links = read(LINKS_KEY, {})
     links[parentId] = [...new Set([...(links[parentId] ?? []), student.id])]
     localStorage.setItem(LINKS_KEY, JSON.stringify(links))
+    push(LINKS_KEY)
     return student
   },
   canParentSee: (parentId, studentAccountId) => authService.linkedStudents(parentId).some((s) => s.id === studentAccountId),

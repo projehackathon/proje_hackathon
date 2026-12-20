@@ -140,6 +140,33 @@ def coach(body: CoachIn) -> dict:
     return {"reply": reply, "source": source, "emotion": emo, "risk_level": risk_level}
 
 
+KV_KEY = re.compile(r"mg\.[\w.\-:]{1,120}")
+KV_MAX = 1_000_000
+
+
+class KvIn(BaseModel):
+    value: object = None
+
+
+@app.get("/kv")
+def kv_list(prefix: str = "mg.") -> dict:
+    """Arayüzün kalıcı verileri (mesajlar, check-in, profil testi geçmişi, sınıf, veli eşleşmeleri)."""
+    if not prefix.startswith("mg."):
+        raise HTTPException(422, "Önek mg. ile başlamalı")
+    return {"items": db.kv_all(prefix)}
+
+
+@app.put("/kv/{key}")
+def kv_set(key: str, body: KvIn) -> dict:
+    if not KV_KEY.fullmatch(key) or key == "mg.session":
+        raise HTTPException(422, "Geçersiz anahtar")
+    if len(json.dumps(body.value, ensure_ascii=False)) > KV_MAX:
+        raise HTTPException(413, "Değer çok büyük")
+    from datetime import datetime, timezone
+
+    return {"key": key, "value": db.kv_put(key, body.value, datetime.now(timezone.utc).isoformat())}
+
+
 @app.get("/students/{student_id}/history")
 def student_history(student_id: str, limit: int = 200) -> dict:
     """Kalıcı geçmiş: koç sohbeti, duygu/risk sinyalleri ve öğretmen uyarıları (en yeni önce)."""

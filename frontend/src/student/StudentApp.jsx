@@ -68,6 +68,12 @@ export default function StudentApp() {
   const [mood, setMood] = useState(false)
   const [moodDismissed, setMoodDismissed] = useState(false)
   const [grade, setGradeState] = useState(() => profileService.getGrade(account.id)) // null → onboarding
+  // Başka cihazda seçilen sınıf veritabanından gelirse uygula.
+  useEffect(() => {
+    const on = (e) => { if (e.detail?.remote) setGradeState(profileService.getGrade(account.id)) }
+    window.addEventListener('mg:grade', on)
+    return () => window.removeEventListener('mg:grade', on)
+  }, [account.id])
   const [tab, setTab] = useState('student') // student | labs | pretest | teacher | dev
   const [collapsed, setCollapsed] = useState(false)
   const [kademe, setKademe] = useState(() => (grade ? gradeToTier(grade) : 'ortaokul'))

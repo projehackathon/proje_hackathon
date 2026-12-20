@@ -1,6 +1,7 @@
 // Ruhsal İyi Oluş / Duyuşsal Takip Göstergesi (gözlemsel, teşhis amaçlı değildir).
 // Seed (4 hafta) + öğrencinin günlük check-in'leri (aynı güne yazılan seed'i ezer). localStorage.
 // TODO(backend): check-in'leri sunucuda sakla; KVKK kapsamında veli/öğretmen erişimini kayıt altına al.
+import { push } from './remoteStore.js'
 import { SEED_PROFILE, SEED_UNITS, dayKey, seedDays } from '../data/seed4weeks.js'
 import { pretestService } from './pretestService.js'
 
@@ -32,6 +33,7 @@ export const wellbeingService = {
     const all = read(studentId)
     all[dayKey(Date.now())] = { energy, stress, motivation }
     localStorage.setItem(key(studentId), JSON.stringify(all))
+    push(key(studentId))
     window.dispatchEvent(new CustomEvent('mg:wellbeing', { detail: { studentId } }))
   },
 
