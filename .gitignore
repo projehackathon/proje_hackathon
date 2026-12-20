@@ -25,3 +25,5 @@ data/.cache/
 # Kitap veritabanı ve PDF'leri (yerel)
 data/kitabim.db
 data/kitaplar/
+data/kitabim.db-shm
+data/kitabim.db-wal
