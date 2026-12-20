@@ -1,59 +1,106 @@
+// İlkokul (1–4): 12 eşdeğer üçlü soru. Her grup aynı mantığı üç biçimde sunar (görsel / işitsel / sözel);
+// öğrenci her gruptan yalnızca birini görür. Sayılar küçük (en çok 10), cümleler kısa.
 import { cell } from '../svg/cell.js'
-import { PITCH, audio, tone, verbal, visual } from './helpers.js'
+import { triplet } from './helpers.js'
 
 const T = 'ilkokul'
-const sq = (color) => cell('square', { color })
-const ci = (color) => cell('circle', { color })
-const arrow = (rot) => cell('arrow', { rot })
+const pip = (n) => cell('pips', { n, color: 'blue' })
+const sh = (shape, o = {}) => cell(shape, { color: 'blue', ...o })
+const arrow = (rot) => cell('arrow', { rot, color: 'green' })
+const row = (cells) => ({ rows: 1, cols: cells.length, cells })
 
 export const ilkokul = [
-  // ---------------------------------------------------------------- GÖRSEL (2x2)
-  visual('ilk-v1', T, 'kolay', 'Eksik parçayı bul.',
-    { rows: 2, cols: 2, cells: [sq('blue'), sq('red'), ci('blue'), null] },
-    [sq('red'), ci('blue'), cell('triangle', { color: 'red' }), ci('red')], 3,
-    'Her satırda şekil aynı kalır; ikinci sütundaki şekil kırmızıdır. Alt satırdaki şekil daire olduğu için eksik parça kırmızı dairedir.'),
-  visual('ilk-v2', T, 'kolay', 'Eksik parçada kaç daire olmalı?',
-    { rows: 2, cols: 2, cells: [cell('circle', { count: 1 }), cell('circle', { count: 2 }), cell('circle', { count: 2 }), null] },
-    [cell('circle', { count: 2 }), cell('circle', { count: 3 }), cell('circle', { count: 1 }), cell('circle', { count: 3, color: 'red' })], 1,
-    'Sağa gidince de aşağı inince de 1 artar: üstte 1→2, solda 1→2. Bu yüzden eksik parçada 2+1 = 3 mavi daire olmalıdır. Renk hiç değişmiyor.'),
-  visual('ilk-v3', T, 'orta', 'Okun yönü nasıl değişiyor? Eksik oku bul.',
-    { rows: 2, cols: 2, cells: [arrow(0), arrow(90), arrow(270), null] },
-    [arrow(0), arrow(180), arrow(90), arrow(270)], 0,
-    'Sağdaki ok soldakinin çeyrek tur (90°) sağa dönmüş hâlidir. Sol alttaki ok sola bakıyor; çeyrek tur sağa dönerse yukarı bakar.'),
-  visual('ilk-v4', T, 'orta', 'Şekilin dolgusu nasıl değişiyor? Eksik parçayı bul.',
-    { rows: 2, cols: 2, cells: [cell('triangle', { fill: 'empty' }), cell('triangle', { fill: 'half' }), cell('diamond', { fill: 'empty' }), null] },
-    [cell('diamond', { fill: 'full' }), cell('triangle', { fill: 'half' }), cell('diamond', { fill: 'half' }), cell('diamond', { fill: 'empty' })], 2,
-    'Her satırda şekil aynı; soldaki boş, sağdaki yarım doludur. Alt satırda şekil eşkenar dörtgen olduğu için eksik parça yarım dolu eşkenar dörtgendir.'),
+  // ------------------------------------------------------------------ KOLAY
+  ...triplet('ilk-e1', T, 'kolay',
+    { prompt: 'Noktalar birer birer artıyor. Sıradaki kutuyu bul.', matrix: row([pip(1), pip(2), pip(3), null]),
+      options: [pip(3), pip(4), pip(5), pip(6)] },
+    { prompt: 'Dinle ve sıradaki sayıyı seç.', text: 'Bir, iki, üç. Sonra hangi sayı gelir?', options: ['3', '4', '5', '6'] },
+    { prompt: '1, 2, 3, … Sonra hangi sayı gelir?', options: ['3', '4', '5', '6'] },
+    1, 'Sayılar birer artar: 1, 2, 3, 4.'),
 
-  // ---------------------------------------------------------------- İŞİTSEL
-  audio('ilk-a1', T, 'kolay', 'Üç sesi dinle. Ses nasıl değişti?',
-    { type: 'tones', tones: [tone(PITCH[1], 450), tone(PITCH[2], 450), tone(PITCH[3], 450)] },
-    'Üç nota çalıyor: önce kalın, sonra daha ince, en sonda en ince ses. Sesler yükseliyor.',
-    [{ contour: [3, 2, 1] }, { contour: [2, 2, 2] }, { contour: [1, 2, 3] }, { contour: [1, 3, 1] }], 2,
-    'Sesler her seferinde daha ince (tiz) çıktı; çizgi yukarı doğru yükselir.'),
-  audio('ilk-a2', T, 'kolay', 'Ritmi dinle. Hangi ritim çalındı? (Yüksek çubuk = ses, alçak çubuk = sessizlik)',
-    { type: 'rhythm', pattern: [1, 1, 0, 1], stepMs: 300 },
-    'Ritim: vur, vur, sessiz, vur.',
-    [{ rhythm: [1, 0, 1, 1] }, { rhythm: [1, 1, 0, 1] }, { rhythm: [1, 1, 1, 0] }, { rhythm: [0, 1, 1, 1] }], 1,
-    'Çalan ritim iki vuruş, bir sessizlik, bir vuruştur: 1-1-0-1.'),
-  audio('ilk-a3', T, 'orta', 'Komutu dinle ve doğru sırayı seç.',
-    { type: 'speech', text: 'Önce kırmızı daireyi, sonra mavi kareyi göster.' },
-    'Komut: "Önce kırmızı daireyi, sonra mavi kareyi göster."',
-    [{ cells: [ci('red'), sq('blue')] }, { cells: [sq('blue'), ci('red')] }, { cells: [sq('red'), ci('blue')] }, { cells: [ci('red'), sq('red')] }], 0,
-    'Sıra önemli: önce kırmızı daire, sonra mavi kare.'),
-  audio('ilk-a4', T, 'orta', 'Kaç kez ses duydun? Dikkatle say.',
-    { type: 'tones', tones: [tone(392, 220, 200), tone(392, 220, 200), tone(392, 220, 200), tone(392, 220, 200)] },
-    'Aynı ses 4 kez çalıyor.',
-    ['5 kez', '3 kez', '6 kez', '4 kez'], 3,
-    'Aynı kısa ses dört kez tekrarlandı.'),
+  ...triplet('ilk-e2', T, 'kolay',
+    { prompt: 'Şekiller sırayla geliyor. Sıradaki şekli bul.', matrix: row([sh('circle'), sh('square'), sh('circle'), null]),
+      options: [sh('circle'), sh('square'), sh('triangle'), sh('diamond')] },
+    { prompt: 'Dinle ve sıradaki şekli seç.', text: 'Daire, kare, daire. Sonra hangi şekil gelir?', options: ['Daire', 'Kare', 'Üçgen', 'Eşkenar dörtgen'] },
+    { prompt: 'Daire, kare, daire, … Sonra hangi şekil gelir?', options: ['Daire', 'Kare', 'Üçgen', 'Eşkenar dörtgen'] },
+    1, 'Daire ve kare sırayla gelir; daireden sonra kare gelir.'),
 
-  // ---------------------------------------------------------------- SÖZEL
-  verbal('ilk-s1', T, 'kolay', 'Kuş uçar, balık ... ?', ['yüzer', 'koşar', 'öter', 'uyur'], 0,
-    'Kuşun hareket biçimi uçmaktır; balığın hareket biçimi de yüzmektir (benzer ilişki).'),
-  verbal('ilk-s2', T, 'kolay', 'Hangisi diğerlerinden farklıdır?', ['elma', 'armut', 'havuç', 'muz'], 2,
-    'Elma, armut ve muz meyvedir; havuç sebzedir.'),
-  verbal('ilk-s3', T, 'orta', 'Ali, Ayşe\'den büyük. Ayşe, Can\'dan büyük. En küçük kim?', ['Ali', 'Can', 'Ayşe', 'Hepsi aynı yaşta'], 1,
-    'Ali > Ayşe > Can sıralaması çıkar; en küçük Can\'dır.'),
-  verbal('ilk-s4', T, 'orta', 'Yağmur yağınca şemsiye açarız. Şemsiyeyi neden açarız?', ['ıslanmamak için', 'uyumak için', 'koşmak için', 'oyun oynamak için'], 0,
-    'Cümledeki neden-sonuç ilişkisi: yağmurdan korunmak, yani ıslanmamak için.'),
-]
+  ...triplet('ilk-e3', T, 'kolay',
+    { prompt: 'Renkler sırayla değişiyor. Sıradakini bul.',
+      matrix: row([sh('circle', { color: 'blue' }), sh('circle', { color: 'red' }), sh('circle', { color: 'blue' }), null]),
+      options: [sh('square', { color: 'red' }), sh('circle', { color: 'blue' }), sh('circle', { color: 'red' }), sh('square', { color: 'blue' })] },
+    { prompt: 'Dinle ve sıradakini seç.', text: 'Mavi daire, kırmızı daire, mavi daire. Sonra ne gelir?',
+      options: ['Kırmızı kare', 'Mavi daire', 'Kırmızı daire', 'Mavi kare'] },
+    { prompt: 'Mavi daire, kırmızı daire, mavi daire, … Sonra ne gelir?', options: ['Kırmızı kare', 'Mavi daire', 'Kırmızı daire', 'Mavi kare'] },
+    2, 'Şekil hep daire; renk mavi ve kırmızı diye sırayla değişir. Maviden sonra kırmızı daire gelir.'),
+
+  ...triplet('ilk-e4', T, 'kolay',
+    { prompt: 'Noktalar birer birer azalıyor. Sıradaki kutuyu bul.', matrix: row([pip(5), pip(4), pip(3), null]),
+      options: [pip(2), pip(1), pip(3), pip(4)] },
+    { prompt: 'Dinle ve sıradaki sayıyı seç.', text: 'Beş, dört, üç. Sonra hangi sayı gelir?', options: ['2', '1', '3', '4'] },
+    { prompt: '5, 4, 3, … Sonra hangi sayı gelir?', options: ['2', '1', '3', '4'] },
+    0, 'Sayılar birer azalır: 5, 4, 3, 2.'),
+
+  ...triplet('ilk-e5', T, 'kolay',
+    { prompt: 'Kare sayısı birer artıyor. Sıradaki kutuyu bul.', matrix: row([sh('square', { count: 1 }), sh('square', { count: 2 }), null]),
+      options: [sh('square', { count: 2 }), sh('circle', { count: 3 }), sh('square', { count: 1 }), sh('square', { count: 3 })] },
+    { prompt: 'Dinle ve sıradakini seç.', text: 'Bir kare, iki kare. Sonra ne gelir?', options: ['2 kare', '3 daire', '1 kare', '3 kare'] },
+    { prompt: '1 kare, 2 kare, … Sonra ne gelir?', options: ['2 kare', '3 daire', '1 kare', '3 kare'] },
+    3, 'Şekil hep kare, sayısı birer artar: 1, 2, 3 kare.'),
+
+  // ------------------------------------------------------------------ ORTA
+  ...triplet('ilk-e6', T, 'orta',
+    { prompt: 'Noktalar ikişer artıyor. Sıradaki kutuyu bul.', matrix: row([pip(2), pip(4), pip(6), null]),
+      options: [pip(7), pip(8), pip(9), pip(10)] },
+    { prompt: 'Dinle ve sıradaki sayıyı seç.', text: 'İki, dört, altı. Sonra hangi sayı gelir?', options: ['7', '8', '9', '10'] },
+    { prompt: '2, 4, 6, … Sonra hangi sayı gelir?', options: ['7', '8', '9', '10'] },
+    1, 'Sayılar ikişer artar: 2, 4, 6, 8.'),
+
+  ...triplet('ilk-e7', T, 'orta',
+    { prompt: 'Ok hep aynı yöne dönüyor. Sıradaki oku bul.', matrix: row([arrow(0), arrow(90), arrow(180), null]),
+      options: [arrow(0), arrow(90), arrow(270), arrow(180)] },
+    { prompt: 'Dinle ve okun yönünü seç.', text: 'Ok önce yukarıyı, sonra sağı, sonra aşağıyı gösteriyor. Şimdi nereyi gösterir?',
+      options: ['Yukarı', 'Sağ', 'Sol', 'Aşağı'] },
+    { prompt: 'Ok önce yukarıyı, sonra sağı, sonra aşağıyı gösteriyor. Şimdi nereyi gösterir?', options: ['Yukarı', 'Sağ', 'Sol', 'Aşağı'] },
+    2, 'Ok saat yönünde döner: yukarı, sağ, aşağı, sol.'),
+
+  ...triplet('ilk-e8', T, 'orta',
+    { prompt: 'Üç şekil sırayla geliyor. Sıradaki şekli bul.', matrix: row([sh('circle'), sh('square'), sh('triangle'), sh('circle'), null]),
+      options: [sh('triangle'), sh('square'), sh('circle'), sh('diamond')] },
+    { prompt: 'Dinle ve sıradaki şekli seç.', text: 'Daire, kare, üçgen, daire. Sonra hangi şekil gelir?', options: ['Üçgen', 'Kare', 'Daire', 'Eşkenar dörtgen'] },
+    { prompt: 'Daire, kare, üçgen, daire, … Sonra hangi şekil gelir?', options: ['Üçgen', 'Kare', 'Daire', 'Eşkenar dörtgen'] },
+    1, 'Daire, kare, üçgen sırası tekrar eder; daireden sonra kare gelir.'),
+
+  ...triplet('ilk-e9', T, 'orta',
+    { prompt: 'Dairelerin içi sırayla doluyor. Sıradakini bul.',
+      matrix: row([sh('circle', { fill: 'empty' }), sh('circle', { fill: 'half' }), sh('circle', { fill: 'full' }), sh('circle', { fill: 'empty' }), null]),
+      options: [sh('circle', { fill: 'full' }), sh('circle', { fill: 'empty' }), sh('circle', { fill: 'half' }), sh('circle', { fill: 'empty', count: 2 })] },
+    { prompt: 'Dinle ve sıradakini seç.', text: 'Boş daire, yarım dolu daire, dolu daire, boş daire. Sonra ne gelir?',
+      options: ['Dolu daire', 'Boş daire', 'Yarım dolu daire', 'İki boş daire'] },
+    { prompt: 'Boş daire, yarım dolu daire, dolu daire, boş daire, … Sonra ne gelir?', options: ['Dolu daire', 'Boş daire', 'Yarım dolu daire', 'İki boş daire'] },
+    2, 'Boş, yarım dolu, dolu sırası tekrar eder; boştan sonra yarım dolu gelir.'),
+
+  ...triplet('ilk-e10', T, 'orta',
+    { prompt: 'Noktalar üçer artıyor. Sıradaki kutuyu bul.', matrix: row([pip(1), pip(4), pip(7), null]),
+      options: [pip(8), pip(9), pip(10), pip(11)] },
+    { prompt: 'Dinle ve sıradaki sayıyı seç.', text: 'Bir, dört, yedi. Sonra hangi sayı gelir?', options: ['8', '9', '10', '11'] },
+    { prompt: '1, 4, 7, … Sonra hangi sayı gelir?', options: ['8', '9', '10', '11'] },
+    2, 'Sayılar üçer artar: 1, 4, 7, 10.'),
+
+  // ------------------------------------------------------------------ ZOR
+  ...triplet('ilk-e11', T, 'zor',
+    { prompt: 'Hem şekil hem renk sırayla değişiyor. Sıradakini bul.',
+      matrix: row([sh('circle', { color: 'blue' }), sh('square', { color: 'red' }), sh('circle', { color: 'blue' }), null]),
+      options: [sh('square', { color: 'blue' }), sh('circle', { color: 'red' }), sh('square', { color: 'red' }), sh('circle', { color: 'blue' })] },
+    { prompt: 'Dinle ve sıradakini seç.', text: 'Mavi daire, kırmızı kare, mavi daire. Sonra ne gelir?',
+      options: ['Mavi kare', 'Kırmızı daire', 'Kırmızı kare', 'Mavi daire'] },
+    { prompt: 'Mavi daire, kırmızı kare, mavi daire, … Sonra ne gelir?', options: ['Mavi kare', 'Kırmızı daire', 'Kırmızı kare', 'Mavi daire'] },
+    2, 'Mavi daire ve kırmızı kare sırayla gelir; mavi daireden sonra kırmızı kare gelir.'),
+
+  ...triplet('ilk-e12', T, 'zor',
+    { prompt: 'Noktalar her seferinde iki katına çıkıyor. Sıradaki kutuyu bul.', matrix: row([pip(1), pip(2), pip(4), null]),
+      options: [pip(6), pip(8), pip(5), pip(7)] },
+    { prompt: 'Dinle ve sıradaki sayıyı seç.', text: 'Bir, iki, dört. Her sayı bir öncekinin iki katı. Sonra hangi sayı gelir?', options: ['6', '8', '5', '7'] },
+    { prompt: '1, 2, 4, … Her sayı bir öncekinin iki katıdır. Sonra hangi sayı gelir?', options: ['6', '8', '5', '7'] },
+    1, 'Her sayı bir öncekinin iki katı: 1, 2, 4, 8.'),
+].flat()
