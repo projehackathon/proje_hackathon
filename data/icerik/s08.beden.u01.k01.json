@@ -1,44 +1,75 @@
 {
-  "ozet": "Egzersiz, vücudumuzun fiziksel aktivite sırasında daha fazla enerji üretmek için çalıştığı harika bir süreçtir. Bu süreçte temel kavram olarak fizyolojik değişim, yani vücudumuzun iç işleyişinde meydana gelen doğal tepkiler devreye girer. Örneğin, hızlı koşmaya başladığımızda kalbimiz daha hızlı atar ve kaslarımıza daha çok oksijen taşınır. Bu durum, nefes alış verişlerimizin hızlanmasıyla da kendini gösterir. Sık yapılan yanlışlardan biri, spor yaparken terlemenin sadece su kaybı olduğunu sanmaktır; oysa terleme, vücut ısısını dengede tutan hayati bir fizyolojik değişimdir. Vücudumuz bu sayede iç dengesini korur ve sağlıklı kalır. Düzenli egzersiz yaptıkça bu sistemler güçlenir ve günlük işlerimizi daha kolay yaparız.",
+  "ozet": "Egzersiz, vücudumuzun hareket etmek için harcadığı enerjiyi artırdığı fiziksel bir süreçtir. Vücudumuz bu artan enerji ihtiyacını karşılamak için solunum hızını artırır ve kalbin daha güçlü atmasını sağlar. Örneğin, basketbol oynamaya başladığında kaslarına daha fazla oksijen gitmesi için nefes alışverişin hızlanır ve kalp atışın artar. Birçok öğrenci, egzersiz sırasında terlemeyi sadece bir sıvı kaybı olarak görür ve su içmeyi unutur. Oysa terlemek, vücut sıcaklığını dengelemek için sistemimizin harika bir savunma mekanizmasıdır. Egzersiz sırasında kasların ısınması ve kan dolaşımının hızlanması, vücudunu daha dinç hale getirir. Sağlıklı bir gelişim için bu değişimleri takip etmek çok önemlidir.",
   "sorular": [
     {
-      "soru": "Ayşe okul bahçesinde ip atlamaya başladığında bir süre sonra nefes nefese kalmış ve alnında terler birikmiştir. Ayşe'nin vücudunda görülen bu değişimlerin temel nedeni aşağıdakilerden hangisidir?",
+      "soru": "Bir öğrenci 20 dakika boyunca yüksek tempolu ip atladıktan sonra vücudunda meydana gelen değişimleri gözlemlemiştir. Aşağıdaki tabloya göre, egzersiz öncesi ve sonrası nabız değerleri verilmiştir. Buna göre kalp atış hızındaki artışın temel sebebi nedir?",
       "secenekler": {
-        "a": "Kasların daha fazla oksijene ihtiyaç duyarak kalp ve solunum hızını artırması",
-        "b": "Vücut sıcaklığının düşmesi nedeniyle kasların titreme yoluyla ısı üretmesi",
-        "c": "Sindirim sisteminin yavaşlayarak enerjiyi mideye depolamak istemesi"
+        "a": "Terleme ile kaybedilen mineralleri geri kazanmak.",
+        "b": "Kasların ihtiyaç duyduğu oksijeni hızla ulaştırmak.",
+        "c": "Vücut ısısını düşürmek için gerekli soğutmayı sağlamak."
       },
-      "dogru": "a",
+      "dogru": "b",
       "median_time_s": 45,
-      "ipucu": "Egzersiz sırasında artan hareketlilik, oksijen ihtiyacını ve terlemeyi tetikler.",
+      "ipucu": "Kalp, tüm vücuda ne pompalıyor?",
+      "aciklama": "Egzersiz sırasında kaslar daha fazla oksijene ihtiyaç duyar, kalp de bunu sağlamak için atış hızını artırır.",
+      "gorsel": {
+        "tur": "tablo",
+        "baslik": "İp Atlama Nabız Değerleri",
+        "basliklar": [
+          "Durum",
+          "Nabız (Atış/dk)"
+        ],
+        "satirlar": [
+          [
+            "Başlangıç",
+            "75"
+          ],
+          [
+            "20 dk Sonra",
+            "145"
+          ]
+        ]
+      },
       "id": "s08.beden.u01.k01.orta.1",
       "kaynak": "YZ taslağı (kazanım: BES.8.1.1)",
       "zorluk": "orta"
     },
     {
-      "soru": "Basketbol antrenmanına yeni başlayan Mert, antrenman sonrasında nabzının normalden çok daha hızlı attığını fark etmiştir. Bu fizyolojik durumun temel amacı nedir?",
+      "soru": "Egzersiz yapan Ayşe, antrenman sırasında nefes alışverişinin derinleştiğini ve hızlandığını fark ediyor. Ayşe'nin bu fizyolojik tepkisi hakkında aşağıdakilerden hangisi doğrudur?",
       "secenekler": {
-        "a": "Kalbin dinlenme moduna geçerek yavaşlamaya çalışması",
-        "b": "Aktif olan kaslara ve hücrelere bol oksijen ve besin ulaştırmak",
-        "c": "Vücuttaki gereksiz suyu tamamen dışarı atarak kilo kaybetmek"
+        "a": "Akciğerler, kana daha fazla karbondioksit alabilmek için hızlı çalışır.",
+        "b": "Vücut, biriken yorgunluğu atmak için derin nefes almaya zorlar.",
+        "c": "Daha fazla oksijen girişi sağlayarak enerji üretimini destekler."
       },
-      "dogru": "b",
+      "dogru": "c",
       "median_time_s": 40,
-      "ipucu": "Kalp, egzersiz anında pompalama görevini hızlandırır.",
+      "ipucu": "Solunum sisteminin enerji üretimindeki görevi nedir?",
+      "aciklama": "Hızlanan solunum sayesinde kana daha fazla oksijen geçer ve kasların enerji üretimi verimli hale gelir.",
       "id": "s08.beden.u01.k01.orta.2",
       "kaynak": "YZ taslağı (kazanım: BES.8.1.1)",
       "zorluk": "orta"
     },
     {
-      "soru": "Beden eğitimi dersinde koşan Deniz, bir süre sonra vücut ısısının arttığını ve terlemeye başladığını fark etmiştir. Vücudun bu tepkiyi vermesinin en doğru açıklaması hangi seçenekte verilmiştir?",
+      "soru": "Egzersiz yoğunluğu ve vücut ısısı arasındaki ilişkiyi inceleyen bir sporcu, aşağıdaki adımları not etmiştir. Hangi adımda vücudun soğuma mekanizması devreye girmektedir?",
       "secenekler": {
-        "a": "Vücut ısısını dengelemek ve fazla ısıyı dışarı atarak serinlemek",
-        "b": "Kaslardaki su miktarını artırarak boy uzamasını sağlamak",
-        "c": "Solunum sistemini tamamen durdurup enerjiyi korumak"
+        "a": "1. Adım",
+        "b": "3. Adım",
+        "c": "4. Adım"
       },
-      "dogru": "a",
-      "median_time_s": 35,
-      "ipucu": "Terleme, vücut sıcaklığının aşırı yükselmesini önleyen doğal bir soğutma sistemidir.",
+      "dogru": "c",
+      "median_time_s": 50,
+      "ipucu": "Cildin yüzeyinde oluşan nem, ısının dışarı atılmasını sağlar.",
+      "aciklama": "Terleme, vücut ısısı yükseldiğinde cildin yüzeyinden ısıyı uzaklaştırarak soğumaya yardımcı olur.",
+      "gorsel": {
+        "tur": "adimlar",
+        "baslik": "Egzersiz Süreçleri",
+        "adimlar": [
+          "Kas aktivitesi başlar.",
+          "Enerji tüketimi artar.",
+          "Vücut sıcaklığı yükselir.",
+          "Ter kanalları aktifleşir."
+        ]
+      },
       "id": "s08.beden.u01.k01.orta.3",
       "kaynak": "YZ taslağı (kazanım: BES.8.1.1)",
       "zorluk": "orta"
@@ -46,39 +77,106 @@
   ],
   "kolay_sorular": [
     {
-      "soru": "Egzersiz yaparken nefes alış verişlerimizin hızlanmasının temel sebebi hangi sistemin daha çok çalışmasıdır?",
+      "soru": "Egzersiz sırasında kalbimizin daha hızlı atmasının temel amacı nedir?",
       "secenekler": {
-        "a": "Solunum sistemi",
-        "b": "İskelet sistemi",
-        "c": "Sindirim sistemi"
+        "a": "Kaslara daha hızlı kan ve oksijen ulaştırmak.",
+        "b": "Daha çabuk yorulmamızı sağlamak.",
+        "c": "Terlemeyi durdurmak."
       },
       "dogru": "a",
       "median_time_s": 20,
-      "ipucu": "Nefes almak ve vermek hangi sistemle ilgilidir?",
+      "ipucu": "Kan, vücuda enerji taşıyan taşıyıcı bir araçtır.",
+      "aciklama": "Kalp, yoğun hareket anında kasların ihtiyacı olan oksijeni taşımak için hızlanır.",
       "id": "s08.beden.u01.k01.kolay.1",
       "kaynak": "YZ taslağı (kazanım: BES.8.1.1)",
       "zorluk": "kolay"
     },
     {
-      "soru": "Koşu yaparken kalbimizin daha hızlı atması hangi fizyolojik değişimin bir sonucudur?",
+      "soru": "Vücut ısımız egzersiz sırasında yükseldiğinde, vücudumuz bunu dengelemek için hangi tepkiyi verir?",
       "secenekler": {
-        "a": "Uykunun gelmesi",
-        "b": "Egzersize katılım",
-        "c": "Göz renginin değişmesi"
+        "a": "Hücreler su kaybeder.",
+        "b": "Terleme başlar.",
+        "c": "Hareket yavaşlar."
       },
       "dogru": "b",
-      "median_time_s": 20,
-      "ipucu": "Metnin ana konusunu oluşturan fiziksel faaliyet nedir?",
+      "median_time_s": 15,
+      "ipucu": "Sıcak bir günde koştuğunu hayal et, teninde ne hissedersin?",
+      "aciklama": "Terleme, vücudu soğutmak ve sıcaklığı dengede tutmak için doğal bir yöntemdir.",
       "id": "s08.beden.u01.k01.kolay.2",
       "kaynak": "YZ taslağı (kazanım: BES.8.1.1)",
       "zorluk": "kolay"
     }
   ],
+  "kavram_haritasi": {
+    "dugumler": [
+      "Egzersiz",
+      "Kas Aktivitesi",
+      "Nabız Artışı",
+      "Solunum Hızı",
+      "Terleme"
+    ],
+    "baglar": [
+      {
+        "kaynak": "Egzersiz",
+        "hedef": "Kas Aktivitesi",
+        "etiket": "başlatır"
+      },
+      {
+        "kaynak": "Kas Aktivitesi",
+        "hedef": "Nabız Artışı",
+        "etiket": "tetikler"
+      },
+      {
+        "kaynak": "Kas Aktivitesi",
+        "hedef": "Solunum Hızı",
+        "etiket": "yükseltir"
+      },
+      {
+        "kaynak": "Egzersiz",
+        "hedef": "Terleme",
+        "etiket": "sıcaklığı dengeler"
+      }
+    ]
+  },
+  "kartlar": [
+    {
+      "ikon": "❤️",
+      "baslik": "Nabız Hızı",
+      "metin": "Egzersiz anında kalbin kaslara oksijen taşımak için dakikadaki atış sayısının artmasıdır."
+    },
+    {
+      "ikon": "💨",
+      "baslik": "Solunum Artışı",
+      "metin": "Vücudun daha fazla oksijen almak için nefes alışverişini sıklaştırması ve derinleştirmesidir."
+    },
+    {
+      "ikon": "💧",
+      "baslik": "Vücut Soğutma",
+      "metin": "Terleme yoluyla vücudun aşırı ısınmayı önleyerek ısısını dengede tutma çabasıdır."
+    }
+  ],
+  "sesli_anlatim": "Selam! Bugün vücudunun egzersiz yaparken nasıl bir değişim geçirdiğine bakalım. Koşmaya başladığında kalbin neden küt küt atar, hiç düşündün mü? Çünkü kasların çalışmak için enerjiye ihtiyaç duyar ve bu enerjiyi oksijen sağlar. Kalbin de oksijeni taşıyan kanı kaslarına yetiştirmek için hızlanır. Peki, ya o terleme? O da vücudunun soğutma sistemidir. Egzersiz yapmak senin için bir macera gibi, vücudun ise bu maceraya uyum sağlayan akıllı bir makine. Sence egzersiz yapmayı bıraktığında kalp atışların hemen eski haline döner mi, yoksa biraz zaman mı gerekir?",
+  "hatirlatici": "Hızlı nefes, hızlı nabız, terleyince vücut olur pürüzsüz.",
+  "terimler": [
+    {
+      "terim": "Fizyolojik Değişim",
+      "tanim": "Vücudun dış etkilere karşı gösterdiği iç işleyiş değişikliği."
+    },
+    {
+      "terim": "Nabız",
+      "tanim": "Kalbin bir dakika içerisindeki atış sayısı."
+    },
+    {
+      "terim": "Termoregülasyon",
+      "tanim": "Vücut sıcaklığının dengede tutulması süreci."
+    }
+  ],
+  "neden": "Egzersiz sırasında kas hücreleri daha fazla enerji harcadığı için vücudun oksijen talebi artar. Bu artan talebi karşılamak amacıyla solunum ve dolaşım sistemleri koordineli bir şekilde hızlanır. Bu fizyolojik tepkiler, vücudun değişen çalışma koşullarına uyum sağlama çabasının bir sonucudur.",
   "node_id": "s08.beden.u01.k01",
   "uretim": "llm",
   "dogrulandi": false,
-  "model": "gemini-3.5-flash-lite",
-  "olusturma": "2026-12-20T01:36:51.028331+00:00",
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T03:00:27.475240+00:00",
   "ozet_kaynak": "YZ taslağı (kazanım: BES.8.1.1)",
   "video": null
 }

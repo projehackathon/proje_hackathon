@@ -1,44 +1,83 @@
 {
-  "ozet": "Secilen spor bransina iliskin hareket becerilerini sergileyebilme, bir spor dalinda ogrenilen teknikleri kurallara uygun ve dengeli bir sekilde uygulayabilme yetenegidir. Temel amac, sporcunun antrenmanlarda kazandigi fiziksel becerileri oyun veya musabaka ortamina basariyla aktarabilmesidir. Ornegin basketbol bransinda, oyuncunun topu kontrol ederek hizli kosmasi, dogru zamanda pas vermesi ve potaya isabetli sut atmasi bu becerilerin basarili bir gostergesidir. SIK yapilan yanlislardan biri, hizli hareket etmeye calisirken temel durus ve teknik kurallari tamamen unutmaktir. Oysa basarili bir hareket sergilemek icin once dogru teknik, ardindan hiz ve guc gelmelidir. Ogrenciler duzenli calisma yaparak bu becerileri gelistirebilir ve spor aktivitelerinden daha cok keyif alabilirler.",
+  "ozet": "Spor eğitimi, seçilen bir branşta belirlenen hareket becerilerini geliştirmeyi ve bu becerileri kurallara uygun şekilde sergilemeyi hedefler. Bir spor dalında başarılı olmak, o branşın temel tekniklerini doğru öğrenmekle başlar. Örneğin, basketbolda top sürerken topa avuç içiyle değil, parmak uçlarıyla baskı uygulayarak kontrol sağlamak temel bir beceridir. En sık yapılan yanlış ise, hareketin hızına odaklanırken tekniğin temel gerekliliklerini göz ardı etmektir. Oysa yavaş ama doğru yapılan bir hareket, zamanla hız kazandığında çok daha etkili olur. Hareket becerilerini geliştirmek, sadece fiziksel çaba değil, aynı zamanda odaklanma ve pratik gerektiren bir süreçtir. Düzenli antrenman yapmak, seçilen branştaki performansını en üst seviyeye taşımak için en etkili yoldur.",
   "sorular": [
     {
-      "soru": "Basketbol oynayan Deniz, hizli hucum sirasinda topu kontrol edememis ve adim kurali hatasi yapmistir. Deniz bu durumda hareket becerisini gelistirmek icin oncelikle ne yapmalidir?",
+      "soru": "Voleybolda manşet pas çalışırken topu karşılamak için kollarını vücudunun iki yanında tutan bir sporcu, top gelmeden hemen önce ne yapmalıdır?",
       "secenekler": {
-        "a": "Hizini hic dusurmeden surekli sut denemeleri yapmalidir",
-        "b": "Top kontrolu ve temel adim calismalarina agirlik vermelidir",
-        "c": "Sadece mac sirasinda teknik ogrenmeye calismalidir"
+        "a": "Kollarını iki yana açıp beklemelidir",
+        "b": "Kollarını birleştirip düz bir platform oluşturmalı ve bacaklarını bükmelidir",
+        "c": "Topa elleriyle vurmaya çalışmalıdır"
       },
       "dogru": "b",
       "median_time_s": 45,
-      "ipucu": "Temel teknik hatalarini duzeltmek icin once temel calismalara odaklanilmalidir.",
+      "ipucu": "Topla temas anında vücut pozisyonu nasıldır?",
+      "aciklama": "Manşet vuruşunda topun kontrolü için kolların düz ve birbirine birleşik olması, bacakların ise dizlerden bükülü olması gerekir.",
+      "gorsel": {
+        "tur": "adimlar",
+        "baslik": "Manşet Pas Adımları",
+        "adimlar": [
+          "Topun geliş yönünü takip et",
+          "Dizleri bükerek alçal",
+          "Kolları birleştir ve topu bekle",
+          "Bacak itişiyle topa yön ver"
+        ]
+      },
       "id": "s08.beden.u02.k01.orta.1",
       "kaynak": "YZ taslağı (kazanım: BES.8.2.1)",
       "zorluk": "orta"
     },
     {
-      "soru": "Voleybol macinda topu karsilamaya calisan Ayse, kollarini cok erken germis ve topuistedigi yere gonderememistir. Bu hatanin temel sebebi asagidakilerden hangisidir?",
+      "soru": "Basketbolda hızlı hücum sırasında top sürerken oyuncunun sürekli yere bakması hangi soruna yol açar?",
       "secenekler": {
-        "a": "Zamanlama ve pozisyon alma becerisinin eksikligi",
-        "b": "Yeterince hizli kosamamasi",
-        "c": "Topun cok hafif olmasi"
+        "a": "Topun elinden kaçmasına",
+        "b": "Sahayı görememesine ve pas geçişlerini fark edememesine",
+        "c": "Top sürme hızının artmasına"
       },
-      "dogru": "a",
-      "median_time_s": 50,
-      "ipucu": "Topla bulusma ani ve zamanlama voleybolda basariyi belirler.",
+      "dogru": "b",
+      "median_time_s": 40,
+      "ipucu": "Top sürme becerisinde görüş alanı nerede olmalıdır?",
+      "aciklama": "Top sürerken sürekli yere bakmak, çevredeki diğer oyuncuları ve oyunun genelini görmeyi engellediği için hatalı bir beceri kullanımıdır.",
       "id": "s08.beden.u02.k01.orta.2",
       "kaynak": "YZ taslağı (kazanım: BES.8.2.1)",
       "zorluk": "orta"
     },
     {
-      "soru": "Futbol antrenmaninda pas calisan Mert, her pasinda topun cok yukari gitmesine neden olmaktadir. Mert bu sorunu cozmek icin vurus tekniginde neyi degistirmelidir?",
+      "soru": "Bir futbolcunun pas verme becerisini geliştirmek için antrenman verimliliği tabloda verilmiştir. Hangi çalışma türü daha dengeli bir gelişim sağlar?",
       "secenekler": {
-        "a": "Ayak ici ile vurup vucut agirligini one vermelidir",
-        "b": "Sadece topun alt kismina cok sert vurmalidir",
-        "c": "Ayak ucunu yukari kaldirarak vurmamlidir"
+        "a": "Sadece sabit noktaya pas",
+        "b": "Hareketli hedefe pas",
+        "c": "Sadece uzaktan şut çekme"
       },
-      "dogru": "a",
-      "median_time_s": 40,
-      "ipucu": "Alcak ve kontrollu paslar icin ayak ici kullanilir.",
+      "dogru": "b",
+      "median_time_s": 50,
+      "ipucu": "Gerçek maç senaryosu hangisine daha yakındır?",
+      "aciklama": "Hareketli hedefe pas çalışmak, oyun içi dinamiklere en uygun beceri geliştirme yöntemidir.",
+      "gorsel": {
+        "tur": "tablo",
+        "baslik": "Pas Çalışması Verimliliği",
+        "basliklar": [
+          "Çalışma Türü",
+          "Zorluk",
+          "Beceri Katkısı"
+        ],
+        "satirlar": [
+          [
+            "Sabit Nokta",
+            "Düşük",
+            "Temel"
+          ],
+          [
+            "Hareketli Hedef",
+            "Yüksek",
+            "İleri"
+          ],
+          [
+            "Uzaktan Şut",
+            "Orta",
+            "Özel"
+          ]
+        ]
+      },
       "id": "s08.beden.u02.k01.orta.3",
       "kaynak": "YZ taslağı (kazanım: BES.8.2.1)",
       "zorluk": "orta"
@@ -46,39 +85,97 @@
   ],
   "kolay_sorular": [
     {
-      "soru": "Sehsi becerileri bir spor dalinda kurallara uygun sergilemeye ne ad verilir?",
+      "soru": "Aşağıdakilerden hangisi temel bir spor becerisi olarak kabul edilir?",
       "secenekler": {
-        "a": "Hareket becerisini sergileyebilme",
-        "b": "Sadece dinlenme",
-        "c": "Teorik sinav"
+        "a": "Maç izlemek",
+        "b": "Basketbolda top sürmek",
+        "c": "Kıyafet seçmek"
       },
-      "dogru": "a",
+      "dogru": "b",
       "median_time_s": 20,
-      "ipucu": "Kazanimin basligi ile aynidir.",
+      "ipucu": "Hangisi bir fiziksel hareket içerir?",
+      "aciklama": "Basketbolda top sürmek, spor eğitimi içinde geliştirilmesi gereken fiziksel bir hareket becerisidir.",
       "id": "s08.beden.u02.k01.kolay.1",
       "kaynak": "YZ taslağı (kazanım: BES.8.2.1)",
       "zorluk": "kolay"
     },
     {
-      "soru": "Sporda hareket becerisi sergilenirken asagidakilerden hangisi onemlidir?",
+      "soru": "Spor becerilerimizi geliştirmek için en önemli faktör aşağıdakilerden hangisidir?",
       "secenekler": {
-        "a": "Kurallara ve tekniklere uygun hareket etmek",
-        "b": "Kurallari hiçe saymak",
-        "c": "Hic calismamak"
+        "a": "Düzenli antrenman yapmak",
+        "b": "Sadece şanslı olmak",
+        "c": "En pahalı ekipmanı almak"
       },
       "dogru": "a",
-      "median_time_s": 25,
-      "ipucu": "Dogru teknik basariyi getirir.",
+      "median_time_s": 15,
+      "ipucu": "Beceri zamanla nasıl kazanılır?",
+      "aciklama": "Düzenli antrenman, hareket hafızasını oluşturarak becerilerin kalıcı hale gelmesini sağlar.",
       "id": "s08.beden.u02.k01.kolay.2",
       "kaynak": "YZ taslağı (kazanım: BES.8.2.1)",
       "zorluk": "kolay"
     }
   ],
+  "kavram_haritasi": {
+    "dugumler": [
+      "Spor Eğitimi",
+      "Hareket Becerisi",
+      "Antrenman",
+      "Teknik",
+      "Gelişim"
+    ],
+    "baglar": [
+      {
+        "kaynak": "Spor Eğitimi",
+        "hedef": "Teknik",
+        "etiket": "kapsar"
+      },
+      {
+        "kaynak": "Antrenman",
+        "hedef": "Hareket Becerisi",
+        "etiket": "geliştirir"
+      },
+      {
+        "kaynak": "Hareket Becerisi",
+        "hedef": "Gelişim",
+        "etiket": "sonuçlanır"
+      }
+    ]
+  },
+  "kartlar": [
+    {
+      "ikon": "🏀",
+      "baslik": "Temel Teknik",
+      "metin": "Her sporun kendine has doğru hareket kalıpları vardır, bunları öğrenmek en önemli adımdır."
+    },
+    {
+      "ikon": "⏳",
+      "baslik": "Düzenli Tekrar",
+      "metin": "Beceri kazanmak için kısa süreli değil, uzun vadeli ve düzenli antrenmanlar yapmalısın."
+    },
+    {
+      "ikon": "🎯",
+      "baslik": "Odaklanma",
+      "metin": "Hareketi yaparken sadece sonuca değil, doğru teknik adımları takip etmeye dikkat etmelisin."
+    }
+  ],
+  "sesli_anlatim": "Merhaba! Spor yaparken sadece hareket etmenin yeterli olmadığını, doğru tekniği uygulamanın ne kadar önemli olduğunu hiç düşündün mü? Bir branşta ustalaşmak, hareket becerilerini adım adım inşa etmekten geçer. Sence basketbolda top sürmeyi öğrenirken en çok neye dikkat etmelisin? Tabii ki parmak uçlarını kullanmaya! Sen de sevdiğin bir sporda yavaş ve doğru başlayıp, zamanla hızlanarak becerilerini harika bir seviyeye taşıyabilirsin.",
+  "hatirlatici": "Doğru teknik, düzenli tekrar, sporla gelir mükemmel çabalar.",
+  "terimler": [
+    {
+      "terim": "Hareket Becerisi",
+      "tanim": "Spor branşına özgü koordineli fiziksel hareketler bütünü."
+    },
+    {
+      "terim": "Teknik",
+      "tanim": "Bir hareketi en verimli ve kurallara uygun şekilde gerçekleştirme biçimi."
+    }
+  ],
+  "neden": "Spor eğitimi, kas hafızasını geliştirmek üzerine kuruludur. Doğru teknikle yapılan tekrarlar, beynin hareketi daha hızlı ve hatasız işlemesini sağlar. Bu sayede sporcu, oyun içerisinde düşünmeden refleks olarak doğru hamleleri yapabilir hale gelir.",
   "node_id": "s08.beden.u02.k01",
   "uretim": "llm",
   "dogrulandi": false,
-  "model": "gemini-3.5-flash-lite",
-  "olusturma": "2026-12-20T01:36:59.371090+00:00",
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T03:00:27.228527+00:00",
   "ozet_kaynak": "YZ taslağı (kazanım: BES.8.2.1)",
   "video": null
 }

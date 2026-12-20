@@ -1,44 +1,78 @@
 {
-  "ozet": "Nükleotidler DNA zincirlerini kurar. Kalıtsal bilgi taşıyan bir DNA bölümüne gen denir. Çekirdekte DNA ve proteinler bir araya gelerek kromozom yapısını oluşturur.",
+  "ozet": "Canlıların tüm kalıtsal bilgileri hücre çekirdeğindeki özel yapılarda saklanır. Bu yapıların en küçüğü olan nükleotidler, birleşerek anlamlı görev birimleri olan genleri oluşturur. Çok sayıda genin bir araya gelmesiyle devasa bir yönetici molekül olan DNA sarmalı meydana gelir. Hücre bölünmesi yaklaştığında DNA, özel proteinlerle paketlenerek X şeklindeki kromozomlara dönüşür. Bunu bir kütüphaneye benzetirsek; kromozom raf, DNA kitap, gen bir sayfa ve nükleotid ise alfabedeki bir harf gibidir. Sık yapılan bir hata, kromozom sayısı fazla olan canlının daha gelişmiş olduğunu düşünmektir; ancak 500 kromozomlu eğrelti otu insandan daha gelişmiş değildir. Bu yapılar büyükten küçüğe doğru Karmaşıktan Basite (KediGen) şeklinde sıralanır.",
   "sorular": [
     {
-      "soru": "Boşluğu hangi ifade tamamlar? Çekirdekte DNA ve proteinler bir araya gelerek … yapısını oluşturur.",
+      "soru": "Verilen tabloya göre kromozom sayıları ile ilgili hangisi kesinlikle doğrudur?",
       "secenekler": {
-        "a": "kromozom",
-        "b": "doku",
-        "c": "ribozom"
+        "a": "Kromozom sayısı arttıkça canlının vücut büyüklüğü artar.",
+        "b": "Farklı türdeki canlılar aynı kromozom sayısına sahip olabilir.",
+        "c": "Kromozom sayısı canlının gelişmişlik düzeyini belirler."
       },
-      "dogru": "a",
-      "median_time_s": 35,
-      "ipucu": "Önce verilen durumu incele. Konu: Kalıtsal bilginin düzeni.",
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Tablodaki insan ve moli balığı değerlerini karşılaştır.",
+      "aciklama": "Tabloda görüldüğü üzere insan ve moli balığı farklı türler olmalarına rağmen her ikisi de 46 kromozoma sahiptir.",
+      "gorsel": {
+        "tur": "tablo",
+        "baslik": "Canlı Türleri ve Kromozom Sayıları",
+        "basliklar": [
+          "Canlı Türü",
+          "Kromozom Sayısı"
+        ],
+        "satirlar": [
+          [
+            "İnsan",
+            "46"
+          ],
+          [
+            "Moli Balığı",
+            "46"
+          ],
+          [
+            "Eğrelti Otu",
+            "500"
+          ]
+        ]
+      },
       "id": "s08.fen.u02.k01.orta.1",
       "kaynak": "YZ taslağı (kazanım: F.8.2.1.1)",
       "zorluk": "orta"
     },
     {
-      "soru": "Hangi ifade doğrudur?",
+      "soru": "Bir nükleotidin yapısını oluşturmak isteyen bir öğrenci, hangi sırayı takip ederse yapı birimini doğru tamamlar?",
       "secenekler": {
-        "a": "Nükleotidler DNA zincirlerini kurar. Kalıtsal bilgi taşıyan bir DNA bölümüne organ denir.",
-        "b": "Nükleotidler DNA zincirlerini kurar. Kalıtsal bilgi taşıyan bir DNA bölümüne hücre denir.",
-        "c": "Nükleotidler DNA zincirlerini kurar. Kalıtsal bilgi taşıyan bir DNA bölümüne gen denir."
+        "a": "Önce şekeri fosfata, sonra şekeri organik baza bağlamalıdır.",
+        "b": "Önce organik bazı fosfata, sonra fosfatı şekere bağlamalıdır.",
+        "c": "Sadece fosfat ve organik bazı birbirine bağlaması yeterlidir."
       },
-      "dogru": "c",
-      "median_time_s": 30,
-      "ipucu": "Seçeneklerde değişen sözcüğe dikkat et.",
+      "dogru": "a",
+      "median_time_s": 50,
+      "ipucu": "Nükleotidin merkezinde şeker bulunur.",
+      "aciklama": "Nükleotidin merkezinde deoksiriboz şekeri yer alır; fosfat ve organik baz bu şekere farklı yönlerden bağlanır.",
+      "gorsel": {
+        "tur": "adimlar",
+        "baslik": "Nükleotid Sentez Süreci",
+        "adimlar": [
+          "Fosfat molekülünü hazırla",
+          "5 Karbonlu şekeri ortaya yerleştir",
+          "Uygun bir organik bazı şekere bağla"
+        ]
+      },
       "id": "s08.fen.u02.k01.orta.2",
       "kaynak": "YZ taslağı (kazanım: F.8.2.1.1)",
       "zorluk": "orta"
     },
     {
-      "soru": "Bu örnek en çok hangi başlıkla ilgilidir? Çekirdekte DNA ve proteinler bir araya gelerek kromozom yapısını oluşturur.",
+      "soru": "DNA, Gen, Nükleotid ve Kromozom kavramları karmaşıktan basite doğru sıralandığında 3. sırada hangisi yer alır?",
       "secenekler": {
-        "a": "Kalıtsal bilginin düzeni",
-        "b": "Tek karakter çaprazlaması",
-        "c": "Çekinik özelliklerin aktarımı"
+        "a": "DNA",
+        "b": "Gen",
+        "c": "Nükleotid"
       },
-      "dogru": "a",
-      "median_time_s": 30,
-      "ipucu": "Örneğin hangi kavramı açıkladığını düşün.",
+      "dogru": "b",
+      "median_time_s": 40,
+      "ipucu": "'KediGen' kodlamasını hatırla.",
+      "aciklama": "Sıralama Kromozom > DNA > Gen > Nükleotid şeklindedir; bu durumda baştan üçüncü yapı gen olur.",
       "id": "s08.fen.u02.k01.orta.3",
       "kaynak": "YZ taslağı (kazanım: F.8.2.1.1)",
       "zorluk": "orta"
@@ -46,39 +80,109 @@
   ],
   "kolay_sorular": [
     {
-      "soru": "Eksik sözü seç. Nükleotidler DNA zincirlerini kurar. Kalıtsal bilgi taşıyan bir DNA bölümüne … denir.",
+      "soru": "DNA'nın en küçük yapı birimi aşağıdakilerden hangisidir?",
       "secenekler": {
-        "a": "hücre",
-        "b": "organ",
-        "c": "gen"
+        "a": "Gen",
+        "b": "Nükleotid",
+        "c": "Kromozom"
       },
-      "dogru": "c",
+      "dogru": "b",
       "median_time_s": 20,
-      "ipucu": "Özetteki ilk bilgiye bak.",
+      "ipucu": "Alfabedeki harfler gibi düşün.",
+      "aciklama": "DNA'yı oluşturan en temel ve en küçük yapı taşı nükleotiddir.",
       "id": "s08.fen.u02.k01.kolay.1",
       "kaynak": "YZ taslağı (kazanım: F.8.2.1.1)",
       "zorluk": "kolay"
     },
     {
-      "soru": "Hangi örnek özetteki bilgiye uygundur?",
+      "soru": "Hücredeki hayatsal faaliyetleri yöneten ve kalıtsal bilgileri taşıyan çift sarmallı yapı hangisidir?",
       "secenekler": {
-        "a": "Çekirdekte DNA ve proteinler bir araya gelerek kromozom yapısını oluşturur.",
-        "b": "Çekirdekte DNA ve proteinler bir araya gelerek ribozom yapısını oluşturur.",
-        "c": "Çekirdekte DNA ve proteinler bir araya gelerek doku yapısını oluşturur."
+        "a": "DNA",
+        "b": "Kromozom",
+        "c": "Sitoplazma"
       },
       "dogru": "a",
-      "median_time_s": 20,
-      "ipucu": "Örnekteki sonucu hatırla.",
+      "median_time_s": 25,
+      "ipucu": "Yönetici molekülün adını hatırla.",
+      "aciklama": "DNA, hücrenin yönetici molekülüdür ve çift sarmallı bir yapıya sahiptir.",
       "id": "s08.fen.u02.k01.kolay.2",
       "kaynak": "YZ taslağı (kazanım: F.8.2.1.1)",
       "zorluk": "kolay"
     }
   ],
+  "kavram_haritasi": {
+    "dugumler": [
+      "Kromozom",
+      "DNA",
+      "Gen",
+      "Nükleotid"
+    ],
+    "baglar": [
+      {
+        "kaynak": "Kromozom",
+        "hedef": "DNA",
+        "etiket": "yapısında bulundurur"
+      },
+      {
+        "kaynak": "DNA",
+        "hedef": "Gen",
+        "etiket": "bölgelerinden oluşur"
+      },
+      {
+        "kaynak": "Gen",
+        "hedef": "Nükleotid",
+        "etiket": "yapı birimidir"
+      }
+    ]
+  },
+  "kartlar": [
+    {
+      "ikon": "🧬",
+      "baslik": "Yönetici Molekül",
+      "metin": "DNA, hücrenin tüm yönetimini sağlayan çift sarmallı bir moleküldür."
+    },
+    {
+      "ikon": "🧩",
+      "baslik": "Yapı Birimi",
+      "metin": "Nükleotidler DNA'nın en küçük parçalarıdır; fosfat, şeker ve bazdan oluşur."
+    },
+    {
+      "ikon": "📚",
+      "baslik": "Görev Birimi",
+      "metin": "Genler, saç rengi gibi kalıtsal özelliklerimizi belirleyen DNA bölümleridir."
+    },
+    {
+      "ikon": "✖️",
+      "baslik": "Paketli Yapı",
+      "metin": "Kromozomlar, DNA'nın proteinlerle sarılarak kısalıp kalınlaşmış en büyük halidir."
+    }
+  ],
+  "sesli_anlatim": "Merhaba! Vücudundaki her hücrede seninle ilgili tüm sırlar saklı, biliyor musun? Bu dev kütüphanenin en küçük harfi nükleotiddir. Peki, bu harfler nasıl anlamlı kelimelere dönüşüyor? Genler sayesinde! Genler birleşip devasa bir rehber kitap olan DNA sarmalını oluşturuyor. Hücre bölünmeye hazırlandığında ise bu dev kitap, kromozom dediğimiz raflara sıkıca diziliyor. Unutma, 'KediGen' şifresiyle bu yapıları büyükten küçüğe kolayca aklında tutabilirsin. Sence moli balığının senden daha çok kromozomu olması onu daha zeki yapar mı? Tabii ki hayır!",
+  "hatirlatici": "KediGen: Kromozom, DNA, Gen, Nükleotid; Büyükten küçüğe işte bu kilit!",
+  "terimler": [
+    {
+      "terim": "Nükleotid",
+      "tanim": "DNA'nın yapı taşı; fosfat, deoksiriboz şekeri ve organik bazdan oluşur."
+    },
+    {
+      "terim": "Gen",
+      "tanim": "DNA üzerindeki belirli bir özelliği taşıyan anlamlı görev birimi."
+    },
+    {
+      "terim": "DNA",
+      "tanim": "Hücrenin kalıtsal bilgilerini taşıyan ve yöneten sarmal molekül."
+    },
+    {
+      "terim": "Kromozom",
+      "tanim": "DNA'nın protein kılıfla sarılmış en karmaşık ve büyük hali."
+    }
+  ],
+  "neden": "Canlılardaki devasa miktardaki kalıtsal bilginin hücre içine sığması ve hatasız şekilde yeni hücrelere aktarılması için bu hiyerarşik organizasyon gereklidir. Nükleotidlerin farklı dizilimi sayesinde sınırsız çeşitlilikte genetik kod üretilirken, kromozom yapısı bu bilginin fiziksel olarak korunmasını sağlar.",
   "node_id": "s08.fen.u02.k01",
   "uretim": "llm",
   "dogrulandi": false,
-  "model": "GPT-6",
-  "olusturma": "2026-12-19T16:45:38.681994+00:00",
+  "model": "gemini-3-flash-preview",
+  "olusturma": "2026-12-20T03:05:21.193291+00:00",
   "ozet_kaynak": "YZ taslağı (kazanım: F.8.2.1.1)",
   "video": null
 }

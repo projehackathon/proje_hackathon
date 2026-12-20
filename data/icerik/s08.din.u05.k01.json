@@ -1,44 +1,79 @@
 {
-  "ozet": "İslam kültür ve medeniyetinin esasları, bilgiye değer veren, adaleti gözeten ve güzel ahlakı savunan temel değerler üzerine kurulmuştur. Bu medeniyet, farklı kültürlerin birikimini barış içinde harmanlayarak evrensel bir bilim ve sanat anlayışı ortaya koymuştur. Örneğin, İslam medeniyetinde kurulan kütüphaneler ve gözlemevleri, hem dinî ilimlerin hem de fen bilimlerinin birlikte gelişimine ev sahipliği yapmıştır. Sık yapılan bir yanlış ise İslam medeniyetinin sadece dini ilimlerle sınırlı kaldığını düşünmektir; oysa bu medeniyet tıp, matematik, astronomi ve felsefe gibi pek çok alanda dünya mirasına büyük katkılar sunmuştur. Bu zengin miras, geçmişin birikimini bugünün değerleriyle buluşturarak yeni keşiflere ilham vermeye devam etmektedir.",
+  "ozet": "İslam kültür ve medeniyeti, vahiy ve akıl süzgecinden geçerek oluşmuş köklü bir bütündür. Bu medeniyetin temelinde Allah'ın birliği olan Tevhid inancı ve insana verilen değer yer alır. Örneğin, Endülüs'te kurulan kütüphaneler sadece Müslümanlara değil, farklı dinlerden tüm insanlara bilgi sunarak evrenselliğini kanıtlamıştır. Bu birikim; ibadet, ahlak, tıp ve matematik gibi alanları birbirinden ayırmadan bir bütün olarak geliştirir. Sık yapılan bir hata, İslam medeniyetini sadece dini törenlerden ibaret sanmaktır. Oysa bu medeniyet, şehircilikten sanata kadar hayatın her alanını kapsayan ve adaleti merkezine alan bir yaşam biçimidir.",
   "sorular": [
     {
-      "soru": "Ahmet, fen bilgisi projesi için İbn Sina'nın tıp alanındaki çalışmalarını incelerken onun hem dini ilimlerde derinleştiğini hem de deneyler yaptığını fark eder. Bu durum İslam medeniyetinin hangi temel özelliği ile doğrudan ilişkilidir?",
+      "soru": "Bir tarihçi şunları söyler: 'Müslümanlar sadece kendi inançlarını değil, kendilerinden önceki Yunan, Hint ve İran ilimlerini de incelediler. Yararlı olan her bilgiyi alıp geliştirerek yeni bir sentez oluşturdular.' Bu durum İslam medeniyetinin hangi özelliğini öncelikle vurgular?",
       "secenekler": {
-        "a": "Sadece dini kurallara odaklanması",
-        "b": "İlimler arasında ayrım yapmadan akıl ve nakli birlikte ele alması",
-        "c": "Yalnızca coğrafi keşiflere önem vermesi"
+        "a": "Sadece geçmişe takılıp kaldığını",
+        "b": "Evrensel ve sentezleyici bir yapıya sahip olduğunu",
+        "c": "Sadece dini konularla ilgilendiğini"
       },
       "dogru": "b",
       "median_time_s": 45,
-      "ipucu": "İslam medeniyetinde bilim ve din birbirinin rakibi değil, tamamlayıcısıdır.",
+      "ipucu": "Farklı kültürlerden yararlanıp yenilik yapmak hangi kavramla ilişkilidir?",
+      "aciklama": "Müslümanların farklı kültürlerdeki yararlı bilgileri alıp geliştirmesi, İslam medeniyetinin açık fikirli ve sentezleyici (birleştirici) yapısını gösterir.",
+      "gorsel": {
+        "tur": "adimlar",
+        "baslik": "İlim Yolculuğu",
+        "adimlar": [
+          "Eski eserlerin toplanması",
+          "Arapçaya çeviri süreci",
+          "Yeni yorumlar eklenmesi",
+          "Orijinal buluşların yapılması"
+        ]
+      },
       "id": "s08.din.u05.k01.orta.1",
       "kaynak": "YZ taslağı (kazanım: DKAB.8.5.1)",
       "zorluk": "orta"
     },
     {
-      "soru": "Bir grup öğrenci müze gezisinde İslam medeniyetine ait eserleri incelemiştir. Öğrencilerden biri, 'Buradaki eserlerde hem sanat hem de matematik bir arada kullanılmış.' der. Bu gözlem İslam kültür ve medeniyetinin hangi esasını vurgular?",
+      "soru": "Aşağıdaki tabloda İslam medeniyetinin temelini oluşturan bazı kavramlar ve bunların hayata yansıması verilmiştir. Boş bırakılan yere en uygun kavram hangisidir?",
       "secenekler": {
-        "a": "Medeniyetlerin birikimini sentezleyip estetikle buluşturmasını",
-        "b": "Sadece mimari yapıların inşasına odaklanmasını",
-        "c": "Geçmiş kültürlerin tamamen reddedilmesini"
+        "a": "Hoşgörü",
+        "b": "İsraf",
+        "c": "Taklitçilik"
       },
       "dogru": "a",
       "median_time_s": 40,
-      "ipucu": "Farklı alanların uyum içinde birleştirilmesi sentez kavramıyla ilgilidir.",
+      "ipucu": "Farklılıklara saygı duyulan bir ortamda ne gelişir?",
+      "aciklama": "Farklı inanç ve kültürlerin barış içinde bir arada yaşaması, İslam medeniyetinin hoşgörü ilkesiyle doğrudan ilgilidir.",
+      "gorsel": {
+        "tur": "tablo",
+        "baslik": "Medeniyet İlkeleri",
+        "basliklar": [
+          "İlke",
+          "Uygulama Örneği"
+        ],
+        "satirlar": [
+          [
+            "Tevhid",
+            "Allah'ın birliğine inanmak"
+          ],
+          [
+            "Adalet",
+            "Hak sahibine hakkını vermek"
+          ],
+          [
+            "?",
+            "Farklı inançlarla bir arada yaşamak"
+          ]
+        ]
+      },
       "id": "s08.din.u05.k01.orta.2",
       "kaynak": "YZ taslağı (kazanım: DKAB.8.5.1)",
       "zorluk": "orta"
     },
     {
-      "soru": "Tarih dersinde öğretmen, İslam medeniyetinin farklı milletlerin bilginlerini kucakladığını ve onların eserlerini Arapçaya çevirerek geliştirdiklerini anlatmıştır. Bu tutum medeniyetin hangi temel prensibini yansıtır?",
+      "soru": "İslam medeniyetinde camilerin yanına medrese (okul), kütüphane ve şifahane (hastane) inşa edilmesi neyin göstergesidir?",
       "secenekler": {
-        "a": "Evrensel bilgiye açık olmayı ve bilginin ortaklığı fikrini",
-        "b": "Sadece kendi kültürünü koruyup dış dünyaya kapanmayı",
-        "c": "Bilimsel çalışmaları sadece belirli bir şehirle sınırlandırmayı"
+        "a": "Eğitim ve sağlığın dinden tamamen ayrı tutulduğunun",
+        "b": "İbadet ve bilim hayatının iç içe geçtiğinin",
+        "c": "Sanatın bilime engel olarak görüldüğünün"
       },
-      "dogru": "a",
+      "dogru": "b",
       "median_time_s": 50,
-      "ipucu": "Bilgi insanlığın ortak malıdır ve her medeniyetten katkı alabilir.",
+      "ipucu": "Camiler sadece namaz kılınan yerler midir, yoksa sosyal bir merkez mi?",
+      "aciklama": "Camilerin birer külliye (sosyal merkez) olarak tasarlanması, bilimin ve sosyal hizmetlerin ibadetle bütünleştiğini gösterir.",
       "id": "s08.din.u05.k01.orta.3",
       "kaynak": "YZ taslağı (kazanım: DKAB.8.5.1)",
       "zorluk": "orta"
@@ -46,39 +81,115 @@
   ],
   "kolay_sorular": [
     {
-      "soru": "İslam kültür ve medeniyetinin temel kaynakları arasında aşağıdakilerden hangisi yer alır?",
+      "soru": "İslam medeniyetinin en temel kaynağı aşağıdakilerden hangisidir?",
       "secenekler": {
-        "a": "Kur'an-ı Kerim ve Sünnet",
-        "b": "Yalnızca fıkra kitapları",
-        "c": "Sadece yabancı romanlar"
+        "a": "Kuran ve Sünnet",
+        "b": "Sadece kişisel tecrübeler",
+        "c": "Sadece eski Yunan felsefesi"
       },
       "dogru": "a",
       "median_time_s": 20,
-      "ipucu": "İslam medeniyetinin inşasında temel rehber olan ana kaynakları düşün.",
+      "ipucu": "Müslümanlar hayatlarını hangi rehberlere göre şekillendirir?",
+      "aciklama": "İslam medeniyeti, vahiyle (Kuran) şekillenen ve Hz. Peygamber'in uygulamalarıyla (Sünnet) hayata geçen bir kültürdür.",
       "id": "s08.din.u05.k01.kolay.1",
       "kaynak": "YZ taslağı (kazanım: DKAB.8.5.1)",
       "zorluk": "kolay"
     },
     {
-      "soru": "Aşağıdakilerden hangisi İslam medeniyetinin gelişmesine katkı sağlayan ortak değerlerden biridir?",
+      "soru": "İslam medeniyetinde Allah'ın tekliğine inanma esasına ne ad verilir?",
       "secenekler": {
-        "a": "Bilgiye ve adalete değer vermek",
-        "b": "Çalışmaktan kaçınmak",
-        "c": "Bilimi ve sanatı önemsiz görmek"
+        "a": "Ahlak",
+        "b": "Tevhid",
+        "c": "Sanat"
       },
-      "dogru": "a",
-      "median_time_s": 20,
-      "ipucu": "Medeniyetlerin yükselmesinde ilim, adalet ve ahlak en önemli yapı taşlarıdır.",
+      "dogru": "b",
+      "median_time_s": 25,
+      "ipucu": "Birleme anlamına gelen ve İslam'ın özü olan kavramdır.",
+      "aciklama": "Tevhid, İslam inancının temelidir ve medeniyetin her alanında Allah'ın birliği esas alınır.",
       "id": "s08.din.u05.k01.kolay.2",
       "kaynak": "YZ taslağı (kazanım: DKAB.8.5.1)",
       "zorluk": "kolay"
     }
   ],
+  "kavram_haritasi": {
+    "dugumler": [
+      "İslam Medeniyeti",
+      "Tevhid",
+      "İlim",
+      "Adalet",
+      "Evrensellik"
+    ],
+    "baglar": [
+      {
+        "kaynak": "İslam Medeniyeti",
+        "hedef": "Tevhid",
+        "etiket": "üzerine kurulur"
+      },
+      {
+        "kaynak": "İlim",
+        "hedef": "İslam Medeniyeti",
+        "etiket": "yükseltir"
+      },
+      {
+        "kaynak": "İslam Medeniyeti",
+        "hedef": "Adalet",
+        "etiket": "ile yönetir"
+      },
+      {
+        "kaynak": "İslam Medeniyeti",
+        "hedef": "Evrensellik",
+        "etiket": "niteliğindedir"
+      }
+    ]
+  },
+  "kartlar": [
+    {
+      "ikon": "📖",
+      "baslik": "İlim Aşkı",
+      "metin": "Okumayı ve araştırmayı ibadet sayan, bilgiye her yerde değer veren anlayıştır."
+    },
+    {
+      "ikon": "⚖️",
+      "baslik": "Adalet İlkesi",
+      "metin": "Zenginden fakire herkese eşit davranarak toplumda huzuru ve güveni tesis eder."
+    },
+    {
+      "ikon": "🎨",
+      "baslik": "Özgün Sanat",
+      "metin": "Hat, tezhip ve mimari ile inancı estetikle buluşturan zarif eserler üretir."
+    },
+    {
+      "ikon": "🌍",
+      "baslik": "Evrensel Bakış",
+      "metin": "Tüm insanlığı kucaklayan, ırk ayrımı gözetmeyen bir merhamet anlayışıdır."
+    }
+  ],
+  "sesli_anlatim": "Merhaba arkadaşım! İslam medeniyetini hiç büyük bir çınar ağacı olarak düşündün mü? Bu ağacın kökleri 'Tevhid' yani Allah'ın birliği inancıdır. Gövdesi 'Adalet', dalları ise 'İlim' ve 'Sanat'tır. Peki, Müslümanlar neden yüzlerce yıl önce gökyüzünü incelemek için dev gözlemevleri kurdular dersin? Çünkü İslam inancı onlara evreni anlamanın, yaratıcıyı tanımanın bir yolu olduğunu öğretti. Yani din ve bilim bu medeniyette asla birbirine düşman olmadı, aksine el ele yürüdü. Sen de bugün bir kütüphaneye girdiğinde veya bir hastaneye gittiğinde, aslında bu köklü medeniyetin modern dünyaya bıraktığı mirastan bir parça görüyorsun.",
+  "hatirlatici": "Tevhid temeli, ilim emeli; İslam kültürü insanlık bedeli.",
+  "terimler": [
+    {
+      "terim": "Medeniyet",
+      "tanim": "Bir toplumun maddi ve manevi tüm değerlerinin bütünü."
+    },
+    {
+      "terim": "Tevhid",
+      "tanim": "Allah'ın birliğine ve tekliğine inanmak, ortak koşmamak."
+    },
+    {
+      "terim": "Külliye",
+      "tanim": "Cami ile birlikte kütüphane, okul ve hastaneden oluşan yapılar topluluğu."
+    },
+    {
+      "terim": "Vakıf",
+      "tanim": "Bir malın hayır işleri için bağışlanarak hizmete sunulması sistemi."
+    }
+  ],
+  "neden": "İslam medeniyeti, vahiyle akıl arasında mükemmel bir denge kurduğu için hızla yükselmiştir. İnancın ilmi teşvik etmesi, Müslümanların farklı kültürlerin birikimlerini toplayıp geliştirmesini ve insanlığa ortak bir miras sunmasını sağlamıştır.",
   "node_id": "s08.din.u05.k01",
   "uretim": "llm",
   "dogrulandi": false,
   "model": "gemini-3.5-flash-lite",
-  "olusturma": "2026-12-20T01:39:39.711234+00:00",
+  "olusturma": "2026-12-20T03:07:58.765940+00:00",
   "ozet_kaynak": "YZ taslağı (kazanım: DKAB.8.5.1)",
   "video": null
 }

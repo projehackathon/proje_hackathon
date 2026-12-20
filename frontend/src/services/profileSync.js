@@ -11,8 +11,8 @@ export function syncProfile(accountId, sinif) {
 
 /** Ders sunum sırası: baskın kanala göre. */
 export const PATHS = {
-  visual: { label: 'Görsel öğrenme yolu', how: 'Önce deneyle gör, sonra özeti oku.' },
-  audio: { label: 'İşitsel öğrenme yolu', how: 'Özet sana sesli okunur; dinleyerek ilerle.' },
-  verbal: { label: 'Sözel öğrenme yolu', how: 'Önce özeti oku, sonra sorularla pekiştir.' },
+  visual: { label: 'Görsel öğrenme yolu', how: 'Kavram haritası ve kartlar, ardından deney, görselli sorular.' },
+  audio: { label: 'İşitsel öğrenme yolu', how: 'Sesli anlatım ve hatırlatıcı; sorular sesli okunur.' },
+  verbal: { label: 'Sözel öğrenme yolu', how: 'Metin, terimler ve neden-sonuç; her sorudan sonra açıklama.' },
   dengeli: { label: 'Dengeli öğrenme yolu', how: 'Özet, sorular ve deney dengeli sırayla.' },
 }

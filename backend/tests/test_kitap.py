@@ -34,14 +34,17 @@ def test_source_cites_pages():
     raw = {
         "ozet": "Işık doğrusal yayılır ve gölge oluşturur.",
         "sorular": [
-            {"soru": f"Soru {i}?", "secenekler": {"a": f"a{i}", "b": f"b{i}", "c": f"c{i}"}, "dogru": "a", "median_time_s": 20, "ipucu": "ipucu"}
+            {"soru": f"Soru {i}?", "secenekler": {"a": f"a{i}", "b": f"b{i}", "c": f"c{i}"}, "dogru": "a", "median_time_s": 20, "ipucu": "ipucu", "aciklama": "çünkü böyle"}
             for i in range(3)
         ],
         "kolay_sorular": [
-            {"soru": f"Kolay {i}?", "secenekler": {"a": f"x{i}", "b": f"y{i}", "c": f"z{i}"}, "dogru": "b", "median_time_s": 10, "ipucu": "ipucu"}
+            {"soru": f"Kolay {i}?", "secenekler": {"a": f"x{i}", "b": f"y{i}", "c": f"z{i}"}, "dogru": "b", "median_time_s": 10, "ipucu": "ipucu", "aciklama": "çünkü böyle"}
             for i in range(2)
         ],
     }
+    from tests.test_content_generation import CHANNELS
+
+    raw.update(CHANNELS)
     node = {"id": "s08.fen.u01.k01", "ad": "Işık", "kazanim_kodlari": ["F.8.1.1"]}
     doc = generator.package(raw, node, "m", [{"kitap": "Fen 8", "sayfa": 12, "metin": "x"}])
     assert "Fen 8 s.12" in doc["sorular"][0]["kaynak"]

@@ -1,44 +1,83 @@
 {
-  "ozet": "İslam medeniyetinde ilim, hem dünya hayatını imar etmek hem de ahiret mutluluğunu kazanmak için en temel değerlerden biri olarak kabul edilmiştir. Temel kavram olan ilim, bilgi edinme süreci ve gerçeğe ulaşma çabası anlamını taşır; örneğin İslam bilginleri geçmiş medeniyetlerin eserlerini Arapçaya çevirerek üzerine yeni ve özgün katkılar eklemişlerdir. Sık yapılan yanlış ise İslam'ın sadece dini ilimlerle ilgilendiğini, fen ve matematik gibi pozitif bilimlere değer vermediğini düşünmektir. Oysa Müslüman bilginler tıp, astronomi ve coğrafya gibi alanlarda çığır açan çalışmalar yapmışlardır. Bu durum, İslam dininin akla, gözleme ve araştırmaya verdiği büyük önemin en somut kanıtıdır. Bilgi üretmek ve insanlığa faydalı olmak her Müslüman için önemli bir sorumluluk olarak görülmüştür.",
+  "ozet": "İslam dini, aklı kullanmayı ve bilgi edinmeyi bir ibadet olarak görür; bu yüzden Müslümanlar tarih boyunca bilime büyük katkılar sunmuştur. İlk ayet olan 'Oku!' emri, sadece dini metinleri değil, kainatı ve insanı anlamayı da kapsar. Örneğin, Abbasi döneminde kurulan Beytü'l-Hikme, dünyanın dört bir yanından gelen eserlerin çevrildiği dev bir araştırma merkezine dönüşmüştür. Hz. Muhammed’in (sav) bilginin önemine dair teşvikleri, Müslümanların farklı kültürlerden bilgi almaktan çekinmediğini gösterir. Sık yapılan bir yanlış, bilimin sadece modern dönemde geliştiğini ve dinin bilimle çatıştığını düşünmektir. Aksine, Müslümanlar tıp, matematik ve astronomi gibi alanlarda Avrupa’ya ışık tutan temelleri atmışlardır. Bu bilimsel merak, İslam medeniyetinin uzun süre dünyaya yön vermesini sağlamıştır.",
   "sorular": [
     {
-      "soru": "Birleşmiş Milletler Eğitim, Bilim ve Kültür Örgütü (UNESCO), 11. yüzyılda yaşayan ve optik biliminin kurucusu kabul edilen İbn el-Heysem'in anısına bir yıl kutlama yapmıştır. İbn el-Heysem, karanlık oda deneyleriyle ışığın doğasını incelemiş ve deney yöntemini bilimsel araştırmalara kazandırmıştır. Bu metne göre İslam bilginleriyle ilgili aşağıdakilerden hangisi söylenebilir?",
+      "soru": "Verilen tabloya göre İslam medeniyetindeki bilimsel çalışmalar hakkında hangisi söylenebilir?",
       "secenekler": {
-        "a": "Sadece teorik bilgiler üretip pratik yapmaktan kaçınmışlardır.",
-        "b": "Deney ve gözlem yöntemini kullanarak bilime kalıcı katkılar sunmuşlardır.",
-        "c": "Bilimsel çalışmaları sadece kendi dönemindeki toplumlarla sınırlı tutmuşlardır."
+        "a": "Sadece dini ilimlerle sınırlı kalınmıştır.",
+        "b": "Farklı alanlarda uzmanlaşmış bilim insanları yetişmiştir.",
+        "c": "Batı biliminden hiçbir etkilenme olmamıştır."
       },
       "dogru": "b",
       "median_time_s": 45,
-      "ipucu": "Metinde geçen karanlık oda deneyleri ve yöntem vurgusuna dikkat ediniz.",
+      "ipucu": "Tablodaki farklı uzmanlık alanlarına dikkat et.",
+      "aciklama": "Tablo, Müslümanların tıp, matematik ve astronomi gibi birbirinden farklı teknik alanlarda eserler verdiğini kanıtlamaktadır.",
+      "gorsel": {
+        "tur": "tablo",
+        "baslik": "İslam Medeniyeti Bilim İnsanları",
+        "basliklar": [
+          "İsim",
+          "Alan",
+          "Önemli Çalışma"
+        ],
+        "satirlar": [
+          [
+            "İbn Sina",
+            "Tıp",
+            "El-Kanun fi't-Tıbb"
+          ],
+          [
+            "Harezmi",
+            "Matematik",
+            "Cebir ve Algoritma"
+          ],
+          [
+            "Biruni",
+            "Astronomi",
+            "Dünyanın Çapı Hesabı"
+          ]
+        ]
+      },
       "id": "s08.din.u05.k02.orta.1",
       "kaynak": "YZ taslağı (kazanım: DKAB.8.5.2)",
       "zorluk": "orta"
     },
     {
-      "soru": "Hz. Muhammed'in 'İlim müminin kaybolduğu malıdır, nerede bulursa onu alsın' sözü ile İslam bilginlerinin Harizmî'nin cebir alanındaki çalışmaları ve İbn Sina'nın tıp alanındaki eserleri arasında nasıl bir bağ kurulabilir?",
+      "soru": "Hz. Muhammed (sav) Bedir Savaşı sonrası okuma-yazma bilen esirleri, on Müslümana öğretmenlik yapmaları karşılığında serbest bırakmıştır. Bu uygulama İslam'ın hangi özelliğini vurgular?",
       "secenekler": {
-        "a": "İslam dini bilimsel araştırmalarda evrensel bir bakış açısını desteklemiştir.",
-        "b": "Müslümanlar bilimsel çalışmaları yalnızca kendi medeniyetlerinden öğrenmişlerdir.",
-        "c": "Bilim insanları sadece dini kurallarla ilgili araştırmalar yapmışlardır."
+        "a": "Savaş stratejilerinin önemini",
+        "b": "Toplumsal yardımlaşmayı",
+        "c": "Eğitime ve bilgiye verilen değeri"
       },
-      "dogru": "a",
-      "median_time_s": 50,
-      "ipucu": "Hadisteki 'nerede bulursa alsın' ifadesi ile bilginlerin evrensel çalışmaları arasındaki ortak noktayı düşünün.",
+      "dogru": "c",
+      "median_time_s": 40,
+      "ipucu": "Esirlerin serbest kalma şartına odaklan.",
+      "aciklama": "Bilginin bir özgürlük bedeli olarak kabul edilmesi, bilginin her şeyden üstün tutulduğunu gösterir.",
       "id": "s08.din.u05.k02.orta.2",
       "kaynak": "YZ taslağı (kazanım: DKAB.8.5.2)",
       "zorluk": "orta"
     },
     {
-      "soru": "Bir grup öğrenci hazırladıkları projede, 9. yüzyılda Bağdat'ta kurulan ve içinde devasa bir kütüphane ile gözlemevi barındıran Beytü'l-Hikme'yi incelemiştir. Öğrenciler buradaki bilim insanlarının astronomi, matematik ve tıp alanında çeviriler yapıp üzerine yeni keşifler eklediklerini görmüşlerdir. Bu bilgilere dayanarak Beytü'l-Hikme için aşağıdakilerden hangisi söylenebilir?",
+      "soru": "Görseldeki adımları takip eden bir Müslüman araştırmacının, Kur'an'ın teşvikiyle ulaştığı nihai hedef hangisidir?",
       "secenekler": {
-        "a": "Sadece dinî ilimlerin öğretildiği bir ibadethanedir.",
-        "b": "Bilimsel bilginin üretildiği, korunduğu ve geliştirildiği önemli bir merkezdir.",
-        "c": "Yabancı eserlerin okunmasının yasaklandığı bir saraydır."
+        "a": "Evrendeki düzeni anlayıp yaratıcıyı tanımak",
+        "b": "Sadece teknik araçlar geliştirmek",
+        "c": "Eski medeniyetlerin bilgisini yok saymak"
       },
-      "dogru": "b",
-      "median_time_s": 40,
-      "ipucu": "Kütüphane, gözlemevi ve yeni keşifler kavramlarının bir araya geldiği merkezi düşünün.",
+      "dogru": "a",
+      "median_time_s": 50,
+      "ipucu": "Adımların son halkası nereye varır?",
+      "aciklama": "İslam'da evreni gözlemlemek (tefekkür), Allah'ın sanatını anlamaya ve O'na yaklaşmaya hizmet eder.",
+      "gorsel": {
+        "tur": "adimlar",
+        "baslik": "İslam'da Bilimsel Süreç",
+        "adimlar": [
+          "Ayetlerin Düşünmeye Çağrısı",
+          "Doğayı ve Gökyüzünü Gözlemleme",
+          "Deney ve Araştırma Yapma",
+          "Evrendeki Mükemmel Düzeni Keşfetme"
+        ]
+      },
       "id": "s08.din.u05.k02.orta.3",
       "kaynak": "YZ taslağı (kazanım: DKAB.8.5.2)",
       "zorluk": "orta"
@@ -46,39 +85,102 @@
   ],
   "kolay_sorular": [
     {
-      "soru": "İslam dininin okumaya, araştırmaya ve öğrenmeye verdiği önemi belirten ilk ilahi emir aşağıdakilerden hangisidir?",
+      "soru": "Kur'an-ı Kerim'in 'Hiç bilenlerle bilmeyenler bir olur mu?' ayeti Müslümanları aşağıdakilerden hangisine yönlendirir?",
       "secenekler": {
-        "a": "Yaratan Rabbinin adıyla oku!",
-        "b": "Namazı dosdoğru kılın!",
-        "c": "Zekatınızı eksiksiz verin!"
+        "a": "Ticaret yapmaya",
+        "b": "İlim öğrenmeye",
+        "c": "Spor yapmaya"
       },
-      "dogru": "a",
-      "median_time_s": 20,
-      "ipucu": "Kur'an-ı Kerim'e gelen ilk vahyin ana kelimesini hatırlayınız.",
+      "dogru": "b",
+      "median_time_s": 25,
+      "ipucu": "Ayetteki 'bilmek' kelimesine odaklan.",
+      "aciklama": "Ayet, bilenlerin bilmeyenlerden üstün olduğunu belirterek doğrudan öğrenmeyi teşvik eder.",
       "id": "s08.din.u05.k02.kolay.1",
       "kaynak": "YZ taslağı (kazanım: DKAB.8.5.2)",
       "zorluk": "kolay"
     },
     {
-      "soru": "Aşağıdakilerden hangisi İslam medeniyetinde yetişmiş ve tıp alanında yazdığı 'El-Kânûn fit-Tıb' adlı eseriyle tanınan ünlü bilginimizdir?",
+      "soru": "Bağdat'ta kurulan ve ilk büyük kütüphane/akademi özelliği taşıyan kurumun adı nedir?",
       "secenekler": {
-        "a": "İbn Sina",
-        "b": "Farabi",
-        "c": "Mimar Sinan"
+        "a": "Beytü'l-Hikme",
+        "b": "Darüşşafaka",
+        "c": "Enderun"
       },
       "dogru": "a",
-      "median_time_s": 25,
-      "ipucu": "Avrupa'da 'Avicenna' olarak tanınan tıp alimidir.",
+      "median_time_s": 20,
+      "ipucu": "Hikmet evi anlamına gelir.",
+      "aciklama": "Beytü'l-Hikme, İslam dünyasının bilimsel çeviri ve araştırma merkezi olarak tarihe geçmiştir.",
       "id": "s08.din.u05.k02.kolay.2",
       "kaynak": "YZ taslağı (kazanım: DKAB.8.5.2)",
       "zorluk": "kolay"
     }
   ],
+  "kavram_haritasi": {
+    "dugumler": [
+      "İslam",
+      "Akıl",
+      "Bilim",
+      "Beytü'l-Hikme",
+      "Medeniyet"
+    ],
+    "baglar": [
+      {
+        "kaynak": "İslam",
+        "hedef": "Akıl",
+        "etiket": "önem verir"
+      },
+      {
+        "kaynak": "Akıl",
+        "hedef": "Bilim",
+        "etiket": "üretir"
+      },
+      {
+        "kaynak": "İslam",
+        "hedef": "Beytü'l-Hikme",
+        "etiket": "kurumunu kurdu"
+      },
+      {
+        "kaynak": "Bilim",
+        "hedef": "Medeniyet",
+        "etiket": "inşa eder"
+      }
+    ]
+  },
+  "kartlar": [
+    {
+      "ikon": "📖",
+      "baslik": "İlk Emir",
+      "metin": "İslam'ın ilk emri olan 'Oku', evreni ve ilmi keşfetme yolculuğunu başlatır."
+    },
+    {
+      "ikon": "🔭",
+      "baslik": "Rasathaneler",
+      "metin": "Müslümanlar gökyüzünü incelemek için dev gözlemevleri kurarak astronomiyi geliştirmişlerdir."
+    },
+    {
+      "ikon": "🏥",
+      "baslik": "Tıp Öncüleri",
+      "metin": "İbn Sina gibi hekimler, yazdıkları kitaplarla Avrupa'da yüzyıllarca tıp eğitimi vermişlerdir."
+    }
+  ],
+  "sesli_anlatim": "Selam arkadaşım! Hiç düşündün mü, neden Kur'an'da sürekli 'akletmez misiniz?' diye soruluyor? Çünkü İslam, senin araştırmanı ve öğrenmeni istiyor. Eskiden Müslüman bilim insanları, 'bilgi müminin yitik malıdır' diyerek Çin'den Hint'e kadar her yerdeki bilgiyi topladılar. Beytü'l-Hikme gibi merkezlerde bunları geliştirip bugünkü matematiğin ve tıbbın temellerini attılar. Yani bilim ile din aslında birbirinden ayrılmaz iki parçadır. Sence bizler bugün yeni bir şeyler keşfetmek için neler yapabiliriz?",
+  "hatirlatici": "Oku, düşün, araştır; ilimle dünyayı değiştir!",
+  "terimler": [
+    {
+      "terim": "Beytü'l-Hikme",
+      "tanim": "Abbasi döneminde Bağdat'ta kurulan bilimsel araştırma ve çeviri merkezi."
+    },
+    {
+      "terim": "Hikmet",
+      "tanim": "Doğru bilgi, yerinde davranış ve eşyanın hakikatini anlama yetisi."
+    }
+  ],
+  "neden": "Allah, evreni bir ölçü ve düzen içinde yaratmıştır. İnsanın bu düzeni anlaması ve Allah'ın gücünü fark etmesi için bilimsel araştırmalar yapması teşvik edilmiştir; bu da İslam medeniyetinin bilimle yükselmesine neden olmuştur.",
   "node_id": "s08.din.u05.k02",
   "uretim": "llm",
   "dogrulandi": false,
   "model": "gemini-3.5-flash-lite",
-  "olusturma": "2026-12-20T01:39:39.705522+00:00",
+  "olusturma": "2026-12-20T03:08:12.861612+00:00",
   "ozet_kaynak": "YZ taslağı (kazanım: DKAB.8.5.2)",
   "video": null
 }

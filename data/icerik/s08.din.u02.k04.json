@@ -1,44 +1,69 @@
 {
-  "ozet": "Maun suresi, Kur'an-ı Kerim'in 107. suresidir ve kelime anlamı olarak yardım, zekat veya ev eşyası demektir. Bu sure, insanlara yardımlaşmanın önemini hatırlatır ve bencilliğin yanlış olduğunu vurgular. Temel kavram olarak bu sure, ibadetlerini sadece gösteriş için yapan ve yoksula yardım etmeyen kişileri eleştirir. Örneğin, okulda düzenlenen bir yardım kampanyasında sırf arkadaşlarımız bizi övsün diye bağış yapmak yerine, içtenlikle ve kimseyi incitmeden paylaşımda bulunmamız Maun suresinin ruhuna uygundur. Sık yapılan bir yanlış ise, sadece dini ibadetleri yerine getirmenin yeterli olduğunu düşünüp çevremizdeki yardıma muhtaç insanları görmezden gelmektir. Oysa gerçek inanç, ibadetlerin yanı sıra yetimi gözetmeyi ve yoksulu doyurmayı da gerektirir. Maun suresi, iman ile güzel ahlakın ve yardımlaşmanın ayrılmaz bir bütün olduğunu bizlere öğretir.",
+  "ozet": "Maun Suresi, İslam'da yardımlaşmanın ve samimiyetin önemini vurgulayan çok değerli bir suredir. Sure, yardıma ihtiyacı olanlara destek olmayı engelleyen ve namazı gösteriş için kılan kişilerin tutumunu eleştirir. Örneğin, elindeki yiyeceği muhtaç biriyle paylaşan bir öğrenci, Maun Suresi'nin istediği cömertlik ruhunu yansıtır. Sadece başkaları görsün diye iyi davranmak ise surenin uyardığı bir yanlıştır. İslam, yardımı sadece maddi olarak değil, samimi bir kalp ve niyetle yapmamızı öğütler. Bu sure bize, ibadet ve yardımlaşmanın bir bütün olduğunu öğretir.",
   "sorular": [
     {
-      "soru": "Ahmet, mahalledeki çocuklara hep yardım eder, onları çok sever. Ancak bir gün okulda zengin arkadaşlarına hava atmak için \"Ben bugün yoksullara çok para bağışladım\" diye böbürlenir. Maun suresi bağlamında Ahmet'in bu davranışı hakkında ne söylenebilir?",
+      "soru": "Maun Suresi'ne göre, yardımı engelleyen kişilerin en büyük hatası nedir?",
       "secenekler": {
-        "a": "İyiliklerini herkese duyurduğu için doğru bir davranış sergilemiştir.",
-        "b": "Gösteriş amacıyla hareket ettiği için Maun suresinde eleştirilen tutuma örnek olmuştur.",
-        "c": "Yoksullara yardım ettiği için surenin övdüğü davranışları tam anlamıyla yapmıştır."
+        "a": "Yardım edecek malının bulunmaması",
+        "b": "Dini vecibeleri gösteriş için yapıp gerçek yardımlaşmadan kaçınmaları",
+        "c": "Yoksullara yardım etmenin sadece devletin görevi olduğunu düşünmeleri"
       },
       "dogru": "b",
       "median_time_s": 45,
-      "ipucu": "Surenin gösteriş yapan (riya) insanları eleştiren kısmını hatırlayın.",
+      "ipucu": "Surenin son ayetlerine ve 'gösteriş' vurgusuna odaklan.",
+      "aciklama": "Sure, ibadeti gösteriş aracı yapanların ve yardıma engel olanların tutumunu eleştirmektedir.",
       "id": "s08.din.u02.k04.orta.1",
       "kaynak": "YZ taslağı (kazanım: DKAB.8.2.4)",
       "zorluk": "orta"
     },
     {
-      "soru": "Bir grup öğrenci, okul kütüphanesindeki kitapları arkadaşlarından saklamakta ve kimseyle paylaşmamaktadır. Maun suresindeki 'maun' kelimesinin ev eşyası veya yardımlaşma anlamı düşünüldüğünde, bu öğrencilerin tutumu hangi kavramla çelişir?",
+      "soru": "Ayşe, okulundaki yardım kampanyasına sırf arkadaşları onu övsün diye büyük bir bağışta bulunmuştur. Maun Suresi'ni bilen bir öğrenci, Ayşe'nin bu davranışı hakkında ne düşünür?",
       "secenekler": {
-        "a": "Paylaşma ve yardımlaşma",
-        "b": "Bencillik ve yalnızlaşma",
-        "c": "Tasarruf yapma"
+        "a": "Davranışı doğrudur, çünkü sonuçta yardım etmiştir.",
+        "b": "Davranışı eksiktir, çünkü yardımı Allah rızası için değil, gösteriş için yapmıştır.",
+        "c": "Davranışı mükemmeldir, çünkü çevresine örnek olmuştur."
       },
-      "dogru": "a",
-      "median_time_s": 40,
-      "ipucu": "Maun suresi, küçük iyiliklerin ve eşyaların bile paylaşılmasını teşvik eder.",
+      "dogru": "b",
+      "median_time_s": 50,
+      "ipucu": "Maun Suresi'ndeki 'gösteriş' vurgusunu hatırla.",
+      "aciklama": "Maun Suresi, ibadet ve yardımların gösteriş için yapılmasını değil, samimiyetle yapılmasını ister.",
       "id": "s08.din.u02.k04.orta.2",
       "kaynak": "YZ taslağı (kazanım: DKAB.8.2.4)",
       "zorluk": "orta"
     },
     {
-      "soru": "Aşağıdakilerden hangisi Maun suresinin ana fikirlerinden biri olamaz?",
+      "soru": "Bir sınıftaki öğrencilerin yardımlaşma durumları tabloda gösterilmiştir. Maun Suresi'nin mesajına göre en doğru tutumu sergileyen öğrenci kimdir?",
       "secenekler": {
-        "a": "İbadetleri sadece insanlar görsün diye yapmak",
-        "b": "Yoksullara ve yetimlere merhametle yaklaşmak",
-        "c": "Yapılan iyilikleri içtenlikle ve sadece Allah rızası için yapmak"
+        "a": "Deniz",
+        "b": "Ali",
+        "c": "Zeynep"
       },
-      "dogru": "a",
-      "median_time_s": 35,
-      "ipucu": "Sure gösterişi övmez, aksine eleştirir.",
+      "dogru": "c",
+      "median_time_s": 60,
+      "ipucu": "Gösterişten uzak ve samimi olan yardımı ara.",
+      "aciklama": "Zeynep, yardımı kimse görmeden ve karşılık beklemeden yaptığı için Maun Suresi'nin mesajına uygundur.",
+      "gorsel": {
+        "tur": "tablo",
+        "baslik": "Yardımlaşma Durumları",
+        "basliklar": [
+          "Öğrenci",
+          "Yardım Etme Nedeni"
+        ],
+        "satirlar": [
+          [
+            "Deniz",
+            "Övülmek İçin"
+          ],
+          [
+            "Ali",
+            "Herkes Görsün Diye"
+          ],
+          [
+            "Zeynep",
+            "Allah Rızası İçin"
+          ]
+        ]
+      },
       "id": "s08.din.u02.k04.orta.3",
       "kaynak": "YZ taslağı (kazanım: DKAB.8.2.4)",
       "zorluk": "orta"
@@ -46,39 +71,102 @@
   ],
   "kolay_sorular": [
     {
-      "soru": "Maun suresi Kur'an-ı Kerim'in kaçıncı suresidir?",
+      "soru": "Maun Suresi, hangi temel ahlaki davranışı eleştirir?",
       "secenekler": {
-        "a": "100.",
-        "b": "107.",
-        "c": "114."
+        "a": "Yardımlaşmayı",
+        "b": "Gösteriş yapmayı",
+        "c": "Dürüstlüğü"
       },
       "dogru": "b",
       "median_time_s": 20,
-      "ipucu": "Özet metninin ilk cümlesine bakın.",
+      "ipucu": "Surenin anlamında samimiyetsizliğe dikkat çekilir.",
+      "aciklama": "Maun Suresi, özellikle ibadet ve yardımları gösteriş için yapanları eleştirir.",
       "id": "s08.din.u02.k04.kolay.1",
       "kaynak": "YZ taslağı (kazanım: DKAB.8.2.4)",
       "zorluk": "kolay"
     },
     {
-      "soru": "Maun suresinde aşağıdakilerden hangisi eleştirilen tutumlar arasında yer alır?",
+      "soru": "Maun ne anlama gelir?",
       "secenekler": {
-        "a": "Yoksulu doyurmaya teşvik etmemek",
-        "b": "Kitap okumak",
-        "c": "Arkadaşlarla oyun oynamak"
+        "a": "Yardım, zekât ve hayır eşyası",
+        "b": "Namaz kılma vakti",
+        "c": "Sadece maddi para"
       },
       "dogru": "a",
-      "median_time_s": 25,
-      "ipucu": "Sure, yardıma engel olan veya yoksulu önemsemeyen kişilerden bahseder.",
+      "median_time_s": 15,
+      "ipucu": "Sure ismini 'yardımlaşma' anlamına gelen bir kelimeden alır.",
+      "aciklama": "Maun, kelime olarak yardım ve destek anlamına gelen eşyaları ifade eder.",
       "id": "s08.din.u02.k04.kolay.2",
       "kaynak": "YZ taslağı (kazanım: DKAB.8.2.4)",
       "zorluk": "kolay"
     }
   ],
+  "kavram_haritasi": {
+    "dugumler": [
+      "Maun Suresi",
+      "Samimiyet",
+      "Yardımlaşma",
+      "Gösteriş",
+      "İbadet"
+    ],
+    "baglar": [
+      {
+        "kaynak": "Maun Suresi",
+        "hedef": "Samimiyet",
+        "etiket": "önemser"
+      },
+      {
+        "kaynak": "Maun Suresi",
+        "hedef": "Gösteriş",
+        "etiket": "kınar"
+      },
+      {
+        "kaynak": "Yardımlaşma",
+        "hedef": "Samimiyet",
+        "etiket": "ile olur"
+      },
+      {
+        "kaynak": "İbadet",
+        "hedef": "Gösteriş",
+        "etiket": "olmamalıdır"
+      }
+    ]
+  },
+  "kartlar": [
+    {
+      "ikon": "🤲",
+      "baslik": "Samimi Yardım",
+      "metin": "Yardımlarını gösterişten uzak, sadece Allah rızasını gözeterek yapmalısın."
+    },
+    {
+      "ikon": "🚫",
+      "baslik": "Gösterişten Kaçın",
+      "metin": "İbadetleri başkaları seni övsün diye değil, kalpten gelerek yapmalısın."
+    },
+    {
+      "ikon": "🤝",
+      "baslik": "Yardımlaşma",
+      "metin": "İhtiyacı olanlara destek olmak, inancımızın en önemli gereklerinden biridir."
+    }
+  ],
+  "sesli_anlatim": "Merhaba! Bugün seninle Maun Suresi'ni inceliyoruz. Sence bir iyiliği başkaları görsün diye yaptığında o iyilik tam anlamıyla içten olur mu? Maun Suresi bize, yardımlaşırken sadece Allah'ın rızasını düşünmemiz gerektiğini, gösterişten uzak durmamız gerektiğini öğütlüyor. İnsanlara yardım etmeyi engellemek ya da ibadeti sadece bir görev savmak gibi yapmak yerine, kalbimizle destek olmalıyız. Şimdi söyle bakalım, senin çevrende yardıma ihtiyacı olan birine el uzatman için bir karşılık beklemen gerekir mi?",
+  "hatirlatici": "Gösterişi at, samimiyeti kat, Maun'da iyilik yap.",
+  "terimler": [
+    {
+      "terim": "Maun",
+      "tanim": "Yardım, destek ve zekât anlamına gelen, faydalı eşyalar."
+    },
+    {
+      "terim": "Riya",
+      "tanim": "Bir ibadeti veya iyiliği başkalarına göstermek için yapma, gösteriş."
+    }
+  ],
+  "neden": "Maun Suresi, eylemden ziyade niyetin önemini vurgular. Çünkü dışarıdan güzel görünen bir yardım, eğer sadece övgü için yapılıyorsa içten değildir. Bu nedenle sure, samimiyetsizliği reddederek yardımlaşmanın gerçek değerini korumayı amaçlar.",
   "node_id": "s08.din.u02.k04",
   "uretim": "llm",
   "dogrulandi": false,
-  "model": "gemini-3.5-flash-lite",
-  "olusturma": "2026-12-20T01:38:30.494927+00:00",
+  "model": "gemini-3.5-flash",
+  "olusturma": "2026-12-20T03:02:27.239965+00:00",
   "ozet_kaynak": "YZ taslağı (kazanım: DKAB.8.2.4)",
   "video": null
 }

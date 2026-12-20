@@ -1,44 +1,78 @@
 {
-  "ozet": "Turnuvadaki sorumluluğuna uygun hareket edebilme, sporcuların takım ruhunu koruyarak kurallara uymasını ve organizasyonun düzenine katkı sağlamasını ifade eder. Örneğin, okul voleybol turnuvasında takım kaptanının maç saatinden önce arkadaşlarıyla sahada hazır bulunması ve malzemeleri eksiksiz toplaması bu sorumluluğun bir göstergesidir. Sık yapılan yanlışlardan biri ise sadece bireysel başarıya odaklanıp takım arkadaşlarının hazırlık sürecindeki emeklerini görmezden gelmektir. Oysa turnuva, ortak bir amaç için birlikte çalışmayı ve başkalarının haklarına saygı duymayı gerektiren sosyal bir deneyimdir. Sorumluluk bilinci yüksek olan öğrenciler, hem galibiyette hem de mağlubiyette örnek davranışlar sergilerler. Bu durum, turnuvanın daha adil ve eğlenceli geçmesini sağlayan en önemli unsurlardan biridir.",
+  "ozet": "Turnuvaya katılım, sadece bir oyunda yer almak değil, o organizasyonun tüm kurallarına ve ruhuna uyum sağlamaktır. Sorumluluk almak, takım arkadaşlarını desteklemek, hakem kararlarına saygı duymak ve belirlenen saatte sahada hazır bulunmaktır. Örneğin, bir voleybol turnuvasında maç saatinden önce ısınmaya başlamak ve takım kaptanının uyarılarını dikkate almak sorumluluk sahibi bir davranıştır. En sık yapılan yanlışlardan biri ise, kaybedilen maç sonrası rakibe veya hakeme öfkeyle tepki göstermektir. Turnuvadaki her birey, oyunun sürdürülebilirliği için birer dişli gibidir. Sorumluluklarımızı yerine getirdiğimizde turnuva hem daha keyifli hem de adil hale gelir. Unutma, başarının ilk şartı kendi görevini en iyi şekilde yapmaktır.",
   "sorular": [
     {
-      "soru": "Okul futbol turnuvasında takım kaptanı olan Can, maç saatinden yarım saat önce sahaya gelerek arkadaşlarına pas çalışmaları yaptırmış ve eksik formaları tamamlamıştır. Bu durum turnuva sorumluluğu açısından neyi gösterir?",
+      "soru": "Bir okul basketbol turnuvasında, takımın en skorer oyuncusu maç saatinden 10 dakika sonra sahaya gelmiştir. Bu durum turnuva sorumluluğu açısından nasıl değerlendirilmelidir?",
       "secenekler": {
-        "a": "Bireysel yetenekleri ön plana çıkardığını",
-        "b": "Takımına karşı görev ve sorumluluk bilinciyle hareket ettiğini",
-        "c": "Sadece öğretmenlerinin gözüne girmeye çalıştığını"
+        "a": "Bireysel başarı yüksekse geç kalması sorun değildir.",
+        "b": "Turnuva takvimine uyulmadığı için sorumluluk bilinci zayıftır.",
+        "c": "Sadece hakemin tutumu önemlidir, oyuncunun geç gelmesi önemsizdir."
       },
       "dogru": "b",
       "median_time_s": 45,
-      "ipucu": "Can'ın yaptıkları takımın düzeni ve hazırlığı ile ilgilidir.",
+      "ipucu": "Turnuva programı, herkesin uyması gereken ortak bir sözleşmedir.",
+      "aciklama": "Turnuvaya katılan her birey, belirlenen maç saatine uymakla yükümlüdür; gecikme takımın düzenini bozar.",
+      "gorsel": {
+        "tur": "tablo",
+        "baslik": "Takım Oyuncu Durumları",
+        "basliklar": [
+          "Oyuncu",
+          "Hazırlık Durumu"
+        ],
+        "satirlar": [
+          [
+            "Ali",
+            "Zamanında geldi"
+          ],
+          [
+            "Ayşe",
+            "Geç geldi"
+          ],
+          [
+            "Veli",
+            "Zamanında geldi"
+          ]
+        ]
+      },
       "id": "s08.beden.u03.k03.orta.1",
       "kaynak": "YZ taslağı (kazanım: BES.8.3.3)",
       "zorluk": "orta"
     },
     {
-      "soru": "Basketbol turnuvasında rakipleriyle tartışan ve hakemin kararlarına sürekli itiraz eden bir sporcu, hangi sorumluluğu ihlal etmiş olur?",
+      "soru": "Rakip takımın bir oyuncusu sakatlandığında, turnuva sorumluluğu bilincine sahip bir sporcu ne yapmalıdır?",
       "secenekler": {
-        "a": "Sadece seyirci karşısındaki şov sorumluluğunu",
-        "b": "Oyun kurallarına ve fair-play ruhuna uygun davranma sorumluluğunu",
-        "c": "En çok sayı atma bireysel sorumluluğunu"
+        "a": "Oyunun durmasını bekleyip rakibine yardım etmeli veya nezaket göstermelidir.",
+        "b": "Rakibin eksilmesini fırsat bilip hızlıca sayı yapmaya devam etmelidir.",
+        "c": "Hakemin hiçbir şey demediğini öne sürerek oyunu normal hızda sürdürmelidir."
       },
-      "dogru": "b",
+      "dogru": "a",
       "median_time_s": 40,
-      "ipucu": "Hakem kararlarına saygı ve rakiple ilişkiler hangi ilkeyle ilgilidir?",
+      "ipucu": "Spor, sadece kazanmak değil, insanlık değerlerini korumaktır.",
+      "aciklama": "Sorumlu bir sporcu, rekabetin ötesinde insani değerleri gözeterek oyunun etik standartlarını korumalıdır.",
       "id": "s08.beden.u03.k03.orta.2",
       "kaynak": "YZ taslağı (kazanım: BES.8.3.3)",
       "zorluk": "orta"
     },
     {
-      "soru": "Masa tenisi turnuvasında maç bittikten sonra rakibini tebrik eden ve kendi malzemelerini toplayarak salonu temiz bırakan Deniz, hangi davranış modelini sergilemiştir?",
+      "soru": "Turnuvada görevli olan bir öğrencinin, maç sonuçlarını çetele tablosuna işlerken hata yapması durumunda izlemesi gereken en doğru yol nedir?",
       "secenekler": {
-        "a": "Turnuva düzenine ve sportmenliğe uygun sorumluluk bilincini",
-        "b": "Sadece kendi başarısını kutlama isteğini",
-        "c": "Maçtan hemen kaçma çabasını"
+        "a": "Hatayı kimse görmeden gizlemeli ve öylece bırakmalıdır.",
+        "b": "Hatayı fark ettiği an turnuva organizatörüne haber verip düzeltilmesini sağlamalıdır.",
+        "c": "Hata başkasına aitse hiçbir sorumluluk almadan kendi işine bakmalıdır."
       },
-      "dogru": "a",
-      "median_time_s": 35,
-      "ipucu": "Deniz'in maç sonu hem rakibe hem de çevreye olan tutumunu düşünün.",
+      "dogru": "b",
+      "median_time_s": 50,
+      "ipucu": "Dürüstlük, turnuvanın adil geçmesinin temelidir.",
+      "aciklama": "Şeffaflık ve dürüstlük, turnuva sorumluluğunun en önemli parçalarındandır; hata paylaşılarak adalet sağlanır.",
+      "gorsel": {
+        "tur": "adimlar",
+        "baslik": "Hata Düzeltme Süreci",
+        "adimlar": [
+          "Hatayı tespit et",
+          "Yetkiliye bildir",
+          "Kayıtları güncelle"
+        ]
+      },
       "id": "s08.beden.u03.k03.orta.3",
       "kaynak": "YZ taslağı (kazanım: BES.8.3.3)",
       "zorluk": "orta"
@@ -46,39 +80,97 @@
   ],
   "kolay_sorular": [
     {
-      "soru": "Turnuvada görevli olan bir öğrencinin maç saatinde sahada hazır bulunması neyi ifade eder?",
+      "soru": "Aşağıdakilerden hangisi bir turnuvadaki sorumluluklarımızdan biridir?",
       "secenekler": {
-        "a": "Sorumluluğa uygun hareket ettiğini",
-        "b": "Zamanı boşa harcadığını",
-        "c": "Maçtan korktuğunu"
+        "a": "Sadece maçı kazanmak.",
+        "b": "Kurallara ve maç saatine uymak.",
+        "c": "Hakemle sürekli tartışmak."
       },
-      "dogru": "a",
+      "dogru": "b",
       "median_time_s": 20,
-      "ipucu": "Zamanında gelmek bir sorumluluktur.",
+      "ipucu": "Turnuvanın düzenli işlemesi için ne yapmalıyız?",
+      "aciklama": "Sorumluluk sahibi bir katılımcı, organizasyonun kurallarına ve zamanlamasına harfiyen uyar.",
       "id": "s08.beden.u03.k03.kolay.1",
       "kaynak": "YZ taslağı (kazanım: BES.8.3.3)",
       "zorluk": "kolay"
     },
     {
-      "soru": "Turnuva kurallarına uymak aşağıdakilerden hangisinin bir göstergesidir?",
+      "soru": "Turnuva esnasında hakem yanlış bir karar verdiğinde yapılması gereken en doğru davranış nedir?",
       "secenekler": {
-        "a": "Kuralları hiçe saymanın",
-        "b": "Sorumluluk bilincine sahip olmanın",
-        "c": "Yalnız kalmak istemenin"
+        "a": "Hakeme bağırmak.",
+        "b": "Saygı çerçevesinde takım kaptanı aracılığıyla görüş sormak.",
+        "c": "Oyunu terk etmek."
       },
       "dogru": "b",
-      "median_time_s": 20,
-      "ipucu": "Kurallara uymak kimin özelliğidir?",
+      "median_time_s": 25,
+      "ipucu": "Sakin kalmak ve doğru kanalları kullanmak önemlidir.",
+      "aciklama": "Spor ahlakı, itirazların belirli kurallar ve nezaket çerçevesinde yapılmasını gerektirir.",
       "id": "s08.beden.u03.k03.kolay.2",
       "kaynak": "YZ taslağı (kazanım: BES.8.3.3)",
       "zorluk": "kolay"
     }
   ],
+  "kavram_haritasi": {
+    "dugumler": [
+      "Turnuva",
+      "Sorumluluk",
+      "Kurallar",
+      "Saygı",
+      "İş Birliği"
+    ],
+    "baglar": [
+      {
+        "kaynak": "Turnuva",
+        "hedef": "Kurallara",
+        "etiket": "bağlıdır"
+      },
+      {
+        "kaynak": "Sorumluluk",
+        "hedef": "Turnuva",
+        "etiket": "yönetir"
+      },
+      {
+        "kaynak": "Saygı",
+        "hedef": "İş Birliği",
+        "etiket": "güçlendirir"
+      }
+    ]
+  },
+  "kartlar": [
+    {
+      "ikon": "⏰",
+      "baslik": "Zamana Uyum",
+      "metin": "Maç saatlerine sadık kal, turnuva düzenini bozma."
+    },
+    {
+      "ikon": "🤝",
+      "baslik": "Adil Oyun",
+      "metin": "Rakiplerine ve hakemlere karşı her zaman nazik ol."
+    },
+    {
+      "ikon": "📋",
+      "baslik": "Kurallara Bağlılık",
+      "metin": "Turnuva kılavuzunu oku ve kuralları eksiksiz uygula."
+    }
+  ],
+  "sesli_anlatim": "Merhaba! Turnuva denilince aklına sadece topa vurmak mı geliyor? Aslında turnuvada yer almak, takımın bir parçası olmak ve kurallara uymak demektir. Sen hiç maç saatini kaçırdın mı veya bir hata yaptığında bunu düzeltmek için ne yaptın? Sorumluluk almak, oyunun adil sürmesi için üzerimize düşenleri yapmaktır. Unutma, en iyi oyuncu sadece sayı yapan değil, sorumluluğunu unutmayan sporcudur.",
+  "hatirlatici": "Kuralları bil, vakti gözle, saygıyla oyununu süsle.",
+  "terimler": [
+    {
+      "terim": "Turnuva",
+      "tanim": "Belli kurallar çerçevesinde takımların karşılaştığı spor organizasyonu."
+    },
+    {
+      "terim": "Sorumluluk",
+      "tanim": "Bireyin üzerine düşen görevleri eksiksiz ve zamanında yapma bilinci."
+    }
+  ],
+  "neden": "Turnuvalar, çok sayıda kişinin ortak amaçla bir araya geldiği alanlardır. Herkes üzerine düşen sorumluluğu yerine getirirse karmaşa önlenir ve oyun adaletli bir şekilde tamamlanır. Bu nedenle sorumluluk, sporun güvenli ve eğlenceli ortamının devamı için zorunludur.",
   "node_id": "s08.beden.u03.k03",
   "uretim": "llm",
   "dogrulandi": false,
-  "model": "gemini-3.5-flash-lite",
-  "olusturma": "2026-12-20T01:37:25.654738+00:00",
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T03:01:27.460930+00:00",
   "ozet_kaynak": "YZ taslağı (kazanım: BES.8.3.3)",
   "video": null
 }

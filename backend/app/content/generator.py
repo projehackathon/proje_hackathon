@@ -17,18 +17,90 @@ class Options(BaseModel):
     c: str
 
 
+class Mark(BaseModel):
+    deger: float
+    etiket: str
+
+
+class Visual(BaseModel):
+    """Soruya eşlik eden basit görsel. Arayüz SVG/tablo olarak çizer."""
+    tur: Literal["tablo", "cubuk", "sayi_dogrusu", "adimlar"]
+    baslik: str
+    basliklar: list[str] = []
+    satirlar: list[list[str]] = []
+    etiketler: list[str] = []
+    degerler: list[float] = []
+    birim: str = ""
+    min: float = 0
+    max: float = 0
+    isaretler: list[Mark] = []
+    adimlar: list[str] = []
+
+
 class Question(BaseModel):
     soru: str = Field(min_length=3)
     secenekler: Options
     dogru: Literal["a", "b", "c"]
     median_time_s: PositiveInt
     ipucu: str
+    aciklama: str = Field(min_length=5, description="Doğru cevabın neden doğru olduğu, 1-2 cümle")
+    gorsel: Visual | None = None
+
+
+class Edge(BaseModel):
+    kaynak: str
+    hedef: str
+    etiket: str
+
+
+class ConceptMap(BaseModel):
+    dugumler: list[str] = Field(min_length=3, max_length=7)
+    baglar: list[Edge] = Field(min_length=2, max_length=8)
+
+
+class Card(BaseModel):
+    ikon: str = Field(description="tek emoji")
+    baslik: str
+    metin: str
+
+
+class Term(BaseModel):
+    terim: str
+    tanim: str
 
 
 class Draft(BaseModel):
     ozet: str = Field(min_length=10)
     sorular: list[Question] = Field(min_length=3, max_length=3)
     kolay_sorular: list[Question] = Field(min_length=2, max_length=2)
+    # Görsel kanal
+    kavram_haritasi: ConceptMap
+    kartlar: list[Card] = Field(min_length=3, max_length=5)
+    # İşitsel kanal
+    sesli_anlatim: str = Field(min_length=20, description="Dinlemek için yazılmış sohbet dilinde anlatım")
+    hatirlatici: str = Field(min_length=5, description="Akılda kalıcı kısa, ritimli/kafiyeli kodlama")
+    # Sözel kanal
+    terimler: list[Term] = Field(min_length=2, max_length=6)
+    neden: str = Field(min_length=10, description="Konunun neden-sonuç mantığını anlatan kısa sözel açıklama")
+
+
+def clean_visual(v):
+    """Tutarsız görseli at: yanlış çizilmiş grafik yanlış sorudan kötüdür."""
+    if not v:
+        return None
+    t = v["tur"]
+    ok = {
+        "tablo": len(v["basliklar"]) >= 2 and v["satirlar"] and all(len(r) == len(v["basliklar"]) for r in v["satirlar"]),
+        "cubuk": 2 <= len(v["etiketler"]) == len(v["degerler"]) <= 8 and all(x >= 0 for x in v["degerler"]),
+        "sayi_dogrusu": v["max"] > v["min"] and v["isaretler"]
+        and all(v["min"] <= m["deger"] <= v["max"] for m in v["isaretler"]),
+        "adimlar": 2 <= len(v["adimlar"]) <= 6,
+    }[t]
+    if not ok:
+        return None
+    keep = {"tablo": ("basliklar", "satirlar"), "cubuk": ("etiketler", "degerler", "birim"),
+            "sayi_dogrusu": ("min", "max", "isaretler", "birim"), "adimlar": ("adimlar",)}[t]
+    return {"tur": t, "baslik": v["baslik"], **{k: v[k] for k in keep}}
 
 
 def outcomes(node, unit):
@@ -59,6 +131,9 @@ def package(raw, node, model, pages=None):
                 raise ValueError("Boş veya tekrarlanan soru/seçenek")
             seen.add(text)
             q.update(id=f"{node['id']}.{level}.{i}", kaynak=source, zorluk=level)
+            q["gorsel"] = clean_visual(q.get("gorsel"))
+            if q["gorsel"] is None:
+                q.pop("gorsel")
     draft.update(
         node_id=node["id"],
         uretim="llm",
@@ -105,7 +180,16 @@ def generate(node, ders, unite):
     Konu: {node["ad"]}. Kazanım: {" ".join(outcomes(node, unite))}.
     Kazanıma bağlı Türkçe, özgün ve sınıf düzeyinde açıklama yaz. {level_rules(ders["sinif"])}
     Ders kitabından kopyalama. Günlük örnek kullan. Birbirinden farklı 3 orta ve 2 kolay
-    soru yaz. Tek doğru seçenek, kısa ipucu ve saniye cinsinden çözüm süresi ekle."""
+    soru yaz. Tek doğru seçenek, kısa ipucu, 1-2 cümlelik "aciklama" (neden doğru) ve saniye cinsinden çözüm süresi ekle.
+    Aynı konu üç farklı öğrenme biçimine sunulacak; hepsini doldur:
+    GÖRSEL: kavram_haritasi (3-7 kısa kavram, aralarında etiketli 2-8 bağ; bağ uçları dugumler içindeki adlarla birebir aynı),
+    kartlar (3-5 kart: tek emoji, 2-4 kelime başlık, en çok 15 kelime metin). Sorulardan en az ikisine anlamlıysa
+    "gorsel" ekle: tablo (basliklar + aynı uzunlukta satirlar), cubuk (etiketler + degerler + birim), sayi_dogrusu
+    (min, max, isaretler) ya da adimlar (2-6 adım). Görsel soruyu çözmek için gereken veriyi doğru göstermeli;
+    cevabı doğrudan yazmamalı. Anlamlı görsel yoksa gorsel alanını null bırak.
+    İŞİTSEL: sesli_anlatim (dinlenmek için, öğrenciye "sen" diye seslenen, kısa cümleli, bir soru sorup cevaplayan anlatım),
+    hatirlatici (akılda kalan tek satırlık ritimli/kafiyeli kodlama).
+    SÖZEL: terimler (2-6 terim ve kısa tanımı), neden (konunun neden-sonuç mantığı, 2-4 cümle)."""
         + book
     )
     for attempt in range(2):

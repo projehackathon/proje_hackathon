@@ -23,10 +23,23 @@ def draft():
             "dogru": "a",
             "median_time_s": 15,
             "ipucu": "Kendi ışığını üretir.",
+            "aciklama": "Güneş kendi ışığını üretir.",
         }
         for i in range(5)
     ]
-    return {"ozet": "Güneş ışık verir.", "sorular": qs[:3], "kolay_sorular": qs[3:]}
+    return {"ozet": "Güneş ışık verir.", "sorular": qs[:3], "kolay_sorular": qs[3:], **CHANNELS}
+
+
+CHANNELS = {
+    "kavram_haritasi": {"dugumler": ["Işık", "Güneş", "Göz"],
+                        "baglar": [{"kaynak": "Güneş", "hedef": "Işık", "etiket": "yayar"},
+                                   {"kaynak": "Işık", "hedef": "Göz", "etiket": "ulaşır"}]},
+    "kartlar": [{"ikon": "☀️", "baslik": "Kaynak", "metin": "Güneş ışık verir."}] * 3,
+    "sesli_anlatim": "Sen hiç düşündün mü, Güneş neden parlar? Çünkü ışık üretir.",
+    "hatirlatici": "Güneş yanar, ışık saçar.",
+    "terimler": [{"terim": "Işık", "tanim": "Görmemizi sağlar."}, {"terim": "Kaynak", "tanim": "Işık üreten."}],
+    "neden": "Işık kaynağı ışık üretir, bu yüzden karanlıkta görürüz.",
+}
 
 
 @pytest.fixture
@@ -117,3 +130,13 @@ def test_demo_offline(course, monkeypatch):
                 assert not doc["dogrulandi"]
             if "lab" in node["icerik_turleri"]:
                 assert node["lab_id"] in ("lab_kum", "lab_tank")
+
+
+def test_inconsistent_visual_is_dropped_valid_kept():
+    good = {"tur": "cubuk", "baslik": "Satış", "etiketler": ["A", "B"], "degerler": [3, 5], "birim": "adet"}
+    assert generator.clean_visual({**generator.Visual.model_validate(good).model_dump()})["degerler"] == [3, 5]
+    bad = generator.Visual.model_validate({**good, "degerler": [3]}).model_dump()
+    assert generator.clean_visual(bad) is None
+    line = generator.Visual.model_validate({"tur": "sayi_dogrusu", "baslik": "x", "min": 0, "max": 10,
+                                            "isaretler": [{"deger": 12, "etiket": "dışarıda"}]}).model_dump()
+    assert generator.clean_visual(line) is None

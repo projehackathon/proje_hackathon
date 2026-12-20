@@ -1,44 +1,78 @@
 {
-  "ozet": "Zekat, dinimizde zengin sayılan kişilerin yılda bir kez mallarının belli bir miktarını ihtiyaç sahiplerine vermesi olarak tanımlanan temel bir ibadettir. Örneğin, elinde belirli bir miktar birikimi veya ticari malı olan bir kişinin bu malın kırkta birini bir yoksula vermesi zekat ibadetini yerine getirmesini sağlar. Günlük hayatta sık yapılan bir yanlış ise zekatın sadece ramazan ayında verilmesi gerektiğinin sanılmasıdır, oysa zekat malın ele geçmesinden itibaren üzerinden bir kameri yıl geçmesiyle farz olur. Bu ibadet toplumdaki yardımlaşma bilincini güçlendirir ve insanlar arasındaki sevgi bağlarını artırır. Zekat verirken ihtiyaç sahibinin onurunu zedelememek ve gizliliğe önem vermek çok önemlidir. Zekat verilen kişilerin kimler olduğu Kur'an-ı Kerim'de açıkça belirtilmiştir. Bu ibadeti yerine getiren bireyler toplumsal sorumluluk bilincini de geliştirmiş olurlar.",
+  "ozet": "Zekât, dinen zengin sayılan Müslümanların mallarının belirli bir kısmını ihtiyaç sahiplerine vermesiyle yapılan zorunlu bir ibadettir. Bu ibadet, toplumsal dayanışmayı güçlendirir ve zenginin malındaki hak sahiplerine ulaştırılmasını sağlar. Örneğin, bir yıl boyunca biriktirdiğiniz ve temel ihtiyaçlarınız dışında kalan altınların kırkta birini bir öğrenciye burs olarak vermek zekâttır. Zekâtı sadece bir yardım kuruluşu vasıtasıyla değil, çevrenizdeki ihtiyaç sahiplerine doğrudan ulaşarak da gözlemleyebilirsiniz. Sık yapılan yanlışlardan biri ise, zekâtı sadece ramazan ayına özgü bir yardım veya kişisel bir bağış olarak görmektir. Oysa zekât, yılın her anında yerine getirilebilecek, miktarı belli olan bir farz ibadettir. Bu ibadetin temel amacı, bireyin malını arındırmak ve toplumdaki sevgi bağlarını tazelemektir.",
   "sorular": [
     {
-      "soru": "Ahmet Bey, dükkanındaki ticaret mallarının zekatını hesaplarken sadece kasasındaki nakit parayı dikkate almıştır. Ahmet Bey'in bu yaklaşımı ile ilgili aşağıdakilerden hangisi söylenebilir?",
+      "soru": "Ahmet Bey, yıllık gelirinden artan paranın miktarını hesaplamış, zekât miktarına ulaşmış ve bunu akrabası olan bir aileye teslim etmiştir. Bu gözlemden yola çıkarak zekât ile ilgili hangisi söylenebilir?",
       "secenekler": {
-        "a": "Doğru bir hesaplama yapmıştır çünkü zekat sadece nakitten verilir.",
-        "b": "Eksik bir hesaplama yapmıştır çünkü ticaret malları da zekata tabidir.",
-        "c": "Zekat verme vaktini ertelediği için ibadeti geçersiz olmuştur."
+        "a": "Zekât sadece nakit para ile verilir.",
+        "b": "Zekât ibadeti, çevredeki ihtiyaç sahiplerini fark etmeyi sağlar.",
+        "c": "Zekâtın zamanı kişinin isteğine bağlıdır."
       },
       "dogru": "b",
       "median_time_s": 45,
-      "ipucu": "Ticari amaçla elde bulundurulan malların da zekata tabi olduğunu hatırla.",
+      "ipucu": "İbadet sadece bir miktar hesabı değil, sosyal bir sorumluluktur.",
+      "aciklama": "Ahmet Bey'in akrabasına yardım etmesi, zekâtın yakın çevremizdeki ihtiyaç sahiplerini gözlemlememizi ve onlarla bağ kurmamızı sağladığını gösterir.",
       "id": "s08.din.u02.k01.orta.1",
       "kaynak": "YZ taslağı (kazanım: DKAB.8.2.1)",
       "zorluk": "orta"
     },
     {
-      "soru": "Zeynep Hanım, zekatını mahallesindeki bir üniversite öğrencisinin okul masraflarını karşılamak için vermiştir. Zeynep Hanım'ın bu davranışı zekat ibadeti açısından nasıl değerlendirilmelidir?",
+      "soru": "Bir grup öğrenci, mahallelerindeki yaşlı komşularının temel ihtiyaçlarını listeleyerek zekâtlarını bu kişilere ulaştırmaya karar vermiştir. Aşağıdaki tabloda yardımların türleri verilmiştir. Buna göre hangisi zekât ibadetinin sosyal gözlemi için doğrudur?",
       "secenekler": {
-        "a": "İhtiyaç sahibi bir öğrenciye verildiği için zekat yerine geçer.",
-        "b": "Zekat sadece akrabalara verilebileceği için geçersizdir.",
-        "c": "Eğitim masrafları zekat kapsamına girmediği için kabul olmaz."
+        "a": "Sadece gıda yardımı zekâttır.",
+        "b": "İhtiyaç analizi, yardımı daha verimli kılar.",
+        "c": "Zekât en az üç kişiye verilmelidir."
       },
-      "dogru": "a",
-      "median_time_s": 40,
-      "ipucu": "Öğrenciler de maddi durumları yetersiz olduğunda zekat alabilecek kişiler arasındadır.",
+      "dogru": "b",
+      "median_time_s": 60,
+      "ipucu": "İhtiyacı olanı belirlemek, yardımı doğru yere ulaştırmanın ilk adımıdır.",
+      "aciklama": "Yardım etmeden önce ihtiyaçları belirlemek (gözlemlemek), zekâtın amacına uygun olarak doğru kişiye ulaşmasını sağlar.",
+      "gorsel": {
+        "tur": "tablo",
+        "baslik": "Mahalle İhtiyaç Analizi",
+        "basliklar": [
+          "Kişi",
+          "Durum",
+          "Öncelik"
+        ],
+        "satirlar": [
+          [
+            "Ayşe Teyze",
+            "Gıda ihtiyacı",
+            "Yüksek"
+          ],
+          [
+            "Mehmet Amca",
+            "Eğitim masrafı",
+            "Orta"
+          ]
+        ]
+      },
       "id": "s08.din.u02.k01.orta.2",
       "kaynak": "YZ taslağı (kazanım: DKAB.8.2.1)",
       "zorluk": "orta"
     },
     {
-      "soru": "Bir iş insanı, zekatını vereceği kişileri belirlerken önce kendi şirketinde çalışan en düşük maaşlı işçileri seçmiş ve onlara zekat olarak ödeme yapmıştır. Bu durumla ilgili hangi yorum yapılabilir?",
+      "soru": "Zekât verirken izlenmesi gereken mantıksal süreç aşağıdakilerden hangisinde doğru sıralanmıştır?",
       "secenekler": {
-        "a": "Çalışanların maaşı zekat yerine sayılacağı için işveren kar etmiştir.",
-        "b": "Normalde bakmakla yükümlü olunan kişilere zekat verilmez ancak bu özel durumda verilebilir.",
-        "c": "İşçilerin maaşı zaten onların hakkıdır, zekat temel maaşın dışındaki ihtiyaçlar için verilmelidir."
+        "a": "Niyet et, hesapla, ihtiyaç sahibini belirle, ulaştır.",
+        "b": "İlan et, niyet et, hesapla, ulaştır.",
+        "c": "Hesapla, göster, dağıt, niyet et."
       },
-      "dogru": "c",
+      "dogru": "a",
       "median_time_s": 50,
-      "ipucu": "Zekat, normal maaş ödemelerinin yerine geçemez, ek bir yardımdır.",
+      "ipucu": "İbadetler önce niyet ile başlar, sonra miktar belirlenir.",
+      "aciklama": "Zekât ibadeti önce samimi bir niyetle başlar, ardından mali durum hesabı yapılır, ihtiyaç sahibi bulunur ve yardım gerçekleştirilir.",
+      "gorsel": {
+        "tur": "adimlar",
+        "baslik": "Zekât Süreci",
+        "adimlar": [
+          "Niyet",
+          "Mali Hesap",
+          "Analiz",
+          "İbadeti Tamamlama"
+        ]
+      },
       "id": "s08.din.u02.k01.orta.3",
       "kaynak": "YZ taslağı (kazanım: DKAB.8.2.1)",
       "zorluk": "orta"
@@ -46,39 +80,102 @@
   ],
   "kolay_sorular": [
     {
-      "soru": "Dinimizde zengin olan kişilerin mallarının belli bir miktarını ihtiyaç sahiplerine vermesine ne ad verilir?",
+      "soru": "Zekât ibadetini yerine getiren bir kişinin sahip olduğu temel özellik hangisidir?",
       "secenekler": {
-        "a": "Zekat",
-        "b": "Hac",
-        "c": "Oruç"
+        "a": "Dinen zengin sayılması",
+        "b": "Çok genç olması",
+        "c": "Okul birincisi olması"
       },
       "dogru": "a",
       "median_time_s": 20,
-      "ipucu": "Yıl içinde belli bir zenginliğe ulaşanların malından verdiği paydır.",
+      "ipucu": "Zekât, malı belirli bir seviyede olanlar için farzdır.",
+      "aciklama": "Zekât, belirli miktarda mala (nisap miktarı) sahip olan Müslümanların yerine getirdiği bir ibadettir.",
       "id": "s08.din.u02.k01.kolay.1",
       "kaynak": "YZ taslağı (kazanım: DKAB.8.2.1)",
       "zorluk": "kolay"
     },
     {
-      "soru": "Aşağıdakilerden hangisi zekat verebilecek kişilerin sahip olması gereken özelliklerden biridir?",
+      "soru": "Aşağıdakilerden hangisi zekâtın toplumsal faydalarından biridir?",
       "secenekler": {
-        "a": "Nisap miktarı zenginliğe sahip olmak",
-        "b": "Öğrenci olmak",
-        "c": "Çocuk olmak"
+        "a": "Kişiyi zengin eder.",
+        "b": "Toplumda dayanışmayı artırır.",
+        "c": "Tatil yapmayı kolaylaştırır."
       },
-      "dogru": "a",
-      "median_time_s": 25,
-      "ipucu": "Zekat kimlere farzdır sorusunu düşün.",
+      "dogru": "b",
+      "median_time_s": 20,
+      "ipucu": "İnsanlar arasındaki sevgi ve bağa odaklan.",
+      "aciklama": "Zekât, zenginle fakir arasındaki mesafeyi azaltarak toplumda kardeşlik ve dayanışma duygularını güçlendirir.",
       "id": "s08.din.u02.k01.kolay.2",
       "kaynak": "YZ taslağı (kazanım: DKAB.8.2.1)",
       "zorluk": "kolay"
     }
   ],
+  "kavram_haritasi": {
+    "dugumler": [
+      "Zekât",
+      "Nisap",
+      "İhtiyaç Sahibi",
+      "Dayanışma",
+      "Mal"
+    ],
+    "baglar": [
+      {
+        "kaynak": "Zekât",
+        "hedef": "Mal",
+        "etiket": "arındırır"
+      },
+      {
+        "kaynak": "Zekât",
+        "hedef": "İhtiyaç Sahibi",
+        "etiket": "ulaştırılır"
+      },
+      {
+        "kaynak": "Nisap",
+        "hedef": "Zekât",
+        "etiket": "ölçüsüdür"
+      },
+      {
+        "kaynak": "Zekât",
+        "hedef": "Dayanışma",
+        "etiket": "oluşturur"
+      }
+    ]
+  },
+  "kartlar": [
+    {
+      "ikon": "💰",
+      "baslik": "Nisap Miktarı",
+      "metin": "Zekât verebilmek için sahip olunması gereken temel zenginlik ölçüsüdür."
+    },
+    {
+      "ikon": "🤝",
+      "baslik": "Sosyal Dayanışma",
+      "metin": "Zekât, toplum içindeki yardımlaşmayı artırarak kardeşlik köprüleri kurar."
+    },
+    {
+      "ikon": "🌱",
+      "baslik": "Malın Arınması",
+      "metin": "Zekât vermek, kişinin malındaki hak sahiplerini gözeterek malını bereketlendirir."
+    }
+  ],
+  "sesli_anlatim": "Merhaba! Zekâtın aslında ne kadar güzel bir paylaşım olduğunu biliyor musun? Sen biriktirdiğin harçlıkların veya ailenin malının belli bir kısmını ihtiyaç sahiplerine verdiğinde, aslında toplumdaki dengeyi korumuş oluyorsun. Peki, zekâtı gözlemlemek ne demek? Yani sadece vermekle kalmayıp, bu yardımın kimin hayatını nasıl değiştirdiğine şahit olmak demek. Sence zekât veren bir insan, çevresine karşı daha duyarlı hale gelir mi?",
+  "hatirlatici": "Malından ayır payı, olsun kalbinin sevinç payı.",
+  "terimler": [
+    {
+      "terim": "Nisap",
+      "tanim": "Dinen zenginlik ölçüsü olan ve zekâtın farz olması için gereken mal miktarı."
+    },
+    {
+      "terim": "Zekât",
+      "tanim": "Zengin Müslümanların mallarının belirli bir kısmını ihtiyaç sahiplerine vermesi."
+    }
+  ],
+  "neden": "Zekât ibadeti, toplumdaki ekonomik dengesizlikleri azaltmak için tasarlanmıştır. İnsanlar mallarından bir kısmını verdiklerinde bencillikten kurtulur, yardıma muhtaç kişiler ise ihtiyaçlarını karşılayarak topluma daha huzurlu katılırlar. Bu karşılıklı paylaşım süreci, toplumda güven ve sevgi ortamının oluşmasını sağlar.",
   "node_id": "s08.din.u02.k01",
   "uretim": "llm",
   "dogrulandi": false,
-  "model": "gemini-3.5-flash-lite",
-  "olusturma": "2026-12-20T01:38:17.176006+00:00",
+  "model": "gemini-3.5-flash",
+  "olusturma": "2026-12-20T03:02:27.353343+00:00",
   "ozet_kaynak": "YZ taslağı (kazanım: DKAB.8.2.1)",
   "video": null
 }

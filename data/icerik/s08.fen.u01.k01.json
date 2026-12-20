@@ -1,44 +1,74 @@
 {
-  "ozet": "Dünya’nın ekseni eğiktir. Dünya Güneş çevresinde dolanırken ışınların geliş açısı değişir. Haziranda aynı gün Türkiye yazı yaşarken Avustralya kışı yaşar.",
+  "ozet": "Mevsimler, Dünya'nın dönme ekseninin eğikliği ve Güneş etrafındaki dolanımı sonucunda oluşur. Eksen eğikliği nedeniyle Güneş ışınları yeryüzüne yıl boyunca farklı açılarla düşer; dik açıyla gelen ışınlar dar bir alanı ısıtırken, eğik gelenler geniş alana yayılarak daha az ısıtır. Örneğin, Türkiye'de yazın Güneş ışınları daha dik açıyla geldiği için hava ısınır. Ancak, mevsimlerin oluşumunda Dünya'nın Güneş'e olan uzaklığının değiştiği düşüncesi çok yaygın bir yanlıştır; aslında mesafe değil, ışığın geliş açısı ve gündüz süresi belirleyicidir.",
   "sorular": [
     {
-      "soru": "Boşluğu hangi ifade tamamlar? Haziranda aynı gün Türkiye yazı yaşarken Avustralya … yaşar.",
+      "soru": "Dünya üzerindeki bir K şehri yıl içinde Güneş ışınlarını en dik açıyla aldığı gün, şehirde hangi olay yaşanır?",
       "secenekler": {
-        "a": "ilkbaharı",
-        "b": "kışı",
-        "c": "yazı"
+        "a": "Kış mevsimi başlar",
+        "b": "Yaz mevsimi başlar",
+        "c": "Gece ve gündüz süreleri eşitlenir"
       },
       "dogru": "b",
-      "median_time_s": 35,
-      "ipucu": "Önce verilen durumu incele. Konu: Mevsimler.",
+      "median_time_s": 45,
+      "ipucu": "Işınlar dik gelince hava daha çok ısınır.",
+      "aciklama": "Güneş ışınlarının dik gelmesi, birim alana düşen ısı enerjisini artırarak yaz mevsimini başlatır.",
+      "gorsel": {
+        "tur": "tablo",
+        "baslik": "Işınların Geliş Açısı ve Etkisi",
+        "basliklar": [
+          "Açı",
+          "Etki"
+        ],
+        "satirlar": [
+          [
+            "Dik",
+            "Yüksek sıcaklık"
+          ],
+          [
+            "Eğik",
+            "Düşük sıcaklık"
+          ]
+        ]
+      },
       "id": "s08.fen.u01.k01.orta.1",
       "kaynak": "YZ taslağı (kazanım: F.8.1.1.1)",
       "zorluk": "orta"
     },
     {
-      "soru": "Hangi ifade doğrudur?",
+      "soru": "Eksen eğikliği olmasaydı, Dünya'nın her yerinde yıl boyunca neler değişirdi?",
       "secenekler": {
-        "a": "Dünya’nın ekseni eğiktir. Dünya Güneş çevresinde dolanırken ışınların geliş açısı sabit kalır.",
-        "b": "Dünya’nın ekseni eğiktir. Dünya Güneş çevresinde dolanırken ışınların geliş açısı sıfırlanır.",
-        "c": "Dünya’nın ekseni eğiktir. Dünya Güneş çevresinde dolanırken ışınların geliş açısı değişir."
+        "a": "Mevsimler daha şiddetli yaşanırdı",
+        "b": "Sıcaklıklar sürekli aynı kalırdı",
+        "c": "Gündüz süreleri sürekli uzardı"
       },
-      "dogru": "c",
-      "median_time_s": 30,
-      "ipucu": "Seçeneklerde değişen sözcüğe dikkat et.",
+      "dogru": "b",
+      "median_time_s": 60,
+      "ipucu": "Mevsimlerin sebebi eğikliktir; eğiklik olmazsa ne olur?",
+      "aciklama": "Eksen eğikliği olmasaydı Güneş ışınlarının geliş açısı yıl boyunca değişmez, bu da mevsimlerin oluşmasını engellerdi.",
       "id": "s08.fen.u01.k01.orta.2",
       "kaynak": "YZ taslağı (kazanım: F.8.1.1.1)",
       "zorluk": "orta"
     },
     {
-      "soru": "Bu örnek en çok hangi başlıkla ilgilidir? Haziranda aynı gün Türkiye yazı yaşarken Avustralya kışı yaşar.",
+      "soru": "Bir öğrenci el fenerini düz bir zemine önce dik, sonra eğik tutarak aydınlattığı alanı gözlemliyor. Bu deneyle neyi kanıtlamak istiyor?",
       "secenekler": {
-        "a": "Mevsimler",
-        "b": "DNA modeli",
-        "c": "Kalıtsal bilginin düzeni"
+        "a": "Mesafe değişiminin sıcaklığa etkisini",
+        "b": "Işığın geliş açısının aydınlatılan alanı değiştirdiğini",
+        "c": "Dünya'nın kendi etrafında döndüğünü"
       },
-      "dogru": "a",
-      "median_time_s": 30,
-      "ipucu": "Örneğin hangi kavramı açıkladığını düşün.",
+      "dogru": "b",
+      "median_time_s": 50,
+      "ipucu": "Dik ışık küçük yer, eğik ışık büyük yeri aydınlatır.",
+      "aciklama": "Deney, ışık açısının değişmesinin ısı birikimi ve alan üzerindeki etkisini göstermek için kurgulanmıştır.",
+      "gorsel": {
+        "tur": "adimlar",
+        "baslik": "El Feneri Deneyi",
+        "adimlar": [
+          "Feneri dik tut, alanı ölç",
+          "Feneri eğik tut, alanı ölç",
+          "Sonuçları kıyasla"
+        ]
+      },
       "id": "s08.fen.u01.k01.orta.3",
       "kaynak": "YZ taslağı (kazanım: F.8.1.1.1)",
       "zorluk": "orta"
@@ -46,39 +76,97 @@
   ],
   "kolay_sorular": [
     {
-      "soru": "Eksik sözü seç. Dünya’nın ekseni eğiktir. Dünya Güneş çevresinde dolanırken ışınların geliş açısı ….",
+      "soru": "Mevsimlerin oluşmasındaki temel iki neden aşağıdakilerden hangisidir?",
       "secenekler": {
-        "a": "değişir",
-        "b": "sıfırlanır",
-        "c": "sabit kalır"
+        "a": "Eksen eğikliği ve dolanma hareketi",
+        "b": "Dünya'nın kendi etrafında dönmesi",
+        "c": "Ay'ın Dünya etrafında dönmesi"
       },
       "dogru": "a",
-      "median_time_s": 20,
-      "ipucu": "Özetteki ilk bilgiye bak.",
+      "median_time_s": 30,
+      "ipucu": "Dersin en temel konusu olan bu iki maddeyi hatırla.",
+      "aciklama": "Mevsimler, Dünya'nın ekseninin eğik olması ve Güneş etrafında dolanmasıyla oluşur.",
       "id": "s08.fen.u01.k01.kolay.1",
       "kaynak": "YZ taslağı (kazanım: F.8.1.1.1)",
       "zorluk": "kolay"
     },
     {
-      "soru": "Hangi örnek özetteki bilgiye uygundur?",
+      "soru": "Kuzey Yarım Küre'de kış mevsimi yaşanırken, Güney Yarım Küre'de hangi mevsim yaşanır?",
       "secenekler": {
-        "a": "Haziranda aynı gün Türkiye yazı yaşarken Avustralya yazı yaşar.",
-        "b": "Haziranda aynı gün Türkiye yazı yaşarken Avustralya ilkbaharı yaşar.",
-        "c": "Haziranda aynı gün Türkiye yazı yaşarken Avustralya kışı yaşar."
+        "a": "Kış",
+        "b": "Sonbahar",
+        "c": "Yaz"
       },
       "dogru": "c",
-      "median_time_s": 20,
-      "ipucu": "Örnekteki sonucu hatırla.",
+      "median_time_s": 25,
+      "ipucu": "Yarım küreler arasında zıt mevsimler yaşanır.",
+      "aciklama": "Dünya'nın farklı yarım küreleri Güneş ışınlarını zıt açılarla aldığı için her zaman birbirine zıt mevsimler görülür.",
       "id": "s08.fen.u01.k01.kolay.2",
       "kaynak": "YZ taslağı (kazanım: F.8.1.1.1)",
       "zorluk": "kolay"
     }
   ],
+  "kavram_haritasi": {
+    "dugumler": [
+      "Eksen Eğikliği",
+      "Dolanma Hareketi",
+      "Mevsimler",
+      "Güneş Işınları",
+      "Sıcaklık"
+    ],
+    "baglar": [
+      {
+        "kaynak": "Eksen Eğikliği",
+        "hedef": "Mevsimler",
+        "etiket": "oluşturur"
+      },
+      {
+        "kaynak": "Dolanma Hareketi",
+        "hedef": "Mevsimler",
+        "etiket": "tetikler"
+      },
+      {
+        "kaynak": "Güneş Işınları",
+        "hedef": "Sıcaklık",
+        "etiket": "etkiler"
+      }
+    ]
+  },
+  "kartlar": [
+    {
+      "ikon": "🌍",
+      "baslik": "Eksen Eğikliği",
+      "metin": "Dünya'nın dönme ekseninin dikeyden 23 derece 27 dakika eğik olmasıdır."
+    },
+    {
+      "ikon": "☀️",
+      "baslik": "Işık Açısı",
+      "metin": "Işınlar dik gelirse sıcaklık artar, eğik gelirse daha az ısınır."
+    },
+    {
+      "ikon": "🔄",
+      "baslik": "Dolanma Hareketi",
+      "metin": "Dünya'nın Güneş etrafında tam bir tur atması bir yıl sürer."
+    }
+  ],
+  "sesli_anlatim": "Merhaba! Hiç düşündün mü, neden yazın daha çok terlerken kışın kazak giyiyoruz? Aslında Dünya'nın Güneş'e olan uzaklığı değişmiyor, sadece Güneş'e dönük olan açımız değişiyor. Eğik durduğumuz için bazen ışınlar dik geliyor, bazen de eğik. Sence eksen eğik olmasaydı mevsimler yine de olur muydu? Hayır, olmazdı. Çünkü ışınlar hep aynı açıyla gelirdi.",
+  "hatirlatici": "Eğimli eksen, dönerken mevsimleri getirir kesin.",
+  "terimler": [
+    {
+      "terim": "Eksen Eğikliği",
+      "tanim": "Dünya'nın dönme ekseninin dikey konuma göre eğik durması."
+    },
+    {
+      "terim": "Dolanma",
+      "tanim": "Bir gök cisminin başka bir cisim etrafında yörüngede hareketi."
+    }
+  ],
+  "neden": "Mevsimlerin oluşumu tamamen fiziksel bir ışık-açı ilişkisidir. Eksen eğikliği, Güneş ışınlarının yarım kürelere farklı açılarla düşmesine neden olur. Bu farklı açılar da yüzeydeki ısı enerjisinin dağılımını değiştirerek mevsimsel sıcaklık farklarını doğurur.",
   "node_id": "s08.fen.u01.k01",
   "uretim": "llm",
   "dogrulandi": false,
-  "model": "GPT-6",
-  "olusturma": "2026-12-19T16:45:38.676424+00:00",
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T03:02:14.287865+00:00",
   "ozet_kaynak": "YZ taslağı (kazanım: F.8.1.1.1)",
   "video": null
 }

@@ -1,44 +1,84 @@
 {
-  "ozet": "Adil oyun anlayışı, spor müsabakalarında kurallara uymayı, rakiplere ve hakemlere karşı dürüst, saygılı ve eşitlikçi bir tutum sergilemeyi ifade eder. Örneğin, okul basketbol turnuvasında rakibiniz yere düştüğünde oyunu durdurup elinizi uzatarak ona kalkmasında yardımcı olmak bu anlayışın en güzel göstergesidir. Sık yapılan bir yanlış ise kurallara sadece hakem görmediğinde uymamak veya yenilgiyi hazmedemeyerek rakiple tartışmaktır. Oysa turnuvalarda amaç sadece kazanmak değil, dostluk ve centilmenliği ön planda tutmaktır. Adil oyun, kazananı alkışlayabilme erdemini de beraberinde getirir. Unutulmamalıdır ki sporun gerçek ruhu her zaman fair-play yani adil oyun ilkeleriyle anlam kazanır.",
+  "ozet": "Adil oyun, bir spor müsabakasında kurallara uymanın yanı sıra rakibe ve hakeme karşı dürüst, saygılı davranmayı ifade eden bir değerler bütünüdür. Turnuvalarda kazanma arzusu kadar, oyunun ruhunu korumak ve herkesin eşit şartlarda yarışmasını sağlamak önemlidir. Örneğin; futbolda rakibinizin ayakkabısı çıktığında oyunu durdurup ona zaman kazandırmak tam bir adil oyun örneğidir. Sık yapılan bir yanlış ise, hakemin görmediği anlarda puan kazanmak için kuralları esnetmek veya rakibin hatasını kullanarak haksız avantaj sağlamaya çalışmaktır. Gerçek bir sporcu, kendi başarısı kadar oyunun kalitesini de önemseyen kişidir. Adil oyun anlayışı, sporun sadece fiziksel bir rekabet değil, aynı zamanda kişisel gelişim süreci olduğunu hatırlatır.",
   "sorular": [
     {
-      "soru": "Okul futbol turnuvasında maçın son dakikasında takımınız öndeyken, rakip takım oyuncusu yanlışlıkla topu kendi kalesine atmak üzereyken hakem oyunu hatalı bir şekilde durdurmuştur. Kaptan olarak bu durumda hangi davranışı sergilemeniz adil oyun anlayışına en uygundur?",
+      "soru": "Bir okul turnuvasında, maçın son saniyelerinde hakem görmeden topa dokunarak topun dışarı çıkmasını sağlayan bir öğrenci, topun kendisinden çıktığını itiraf etmiştir. Bu durum sporun hangi temel değerini yansıtır?",
       "secenekler": {
-        "a": "Hakemin kararını eleştirmeden kabul etmek ve oyunun akışına saygı duymak.",
-        "b": "Hakeme giderek kararın hatalı olduğunu ve hakem atışıyla devam edilmesini önermek.",
-        "c": "Rakip takımın moralini bozmak için sevinç gösterisi yapmak."
+        "a": "Hırs ve kazanma azmi",
+        "b": "Adil oyun (Fair-play) anlayışı",
+        "c": "Bireysel başarı odaklılık"
       },
       "dogru": "b",
       "median_time_s": 45,
-      "ipucu": "Rakiplerin hak hakkını gözetmek ve hatanın düzeltilmesine öncülük etmek gerekir.",
+      "ipucu": "Sporcunun kendi aleyhine dürüst davranması hangi kavramdır?",
+      "aciklama": "Sporcunun hakem kararı olmaksızın dürüstlük sergilemesi adil oyun anlayışının en temel göstergesidir.",
+      "gorsel": {
+        "tur": "tablo",
+        "baslik": "Müsabaka Değerlendirme Tablosu",
+        "basliklar": [
+          "Durum",
+          "Davranış"
+        ],
+        "satirlar": [
+          [
+            "Hakem hatası",
+            "Hatalı kararı düzeltmek"
+          ],
+          [
+            "Rakip sakatlığı",
+            "Oyunu durdurmak"
+          ],
+          [
+            "Topun dışarı çıkması",
+            "Dürüstçe belirtmek"
+          ]
+        ]
+      },
       "id": "s08.beden.u03.k04.orta.1",
       "kaynak": "YZ taslağı (kazanım: kod yok)",
       "zorluk": "orta"
     },
     {
-      "soru": "Voleybol turnuvasında smaç vururken rakip takım oyuncusunun fileye temas ettiğini hakem görmemiştir. Ancak siz topa vurmadan önce rakibin fileye değdiğini biliyorsunuzdur. Turnuvada fair-play ödülü almak isteyen bir öğrenci nasıl davranmalıdır?",
+      "soru": "Turnuva maçında rakibinizin sakatlandığını gördünüz ancak maçı kazanmak için sizin için büyük bir fırsat oluştu. Adil oyun anlayışına sahip bir sporcu olarak hangisini yapmalısınız?",
       "secenekler": {
-        "a": "Hakeme durumu söylemeyip sayının takımına yazılmasını beklemek.",
-        "b": "Hakemi uyarmayarak oyunu kendi lehinize bitirmek.",
-        "c": "Hakeme durumu dürüstçe açıklayarak sayının karşı takıma verilmesini istemek."
+        "a": "Fırsatı değerlendirip golü atmak",
+        "b": "Rakibin iyileşmesini beklemeden hızla oynamak",
+        "c": "Oyunu durdurup rakibin durumunu kontrol etmek için hakeme işaret etmek"
       },
       "dogru": "c",
-      "median_time_s": 40,
-      "ipucu": "Dürüstlük her koşulda puan kazanmaktan daha değerlidir.",
+      "median_time_s": 50,
+      "ipucu": "Sizce bir sporcunun sağlığı mı yoksa bir maçı kazanmak mı daha değerlidir?",
+      "aciklama": "Adil oyun, sporcu sağlığını ve insani değerleri, müsabaka sonucunun önüne koymayı gerektirir.",
       "id": "s08.beden.u03.k04.orta.2",
       "kaynak": "YZ taslağı (kazanım: kod yok)",
       "zorluk": "orta"
     },
     {
-      "soru": "Basketbol turnuvası final maçında takımınız hakem hataları yüzünden geriye düşmüştür. Bu durumda takım kaptanı olarak arkadaşlarınızla hangi iletişimi kurmanız adil oyun ilkeleriyle bağdaşır?",
+      "soru": "Turnuvada takımların puan durumuna göre 'Fair-Play' puanı verildiğini düşünelim. Aşağıdaki grafikte hangi tutum daha yüksek puan almalıdır?",
       "secenekler": {
-        "a": "Hakeme ve rakibe öfke püskürtüp maçı bırakmak.",
-        "b": "Mücadeleye devam edip skordan bağımsız olarak rakibe saygı duymak.",
-        "c": "Rakip oyunculara sert fauller yaparak karşılık vermek."
+        "a": "Kazanmak için kuralları zorlamak",
+        "b": "Rakibe saygılı davranıp kurallara tam uymak",
+        "c": "Hakemle sürekli tartışarak oyunu etkilemek"
       },
       "dogru": "b",
-      "median_time_s": 35,
-      "ipucu": "Zor durumlarda dahi kontrolü kaybetmemek ve saygıyı korumak esastır.",
+      "median_time_s": 40,
+      "ipucu": "Adil oyun kavramının içeriğine en uygun davranış hangisidir?",
+      "aciklama": "Saygı ve kurallara bağlılık, adil oyun skorunu her zaman en yüksek seviyeye taşır.",
+      "gorsel": {
+        "tur": "cubuk",
+        "baslik": "Fair-Play Puan Değerleri",
+        "etiketler": [
+          "Kuralsız",
+          "Kısmi Saygı",
+          "Tam Adil Oyun"
+        ],
+        "degerler": [
+          10.0,
+          50.0,
+          95.0
+        ],
+        "birim": "Puan"
+      },
       "id": "s08.beden.u03.k04.orta.3",
       "kaynak": "YZ taslağı (kazanım: kod yok)",
       "zorluk": "orta"
@@ -46,39 +86,102 @@
   ],
   "kolay_sorular": [
     {
-      "soru": "Aşağıdakilerden hangisi turnuvalarda adil oyun (fair-play) davranışına örnektir?",
+      "soru": "Aşağıdakilerden hangisi turnuvalarda 'adil oyun' kurallarına uygundur?",
       "secenekler": {
-        "a": "Rakip oyuncuyu sakatlamak",
-        "b": "Maç sonunda rakip takımı tebrik etmek",
-        "c": "Hakemi aldatmaya yönelik hareket etmek"
+        "a": "Rakibin hatasından yararlanarak hile yapmak",
+        "b": "Rakibe karşı nazik ve saygılı olmak",
+        "c": "Sadece hakem izlediğinde kurallara uymak"
       },
       "dogru": "b",
       "median_time_s": 20,
-      "ipucu": "Maç sonu kutlamalarını düşünün.",
+      "ipucu": "Adil oyun dürüstlük ve saygı ile ilgilidir.",
+      "aciklama": "Adil oyun, tüm rakiplere ve kurallara karşı her zaman saygılı olmayı gerektirir.",
       "id": "s08.beden.u03.k04.kolay.1",
       "kaynak": "YZ taslağı (kazanım: kod yok)",
       "zorluk": "kolay"
     },
     {
-      "soru": "Turnuvada adil oyun anlayışına sahip bir sporcu aşağıdakilerden hangisinden kaçınmalıdır?",
+      "soru": "Turnuvada 'Adil oyun' (Fair-play) sergileyen bir öğrenci için aşağıdakilerden hangisi söylenebilir?",
       "secenekler": {
-        "a": "Kurallara tam olarak uymaktan",
-        "b": "Rakibe ve hakeme saygı duymaktan",
-        "c": "Rakibin sakatlandığı pozisyonda oyunu devam ettirmekten"
+        "a": "Sadece kazanmayı düşünür.",
+        "b": "Kuralları kendi lehine değiştirir.",
+        "c": "Dürüstlüğü ve centilmenliği savunur."
       },
       "dogru": "c",
-      "median_time_s": 25,
-      "ipucu": "Sağlık ve güvenlik her şeyden önemlidir.",
+      "median_time_s": 20,
+      "ipucu": "Centilmenlik nedir?",
+      "aciklama": "Fair-play, dürüstlük ve nezaketin spor sahalarındaki karşılığıdır.",
       "id": "s08.beden.u03.k04.kolay.2",
       "kaynak": "YZ taslağı (kazanım: kod yok)",
       "zorluk": "kolay"
     }
   ],
+  "kavram_haritasi": {
+    "dugumler": [
+      "Adil Oyun",
+      "Saygı",
+      "Dürüstlük",
+      "Kurallar",
+      "Sporcu"
+    ],
+    "baglar": [
+      {
+        "kaynak": "Adil Oyun",
+        "hedef": "Saygı",
+        "etiket": "kapsar"
+      },
+      {
+        "kaynak": "Adil Oyun",
+        "hedef": "Dürüstlük",
+        "etiket": "içerir"
+      },
+      {
+        "kaynak": "Sporcu",
+        "hedef": "Adil Oyun",
+        "etiket": "uygular"
+      },
+      {
+        "kaynak": "Adil Oyun",
+        "hedef": "Kurallar",
+        "etiket": "temelidir"
+      }
+    ]
+  },
+  "kartlar": [
+    {
+      "ikon": "🤝",
+      "baslik": "Saygı ve Nezaket",
+      "metin": "Rakibine her zaman değer ver, maç sonunda onları mutlaka tebrik etmeyi unutma."
+    },
+    {
+      "ikon": "⚖️",
+      "baslik": "Eşit Şartlar",
+      "metin": "Kurallara herkes için aynı seviyede uymak, oyunun keyfini en üst seviyeye taşır."
+    },
+    {
+      "ikon": "🏆",
+      "baslik": "Gerçek Şampiyonluk",
+      "metin": "Madalyadan daha değerlisi, herkesin güvenini ve saygısını kazanmış bir sporcu olmaktır."
+    }
+  ],
+  "sesli_anlatim": "Merhaba! Turnuvalarda sadece kazanmaya mı odaklanmalıyız, yoksa oyunun nasıl geçtiği de önemli mi? Tabii ki oyunun kalitesi ve rakibine gösterdiğin saygı çok daha kıymetlidir. Adil oyun, kazandığın bir maçta bile rakibini düşman olarak değil, oyun arkadaşın olarak görmektir. Sence maç esnasında haksız bir puan kazansan kendini gerçekten başarılı hisseder miydin? İşte adil oyun tam olarak bu vicdani duygudur.",
+  "hatirlatici": "Kazanmak için değil, dostluk için oyna, adil kal ve daima saygıyı boyna.",
+  "terimler": [
+    {
+      "terim": "Fair-play",
+      "tanim": "Spor disiplini içinde kurallara ve rakibe saygılı olma durumu."
+    },
+    {
+      "terim": "Centilmenlik",
+      "tanim": "Sporcunun rakiplerine karşı gösterdiği nazik ve dürüst davranış."
+    }
+  ],
+  "neden": "Adil oyun, sporun bir şiddet alanı değil, bir yetenek ve paylaşım ortamı olmasını sağlar. İnsanlar kurallara uyduğunda oyunun güvenilirliği artar, bu da herkesin huzurla müsabakaya katılabilmesine olanak tanır.",
   "node_id": "s08.beden.u03.k04",
   "uretim": "llm",
   "dogrulandi": false,
-  "model": "gemini-3.5-flash-lite",
-  "olusturma": "2026-12-20T01:37:30.510123+00:00",
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T03:01:28.598625+00:00",
   "ozet_kaynak": "YZ taslağı (kazanım: kod yok)",
   "video": null
 }

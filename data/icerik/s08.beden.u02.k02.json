@@ -1,44 +1,73 @@
 {
-  "ozet": "Takımdaki sorumluluğuna uygun hareket edebilme, ortak bir amaca ulaşmak için her bireyin kendi görevini eksiksiz yerine getirmesi ve arkadaşlarının çabasına saygı duyması anlamına gelir. Bu kavram, takım sporlarında bireysel başarıdan ziyade grup uyumunu ve dayanışmayı ön plana çıkarır. Örneğin, okul basketbol takımında oynayan bir öğrencinin antrenmanlara zamanında gelmesi, pas vermesi ve savunmada görev paylaşımına uyması bu sorumluluğun bir göstergesidir. Takım arkadaşlarına pas atmak yerine sürekli kendisi şut çekmeye çalışan bir oyuncu ise sık yapılan bir yanlışı sergilemiş olur çünkü bu durum takımın oyun dengesini bozar. Sorumluluk bilinci, sadece maç sırasında değil, hazırlık sürecinde de takımın başarısını doğrudan etkileyen en önemli unsurlardan biridir. Birlikte hareket etmek, bireylerin birbirinin eksiklerini kapatmasını ve ortak bir sinerji yaratmasını sağlar. Bu nedenle her oyuncu, takımdaki rolünü sahiplenmeli ve üzerine düşen görevi en iyi şekilde yapmaya özen göstermelidir.",
+  "ozet": "Takım sporlarında sorumluluk almak, ortak hedefe ulaşmak için belirlenen görevlerin hakkıyla yerine getirilmesidir. Her oyuncunun sahada bir rolü vardır; örneğin bir voleybolcuda pasörün görevi topu arkadaşına hazırlamaktır. Sorumluluk sadece kendi görevini yapmakla kalmaz, aynı zamanda arkadaşının hata yaptığı anlarda ona destek olmayı da kapsar. Takım çalışmasında sık yapılan en büyük yanlış, bireysel hırsın takımın önüne geçerek sadece kendi başarısına odaklanmaktır. Oysa takımın başarısı, her bir bireyin uyum içinde hareket etmesiyle mümkündür. Sorumluluğunun farkında olan oyuncu, hem kendisine hem de takımına değer katar.",
   "sorular": [
     {
-      "soru": "Okul voleybol takımının kaptanı olan Deniz, maç sırasında takım arkadaşı Ayşe topu kaçırdığında ona bağırmak yerine moral vermeyi seçmiştir. Deniz'in bu davranışı takımdaki sorumluluk anlayışıyla nasıl ilişkilendirilebilir?",
+      "soru": "Basketbol maçında antrenörün savunma görevi verdiği bir oyuncu, rakibini takip etmek yerine sürekli potaya atış yapmaya çalışıyorsa bu durumda neyi ihmal etmektedir?",
       "secenekler": {
-        "a": "Sadece kendi bireysel performansına odaklandığını gösterir",
-        "b": "Takım ruhunu koruma ve arkadaşını destekleme sorumluluğunu yerine getirdiğini gösterir",
-        "c": "Takımdaki diğer oyuncuların görevlerini de devralmak istediğini gösterir"
+        "a": "Kişisel antrenman başarısını",
+        "b": "Takımdaki sorumluluğunu",
+        "c": "Bireysel yeteneklerini sergilemeyi"
       },
       "dogru": "b",
       "median_time_s": 45,
-      "ipucu": "Olumlu iletişimin ve moral vermenin takım başarısındaki rolünü düşünün.",
+      "ipucu": "Takım sporlarında oyuncunun maç içindeki ana görevi nedir?",
+      "aciklama": "Oyuncu kendisine verilen savunma görevini yapmayıp kendi isteğiyle hareket ettiği için takımdaki sorumluluğunu ihmal etmektedir.",
       "id": "s08.beden.u02.k02.orta.1",
       "kaynak": "YZ taslağı (kazanım: BES.8.2.2)",
       "zorluk": "orta"
     },
     {
-      "soru": "Futbol takımında oynayan Kerem, antrenmanlarda sık sık teknik direktörün taktiksel uyarılarını dikkate almamakta ve kendi bildiği gibi oynamaktadır. Kerem'in bu tutumu takımın ortak hedefine ulaşmasını nasıl etkiler?",
+      "soru": "Bir futbol takımında her oyuncunun maç içerisindeki görev dağılımı aşağıdaki tabloya göre yapılmıştır. Buna göre, takımın hücumda başarılı olması için en kritik görev dağılımı hangisidir?",
       "secenekler": {
-        "a": "Takımın uyumunu bozarak ortak hedefe ulaşmayı zorlaştırır",
-        "b": "Takımın maç kazanma şansını her koşulda artırır",
-        "c": "Diğer oyuncuların da bireysel oynamasını teşvik ederek başarı getirir"
+        "a": "Herkesin sadece kendi bölgesinde sabit beklemesi",
+        "b": "Kalenin boş bırakılarak herkesin hücuma katılması",
+        "c": "Her oyuncunun kendi sorumluluk alanındaki görevi eksiksiz yapması"
       },
-      "dogru": "a",
-      "median_time_s": 40,
-      "ipucu": "Bireysel hareketlerin takım uyumu üzerindeki olumsuz etkilerini inceleyin.",
+      "dogru": "c",
+      "median_time_s": 50,
+      "ipucu": "Takım oyununda uyum ve görev paylaşımı başarıyı nasıl etkiler?",
+      "aciklama": "Takım sporları bir bütünlük gerektirir, bu yüzden herkesin kendi rolünü sorumluluk bilinciyle yerine getirmesi en doğru yoldur.",
+      "gorsel": {
+        "tur": "tablo",
+        "baslik": "Futbol Görev Dağılımı",
+        "basliklar": [
+          "Oyuncu Tipi",
+          "Sorumluluk Alanı"
+        ],
+        "satirlar": [
+          [
+            "Kaleci",
+            "Kale güvenliği"
+          ],
+          [
+            "Defans",
+            "Rakibi engelleme"
+          ],
+          [
+            "Orta Saha",
+            "Oyun kurma"
+          ],
+          [
+            "Forvet",
+            "Gol atma"
+          ]
+        ]
+      },
       "id": "s08.beden.u02.k02.orta.2",
       "kaynak": "YZ taslağı (kazanım: BES.8.2.2)",
       "zorluk": "orta"
     },
     {
-      "soru": "Basketbol takımında her oyuncunun sahada farklı bir görevi vardır. Oyun kurucu topu taşırken, pivot ise ribauntlar için mücadele eder. Bir pivotun kendi alanından çıkıp sürekli dış atış yapmaya çalışması neye yol açar?",
+      "soru": "Bir voleybol maçında arkadaşınız topu karşılayamadığı için sayı kaybedildiğinde, ona nasıl yaklaşmak sorumluluk sahibi bir takım oyuncusunun davranışıdır?",
       "secenekler": {
-        "a": "Takımın savunma ve hücum dengesinin bozulmasına",
-        "b": "Rakiplerin şaşırmasına ve maçın kazanılmasına",
-        "c": "Her oyuncunun kendi sorumluluğunu kusursuz yerine getirmesine"
+        "a": "Hata yaptığı için ona kızmak",
+        "b": "Oyundan çıkmasını istemek",
+        "c": "Onu cesaretlendirerek bir sonraki sayıya odaklanmasını sağlamak"
       },
-      "dogru": "a",
-      "median_time_s": 50,
-      "ipucu": "Herkesin kendi görev bölgesinde kalmasının önemini hatırlayın.",
+      "dogru": "c",
+      "median_time_s": 40,
+      "ipucu": "Takım içinde hata yapıldığında olumlu iletişim kurmak neden önemlidir?",
+      "aciklama": "Sorumluluk sahibi bir oyuncu, takım arkadaşına destek vererek onun moralini yüksek tutar ve takımın birliğini korur.",
       "id": "s08.beden.u02.k02.orta.3",
       "kaynak": "YZ taslağı (kazanım: BES.8.2.2)",
       "zorluk": "orta"
@@ -46,39 +75,96 @@
   ],
   "kolay_sorular": [
     {
-      "soru": "Aşağıdakilerden hangisi takım sporlarında sorumluluğa uygun bir davranıştır?",
+      "soru": "Takım arkadaşlarına karşı sorumluluğunu bilen bir oyuncu maç sırasında nasıl davranmalıdır?",
       "secenekler": {
-        "a": "Antrenmanlara zamanında gelmek",
-        "b": "Sadece kendi sayılarına sevinmek",
-        "c": "Arkadaşlarının pas isteklerini görmezden gelmek"
+        "a": "Sadece kendi başarısını düşünerek",
+        "b": "Takımıyla iş birliği yaparak",
+        "c": "Maçı tek başına kazanmaya çalışarak"
       },
-      "dogru": "a",
+      "dogru": "b",
       "median_time_s": 20,
-      "ipucu": "Zamanında gelmek bir görev bilincidir.",
+      "ipucu": "Takım çalışması hangi temel ilkeye dayanır?",
+      "aciklama": "Takım çalışması, yardımlaşma ve iş birliği üzerine kurulu olduğu için oyuncunun diğerleriyle uyumlu olması gerekir.",
       "id": "s08.beden.u02.k02.kolay.1",
       "kaynak": "YZ taslağı (kazanım: BES.8.2.2)",
       "zorluk": "kolay"
     },
     {
-      "soru": "Takım çalışmasında ortak amaca ulaşmak için aşağıdakilerden hangisi gereklidir?",
+      "soru": "Aşağıdakilerden hangisi bir sporcunun takım sorumluluklarından biri değildir?",
       "secenekler": {
-        "a": "Bireysel olarak hareket etmek",
-        "b": "Birlik ve uyum içinde çalışmak",
-        "c": "Diğer oyuncularla hiç konuşmamak"
+        "a": "Antrenmanlara zamanında katılmak",
+        "b": "Arkadaşlarının görevine engel olmak",
+        "c": "Kurallara uygun oynamak"
       },
       "dogru": "b",
       "median_time_s": 20,
-      "ipucu": "Birlikte başarmak için uyum şarttır.",
+      "ipucu": "Hangisi takımın başarısına zarar veren bir davranıştır?",
+      "aciklama": "Arkadaşının görevine engel olmak takım birliğini ve başarısını olumsuz etkiler, sorumlulukla bağdaşmaz.",
       "id": "s08.beden.u02.k02.kolay.2",
       "kaynak": "YZ taslağı (kazanım: BES.8.2.2)",
       "zorluk": "kolay"
     }
   ],
+  "kavram_haritasi": {
+    "dugumler": [
+      "Takım",
+      "Sorumluluk",
+      "İş Birliği",
+      "Başarı"
+    ],
+    "baglar": [
+      {
+        "kaynak": "Takım",
+        "hedef": "İş Birliği",
+        "etiket": "ile kurulur"
+      },
+      {
+        "kaynak": "İş Birliği",
+        "hedef": "Sorumluluk",
+        "etiket": "içerir"
+      },
+      {
+        "kaynak": "Sorumluluk",
+        "hedef": "Başarı",
+        "etiket": "getirir"
+      }
+    ]
+  },
+  "kartlar": [
+    {
+      "ikon": "🤝",
+      "baslik": "Birlikten Güç Doğar",
+      "metin": "Takımındaki herkesin görevine saygı duy, birlikte hareket et ve destek ol."
+    },
+    {
+      "ikon": "📋",
+      "baslik": "Görevini Sahiplen",
+      "metin": "Sahada sana verilen rolü en iyi şekilde yerine getirerek sorumluluğunu göster."
+    },
+    {
+      "ikon": "🎯",
+      "baslik": "Ortak Hedef",
+      "metin": "Bireysel hırslar yerine takımın başarısına odaklanmak gerçek sporcu davranışıdır."
+    }
+  ],
+  "sesli_anlatim": "Merhaba sporcu arkadaşım! Hiç düşündün mü, bir futbol maçında kaleci kalesini bırakıp gol atmaya gitseydi ne olurdu? Tabii ki herkes şaşkınlık yaşardı değil mi? İşte takım sporları tam olarak bu yüzden sorumluluk ister. Sen sahaya çıktığında sadece kendi becerilerini değil, takımının sana yüklediği görevi de temsil ediyorsun. Kendi görevini en iyi şekilde yaparken arkadaşlarının açığını kapatmak, sen de bir takım oyuncusu olduğunu gösterir. Sen takımında en çok hangi rolde sorumluluk almayı seviyorsun?",
+  "hatirlatici": "Rolünü unutma, takıma güç kat, sorumlulukla başarının kapısını aç.",
+  "terimler": [
+    {
+      "terim": "İş Birliği",
+      "tanim": "Ortak bir amaca ulaşmak için kişilerin yardımlaşarak çalışması."
+    },
+    {
+      "terim": "Sorumluluk",
+      "tanim": "Kişinin üzerine düşen görevleri zamanında ve eksiksiz yapma bilinci."
+    }
+  ],
+  "neden": "Takım sporlarında başarı, tek bir kişinin yeteneğinden ziyade tüm oyuncuların görevlerini uyum içinde yapmasına bağlıdır. Herkes kendi sorumluluğunu yerine getirdiğinde karmaşa önlenir ve takım bir bütün olarak hareket eder. Bu uyum hem maçın kazanılmasını sağlar hem de takım içindeki güven ortamını güçlendirir.",
   "node_id": "s08.beden.u02.k02",
   "uretim": "llm",
   "dogrulandi": false,
-  "model": "gemini-3.5-flash-lite",
-  "olusturma": "2026-12-20T01:37:04.140685+00:00",
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T03:00:27.925145+00:00",
   "ozet_kaynak": "YZ taslağı (kazanım: BES.8.2.2)",
   "video": null
 }

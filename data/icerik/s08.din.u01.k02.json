@@ -1,44 +1,65 @@
 {
-  "ozet": "Kader inancı, evrendeki her şeyin bir ölçü ve düzen içinde gerçekleştiğini ifade eden temel bir kavramdır. Bu ünitede karşımıza çıkan en önemli kavramlar arasında ecel, ömür, rızık, tevekkül, başarı ve başarısızlık yer alır. Örneğin rızık, Allah'ın canlılara verdiği her türlü nimet anlamına gelir ve çalışıp çabalayarak bu nimeti aramak insanın görevidir. Sık yapılan bir yanlış ise rızkın sadece para olarak düşünülmesi ve çalışmadan elde edilebileceğinin sanılmasıdır. Oysa insan hem elinden geleni yapmalı hem de sonucunu beklemelidir. Bu süreçte üzerimize düşeni yaptıktan sonra Allah'a güvenmek yani tevekkül etmek büyük bir huzur sağlar. Hayatın her anında bu kavramları doğru anlamak bize rehberlik eder.",
+  "ozet": "Kader, Allah'ın evrendeki her şeyi belli bir ölçü, düzen ve plan içerisinde yaratmasıdır. Kazâ ise bu planlanan şeylerin zamanı gelince gerçekleşmesidir. Örneğin, bir tohumun ağaca dönüşmesi süreci kaderdir, o ağacın bir gün meyve vermesi ise kazâdır. Sık yapılan yanlışlardan biri, insanların kendi hatalarını 'kaderim böyleymiş' diyerek dışsallaştırmasıdır. Oysa Allah bize seçme hakkı ve akıl vermiştir; yani kader, sorumluluğumuzu ortadan kaldırmaz. Kendi irademizle yaptığımız seçimler, başarı veya başarısızlığımızın temel kaynağıdır. Ölçülü ve planlı bir hayat, kader inancını doğru anlamanın anahtarıdır.",
   "sorular": [
     {
-      "soru": "Ahmet, çiftçilik yaparken tohumu toprağa eker, sulamasını zamanında yapar ve zararlı böceklere karşı ilaçlama yapar. Son olarak ellerini açıp bol ve hayırlı bir ürün için dua eder. Ahmet'in bu davranışı hangi kavramla doğrudan ilişkilidir?",
+      "soru": "Bir öğrencinin sınavına çalışması, dua etmesi ve ardından aldığı sonucu Allah'ın takdiri olarak karşılaması hangi kavramlarla açıklanır?",
       "secenekler": {
-        "a": "Tevekkül",
-        "b": "Kaza",
-        "c": "Ömür"
+        "a": "Sadece kader",
+        "b": "Tevekkül ve kader",
+        "c": "Sadece kazâ"
       },
-      "dogru": "a",
+      "dogru": "b",
       "median_time_s": 45,
-      "ipucu": "Elimizden gelen çabayı gösterdikten sonra sonucu Allah'a bırakmak hangi kavramdır?",
+      "ipucu": "Elinizden geleni yapıp sonucu beklemek hangi kavramdır?",
+      "aciklama": "Öğrenci elinden geleni yaparak tevekkül etmiş, gerçekleşen sonucu ise kader çerçevesinde kabul etmiştir.",
       "id": "s08.din.u01.k02.orta.1",
       "kaynak": "YZ taslağı (kazanım: DKAB.8.1.2)",
       "zorluk": "orta"
     },
     {
-      "soru": "Zeynep, sınavda başarılı olmak için yıl boyunca düzenli olarak ders çalışmış, test çözmüş ve anlamadığı konuları öğretmenine sormuştur. Sınav sonucunda yüksek not alarak hedefine ulaşmıştır. Zeynep'in bu süreci aşağıdaki kavramlardan hangisiyle en iyi açıklanır?",
+      "soru": "Aşağıdaki tabloda verilen durumların kader ve kazâ ile eşleşmesi hangisinde doğru yapılmıştır?",
       "secenekler": {
-        "a": "Rızkın tükenmesi",
-        "b": "Emek ve başarı",
-        "c": "Tevekkülün terki"
+        "a": "Kader: 1, Kazâ: 2",
+        "b": "Kader: 2, Kazâ: 1",
+        "c": "Her ikisi de kader"
       },
-      "dogru": "b",
-      "median_time_s": 50,
-      "ipucu": "Çalışma ve çaba göstermenin sonucunda elde edilen durum hangi kavramla ifade edilir?",
+      "dogru": "a",
+      "median_time_s": 60,
+      "ipucu": "Kader plan, kazâ ise o planın uygulanmasıdır.",
+      "aciklama": "Planlanmış bir yasa kader, somut bir olayın gerçekleşmesi kazâdır.",
+      "gorsel": {
+        "tur": "tablo",
+        "baslik": "Kader ve Kazâ Örnekleri",
+        "basliklar": [
+          "Durum",
+          "Kavram"
+        ],
+        "satirlar": [
+          [
+            "Doğa yasalarının düzeni",
+            "1"
+          ],
+          [
+            "Yağmurun bugün yağması",
+            "2"
+          ]
+        ]
+      },
       "id": "s08.din.u01.k02.orta.2",
       "kaynak": "YZ taslağı (kazanım: DKAB.8.1.2)",
       "zorluk": "orta"
     },
     {
-      "soru": "Bir trafik levhasında yazan 'Hız sınırına uyalım, sevdiklerimize güvenle ulaşalım' uyarısı, evrendeki hangi yasa türü ve kader kavramı ilişkisini hatırlatır?",
+      "soru": "Bir mühendisin binayı sağlam yapması için gereken önlemleri alıp inşaatı bitirmesi neyi gösterir?",
       "secenekler": {
-        "a": "Fiziksel yasalara uyarak tedbir almak",
-        "b": "Sadece dua edip önlem almamak",
-        "c": "Ömrün ne kadar süreceğini bilmek"
+        "a": "Sorumluluğun Allah'a ait olduğunu",
+        "b": "İrade ve çabanın önemini",
+        "c": "Sadece fiziksel yasaların yeterli olduğunu"
       },
-      "dogru": "a",
+      "dogru": "b",
       "median_time_s": 40,
-      "ipucu": "Kurallara uyarak tedbir almak hangi kavramın ilk adımıdır?",
+      "ipucu": "İnsan kendi seçimleriyle kaderini şekillendirir.",
+      "aciklama": "İnsan, özgür iradesiyle çalışıp çabalayarak kendi kaderinin inşasına katkıda bulunur.",
       "id": "s08.din.u01.k02.orta.3",
       "kaynak": "YZ taslağı (kazanım: DKAB.8.1.2)",
       "zorluk": "orta"
@@ -46,39 +67,101 @@
   ],
   "kolay_sorular": [
     {
-      "soru": "İnsanın ve tüm canlıların doğumundan ölümüne kadar geçen sürece ne denir?",
+      "soru": "Allah'ın her şeyi bir ölçüye göre planlamasına ne denir?",
       "secenekler": {
-        "a": "Ömür",
-        "b": "Rızık",
-        "c": "Tevekkül"
+        "a": "Kader",
+        "b": "Kazâ",
+        "c": "Ömür"
       },
       "dogru": "a",
       "median_time_s": 20,
-      "ipucu": "Hayatın başlangıcı ile sonu arasındaki zaman dilimidir.",
+      "ipucu": "Planlama aşaması.",
+      "aciklama": "Kader, Allah'ın evrendeki her şeyi bir plan ve ölçüye göre yaratmasıdır.",
       "id": "s08.din.u01.k02.kolay.1",
       "kaynak": "YZ taslağı (kazanım: DKAB.8.1.2)",
       "zorluk": "kolay"
     },
     {
-      "soru": "Allah'ın insanlara verdiği yiyecek, içecek ve her türlü maddi-manevi nimetin genel adı nedir?",
+      "soru": "Emeğini sarf edip sonucu Allah'a bırakmak hangi kavramdır?",
       "secenekler": {
-        "a": "Ecel",
-        "b": "Rızık",
-        "c": "Kaza"
+        "a": "Kader",
+        "b": "Tevekkül",
+        "c": "Emek"
       },
       "dogru": "b",
-      "median_time_s": 25,
-      "ipucu": "Yaşamak için tükettiğimiz her şey bu kelimeyle ifade edilir.",
+      "median_time_s": 20,
+      "ipucu": "Güvenmek ve dayanmak.",
+      "aciklama": "Tevekkül, üzerine düşen sorumlulukları yerine getirip sonucu Allah'a bırakmaktır.",
       "id": "s08.din.u01.k02.kolay.2",
       "kaynak": "YZ taslağı (kazanım: DKAB.8.1.2)",
       "zorluk": "kolay"
     }
   ],
+  "kavram_haritasi": {
+    "dugumler": [
+      "Kader",
+      "Kazâ",
+      "Tevekkül",
+      "İrade",
+      "Sorumluluk"
+    ],
+    "baglar": [
+      {
+        "kaynak": "Kader",
+        "hedef": "Kazâ",
+        "etiket": "yol açar"
+      },
+      {
+        "kaynak": "İrade",
+        "hedef": "Sorumluluk",
+        "etiket": "belirler"
+      },
+      {
+        "kaynak": "Tevekkül",
+        "hedef": "Kader",
+        "etiket": "inanmayı gerektirir"
+      }
+    ]
+  },
+  "kartlar": [
+    {
+      "ikon": "📐",
+      "baslik": "Kader (Plan)",
+      "metin": "Allah'ın evrendeki her şeyi bir ölçü ve düzen içerisinde planlamasıdır."
+    },
+    {
+      "ikon": "⏳",
+      "baslik": "Kazâ (Uygulama)",
+      "metin": "Kaderde planlanan olayların zamanı gelince gerçekleşmesidir."
+    },
+    {
+      "ikon": "🤲",
+      "baslik": "Tevekkül (Güven)",
+      "metin": "Çalışıp çabaladıktan sonra sonucu Allah'a güvenerek beklemektir."
+    }
+  ],
+  "sesli_anlatim": "Merhaba! Kaderin sadece bir 'yazı' değil, aslında büyük bir plan olduğunu hiç düşündün mü? Evrenin mükemmel işleyişini bir matematik kitabına benzetebiliriz; tüm kurallar önceden bellidir, bu kaderdir. O kuralların işleme konması ise kazâdır. Peki, sen sınavdan iyi not almak için çalışıp, sonra sonucu beklerken ne yapmış oluyorsun? Tabii ki tevekkül etmiş oluyorsun! Hayatındaki seçimlerinle bu plana nasıl katkı sağladığını fark edebiliyor musun?",
+  "hatirlatici": "Plan yap, çalış, tevekkülle sonucu bekle.",
+  "terimler": [
+    {
+      "terim": "Kader",
+      "tanim": "Allah'ın her şeyi belli bir ölçü ve düzenle programlaması."
+    },
+    {
+      "terim": "Kazâ",
+      "tanim": "Programlanan olayların zamanı gelince gerçekleşmesi."
+    },
+    {
+      "terim": "Tevekkül",
+      "tanim": "İnsanın üzerine düşeni yapıp sonucu Allah'a bırakması."
+    }
+  ],
+  "neden": "Kader inancı, insanın hayatına disiplin ve sorumluluk katar. İnsan, kendi iradesinin önemli olduğunu bildiğinde eylemlerine dikkat eder; zorluklarla karşılaştığında ise kaderin getirdiği bu durumu kabullenerek huzur bulur.",
   "node_id": "s08.din.u01.k02",
   "uretim": "llm",
   "dogrulandi": false,
-  "model": "gemini-3.5-flash-lite",
-  "olusturma": "2026-12-20T01:38:03.438538+00:00",
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T03:01:34.422676+00:00",
   "ozet_kaynak": "YZ taslağı (kazanım: DKAB.8.1.2)",
   "video": null
 }

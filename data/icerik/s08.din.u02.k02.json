@@ -1,44 +1,57 @@
 {
-  "ozet": "Sadaka kavramı, sadece maddi yardımlarla sınırlı olmayıp, insanların birbirine gösterdiği her türlü iyilik ve tebessümü kapsayan geniş bir anlam içerir. Dinimizde yardımlaşma ve dayanışma büyük bir önem taşır ve sadaka vermek için zengin olmak gerekmez. Örneğin, okulda arkadaşına ders çalışmasında yardımcı olmak veya sokaktaki bir kediye su vermek de sadaka olarak kabul edilir. Sık yapılan yanlışlardan biri, sadakanın sadece para veya mal vermekle sınırlı olduğunu düşünmektir; oysa güzel bir söz söylemek bile sadakadır. Günlük hayatımızda çevremize karşı güler yüzlü ve anlayışlı olmak, bu güzel ibadeti yerine getirmemizi sağlar. Bu davranışları alışkanlık haline getirmek toplumdaki huzur ve mutluluğu artırır.",
+  "ozet": "Sadaka, İslam dininde sadece maddi yardımları değil, Allah rızası için yapılan her türlü iyiliği ifade eden geniş kapsamlı bir kavramdır. Birine gülümsemek, yoldaki taşı kenara çekmek veya güzel bir söz söylemek sadaka sayılır. Sadaka, insanın toplumla bağını güçlendiren sevgi dolu bir köprüdür. Sadece zenginlerin yapabileceği bir görev değil, herkesin kendi imkanlarıyla hayatına katabileceği bir güzelliktir. Örneğin, arkadaşının ödevine yardımcı olmak ya da birine selam vermek en basit sadaka biçimidir. Ancak sadakayı sadece başkalarına hava atmak için yapmak veya yapılan iyiliği sürekli hatırlatarak karşıdakini incitmek, sadakanın ruhuna aykırı, hatalı bir davranıştır.",
   "sorular": [
     {
-      "soru": "Ahmet, okul çıkışında ağır çantasıyla yürümeye çalışan yaşlı komşusunu görünce hemen yanına gitmiş ve çantasını taşımıştır. Ahmet'in bu davranışı aşağıdakilerden hangisiyle en iyi açıklanır?",
+      "soru": "Ahmet, her sabah servise binerken şoföre ve arkadaşlarına 'Günaydın, iyi yolculuklar' diyor. Ahmet'in bu davranışı sadaka kapsamında değerlendirilebilir mi?",
       "secenekler": {
-        "a": "Sadece zekât ibadetiyle",
-        "b": "Sadaka kapsamında değerlendirilen güzel bir davranışla",
-        "c": "Sadece maddi yardım zorunluluğuyla"
+        "a": "Hayır, sadaka sadece para ile olur.",
+        "b": "Evet, güzel söz söylemek bir sadakadır.",
+        "c": "Hayır, çünkü bu bir nezaket kuralıdır."
       },
       "dogru": "b",
-      "median_time_s": 45,
-      "ipucu": "Yardım etmek için para vermek şart değildir.",
+      "median_time_s": 30,
+      "ipucu": "Hadis-i şeriflerde her güzel sözün sadaka olduğu belirtilir.",
+      "aciklama": "İslam'da güzel söz söylemek ve gülümsemek sadaka olarak nitelendirilir; bu yüzden Ahmet'in tavrı bir sadaka örneğidir.",
       "id": "s08.din.u02.k02.orta.1",
       "kaynak": "YZ taslağı (kazanım: DKAB.8.2.2)",
       "zorluk": "orta"
     },
     {
-      "soru": "Sinif tahtasini silen arkadasina yardim eden ve her sabah sinif arkadaslarina guler yuzle gunaydin diyen Zeynep, bu davranislariyla neyi amaclamis olabilir?",
+      "soru": "Bir grup öğrenci, okul bahçesindeki çöpleri toplayarak çevreyi temizlemiştir. Bu davranışın sadaka olarak kabul edilmesinin temel sebebi nedir?",
       "secenekler": {
-        "a": "Sadece ogretmeninden odul almayi",
-        "b": "Sadaka bilinciyle cevresine iyilik yaymayi",
-        "c": "Sinif baskanligi secimlerini kazanmayi"
+        "a": "Çevre temizliğinin zorunlu bir görev olması.",
+        "b": "İnsanlara faydalı olan her işin sadaka olması.",
+        "c": "Okul idaresinden ödül beklemeleri."
       },
       "dogru": "b",
-      "median_time_s": 40,
-      "ipucu": "Guler yuz gostermek ve yardim etmek sadaka sayilir.",
+      "median_time_s": 45,
+      "ipucu": "İnsanlığa veya çevreye yapılan hayırlı işler niyet ile ibadete dönüşür.",
+      "aciklama": "Topluma faydalı olan, temizlik gibi davranışlar sadaka kapsamına girer çünkü bu davranış başkalarının sağlığına hizmet eder.",
+      "gorsel": {
+        "tur": "adimlar",
+        "baslik": "İyilik Süreci",
+        "adimlar": [
+          "Çevreyi fark et",
+          "İyilik yapmaya karar ver",
+          "Zararlı nesneyi uzaklaştır",
+          "Huzur duymayı bekle"
+        ]
+      },
       "id": "s08.din.u02.k02.orta.2",
       "kaynak": "YZ taslağı (kazanım: DKAB.8.2.2)",
       "zorluk": "orta"
     },
     {
-      "soru": "Asagidaki durumlardan hangisi sadaka kapsaminda degerlendirilemez?",
+      "soru": "Zeynep, arkadaşının okulda unuttuğu kalem kutusunu bulup ona teslim etmiştir. Bu durum sadaka kavramıyla nasıl ilişkilendirilir?",
       "secenekler": {
-        "a": "Yoldaki tas parcasini kenara cekmek",
-        "b": "Komsusunun kapisini calip yardim istemek",
-        "c": "Arkadasinin uzuntusunu paylasip ona moral vermek"
+        "a": "Kayıp eşyayı bulmak bir sadaka türüdür.",
+        "b": "Yardımlaşma, karşılıklı bir alışveriştir.",
+        "c": "Sadece maddi değeri yüksek eşyalar sadaka olur."
       },
-      "dogru": "b",
-      "median_time_s": 50,
-      "ipucu": "Sadaka baskasina yardim etmektir, yardim istemek degil.",
+      "dogru": "a",
+      "median_time_s": 40,
+      "ipucu": "Birinin sıkıntısını gidermek veya ona destek olmak sadakadır.",
+      "aciklama": "Arkadaşına yardımcı olmak ve onun sıkıntısını gidermek, sadaka kapsamındaki olumlu davranışlar arasında yer alır.",
       "id": "s08.din.u02.k02.orta.3",
       "kaynak": "YZ taslağı (kazanım: DKAB.8.2.2)",
       "zorluk": "orta"
@@ -46,39 +59,102 @@
   ],
   "kolay_sorular": [
     {
-      "soru": "Dinimizde maddi veya manevi her turlu iyilik ve yardimlasma ne olarak adlandirilir?",
+      "soru": "Aşağıdakilerden hangisi bir sadaka davranışı değildir?",
       "secenekler": {
-        "a": "Sadaka",
-        "b": "Oruc",
-        "c": "Hac"
+        "a": "Birine gülümsemek.",
+        "b": "İnsanları rahatsız etmek.",
+        "c": "Yoldaki taşı kaldırmak."
       },
-      "dogru": "a",
+      "dogru": "b",
       "median_time_s": 20,
-      "ipucu": "Iyilestirici ve yardim edici genel bir kavramdir.",
+      "ipucu": "Sadaka iyilik içerir, zarar değil.",
+      "aciklama": "İnsanları rahatsız etmek bir iyilik değil, kötülük olduğu için sadaka olamaz.",
       "id": "s08.din.u02.k02.kolay.1",
       "kaynak": "YZ taslağı (kazanım: DKAB.8.2.2)",
       "zorluk": "kolay"
     },
     {
-      "soru": "Asagidakilerden hangisi sadaka ornegidir?",
+      "soru": "Sadaka vermek için mutlaka zengin olmak gerekir mi?",
       "secenekler": {
-        "a": "Insanlara guler yuz gostermek",
-        "b": "Kimseyle konusmamak",
-        "c": "Bencil davranmak"
+        "a": "Evet, çünkü sadaka sadece paradır.",
+        "b": "Hayır, iyilik yapan herkes sadaka sevabı alabilir.",
+        "c": "Sadece yetişkinler sadaka verebilir."
       },
-      "dogru": "a",
-      "median_time_s": 20,
-      "ipucu": "Guler yuz de bir iyiliktir.",
+      "dogru": "b",
+      "median_time_s": 25,
+      "ipucu": "Sadaka sadece maddi değil, manevi bir boyuta da sahiptir.",
+      "aciklama": "Her insan bir tebessümle veya güzel bir davranışla sadaka verebilir, bunun için zenginlik şart değildir.",
       "id": "s08.din.u02.k02.kolay.2",
       "kaynak": "YZ taslağı (kazanım: DKAB.8.2.2)",
       "zorluk": "kolay"
     }
   ],
+  "kavram_haritasi": {
+    "dugumler": [
+      "Sadaka",
+      "Maddi Yardım",
+      "Güzel Söz",
+      "Tebessüm",
+      "İyilik"
+    ],
+    "baglar": [
+      {
+        "kaynak": "Sadaka",
+        "hedef": "Maddi Yardım",
+        "etiket": "kapsar"
+      },
+      {
+        "kaynak": "Sadaka",
+        "hedef": "Güzel Söz",
+        "etiket": "kapsar"
+      },
+      {
+        "kaynak": "Sadaka",
+        "hedef": "Tebessüm",
+        "etiket": "kapsar"
+      },
+      {
+        "kaynak": "Güzel Söz",
+        "hedef": "İyilik",
+        "etiket": "örneğidir"
+      }
+    ]
+  },
+  "kartlar": [
+    {
+      "ikon": "😊",
+      "baslik": "Tebessüm Sadakadır",
+      "metin": "Birine gülümsemek, kalpleri ısıtır ve sadaka sevabı kazandırır."
+    },
+    {
+      "ikon": "🤲",
+      "baslik": "Her İyilik Sadaka",
+      "metin": "Yapılan her hayırlı iş, sadaka kapsamında değerlendirilir."
+    },
+    {
+      "ikon": "🧹",
+      "baslik": "Çevreye Yardım",
+      "metin": "Yoldaki zararlı bir şeyi kaldırmak önemli bir sadakadır."
+    }
+  ],
+  "sesli_anlatim": "Merhaba! Hiç düşündün mü, sadaka sadece para vermek mi? Aslında sadaka, kalbinden geçen iyiliğin dışarı yansımasıdır. Birine içtenlikle gülümsemek bile sadakadır, biliyor musun? Peki, sen bugün birine güzel bir söz söyleyerek gününü aydınlattın mı? İşte tüm bu küçük adımlar, senin iyilik dünyanı inşa eder.",
+  "hatirlatici": "Güzel söz, güler yüz; sadakadır özünde güz.",
+  "terimler": [
+    {
+      "terim": "Sadaka",
+      "tanim": "Allah rızası için yapılan her türlü iyilik ve yardım."
+    },
+    {
+      "terim": "Manevi Sadaka",
+      "tanim": "Para dışındaki gülümseme, yardım, selam gibi davranışlar."
+    }
+  ],
+  "neden": "İnsanlar arası bağlar, küçük iyiliklerle güçlenir ve sevgiyle büyür. İyilik paylaşıldıkça çoğalır, karşılıksız yapılan her güzel davranış ise toplumsal huzuru artırır.",
   "node_id": "s08.din.u02.k02",
   "uretim": "llm",
   "dogrulandi": false,
-  "model": "gemini-3.5-flash-lite",
-  "olusturma": "2026-12-20T01:38:21.419971+00:00",
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T03:02:26.722672+00:00",
   "ozet_kaynak": "YZ taslağı (kazanım: DKAB.8.2.2)",
   "video": null
 }

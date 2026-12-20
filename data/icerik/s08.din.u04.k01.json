@@ -1,44 +1,69 @@
 {
-  "ozet": "Kur’an-ı Kerim, insanı tanıtan ve onun evrendeki yerini açıklayan ilahi bir rehberdir. Bu temel kavram, insanın hem olumlu yönlerini yani akıl sahibi ve değer verilen bir varlık olmasını hem de aceleci ve nankör gibi zayıf yönlerini ifade eder. Örneğin, günlük hayatta zorluklar karşısında hemen pes etmek veya sabırsızlanmak Kur’an’da bahsedilen insanın aceleci tabiatına bir örnektir. Sık yapılan yanlışlardan biri, insanın sadece olumsuz yönleriyle anılması ve onun yüce değerinin göz ardı edilmesidir; oysa Kur’an insana büyük bir sorumluluk yüklemiştir.",
+  "ozet": "Kur’an-ı Kerim'de insan, hem üstün yetenekleri olan hem de sorumluluk taşıyan özel bir varlık olarak tanıtılır. İnsan, akıl ve irade sahibi olmasıyla evrendeki diğer canlılardan ayrılır ve kendi seçimlerinden sorumlu tutulur. Örneğin, ayetlerde insanın düşünebilen, şükreden ve yardımlaşan bir yapıda olması gerektiği vurgulanır. İnsanın temel görevi, evrendeki ilahi düzeni anlamak ve iyi işler yapmaktır. Ancak sık yapılan bir yanlış, insanın sadece fiziksel ihtiyaçlarına odaklanıp manevi yönünü unutması ve vaktini boş hedeflerle tüketmesidir. İnsan, sahip olduğu bu eşsiz değerin farkına vardığında hayatına anlam katar.",
   "sorular": [
     {
-      "soru": "Ahmet, fen bilgisi projesini yetiştiremediği için çok üzülmektedir ve hemen pes etmek istemektedir. Annesi ona sabırlı olmasını, çalışmaya devam ederse başaracağını söyler. Bu durum Kur’an’da anlatılan hangi insan özelliği ile ilişkilendirilebilir?",
+      "soru": "Kur’an'da insanın özelliklerinden biri de 'emaneti yüklenmesidir'. Bu ayet hangi durumu açıklar?",
       "secenekler": {
-        "a": "İnsanın aceleci ve sabırsız yaratılmış olması",
-        "b": "İnsanın meleklerden üstün bir varlık olması",
-        "c": "İnsanın sadece fiziksel özellikleriyle değerlendirilmesi"
+        "a": "İnsanın diğer canlılardan üstün tutulması",
+        "b": "İnsanın özgür iradesiyle sorumluluk alması",
+        "c": "Sadece fiziksel gücün önemsenmesi"
       },
-      "dogru": "a",
+      "dogru": "b",
       "median_time_s": 45,
-      "ipucu": "Metinde Ahmet'in hemen pes etmek istemesi hangi zayıf yönü gösterir?",
+      "ipucu": "Emanet kelimesi burada bir yükümlülük yani görev olarak kullanılmıştır.",
+      "aciklama": "İnsanın emaneti üstlenmesi, onun kendi seçimlerinden sorumlu tutulan iradeli bir varlık olduğunu gösterir.",
       "id": "s08.din.u04.k01.orta.1",
       "kaynak": "YZ taslağı (kazanım: DKAB.8.4.1)",
       "zorluk": "orta"
     },
     {
-      "soru": "Bir okul projesinde Zeynep, çevreyi korumak için arkadaşlarıyla birlikte ağaç dikme kampanyası başlatmıştır. Kur’an-ı Kerim’e göre insanın doğaya ve evrene karşı sorumluluk taşıyan bir halife olması bu durumu açıklar. Buna göre Zeynep'in davranışı Kur'an'daki hangi insan özelliğine vurgu yapar?",
+      "soru": "Bir öğrenci aşağıdaki tabloyu inceleyerek Kur'an'daki insan özelliklerini eşleştirmiştir. Hangi satırda hata yapmıştır?",
       "secenekler": {
-        "a": "İnsanın sadece kendi çıkarlarını düşünmesine",
-        "b": "İnsanın akıl sahibi ve sorumluluk üstlenen bir varlık olmasına",
-        "c": "İnsanın her zaman hata yapan bir yapıda olmasına"
+        "a": "İnsan - Akıl sahibi olması - Düşünmesi",
+        "b": "İnsan - İrade sahibi olması - Seçim yapabilmesi",
+        "c": "İnsan - Emaneti taşıması - Hiçbir sorumluluk almaması"
       },
-      "dogru": "b",
+      "dogru": "c",
       "median_time_s": 50,
-      "ipucu": "Zeynep'in çevre için sorumluluk alması hangi özelliği gösterir?",
+      "ipucu": "Sorumluluk ve emanet kavramlarını tekrar düşün.",
+      "aciklama": "Kur'an'a göre emaneti taşıyan insanın en temel özelliği sorumluluk sahibi olmasıdır; bu yüzden c seçeneği yanlıştır.",
+      "gorsel": {
+        "tur": "tablo",
+        "baslik": "İnsanın Temel Özellikleri",
+        "basliklar": [
+          "Özellik",
+          "Açıklama"
+        ],
+        "satirlar": [
+          [
+            "Akıl",
+            "Düşünme yeteneği"
+          ],
+          [
+            "İrade",
+            "Tercih etme gücü"
+          ],
+          [
+            "Emanet",
+            "Sorumluluk üstlenme"
+          ]
+        ]
+      },
       "id": "s08.din.u04.k01.orta.2",
       "kaynak": "YZ taslağı (kazanım: DKAB.8.4.1)",
       "zorluk": "orta"
     },
     {
-      "soru": "Kerem, sınavda düşük not aldığında 'Ben zaten hiçbir şey beceremiyorum.' diyerek çalışmayı bırakmaktadır. Ayet meallerine göre insanın zorluklar karşısında umutsuzluğa kapılması onun zayıf yönlerinden biridir. Kerem'in bu tutumu aşağıdaki ayet temalarından hangisiyle en çok uyuşur?",
+      "soru": "Ayetlerde insanın 'aceleci' ve 'nankör' olduğu durumlar geçmektedir. Bu durum insanın hangi yönüyle ilgilidir?",
       "secenekler": {
-        "a": "İnsanın sıkıntı anında aceleci ve ümitsiz olması",
-        "b": "İnsanın her zaman başarılı olması",
-        "c": "İnsanın hiç hata yapmayan bir varlık olması"
+        "a": "İnsanın manevi olgunluğa ulaşma süreci",
+        "b": "İnsanın yaratılışındaki zayıf ve nefsani yönleri",
+        "c": "İnsanın evrendeki tüm olaylara hükmetmesi"
       },
-      "dogru": "a",
+      "dogru": "b",
       "median_time_s": 40,
-      "ipucu": "Umutsuzluğa kapılmak hangi olumsuz özelliği çağrıştırır?",
+      "ipucu": "İnsanın mükemmel olmadığı ve eğitilmesi gereken taraflarını düşün.",
+      "aciklama": "Bu ifadeler, insanın sürekli kendini geliştirmesi gerektiğini hatırlatan yaratılışındaki zayıf noktaları işaret eder.",
       "id": "s08.din.u04.k01.orta.3",
       "kaynak": "YZ taslağı (kazanım: DKAB.8.4.1)",
       "zorluk": "orta"
@@ -46,39 +71,102 @@
   ],
   "kolay_sorular": [
     {
-      "soru": "Kur’an-ı Kerim’de insanın sahip olduğu özellikleri öğrenmek için hangi kaynaklara başvurulur?",
+      "soru": "Kur’an-ı Kerim'de insanın en önemli ayırt edici özelliği aşağıdakilerden hangisidir?",
       "secenekler": {
-        "a": "Matematik formüllerine",
-        "b": "Ayet meallerine",
-        "c": "Coğrafya haritalarına"
+        "a": "Akıl ve irade sahibi olması",
+        "b": "Sadece bedensel olarak güçlü olması",
+        "c": "Hiç hata yapmaması"
       },
-      "dogru": "b",
+      "dogru": "a",
       "median_time_s": 20,
-      "ipucu": "Kazanımda geçen anahtar kelimeye dikkat et.",
+      "ipucu": "Karar verme yeteneğine ne denir?",
+      "aciklama": "Akıl ve irade, insanı diğer canlılardan ayıran en temel ilahi lütuflardır.",
       "id": "s08.din.u04.k01.kolay.1",
       "kaynak": "YZ taslağı (kazanım: DKAB.8.4.1)",
       "zorluk": "kolay"
     },
     {
-      "soru": "Aşağıdakilerden hangisi Kur’an’da anlatılan insanın özelliklerinden biri değildir?",
+      "soru": "İnsan, aşağıdakilerden hangisi sayesinde iyi ve kötüyü birbirinden ayırt edebilir?",
       "secenekler": {
-        "a": "Akıl sahibi olması",
-        "b": "Sorumluluk üstlenmesi",
-        "c": "Kanatları olup uçabilmesi"
+        "a": "Sadece fiziksel gücü",
+        "b": "Akıl ve vicdanı",
+        "c": "Sadece dünya malı"
       },
-      "dogru": "c",
-      "median_time_s": 25,
-      "ipucu": "İnsanların fiziksel yeteneklerini düşün.",
+      "dogru": "b",
+      "median_time_s": 20,
+      "ipucu": "Doğruyu yanlıştan ayıran içsel mekanizmamız nedir?",
+      "aciklama": "Akıl ve vicdan, insanın ahlaki değerlerini belirlemesinde ona yol gösteren temel unsurlardır.",
       "id": "s08.din.u04.k01.kolay.2",
       "kaynak": "YZ taslağı (kazanım: DKAB.8.4.1)",
       "zorluk": "kolay"
     }
   ],
+  "kavram_haritasi": {
+    "dugumler": [
+      "İnsan",
+      "Akıl",
+      "İrade",
+      "Sorumluluk",
+      "Emanet"
+    ],
+    "baglar": [
+      {
+        "kaynak": "İnsan",
+        "hedef": "Akıl",
+        "etiket": "sahiptir"
+      },
+      {
+        "kaynak": "İnsan",
+        "hedef": "İrade",
+        "etiket": "sahiptir"
+      },
+      {
+        "kaynak": "Akıl",
+        "hedef": "Sorumluluk",
+        "etiket": "doğurur"
+      },
+      {
+        "kaynak": "İnsan",
+        "hedef": "Emanet",
+        "etiket": "yüklenmiştir"
+      }
+    ]
+  },
+  "kartlar": [
+    {
+      "ikon": "🧠",
+      "baslik": "Akıl Nimeti",
+      "metin": "Düşünmemizi, doğru ile yanlışı birbirinden ayırmamızı sağlayan en büyük ilahi hediyedir."
+    },
+    {
+      "ikon": "⚖️",
+      "baslik": "Özgür İrade",
+      "metin": "Kendi tercihlerimizi yapabilme ve bu seçimlerin sonuçlarını üstlenebilme gücümüzdür."
+    },
+    {
+      "ikon": "🤲",
+      "baslik": "İlahi Emanet",
+      "metin": "Yeryüzünü imar etme ve dünyada adaletli olma görevini temsil eden sorumluluktur."
+    }
+  ],
+  "sesli_anlatim": "Merhaba! Hiç düşündün mü, seni diğer canlılardan ayıran en büyük fark nedir? Kur’an-ı Kerim’de insan, eşsiz özelliklerle donatılmış bir varlık olarak anlatılır. Akıl ve irade sahibi olman, seni dünyadaki kararlarında özgür kılar. Sence sahip olduğun bu akıl, sana hayatta nasıl bir sorumluluk yüklüyor? İşte sen, bu sorumluluğu taşıyabilen ve hayatına anlam katabilen özel bir insansın.",
+  "hatirlatici": "Akıl varsa irade var, insan için emanet var.",
+  "terimler": [
+    {
+      "terim": "İrade",
+      "tanim": "İnsanın tercihlerini belirleme ve karar verme yeteneği."
+    },
+    {
+      "terim": "Emanet",
+      "tanim": "İnsanın dünyada üstlendiği ahlaki ve ilahi sorumlulukların bütünü."
+    }
+  ],
+  "neden": "İnsanın yaratılış özellikleri, onun dünyadaki davranışlarının temelini oluşturur. Akıl ve irade sahibi olduğu için insan seçim yapar, bu seçimlerin bir sonucu olarak da yaptıklarından sorumlu tutulur. Bu neden-sonuç döngüsü, hayatın bir anlam ve amaç taşımasını sağlar.",
   "node_id": "s08.din.u04.k01",
   "uretim": "llm",
   "dogrulandi": false,
-  "model": "gemini-3.5-flash-lite",
-  "olusturma": "2026-12-20T01:39:03.378756+00:00",
+  "model": "gemini-3-flash-preview",
+  "olusturma": "2026-12-20T03:06:48.924962+00:00",
   "ozet_kaynak": "YZ taslağı (kazanım: DKAB.8.4.1)",
   "video": null
 }

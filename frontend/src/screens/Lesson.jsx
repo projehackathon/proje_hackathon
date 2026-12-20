@@ -9,6 +9,7 @@ import LabRunner from '../labs/LabRunner.jsx'
 import { getLab, getLabMeta, labForTopic } from '../labs/index.js'
 import { subjectVars } from '../theme/subjects.js'
 import SupportChoice from '../components/SupportChoice.jsx'
+import { CardGrid, ConceptMap, QuestionVisual, TermList } from '../components/channels.jsx'
 import { useAuth } from '../auth/useAuth.js'
 import { speak, stopAll } from '../pretest/audio/audioEngine.js'
 import { pretestService } from '../services/pretestService.js'
@@ -51,15 +52,16 @@ function buildItems(rec, content, matchedLabMeta = null, dominant = null) {
   if (matchedLabMeta && getLab(matchedLabMeta.id) && !items.some((x) => x.type === 'lab')) {
     items.push({ type: 'lab', labId: matchedLabMeta.id, labMeta: matchedLabMeta })
   }
-  // Görsel öğrenme yolu: deney varsa en başa (önce gör, sonra oku). Geri adım paketinin sırası korunur.
+  // Görsel öğrenme yolu: deney, özetin (kavram haritası) hemen ardından gelir: önce gör, sonra dene, sonra soru.
   if (dominant === 'visual' && !rec.backstep) {
     const i = items.findIndex((x) => x.type === 'lab')
-    if (i > 0) items.unshift(...items.splice(i, 1))
+    const at = items.findIndex((x) => x.type !== 'soru' && x.type !== 'kolay_soru' && x.type !== 'lab') + 1
+    if (i > at) items.splice(at, 0, ...items.splice(i, 1))
   }
   return items
 }
 
-function SummaryCard({ type, content, nodeId, onDerived, onNext, onReward, autoSpeak = false }) {
+function SummaryCard({ type, content, nodeId, onDerived, onNext, onReward, autoSpeak = false, mode = 'verbal' }) {
   const [speaking, setSpeaking] = useState(false)
   const t0 = useRef(0)
   const done = useRef(false)
@@ -76,19 +78,20 @@ function SummaryCard({ type, content, nodeId, onDerived, onNext, onReward, autoS
     }
   }, [nodeId, type, words, onDerived])
 
+  const spoken = (mode === 'audio' && content.sesli_anlatim) || content.ozet || ''
   useEffect(() => {
-    if (!autoSpeak || !content.ozet) return undefined
+    if (!autoSpeak || !spoken) return undefined
     const t = setTimeout(() => {
       setSpeaking(true)
-      speak(content.ozet).then(() => setSpeaking(false))
+      speak(spoken).then(() => setSpeaking(false))
     }, 400)
     return () => { clearTimeout(t); stopAll() }
-  }, [autoSpeak, content.ozet])
+  }, [autoSpeak, spoken])
 
   function toggleSpeak() {
     if (speaking) { stopAll(); setSpeaking(false); return }
     setSpeaking(true)
-    speak(content.ozet ?? '').then(() => setSpeaking(false))
+    speak(spoken).then(() => setSpeaking(false))
   }
 
   async function finish() {
@@ -113,12 +116,37 @@ function SummaryCard({ type, content, nodeId, onDerived, onNext, onReward, autoS
       {type !== 'ozet' && type !== 'video' && (
         <p className="muted small">Bu içerik türü özet kartı olarak sunuluyor.</p>
       )}
-      <p className="ozet">{content.ozet}</p>
+      {mode === 'visual' && content.kavram_haritasi ? (
+        <>
+          <ConceptMap map={content.kavram_haritasi} />
+          <CardGrid cards={content.kartlar} />
+          <details className="ch-more"><summary>Metin olarak oku</summary><p className="ozet">{content.ozet}</p></details>
+        </>
+      ) : mode === 'audio' && content.sesli_anlatim ? (
+        <>
+          <div className="ch-listen">
+            <button className="primary big" onClick={toggleSpeak} aria-pressed={speaking}>
+              {speaking ? '⏹ Durdur' : '🎧 Anlatımı dinle'}
+            </button>
+            <span className="muted small">{speaking ? 'Dinliyorsun…' : 'Konuyu sesli anlatımla dinle.'}</span>
+          </div>
+          {content.hatirlatici && <p className="ch-mnemonic">🎵 {content.hatirlatici}</p>}
+          <details className="ch-more"><summary>Anlatımın yazılı hâli</summary><p className="ozet">{content.sesli_anlatim}</p></details>
+        </>
+      ) : (
+        <>
+          <p className="ozet">{content.ozet}</p>
+          {content.neden && <div className="ch-why"><strong>Neden böyle?</strong><p>{content.neden}</p></div>}
+          <TermList terms={content.terimler} />
+        </>
+      )}
       {content.ozet_kaynak && <p className="muted small">Kaynak: {content.ozet_kaynak}</p>}
       <div className="toolbar">
-        <button className="ghost" onClick={toggleSpeak} aria-pressed={speaking}>
-          {speaking ? '⏹ Sesi durdur' : '🔊 Sesli dinle'}
-        </button>
+        {mode !== 'audio' && (
+          <button className="ghost" onClick={toggleSpeak} aria-pressed={speaking}>
+            {speaking ? '⏹ Sesi durdur' : '🔊 Sesli dinle'}
+          </button>
+        )}
         <button className="primary big" onClick={finish}>
           Okudum, Devam Et <ArrowRight size={17} />
         </button>
@@ -127,7 +155,8 @@ function SummaryCard({ type, content, nodeId, onDerived, onNext, onReward, autoS
   )
 }
 
-function QuestionCard({ q, nodeId, onDerived, onNext, onReward, onSparkle }) {
+function QuestionCard({ q, nodeId, onDerived, onNext, onReward, onSparkle, mode = 'verbal' }) {
+  const showVisual = mode === 'visual' && !!q.gorsel
   const t0 = useRef(0)
   const [chosen, setChosen] = useState(null)
   const [hint, setHint] = useState(false)
@@ -135,6 +164,17 @@ function QuestionCard({ q, nodeId, onDerived, onNext, onReward, onSparkle }) {
   useEffect(() => {
     t0.current = performance.now()
   }, [q.id])
+
+  // İşitsel yol: soru ve seçenekler otomatik okunur.
+  const readAloud = useCallback(() => {
+    const opts = Object.entries(q.secenekler).map(([k, v]) => `${k.toUpperCase()}: ${v}`).join('. ')
+    speak(`${q.soru}. ${opts}`)
+  }, [q])
+  useEffect(() => {
+    if (mode !== 'audio') return undefined
+    const t = setTimeout(readAloud, 300)
+    return () => { clearTimeout(t); stopAll() }
+  }, [mode, readAloud])
 
   async function answer(k) {
     if (chosen) return
@@ -154,7 +194,7 @@ function QuestionCard({ q, nodeId, onDerived, onNext, onReward, onSparkle }) {
           question_id: q.id,
           correct: isRight,
           time_s,
-          presentation: 'verbal',
+          presentation: showVisual ? 'visual' : 'verbal',
         }),
       )
     } catch (e) {
@@ -175,6 +215,10 @@ function QuestionCard({ q, nodeId, onDerived, onNext, onReward, onSparkle }) {
   return (
     <div className="stack-sm">
       <p className="soru">{q.soru}</p>
+      {showVisual && <QuestionVisual v={q.gorsel} />}
+      {mode === 'audio' && (
+        <button className="ghost compact-btn" onClick={readAloud}>🔊 Soruyu tekrar dinle</button>
+      )}
       <div className="options">
         {Object.entries(q.secenekler).map(([k, v]) => {
           const isPicked = chosen === k
@@ -213,6 +257,12 @@ function QuestionCard({ q, nodeId, onDerived, onNext, onReward, onSparkle }) {
               <span>Bu sefer olmadı. Doğru cevap: <b>{q.secenekler[q.dogru]}</b></span>
             )}
           </div>
+          {q.aciklama && (
+            <div className="ch-why">
+              <strong>{mode === 'verbal' ? 'Neden bu cevap?' : 'Açıklama'}</strong>
+              <p>{q.aciklama}</p>
+            </div>
+          )}
           <div className="toolbar">
             <button className="primary big" onClick={onNext}>
               Sıradaki Adım <ArrowRight size={17} />
@@ -225,6 +275,7 @@ function QuestionCard({ q, nodeId, onDerived, onNext, onReward, onSparkle }) {
 }
 
 function RecPlayer({ rec, dersId, onDerived, onFinished, onLoaded, onReward, dominant = null }) {
+  const mode = dominant === 'visual' || dominant === 'audio' ? dominant : 'verbal'
   const [content, setContent] = useState(null)
   const [waiting, setWaiting] = useState(0)
   const [error, setError] = useState(null)
@@ -302,6 +353,7 @@ function RecPlayer({ rec, dersId, onDerived, onFinished, onLoaded, onReward, dom
           onNext={next}
           onReward={onReward}
           onSparkle={() => setBurst((b) => b + 1)}
+          mode={mode}
         />
       ) : item.type === 'lab' ? (
         <LabRunner
@@ -312,7 +364,6 @@ function RecPlayer({ rec, dersId, onDerived, onFinished, onLoaded, onReward, dom
           onDerived={onDerived}
           onDone={next}
           onReward={onReward}
-          autoSpeak={dominant === 'audio'}
         />
       ) : (
         <SummaryCard
@@ -323,6 +374,8 @@ function RecPlayer({ rec, dersId, onDerived, onFinished, onLoaded, onReward, dom
           onDerived={onDerived}
           onNext={next}
           onReward={onReward}
+          autoSpeak={mode === 'audio'}
+          mode={mode}
         />
       )}
     </div>
@@ -338,11 +391,14 @@ function EndOfItems({ onFinished }) {
 
 export default function Lesson({ session, start, xp = 0, streak = 0, onReward, onBack }) {
   const { account } = useAuth()
-  const [dominant] = useState(() => (account ? pretestService.latest(account.id)?.dominant ?? null : null))
-  const path = dominant ? PATHS[dominant] : null
   const [rec, setRec] = useState(() => start.rec ?? { node_id: start.node_id, package: null, backstep: false })
   const [loadedName, setLoadedName] = useState(null)
   const [playKey, setPlayKey] = useState(0)
+  const tested = account ? pretestService.latest(account.id)?.dominant ?? null : null
+  // Sunum için elle değiştirilebilir; varsayılan Öğrenme Profili testinin sonucu.
+  const [dominant, setDominant] = useState(() => sessionStorage.getItem('mg.lessonPath') || tested)
+  const choosePath = (v) => { sessionStorage.setItem('mg.lessonPath', v); setDominant(v); setPlayKey((k) => k + 1) }
+  const path = dominant ? PATHS[dominant] : null
   const [finished, setFinished] = useState(false)
   const [risk, setRisk] = useState(null)
   const [nextRec, setNextRec] = useState(null)
@@ -404,11 +460,15 @@ export default function Lesson({ session, start, xp = 0, streak = 0, onReward, o
             {rec.reason && <small className="muted">{rec.reason}</small>}
           </div>
           {rec.backstep && <span className="pill durum-ornek">Önkoşul Tekrarı</span>}
-          {path ? (
-            <span className="pill" title={`Öğrenme Profili testine göre: ${path.how}`}>Senin için: {path.label}</span>
-          ) : (
-            <span className="pill muted" title="Öğrenme Profili testini çözersen ders sırası sana göre ayarlanır">Kişisel yol için Öğrenme Profili testini çöz</span>
-          )}
+          <label className="path-pick" title={path ? path.how : 'Öğrenme Profili testini çözersen yol sana göre seçilir'}>
+            <span>Öğrenme yolu{tested && dominant === tested ? ' (testine göre)' : ''}:</span>
+            <select value={dominant ?? 'dengeli'} onChange={(e) => choosePath(e.target.value)} aria-label="Öğrenme yolu">
+              <option value="visual">Görsel</option>
+              <option value="audio">İşitsel</option>
+              <option value="verbal">Sözel</option>
+              <option value="dengeli">Dengeli</option>
+            </select>
+          </label>
           <span className="spacer" />
           <span className="lesson-meta-compact tabular-nums" title="Oturum XP ve seri">
             <StreakBar xp={xp} streak={streak} compact />

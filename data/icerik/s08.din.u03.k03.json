@@ -1,44 +1,78 @@
 {
-  "ozet": "Asr suresi Kur'an-ı Kerim'in kısa ve anlamlı surelerinden biridir ve insanın zamanı nasıl değerlendirmesi gerektiğini açıklar. Bu surede Yüce Allah zaman üzerine yemin ederek insanların büyük bir hüsranda (zararda) olduğunu belirtir, ancak iman eden, salih amel işleyen, birbirine hakkı ve sabrı tavsiye edenler bu zararın dışındadır. Temel kavram olarak 'salih amel', Allah'ın rızasına uygun olan her türlü faydalı işi yapmak demektir. Örneğin, okulda derslere zamanında çalışmak ve arkadaşlarımıza iyi davranmak salih bir amel örneğidir. Sık yapılan bir yanlış ise bu surenin sadece ezberlenmesi gereken bir metin olduğunu düşünmek, anlamını hayatımıza uygulamamaktır. Oysa Asr suresi, her anımızı iyilik yaparak ve doğru yolda yürüyerek değerlendirmemiz gerektiğini hatırlatan bir yaşam rehberidir.",
+  "ozet": "Asr suresi, Kur'an-ı Kerim'in en kısa ama anlam bakımından en kapsamlı surelerinden biridir. Bu sure, insan hayatının sermayesi olan zamanın değerini ve ebedi kurtuluşun yollarını açıklar. Temel kavramı, insanın ancak dört özelliğe sahip olduğunda 'ziyan' içinde olmaktan kurtulacağıdır. Örneğin, vaktini boşa harcamayan, dürüst davranan ve arkadaşına zor zamanlarda metanetli olmayı öneren bir genç Asr suresini hayatına yansıtmış olur. Sık yapılan bir yanlış, kurtuluşun sadece iman etmekle yeterli olacağını sanmaktır; oysa sure salih amel işlemeyi ve toplumsal sorumluluğu da şart koşar. Zamanın bir nehir gibi akıp gittiğini ve telafisinin olmadığını hatırlatır. Bu sureye göre gerçek başarı, bireysel dindarlığı sosyal ahlakla birleştirmekten geçer.",
   "sorular": [
     {
-      "soru": "Ahmet, hafta sonu tatilinde oyun oynamakla ders çalışmak arasında kalmıştır. Annesinin 'Zamanını iyi değerlendirmelisin, Asr suresi bize bunu öğretir' sözü üzerine Ahmet, önce ödevlerini bitirmiş, ardından arkadaşlarıyla yardımlaşarak bir kitap kampanyasına katılmıştır. Ahmet'in bu davranışı Asr suresindeki hangi kavramla en doğrudan ilişkilidir?",
+      "soru": "Kerem, arkadaşı yalan söylediğinde onu uyarır ve doğrunun her zaman kazanacağını söyler. Bir haksızlığa uğradıklarında ise birbirlerine pes etmemeleri gerektiğini hatırlatırlar. Bu durum Asr suresindeki hangi iki ilkeyle doğrudan ilişkilidir?",
       "secenekler": {
-        "a": "İhlas",
-        "b": "Salih amel",
-        "c": "Tvekkül"
+        "a": "İman ve Salih amel",
+        "b": "Hakkı tavsiye ve Sabrı tavsiye",
+        "c": "Zamanın değeri ve İman"
       },
       "dogru": "b",
       "median_time_s": 45,
-      "ipucu": "Faydalı ve güzel işler yapma kavramını düşün.",
+      "ipucu": "Surede toplumsal yardımlaşma vurgulanan son iki kısma odaklan.",
+      "aciklama": "Kerem'in doğruyu söylemesi hakkı tavsiye, pes etmemeyi hatırlatması ise sabrı tavsiye kapsamında değerlendirilir.",
+      "gorsel": {
+        "tur": "adimlar",
+        "baslik": "Kurtuluşun Aşamaları",
+        "adimlar": [
+          "Kalben inanmak (İman)",
+          "Güzel işler yapmak (Salih Amel)",
+          "Doğruyu yaymak (Hakkı Tavsiye)",
+          "Zorluklara direnmek (Sabrı Tavsiye)"
+        ]
+      },
       "id": "s08.din.u03.k03.orta.1",
       "kaynak": "YZ taslağı (kazanım: DKAB.8.3.3)",
       "zorluk": "orta"
     },
     {
-      "soru": "Bir grup arkadaş okul kütüphanesinde çalışırken bazı öğrencilerin vakitlerini boş sohbetlerle geçirdiğini görürler. Onları kibarca uyararak birlikte ders çalışmaya davet ederler. Bu öğrencilerin davranışı Asr suresindeki hangi ilkeyi uyguladıklarını gösterir?",
+      "soru": "Tabloda Asr suresine göre insanların durumu ve bu durumdan kurtulma şartları verilmiştir. Buna göre boş bırakılan yere aşağıdakilerden hangisi getirilmelidir?",
       "secenekler": {
-        "a": "Hakkı ve sabrı tavsiye etmek",
-        "b": "Sadece ibadet etmek",
-        "c": "Yalnızca zekat vermek"
+        "a": "Haksızlıklara karşı sessiz kalmak",
+        "b": "Sadece kendi ibadetine odaklanmak",
+        "c": "Birbirlerine sabırlı olmayı önermek"
       },
-      "dogru": "a",
-      "median_time_s": 40,
-      "ipucu": "Arkadaşlarına doğru olanı hatırlatmak hangi ifadedir?",
+      "dogru": "c",
+      "median_time_s": 50,
+      "ipucu": "Surenin son kelimelerini hatırla.",
+      "aciklama": "Asr suresinin sonunda kurtuluş için hakkın yanında sabrın da tavsiye edilmesi gerektiği açıkça belirtilir.",
+      "gorsel": {
+        "tur": "tablo",
+        "baslik": "Asr Suresi Analiz Tablosu",
+        "basliklar": [
+          "Genel Durum",
+          "Kurtuluş Şartı 1",
+          "Kurtuluş Şartı 2"
+        ],
+        "satirlar": [
+          [
+            "İnsan ziyandadır",
+            "İman etmek",
+            "Salih amel işlemek"
+          ],
+          [
+            "Kurtuluş yolu",
+            "Hakkı tavsiye etmek",
+            "?"
+          ]
+        ]
+      },
       "id": "s08.din.u03.k03.orta.2",
       "kaynak": "YZ taslağı (kazanım: DKAB.8.3.3)",
       "zorluk": "orta"
     },
     {
-      "soru": "Asr suresinin ana fikrini benimseyen bir öğrencinin aşağıdakilerden hangisini yapması beklenmez?",
+      "soru": "Sahabeden iki kişi karşılaştıklarında, birbirlerine Asr suresini okumadan ayrılmazlardı. Bu geleneğin temel amacı aşağıdakilerden hangisi olabilir?",
       "secenekler": {
-        "a": "Zamanını planlı ve faydalı işlerle geçirmek",
-        "b": "Zorluklar karşısında hemen pes etmek",
-        "c": "Çevresindeki insanlara iyilikte öncülük etmek"
+        "a": "Zamanın geçtiğini birbirlerine ispatlamak",
+        "b": "Birbirlerine hayatın amacını ve sorumluluklarını hatırlatmak",
+        "c": "Arapça telaffuzlarını geliştirmek"
       },
       "dogru": "b",
-      "median_time_s": 35,
-      "ipucu": "Surede sabırlı olmak özellikle vurgulanır.",
+      "median_time_s": 40,
+      "ipucu": "Surenin içeriğindeki temel öğütleri düşün.",
+      "aciklama": "Asr suresi hayatın özetidir; bu yüzden Müslümanlar birbirlerine temel görevlerini hatırlatmak için bu sureyi okurlardı.",
       "id": "s08.din.u03.k03.orta.3",
       "kaynak": "YZ taslağı (kazanım: DKAB.8.3.3)",
       "zorluk": "orta"
@@ -46,39 +80,121 @@
   ],
   "kolay_sorular": [
     {
-      "soru": "Asr suresinde Yüce Allah ne üzerine yemin etmektedir?",
+      "soru": "Asr suresinin başında neyin üzerine yemin edilerek onun önemi vurgulanmıştır?",
       "secenekler": {
-        "a": "Zaman (Asr)",
-        "b": "Güneş",
-        "c": "Dağlar"
+        "a": "Güneş",
+        "b": "Zaman",
+        "c": "Şehir"
       },
-      "dogru": "a",
-      "median_time_s": 20,
-      "ipucu": "Surenin adı aynı zamanda bu kavramdan gelir.",
+      "dogru": "b",
+      "median_time_s": 25,
+      "ipucu": "Surenin isminin anlamını düşün.",
+      "aciklama": "Asr kelimesi zaman, çağ ve ikindi vakti gibi anlamlara gelir; sure zaman üzerine yeminle başlar.",
       "id": "s08.din.u03.k03.kolay.1",
       "kaynak": "YZ taslağı (kazanım: DKAB.8.3.3)",
       "zorluk": "kolay"
     },
     {
-      "soru": "Asr suresine göre hüsrandan (zarardan) kurtulacak olanlar arasında aşağıdakilerden hangisi yer almaz?",
+      "soru": "Aşağıdakilerden hangisi Asr suresinde belirtilen kurtuluş şartlarından biri değildir?",
       "secenekler": {
-        "a": "İman edenler",
-        "b": "Salih amel işleyenler",
-        "c": "Sürekli uyuyanlar"
+        "a": "Zengin olmak",
+        "b": "Salih amel işlemek",
+        "c": "İman etmek"
       },
-      "dogru": "c",
+      "dogru": "a",
       "median_time_s": 20,
-      "ipucu": "Sure tembelliği değil, çalışmayı ve iyiliği över.",
+      "ipucu": "Surede maddi kazançtan mı yoksa ahlaki kazançtan mı bahsediliyor?",
+      "aciklama": "Asr suresinde kurtuluş için maddi bir şart (zenginlik) değil, manevi ve ahlaki şartlar sıralanır.",
       "id": "s08.din.u03.k03.kolay.2",
       "kaynak": "YZ taslağı (kazanım: DKAB.8.3.3)",
       "zorluk": "kolay"
     }
   ],
+  "kavram_haritasi": {
+    "dugumler": [
+      "Asr Suresi",
+      "İman",
+      "Salih Amel",
+      "Hakkı Tavsiye",
+      "Sabrı Tavsiye",
+      "Kurtuluş"
+    ],
+    "baglar": [
+      {
+        "kaynak": "Asr Suresi",
+        "hedef": "İman",
+        "etiket": "ilk şartı"
+      },
+      {
+        "kaynak": "Asr Suresi",
+        "hedef": "Salih Amel",
+        "etiket": "öğütler"
+      },
+      {
+        "kaynak": "Asr Suresi",
+        "hedef": "Hakkı Tavsiye",
+        "etiket": "emreder"
+      },
+      {
+        "kaynak": "Asr Suresi",
+        "hedef": "Sabrı Tavsiye",
+        "etiket": "vurgular"
+      },
+      {
+        "kaynak": "İman",
+        "hedef": "Kurtuluş",
+        "etiket": "ulaştırır"
+      }
+    ]
+  },
+  "kartlar": [
+    {
+      "ikon": "⏳",
+      "baslik": "Kıymetli Zaman",
+      "metin": "Zaman hızla akıp giderken onu hayırlı işlerle değerlendirmelisin."
+    },
+    {
+      "ikon": "✨",
+      "baslik": "Salih Amel",
+      "metin": "Allah rızası için yapılan her güzel iş dünyanı ve ahiretini güzelleştirir."
+    },
+    {
+      "ikon": "📢",
+      "baslik": "Hakikat Yolcusu",
+      "metin": "Sadece doğru yaşamak yetmez, başkalarına da doğruyu tavsiye etmelisin."
+    },
+    {
+      "ikon": "⛰️",
+      "baslik": "Sabır Gücü",
+      "metin": "Zorluklara karşı dirençli olmalı ve arkadaşlarına sabrı aşılamalısın."
+    }
+  ],
+  "sesli_anlatim": "Merhaba! Asr suresinin neden bu kadar önemli olduğunu hiç düşündün mü? Sadece üç ayet ama tüm hayatın sırrı orada gizli. Sureye 'Asr' yani 'Zaman' üzerine yemin edilerek başlanıyor. Neden biliyor musun? Çünkü zaman, geri dönüşü olmayan en değerli sermayen. Surede bir soru var aslında: 'Zamanın akıp giderken hüsranda mısın yoksa kurtuluşta mı?' Cevabı ise çok net. Eğer inanıyorsan, güzel işler yapıyorsan, çevrendekilere doğruluğu ve sabretmeyi öğütlüyorsan sen kazananlardansın. Peki, sen bugün vaktini başkalarına faydalı bir iş yaparak değerlendirdin mi?",
+  "hatirlatici": "İnan, iyi yaşa; hakkı, sabrı dosta aşıla.",
+  "terimler": [
+    {
+      "terim": "Asr",
+      "tanim": "Zaman, çağ, ikindi vakti anlamlarına gelen surenin adı."
+    },
+    {
+      "terim": "Hüsran",
+      "tanim": "Beklentilerin boşa çıkması, maddi veya manevi büyük zarar hali."
+    },
+    {
+      "terim": "Salih Amel",
+      "tanim": "Allah'ın hoşnutluğunu kazandıracak her türlü iyi ve yararlı davranış."
+    },
+    {
+      "terim": "Tavsiye",
+      "tanim": "Birine yapması gereken iyi bir şeyi hatırlatmak ve öğütlemek."
+    }
+  ],
+  "neden": "İnsan ömrü sınırlıdır ve zaman durmaksızın akmaktadır; bu yüzden zamanın boşa harcanması en büyük zarardır. Bu zarardan kurtulmak için sadece bireysel olarak iyi olmak yetmez, toplumsal olarak da hakkı ve sabrı desteklemek gerekir.",
   "node_id": "s08.din.u03.k03",
   "uretim": "llm",
   "dogrulandi": false,
-  "model": "gemini-3.5-flash-lite",
-  "olusturma": "2026-12-20T01:38:59.171072+00:00",
+  "model": "gemini-3-flash-preview",
+  "olusturma": "2026-12-20T03:07:57.269208+00:00",
   "ozet_kaynak": "YZ taslağı (kazanım: DKAB.8.3.3)",
   "video": null
 }

@@ -1,44 +1,82 @@
 {
-  "ozet": "Dinimiz, insan hayatını ve huzurunu korumak için bazı temel hakları güvence altına almıştır. Bu temel haklar arasında canın, aklın, malın, neslin ve inancın korunması yer alır; örneğin kişinin sağlığına zarar verecek zararlı alışkanlıklardan uzak durması canın korunmasına örnektir. Toplumda bazen bu hakların sadece bireyin kendisini ilgilendirdiği düşünülür, oysa bu haklar tüm toplumun huzurunu ve güvenliğini doğrudan etkiler. Bu nedenle dinimiz, hem bireyin hem de toplumun düzenini korumak için bu haklara zarar verilmesini yasaklamıştır. Din kültürü dersinde öğrendiğimiz bu ilkeler, adil ve mutlu bir yaşam sürmemiz için bize rehberlik eder.",
+  "ozet": "İslam dini, bireyin ve toplumun huzurunu sağlamak amacıyla beş temel hakkın korunmasını esas alır; bunlara 'zarurat-ı hamse' denir. Bu temel haklar; can, mal, akıl, nesil ve dinin korunması olarak sınıflandırılır. Örneğin, mülkiyet hakkına saygı duyulması ve hırsızlığın yasaklanması doğrudan 'malın korunması' ilkesiyle ilgilidir. Sık yapılan bir yanlış, bu hakların sadece ibadetlerle sınırlı olduğunu düşünmektir; oysa bu haklar adaletten sağlığa kadar hayatın her alanını kapsar. Din, insanın onurlu bir yaşam sürmesi için bu sınırları kesin çizgilerle belirlemiştir. Bu hakların ihlal edilmesi, toplumsal barışın bozulmasına ve bireysel mağduriyetlere yol açar. Sonuç olarak, bu beş ilke evrensel insan haklarının İslam hukukundaki temel dayanaklarını oluşturur.",
   "sorular": [
     {
-      "soru": "Ahmet, marketten aldığı yiyeceklerin son kullanma tarihlerine dikkat etmekte ve sağlığına zarar verecek ürünleri tüketmemektedir. Ahmet'in bu davranışı dinin korumayı amaçladığı hangi temel hak ile doğrudan ilgilidir?",
+      "soru": "Aşağıdaki tabloda bazı yasaklar ve bu yasakların korumayı amaçladığı temel haklar eşleştirilmiştir. Tablodaki verilere göre hangi eşleştirme hatalıdır?",
       "secenekler": {
-        "a": "Aklın korunması",
-        "b": "Canın korunması",
-        "c": "Malın korunması"
+        "a": "I - Canın Korunması",
+        "b": "II - Malın Korunması",
+        "c": "III - Neslin Korunması"
       },
       "dogru": "b",
       "median_time_s": 45,
-      "ipucu": "Sağlığı korumak ve yaşama hakkına özen göstermek hangi temel hakka girer?",
+      "ipucu": "Alkol ve uyuşturucu insanın düşünme yetisini etkiler.",
+      "aciklama": "Alkollü içki ve uyuşturucu kullanımı, insanın sağlıklı düşünme yeteneğine zarar verdiği için 'aklın korunması' kapsamında değerlendirilir; malın korunması mülkiyetle ilgilidir.",
+      "gorsel": {
+        "tur": "tablo",
+        "baslik": "İslam'da Haklar ve Yasaklar",
+        "basliklar": [
+          "No",
+          "Dini Yasak/İlke",
+          "Korunan Temel Hak"
+        ],
+        "satirlar": [
+          [
+            "I",
+            "Kasten adam öldürme yasağı",
+            "Canın Korunması"
+          ],
+          [
+            "II",
+            "Alkollü içki yasağı",
+            "Malın Korunması"
+          ],
+          [
+            "III",
+            "Aile kurumuna zarar veren eylemler",
+            "Neslin Korunması"
+          ]
+        ]
+      },
       "id": "s08.din.u03.k01.orta.1",
       "kaynak": "YZ taslağı (kazanım: DKAB.8.3.1)",
       "zorluk": "orta"
     },
     {
-      "soru": "Zeynep, arkadaşının eşyasını izinsiz almamaya ve ona zarar vermemeye özen göstermektedir. Ayrıca kazandığı harçlıklarını gereksiz yere harcamayıp bir kısmını ihtiyaç sahipleriyle paylaşmaktadır. Zeynep'in bu tutumu hangi temel hakkın korunmasıyla ilişkilendirilebilir?",
+      "soru": "Bir inşaat firmasının çalışanlarına yönelik uyguladığı aşağıdaki güvenlik adımları, İslam'ın korunmasını istediği temel haklardan hangisiyle en çok ilişkilidir?",
       "secenekler": {
-        "a": "Malın korunması",
-        "b": "Neslin korunması",
-        "c": "İnancın korunması"
+        "a": "Dinin Korunması",
+        "b": "Canın Korunması",
+        "c": "Neslin Korunması"
       },
-      "dogru": "a",
-      "median_time_s": 50,
-      "ipucu": "Eşya ve para gibi maddi değerlerin korunması hangi kavramla ilgilidir?",
+      "dogru": "b",
+      "median_time_s": 40,
+      "ipucu": "İş sağlığı ve güvenliği önlemleri neyi korumaya çalışır?",
+      "aciklama": "İş güvenliği önlemleri, insanın fiziksel bütünlüğünü ve hayatını korumaya yönelik olduğu için 'canın korunması' ilkesine hizmet eder.",
+      "gorsel": {
+        "tur": "adimlar",
+        "baslik": "İş Güvenliği Süreci",
+        "adimlar": [
+          "Baret ve yelek kullanımı",
+          "İskele emniyet kontrolü",
+          "Tehlike uyarı levhaları"
+        ]
+      },
       "id": "s08.din.u03.k01.orta.2",
       "kaynak": "YZ taslağı (kazanım: DKAB.8.3.1)",
       "zorluk": "orta"
     },
     {
-      "soru": "Bir grup genç, zararlı alışkanlıkların insan iradesini zayıflattığını ve sağlıklı düşünme yeteneğini yok ettiğini öğreten bir sosyal sorumluluk projesi hazırlamıştır. Bu gençlerin projesi dinin korumayı amaçladığı temel haklardan hangisini vurgulamaktadır?",
+      "soru": "LGS hazırlık öğrencisi Elif, 'Kişinin kendi emeğiyle kazandığı mülküne başkasının haksız yere el uzatmaması' ilkesini araştırmaktadır. Elif'in bu araştırması hangi temel hak kapsamındadır?",
       "secenekler": {
-        "a": "Canın korunması",
-        "b": "Aklın korunması",
-        "c": "Dinin korunması"
+        "a": "Malın Korunması",
+        "b": "Aklın Korunması",
+        "c": "Dinin Korunması"
       },
-      "dogru": "b",
-      "median_time_s": 40,
-      "ipucu": "İradenin ve sağlıklı düşünme yeteneğinin korunması hangi temel haktır?",
+      "dogru": "a",
+      "median_time_s": 35,
+      "ipucu": "Kazanç, emek ve mülkiyet kelimelerine odaklan.",
+      "aciklama": "Kişinin emeği, kazancı ve mülkiyeti üzerindeki hakları 'malın korunması' başlığı altında incelenir.",
       "id": "s08.din.u03.k01.orta.3",
       "kaynak": "YZ taslağı (kazanım: DKAB.8.3.1)",
       "zorluk": "orta"
@@ -46,39 +84,113 @@
   ],
   "kolay_sorular": [
     {
-      "soru": "Aşağıdakilerden hangisi dinin korunmasını amaçladığı temel haklardan biri değildir?",
+      "soru": "İslam'a göre neslin korunması için en temel kurum aşağıdakilerden hangisidir?",
       "secenekler": {
-        "a": "Canın korunması",
-        "b": "Malın korunması",
-        "c": "Yolculuk yapmanın korunması"
+        "a": "Okul",
+        "b": "Ticaret hane",
+        "c": "Aile"
       },
       "dogru": "c",
       "median_time_s": 25,
-      "ipucu": "Temel haklar beş tanedir; can, akıl, mal, nesil ve inanç.",
+      "ipucu": "Sağlıklı bir nesil nerede yetişir?",
+      "aciklama": "Neslin korunması, sağlıklı ve ahlaklı bir toplum için aile kurumunun korunması ve desteklenmesiyle sağlanır.",
       "id": "s08.din.u03.k01.kolay.1",
       "kaynak": "YZ taslağı (kazanım: DKAB.8.3.1)",
       "zorluk": "kolay"
     },
     {
-      "soru": "İnsanın doğru kararlar alabilmesi ve düşünme yeteneğini sürdürebilmesi için hangi temel hakkın korunması gerekir?",
+      "soru": "Hileli tartı ve haksız kazancın yasaklanması hangi temel hakkın korunmasıyla ilgilidir?",
       "secenekler": {
-        "a": "Aklın korunması",
-        "b": "Malın korunması",
-        "c": "İnancın korunması"
+        "a": "Malın Korunması",
+        "b": "Canın Korunması",
+        "c": "Aklın Korunması"
       },
       "dogru": "a",
-      "median_time_s": 20,
-      "ipucu": "Düşünmek ve karar vermek akıl ile ilgili bir durumdur.",
+      "median_time_s": 25,
+      "ipucu": "Alışveriş ve ekonomiyle ilgili bir kavramdır.",
+      "aciklama": "Ticarette dürüstlük ve haksız kazanç yasağı, insanların ekonomik haklarını yani mallarını korumayı amaçlar.",
       "id": "s08.din.u03.k01.kolay.2",
       "kaynak": "YZ taslağı (kazanım: DKAB.8.3.1)",
       "zorluk": "kolay"
     }
   ],
+  "kavram_haritasi": {
+    "dugumler": [
+      "Temel Haklar",
+      "Can",
+      "Mal",
+      "Akıl",
+      "Nesil",
+      "Din"
+    ],
+    "baglar": [
+      {
+        "kaynak": "Temel Haklar",
+        "hedef": "Can",
+        "etiket": "yaşam hakkıdır"
+      },
+      {
+        "kaynak": "Temel Haklar",
+        "hedef": "Mal",
+        "etiket": "mülkiyet hakkıdır"
+      },
+      {
+        "kaynak": "Temel Haklar",
+        "hedef": "Akıl",
+        "etiket": "düşünme hakkıdır"
+      },
+      {
+        "kaynak": "Temel Haklar",
+        "hedef": "Nesil",
+        "etiket": "aile hakkıdır"
+      },
+      {
+        "kaynak": "Temel Haklar",
+        "hedef": "Din",
+        "etiket": "inanç hakkıdır"
+      }
+    ]
+  },
+  "kartlar": [
+    {
+      "ikon": "❤️",
+      "baslik": "Canın Korunması",
+      "metin": "İnsanın yaşama hakkıdır; sağlığı korumak ve cana zarar vermemek esastır."
+    },
+    {
+      "ikon": "💰",
+      "baslik": "Malın Korunması",
+      "metin": "Helal kazanç ve mülkiyet hakkıdır; hırsızlık ve haksız kazanç yasaktır."
+    },
+    {
+      "ikon": "🧠",
+      "baslik": "Aklın Korunması",
+      "metin": "Düşünme yetisini korumaktır; akla zarar veren zararlı maddeler yasaktır."
+    },
+    {
+      "ikon": "👨‍👩‍👧",
+      "baslik": "Neslin Korunması",
+      "metin": "Sağlıklı toplum için aile yapısını ve çocukların geleceğini korumaktır."
+    }
+  ],
+  "sesli_anlatim": "Merhaba! Hiç düşündün mü, din neden kurallar koyar? Aslında her kural senin beş temel hakkını korumak içindir. Mesela yolda giderken kask takman sence hangi hakkınla ilgilidir? Tabii ki canın korunmasıyla! İslam dini; canını, malını, aklını, neslini ve dinini bir kalkan gibi korumaya alır. Bu haklar sadece senin için değil, herkes için geçerlidir. Böylece toplumda huzur ve güven hakim olur.",
+  "hatirlatici": "Can, mal, akıl, nesil ve din; huzur için bunları korumayı bil!",
+  "terimler": [
+    {
+      "terim": "Zarurat-ı Hamse",
+      "tanim": "Dinin korunmasını emrettiği beş temel değer; can, mal, akıl, nesil ve din."
+    },
+    {
+      "terim": "Mülkiyet Hakkı",
+      "tanim": "Kişinin meşru yollarla edindiği malı kullanma ve sahip olma hakkı."
+    }
+  ],
+  "neden": "Toplumda huzurun sağlanması, her bireyin temel haklarının güvence altına alınmasına bağlıdır. Bu haklar korunmadığında kaos çıkar; bu yüzden din, adaleti ve emniyeti sağlamak için bu beş temel hakkı dokunulmaz kılmıştır.",
   "node_id": "s08.din.u03.k01",
   "uretim": "llm",
   "dogrulandi": false,
-  "model": "gemini-3.5-flash-lite",
-  "olusturma": "2026-12-20T01:38:50.629072+00:00",
+  "model": "gemini-3-flash-preview",
+  "olusturma": "2026-12-20T03:06:56.573693+00:00",
   "ozet_kaynak": "YZ taslağı (kazanım: DKAB.8.3.1)",
   "video": null
 }

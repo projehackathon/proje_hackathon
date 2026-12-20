@@ -1,44 +1,78 @@
 {
-  "ozet": "Çevre etkisiyle DNA dizisi değişmeden görünüşün farklılaşması modifikasyondur. Güneşte tenin bronzlaşmasında etkili çevre etmeni ışıktır.",
+  "ozet": "Modifikasyon, çevresel faktörlerin etkisiyle canlıların gen işleyişinde meydana gelen ve kalıtsal olmayan değişimlerdir. Bu değişimlerde genlerin yapısı bozulmaz, sadece çalışma şekli geçici olarak değişir. Örneğin, bir sporcunun düzenli egzersiz yaparak kaslarını geliştirmesi tipik bir modifikasyondur. Ancak bu sporcunun çocukları kaslı bir vücutla dünyaya gelmezler, çünkü bu değişim üreme hücrelerini etkilemez. Sık yapılan hatalardan biri, çevresel etkilerle oluşan her değişimin mutasyon sanılmasıdır; oysa modifikasyonlar kalıcı değildir ve nesilden nesile aktarılmazlar. Sıcaklık, ışık ve beslenme gibi etkiler ortadan kalktığında canlı eski haline dönebilir.",
   "sorular": [
     {
-      "soru": "Boşluğu hangi ifade tamamlar? Güneşte tenin bronzlaşmasında etkili çevre etmeni ….",
+      "soru": "Bir araştırmacı özdeş çuha çiçeği bitkilerini kullanarak yandaki tabloda verilen sonuçlara ulaşıyor. Bu verilere göre hangi yorum yapılamaz?",
       "secenekler": {
-        "a": "ışıktır",
-        "b": "yer çekimidir",
-        "c": "ses şiddetidir"
+        "a": "Bitkinin çiçek rengi genlerin işleyişindeki değişimle belirlenmiştir.",
+        "b": "Çiçek rengindeki değişim bir sonraki nesle doğrudan aktarılır.",
+        "c": "Sıcaklık faktörü bitkinin fenotipinde değişikliğe neden olmuştur."
       },
-      "dogru": "a",
-      "median_time_s": 35,
-      "ipucu": "Önce verilen durumu incele. Konu: Modifikasyon.",
+      "dogru": "b",
+      "median_time_s": 85,
+      "ipucu": "Modifikasyonlar kalıtsal mıdır, yoksa sadece o canlıyı mı etkiler?",
+      "aciklama": "Modifikasyonlar gen işleyişini değiştirir ancak kalıtsal olmadıkları için sonraki nesillere aktarılmazlar.",
+      "gorsel": {
+        "tur": "tablo",
+        "baslik": "Çuha Çiçeği Deney Sonuçları",
+        "basliklar": [
+          "Sıcaklık (°C)",
+          "Çiçek Rengi"
+        ],
+        "satirlar": [
+          [
+            "15 - 25",
+            "Kırmızı"
+          ],
+          [
+            "30 - 35",
+            "Beyaz"
+          ]
+        ]
+      },
       "id": "s08.fen.u02.k08.orta.1",
       "kaynak": "YZ taslağı (kazanım: F.8.2.3.2)",
       "zorluk": "orta"
     },
     {
-      "soru": "Hangi ifade doğrudur?",
+      "soru": "Arı larvaları arı sütü ile beslendiğinde kraliçe arı, çiçek tozu (polen) ile beslendiğinde işçi arı olmaktadır. Bu durumla ilgili hangisi doğrudur?",
       "secenekler": {
-        "a": "Çevre etkisiyle DNA dizisi değişmeden görünüşün farklılaşması modifikasyondur.",
-        "b": "Çevre etkisiyle DNA dizisi değişmeden görünüşün farklılaşması mutasyondur.",
-        "c": "Çevre etkisiyle DNA dizisi değişmeden görünüşün farklılaşması eşlenmedir."
+        "a": "Beslenme şekli genlerin yapısını kalıcı olarak değiştirmiştir.",
+        "b": "Yalnızca çevresel faktörler canlının türünü değiştirmiştir.",
+        "c": "Genlerin işleyişi değişerek farklı fiziksel özellikler oluşmuştur."
       },
-      "dogru": "a",
-      "median_time_s": 30,
-      "ipucu": "Seçeneklerde değişen sözcüğe dikkat et.",
+      "dogru": "c",
+      "median_time_s": 75,
+      "ipucu": "Besin etkisiyle ortaya çıkan bu değişim kalıtsal mıdır?",
+      "aciklama": "Beslenme etkisiyle genlerin çalışma biçiminin değişmesi bir modifikasyon örneğidir.",
       "id": "s08.fen.u02.k08.orta.2",
       "kaynak": "YZ taslağı (kazanım: F.8.2.3.2)",
       "zorluk": "orta"
     },
     {
-      "soru": "Bu örnek en çok hangi başlıkla ilgilidir? Güneşte tenin bronzlaşmasında etkili çevre etmeni ışıktır.",
+      "soru": "Grafikte bir karahindiba bitkisinin iki farklı ortamdaki boy uzunlukları verilmiştir. Bu bitkinin tohumları yer değiştirilip ekilirse ne beklenir?",
       "secenekler": {
-        "a": "Modifikasyon",
-        "b": "Genetik ve çevresel değişim",
-        "c": "DNA eşlenmesi"
+        "a": "Dağda yetişen tohum ovada yine kısa boylu kalır.",
+        "b": "Ovada yetişen tohum dağda kısa boylu olur.",
+        "c": "Tohumlar her iki ortamda da aynı boyda büyür."
       },
-      "dogru": "a",
-      "median_time_s": 30,
-      "ipucu": "Örneğin hangi kavramı açıkladığını düşün.",
+      "dogru": "b",
+      "median_time_s": 90,
+      "ipucu": "Çevresel şartlar değiştiğinde modifikasyon değişir mi?",
+      "aciklama": "Modifikasyonlar çevreye bağlıdır; çevresel şartlar (rakım) değiştiğinde canlının boyu da o ortama göre şekillenir.",
+      "gorsel": {
+        "tur": "cubuk",
+        "baslik": "Karahindiba Boy Uzunluğu",
+        "etiketler": [
+          "Dağ",
+          "Ova"
+        ],
+        "degerler": [
+          10.0,
+          35.0
+        ],
+        "birim": "cm"
+      },
       "id": "s08.fen.u02.k08.orta.3",
       "kaynak": "YZ taslağı (kazanım: F.8.2.3.2)",
       "zorluk": "orta"
@@ -46,39 +80,100 @@
   ],
   "kolay_sorular": [
     {
-      "soru": "Eksik sözü seç. Çevre etkisiyle DNA dizisi değişmeden görünüşün farklılaşması ….",
+      "soru": "Aşağıdakilerden hangisi bir modifikasyon örneği değildir?",
       "secenekler": {
-        "a": "eşlenmedir",
-        "b": "modifikasyondur",
-        "c": "mutasyondur"
+        "a": "Güneş altında kalan tenin bronzlaşması",
+        "b": "Van kedisinin gözlerinin farklı renklerde olması",
+        "c": "Spor yapan kişilerin kaslarının gelişmesi"
       },
       "dogru": "b",
-      "median_time_s": 20,
-      "ipucu": "Özetteki ilk bilgiye bak.",
+      "median_time_s": 40,
+      "ipucu": "Hangi seçenek gen yapısının bozulması (mutasyon) ile ilgilidir?",
+      "aciklama": "Van kedisinin göz rengi bir mutasyon örneğidir, modifikasyon çevresel etkiyle geçici değişimdir.",
       "id": "s08.fen.u02.k08.kolay.1",
       "kaynak": "YZ taslağı (kazanım: F.8.2.3.2)",
       "zorluk": "kolay"
     },
     {
-      "soru": "Hangi örnek özetteki bilgiye uygundur?",
+      "soru": "Modifikasyonlar hakkında verilen bilgilerden hangisi yanlıştır?",
       "secenekler": {
-        "a": "Güneşte tenin bronzlaşmasında etkili çevre etmeni ses şiddetidir.",
-        "b": "Güneşte tenin bronzlaşmasında etkili çevre etmeni yer çekimidir.",
-        "c": "Güneşte tenin bronzlaşmasında etkili çevre etmeni ışıktır."
+        "a": "Kalıtsal değildir.",
+        "b": "Gen yapısı değişir.",
+        "c": "Gen işleyişi değişir."
       },
-      "dogru": "c",
-      "median_time_s": 20,
-      "ipucu": "Örnekteki sonucu hatırla.",
+      "dogru": "b",
+      "median_time_s": 35,
+      "ipucu": "Modifikasyonda yapısı mı yoksa çalışması mı değişir?",
+      "aciklama": "Modifikasyonda genin yapısı değil, sadece işleyişi (çalışma şekli) değişir.",
       "id": "s08.fen.u02.k08.kolay.2",
       "kaynak": "YZ taslağı (kazanım: F.8.2.3.2)",
       "zorluk": "kolay"
     }
   ],
+  "kavram_haritasi": {
+    "dugumler": [
+      "Modifikasyon",
+      "Çevresel Etkiler",
+      "Gen İşleyişi",
+      "Kalıtsal Değil"
+    ],
+    "baglar": [
+      {
+        "kaynak": "Modifikasyon",
+        "hedef": "Çevresel Etkiler",
+        "etiket": "kaynağıdır"
+      },
+      {
+        "kaynak": "Modifikasyon",
+        "hedef": "Gen İşleyişi",
+        "etiket": "değiştirir"
+      },
+      {
+        "kaynak": "Modifikasyon",
+        "hedef": "Kalıtsal Değil",
+        "etiket": "özelliğidir"
+      }
+    ]
+  },
+  "kartlar": [
+    {
+      "ikon": "☀️",
+      "baslik": "Bronz Ten",
+      "metin": "Güneş ışığı etkisiyle ten renginin koyulaşması geçici bir modifikasyondur."
+    },
+    {
+      "ikon": "🐝",
+      "baslik": "Arı Sütü",
+      "metin": "Beslenme farkı larvaların kraliçe veya işçi arı olmasını sağlar."
+    },
+    {
+      "ikon": "🌸",
+      "baslik": "Sıcaklık Etkisi",
+      "metin": "Çuha çiçeği farklı sıcaklıklarda farklı renklerde çiçek açar."
+    }
+  ],
+  "sesli_anlatim": "Merhaba! Hiç yaz tatilinden döndüğünde arkadaşının ten renginin koyulaştığını fark ettin mi? İşte bu bir modifikasyondur. Peki, sence bu arkadaşının çocuğu da bronz tenli mi doğar? Tabii ki hayır! Çünkü modifikasyonlar sadece o canlıyı ilgilendirir, genlerin yapısını değil sadece çalışma şeklini değiştirir. Yani güneş etkisi ortadan kalktığında ten rengi eski haline döner. Unutma, modifikasyon genin işleyişidir ve asla kalıtsal değildir!",
+  "hatirlatici": "İşleyiş değişir geçici olur, yavruya geçmez modifikasyon budur.",
+  "terimler": [
+    {
+      "terim": "Gen İşleyişi",
+      "tanim": "Genlerin çevresel faktörlere bağlı olarak çalışma düzeninin değişmesi."
+    },
+    {
+      "terim": "Kalıtsal Olmayan",
+      "tanim": "Sadece canlıyı etkileyen, sonraki nesillere aktarılmayan özellik."
+    },
+    {
+      "terim": "Fenotip",
+      "tanim": "Canlının genetik yapısı ve çevrenin etkisiyle oluşan dış görünüşü."
+    }
+  ],
+  "neden": "Çevresel faktörler genlerin kimyasal yapısını bozmadan sadece hangi genin ne kadar çalışacağını belirlediği için modifikasyonlar oluşur. Bu durum canlının o anki çevre şartlarına uyum sağlamasına yardımcı olur ancak üreme hücrelerini etkilemediği için kalıcı bir evrimsel değişim yaratmaz.",
   "node_id": "s08.fen.u02.k08",
   "uretim": "llm",
   "dogrulandi": false,
-  "model": "GPT-6",
-  "olusturma": "2026-12-19T16:45:38.710835+00:00",
+  "model": "gemini-3-flash-preview",
+  "olusturma": "2026-12-20T03:06:17.354290+00:00",
   "ozet_kaynak": "YZ taslağı (kazanım: F.8.2.3.2)",
   "video": null
 }

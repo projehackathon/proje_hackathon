@@ -1,44 +1,73 @@
 {
-  "ozet": "Spor şenliği, öğrencilerin okul içinde birlikte eğlenmesi, hareket etmesi ve takım ruhunu geliştirmesi için düzenlenen harika bir etkinliktir. Bu tür organizasyonlarda başarılı bir sonuç alabilmek için her bireyin üstüne düşen görevi eksiksiz yerine getirmesi gerekir. Organizasyondaki sorumluluğuna uygun hareket edebilme kavramı, verilen bir görevi zamanında, özenle ve kurallara uygun şekilde yapmak demektir. Örneğin, okul turnuvasında maç saatinden önce sahayı hazırlamakla görevli bir öğrencinin, arkadaşlarıyla iş birliği yaparak malzemeleri eksiksiz yerleştirmesi bu duruma örnek oluşturur. Sık yapılan yanlışlardan biri, kişisel sorumlulukları önemsiz görerek başkalarının bu işi yapmasını beklemek veya görev saatine geç kalmaktır. Oysa sorumluluk bilinci, takımın başarısının temel taşıdır ve herkesin kurallara uymasını gerektirir.",
+  "ozet": "Spor şenlikleri, bireylerin takım içinde belirli bir görev üstlenerek uyum içerisinde çalıştığı etkinliklerdir. Sorumluluğa uygun hareket etmek, verilen görevi zamanında ve kurallara bağlı kalarak yerine getirmektir. Örneğin, bir turnuvada skor tabelasını tutan öğrenci, sayıları doğru kaydederek oyunun adil yürümesini sağlar. Kendi görevini aksatıp başkasının alanına müdahale etmek ise en sık yapılan hatalardan biridir. Bu durum, organizasyonun bütünlüğünü bozar ve ekip çalışmasını zayıflatır. Herkesin üzerine düşeni yapması, şenliğin coşkuyla tamamlanmasına olanak tanır.",
   "sorular": [
     {
-      "soru": "Okul basketbol turnuvasında görevli olan Kerem, maçların zamanında başlayabilmesi için skor tabelasını ayarlamakla sorumludur. Ancak Kerem maç saatinde arkadaşlarıyla sohbet etmeyi tercih etmiş ve maç gecikmiştir. Kerem'in bu davranışı hakkında aşağıdakilerden hangisi söylenebilir?",
+      "soru": "Bir okul turnuvasında görevli olan Elif, hakemin kararlarını kaydeden çizelgeyi tutmaktadır. Elif'in görevi sırasında yaşadığı hangi davranış, sorumluluk bilinciyle hareket ettiğini gösterir?",
       "secenekler": {
-        "a": "Organizasyondaki sorumluluğuna uygun hareket etmiştir.",
-        "b": "Görevini ihmal ederek şenliğin akışını olumsuz etkilemiştir.",
-        "c": "Takım çalışmasına en uygun davranışı sergilemiştir."
+        "a": "Hakem kararını onaylamadığı için not almayı reddetmesi",
+        "b": "Skorları doğru ve anında deftere işlemesi",
+        "c": "Diğer arkadaşının görev alanı olan top toplama işine yardım etmesi"
       },
       "dogru": "b",
       "median_time_s": 45,
-      "ipucu": "Kerem'in zamanında yapması gereken işi yapmadığını ve bunun sonucu düşünün.",
+      "ipucu": "Kendi görev tanımlarına odaklanmalısın.",
+      "aciklama": "Sorumluluğa uygun hareket etmek, sana verilen görevi eksiksiz ve zamanında yapmaktır.",
       "id": "s08.beden.u04.k02.orta.1",
       "kaynak": "YZ taslağı (kazanım: BES.8.4.2)",
       "zorluk": "orta"
     },
     {
-      "soru": "Geleneksel bahar şenliği yürüyüşünde en önde okul flamasını taşımakla görevlendirilen Ayşe, yürüyüş sırasında sıradan kopmuş ve kendi grubunu yalnız bırakmıştır. Ayşe'nin bu tutumu organizasyon için ne tür bir sorun yaratmıştır?",
+      "soru": "Spor şenliğinde görev dağılımı aşağıdaki tabloya göre yapılmıştır. Görevini en profesyonel şekilde yerine getiren kişi kimdir?",
       "secenekler": {
-        "a": "Grubun düzenini bozarak sorumluluk bilincinden uzaklaşmıştır.",
-        "b": "Yürüyüşün daha hızlı bitmesini sağlamıştır.",
-        "c": "Kendi görevini başarıyla tamamlamıştır."
+        "a": "Can (Masa hakemi, oyun durduğunda skor tabelasını güncelliyor)",
+        "b": "Selin (Kıyafet sorumlusu, formaları maç bittikten iki gün sonra topluyor)",
+        "c": "Mert (Saha hazırlığı sorumlusu, maç saatinden sonra malzemeleri sahaya taşıyor)"
       },
       "dogru": "a",
-      "median_time_s": 40,
-      "ipucu": "Gruptan kopmak ve görevi aksatmak birlik duygusunu nasıl etkiler?",
+      "median_time_s": 60,
+      "ipucu": "Görev tanımındaki zamanlama ve doğruluk ilkelerine bak.",
+      "aciklama": "Can, göreviyle ilgili işlemleri zamanında ve kuralına uygun yaparak sorumluluk bilincini göstermiştir.",
+      "gorsel": {
+        "tur": "tablo",
+        "baslik": "Görev ve Uygulama",
+        "basliklar": [
+          "İsim",
+          "Görev",
+          "Uygulama"
+        ],
+        "satirlar": [
+          [
+            "Can",
+            "Masa",
+            "Oyun anında"
+          ],
+          [
+            "Selin",
+            "Forma",
+            "2 gün sonra"
+          ],
+          [
+            "Mert",
+            "Saha",
+            "Maçtan sonra"
+          ]
+        ]
+      },
       "id": "s08.beden.u04.k02.orta.2",
       "kaynak": "YZ taslağı (kazanım: BES.8.4.2)",
       "zorluk": "orta"
     },
     {
-      "soru": "Voleybol turnuvası final maçında hakem masasında puanları kaydetmekle görevli Deniz, skor karışıklığı olmasın diye tüm maçı dikkatle izlemiş ve kurallara tam uymuştur. Bu durum spor şenliği organizasyonuna nasıl katkı sağlamıştır?",
+      "soru": "Bir okul şenliğinde 'malzeme sorumlusu' olan bir öğrencinin, oyun sırasında topların dağıtılmasını sağlayıp, oyun sonunda topları eksiksiz teslim etmesi beklenmektedir. Hangi durumda bu öğrenci sorumluluğuna uygun davranmamış olur?",
       "secenekler": {
-        "a": "Maçın adil ve düzenli bir şekilde tamamlanmasını sağlamıştır.",
-        "b": "Maçın süresinin uzamasına neden olmuştur.",
-        "c": "Sadece kendi eğlenmesine odaklanmıştır."
+        "a": "Topların bakımını oyun başlamadan yapması",
+        "b": "Eksik kalan toplar için öğretmeninden destek istemesi",
+        "c": "Oyun devam ederken oyun alanına girip oyuncularla sohbet etmesi"
       },
-      "dogru": "a",
-      "median_time_s": 35,
-      "ipucu": "Dikkatli ve kuralına uygun görev yapmanın adalet üzerindeki etkisine bakın.",
+      "dogru": "c",
+      "median_time_s": 40,
+      "ipucu": "Kendi görev alanının dışına çıkmak düzeni nasıl etkiler?",
+      "aciklama": "Görev dışı davranışlar oyunun akışını bozar ve sorumluluk ilkesine aykırıdır.",
       "id": "s08.beden.u04.k02.orta.3",
       "kaynak": "YZ taslağı (kazanım: BES.8.4.2)",
       "zorluk": "orta"
@@ -46,39 +75,102 @@
   ],
   "kolay_sorular": [
     {
-      "soru": "Spor şenliğinde üstlendiğimiz görevi eksiksiz ve zamanında yerine getirmeye ne ad verilir?",
+      "soru": "Bir spor etkinliğinde kendi görevini tam zamanında ve doğru şekilde yapmak hangi kavrama karşılık gelir?",
       "secenekler": {
-        "a": "Sorumluluk bilinci",
-        "b": "Bireysel yarışma",
-        "c": "Rastgele hareket etme"
+        "a": "Bireysellik",
+        "b": "Sorumluluk",
+        "c": "Sadece eğlenme"
       },
-      "dogru": "a",
+      "dogru": "b",
       "median_time_s": 20,
-      "ipucu": "Metinde geçen temel kavramı hatırlayınız.",
+      "ipucu": "Sana verilen işi yapma bilinci nedir?",
+      "aciklama": "Sorumluluk, üzerine düşen görevi yerine getirme erdemidir.",
       "id": "s08.beden.u04.k02.kolay.1",
       "kaynak": "YZ taslağı (kazanım: BES.8.4.2)",
       "zorluk": "kolay"
     },
     {
-      "soru": "Okul spor şenliğinde görevli bir öğrencinin aşağıdakilerden hangisini yapması sorumluluğuna uygun hareket ettiğini gösterir?",
+      "soru": "Spor şenliğinde 'Saha Düzenleyici' olan bir öğrencinin öncelikli görevi aşağıdakilerden hangisidir?",
       "secenekler": {
-        "a": "Verilen görevi zamanında ve özenle yapmak",
-        "b": "Görev saatinde okuldan kaçmak",
-        "c": "Arkadaşlarıyla kavga etmek"
+        "a": "Sahadaki engelleri kaldırmak ve çizgileri kontrol etmek",
+        "b": "Tribündeki izleyicilerle maç hakkında konuşmak",
+        "c": "Sporcuların özel eşyalarını taşımak"
       },
       "dogru": "a",
-      "median_time_s": 20,
-      "ipucu": "Olumlu ve doğru davranışı seçiniz.",
+      "median_time_s": 25,
+      "ipucu": "Görevinin adındaki 'düzen' kelimesine odaklan.",
+      "aciklama": "Saha düzenleyicisi, oyun alanının güvenli ve kurallara uygun olmasını sağlamakla yükümlüdür.",
       "id": "s08.beden.u04.k02.kolay.2",
       "kaynak": "YZ taslağı (kazanım: BES.8.4.2)",
       "zorluk": "kolay"
     }
   ],
+  "kavram_haritasi": {
+    "dugumler": [
+      "Spor Şenliği",
+      "Sorumluluk",
+      "Takım Çalışması",
+      "Görev Dağılımı",
+      "Kurallara Uyum"
+    ],
+    "baglar": [
+      {
+        "kaynak": "Spor Şenliği",
+        "hedef": "Görev Dağılımı",
+        "etiket": "kapsar"
+      },
+      {
+        "kaynak": "Görev Dağılımı",
+        "hedef": "Sorumluluk",
+        "etiket": "gerektirir"
+      },
+      {
+        "kaynak": "Sorumluluk",
+        "hedef": "Kurallara Uyum",
+        "etiket": "sağlar"
+      },
+      {
+        "kaynak": "Kurallara Uyum",
+        "hedef": "Takım Çalışması",
+        "etiket": "pekiştirir"
+      }
+    ]
+  },
+  "kartlar": [
+    {
+      "ikon": "📋",
+      "baslik": "Görev Tanımı",
+      "metin": "Sana verilen görevi dikkatlice oku ve sınırlarını anla."
+    },
+    {
+      "ikon": "⏳",
+      "baslik": "Zamanlama",
+      "metin": "İşini zamanında yaparak ekibin işini kolaylaştır."
+    },
+    {
+      "ikon": "🤝",
+      "baslik": "Takım Uyumu",
+      "metin": "Kendi görevine sadık kalarak bütünün başarısına katkıda bulun."
+    }
+  ],
+  "sesli_anlatim": "Merhaba! Hiç bir spor etkinliğinde sana verilen küçük bir işin, koca bir organizasyonu nasıl kurtardığını düşündün mü? Sorumluluk, aslında tam olarak budur. Sen kendi görevini tam zamanında yaptığında, herkes huzur içinde oyununu oynar. Peki, birisi kendi işini bırakıp senin işine karışırsa ne olur? Tabii ki karışıklık çıkar! Spor şenliklerinde herkes kendi alanında kalırsa şenlik de şölen tadında geçer. Unutma, küçük bir görev büyük bir başarıyı getirir.",
+  "hatirlatici": "Görevini zamanında yap, başarının anahtarını kap!",
+  "terimler": [
+    {
+      "terim": "Sorumluluk",
+      "tanim": "Bir kişinin üzerine aldığı görevi yerine getirme yükümlülüğü."
+    },
+    {
+      "terim": "Organizasyon",
+      "tanim": "Belirli bir amaç için etkinliklerin düzenlenmesi ve planlanması süreci."
+    }
+  ],
+  "neden": "Spor şenlikleri karmaşık sistemlerdir ve her parçanın uyumu gerekir. Kişi sorumluluğunu bilir ve yerine getirirse sistem aksamadan işler, ancak ihmal veya müdahale süreci durdurur. Bu nedenle sorumluluk, başarıyı belirleyen en önemli etkendir.",
   "node_id": "s08.beden.u04.k02",
   "uretim": "llm",
   "dogrulandi": false,
-  "model": "gemini-3.5-flash-lite",
-  "olusturma": "2026-12-20T01:37:55.185891+00:00",
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T03:01:33.962182+00:00",
   "ozet_kaynak": "YZ taslağı (kazanım: BES.8.4.2)",
   "video": null
 }

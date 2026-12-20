@@ -1,44 +1,72 @@
 {
-  "ozet": "Turnuvalarda başarılı olabilmek için taktik ve strateji geliştirmek sporun en heyecanlı ve akılcı kısmıdır. Taktik, maç sırasında anlık gelişen durumlara karşı üretilen hızlı çözümlerken, strateji ise maça çıkmadan önce yapılan genel planlamadır. Örneğin, basketbol maçında rakibin hızlı hücumlarını durdurmak için savunmayı öne çıkarmak bir taktikken, turnuva boyunca oyuncuların yorulmaması için rotasyonlu oynamak stratejidir. Sık yapılan temel bir yanlış, maçın gidişatını okumadan sadece bireysel yeteneklere güvenmek ve oyun planından tamamen kopmaktır. Oysa başarılı takımlar, antrenmanda çalıştıkları stratejileri sahada akıllıca uygulayarak rakiplerine karşı üstünlük kurarlar.",
+  "ozet": "Spor branşlarında taktik ve strateji geliştirmek, rakibin zayıf ve güçlü yönlerini analiz ederek oyunu kendi avantajına çevirme sanatıdır. Taktik, anlık oyun pozisyonlarında uygulanan kısa süreli planlar iken strateji, maçın tamamına yönelik genel bir oyun kurgusudur. Örneğin voleybolda rakibin zayıf manşet alanına servis atmak bir taktik, maça defansif başlayıp set sonunda hücum ağırlıklı oynamak bir stratejidir. En sık yapılan yanlış ise sadece kendi gücüne odaklanıp rakibin oyun tarzını hiç dikkate almamaktır. Başarılı olmak için hem kendi yeteneklerini hem de sahadaki durumu doğru okuman gerekir. Bu süreç, oyun zekasını geliştirerek sporcunun bir adım önde olmasını sağlar.",
   "sorular": [
     {
-      "soru": "Voleybol turnuvasına katılan bir takım, rakibin zayıf savunma yapan oyuncusunu fark edip tüm hücumları onun üzerine yönlendirmeye karar vermiştir. Bu durum aşağıdakilerden hangisiyle ifade edilir?",
+      "soru": "Bir basketbol maçında antrenör, rakip takımın uzun boylu oyuncusunun faul problemine girdiğini fark ediyor. Bu durumda hangi taktiksel hamle en mantıklıdır?",
       "secenekler": {
-        "a": "Genel turnuva planı",
-        "b": "Anlık taktiksel hamle",
-        "c": "Fiziksel dayanıklılık"
+        "a": "Dış şutları artırıp oyunu yavaşlatmak",
+        "b": "O oyuncunun olduğu bölgeye yönelik hücumlar kurmak",
+        "c": "Tüm oyuncuları savunmaya çekmek"
       },
       "dogru": "b",
       "median_time_s": 45,
-      "ipucu": "Maç içinde rakibin zayıf yönüne göre yapılan anlık değişikliği düşün.",
+      "ipucu": "Faul problemi yaşayan oyuncu üzerine gitmek onu oyundan düşürebilir.",
+      "aciklama": "Rakibin zayıflayan savunma bloğuna baskı kurmak, onun oyun dışı kalmasını sağlar ve hücum başarısını artırır.",
       "id": "s08.beden.u03.k02.orta.1",
       "kaynak": "YZ taslağı (kazanım: BES.8.3.2)",
       "zorluk": "orta"
     },
     {
-      "soru": "Futbol turnuvasında oynayan Deniz, takım arkadaşlarına 'Rakip takım ilk yarıda çok yoruldu, ikinci yarının başında baskıyı artırıp uzun toplarla arkaya sarkmalıyız' demiştir. Deniz'in bu önerisi hangi stratejik amaca hizmet eder?",
+      "soru": "Voleybol turnuvasında maçın gidişatını analiz eden bir takım kaptanı, görseldeki oyuncu istatistiklerine göre hangi bölgeye hücum etmelidir?",
       "secenekler": {
-        "a": "Rakibin yorgunluğundan faydalanıp oyun kontrolünü ele geçirmek",
-        "b": "Sadece maçı bitirip dinlenmek",
-        "c": "Bireysel gol kralı olmak"
+        "a": "1 Numaralı bölge",
+        "b": "3 Numaralı bölge",
+        "c": "6 Numaralı bölge"
       },
-      "dogru": "a",
+      "dogru": "b",
       "median_time_s": 50,
-      "ipucu": "Rakibin fiziksel durumuna göre yapılan planlamaya odaklan.",
+      "ipucu": "En düşük puanlı veya en zayıf savunma yapılan bölgeyi hedeflemek gerekir.",
+      "aciklama": "Tabloda rakibin en düşük savunma puanına sahip olan 3. bölge, hücum için en zayıf noktadır.",
+      "gorsel": {
+        "tur": "tablo",
+        "baslik": "Rakip Takım Bölge Savunma Puanları",
+        "basliklar": [
+          "1 Nolu Bölge",
+          "3 Nolu Bölge",
+          "6 Nolu Bölge"
+        ],
+        "satirlar": [
+          [
+            "85",
+            "60",
+            "90"
+          ]
+        ]
+      },
       "id": "s08.beden.u03.k02.orta.2",
       "kaynak": "YZ taslağı (kazanım: BES.8.3.2)",
       "zorluk": "orta"
     },
     {
-      "soru": "Basketbol turnuvasında maçın son dakikasında geride olan bir takım, maçı kazanmak için sürekli faul yapıp topu kapma taktiği uygulamıştır. Bu taktiğin seçilmesinde en önemli etken nedir?",
+      "soru": "Hentbol maçında uygulanan aşağıdaki adımlardan hangisi stratejik olarak doğru bir maç yönetimidir?",
       "secenekler": {
-        "a": "Sürenin az kalması ve skoru eşitleme isteği",
-        "b": "Seyircilerin coşkulu tezahüratları",
-        "c": "Forma renklerinin uyumlu olması"
+        "a": "İlk dakikalarda tüm enerjiyle hızlı hücum yapmak",
+        "b": "Maçın başında rakibi izleyip zayıf yönlerini saptamak",
+        "c": "Sürekli aynı oyuncuya pas atmak"
       },
-      "dogru": "a",
+      "dogru": "b",
       "median_time_s": 40,
-      "ipucu": "Maçın son anlarındaki zaman baskısını ve skor durumunu dikkate al.",
+      "ipucu": "Strateji, uzun vadeli bir planlama ve gözlem gerektirir.",
+      "aciklama": "Maçın başında rakibi tanımak, oyun stratejisini doğru belirlemek için hayati öneme sahiptir.",
+      "gorsel": {
+        "tur": "adimlar",
+        "baslik": "Stratejik Planlama Süreci",
+        "adimlar": [
+          "Rakibi gözlemle",
+          "Zayıf yönü tespit et",
+          "Planı uygula"
+        ]
+      },
       "id": "s08.beden.u03.k02.orta.3",
       "kaynak": "YZ taslağı (kazanım: BES.8.3.2)",
       "zorluk": "orta"
@@ -46,39 +74,102 @@
   ],
   "kolay_sorular": [
     {
-      "soru": "Maçtan önce yapılan genel planlama ve hazırlık sürecine ne ad verilir?",
+      "soru": "Oyun sırasında anlık gelişen durumlara çözüm üretmek için yapılan planlara ne ad verilir?",
       "secenekler": {
-        "a": "Strateji",
-        "b": "Seyirci",
-        "c": "Hakem"
+        "a": "Taktik",
+        "b": "Antrenman",
+        "c": "Isınma"
       },
       "dogru": "a",
       "median_time_s": 20,
-      "ipucu": "Genel ve uzun vadeli planlamadır.",
+      "ipucu": "Kısa süreli ve anlık planlar taktik olarak bilinir.",
+      "aciklama": "Taktik, belirli bir pozisyon veya durum için geliştirilen kısa süreli planlardır.",
       "id": "s08.beden.u03.k02.kolay.1",
       "kaynak": "YZ taslağı (kazanım: BES.8.3.2)",
       "zorluk": "kolay"
     },
     {
-      "soru": "Maç sırasında anlık durumlara karşı üretilen kısa vadeli çözümlere ne denir?",
+      "soru": "Bir takımın tüm maç boyunca izlediği genel plana ne denir?",
       "secenekler": {
-        "a": "Taktik",
-        "b": "Forma",
-        "c": "Saha"
+        "a": "Skor",
+        "b": "Strateji",
+        "c": "Hata"
       },
-      "dogru": "a",
+      "dogru": "b",
       "median_time_s": 20,
-      "ipucu": "Anlık ve hızlı uygulanan çözümdür.",
+      "ipucu": "Genel ve bütünsel plana strateji denir.",
+      "aciklama": "Strateji, maçın bütününe yayılan genel ve uzun vadeli planlamadır.",
       "id": "s08.beden.u03.k02.kolay.2",
       "kaynak": "YZ taslağı (kazanım: BES.8.3.2)",
       "zorluk": "kolay"
     }
   ],
+  "kavram_haritasi": {
+    "dugumler": [
+      "Sporcu",
+      "Taktik",
+      "Strateji",
+      "Rakip",
+      "Başarı"
+    ],
+    "baglar": [
+      {
+        "kaynak": "Sporcu",
+        "hedef": "Taktik",
+        "etiket": "geliştirir"
+      },
+      {
+        "kaynak": "Sporcu",
+        "hedef": "Strateji",
+        "etiket": "belirler"
+      },
+      {
+        "kaynak": "Taktik",
+        "hedef": "Rakip",
+        "etiket": "alt eder"
+      },
+      {
+        "kaynak": "Strateji",
+        "hedef": "Başarı",
+        "etiket": "sağlar"
+      }
+    ]
+  },
+  "kartlar": [
+    {
+      "ikon": "🧠",
+      "baslik": "Oyun Zekası",
+      "metin": "Doğru zamanda doğru kararı vermek sporun en önemli parçasıdır."
+    },
+    {
+      "ikon": "🎯",
+      "baslik": "Taktiksel Odak",
+      "metin": "Rakibin zayıf noktalarını hedef alarak avantaj kazanabilirsin."
+    },
+    {
+      "ikon": "📈",
+      "baslik": "Stratejik Plan",
+      "metin": "Maçın tamamını planlayarak rakiplerinden daha hazırlıklı ol."
+    }
+  ],
+  "sesli_anlatim": "Merhaba! Bugün spor sahalarında nasıl birer oyun dehası olabileceğini konuşalım. Sence bir maçı kazanmak için sadece hızlı koşmak yeterli midir? Tabii ki hayır! Taktik ve strateji, fiziksel gücünü en verimli şekilde kullanmanı sağlar. Rakibini analiz edip ona göre plan yaparsan, maçı kazanan taraf sen olabilirsin. Hazır mısın, hadi öğrenmeye başlayalım!",
+  "hatirlatici": "Planla, gözle, taktikle; maçı kazanan sen ol yine!",
+  "terimler": [
+    {
+      "terim": "Taktik",
+      "tanim": "Anlık pozisyonlarda uygulanan küçük ölçekli oyun planı."
+    },
+    {
+      "terim": "Strateji",
+      "tanim": "Maçın tamamını kapsayan genel planlama."
+    }
+  ],
+  "neden": "Taktik ve strateji geliştirme becerisi, sporcunun sadece fiziksel kapasitesini değil zihinsel yeteneklerini de kullanmasını sağlar. Bu sayede sporcu, zor durumlarda yaratıcı çözümler üreterek oyunun kontrolünü elinde tutar. Sonuç olarak daha bilinçli ve başarılı bir performans ortaya çıkar.",
   "node_id": "s08.beden.u03.k02",
   "uretim": "llm",
   "dogrulandi": false,
-  "model": "gemini-3.5-flash-lite",
-  "olusturma": "2026-12-20T01:37:21.647746+00:00",
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T03:01:26.656347+00:00",
   "ozet_kaynak": "YZ taslağı (kazanım: BES.8.3.2)",
   "video": null
 }

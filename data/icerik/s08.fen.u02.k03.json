@@ -1,44 +1,83 @@
 {
-  "ozet": "Eşlenme sırasında DNA zincirleri ayrılır. Her eski zincir yeni zincir için kalıp olur. Hatasız eşlenme sonunda bir DNA molekülünden iki özdeş DNA molekülü oluşur.",
+  "ozet": "DNA molekülü, hücre bölünmesi öncesinde kalıtsal bilgilerin yeni hücrelere aktarılmasını sağlamak için kendini kopyalar; bu olaya DNA'nın eşlenmesi denir. Bu süreci, iki ucu kapalı bir fermuarın ortadan açılmasına benzetebiliriz. Eşlenme başladığında, DNA'nın iki zinciri arasındaki bağlar kopar ve zincirler birbirinden ayrılır. Sitoplazmada serbest halde bulunan nükleotitler çekirdeğin içine girerek açıkta kalan uçlara uygun şekilde yerleşir. Adenin nükleotitinin karşısına daima Timin, Guanin nükleotitinin karşısına ise daima Sitozin gelir. Sonuçta başlangıçtaki DNA molekülünün aynısı olan iki yeni DNA molekülü oluşur. Sık yapılan bir hata, eşlenmenin hücre bölünmesi bittikten sonra gerçekleştiğini sanmaktır; oysa eşlenme bölünme başlamadan hazırlık evresinde tamamlanır.",
   "sorular": [
     {
-      "soru": "Boşluğu hangi ifade tamamlar? Hatasız eşlenme sonunda bir DNA molekülünden … özdeş DNA molekülü oluşur.",
+      "soru": "Bir DNA eşlenmesi sırasında gerçekleşen olayların karışık listesi görselde verilmiştir. Bu olayların doğru sıralaması aşağıdakilerden hangisidir?",
       "secenekler": {
-        "a": "iki",
-        "b": "üç",
-        "c": "dört"
+        "a": "2 - 1 - 4 - 3",
+        "b": "2 - 4 - 1 - 3",
+        "c": "4 - 2 - 3 - 1"
       },
-      "dogru": "a",
-      "median_time_s": 35,
-      "ipucu": "Önce verilen durumu incele. Konu: DNA eşlenmesi.",
+      "dogru": "b",
+      "median_time_s": 45,
+      "ipucu": "Önce fermuar açılmalı, sonra nükleotitler içeri girmeli.",
+      "aciklama": "Eşlenme enzimlerle bağların kopmasıyla başlar (2), ardından sitoplazmadan nükleotitler gelir (4), uygun eşleşme yapılır (1) ve iki yeni DNA oluşur (3).",
+      "gorsel": {
+        "tur": "adimlar",
+        "baslik": "DNA Eşlenmesi Aşamaları",
+        "adimlar": [
+          "1. Uygun nükleotitlerin karşılıklı dizilmesi",
+          "2. DNA zincirlerinin bir fermuar gibi açılması",
+          "3. İki yeni ve aynı genetik yapıda DNA oluşması",
+          "4. Sitoplazmadaki serbest nükleotitlerin çekirdeğe girmesi"
+        ]
+      },
       "id": "s08.fen.u02.k03.orta.1",
       "kaynak": "YZ taslağı (kazanım: F.8.2.1.3)",
       "zorluk": "orta"
     },
     {
-      "soru": "Hangi ifade doğrudur?",
+      "soru": "Laboratuvarda bir DNA eşlenmesi takip ediliyor. Başlangıçtaki DNA'da bulunan nükleotit sayıları tabloda verilmiştir. Eşlenme hatasız tamamlandığında, sitoplazmadan çekirdeğe kaç tane Guanin nükleotidi girmiş olmalıdır?",
       "secenekler": {
-        "a": "Eşlenme sırasında DNA zincirleri ayrılır. Her eski zincir yeni zincir için enerji deposu olur.",
-        "b": "Eşlenme sırasında DNA zincirleri ayrılır. Her eski zincir yeni zincir için kalıp olur.",
-        "c": "Eşlenme sırasında DNA zincirleri ayrılır. Her eski zincir yeni zincir için kılıf olur."
+        "a": "150",
+        "b": "300",
+        "c": "75"
       },
-      "dogru": "b",
-      "median_time_s": 30,
-      "ipucu": "Seçeneklerde değişen sözcüğe dikkat et.",
+      "dogru": "c",
+      "median_time_s": 60,
+      "ipucu": "Eşlenme sonunda toplam Guanin sayısı iki katına çıkar; ancak bize 'eklenen' miktar soruluyor.",
+      "aciklama": "Başlangıçta 75 Guanin vardır. Eşlenme sonunda toplam 150 Guanin olacaktır. Aradaki fark olan 75 adet Guanin sitoplazmadan alınmıştır.",
+      "gorsel": {
+        "tur": "tablo",
+        "baslik": "Başlangıç DNA Nükleotit Sayıları",
+        "basliklar": [
+          "Nükleotit",
+          "Sayı"
+        ],
+        "satirlar": [
+          [
+            "Adenin",
+            "100"
+          ],
+          [
+            "Timin",
+            "100"
+          ],
+          [
+            "Guanin",
+            "75"
+          ],
+          [
+            "Sitozin",
+            "75"
+          ]
+        ]
+      },
       "id": "s08.fen.u02.k03.orta.2",
       "kaynak": "YZ taslağı (kazanım: F.8.2.1.3)",
       "zorluk": "orta"
     },
     {
-      "soru": "Bu örnek en çok hangi başlıkla ilgilidir? Hatasız eşlenme sonunda bir DNA molekülünden iki özdeş DNA molekülü oluşur.",
+      "soru": "DNA eşlenmesi sırasında meydana gelen hatalarla ilgili; 'tek zincirdeki kopukluklar onarılabilirken, karşılıklı iki zincirin de boş olduğu hatalar onarılamaz' bilgisi veriliyor. Buna göre hangi durumda genetik bilgi kalıcı olarak bozulur?",
       "secenekler": {
-        "a": "Mutasyon",
-        "b": "DNA eşlenmesi",
-        "c": "DNA modeli"
+        "a": "Adenin karşısının boş kalması",
+        "b": "Sitozin karşısına Guanin gelmesi",
+        "c": "Her iki zincirde karşılıklı nükleotitlerin eksik olması"
       },
-      "dogru": "b",
-      "median_time_s": 30,
-      "ipucu": "Örneğin hangi kavramı açıkladığını düşün.",
+      "dogru": "c",
+      "median_time_s": 50,
+      "ipucu": "Hücre hangi nükleotidi koyacağını referans alacak bir kalıp bulamazsa hata kalıcı olur.",
+      "aciklama": "Karşılıklı iki nükleotit de eksikse, hücre oraya ne geleceğini 'okuyamaz' ve bu durum mutasyona neden olur.",
       "id": "s08.fen.u02.k03.orta.3",
       "kaynak": "YZ taslağı (kazanım: F.8.2.1.3)",
       "zorluk": "orta"
@@ -46,39 +85,106 @@
   ],
   "kolay_sorular": [
     {
-      "soru": "Eksik sözü seç. Eşlenme sırasında DNA zincirleri ayrılır. Her eski zincir yeni zincir için … olur.",
+      "soru": "DNA eşlenmesi sırasında Adenin nükleotitinin karşısına her zaman hangi nükleotit gelir?",
       "secenekler": {
-        "a": "enerji deposu",
-        "b": "kılıf",
-        "c": "kalıp"
+        "a": "Guanin",
+        "b": "Timin",
+        "c": "Sitozin"
       },
-      "dogru": "c",
+      "dogru": "b",
       "median_time_s": 20,
-      "ipucu": "Özetteki ilk bilgiye bak.",
+      "ipucu": "At - Galatasaray kodlamasını hatırla.",
+      "aciklama": "DNA'nın yapısında baz eşleşmesi kuralına göre Adenin (A) ile Timin (T) bağ kurar.",
       "id": "s08.fen.u02.k03.kolay.1",
       "kaynak": "YZ taslağı (kazanım: F.8.2.1.3)",
       "zorluk": "kolay"
     },
     {
-      "soru": "Hangi örnek özetteki bilgiye uygundur?",
+      "soru": "DNA neden kendini eşler?",
       "secenekler": {
-        "a": "Hatasız eşlenme sonunda bir DNA molekülünden iki özdeş DNA molekülü oluşur.",
-        "b": "Hatasız eşlenme sonunda bir DNA molekülünden üç özdeş DNA molekülü oluşur.",
-        "c": "Hatasız eşlenme sonunda bir DNA molekülünden dört özdeş DNA molekülü oluşur."
+        "a": "Hücreyi küçültmek için",
+        "b": "Kalıtsal bilgiyi yeni hücrelere aktarmak için",
+        "c": "Enerji üretmek için"
       },
-      "dogru": "a",
-      "median_time_s": 20,
-      "ipucu": "Örnekteki sonucu hatırla.",
+      "dogru": "b",
+      "median_time_s": 25,
+      "ipucu": "Hücre bölündüğünde çocuk hücrelerin de bir 'kullanım kılavuzuna' ihtiyacı vardır.",
+      "aciklama": "Eşlenmenin temel amacı, genetik şifrenin eksiksiz bir şekilde yeni oluşacak hücrelere kopyalanmasıdır.",
       "id": "s08.fen.u02.k03.kolay.2",
       "kaynak": "YZ taslağı (kazanım: F.8.2.1.3)",
       "zorluk": "kolay"
     }
   ],
+  "kavram_haritasi": {
+    "dugumler": [
+      "DNA",
+      "Eşlenme",
+      "Fermuar Modeli",
+      "Nükleotitler",
+      "Yeni DNA"
+    ],
+    "baglar": [
+      {
+        "kaynak": "DNA",
+        "hedef": "Eşlenme",
+        "etiket": "yapar"
+      },
+      {
+        "kaynak": "Eşlenme",
+        "hedef": "Fermuar Modeli",
+        "etiket": "şeklinde başlar"
+      },
+      {
+        "kaynak": "Fermuar Modeli",
+        "hedef": "Nükleotitler",
+        "etiket": "ile tamamlanır"
+      },
+      {
+        "kaynak": "Nükleotitler",
+        "hedef": "Yeni DNA",
+        "etiket": "oluşturur"
+      }
+    ]
+  },
+  "kartlar": [
+    {
+      "ikon": "🧬",
+      "baslik": "DNA Kopyalama",
+      "metin": "Hücre bölünmeden önce tüm genetik bilgisini iki katına çıkarır."
+    },
+    {
+      "ikon": "🤐",
+      "baslik": "Fermuar Açılışı",
+      "metin": "Sarmal yapı enzimlerle çözülür ve iki zincir birbirinden ayrılır."
+    },
+    {
+      "ikon": "🧱",
+      "baslik": "Tamamlayıcı Parçalar",
+      "metin": "Sitoplazmadaki nükleotitler çekirdeğe girerek uygun eşlerini bulur."
+    }
+  ],
+  "sesli_anlatim": "Selam! Vücudundaki hücrelerin nasıl hep aynı kaldığını hiç düşündün mü? DNA'n bir fotokopi makinesi gibi çalışır. Bölünme başlamadan önce, DNA sarmalı bir fermuar gibi ortadan ikiye ayrılır. Peki boş kalan yerler nasıl dolar? Çekirdeğin dışındaki serbest nükleotitler içeri koşar! Adenin Timin'i, Guanin ise Sitozin'i bulur. Sonunda elinde ne mi olur? Birbirinin tıpatıp aynısı iki muhteşem DNA molekülü!",
+  "hatirlatici": "Fermuar açılır, eşler takılır, iki DNA aynen katılır.",
+  "terimler": [
+    {
+      "terim": "Replikasyon",
+      "tanim": "DNA'nın kendini eşleyerek kopyasını oluşturması süreci."
+    },
+    {
+      "terim": "Kalıp İplik",
+      "tanim": "Eşlenme sırasında karşısına yeni nükleotitlerin dizildiği eski DNA zinciri."
+    },
+    {
+      "terim": "Mutasyon",
+      "tanim": "DNA eşlenmesi sırasında onarılamayan hatalar sonucu genetik yapının değişmesi."
+    }
+  ],
+  "neden": "Canlıların büyümesi ve yaraların onarılması için yeni hücreler gerekir. Eğer DNA kendini eşlemeseydi, yeni oluşan hücrelerin yönetici molekülü olmazdı ve hayatsal faaliyetler devam edemezdi. Bu yüzden eşlenme, yaşamın sürekliliği için şarttır.",
   "node_id": "s08.fen.u02.k03",
   "uretim": "llm",
   "dogrulandi": false,
-  "model": "GPT-6",
-  "olusturma": "2026-12-19T16:45:38.694544+00:00",
+  "model": "gemini-3-flash-preview",
+  "olusturma": "2026-12-20T03:05:38.773402+00:00",
   "ozet_kaynak": "YZ taslağı (kazanım: F.8.2.1.3)",
   "video": null
 }

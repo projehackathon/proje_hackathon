@@ -1,44 +1,86 @@
 {
-  "ozet": "DNA’nın iki zinciri çift sarmal biçiminde modellenir. Modelde adenin timinle eşleşir. Guaninin karşısına sitozin gelir.",
+  "ozet": "DNA, hücrenin yönetici molekülüdür ve tüm kalıtsal bilgileri bir şifre gibi içinde barındırır. Yapısı, kıvrılmış bir ip merdivene benzediği için ikili sarmal olarak adlandırılır. Bu dev molekülün en küçük yapı birimine nükleotid denir. Bir DNA modelini legolardan yapılmış bir kuleye benzetebiliriz; her bir tuğla belirli bir sırayla dizilerek anlamlı bir bütün oluşturur. Bir nükleotid oluşturmak için fosfat, deoksiriboz şekeri ve bir organik bazın bir araya gelmesi gerekir. Modelde her zaman Adenin bazının karşısına Timin, Guanin bazının karşısına ise Sitozin gelmelidir. Sık yapılan bir hata, fosfat ve şekerin dizilimini karıştırmaktır; şeker her zaman fosfat ile organik bazın tam ortasında yer alır.",
   "sorular": [
     {
-      "soru": "Boşluğu hangi ifade tamamlar? Modelde adenin timinle eşleşir. Guaninin karşısına … gelir.",
+      "soru": "Bir bilim insanı, laboratuvarda hazırladığı DNA modelinde kullandığı malzemeleri aşağıdaki tabloda listelemiştir. Bilim insanı bu malzemelerin tamamını kullanarak en fazla kaç nükleotidli bir DNA molekülü oluşturabilir?",
       "secenekler": {
-        "a": "adenin",
-        "b": "sitozin",
-        "c": "timin"
+        "a": "10",
+        "b": "12",
+        "c": "15"
       },
       "dogru": "b",
-      "median_time_s": 35,
-      "ipucu": "Önce verilen durumu incele. Konu: DNA modeli.",
+      "median_time_s": 45,
+      "ipucu": "Nükleotid sayısı, eldeki en az miktarda olan temel parçaya göre belirlenir.",
+      "aciklama": "Her nükleotid için 1 şeker ve 1 fosfat gerekir. 12 şeker olduğu için en fazla 12 nükleotid yapılabilir, bazlar artsa da şeker bittiği için nükleotid yapılamaz.",
+      "gorsel": {
+        "tur": "tablo",
+        "baslik": "DNA Modeli Malzemeleri",
+        "basliklar": [
+          "Malzeme Adı",
+          "Miktar"
+        ],
+        "satirlar": [
+          [
+            "Fosfat",
+            "15"
+          ],
+          [
+            "Deoksiriboz Şekeri",
+            "12"
+          ],
+          [
+            "Organik Bazlar",
+            "20"
+          ]
+        ]
+      },
       "id": "s08.fen.u02.k02.orta.1",
       "kaynak": "YZ taslağı (kazanım: F.8.2.1.2)",
       "zorluk": "orta"
     },
     {
-      "soru": "Hangi ifade doğrudur?",
+      "soru": "DNA'nın tek bir zincirinde sırasıyla A-G-T-C dizilimi olduğu bilinmektedir. Bu zincirin karşısına gelecek olan tamamlayıcı zincir aşağıdakilerden hangisidir?",
       "secenekler": {
-        "a": "DNA’nın iki zinciri çift sarmal biçiminde modellenir.",
-        "b": "DNA’nın iki zinciri düz halka biçiminde modellenir.",
-        "c": "DNA’nın iki zinciri tek sıra biçiminde modellenir."
+        "a": "T-C-A-G",
+        "b": "A-G-T-C",
+        "c": "U-C-A-G"
       },
       "dogru": "a",
-      "median_time_s": 30,
-      "ipucu": "Seçeneklerde değişen sözcüğe dikkat et.",
+      "median_time_s": 35,
+      "ipucu": "Adenin her zaman Timin ile, Guanin ise Sitozin ile eşleşir.",
+      "aciklama": "DNA'da baz eşleşmesi kuralına göre A karşısına T, G karşısına ise C gelir. Bu yüzden A-G-T-C diziliminin karşısı T-C-A-G olur.",
       "id": "s08.fen.u02.k02.orta.2",
       "kaynak": "YZ taslağı (kazanım: F.8.2.1.2)",
       "zorluk": "orta"
     },
     {
-      "soru": "Bu örnek en çok hangi başlıkla ilgilidir? Modelde adenin timinle eşleşir. Guaninin karşısına sitozin gelir.",
+      "soru": "Aşağıdaki grafikte bir DNA molekülündeki organik bazların sayıları verilmiştir. Grafikteki verilere göre bu DNA molekülündeki toplam deoksiriboz şekeri sayısı kaçtır?",
       "secenekler": {
-        "a": "Klimatoloji",
-        "b": "DNA eşlenmesi",
-        "c": "DNA modeli"
+        "a": "50",
+        "b": "100",
+        "c": "150"
       },
-      "dogru": "c",
-      "median_time_s": 30,
-      "ipucu": "Örneğin hangi kavramı açıkladığını düşün.",
+      "dogru": "b",
+      "median_time_s": 50,
+      "ipucu": "Toplam nükleotid sayısı, toplam organik baz sayısına eşittir.",
+      "aciklama": "Grafikteki bazların toplamı (30+30+20+20) 100 nükleotid eder. Her nükleotitte bir şeker olduğu için toplam 100 şeker bulunur.",
+      "gorsel": {
+        "tur": "cubuk",
+        "baslik": "Organik Baz Dağılımı",
+        "etiketler": [
+          "Adenin",
+          "Timin",
+          "Guanin",
+          "Sitozin"
+        ],
+        "degerler": [
+          30.0,
+          30.0,
+          20.0,
+          20.0
+        ],
+        "birim": "Adet"
+      },
       "id": "s08.fen.u02.k02.orta.3",
       "kaynak": "YZ taslağı (kazanım: F.8.2.1.2)",
       "zorluk": "orta"
@@ -46,39 +88,115 @@
   ],
   "kolay_sorular": [
     {
-      "soru": "Eksik sözü seç. DNA’nın iki zinciri … biçiminde modellenir.",
+      "soru": "DNA molekülünün yapı birimi aşağıdakilerden hangisidir?",
       "secenekler": {
-        "a": "tek sıra",
-        "b": "düz halka",
-        "c": "çift sarmal"
+        "a": "Gen",
+        "b": "Nükleotid",
+        "c": "Kromozom"
       },
-      "dogru": "c",
+      "dogru": "b",
       "median_time_s": 20,
-      "ipucu": "Özetteki ilk bilgiye bak.",
+      "ipucu": "Hücrenin en küçük yapı taşı hücreyse, DNA'nınki de budur.",
+      "aciklama": "DNA'yı oluşturan en küçük yapısal parçalara nükleotid adı verilir.",
       "id": "s08.fen.u02.k02.kolay.1",
       "kaynak": "YZ taslağı (kazanım: F.8.2.1.2)",
       "zorluk": "kolay"
     },
     {
-      "soru": "Hangi örnek özetteki bilgiye uygundur?",
+      "soru": "DNA modelinde merdivenin basamaklarını hangi yapılar oluşturur?",
       "secenekler": {
-        "a": "Modelde adenin timinle eşleşir. Guaninin karşısına adenin gelir.",
-        "b": "Modelde adenin timinle eşleşir. Guaninin karşısına sitozin gelir.",
-        "c": "Modelde adenin timinle eşleşir. Guaninin karşısına timin gelir."
+        "a": "Sadece fosfatlar",
+        "b": "Sadece şekerler",
+        "c": "Karşılıklı gelen organik bazlar"
       },
-      "dogru": "b",
-      "median_time_s": 20,
-      "ipucu": "Örnekteki sonucu hatırla.",
+      "dogru": "c",
+      "median_time_s": 25,
+      "ipucu": "Merdivenin kollarını şeker ve fosfat, basamaklarını ise bazlar oluşturur.",
+      "aciklama": "DNA sarmalında organik bazlar (A, T, G, C) karşılıklı dizilerek merdivenin basamaklarını meydana getirir.",
       "id": "s08.fen.u02.k02.kolay.2",
       "kaynak": "YZ taslağı (kazanım: F.8.2.1.2)",
       "zorluk": "kolay"
     }
   ],
+  "kavram_haritasi": {
+    "dugumler": [
+      "DNA",
+      "Nükleotid",
+      "Fosfat",
+      "Deoksiriboz Şekeri",
+      "Organik Baz"
+    ],
+    "baglar": [
+      {
+        "kaynak": "DNA",
+        "hedef": "Nükleotid",
+        "etiket": "yapı birimidir"
+      },
+      {
+        "kaynak": "Nükleotid",
+        "hedef": "Fosfat",
+        "etiket": "içerir"
+      },
+      {
+        "kaynak": "Nükleotid",
+        "hedef": "Deoksiriboz Şekeri",
+        "etiket": "içerir"
+      },
+      {
+        "kaynak": "Nükleotid",
+        "hedef": "Organik Baz",
+        "etiket": "içerir"
+      }
+    ]
+  },
+  "kartlar": [
+    {
+      "ikon": "🧬",
+      "baslik": "İkili Sarmal",
+      "metin": "DNA'nın bükülmüş merdiven şeklindeki özel yapısına verilen isimdir."
+    },
+    {
+      "ikon": "🧩",
+      "baslik": "Nükleotid",
+      "metin": "Fosfat, şeker ve organik bazdan oluşan DNA yapı birimidir."
+    },
+    {
+      "ikon": "🍬",
+      "baslik": "Deoksiriboz",
+      "metin": "DNA'ya adını veren, nükleotidlerin merkezinde bulunan özel şekerdir."
+    },
+    {
+      "ikon": "🔗",
+      "baslik": "Baz Eşleşmesi",
+      "metin": "Adenin ile Timin, Guanin ile Sitozin daima el ele tutuşur."
+    }
+  ],
+  "sesli_anlatim": "Selam! Vücudunun tüm planlarının minicik bir molekülde saklı olduğunu biliyor musun? DNA'yı iki ucu ters yönlere çevrilmiş bir ip merdiven gibi düşünebilirsin. Peki, bu merdiven nelerden yapılmış olabilir? Her basamakta iki arkadaş el ele tutuşuyor: Adenin ve Timin bir çift, Guanin ve Sitozin ise diğer çift. Bu arkadaşlar asla birbirini satmaz, her zaman aynı kişiyle eşleşirler. Merdivenin kenarları ise sağlam şeker ve fosfat moleküllerinden oluşur. Eğer bu eşleşmelerden biri yanlış olsaydı, sarmal yapı bozulurdu. Sence DNA neden düz bir merdiven değil de sarmal bir yapıdadır? Çünkü bu sayede çok daha fazla bilgi çok daha küçük bir alana sığabiliyor!",
+  "hatirlatici": "At Gelsin, Şeker Merkeze Geçsin! (A-T, G-C)",
+  "terimler": [
+    {
+      "terim": "Nükleotid",
+      "tanim": "DNA'nın en küçük yapı birimi."
+    },
+    {
+      "terim": "Deoksiriboz",
+      "tanim": "DNA nükleotidlerinde bulunan 5 karbonlu şeker."
+    },
+    {
+      "terim": "Adenin",
+      "tanim": "Timin bazı ile eşleşen organik baz."
+    },
+    {
+      "terim": "Guanin",
+      "tanim": "Sitozin bazı ile eşleşen organik baz."
+    }
+  ],
+  "neden": "DNA'nın özel yapısı sayesinde kalıtsal bilgiler nesilden nesile korunarak aktarılır. Belirli bazların anahtar-kilit uyumuyla eşleşmesi, hücre bölünürken DNA'nın hatasız bir şekilde kopyalanmasını sağlar.",
   "node_id": "s08.fen.u02.k02",
   "uretim": "llm",
   "dogrulandi": false,
-  "model": "GPT-6",
-  "olusturma": "2026-12-19T16:45:38.687852+00:00",
+  "model": "gemini-3-flash-preview",
+  "olusturma": "2026-12-20T03:05:35.642103+00:00",
   "ozet_kaynak": "YZ taslağı (kazanım: F.8.2.1.2)",
   "video": null
 }

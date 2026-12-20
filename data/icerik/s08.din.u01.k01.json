@@ -1,44 +1,65 @@
 {
-  "ozet": "Kader inancı, evrendeki her şeyin Allah tarafından belirli bir ölçü, düzen ve uyum içinde yaratıldığını ifade eden temel bir inanç esasdır. Yüce Allah evreni yaratırken hiçbir şeyi rastgele bırakmamış, her varlığa belirli bir yasa ve denge vermiştir. Örneğin, doğadaki su döngüsü, mevsimlerin oluşumu ve insan vücudundaki sistemler kusursuz bir ölçünün varlığını açıkça gösterir. Bu düzenin gerçekleşmesine ise kaza denir, yani önceden belirlenen bu ölçünün yeri ve zamanı geldiğinde hayata geçmesidir. Günlük hayatta sık yapılan bir yanlış, kaderi sadece insanın elinde olmayan olumsuzluklar olarak düşünmek ve tembelliğe bahane etmektir. Oysa evrendeki bu muazzam düzen, bizim de hayatımızda akıl ve irademizle bir çaba göstermemiz gerektiğini vurgular. Evrendeki fiziksel, biyolojik ve toplumsal yasalar Allah'ın koyduğu bu ölçünün somut birer kanıtıdır. Dolayısıyla kader, her şeyin bilinçli bir plan çerçevesinde var edildiğini bize hatırlatır.",
+  "ozet": "Kader, Yüce Allah'ın evrendeki her şeyi belirli bir ölçü, düzen ve plan dahilinde yaratmasıdır. Kaza ise bu planlanan şeylerin vakti geldiğinde gerçekleşmesi olarak tanımlanır. Örneğin, bir tohumun ağaca dönüşmesi süreci kaderdir, o tohumun filizlenip büyümesi ise kazadır. Evrendeki atomlardan galaksilere kadar her varlık bu mükemmel sistemin bir parçasıdır. Pek çok kişi kaderi sadece yaşanılan olumsuzluklar veya zorunlu seçimler sanır. Ancak kader, aslında evrenin işleyişindeki mükemmel matematiksel denge ve uyumdur.",
   "sorular": [
     {
-      "soru": "Bir çiftçi, bahçesine domates ekerken toprak ısısını, su miktarını ve güneş ışığı alüminyum oranını hesaplayarak en uygun zamanı seçmiştir. Bu durum evrendeki hangi kavramla doğrudan ilişkilendirilebilir?",
+      "soru": "Bir mimarın binayı inşa etmeden önce projesini çizip ölçülerini belirlemesi, ardından işçilerin bu plana göre binayı yapması hangi kavramlarla ilişkilidir?",
       "secenekler": {
-        "a": "Yalnızca tesadüfi olaylar",
-        "b": "Allah'ın koyduğu ölçü ve düzen",
-        "c": "İnsanın doğaya müdahale hakkı"
+        "a": "İrade ve Tevekkül",
+        "b": "Kader ve Kaza",
+        "c": "Rızık ve Ecel"
       },
       "dogru": "b",
       "median_time_s": 45,
-      "ipucu": "Çiftçinin dikkate aldığı unsurlar evrendeki uyumu gösterir.",
+      "ipucu": "Planlamak kader, uygulamak kazadır.",
+      "aciklama": "Mimarın ölçüleri belirlemesi Allah'ın takdirine yani kadere, inşaatın gerçekleşmesi ise kazaya karşılık gelir.",
       "id": "s08.din.u01.k01.orta.1",
       "kaynak": "YZ taslağı (kazanım: DKAB.8.1.1)",
       "zorluk": "orta"
     },
     {
-      "soru": "Meteoroloji uzmanları yaptıkları araştırmalarda, yağmurun yağması için buharlaşma, yoğunlaşma ve hava sıcaklığı gibi birçok faktörün belli bir dengede gerçekleşmesi gerektiğini belirtmişlerdir. Bu açıklama aşağıdaki ayetlerden hangisiyle en iyi desteklenir?",
+      "soru": "Hava durumu verilerine göre yağmurun yağma ihtimalinin hesaplanması ve belirlenen zamanda yağması süreci incelendiğinde hangisi daha doğrudur?",
       "secenekler": {
-        "a": "Biz her şeyi bir ölçüye göre yarattık.",
-        "b": "İnsan için ancak çalıştığı vardır.",
-        "c": "Gökleri ve yeri direksiz yaratan O'dur."
+        "a": "Ölçü ve düzen sadece insan davranışlarında vardır",
+        "b": "Doğal olaylar rastgele gerçekleşir ve plan dışıdır",
+        "c": "Evrendeki her olay Allah'ın belirlediği bir düzen içinde gerçekleşir"
       },
-      "dogru": "a",
+      "dogru": "c",
       "median_time_s": 50,
-      "ipucu": "Metinde geçen 'belirli bir denge' kelimesine odaklan.",
+      "ipucu": "Evrende başıboş hiçbir şey yoktur.",
+      "aciklama": "Evrendeki tüm doğa olayları, Allah'ın yarattığı fiziksel yasalar çerçevesinde bir düzen içinde işler.",
+      "gorsel": {
+        "tur": "tablo",
+        "baslik": "Doğa Olayı Süreci",
+        "basliklar": [
+          "Aşama",
+          "Durum"
+        ],
+        "satirlar": [
+          [
+            "Bilgi",
+            "İhtimalin varlığı"
+          ],
+          [
+            "Gerçekleşme",
+            "Vaktin gelmesi"
+          ]
+        ]
+      },
       "id": "s08.din.u01.k01.orta.2",
       "kaynak": "YZ taslağı (kazanım: DKAB.8.1.1)",
       "zorluk": "orta"
     },
     {
-      "soru": "Günlük hayatta bazı insanlar sınavda başarısız olduklarında 'Ne yapalım kaderimiz böyleymiş' diyerek ders çalışmayı bırakmaktadırlar. Bu düşünce tarzı kader ve kaza inancı açısından aşağıdakilerden hangisiyle çelişir?",
+      "soru": "Bir çiçek tohumunun toprağa ekilip uygun şartlar altında büyümesini izleyen bir öğrenci, bu durumu nasıl yorumlamalıdır?",
       "secenekler": {
-        "a": "Allah'ın evrende bir ölçü koymasıyla",
-        "b": "İnsanın akıl ve irade sahibi bir varlık olmasıyla",
-        "c": "Doğadaki biyolojik yasaların işleyişiyle"
+        "a": "Tohumun büyümesi tamamen tesadüflere bağlıdır",
+        "b": "Bitkinin büyümesi Allah'ın koyduğu biyolojik ölçü ve düzenle ilgilidir",
+        "c": "İnsan müdahalesi olmadan doğada hiçbir değişim yaşanmaz"
       },
       "dogru": "b",
-      "median_time_s": 60,
-      "ipucu": "İnsanın gayret gösterme sorumluluğunu hatırla.",
+      "median_time_s": 40,
+      "ipucu": "Her canlı belirli bir biyolojik sisteme göre gelişir.",
+      "aciklama": "Canlıların gelişim süreçleri Allah'ın evrene koyduğu sünnetullah denilen ölçülere uygun olarak gerçekleşir.",
       "id": "s08.din.u01.k01.orta.3",
       "kaynak": "YZ taslağı (kazanım: DKAB.8.1.1)",
       "zorluk": "orta"
@@ -46,39 +67,102 @@
   ],
   "kolay_sorular": [
     {
-      "soru": "Evrendeki her şeyin bir plan ve denge içinde yaratıldığını ifade eden temel kavram hangisidir?",
+      "soru": "Allah'ın evrendeki her şeyi bir plan ve ölçüye göre önceden belirlemesine ne ad verilir?",
       "secenekler": {
         "a": "Kader",
-        "b": "Sadaka",
-        "c": "Hac"
+        "b": "Ecel",
+        "c": "Tevekkül"
       },
       "dogru": "a",
       "median_time_s": 20,
-      "ipucu": "Ünitemizin adını oluşturan ilk kelimedir.",
+      "ipucu": "Önceden planlama, belirleme anlamındadır.",
+      "aciklama": "Kader, Allah'ın evrendeki her şeyi belirli bir ölçüye göre takdir etmesidir.",
       "id": "s08.din.u01.k01.kolay.1",
       "kaynak": "YZ taslağı (kazanım: DKAB.8.1.1)",
       "zorluk": "kolay"
     },
     {
-      "soru": "Önceden takdir edilen bu ölçü ve düzenin zamanı gelince gerçekleşmesine ne ad verilir?",
+      "soru": "Planlanan ve belirlenen bir olayın zamanı gelince gerçekleşmesine ne denir?",
       "secenekler": {
-        "a": "Kaza",
-        "b": "Zekat",
-        "c": "Oruç"
+        "a": "Kader",
+        "b": "Kaza",
+        "c": "Ölçü"
       },
-      "dogru": "a",
-      "median_time_s": 25,
-      "ipucu": "Kaderin yeri ve zamanı gelince hayata geçmesidir.",
+      "dogru": "b",
+      "median_time_s": 20,
+      "ipucu": "Olup biten her şey bu kavramla ifade edilir.",
+      "aciklama": "Kaderin zamanı gelince ortaya çıkmasına veya uygulanmasına kaza denir.",
       "id": "s08.din.u01.k01.kolay.2",
       "kaynak": "YZ taslağı (kazanım: DKAB.8.1.1)",
       "zorluk": "kolay"
     }
   ],
+  "kavram_haritasi": {
+    "dugumler": [
+      "Allah",
+      "Kader",
+      "Kaza",
+      "Ölçü",
+      "Düzen"
+    ],
+    "baglar": [
+      {
+        "kaynak": "Allah",
+        "hedef": "Kader",
+        "etiket": "belirler"
+      },
+      {
+        "kaynak": "Kader",
+        "hedef": "Ölçü",
+        "etiket": "içerir"
+      },
+      {
+        "kaynak": "Kader",
+        "hedef": "Kaza",
+        "etiket": "sonuçlanır"
+      },
+      {
+        "kaynak": "Allah",
+        "hedef": "Düzen",
+        "etiket": "yaratır"
+      }
+    ]
+  },
+  "kartlar": [
+    {
+      "ikon": "📐",
+      "baslik": "Kaderin Ölçüsü",
+      "metin": "Allah evrendeki her şeyi bir plan, ölçü ve denge ile yaratmıştır."
+    },
+    {
+      "ikon": "⏳",
+      "baslik": "Zamanı Gelince",
+      "metin": "Kaderde belirlenen olayların vakti gelince gerçekleşmesine kaza adı verilir."
+    },
+    {
+      "ikon": "🌍",
+      "baslik": "Mükemmel Düzen",
+      "metin": "Evrenin işleyişinde hiçbir başıboşluk yoktur; her şey bir nizam içindedir."
+    }
+  ],
+  "sesli_anlatim": "Merhaba arkadaşım, bugün evrendeki mükemmel düzeni konuşuyoruz. Sence yıldızların birbirine çarpmadan hareket etmesi tesadüf olabilir mi? Elbette hayır, çünkü her şey Allah'ın koyduğu bir ölçüyle gerçekleşiyor. Kader, Allah'ın dünyayı bir proje gibi tasarlamasıdır; kaza ise o projenin hayat bulmasıdır. Sen de çevrene baktığında bu düzeni görebiliyor musun?",
+  "hatirlatici": "Kader plandır, kaza oluş, düzendir evrenin yolu bu duruş.",
+  "terimler": [
+    {
+      "terim": "Kader",
+      "tanim": "Allah'ın her şeyi bir ölçü ve planla belirlemesi."
+    },
+    {
+      "terim": "Kaza",
+      "tanim": "Belirlenenlerin vaktinde gerçekleşmesi."
+    }
+  ],
+  "neden": "Evrendeki her şeyin bir ölçü içinde yaratılmasının temel nedeni, kaosun önüne geçip yaşamın sürekliliğini sağlamaktır. Bu mükemmel denge sayesinde doğa olayları tutarlı bir şekilde işler ve bizler de hayatımızı planlayabiliriz.",
   "node_id": "s08.din.u01.k01",
   "uretim": "llm",
   "dogrulandi": false,
-  "model": "gemini-3.5-flash-lite",
-  "olusturma": "2026-12-20T01:37:59.570383+00:00",
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T03:01:33.521711+00:00",
   "ozet_kaynak": "YZ taslağı (kazanım: DKAB.8.1.1)",
   "video": null
 }

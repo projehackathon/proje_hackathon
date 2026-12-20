@@ -1,44 +1,83 @@
 {
-  "ozet": "Grup liderligi, spor aktivitelerinde ortak amaca ulasmak icin takimi yonlendirme ve motive etme becerisidir. Beden egitimi dersinde basketbol oynarken kaptanin arkadaslarina pas alacaklari yerleri gostermesi ve hata yaptiklarinda moral vermesi bu duruma guzel bir ornektir. Sik yapilan bir yanlis ise liderin sadece kendi basina sayi atmaya odaklanmasi ve diger takim uyelerinin goruslerini dikkate almamasidir. Gercek bir lider, arkadaslarinin guclu yonlerini fark ederek herkesin oyundan keyif almasini saglar. Takim ici iletisimi guclu tutarak zor anlarda bile motivasyonu yuksek tutar. Kurallara adil bir sekilde uyar ve hakeme saygi gostererek diger oyunculara ornek olur. Basarili bir grup lideri olmak icin once iyi bir dinleyici olmak ve arkadaslarina deger vermek gerekir.",
+  "ozet": "Spor oyunlarında grup liderliği, takım arkadaşlarını ortak bir hedefe yönlendiren, onları motive eden ve oyun içindeki uyumu koruyan kilit bir roldür. Liderlik sadece kaptanlık değil, sahada sorumluluk almak ve arkadaşlarının özgüvenini artırmaktır. Örneğin, bir voleybol maçında hata yapan arkadaşına kızmak yerine onu yüreklendiren oyuncu, oyun liderliğini sergiliyor demektir. Liderin bir diğer görevi de oyun kurallarını hatırlatıp hakemle sağlıklı iletişim kurmaktır. Sık yapılan en büyük yanlış ise liderin sadece kendi başarısına odaklanması ve arkadaşlarını eleştirmesidir. İyi bir lider, takımın başarısını kendi başarısının önüne koyarak herkesin potansiyelini kullanmasına yardımcı olur. Bu sayede takım sadece oyunla değil, birlik ruhuyla da güçlenir.",
   "sorular": [
     {
-      "soru": "Okul basketbol turnuvasinda kaptan olan Deniz, mac sirasinda takiminin geriye dustugunu gorur. Zaman amasindan yararlanarak arkadaslarini toplar, sakin olmalarini soyler ve savunmada yardimlasma taktigini hatirlatir. Deniz'in bu davranisi hangi ozelligi gosterir?",
+      "soru": "Bir basketbol maçında takımınız geriye düştüğünde, liderlik özellikleri gösteren bir oyuncu nasıl davranmalıdır?",
       "secenekler": {
-        "a": "Bireysel basariyi on planda tutma",
-        "b": "Etkili grup liderligi ve motivasyon",
-        "c": "Sadece kendi performansina odaklanma"
+        "a": "Hata yapan arkadaşlarına sürekli bağırarak oyun disiplinini sağlamaya çalışmalı.",
+        "b": "Arkadaşlarını motive edici sözlerle teşvik edip sakin kalmaları için yönlendirmeli.",
+        "c": "Kendi bireysel performansını artırmak için pas vermeyi tamamen bırakmalı."
       },
       "dogru": "b",
       "median_time_s": 45,
-      "ipucu": "Kaptanin takim arkadaslarini sakinlestirip taktik vermesi liderlik gostergesidir.",
+      "ipucu": "Liderlik, takımı bir arada tutan birleştirici bir güçtür.",
+      "aciklama": "Liderlik, zor zamanlarda takımı sakinleştirip ortak hedefe odaklanmayı gerektirir, bu yüzden teşvik edici tavır en doğru yoldur.",
       "id": "s08.beden.u02.k03.orta.1",
       "kaynak": "YZ taslağı (kazanım: BES.8.2.3)",
       "zorluk": "orta"
     },
     {
-      "soru": "Voleybol macinda takim kaptani olan Eylul, yeni baslayan bir oyuncunun surekli topu kacirdigini gorur. Eylul'un asagidakilerden hangisini yapmasi dogru bir grup liderligi ornegidir?",
+      "soru": "Takım kaptanı olarak görev yapan bir öğrencinin, aşağıdaki adımları hangi sırayla uygulaması oyun liderliği açısından en sağlıklıdır?",
       "secenekler": {
-        "a": "Oyuncuyu oyundan cikarmasi icin ogretmene sikayet etmek",
-        "b": "Arkadasina destek olup dogru durus pozisyonunu gostermek",
-        "c": "Hata yaptigi icin diger arkadaslarinin onu elestirmesine izin vermek"
+        "a": "Isınma, strateji planlama, motive etme ve oyun değerlendirme.",
+        "b": "Oyun kurallarına uymama, bireysel şov yapma, sadece kendini düşünme.",
+        "c": "Hakemle tartışma, arkadaşlarına eleştiri, oyun planını yok sayma."
       },
-      "dogru": "b",
+      "dogru": "a",
       "median_time_s": 50,
-      "ipucu": "Liderler arkadaslarini elestirmek yerine onlara ogretici ve destekleyici yaklasir.",
+      "ipucu": "İyi bir süreç yönetimi, planlama ile başlar ve değerlendirme ile biter.",
+      "aciklama": "Doğru bir grup liderliği hazırlık, uygulama ve süreç değerlendirme döngüsünü profesyonelce yürütmeyi kapsar.",
+      "gorsel": {
+        "tur": "adimlar",
+        "baslik": "Liderlik Uygulama Süreci",
+        "adimlar": [
+          "Isınma ve Hazırlık",
+          "Strateji Planlama",
+          "Motive Etme",
+          "Oyun Değerlendirme"
+        ]
+      },
       "id": "s08.beden.u02.k03.orta.2",
       "kaynak": "YZ taslağı (kazanım: BES.8.2.3)",
       "zorluk": "orta"
     },
     {
-      "soru": "Futbol turnuvasinda kendi takimindan bir oyuncu rakip oyuncuya sinirlenip tartismaya baslar. Takim lideri Kaan'in bu durumda ilk olarak ne yapmasi beklenir?",
+      "soru": "Aşağıdaki tabloda bir takım içindeki üç oyuncunun maç sırasındaki liderlik davranışları puanlanmıştır. Hangi oyuncu grup liderliği özelliklerini en dengeli şekilde sergilemektedir?",
       "secenekler": {
-        "a": "Tartismaya dahil olup rakip oyuncuya bagirmak",
-        "b": "Arkadasini sakinlestirerek oyuna odaklanmasini saglamak",
-        "c": "Olaylara hic karismayip kenarda beklemek"
+        "a": "Ahmet",
+        "b": "Zeynep",
+        "c": "Can"
       },
       "dogru": "b",
-      "median_time_s": 40,
-      "ipucu": "Iyi bir lider takim icindeki gerginlikleri yatistiran kisidir.",
+      "median_time_s": 60,
+      "ipucu": "Yüksek puanlar, olumlu liderlik davranışlarının daha fazla sergilendiğini gösterir.",
+      "aciklama": "Zeynep, hem destekleme hem de stratejik yönlendirme kategorilerinde yüksek puan alarak en iyi grup lideri örneği sergilemektedir.",
+      "gorsel": {
+        "tur": "tablo",
+        "baslik": "Oyuncu Performans Analizi",
+        "basliklar": [
+          "Oyuncu",
+          "Destekleme (1-10)",
+          "Yönlendirme (1-10)"
+        ],
+        "satirlar": [
+          [
+            "Ahmet",
+            "5",
+            "8"
+          ],
+          [
+            "Zeynep",
+            "9",
+            "9"
+          ],
+          [
+            "Can",
+            "8",
+            "4"
+          ]
+        ]
+      },
       "id": "s08.beden.u02.k03.orta.3",
       "kaynak": "YZ taslağı (kazanım: BES.8.2.3)",
       "zorluk": "orta"
@@ -46,39 +85,102 @@
   ],
   "kolay_sorular": [
     {
-      "soru": "Asagidakilerden hangisi bir spor oyununda grup liderinin gorevlerinden biridir?",
+      "soru": "Aşağıdakilerden hangisi bir spor oyununda grup liderinin en önemli görevlerinden biridir?",
       "secenekler": {
-        "a": "Takim arkadaslarini motive etmek",
-        "b": "Sadece kendi basina oynamak",
-        "c": "Kurallari hiçe saymak"
+        "a": "Sadece hakemle tartışmak",
+        "b": "Takım arkadaşlarını motive etmek",
+        "c": "Rakip takımla alay etmek"
       },
-      "dogru": "a",
+      "dogru": "b",
       "median_time_s": 20,
-      "ipucu": "Liderler takimini her zaman cesaretlendirir.",
+      "ipucu": "Liderlik pozitif birleştirici bir davranıştır.",
+      "aciklama": "Liderin temel görevi takım içindeki uyumu ve motivasyonu en üst seviyede tutmaktır.",
       "id": "s08.beden.u02.k03.kolay.1",
       "kaynak": "YZ taslağı (kazanım: BES.8.2.3)",
       "zorluk": "kolay"
     },
     {
-      "soru": "Beden egitimi dersinde grup liderligi yaparken hangi tutum sergilenmelidir?",
+      "soru": "Grup liderliği sergileyen bir öğrencinin oyun sırasında arkadaşına karşı takınması gereken doğru tutum hangisidir?",
       "secenekler": {
-        "a": "Bencil davranmak",
-        "b": "Adil ve birlestirici olmak",
-        "c": "Arkadaslarini azarlamak"
+        "a": "Hata yaptığında hemen onu eleştirmek",
+        "b": "Destekleyici ve yol gösterici olmak",
+        "c": "Onu oyun dışı bırakmak"
       },
       "dogru": "b",
       "median_time_s": 20,
-      "ipucu": "Liderlik her zaman adalet ve birlik gerektirir.",
+      "ipucu": "Lider arkadaşının hata yapması durumunda onu dışlamaz, aksine toparlar.",
+      "aciklama": "İyi bir lider, takım arkadaşının moralini yüksek tutarak oyun performansını artırır.",
       "id": "s08.beden.u02.k03.kolay.2",
       "kaynak": "YZ taslağı (kazanım: BES.8.2.3)",
       "zorluk": "kolay"
     }
   ],
+  "kavram_haritasi": {
+    "dugumler": [
+      "Grup Liderliği",
+      "Takım Uyumu",
+      "Motivasyon",
+      "Sorumluluk Alma",
+      "İletişim"
+    ],
+    "baglar": [
+      {
+        "kaynak": "Grup Liderliği",
+        "hedef": "Motivasyon",
+        "etiket": "artırır"
+      },
+      {
+        "kaynak": "Grup Liderliği",
+        "hedef": "Sorumluluk Alma",
+        "etiket": "gerekir"
+      },
+      {
+        "kaynak": "Grup Liderliği",
+        "hedef": "Takım Uyumu",
+        "etiket": "sağlar"
+      },
+      {
+        "kaynak": "İletişim",
+        "hedef": "Takım Uyumu",
+        "etiket": "pekiştirir"
+      }
+    ]
+  },
+  "kartlar": [
+    {
+      "ikon": "🤝",
+      "baslik": "Takım Birliği",
+      "metin": "Lider, tüm oyuncuları tek bir amaç etrafında toplamayı başaran kişidir."
+    },
+    {
+      "ikon": "🗣️",
+      "baslik": "Etkili İletişim",
+      "metin": "Doğru mesajlar vererek takım arkadaşlarının hata yapma riskini azaltır."
+    },
+    {
+      "ikon": "🎯",
+      "baslik": "Ortak Hedef",
+      "metin": "Kişisel hırslar yerine takımın başarısını ön plana koyar."
+    }
+  ],
+  "sesli_anlatim": "Merhaba sporcu arkadaşım! Hiç sahada bir arkadaşının sana 'hadi yapabilirsin' dediğini duydun mu? İşte bu, liderliktir. Liderlik sadece en iyi oynayan olmak değil, en çok destekleyen olmaktır. Sence bir takımda lider olmasaydı neler değişirdi? Muhtemelen karmaşa olurdu, değil mi? Lider, takımın kalbidir ve herkesin ritmini dengeler. Bugün senin sahada herkesin yüzünü güldüren o lider olmanı bekliyorum.",
+  "hatirlatici": "Takıma destek ol, neşe saç, liderlik yolunda adım at!",
+  "terimler": [
+    {
+      "terim": "Liderlik",
+      "tanim": "Bir grup içerisinde diğerlerini hedefe yönlendirme ve etkileme yeteneği."
+    },
+    {
+      "terim": "Takım Uyumu",
+      "tanim": "Oyuncuların ortak bir amaç için birlikte ve dengeli hareket etme becerisi."
+    }
+  ],
+  "neden": "Takım sporlarında başarı, sadece bireysel teknikle değil, grubun uyumlu çalışmasıyla gelir. Liderlik, bu uyumu sağlamak için gereken motivasyonu ve düzeni oluşturur. Bir lider olduğunda takımın morali artar ve oyun planı daha kararlı şekilde uygulanır.",
   "node_id": "s08.beden.u02.k03",
   "uretim": "llm",
   "dogrulandi": false,
-  "model": "gemini-3.5-flash-lite",
-  "olusturma": "2026-12-20T01:37:08.689444+00:00",
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T03:00:32.985848+00:00",
   "ozet_kaynak": "YZ taslağı (kazanım: BES.8.2.3)",
   "video": null
 }

@@ -1,44 +1,82 @@
 {
-  "ozet": "Adil oyun anlayışı, spor yaparken kurallara uymak, rakibe ve hakeme saygı duymak demektir. Bu kavram, oyunun ruhunu korumak ve herkesin eşit şartlarda yarışmasını sağlamak için temel bir kuraldır. Örneğin, basketbol maçında topu rakibinden dışarı çıkaran bir oyuncunun bunu hakeme dürüstçe söylemesi adil oyunun en güzel göstergesidir. Sık yapılan yanlışlardan biri ise, kazanmak için kuralları esnetmenin ya da hakem görmediğinde hile yapmanın mubah olduğunu düşünmektir. Oysa sporun asıl amacı dostluk ve dürüstlüktür. Adil oyun, sadece kazanmakla değil, nasıl mücadele ettiğimizle ölçülür. Bu anlayışı benimseyen sporcular, hem takım arkadaşları hem de rakipleri tarafından her zaman takdir edilirler. Unutulmamalıdır ki en güzel galibiyet, dürüstçe kazanılan zaferdir.",
+  "ozet": "Adil oyun, yani 'fair play', sporun sadece kazanmak için değil, kurallara ve rakiplere saygı duyarak yapılmasıdır. Bir oyunda kurallara uymak, hakem kararlarına itiraz etmemek ve hata yapan rakibe karşı anlayışlı olmak bu anlayışın temelidir. Örneğin, basketbol maçında rakibiniz topu dışarı çıkardığında hakem bunu görmediyse, topun sizden çıktığını dürüstçe söylemek gerçek bir sporcu davranışıdır. Ancak, bazen kazanma hırsıyla rakibi engellemek veya kasten faul yapmak çok sık yapılan bir hatadır. Spor, sadece fiziksel bir beceri değil, aynı zamanda karakterin ve dürüstlüğün sınavıdır. Kurallar dışına çıkmak oyundan alınan keyfi azaltır ve başarıyı gölgeler.",
   "sorular": [
     {
-      "soru": "Bir futbol maçında kaleciyle karşı karşıya kalan Kerem, topu kontrol etmeye çalışırken rakibine çarparak dışarı çıkmıştır. Hakem korner kararı vermiştir. Kerem'in, hakeme topun kendisinden çıktığını söylemesi hangi kavramla doğrudan ilişkilidir?",
+      "soru": "Bir voleybol maçında rakip oyuncunun smaç vururken fileye temas ettiğini gördün ancak hakem bunu fark etmedi. Adil oyun anlayışına göre ne yapmalısın?",
       "secenekler": {
-        "a": "Bireysel başarı",
-        "b": "Adil oyun anlayışı",
-        "c": "Taktiksel zeka"
+        "a": "Hakemin hatasından yararlanıp oyuna devam etmelisin.",
+        "b": "Durumu hakeme dürüstçe belirtip puanı rakibe teslim etmelisin.",
+        "c": "Takım arkadaşlarından bu durumu gizlemelerini istemelisin."
       },
       "dogru": "b",
       "median_time_s": 45,
-      "ipucu": "Kurallara bağlı kalarak dürüst davranmayı düşün.",
+      "ipucu": "Kazanmaktan ziyade oyunun dürüstlüğü ve adaleti senin için ne ifade ediyor?",
+      "aciklama": "Adil oyun, hata durumlarında dürüst davranarak oyunun ruhunu korumayı gerektirir.",
       "id": "s08.beden.u02.k04.orta.1",
       "kaynak": "YZ taslağı (kazanım: kod yok)",
       "zorluk": "orta"
     },
     {
-      "soru": "Voleybol okul takımında oynayan Deniz, antrenmanda rakip takım oyuncusunun sakatlandığını görünce oyunu durdurmuş ve yardım etmiştir. Bu davranış hakkında aşağıdakilerden hangisi söylenebilir?",
+      "soru": "Aşağıdaki tabloda bir müsabaka sonrası takımların sergilediği davranışlar verilmiştir. Hangisi en iyi 'fair play' örneğidir?",
       "secenekler": {
-        "a": "Sadece kazanmaya odaklanmıştır",
-        "b": "Rakibe ve oyuna saygı göstermiştir",
-        "c": "Oyunun temposunu düşürmüştür"
+        "a": "1. Takım",
+        "b": "2. Takım",
+        "c": "3. Takım"
       },
-      "dogru": "b",
-      "median_time_s": 40,
-      "ipucu": "Rakibin sağlığı her şeyden önce gelir.",
+      "dogru": "c",
+      "median_time_s": 60,
+      "ipucu": "Sadece kurallara uymak yeterli değildir, rakibe saygı ve centilmenlik de önemlidir.",
+      "aciklama": "3. Takım hem kurallara uymuş hem de rakibi tebrik ederek centilmenlik göstermiştir.",
+      "gorsel": {
+        "tur": "tablo",
+        "baslik": "Takımların Müsabaka Davranışları",
+        "basliklar": [
+          "Takım",
+          "Kural Uyumu",
+          "Rakibe Saygı"
+        ],
+        "satirlar": [
+          [
+            "1. Takım",
+            "Yüksek",
+            "Düşük"
+          ],
+          [
+            "2. Takım",
+            "Düşük",
+            "Orta"
+          ],
+          [
+            "3. Takım",
+            "Yüksek",
+            "Yüksek"
+          ]
+        ]
+      },
       "id": "s08.beden.u02.k04.orta.2",
       "kaynak": "YZ taslağı (kazanım: kod yok)",
       "zorluk": "orta"
     },
     {
-      "soru": "Hentbol maçında hakemin düdüğünü duymayan bir oyuncu oyuna devam etmek istemiştir ancak takım kaptanı Efe, kural gereği durmaları gerektiğini söyleyerek arkadaşını uyarmıştır. Efe'nin bu tutumu sporda neyi gösterir?",
+      "soru": "Oyun içinde çok yorulan bir rakibin sakatlanması durumunda oyunun adil bir şekilde sürmesi için en doğru adım hangisidir?",
       "secenekler": {
-        "a": "Kaptanlık sorumluluğunu ve adil oyunu",
-        "b": "Hakemin kararını beğenmediğini",
-        "c": "Maçı kaybetme korkusunu"
+        "a": "Rakibin yorgunluğundan yararlanarak hızı artırmak.",
+        "b": "Oyunu durdurup rakibin sağlık durumunu kontrol etmesine izin vermek.",
+        "c": "Hakeme rakibi oyun dışı bırakması için baskı yapmak."
       },
       "dogru": "b",
       "median_time_s": 50,
-      "ipucu": "Takım arkadaşının doğru yönlendirmesine odaklan.",
+      "ipucu": "Sporcunun sağlığı oyunun skorundan daha değerlidir.",
+      "aciklama": "Adil oyun anlayışı, rakibin sağlığına ve onuruna saygı duymayı temel alır.",
+      "gorsel": {
+        "tur": "adimlar",
+        "baslik": "Olay Anında İzlenecek Yol",
+        "adimlar": [
+          "Rakibin sakatlandığını fark et",
+          "Hakemi bilgilendir",
+          "Rakibe yardım et"
+        ]
+      },
       "id": "s08.beden.u02.k04.orta.3",
       "kaynak": "YZ taslağı (kazanım: kod yok)",
       "zorluk": "orta"
@@ -46,39 +84,102 @@
   ],
   "kolay_sorular": [
     {
-      "soru": "Spor müsabakalarında kurallara uymak ve rakiplere saygılı davranmak hangi anlama gelir?",
+      "soru": "Aşağıdakilerden hangisi adil oyun (fair play) ilkelerinden biri değildir?",
       "secenekler": {
-        "a": "Adil oyun",
-        "b": "Hızlı koşmak",
-        "c": "Sert savunma"
+        "a": "Rakibe saygılı davranmak",
+        "b": "Her ne pahasına olursa olsun kazanmak",
+        "c": "Kurallara uymak"
       },
-      "dogru": "a",
+      "dogru": "b",
       "median_time_s": 20,
-      "ipucu": "Metnimizin ana konusuna bak.",
+      "ipucu": "Fair play, kazanmaktan önce gelen değerleri önemser.",
+      "aciklama": "Her ne pahasına olursa olsun kazanmak, kuralları ve ahlaki değerleri hiçe saydığı için fair play anlayışına aykırıdır.",
       "id": "s08.beden.u02.k04.kolay.1",
       "kaynak": "YZ taslağı (kazanım: kod yok)",
       "zorluk": "kolay"
     },
     {
-      "soru": "Hangisi sporcunun dürüst ve saygılı davranışlarından biridir?",
+      "soru": "Hakemin verdiği bir karara karşı sergilenen hangi tutum adil oyun anlayışına uygundur?",
       "secenekler": {
-        "a": "Rakiple dalga geçmek",
-        "b": "Maç sonunda rakiple tokalaşmak",
-        "c": "Hakeme itiraz etmek"
+        "a": "Karara itiraz ederek bağırmak",
+        "b": "Sakin kalarak karara saygı duymak",
+        "c": "Rakibe hakaret etmek"
       },
       "dogru": "b",
-      "median_time_s": 25,
-      "ipucu": "Maç bitiminde dostluk nasıl gösterilir?",
+      "median_time_s": 20,
+      "ipucu": "Hakem oyunun yöneticisidir.",
+      "aciklama": "Hakemin otoritesine ve oyunun disiplinine saygı göstermek adil sporcu olmanın gereğidir.",
       "id": "s08.beden.u02.k04.kolay.2",
       "kaynak": "YZ taslağı (kazanım: kod yok)",
       "zorluk": "kolay"
     }
   ],
+  "kavram_haritasi": {
+    "dugumler": [
+      "Adil Oyun",
+      "Saygı",
+      "Dürüstlük",
+      "Kurallar",
+      "Centilmenlik"
+    ],
+    "baglar": [
+      {
+        "kaynak": "Adil Oyun",
+        "hedef": "Saygı",
+        "etiket": "kapsar"
+      },
+      {
+        "kaynak": "Adil Oyun",
+        "hedef": "Dürüstlük",
+        "etiket": "gerektirir"
+      },
+      {
+        "kaynak": "Adil Oyun",
+        "hedef": "Kurallar",
+        "etiket": "temellidir"
+      },
+      {
+        "kaynak": "Saygı",
+        "hedef": "Centilmenlik",
+        "etiket": "doğurur"
+      }
+    ]
+  },
+  "kartlar": [
+    {
+      "ikon": "🤝",
+      "baslik": "Saygı Duy",
+      "metin": "Rakibine ve hakeme karşı her zaman nazik ve saygılı tutum sergilemelisin."
+    },
+    {
+      "ikon": "⚖️",
+      "baslik": "Kurallara Uy",
+      "metin": "Oyunun kuralları herkes içindir, hile yapmak başarıyı değersizleştirir."
+    },
+    {
+      "ikon": "🏆",
+      "baslik": "Dürüstlük Kazanır",
+      "metin": "Doğru yoldan kazanılan küçük zaferler, hileli zaferlerden çok daha değerlidir."
+    }
+  ],
+  "sesli_anlatim": "Merhaba! Hiç düşündün mü, spor sadece skordan mı ibarettir? Tabii ki hayır! Fair play yani adil oyun, aslında senin karakterini yansıtan bir aynadır. Bir maçta kendi hatanı hakeme söylemen seni zayıf değil, tam tersine gerçek bir şampiyon yapar. Şimdi söyle bakalım, rakibin sakatlansa ne yaparsın? Oyunun kurallarına uymak ve herkese eşit mesafede yaklaşmak, sporun dünyada sevilmesini sağlayan en büyük sihirdir.",
+  "hatirlatici": "Hile yapma, dürüst ol; oyunu güzel, saygıyla doldur!",
+  "terimler": [
+    {
+      "terim": "Fair Play",
+      "tanim": "Sporun kurallarına, rakiplere ve hakemlere karşı saygı çerçevesinde dürüstçe yapılması."
+    },
+    {
+      "terim": "Centilmenlik",
+      "tanim": "İnce, nazik ve rakibini küçümsemeyen onurlu sporcu davranışıdır."
+    }
+  ],
+  "neden": "Adil oyun anlayışı, sporun temel amacının rekabetten ziyade fiziksel ve sosyal gelişim olduğunu hatırlatır. Kurallara ve rakibe duyulan saygı, oyunun huzurla devam etmesini sağlar. Bu sayede spor, toplumsal yaşamdaki etik değerlerin antrenman alanı haline gelir.",
   "node_id": "s08.beden.u02.k04",
   "uretim": "llm",
   "dogrulandi": false,
-  "model": "gemini-3.5-flash-lite",
-  "olusturma": "2026-12-20T01:37:12.872419+00:00",
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T03:00:33.546869+00:00",
   "ozet_kaynak": "YZ taslağı (kazanım: kod yok)",
   "video": null
 }

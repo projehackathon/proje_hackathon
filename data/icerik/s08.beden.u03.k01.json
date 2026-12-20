@@ -1,44 +1,74 @@
 {
-  "ozet": "Turnuvaya katılım sürecinde, seçilen spor branşına ilişkin hareket becerilerini sergileyebilme büyük bir önem taşır. Bu beceri, bireyin bir spor dalının kurallarına uygun olarak temel teknikleri doğru ve etkili bir şekilde uygulayabilmesi anlamına gelir. Örneğin, basketbol turnuvasına katılan bir öğrencinin topu rakibe kaptırmadan doğru teknikle sürmesi ve dengeli bir şekilde pas atması bu duruma örnektir. Bu süreçte sık yapılan yanlışlardan biri, takım arkadaşının pozisyonunu dikkate almadan sadece bireysel hareket etmektir. Oysa takım sporlarında hareket becerileri, ortak bir amaç doğrultusunda diğer oyuncularla uyum içinde sergilenmelidir. Sporcular, antrenmanlarda öğrendikleri bu teknikleri maç ortamına aktararak performanslarını artırırlar. Böylece hem bireysel olarak gelişirler hem de takımlarının başarısına katkı sağlarlar. Turnuva heyecanını yönetmek ve kurallara uymak da becerilerin sergilenmesini kolaylaştırır.",
+  "ozet": "Turnuvaya katılım, seçtiğiniz bir spor branşında öğrendiğiniz teknik ve taktik becerileri rekabet ortamında başarıyla uygulamanızdır. Hareket becerisi, sporun gerektirdiği temel teknikleri kurallara uygun, akıcı ve etkili bir şekilde sergilemeyi ifade eder. Örneğin, basketbolda turnuva maçına çıkarken top sürme ve şut atma becerilerini oyun hızıyla doğru eşleştirmek bu konuya girer. Sık yapılan en büyük yanlış ise müsabaka heyecanıyla temel tekniklerin unutulup sadece güce dayalı, düzensiz hareketler yapılmasıdır. Doğru bir performans için teknik becerilerinizi oyun temposuna uyarlamanız gerekir. Turnuva, öğrendiklerinizi sahaya yansıtmanın en eğlenceli yoludur.",
   "sorular": [
     {
-      "soru": "Okul basketbol turnuvasına katılan Can, maç sırasında topu sürerken sürekli yere bakmakta ve bu yüzden takım arkadaşlarının boş pozisyonlarını fark edememektedir. Can'ın bu maçta hareket becerilerini daha iyi sergileyebilmesi için öncelikle hangi değişikliği yapması beklenir?",
+      "soru": "Bir voleybol turnuvasında, oyuncu servis atarken topun fileyi aşması için topa sadece kuvvet uygulamak yerine vuruş açısını ve hızını ayarlıyor. Bu durum sporcunun hangi becerisini ön plana çıkarır?",
       "secenekler": {
-        "a": "Topu sadece sağ el ile sürmeye çalışmak",
-        "b": "Başını kaldırarak çevreyi kontrol etmek ve takım arkadaşlarıyla pas alışverişi yapmak",
-        "c": "Rakip oyuncuların yanından hızla kaçarak bireysel şut denemek"
+        "a": "Sadece fiziksel güç kullanma",
+        "b": "Hareket becerisini oyun durumuna göre uyarlama",
+        "c": "Sadece servis hızını maksimuma çıkarma"
       },
       "dogru": "b",
       "median_time_s": 45,
-      "ipucu": "Takım sporlarında çevre kontrolü ve paslaşma başarının anahtarıdır.",
+      "ipucu": "Sporcunun sadece güç değil, açı ve hız gibi teknik detayları birleştirdiğine dikkat et.",
+      "aciklama": "Hareket becerisi, sadece bir hareketi yapmak değil, o hareketi oyunun ihtiyaçlarına göre en verimli şekilde sergilemektir.",
       "id": "s08.beden.u03.k01.orta.1",
       "kaynak": "YZ taslağı (kazanım: BES.8.3.1)",
       "zorluk": "orta"
     },
     {
-      "soru": "Voleybol turnuvasında oynayan Zeynep, gelen topu karşılamak için kollarını erken gerginleştirmekte ve topu istediği yöne gönderememektedir. Zeynep'in bu teknik hatayı düzeltmek için yapması gereken en doğru yorum aşağıdakilerden hangisidir?",
+      "soru": "Basketbol turnuvasında maçın son saniyelerinde yapılan paslaşmaların başarısı için aşağıdakilerden hangisi en temel unsurdur?",
       "secenekler": {
-        "a": "Top yaklaşırken dizlerini bükerek esnek bir duruş sergilemeli ve kollarını doğru zamanda uzatmalıdır",
-        "b": "Topa sadece tek eliyle vurarak daha sert bir şut çıkarmalıdır",
-        "c": "Topun tam olarak kafasına gelmesini beklemelidir"
+        "a": "Teknik becerilerin maç temposunda doğru uygulanması",
+        "b": "Sadece en uzun boylu oyuncunun topa sahip olması",
+        "c": "Rakip takımı izleyerek sadece savunma yapılması"
       },
       "dogru": "a",
-      "median_time_s": 50,
-      "ipucu": "Voleybolda manşet tekniğinde bacakların esnekliği ve doğru zamanlama önemlidir.",
+      "median_time_s": 40,
+      "ipucu": "Turnuvada taktiksel başarı, bireysel teknik becerinin oyuna aktarılmasıyla mümkündür.",
+      "aciklama": "Turnuvada başarılı olmak, antrenmanlarda çalışılan teknik becerileri baskı altında dahi doğru teknikle sergilemeye bağlıdır.",
+      "gorsel": {
+        "tur": "adimlar",
+        "baslik": "Turnuvada Teknik Uygulama Akışı",
+        "adimlar": [
+          "Pozisyonu analiz et",
+          "Uygun tekniği seç",
+          "Hareketi akıcı uygula"
+        ]
+      },
       "id": "s08.beden.u03.k01.orta.2",
       "kaynak": "YZ taslağı (kazanım: BES.8.3.1)",
       "zorluk": "orta"
     },
     {
-      "soru": "Futbol turnuvasında maç yapan Mert, takımının atağında topu kontrol ettikten sonra aceleyle ve dengesini sağlamadan şut çekmiş, bu yüzden top kaleyi bulmamıştır. Mert'in bu pozisyonda hareket becerisini doğru sergileyebilmesi için hangi aşamaları izlemesi gerekir?",
+      "soru": "Bir hentbol maçında sporcunun kaleye şut çekerken savunma oyuncusunun konumuna göre falso vermesi, aşağıdaki kavramlardan hangisiyle açıklanır?",
       "secenekler": {
-        "a": "Önce dengesini sağlamalı, ardından hedefi belirleyerek kontrollü bir vuruş yapmalıdır",
-        "b": "Topa hiç bakmadan en güçlü olduğu ayağıyla gelişigüzel vurmalıdır",
-        "c": "Topu hemen rakip oyuncuya vererek savunmaya çekilmelidir"
+        "a": "Sadece şanslı bir atış yapılması",
+        "b": "Hareket becerisinde teknik çeşitlilik ve uyum",
+        "c": "Savunmaya rağmen fiziksel güçle gol atma"
       },
-      "dogru": "a",
-      "median_time_s": 40,
-      "ipucu": "Şut çekerken vücut dengesi ve hedef odaklı vuruş başarıyı getirir.",
+      "dogru": "b",
+      "median_time_s": 50,
+      "ipucu": "Sporcunun çevresel etkenlere göre tekniğini değiştirmesi onun beceri seviyesini gösterir.",
+      "aciklama": "Hareket becerisi; oyun içindeki değişken durumlara göre teknikleri değiştirip uygulamayı gerektirir.",
+      "gorsel": {
+        "tur": "tablo",
+        "baslik": "Hentbol Şut Teknikleri Karşılaştırması",
+        "basliklar": [
+          "Teknik",
+          "Kullanım Durumu"
+        ],
+        "satirlar": [
+          [
+            "Sert Şut",
+            "Kaleci hazırlıksızken"
+          ],
+          [
+            "Falsolu Şut",
+            "Savunma kapatınca"
+          ]
+        ]
+      },
       "id": "s08.beden.u03.k01.orta.3",
       "kaynak": "YZ taslağı (kazanım: BES.8.3.1)",
       "zorluk": "orta"
@@ -46,39 +76,96 @@
   ],
   "kolay_sorular": [
     {
-      "soru": "Seçilen spor branşına ilişkin temel hareket becerilerini sergilemek ne anlama gelir?",
+      "soru": "Spor branşına ilişkin hareket becerilerini sergilemek ne anlama gelir?",
       "secenekler": {
-        "a": "Spor dalının kurallarına uygun teknikleri doğru şekilde uygulayabilmek",
-        "b": "Sadece maçları izleyerek kuralları ezberlemek",
-        "c": "Turnuvada sadece hakem kararlarına itiraz etmek"
+        "a": "Sadece spor malzemelerini taşımak",
+        "b": "Seçilen sporun tekniklerini oyun içinde doğru uygulamak",
+        "c": "Sadece turnuvanın kurallarını okumak"
       },
-      "dogru": "a",
+      "dogru": "b",
       "median_time_s": 20,
-      "ipucu": "Hareket becerisi uygulamaya yöneliktir.",
+      "ipucu": "Sporun kuralları kadar teknik uygulamanın doğruluğu da önemlidir.",
+      "aciklama": "Hareket becerisi, sporun temel tekniklerini sahada doğru bir şekilde gösterme yeteneğidir.",
       "id": "s08.beden.u03.k01.kolay.1",
       "kaynak": "YZ taslağı (kazanım: BES.8.3.1)",
       "zorluk": "kolay"
     },
     {
-      "soru": "Turnuvaya katılan bir öğrencinin takım sporlarında dikkat etmesi gereken en önemli temel kural nedir?",
+      "soru": "Bir turnuvaya hazırlanırken yapılması gereken en doğru çalışma nedir?",
       "secenekler": {
-        "a": "Sadece kendi sayılarına odaklanmak",
-        "b": "Takım arkadaşlarıyla uyumlu hareket etmek",
-        "c": "Rakip takımla hiç konuşmamak"
+        "a": "Sadece maç saatini beklemek",
+        "b": "Antrenmanlarda öğrenilen teknikleri maç temposunda tekrar etmek",
+        "c": "Yeni ve hiç bilinmeyen teknikleri maçta denemek"
       },
       "dogru": "b",
       "median_time_s": 25,
-      "ipucu": "Takım sporları birlikte yapmayı gerektirir.",
+      "ipucu": "Maçta başarılı olmak, antrenmanda öğrendiklerini pekiştirmekle başlar.",
+      "aciklama": "Turnuvalarda başarılı olmak için, antrenmanlarda çalışılan tekniklerin maç temposunda tekrar edilmesi gerekir.",
       "id": "s08.beden.u03.k01.kolay.2",
       "kaynak": "YZ taslağı (kazanım: BES.8.3.1)",
       "zorluk": "kolay"
     }
   ],
+  "kavram_haritasi": {
+    "dugumler": [
+      "Hareket Becerisi",
+      "Teknik Uygulama",
+      "Turnuva Performansı",
+      "Oyun Temposu"
+    ],
+    "baglar": [
+      {
+        "kaynak": "Hareket Becerisi",
+        "hedef": "Teknik Uygulama",
+        "etiket": "kapsar"
+      },
+      {
+        "kaynak": "Teknik Uygulama",
+        "hedef": "Turnuva Performansı",
+        "etiket": "etkiler"
+      },
+      {
+        "kaynak": "Turnuva Performansı",
+        "hedef": "Oyun Temposu",
+        "etiket": "içerir"
+      }
+    ]
+  },
+  "kartlar": [
+    {
+      "ikon": "🎯",
+      "baslik": "Doğru Teknik",
+      "metin": "Hareketleri kurallara uygun, akıcı ve eksiksiz bir şekilde sahaya yansıtmalısın."
+    },
+    {
+      "ikon": "🏆",
+      "baslik": "Turnuva Ruhu",
+      "metin": "Antrenman disiplinini maç heyecanı ile birleştirerek performansını en üst seviyeye taşı."
+    },
+    {
+      "ikon": "🏃",
+      "baslik": "Oyun Temposu",
+      "metin": "Tekniklerini maçın hızına göre uyarlayarak oyunda her zaman aktif kalmayı başar."
+    }
+  ],
+  "sesli_anlatim": "Merhaba! Bugün turnuva heyecanını teknik becerilerimizle nasıl birleştireceğimizi konuşuyoruz. Sence sahaya çıktığında öğrendiğin teknikleri uygulamak için en önemli şey nedir? Doğru bildin, antrenman disiplinini maç temposuna aktarmak. Unutma, maçta sadece güç değil, tekniğin akıcılığı kazanmanı sağlar. Bir sonraki maçında bu teknikleri kullanmaya hazır mısın?",
+  "hatirlatici": "Tekniğini koru, oyuna odaklan, şampiyonluğa koşu at!",
+  "terimler": [
+    {
+      "terim": "Hareket Becerisi",
+      "tanim": "Bir spor branşının teknik gereklerini uygulama kapasitesi."
+    },
+    {
+      "terim": "Oyun Temposu",
+      "tanim": "Müsabaka sırasındaki hareketlerin hızı ve akıcılığı."
+    }
+  ],
+  "neden": "Turnuvada teknik becerilerin sergilenmesi, teorik bilginin pratikle buluşmasını sağlar. Bu süreç, sporcunun baskı altında doğru karar verme yetisini geliştirir. Sonuç olarak, teknik beceri arttıkça turnuva performansı ve özgüven artış gösterir.",
   "node_id": "s08.beden.u03.k01",
   "uretim": "llm",
   "dogrulandi": false,
-  "model": "gemini-3.5-flash-lite",
-  "olusturma": "2026-12-20T01:37:17.800756+00:00",
+  "model": "gemini-3.1-flash-lite",
+  "olusturma": "2026-12-20T03:01:27.751826+00:00",
   "ozet_kaynak": "YZ taslağı (kazanım: BES.8.3.1)",
   "video": null
 }

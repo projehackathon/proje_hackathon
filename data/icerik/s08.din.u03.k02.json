@@ -1,44 +1,65 @@
 {
-  "ozet": "Din, bireylerin ahlaki değerleri benimsemesini sağlayarak toplumsal düzenin korunmasında ve adalet duygusunun pekişmesinde önemli bir rol oynamaktadır. Örneğin, yardımlaşma ve dayanışma gibi dini değerler, mahalledeki ihtiyaç sahiplerine el uzatılmasını teşvik ederek insanlar arasındaki bağları güçlendirir. Sık yapılan bir yanlış ise dinin sadece bireysel ibadetlerden ibaret olduğunu düşünmek ve toplumsal hayata olan olumlu katkılarını göz ardı etmektir. Oysa din, bireyin hem iç dünyasını huzura kavuşturur hem de çevresine karşı duyarlı bir birey olmasını destekler. Bu yönüyle toplumsal barışın sağlanmasında yapıcı bir rehber işlevi görür.",
+  "ozet": "Din, bireylerin birbirleriyle olan ilişkilerini düzenleyen, toplumsal barışı ve güveni sağlayan ilahi bir rehberdir. İslam dini, insanlara yardımlaşmayı, doğruluğu ve adaleti emrederek toplumda huzurlu bir ortamın oluşmasına katkıda bulunur. Örneğin, zekât ve sadaka vermek gibi uygulamalar sayesinde zengin ile fakir arasındaki bağ güçlenir ve sosyal adalet sağlanır. Bir kişinin sadece ibadetlerini yerine getirip çevresindeki insanların haklarını göz ardı etmesi ise dinin sosyal hayata olan etkisini doğru anlamadığını gösterir. Din, sadece cami içinde veya kişisel vicdanda kalmaz; aynı zamanda hayatın her anında sergilediğimiz güzel ahlakla kendini belli eder. Bu yüzden inanç, toplumsal ilişkilerimizde daha duyarlı ve paylaşımcı olmamızı bekler.",
   "sorular": [
     {
-      "soru": "Ahmet, mahallelerindeki yaşlı komşularının alışverişlerini yaparak onlara destek olmaktadır. Ahmet'in bu davranışı dinin hangi temel işlevi ile doğrudan ilişkilendirilebilir?",
+      "soru": "Bir mahallede herkesin birbirinin ihtiyacını bildiği ve yardımlaşma sandığı kurduğu bir ortamda, İslam'ın hangi sosyal işlevi öne çıkmaktadır?",
       "secenekler": {
-        "a": "Sadece bireysel ibadetleri yerine getirmek",
-        "b": "Toplumsal dayanışma ve yardımlaşmayı güçlendirmek",
-        "c": "Ekonomik kazanç sağlamak"
+        "a": "Sadece bireysel ibadetlere odaklanılması",
+        "b": "Toplumsal dayanışma ve yardımlaşmanın pekişmesi",
+        "c": "Sosyal grupların birbirinden tamamen ayrılması"
       },
       "dogru": "b",
       "median_time_s": 45,
-      "ipucu": "Komşuya yardım etmek toplumda hangi duygu geliştirir?",
+      "ipucu": "İslam, 'komşusu açken tok yatan bizden değildir' anlayışını teşvik eder.",
+      "aciklama": "Yardımlaşma sandığı gibi uygulamalar, toplumda birlik ve beraberliği artırarak sosyal dayanışmayı güçlendirir.",
+      "gorsel": {
+        "tur": "tablo",
+        "baslik": "Mahalledeki Etkinlikler",
+        "basliklar": [
+          "Etkinlik",
+          "Sosyal Etki"
+        ],
+        "satirlar": [
+          [
+            "Yardım Sandığı",
+            "Güven Ortamı"
+          ],
+          [
+            "İftar Sofrası",
+            "Birlik Bilinci"
+          ]
+        ]
+      },
       "id": "s08.din.u03.k02.orta.1",
       "kaynak": "YZ taslağı (kazanım: DKAB.8.3.2)",
       "zorluk": "orta"
     },
     {
-      "soru": "Okulunda başlatılan bir yardım kampanyasına harçlığından bir kısmını bağışlayan Zeynep, bu davranışıyla hangi toplumsal değeri pekiştirmektedir?",
+      "soru": "Dinin sosyal hayattaki işlevi göz önüne alındığında, aşağıdaki davranışlardan hangisi bu işleve uygun değildir?",
       "secenekler": {
-        "a": "Bencil olma",
-        "b": "Paylaşma ve merhamet",
-        "c": "Yalnızlık"
+        "a": "Küs olan arkadaşları barıştırmak için çaba sarf etmek",
+        "b": "İhtiyacı olan birine elinden geldiğince destek olmak",
+        "c": "Kendi çıkarlarını toplumsal huzurun önüne koymak"
       },
-      "dogru": "b",
-      "median_time_s": 40,
-      "ipucu": "Elimizdekini başkalarıyla bölüşmek ne anlama gelir?",
+      "dogru": "c",
+      "median_time_s": 35,
+      "ipucu": "Din, bencillikten ziyade diğerkâmlığı (başkalarını düşünmeyi) öğütler.",
+      "aciklama": "Bencillik, toplumun huzurunu bozar; oysa din, bireyleri toplumun iyiliği için fedakârlığa teşvik eder.",
       "id": "s08.din.u03.k02.orta.2",
       "kaynak": "YZ taslağı (kazanım: DKAB.8.3.2)",
       "zorluk": "orta"
     },
     {
-      "soru": "Bir toplumda dürüstlük, adalet ve güven gibi değerlerin yaygınlaşması o toplumda aşağıdakilerden hangisinin artmasını sağlar?",
+      "soru": "Toplumsal bir kriz anında (deprem, sel gibi) insanların hiç tanımadıkları kişilere yardım etmeye koşması, dinin hangi yönüyle açıklanabilir?",
       "secenekler": {
-        "a": "Güvensizlik ve kargaşa",
-        "b": "Toplumsal huzur ve güven ortamı",
-        "c": "Bireysel yalnızlık"
+        "a": "İnsanlara sorumluluk bilinci kazandırmasıyla",
+        "b": "Sadece bireyin ahiret hayatını düzenlemesiyle",
+        "c": "Kişiyi toplumdan uzaklaştırıp yalnızlaştırmasıyla"
       },
-      "dogru": "b",
-      "median_time_s": 50,
-      "ipucu": "Dürüst insanların olduğu yerde huzur mu olur kargaşa mı?",
+      "dogru": "a",
+      "median_time_s": 40,
+      "ipucu": "Din, insanın diğer insanlara karşı sorumlu olduğunu hatırlatır.",
+      "aciklama": "Din, insanlara 'kardeşlik' bilinci vererek zor zamanlarda birbirlerine destek olma sorumluluğunu aşılar.",
       "id": "s08.din.u03.k02.orta.3",
       "kaynak": "YZ taslağı (kazanım: DKAB.8.3.2)",
       "zorluk": "orta"
@@ -46,39 +67,102 @@
   ],
   "kolay_sorular": [
     {
-      "soru": "Aşağıdakilerden hangisi dinin sosyal hayattaki işlevlerinden biridir?",
+      "soru": "Aşağıdakilerden hangisi İslam'ın toplumsal hayatta önem verdiği değerlerden biridir?",
       "secenekler": {
-        "a": "İnsanlar arasında yardımlaşmayı teşvik etmek",
-        "b": "İnsanları yalnızlaştırmak",
-        "c": "Kötülüğü yaygınlaştırmak"
+        "a": "Adalet ve dürüstlük",
+        "b": "Sadece kendi çıkarları",
+        "c": "Bencillik ve ayrımcılık"
       },
       "dogru": "a",
-      "median_time_s": 25,
-      "ipucu": "Din iyiliği mi kötülüğü mü tavsiye eder?",
+      "median_time_s": 20,
+      "ipucu": "Toplumda huzuru sağlayan temel ahlaki ilkelere bak.",
+      "aciklama": "Adalet ve dürüstlük, İslam'ın sosyal yaşamda en çok önem verdiği temel ilkelerdendir.",
       "id": "s08.din.u03.k02.kolay.1",
       "kaynak": "YZ taslağı (kazanım: DKAB.8.3.2)",
       "zorluk": "kolay"
     },
     {
-      "soru": "Toplumda birlik ve beraberliği güçlendiren en önemli unsurlardan biri nedir?",
+      "soru": "Din, insanların birbirine karşı nasıl davranmasını ister?",
       "secenekler": {
-        "a": "Küs kalmak",
-        "b": "Paylaşmak ve yardımlaşmak",
-        "c": "Bencil olmak"
+        "a": "Saygılı ve yardımsever",
+        "b": "İlgisiz ve soğuk",
+        "c": "Sadece kendi ailesine nazik"
       },
-      "dogru": "b",
-      "median_time_s": 20,
-      "ipucu": "Birlik olmak için ne yapmalıyız?",
+      "dogru": "a",
+      "median_time_s": 15,
+      "ipucu": "Din, genel ahlaki kuralları kapsar.",
+      "aciklama": "Din, insan ilişkilerinde nezaketi, saygıyı ve yardımseverliği temel alır.",
       "id": "s08.din.u03.k02.kolay.2",
       "kaynak": "YZ taslağı (kazanım: DKAB.8.3.2)",
       "zorluk": "kolay"
     }
   ],
+  "kavram_haritasi": {
+    "dugumler": [
+      "Din",
+      "Sosyal Hayat",
+      "Yardımlaşma",
+      "Adalet",
+      "Güven"
+    ],
+    "baglar": [
+      {
+        "kaynak": "Din",
+        "hedef": "Sosyal Hayat",
+        "etiket": "düzenler"
+      },
+      {
+        "kaynak": "Din",
+        "hedef": "Yardımlaşma",
+        "etiket": "teşvik eder"
+      },
+      {
+        "kaynak": "Din",
+        "hedef": "Adalet",
+        "etiket": "emreder"
+      },
+      {
+        "kaynak": "Yardımlaşma",
+        "hedef": "Güven",
+        "etiket": "artırır"
+      }
+    ]
+  },
+  "kartlar": [
+    {
+      "ikon": "🤝",
+      "baslik": "Toplumsal Dayanışma",
+      "metin": "İnsanların birbirine zor zamanlarda destek olması ve ortak iyiliği paylaşmasıdır."
+    },
+    {
+      "ikon": "⚖️",
+      "baslik": "Sosyal Adalet",
+      "metin": "Hakların gözetildiği, kimsenin kimseyi ezmediği dengeli bir toplum düzenidir."
+    },
+    {
+      "ikon": "✨",
+      "baslik": "Güzel Ahlak",
+      "metin": "Söz ve davranışlarda doğruluktan ayrılmayıp topluma örnek olmaktır."
+    }
+  ],
+  "sesli_anlatim": "Merhaba! Hiç düşündün mü, din sadece camide veya namazda mı yaşanır? Tabii ki hayır! Din, senin arkadaşlarına dürüst davranmanda, yolda gördüğün birine gülümsemende ve yardıma ihtiyacı olanı yalnız bırakmamanda yaşar. Yani din, sosyal hayatın tam merkezindedir. Peki, sence dinin yardımlaşmayı emretmesi toplumda neyi güçlendirir? Cevabı buldun mu? Elbette, aramızdaki sevgi ve güven bağını güçlendirir. Yani sen iyi bir insan olduğunda, tüm toplum güzelleşir.",
+  "hatirlatici": "İyilik yap, paylaş ver, toplum huzur bulsun her yer.",
+  "terimler": [
+    {
+      "terim": "Yardımlaşma",
+      "tanim": "İnsanların ihtiyaç sahibi olanlara maddi veya manevi destek sunması."
+    },
+    {
+      "terim": "Toplumsal Huzur",
+      "tanim": "Bireylerin birbirine güvendiği, adaletli ve uyumlu bir yaşam ortamı."
+    }
+  ],
+  "neden": "Din, insanlara sorumluluk bilinci vererek bireylerin birbirine karşı daha duyarlı olmasını sağlar. Bu duyarlılık, toplumdaki yardımlaşma duygusunu artırır ve sonuç olarak daha güvenli, huzurlu bir toplum oluşur. Yani dinin emirleri, sosyal hayattaki kaosu engelleyip düzeni kuran en önemli unsurdur.",
   "node_id": "s08.din.u03.k02",
   "uretim": "llm",
   "dogrulandi": false,
-  "model": "gemini-3.5-flash-lite",
-  "olusturma": "2026-12-20T01:38:54.529487+00:00",
+  "model": "gemini-3-flash-preview",
+  "olusturma": "2026-12-20T03:06:49.455739+00:00",
   "ozet_kaynak": "YZ taslağı (kazanım: DKAB.8.3.2)",
   "video": null
 }

@@ -34,11 +34,12 @@ def lessons(order: list[int], all_rest: bool):
             yield read(f)
 
 
-def todo(order, all_rest):
+def todo(order, all_rest, renew=False):
     for lesson in lessons(order, all_rest):
         for unit in lesson["uniteler"]:
             for node in unit["konular"]:
-                if not cache.load(ICERIK_DIR / f"{node['id']}.json", node["id"]):
+                doc = cache.load(ICERIK_DIR / f"{node['id']}.json", node["id"])
+                if not doc or (renew and "kavram_haritasi" not in doc):
                     yield lesson, unit, node
 
 
@@ -47,6 +48,7 @@ def main() -> None:
     ap.add_argument("--siniflar", default="8")
     ap.add_argument("--hepsi", action="store_true")
     ap.add_argument("--bekle", action="store_true", help="kota dolunca durma; 30 dk bekleyip tekrar dene (en çok 12 saat)")
+    ap.add_argument("--yenile", action="store_true", help="görsel/işitsel/sözel katmanı olmayan içerikleri yeniden üret")
     ap.add_argument("--isci", type=int, default=4, help="eşzamanlı istek (LLM_RPM sınırı yine geçerli)")
     a = ap.parse_args()
     order = [int(x) for x in a.siniflar.split(",") if x]
@@ -60,7 +62,9 @@ def main() -> None:
         nid = node["id"]
         target = ICERIK_DIR / f"{nid}.json"
         try:
-            old = cache.load(cache.CACHE_DIR / target.name, nid)
+            old = None if a.yenile else cache.load(cache.CACHE_DIR / target.name, nid)
+            if old is not None and "kavram_haritasi" not in old:
+                old = None
             write(target, old or generator.generate(node, lesson, unit))
             with lock:
                 st["made"] += 1
@@ -87,7 +91,7 @@ def main() -> None:
                 log(f"ATLANDI {nid}: {type(exc).__name__}: {str(exc)[:120]}")
 
     with ThreadPoolExecutor(a.isci) as pool:
-        for _ in pool.map(work, todo(order, a.hepsi)):
+        for _ in pool.map(work, todo(order, a.hepsi, a.yenile)):
             if st["stop"]:
                 break
     log(f"BİTTİ: {st['made']} yeni içerik, {st['failed']} hata")

@@ -1,44 +1,78 @@
 {
-  "ozet": "Kur’an-ı Kerim, Yüce Allah’ın insanlara gönderdiği son ilahi rehberdir ve temel amacı hayatın her alanında doğruyu yanlıştan ayırt etmemizi sağlamaktır. Bu kutsal kitap, bireylerin ahlaki değerleri benimsemesini, adaletli olmasını ve hem dünya hem de ahiret mutluluğunu kazanmasını hedefler. Örneğin, bir arkadaşımızla yaşadığımız anlaşmazlıkta adil ve dürüst davranmamız gerektiğinde Kur’an’ın öğütleri bize yol gösterir. Günlük hayatta sık yapılan bir yanlış ise Kur’an-ı Kerim’in sadece hatim indirmek veya yüzünden okumak için var olduğunu düşünmek, onun anlamını öğrenip hayatımıza rehber edinmeyi ihmal etmektir. Oysa Kur’an, okunup anlaşılmak ve günlük davranışlarımıza yön verilmek için gönderilmiştir. Onu doğru anlamak, ahlaklı ve erdemli bir insan olmamız için en büyük adımdır.",
+  "ozet": "Kur’an-ı Kerim, Allah tarafından insanlara doğru yolu göstermek ve onları huzura kavuşturmak için gönderilen son ilahi kitaptır. Hayatın her alanında bize rehberlik ederek iyiyi kötüden, doğruyu yanlıştan ayırt etmemizi sağlar. Örneğin, dürüstlük ve adalet gibi evrensel değerleri öğütleyerek güvenli bir toplumun kapılarını aralar. Ayrıca zor zamanlarda nasıl sabretmemiz gerektiğini ve başarıya ulaşmak için çalışmanın önemini hatırlatır. Kur’an sadece geçmiş hikayeleri anlatan bir kitap değil, bugünkü kararlarımıza ışık tutan bir kılavuzdur. Toplumda yaygın olan yanlış bir kanı, Kur'an'ın sadece belirli günlerde veya cenazelerde okunması gerektiğidir; oysa o, her gün karşılaştığımız sorunlara çözümler sunan yaşayan bir rehberdir.",
   "sorular": [
     {
-      "soru": "Ahmet, her sabah uyanınca Kur’an-ı Kerim’i sadece sesli bir şekilde okumakta ancak ayetlerin anlamları üzerine hiç düşünmemektedir. Bu durum Kur’an’ın temel gönderiliş amacı ile nasıl çelişir?",
+      "soru": "Ali, arkadaşının kalemini izinsiz aldığında vicdanen rahatsız olmuş ve Kur'an'ın 'Kul hakkına girmeyin' ilkesini hatırlayarak kalemi geri iade etmiştir. Bu durum Kur'an'ın hangi özelliğini ön plana çıkarır?",
       "secenekler": {
-        "a": "Sadece Arapça okunması yeterlidir",
-        "b": "Anlaşılıp hayata rehber edinilmesi gerekir",
-        "c": "Sadece ezberlenmek için indirilmiştir"
+        "a": "Geçmişten haber vermesi",
+        "b": "Hayat için rehber olması",
+        "c": "Sadece ibadetleri anlatması"
       },
       "dogru": "b",
-      "median_time_s": 45,
-      "ipucu": "Kur’an’ın okunmasının yanında anlaşılması da vurgulanır.",
+      "median_time_s": 35,
+      "ipucu": "Ali'nin davranışını değiştiren şeyin ne olduğuna bak.",
+      "aciklama": "Kur'an, insanların günlük davranışlarına yön vererek bir yaşam rehberi görevi üstlenir.",
+      "gorsel": {
+        "tur": "tablo",
+        "baslik": "Kur'an'ın Hayata Etkisi",
+        "basliklar": [
+          "İlke",
+          "Davranış"
+        ],
+        "satirlar": [
+          [
+            "Dürüstlük",
+            "Yalan söylememek"
+          ],
+          [
+            "Yardımlaşma",
+            "İhtiyacı olanı gözetmek"
+          ],
+          [
+            "Emanet",
+            "Eşyayı korumak"
+          ]
+        ]
+      },
       "id": "s08.din.u04.k02.orta.1",
       "kaynak": "YZ taslağı (kazanım: DKAB.8.4.2)",
       "zorluk": "orta"
     },
     {
-      "soru": "Okulda projede görev alırken arkadaşlarıyla yardımlaşmak yerine bencilce davranan Zeynep, hangi Kur'ani ilkeyi göz ardı etmektedir?",
+      "soru": "Kur'an-ı Kerim'in 'Furkan' ismi, onun doğru ile yanlışı birbirinden ayıran özelliğini ifade eder. Buna göre aşağıdakilerden hangisi bir müminin Furkan bilinciyle hareket ettiğinin kanıtıdır?",
       "secenekler": {
-        "a": "İyilikte yardımlaşma ve paylaşma",
-        "b": "Sadece kendi başarısını düşünme",
-        "c": "Çalışmayı tamamen bırakma"
+        "a": "Bir haberi araştırmadan herkese yayması",
+        "b": "Zorluklar karşısında hemen pes etmesi",
+        "c": "Karar verirken Kur'an'ın ölçülerini dikkate alması"
       },
-      "dogru": "a",
+      "dogru": "c",
       "median_time_s": 40,
-      "ipucu": "Kur'an insanları birlik ve iyiliğe çağırır.",
+      "ipucu": "Ayırt etmek için bir ölçüye ihtiyaç vardır.",
+      "aciklama": "Furkan özelliği, kişinin hayatındaki seçimlerde Kur'an'ı ölçü alarak doğruyu bulmasını sağlar.",
       "id": "s08.din.u04.k02.orta.2",
       "kaynak": "YZ taslağı (kazanım: DKAB.8.4.2)",
       "zorluk": "orta"
     },
     {
-      "soru": "Bir markette kasiyerin yanlışlıkla fazladan verdiği para üstünü iade eden Kerem, Kur'an'ın hangi rehberlik alanına uygun davranmıştır?",
+      "soru": "Kur'an'ın rehberliğini takip eden bir bireyin gelişim süreci verilmiştir. Tablodaki boşluğa (3. Adım) en uygun yargı hangisidir?",
       "secenekler": {
-        "a": "Dürüstlük ve adalet",
-        "b": "Zenginlik elde etme",
-        "c": "Hızlı karar verme"
+        "a": "Sadece bilgi sahibi olmak",
+        "b": "Öğrenilenleri hayata yansıtmak",
+        "c": "Okumayı tamamen bırakmak"
       },
-      "dogru": "a",
-      "median_time_s": 35,
-      "ipucu": "Hak etmediği bir şeyi almama erdemidir.",
+      "dogru": "b",
+      "median_time_s": 30,
+      "ipucu": "Rehberliğin son aşaması uygulamadır.",
+      "aciklama": "Rehberlik, alınan bilgilerin eyleme dökülmesi ve hayatta uygulanmasıyla tamamlanır.",
+      "gorsel": {
+        "tur": "adimlar",
+        "baslik": "Rehberliği İzleme Süreci",
+        "adimlar": [
+          "Kur'an'ı Okumak",
+          "Mesajını Anlamak",
+          "? (3. Adım)"
+        ]
+      },
       "id": "s08.din.u04.k02.orta.3",
       "kaynak": "YZ taslağı (kazanım: DKAB.8.4.2)",
       "zorluk": "orta"
@@ -46,39 +80,108 @@
   ],
   "kolay_sorular": [
     {
-      "soru": "Kur’an-ı Kerim’in insanlara gönderilmesindeki temel amaç nedir?",
+      "soru": "Kur'an-ı Kerim hangi amaçla gönderilmiştir?",
       "secenekler": {
-        "a": "Onlara doğru yolu göstermek ve rehberlik etmek",
-        "b": "Sadece geçmiş olayları anlatmak",
-        "c": "Farklı dilleri öğretmek"
+        "a": "Sadece süs olarak saklanması için",
+        "b": "İnsanlara yol göstermek ve rehberlik etmek için",
+        "c": "Sadece eski toplumları anlatmak için"
       },
-      "dogru": "a",
+      "dogru": "b",
       "median_time_s": 20,
-      "ipucu": "İlahi kitapların varlık nedeni kılavuz olmaktır.",
+      "ipucu": "Kur'an bir hidayet kaynağıdır.",
+      "aciklama": "Kur'an'ın temel amacı, insanların dünya ve ahiret mutluluğu için onlara yol göstermektir.",
       "id": "s08.din.u04.k02.kolay.1",
       "kaynak": "YZ taslağı (kazanım: DKAB.8.4.2)",
       "zorluk": "kolay"
     },
     {
-      "soru": "Aşağıdakilerden hangisi Kur’an-ı Kerim’in ele aldığı temel konulardan biri değildir?",
+      "soru": "Aşağıdakilerden hangisi Kur'an'ın rehberlik ettiği alanlardan biridir?",
       "secenekler": {
-        "a": "İman ve inanç esasları",
-        "b": "Teknoloji ve uzay bilimleri",
-        "c": "Ahlak ve güzel davranışlar"
+        "a": "Güzel ahlaklı olmak",
+        "b": "Sadece matematik kuralları",
+        "c": "Gelecekten kesin tarihler vermek"
       },
-      "dogru": "b",
-      "median_time_s": 25,
-      "ipucu": "Kur'an bir fen bilgisi kitabı değildir.",
+      "dogru": "a",
+      "median_time_s": 15,
+      "ipucu": "Kur'an karakterimizi nasıl etkiler?",
+      "aciklama": "Kur'an, inanç ve ibadetin yanı sıra ahlaki değerler konusunda da en büyük yol göstericidir.",
       "id": "s08.din.u04.k02.kolay.2",
       "kaynak": "YZ taslağı (kazanım: DKAB.8.4.2)",
       "zorluk": "kolay"
     }
   ],
+  "kavram_haritasi": {
+    "dugumler": [
+      "Kur'an-ı Kerim",
+      "Rehberlik",
+      "İnanç",
+      "İbadet",
+      "Ahlak",
+      "Huzur"
+    ],
+    "baglar": [
+      {
+        "kaynak": "Kur'an-ı Kerim",
+        "hedef": "Rehberlik",
+        "etiket": "sağlar"
+      },
+      {
+        "kaynak": "Rehberlik",
+        "hedef": "İnanç",
+        "etiket": "düzenler"
+      },
+      {
+        "kaynak": "Rehberlik",
+        "hedef": "Ahlak",
+        "etiket": "öğütler"
+      },
+      {
+        "kaynak": "Rehberlik",
+        "hedef": "İbadet",
+        "etiket": "açıklar"
+      },
+      {
+        "kaynak": "Ahlak",
+        "hedef": "Huzur",
+        "etiket": "getirir"
+      }
+    ]
+  },
+  "kartlar": [
+    {
+      "ikon": "📖",
+      "baslik": "Hayat Haritası",
+      "metin": "Kur'an, hayatın karmaşasında doğru yolu bulmamızı sağlayan bir harita gibidir."
+    },
+    {
+      "ikon": "⚖️",
+      "baslik": "Adalet Ölçüsü",
+      "metin": "İnsanlara ve tüm canlılara karşı adil davranmamız için ilkeler sunar."
+    },
+    {
+      "ikon": "🌟",
+      "baslik": "Aydınlık Yol",
+      "metin": "Zorluklar karşısında sabır ve umutla nasıl ilerleyeceğimizi bize öğretir."
+    }
+  ],
+  "sesli_anlatim": "Selam! Hiç yeni bir oyuncak aldığında içinden çıkan o küçük kılavuzu okudun mu? O kılavuz oyuncağı nasıl doğru kullanacağını gösterir. İşte Kur'an-ı Kerim de bizim hayat kılavuzumuzdur. Peki, sence bu kitap sadece duaları mı anlatır? Hayır, sadece duaları değil; dürüst olmayı, paylaşmayı ve çevremizi korumayı da anlatır. O, senin her gün karşılaştığın durumlarda 'Acaba şimdi ne yapmalıyım?' diye sorduğunda sana en doğru cevabı veren bir dost gibidir.",
+  "hatirlatici": "Kur'an elde bir rehber, yolu aydınlatır her sefer.",
+  "terimler": [
+    {
+      "terim": "Hidayet",
+      "tanim": "Doğru yola iletme, rehberlik etme."
+    },
+    {
+      "terim": "Furkan",
+      "tanim": "İyi ile kötüyü, hak ile batılı ayıran ölçü."
+    }
+  ],
+  "neden": "İnsanlar hayatta doğru kararlar verebilmek için güvenilir bir kaynağa ihtiyaç duyarlar. Kur'an, evrensel değerler sunarak insanların hem bireysel huzurunu hem de toplumsal adaleti sağlamalarına yardımcı olur.",
   "node_id": "s08.din.u04.k02",
   "uretim": "llm",
   "dogrulandi": false,
-  "model": "gemini-3.5-flash-lite",
-  "olusturma": "2026-12-20T01:39:42.391256+00:00",
+  "model": "gemini-3-flash-preview",
+  "olusturma": "2026-12-20T03:07:56.134440+00:00",
   "ozet_kaynak": "YZ taslağı (kazanım: DKAB.8.4.2)",
   "video": null
 }

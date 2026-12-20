@@ -2889,3 +2889,52 @@ pre {
 .breath { width: 120px; height: 120px; border-radius: 50%; margin: 10px auto; background: radial-gradient(circle, var(--primary-glow, rgba(99,102,241,.35)), transparent 70%); border: 2px solid var(--primary, #6366f1); animation: breath 8s ease-in-out infinite; }
 @keyframes breath { 0%, 100% { transform: scale(.7); } 50% { transform: scale(1.1); } }
 @media (prefers-reduced-motion: reduce) { .breath { animation: none; } }
+
+/* Öğrenme yolu kanalları (görsel / işitsel / sözel) */
+.path-pick { display: inline-flex; align-items: center; gap: 6px; font-size: .85em; }
+.path-pick select { padding: 4px 8px; border-radius: 8px; border: 1px solid var(--border-strong, #ccc); background: var(--surface, #fff); color: inherit; }
+.ch-map { margin: 0; color: var(--text-soft, #555); }
+.ch-map svg { width: 100%; height: auto; max-height: 320px; }
+.ch-node rect { fill: var(--surface-alt, #f4f1ec); stroke: var(--primary, #1d4ed8); stroke-width: 1.5; }
+.ch-node text { font-size: 13px; font-weight: 600; fill: var(--text, #222); }
+.ch-edge line { stroke: currentColor; stroke-width: 1.4; opacity: .7; }
+.ch-edge text { font-size: 11px; fill: var(--text-soft, #555); paint-order: stroke; stroke: var(--surface, #fff); stroke-width: 3px; }
+.ch-cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 10px; }
+.ch-card { display: grid; gap: 4px; padding: 12px; border-radius: 12px; background: var(--surface-alt, #f4f1ec); border: 1px solid var(--border, #e5e0d8); }
+.ch-emoji { font-size: 26px; }
+.ch-card span:last-child { font-size: .9em; color: var(--text-soft, #555); }
+.ch-more summary { cursor: pointer; color: var(--text-soft, #555); font-size: .9em; }
+.ch-listen { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; }
+.ch-mnemonic { font-size: 1.1em; font-weight: 700; padding: 12px 14px; border-radius: 12px; background: rgba(29,78,216,.08); border-left: 4px solid var(--primary, #1d4ed8); }
+.ch-why { padding: 10px 14px; border-radius: 12px; background: var(--surface-alt, #f4f1ec); border-left: 4px solid #B45309; }
+.ch-why p { margin: 4px 0 0; }
+.ch-terms { display: grid; gap: 6px; margin: 0; }
+.ch-terms div { display: grid; grid-template-columns: minmax(110px, auto) 1fr; gap: 10px; padding: 6px 0; border-bottom: 1px dashed var(--border, #e5e0d8); }
+.ch-terms dt { font-weight: 700; }
+.ch-terms dd { margin: 0; color: var(--text-soft, #555); }
+.ch-visual { margin: 4px 0 8px; padding: 10px; border-radius: 12px; border: 1px solid var(--border, #e5e0d8); background: var(--surface, #fff); }
+.ch-visual figcaption { font-size: .85em; font-weight: 600; margin-bottom: 6px; color: var(--text-soft, #555); }
+.ch-visual svg { width: 100%; max-width: 420px; height: auto; font-size: 11px; }
+.ch-visual text { fill: var(--text, #222); }
+.ch-axis { stroke: var(--text-soft, #555); stroke-width: 1.5; }
+.ch-bar { fill: var(--primary, #1d4ed8); opacity: .85; }
+.ch-val { font-weight: 700; }
+.ch-unit { fill: var(--text-soft, #555); }
+.ch-dot { fill: #B91C1C; }
+.ch-table { border-collapse: collapse; width: 100%; font-size: .92em; }
+.ch-table th, .ch-table td { border: 1px solid var(--border, #e5e0d8); padding: 6px 8px; text-align: left; }
+.ch-table th { background: var(--surface-alt, #f4f1ec); }
+.ch-steps { margin: 0; padding-left: 20px; display: grid; gap: 4px; }
+
+.ch-map figcaption { font-weight: 700; margin-bottom: 8px; color: var(--text, #222); }
+.ch-chips { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 10px; }
+.ch-chip { display: inline-block; padding: 4px 10px; border-radius: 999px; font-weight: 600; font-size: .88em; border: 1.5px solid; }
+.ch-chip.c0 { background: #e8efff; border-color: #1D4ED8; color: #1D4ED8; }
+.ch-chip.c1 { background: #e9f6ef; border-color: #1F6B48; color: #1F6B48; }
+.ch-chip.c2 { background: #fdf1e4; border-color: #B45309; color: #8a3f06; }
+.ch-chip.c3 { background: #fbeaea; border-color: #B91C1C; color: #B91C1C; }
+.ch-chip.c4 { background: #f1ebfb; border-color: #6D28D9; color: #6D28D9; }
+.ch-chip.c5 { background: #e6f6f8; border-color: #0E7490; color: #0E7490; }
+.ch-rel { list-style: none; margin: 0; padding: 0; display: grid; gap: 6px; }
+.ch-rel li { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; }
+.ch-arrow { font-size: .85em; color: var(--text-soft, #555); font-style: italic; }

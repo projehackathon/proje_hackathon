@@ -1,44 +1,78 @@
 {
-  "ozet": "Zekat ve sadaka, İslam dininde yardımlaşma ve dayanışmanın temelini oluşturan iki önemli ibadettir. Zekat, dini ölçülere göre zengin olan kişilerin malının belirli bir miktarını yılda bir kez ihtiyaç sahiplerine vermesidir; sadaka ise insanlara güleryüz göstermekten maddi yardıma kadar her türlü iyiliği kapsar. Kültürümüzde bu ibadetler, yardımlaşma sandıkları, mahalle aralarında yapılan yardımlar ve komşuluk ilişkileriyle günlük hayata yansımıştır. Örneğin, esnafın incesaz geleneğiyle 'askıda ekmek' uygulaması veya bayramlarda çocuklara harçlık verilmesi bu kültürün canlı örnekleridir. Sık yapılan bir yanlış ise zekatın sadece Ramazan ayında verilmesi gereken bir vergi olduğunu düşünmektir, oysa zekat malın nisap miktarına ulaştığı tarihten itibaren yıl dönümünde verilir.",
+  "ozet": "Zekât ve sadaka, İslam dininde malın belirli bir kısmının ihtiyaç sahipleriyle paylaşılması esasına dayanan dayanışma ibadetleridir. Bu ibadetler toplumda yardımlaşma bilincini geliştirerek kardeşlik bağlarını güçlendirir ve sosyal adaleti sağlar. Kültürümüzde bu durum vakıf medeniyeti ve askıda ekmek gibi uygulamalarla hayatın her alanına yayılmıştır. Örneğin, bir mahallede ihtiyaç sahiplerinin rencide edilmeden desteklenmesi bu kültürün güzel bir yansımasıdır. Ancak bu yardımların yalnızca gösteriş amacıyla yapılması, yardımlaşmanın özüne zarar veren büyük bir yanlıştır. İbadet, Allah rızası için ve içtenlikle yerine getirilmelidir.",
   "sorular": [
     {
-      "soru": "Bir mahallede esnaf olan Ahmet Bey, her sabah dükkanının önündeki tezgahta 'askıda ekmek' uygulaması başlatmış ve kış aylarında ihtiyaç sahipleri için mont kampanyası düzenlemiştir. Ahmet Bey'in bu davranışları kültürümüze yansıyan hangi kavramla en doğrudan ilişkilidir?",
+      "soru": "Geleneksel kültürümüzde cami duvarlarında bulunan ve zenginlerin içine para bıraktığı, fakirlerin ise ihtiyaçları kadar aldığı taşlar olan 'sadaka taşları' hangi toplumsal değeri simgeler?",
       "secenekler": {
-        "a": "Yalnızca hac ibadetiyle",
-        "b": "Zekat ve sadaka kültürüyle",
-        "c": "Kurban ibadetiyle"
+        "a": "Yardımlaşmanın gizliliği ve nezaket",
+        "b": "Ekonomik gücün herkese gösterilmesi",
+        "c": "Sadece belirli kişilerin yardım alması"
       },
-      "dogru": "b",
+      "dogru": "a",
       "median_time_s": 45,
-      "ipucu": "İhtiyaç sahiplerine yapılan karşılıksız yardımları ve toplumsal dayanışmayı düşün.",
+      "ipucu": "Yardım alan kişinin onurunu korumak için kimin verdiğinin bilinmemesi amaçlanmıştır.",
+      "aciklama": "Sadaka taşları, yardımın alan el ile veren elin birbirini görmediği, nezaket odaklı bir dayanışma kültürünü temsil eder.",
       "id": "s08.din.u02.k03.orta.1",
       "kaynak": "YZ taslağı (kazanım: DKAB.8.2.3)",
       "zorluk": "orta"
     },
     {
-      "soru": "Osmanlı döneminde zengin kişilerin 'sadaka taşları' adı verilen yüksek taşların üzerine para bırakarak fakirlerin onurunu zedelemeden oradan ihtiyaçları kadar almalarını sağlayan bir gelenek vardı. Bu uygulamanın kültürümüzdeki temel amacı aşağıdakilerden hangisidir?",
+      "soru": "Bir okulda düzenlenen yardım kampanyasında elde edilen gelirlerin harcama alanları aşağıdaki tabloda verilmiştir. Buna göre hangi harcama alanı zekât ve sadaka kültürünün 'sosyal yardımlaşma' amacına en uygundur?",
       "secenekler": {
-        "a": "İhtiyaç sahibinin gururunu incitmeden yardımlaşmayı sağlamak",
-        "b": "Sadece bayram günlerinde yardımlaşma yapmak",
-        "c": "Devlete vergi ödemek"
+        "a": "Kütüphane kitap alımı",
+        "b": "Okulun boyanması",
+        "c": "İhtiyaç sahibi öğrencilere kırtasiye desteği"
       },
-      "dogru": "a",
-      "median_time_s": 50,
-      "ipucu": "Yardım yapılırken alan kişinin onurunun korunması ilkesine odaklan.",
+      "dogru": "c",
+      "median_time_s": 60,
+      "ipucu": "Zekât ve sadaka doğrudan kişilerin temel ihtiyaçlarını gidermeye yöneliktir.",
+      "aciklama": "İhtiyaç sahibi öğrencilere destek sağlamak, doğrudan bireylerin refahını artırarak toplumsal dayanışmayı güçlendirir.",
+      "gorsel": {
+        "tur": "tablo",
+        "baslik": "Yardım Kampanyası Harcama Planı",
+        "basliklar": [
+          "Harcama Kategorisi",
+          "Kullanım Amacı"
+        ],
+        "satirlar": [
+          [
+            "Kütüphane",
+            "Kitap Alımı"
+          ],
+          [
+            "Okul Binası",
+            "Bakım ve Onarım"
+          ],
+          [
+            "Sosyal Destek",
+            "Öğrenci İhtiyaçları"
+          ]
+        ]
+      },
       "id": "s08.din.u02.k03.orta.2",
       "kaynak": "YZ taslağı (kazanım: DKAB.8.2.3)",
       "zorluk": "orta"
     },
     {
-      "soru": "Meltem Hanım, zekatını hesaplarken birikiminin üzerinden bir kameri yıl geçmesini beklemiş, nisap miktarına ulaştığını görmüş ve bunu mahallesindeki üniversite öğrencilerine burs olarak vermiştir. Bu durum zekat ve sadakanın toplumsal hayata hangi yönünü gösterir?",
+      "soru": "Aşağıdaki adımlardan hangisi, zekât ve sadaka kültürünün toplumdaki bireyler arasındaki olumsuz duyguları gidermede izlediği doğru süreci yansıtır?",
       "secenekler": {
-        "a": "Eğitime ve gençlerin desteklenmesine katkı sağladığını",
-        "b": "Sadece yaz aylarında yapılması gerektiğini",
-        "c": "Yalnızca akrabalara verilebileceğini"
+        "a": "Varlık birikimi - Bireysel harcama - Toplumsal yalıtılma",
+        "b": "Paylaşma bilinci - İhtiyaçların karşılanması - Sosyal bütünleşme",
+        "c": "Gösteriş yapma - Kıyaslama - Toplumsal çatışma"
       },
-      "dogru": "a",
-      "median_time_s": 40,
-      "ipucu": "Paranın kime ve ne amaçla verildiğine dikkat et.",
+      "dogru": "b",
+      "median_time_s": 50,
+      "ipucu": "Paylaşmak, zengin ile fakir arasındaki mesafeyi kapatır.",
+      "aciklama": "Paylaşma bilinci, maddi imkânı kısıtlı olanların ihtiyaçlarının karşılanmasını sağlayarak toplumda huzur ve bütünleşmeyi artırır.",
+      "gorsel": {
+        "tur": "adimlar",
+        "baslik": "Sosyal Bütünleşme Süreci",
+        "adimlar": [
+          "Yardımlaşma duygusunun uyanması",
+          "İhtiyaçların doğru tespit edilmesi",
+          "Sürekli ve içten yardımlaşma"
+        ]
+      },
       "id": "s08.din.u02.k03.orta.3",
       "kaynak": "YZ taslağı (kazanım: DKAB.8.2.3)",
       "zorluk": "orta"
@@ -46,39 +80,101 @@
   ],
   "kolay_sorular": [
     {
-      "soru": "Zekat ibadeti ile ilgili aşağıdaki bilgilerden hangisi doğrudur?",
+      "soru": "Zekât ve sadaka kültürünün bir parçası olan, dükkânlarda borçların ödendiği uygulamaya ne ad verilir?",
       "secenekler": {
-        "a": "Dini ölçülere göre zengin olan kişilerin belirli bir miktar malı ihtiyaç sahiplerine vermesidir.",
-        "b": "Sadece Ramazan ayında oruç tutmakla yapılır.",
-        "c": "Her gün sabah namazından sonra kılınır."
+        "a": "Zekât taşı",
+        "b": "Zimem defteri",
+        "c": "Sadaka kutusu"
       },
-      "dogru": "a",
-      "median_time_s": 25,
-      "ipucu": "Zekatın maddi bir ibadet olduğunu hatırla.",
+      "dogru": "b",
+      "median_time_s": 30,
+      "ipucu": "Osmanlı'dan günümüze gelen 'borç kapatma' geleneğidir.",
+      "aciklama": "Zimem defteri geleneğinde, varlıklı kişiler dükkânlara giderek fakirlerin borçlarını isim belirtmeden öderlerdi.",
       "id": "s08.din.u02.k03.kolay.1",
       "kaynak": "YZ taslağı (kazanım: DKAB.8.2.3)",
       "zorluk": "kolay"
     },
     {
-      "soru": "Aşağıdakilerden hangisi kültürümüzdeki sadaka anlayışına örnek olarak gösterilemez?",
+      "soru": "Yardımlaşma ibadetleri toplumda en çok hangi duyguyu güçlendirir?",
       "secenekler": {
-        "a": "Yolda yürürken taşın insanlara zarar vermemesi için kenara çekilmesi",
-        "b": "Bir arkadaşına tebessüm etmek",
-        "c": "Sokaktaki insanlara karşı kaba davranmak"
+        "a": "Kardeşlik ve merhamet",
+        "b": "Rekabet ve hırs",
+        "c": "Korku ve endişe"
       },
-      "dogru": "c",
+      "dogru": "a",
       "median_time_s": 20,
-      "ipucu": "Sadakanın güzel davranışlar bütünü olduğunu düşün.",
+      "ipucu": "Yardımlaşmak insanların birbirine sevgiyle bağlanmasını sağlar.",
+      "aciklama": "Yardımlaşma, insanlar arasındaki uçurumu kapatarak empati ve kardeşlik duygularını pekiştirir.",
       "id": "s08.din.u02.k03.kolay.2",
       "kaynak": "YZ taslağı (kazanım: DKAB.8.2.3)",
       "zorluk": "kolay"
     }
   ],
+  "kavram_haritasi": {
+    "dugumler": [
+      "Zekât",
+      "Sadaka",
+      "Sosyal Dayanışma",
+      "Yardımlaşma Kültürü",
+      "Vakıf"
+    ],
+    "baglar": [
+      {
+        "kaynak": "Zekât",
+        "hedef": "Sosyal Dayanışma",
+        "etiket": "sağlar"
+      },
+      {
+        "kaynak": "Sadaka",
+        "hedef": "Yardımlaşma Kültürü",
+        "etiket": "pekiştirir"
+      },
+      {
+        "kaynak": "Yardımlaşma Kültürü",
+        "hedef": "Vakıf",
+        "etiket": "kurumsallaşır"
+      }
+    ]
+  },
+  "kartlar": [
+    {
+      "ikon": "🤲",
+      "baslik": "Paylaşma Sevinci",
+      "metin": "İhtiyaç sahiplerine ulaşmak, toplumdaki kardeşlik bağlarımızı güçlendiren en güzel ibadettir."
+    },
+    {
+      "ikon": "🧱",
+      "baslik": "Vakıf Medeniyeti",
+      "metin": "Ecdadımızdan kalan mirasla, toplumsal ihtiyaçları karşılayan kurumlar oluşturmak büyük bir kültürdür."
+    },
+    {
+      "ikon": "✨",
+      "baslik": "İçtenlik Esastır",
+      "metin": "Yapılan her yardım sadece Allah rızası için, gösterişten uzak yapılmalıdır."
+    }
+  ],
+  "sesli_anlatim": "Merhaba! Zekât ve sadakanın sadece bir ibadet değil, aynı zamanda bizi biz yapan bir kültür olduğunu biliyor musun? Düşünsene, hiç tanımadığın birinin borcunu ödemek veya kimsesiz birine el uzatmak ne kadar özel. Sence paylaşmak, senin sahip olduklarını neden daha değerli kılıyor? Çünkü paylaştıkça aslında çoğalıyoruz, hem malımız hem de sevgimiz artıyor.",
+  "hatirlatici": "Ver elini çekinme, paylaşmakla bitmez, sevgiyle büyür iyilik, kalpte huzur tükenmez.",
+  "terimler": [
+    {
+      "terim": "Zimem Defteri",
+      "tanim": "Borçların gizlice ödendiği geleneksel yardımlaşma yöntemi."
+    },
+    {
+      "terim": "Sadaka",
+      "tanim": "Allah rızası için yapılan her türlü maddi veya manevi yardım."
+    },
+    {
+      "terim": "Sosyal Adalet",
+      "tanim": "Toplumdaki imkânların adil dağılımı ve yardımlaşma ile dengelenmesi."
+    }
+  ],
+  "neden": "Zekât ve sadaka, toplumdaki ekonomik dengesizlikleri azaltarak bireyler arasında güven ortamı oluşturur. İnsanlar birbirine yardım ettikçe düşmanlık azalır, merhamet ve toplumsal huzur artar; bu da kültürümüzün temelini sağlamlaştırır.",
   "node_id": "s08.din.u02.k03",
   "uretim": "llm",
   "dogrulandi": false,
-  "model": "gemini-3.5-flash-lite",
-  "olusturma": "2026-12-20T01:38:25.997900+00:00",
+  "model": "gemini-3.5-flash",
+  "olusturma": "2026-12-20T03:02:27.666770+00:00",
   "ozet_kaynak": "YZ taslağı (kazanım: DKAB.8.2.3)",
   "video": null
 }
