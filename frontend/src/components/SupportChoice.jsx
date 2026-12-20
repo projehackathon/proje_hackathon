@@ -28,7 +28,6 @@ export default function SupportChoice({ transition, lab, onEasy, onLab, onKeep }
       <p className="ozet">
         Biraz zorlandığını fark ettik, bu çok normal. Nasıl devam etmek istersin? Önce <b>{transition.node_name}</b> konusuna kısaca bakabiliriz.
       </p>
-      {transition.reason && <p className="muted small">{transition.reason}</p>}
       <div className="support-grid">
         <button className="primary big" onClick={onEasy}>Kolay adımla devam <ArrowRight size={17} /></button>
         {lab && <button className="ghost big" onClick={onLab}><FlaskConical size={17} /> Deneyle öğren: {lab.shortTitle ?? lab.title}</button>}

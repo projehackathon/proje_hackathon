@@ -155,6 +155,8 @@ class Engine:
             st.hints += 1
 
         elif et == "CHAT_MESSAGE_SENT":
+            if p.get("node_id") in self.g.nodes:  # öğrenci şu an bu konudaysa geri adım bu konuya göre verilir
+                st.current_node = p["node_id"]
             st.had_chat = True
             det = emotion.detect(p.get("text", ""))
             st.emotion_label, st.emotion_conf = det["label"], det["confidence"]

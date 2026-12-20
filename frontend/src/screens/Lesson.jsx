@@ -340,6 +340,11 @@ function RecPlayer({ rec, dersId, onDerived, onFinished, onLoaded, onReward, dom
             Sanal Deney: {labStepMeta?.shortTitle ?? 'Aç'}
           </button>
         )}
+        {item.type === 'lab' && (
+          <button className="ghost compact-btn" onClick={next} title="Deneyi sonra yapabilirsin; sıradaki adıma geç">
+            Deneyi atla <ArrowRight size={14} />
+          </button>
+        )}
         <span className="spacer" />
         <ProgressRing value={step + 1} total={items.length} size={42} />
       </div>
@@ -537,7 +542,7 @@ export default function Lesson({ session, start, xp = 0, streak = 0, onReward, o
       <aside className="lesson-side">
         <Chat
           kademe={session?.kademe}
-          context={{ sinif: session?.sinif, ders: session?.ders_adi, konu: loadedName ?? rec.node_name }}
+          context={{ sinif: session?.sinif, ders: session?.ders_adi, konu: loadedName ?? rec.node_name, node_id: rec.node_id }}
           onDerived={onDerived}
           askSelf={askSelf}
           onSelfDone={() => setAskSelf(false)}

@@ -26,7 +26,7 @@ export default function Chat({ onDerived, askSelf, onSelfDone, mismatch, kademe,
     setBusy(true)
     setMsgs((m) => [...m, { from: 'me', text: t }])
     try {
-      onDerived(await postEvent('CHAT_MESSAGE_SENT', { text: t, message_id: `m${Date.now()}` }))
+      onDerived(await postEvent('CHAT_MESSAGE_SENT', { text: t, message_id: `m${Date.now()}`, node_id: context.node_id }))
     } catch (err) {
       setMsgs((m) => [...m, { from: 'sys', text: `Mesaj gönderilemedi (${err.message})` }])
     }

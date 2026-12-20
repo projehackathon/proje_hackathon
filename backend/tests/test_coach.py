@@ -60,3 +60,16 @@ def test_ui_profile_channels_drive_engine_weights():
     assert any(e["event_type"] == "PROFILE_ASSIGNED" for e in r["derived"])
     prof = c.get("/students/profil").json()["profile"]
     assert prof["dominant"] == "visual" and prof["w_visual"] > prof["w_verbal"]
+
+
+def test_chat_with_node_id_backsteps_relative_to_open_topic():
+    c = TestClient(main.app)
+    sid = "konu_sohbet"
+    main.engine.reset(sid)
+    nid = "s08.fen.u03.k03"
+    assert main.engine.g.prerequisites(nid)  # önkoşulu olan konu
+    r = c.post("/events", json={"event_type": "CHAT_MESSAGE_SENT", "student_id": sid,
+                                "payload": {"text": "hiç anlamıyorum, korkuyorum", "message_id": "1", "node_id": nid}}).json()
+    assert main.engine.state(sid).current_node == nid
+    rec = [e for e in r["derived"] if e["event_type"] == "CONTENT_RECOMMENDED"][-1]["payload"]
+    assert rec["backstep"] and rec["node_id"] != nid
